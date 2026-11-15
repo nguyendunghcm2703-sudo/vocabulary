@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "levels": [
+    {
+      "id": "A1",
+      "name": { "en": "Beginner", "vi": "Mới bắt đầu" },
+      "lessons": [
+        {
+          "id": "a1-01",
+          "icon": "👋",
+          "count": 25,
+          "title": { "en": "Everyday basics", "vi": "Từ thông dụng hằng ngày" },
+          "desc": { "en": "Greetings, home, food and time", "vi": "Chào hỏi, nhà cửa, đồ ăn và thời gian" }
+        }
+      ]
+    },
+    { "id": "A2", "name": { "en": "Elementary", "vi": "Sơ cấp" }, "lessons": [] },
+    { "id": "B1", "name": { "en": "Intermediate", "vi": "Trung cấp" }, "lessons": [] },
+    { "id": "B2", "name": { "en": "Upper intermediate", "vi": "Trung cấp cao" }, "lessons": [] }
+  ]
+}
