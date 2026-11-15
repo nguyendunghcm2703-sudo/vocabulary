@@ -16,6 +16,15 @@
   /* ================= Chuỗi giao diện theo mode ================= */
   var I18N = {
     en: {
+      streak_zero: 'Start your streak today',
+      home_study: 'Study cards', home_practice: 'Practice', home_words: 'My words', streak_days: '{0}-day streak', goal_cards: 'cards today', words_total: '{0} words in the course',
+      due_left: '{0} to review · {1} new',
+      recommended: 'Recommended', qp_title: 'Quick practice', qp_sub: '10 words you learned recently. A mix of gaps, sentences and Reflex, about 3 minutes.', qp_go: 'Start',
+      start_here: 'Start here', learn_first: 'Learn a few cards first', learn_first_s: 'Practice uses words you have already met. Learn 4 words in Study cards and every game unlocks.', go_study: 'Go to Study cards',
+      pick_game: 'Or pick a game', games_locked: 'Games (locked)', need4: 'Needs 4 learned words',
+      g_fill_s: 'Pick the missing word in a sentence', g_build_s: 'Tap the words in the right order', g_match_s: 'Flip cards, hear every word', g_reflex_s: 'Answer fast, then type it',
+      due_badge: '{0} due', dlg_s: 'Short everyday conversations', more_soon: 'More lessons (A2 – B2) coming soon',
+      use_word: 'Use the word: {0}',
       tab_cards: 'Cards', tab_practice: 'Practice', tab_words: 'Words', settings: 'Settings',
       new_word: 'New word', review_card: 'Review', show_answer: 'Show answer', got_it: 'Got it', forgot: 'Forgot', know: 'I knew it',
       done_title: 'All done for now', done_sub: 'You studied {0} cards today.', none_title: 'Nothing due', none_sub: 'No cards to study right now.',
@@ -55,6 +64,15 @@
       restored: 'Progress restored', bad_file: 'That file is not a valid backup', exported: 'Backup saved'
     },
     vi: {
+      streak_zero: 'Bắt đầu chuỗi hôm nay',
+      home_study: 'Học thẻ', home_practice: 'Luyện tập', home_words: 'Từ của tôi', streak_days: 'Chuỗi {0} ngày', goal_cards: 'thẻ hôm nay', words_total: '{0} từ trong khóa',
+      due_left: '{0} cần ôn · {1} từ mới',
+      recommended: 'Gợi ý', qp_title: 'Luyện nhanh', qp_sub: '10 từ bạn mới học. Trộn điền từ, ghép câu và Phản xạ, khoảng 3 phút.', qp_go: 'Bắt đầu',
+      start_here: 'Bắt đầu từ đây', learn_first: 'Học vài thẻ trước', learn_first_s: 'Phần luyện tập dùng các từ bạn đã gặp. Học 4 từ ở Học thẻ là mở khóa mọi trò.', go_study: 'Đến Học thẻ',
+      pick_game: 'Hoặc chọn một trò', games_locked: 'Các trò (đang khóa)', need4: 'Cần học 4 từ',
+      g_fill_s: 'Chọn từ còn thiếu trong câu', g_build_s: 'Chạm các từ theo đúng thứ tự', g_match_s: 'Lật thẻ, nghe từng từ', g_reflex_s: 'Trả lời nhanh, rồi gõ',
+      due_badge: '{0} cần ôn', dlg_s: 'Hội thoại ngắn đời thường', more_soon: 'Sắp có thêm bài (A2 – B2)',
+      use_word: 'Dùng từ: {0}',
       tab_cards: 'Thẻ', tab_practice: 'Luyện', tab_words: 'Từ', settings: 'Cài đặt',
       new_word: 'Từ mới', review_card: 'Ôn tập', show_answer: 'Xem đáp án', got_it: 'Đã hiểu', forgot: 'Quên', know: 'Nhớ rồi',
       done_title: 'Xong rồi', done_sub: 'Hôm nay bạn đã học {0} thẻ.', none_title: 'Chưa có thẻ', none_sub: 'Hiện chưa có thẻ nào cần học.',
@@ -112,7 +130,7 @@
   function norm(s) {
     return String(s).toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
   }
-  function dayKey() { return new Date(Date.now() + 7 * 3600 * 1000).toISOString().slice(0, 10); }
+  function dayKey(off) { return new Date(Date.now() + 7 * 3600 * 1000 + (off || 0) * DAY).toISOString().slice(0, 10); }
   function t(k) {
     var s = (I18N[S.mode] || I18N.en)[k];
     if (s == null) s = I18N.en[k] || k;
@@ -122,7 +140,7 @@
 
   /* ================= Lưu trữ ================= */
   function defaults() {
-    return { mode: 'en', voice: '', speed: 'n', npd: 5, nw: { d: '', n: 0 }, star: {}, prog: {}, les: {}, today: { d: '', score: 0 }, best: {}, adj: { p: 1, t: 1 } };
+    return { mode: 'en', voice: '', speed: 'n', npd: 5, nw: { d: '', n: 0 }, st: { last: '', n: 0 }, cd: { d: '', n: 0 }, star: {}, prog: {}, les: {}, today: { d: '', score: 0 }, best: {}, adj: { p: 1, t: 1 } };
   }
   function load() {
     var d = defaults(), o = null;
@@ -163,7 +181,17 @@
   function learnedIn(lid) { return Object.keys(S.prog).filter(function (id) { return lessonOf(id) === lid && S.prog[id].box >= 1; }).length; }
   function lessonDone(lid, key) { return !!(S.les[lid] && S.les[lid][key]); }
   function markLesson(lid, key) { S.les[lid] = S.les[lid] || {}; S.les[lid][key] = true; save(); }
-  function reflexOpen(lid) { return learnedIn(lid) >= 4; }
+  function canPractice() { return Object.keys(S.prog).filter(function (id) { return S.prog[id].seen > 0; }).length >= 4; }
+  function cardsToday() { if (S.cd.d !== dayKey()) S.cd = { d: dayKey(), n: 0 }; return S.cd.n; }
+  function goalCards() { return Math.max(10, S.npd * 2); }
+  function streakNow() { return (S.st.last === dayKey() || S.st.last === dayKey(-1)) ? S.st.n : 0; }
+  function bumpStudy() {
+    cardsToday(); S.cd.n++;
+    var d = dayKey();
+    if (S.st.last !== d) { S.st.n = S.st.last === dayKey(-1) ? S.st.n + 1 : 1; S.st.last = d; }
+    save();
+  }
+  function lvOf(id) { return String(id).split('-')[0]; }
   function newToday() { if (S.nw.d !== dayKey()) S.nw = { d: dayKey(), n: 0 }; return S.nw.n; }
 
   /* ================= Giọng đọc ================= */
@@ -261,7 +289,7 @@
     window.scrollTo(0, 0);
   }
   function render() {
-    var f = { study: studyHTML, practice: practiceHTML, words: wordsHTML, settings: settingsHTML, lesson: lessonHTML, dialogue: dialogueHTML, fill: fillHTML, build: buildHTML, match: matchHTML, reflex: reflexHTML, result: resultHTML }[cur.name];
+    var f = { home: homeHTML, study: studyHTML, practice: practiceHTML, words: wordsHTML, settings: settingsHTML, dialogue: dialogueHTML, fill: fillHTML, build: buildHTML, match: matchHTML, reflex: reflexHTML, result: resultHTML }[cur.name];
     app.innerHTML = f();
     if (cur.name === 'reflex' && cur.q && !cur.q.done) afterReflexRender();
   }
@@ -280,11 +308,28 @@
       '<button data-act="mode" data-m="en" aria-pressed="' + (S.mode === 'en') + '">EN-EN</button><button data-act="mode" data-m="vi" aria-pressed="' + (S.mode === 'vi') + '">VI-EN</button></div>' +
       '<button class="gear" data-act="settings" aria-label="' + esc(t('settings')) + '">⚙︎</button></header>';
   }
-  function tabsHTML(on) {
-    var T = [['study', 'tab_cards'], ['practice', 'tab_practice'], ['words', 'tab_words']];
-    return '<nav class="tabs">' + T.map(function (x) {
-      return '<button data-act="tab" data-t="' + x[0] + '"' + (on === x[0] ? ' aria-current="page"' : '') + '>' + esc(t(x[1])) + '</button>';
-    }).join('') + '</nav>';
+  function navbar(title) {
+    return '<header class="top"><button class="x" data-act="tab" data-t="home" aria-label="Home">←</button><div class="brand">' + esc(title) + '</div><div class="seg mini" role="group" aria-label="Mode">' +
+      '<button data-act="mode" data-m="en" aria-pressed="' + (S.mode === 'en') + '">EN-EN</button><button data-act="mode" data-m="vi" aria-pressed="' + (S.mode === 'vi') + '">VI-EN</button></div></header>';
+  }
+  function homeHTML() {
+    var done = cardsToday(), goal = goalCards(), pct = Math.min(1, done / goal), due = dueIds().length, nw = Math.max(0, S.npd - newToday()), total = 0;
+    allLessonMetas().forEach(function (m) { total += m.count; });
+    var h = headerHTML();
+    h += '<section class="hero"><div class="ring"><svg viewBox="0 0 100 100" width="128" height="128" aria-hidden="true"><circle cx="50" cy="50" r="44" class="r0"/>' +
+      '<circle cx="50" cy="50" r="44" class="r1" stroke-dasharray="' + (pct * 276.46).toFixed(1) + ' 276.46" transform="rotate(-90 50 50)"/></svg>' +
+      '<div class="rc"><b>' + done + '</b><span>/ ' + goal + '</span></div></div>' +
+      '<div class="hero-t"><div class="streak">🔥 ' + esc(streakNow() ? t('streak_days', streakNow()) : t('streak_zero')) + '</div><p>' + esc(t('goal_cards')) + '</p>' +
+      '<p class="note">' + esc(t('learned')) + ': ' + learnedTotal() + ' / ' + total + '</p></div></section>';
+    h += '<button class="bigbtn c1" data-act="tab" data-t="study"><span class="bt"><b>' + esc(t('home_study')) + '</b><span>' + esc(t('due_left', due, nw)) + '</span></span>' + (due ? '<span class="bn">' + due + '</span>' : '<span class="bn">›</span>') + '</button>';
+    h += '<button class="bigbtn c2" data-act="tab" data-t="practice"><span class="bt"><b>' + esc(t('home_practice')) + '</b><span>' + esc(t('practice_sub')) + '</span></span><span class="bn">›</span></button>';
+    h += '<button class="bigbtn c3" data-act="tab" data-t="words"><span class="bt"><b>' + esc(t('home_words')) + '</b><span>' + esc(t('words_total', total)) + '</span></span><span class="bn">›</span></button>';
+    return h;
+  }
+  function confettiHTML() {
+    var cols = ['#2f9e6b', '#2f7fd0', '#e8833a', '#8b5cc9', '#d9a21b', '#d6454b'], h = '<div class="confetti" aria-hidden="true">';
+    for (var i = 0; i < 18; i++) h += '<i style="left:' + Math.round(Math.random() * 96) + '%;background:' + cols[i % cols.length] + ';animation-delay:' + (Math.random() * 0.6).toFixed(2) + 's"></i>';
+    return h + '</div>';
   }
   function backHTML(it) {
     var h = '<p class="phr">' + hl(it.phrase, it.word) + ' <button class="hear sm" data-act="sayp" aria-label="Play">🔊</button></p>';
@@ -327,61 +372,53 @@
     if (c.isNew) speak(c.it.word, function () { speak(c.it.phrase); }); else speak(c.it.word);
   }
   function studyHTML() {
-    var n = cur.q.length, h = headerHTML();
+    var n = cur.q.length, h = navbar(t('tab_cards'));
     if (cur.i >= n) {
-      h += '<section class="empty"><div class="bigmark">✓</div><h2 class="title">' + esc(t(cur.done ? 'done_title' : 'none_title')) + '</h2><p class="sub">' +
+      h += '<section class="empty">' + (cur.done ? confettiHTML() : '') + '<div class="bigmark">✓</div><h2 class="title">' + esc(t(cur.done ? 'done_title' : 'none_title')) + '</h2><p class="sub">' +
         esc(cur.done ? t('done_sub', cur.done) : t('none_sub')) + '</p>' +
         '<button class="btn" data-act="more">' + esc(t('more_new', 5)) + '</button><button class="btn alt" data-act="tab" data-t="practice">' + esc(t('tab_practice')) + '</button></section>';
-      return h + tabsHTML('study');
+      return h + '';
     }
     var c = cur.q[cur.i], it = c.it, back = c.isNew || cur.flip, on = !!S.star[it.id];
     h += '<div class="sprog"><div class="prog"><i style="width:' + Math.round(cur.i / n * 100) + '%"></i></div><span class="cnt">' + (cur.i + 1) + '/' + n + '</span></div>';
-    h += '<article class="wcard"><div class="wtag"><span>' + esc(t(c.isNew ? 'new_word' : 'review_card')) + '</span>' +
+    h += '<article class="wcard lv-' + esc(lvOf(it.id)) + (cur.fx ? ' fx-' + cur.fx : '') + '"><div class="wtag"><span class="kind ' + (c.isNew ? 'new' : 'rev') + '">' + esc(t(c.isNew ? 'new_word' : 'review_card')) + '</span>' +
       '<button class="star' + (on ? ' on' : '') + '" data-act="star" aria-label="Hard">' + (on ? '★' : '☆') + '</button></div>';
+    if (it.ico) h += '<div class="pic" aria-hidden="true">' + esc(it.ico) + '</div>';
     h += '<div class="word">' + esc(it.word) + '</div><button class="hear" data-act="sayw">' + esc(t('listen')) + '</button>';
     if (back) h += '<div class="rule"></div>' + backHTML(it);
     h += '</article>';
     if (!back) h += '<button class="btn" data-act="flip">' + esc(t('show_answer')) + '</button>';
     else if (c.isNew) h += '<button class="btn" data-act="learnnew">' + esc(t('got_it')) + '</button>';
     else h += '<div class="btns2"><button class="btn alt no" data-act="forgot">' + esc(t('forgot')) + '</button><button class="btn" data-act="know">' + esc(t('know')) + '</button></div>';
-    return h + tabsHTML('study');
+    return h + '';
   }
   function studyNext() {
-    cur.i++; cur.flip = false; render(); window.scrollTo(0, 0); frontSpeak();
+    cur.i++; cur.flip = false; cur.fx = 'in'; render(); cur.fx = null; window.scrollTo(0, 0); frontSpeak();
   }
 
   /* ================= Tab Luyện ================= */
+  var ICONS = {
+    fill: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/></svg>',
+    build: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="8" height="7" rx="1.5"/><rect x="13" y="4" width="8" height="7" rx="1.5"/><rect x="8" y="13" width="8" height="7" rx="1.5"/></svg>',
+    match: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="11" height="15" rx="2"/><path d="M17 8l3 1-3.5 11"/></svg>',
+    reflex: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg>',
+    dialogue: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5z"/></svg>'
+  };
   function practiceHTML() {
-    var due = dueIds().length, h = headerHTML();
-    h += '<h2 class="title">' + esc(t('practice_title')) + '</h2><p class="sub">' + esc(t('practice_sub')) + '</p>';
-    h += '<button class="tile' + (due ? ' hot' : '') + '" data-act="review"><span class="tx"><b>' + esc(t('reflex_due')) + '</b><span>' + esc(due ? t('due_n', due) : t('due_none')) +
-      '</span></span><span class="badge">' + due + '</span></button>';
-    h += '<div class="sec">' + esc(t('lessons')) + '</div>';
-    (IDX ? IDX.levels : []).forEach(function (lv) {
-      h += '<div class="lvl"><span>' + esc(lv.id) + '</span><small>' + esc(lv.name[S.mode] || lv.name.en) + '</small></div>';
-      if (!lv.lessons.length) { h += '<p class="note">' + esc(t('soon')) + '</p>'; return; }
-      lv.lessons.forEach(function (m) {
-        h += '<button class="tile" data-act="open" data-id="' + esc(m.id) + '"><span class="tx"><b>' + esc(m.title[S.mode] || m.title.en) + '</b><span>' +
-          esc(m.desc[S.mode] || m.desc.en) + '</span></span><span class="end">' + learnedIn(m.id) + '/' + m.count + '</span></button>';
-      });
+    var ok = canPractice(), due = dueIds().length, h = navbar(t('tab_practice'));
+    if (ok) {
+      h += '<section class="qp"><div class="qk">' + esc(t('recommended')) + '</div><h2>' + esc(t('qp_title')) + '</h2><p>' + esc(t('qp_sub')) + '</p><button class="qgo" data-act="qp">' + esc(t('qp_go')) + '</button></section>';
+    } else {
+      h += '<section class="qp blue"><div class="qk">' + esc(t('start_here')) + '</div><h2>' + esc(t('learn_first')) + '</h2><p>' + esc(t('learn_first_s')) + '</p><button class="qgo" data-act="tab" data-t="study">' + esc(t('go_study')) + '</button></section>';
+    }
+    h += '<div class="sec">' + esc(t(ok ? 'pick_game' : 'games_locked')) + '</div><div class="games">';
+    [['fill', 'g1', 'fill_title', 'g_fill_s'], ['build', 'g2', 'build_title', 'g_build_s'], ['match', 'g3', 'match_title', 'g_match_s'], ['reflex', 'g4', 'reflex_title', 'g_reflex_s']].forEach(function (g) {
+      h += '<button class="gcard ' + g[1] + (ok ? '' : ' lock') + '" data-act="' + g[0] + '"' + (ok ? '' : ' disabled') + '><span class="gicon">' + ICONS[g[0]] + '</span>' +
+        (g[0] === 'reflex' && ok && due ? '<span class="gdue">' + esc(t('due_badge', due)) + '</span>' : '') +
+        '<b>' + esc(t(g[2])) + '</b><span>' + esc(ok ? t(g[3]) : t('need4')) + '</span></button>';
     });
-    return h + tabsHTML('practice');
-  }
-  function lessonMeta(id) { var r = null; allLessonMetas().forEach(function (m) { if (m.id === id) r = m; }); return r; }
-  function stepTile(act, title, sub, done, locked) {
-    return '<button class="tile" data-act="' + act + '"><span class="tx"><b>' + esc(title) + '</b><span>' + esc(locked ? t('locked_reflex') : sub) +
-      '</span></span>' + (done ? '<span class="tick">✓</span>' : '<span class="end">' + (locked ? '🔒' : '›') + '</span>') + '</button>';
-  }
-  function lessonHTML() {
-    var L = cur.L, m = lessonMeta(L.id), n = L.items.length;
-    var h = '<div class="bar"><button class="x" data-act="tab" data-t="practice" aria-label="Back">←</button><span class="cnt">' + esc(L.level) + '</span></div>';
-    h += '<h2 class="title">' + esc(m.title[S.mode] || m.title.en) + '</h2><p class="sub">' + esc(m.desc[S.mode] || m.desc.en) + ' · ' + learnedIn(L.id) + '/' + n + '</p><div class="steps">';
-    h += stepTile('dialogue', t('step_dialogue'), t('step_dialogue_s', L.dialogue.length), lessonDone(L.id, 'dialogue'));
-    h += stepTile('fill', t('step_fill'), t('step_fill_s', N_FILL), lessonDone(L.id, 'fill'));
-    h += stepTile('build', t('step_build'), t('step_build_s', N_BUILD), lessonDone(L.id, 'build'));
-    h += stepTile('match', t('step_match'), t('step_match_s'), lessonDone(L.id, 'match'));
-    h += stepTile('reflex', t('step_reflex'), t('step_reflex_s'), !!(S.best[L.id]), !reflexOpen(L.id));
-    return h + '</div>';
+    h += '</div><button class="gcard wide" data-act="dialogue"><span class="gicon dlg">' + ICONS.dialogue + '</span><span class="gt"><b>' + esc(t('step_dialogue')) + '</b><span>' + esc(t('dlg_s')) + '</span></span><span class="end">›</span></button>';
+    return h + '<p class="note c">' + esc(t('more_soon')) + '</p>';
   }
 
   /* ================= Tab Từ ================= */
@@ -401,7 +438,7 @@
     var h = '<p class="note">' + esc(t('words_count', out.length)) + '</p>';
     out.slice(0, 150).forEach(function (it) {
       var open = cur.open === it.id, id = esc(it.id);
-      h += '<div class="wrow' + (open ? ' open' : '') + '"><button class="whead" data-act="wopen" data-id="' + id + '"><span class="dot ' + wstatus(it.id) + '"></span><b>' + esc(it.word) +
+      h += '<div class="wrow' + (open ? ' open' : '') + '"><button class="whead" data-act="wopen" data-id="' + id + '"><span class="dot ' + wstatus(it.id) + '"></span>' + (it.ico ? '<span class="wi">' + esc(it.ico) + '</span>' : '') + '<b>' + esc(it.word) +
         '</b><span class="wp">' + esc(it.phrase) + '</span>' + (S.star[it.id] ? '<span class="st">★</span>' : '') + '</button>';
       if (open) h += '<div class="wbody">' + backHTML(it) + '<button class="hear" data-act="wstar" data-id="' + id + '">' + (S.star[it.id] ? '★' : '☆') + ' ' + esc(t('f_star').replace('★ ', '')) + '</button></div>';
       h += '</div>';
@@ -410,14 +447,14 @@
     return h;
   }
   function wordsHTML() {
-    var h = headerHTML();
+    var h = navbar(t('tab_words'));
     h += '<input id="wq" class="search" type="search" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="' + esc(t('search')) + '" value="' + esc(cur.qs) + '">';
     h += '<div class="filters">';
     ['all', 'new', 'learning', 'known', 'star'].forEach(function (f) {
       h += '<button data-act="wf" data-f="' + f + '" aria-pressed="' + (cur.f === f) + '">' + esc(t('f_' + (f === 'all' ? 'all' : f))) + '</button>';
     });
     h += '</div><div id="wlist">' + wlistHTML() + '</div>';
-    return h + tabsHTML('words');
+    return h + '';
   }
   function openWords() {
     return Promise.all(allLessonMetas().map(function (m) { return loadLesson(m.id); })).then(function () {
@@ -427,7 +464,7 @@
 
   /* ================= Cài đặt ================= */
   function settingsHTML() {
-    var h = '<div class="bar"><button class="x" data-act="tab" data-t="study" aria-label="Back">←</button><span class="cnt">' + esc(t('settings')) + '</span></div>';
+    var h = '<div class="bar"><button class="x" data-act="tab" data-t="home" aria-label="Back">←</button><span class="cnt">' + esc(t('settings')) + '</span></div>';
     var vs = enVoices(), cv = currentVoice();
     h += '<div class="row"><label for="voice">' + esc(t('voice')) + '</label><select id="voice"' + (vs.length ? '' : ' disabled') + '>';
     if (!vs.length) h += '<option>—</option>';
@@ -463,8 +500,8 @@
   }
 
   /* ================= Điền chỗ trống ================= */
-  function buildFill(L) {
-    return pickN(L.items, N_FILL).map(function (it) {
+  function buildFill(L, n, pool) {
+    return pickN(pool || L.items, n || N_FILL).map(function (it) {
       var g = gapOf(it), start = g.before.trim() === '';
       var others = shuffle(L.items.filter(function (x) { return x.id !== it.id && x.word.toLowerCase() !== g.form.toLowerCase(); })).slice(0, 3).map(function (x) { return x.word; });
       var opts = shuffle([g.form.toLowerCase()].concat(others)).map(function (w) { return cap(w, start); });
@@ -491,8 +528,8 @@
   }
 
   /* ================= Ghép câu ================= */
-  function buildBuild(L) {
-    return pickN(L.items, N_BUILD).map(function (it) {
+  function buildBuild(L, n, pool) {
+    return pickN(pool || L.items, n || N_BUILD).map(function (it) {
       var toks = it.ex.split(/\s+/);
       return { it: it, toks: toks, order: shuffle(toks.map(function (_, i) { return i; })), placed: [], res: null };
     });
@@ -500,7 +537,9 @@
   function buildHTML() {
     var Q = cur.qs[cur.i], n = cur.qs.length;
     var h = barHTML(cur.i / n * 100, (cur.i + 1) + '/' + n);
-    h += '<h2 class="title">' + esc(t('build_title')) + '</h2><p class="hint">' + esc(hintOf(Q.it)) + '</p>';
+    h += '<h2 class="title">' + esc(t('build_title')) + '</h2>' +
+      (S.mode === 'vi' ? '<p class="hint">' + esc(Q.it.exVi) + '</p>' : '<p class="hint">' + esc(t('use_word', Q.it.word)) + ' <small>(' + esc(Q.it.def) + ')</small></p>') +
+      '<button class="hear" data-act="bsay">' + esc(t('listen')) + '</button>';
     h += '<div class="slot' + (cur.bad ? ' bad' : '') + '">';
     Q.placed.forEach(function (ti, k) { h += '<button class="chip" data-act="bunput" data-k="' + k + '"' + (Q.res ? ' disabled' : '') + '>' + esc(Q.toks[ti]) + '</button>'; });
     h += '</div><div class="tray">';
@@ -588,11 +627,11 @@
   }
 
   /* ================= Reflex ================= */
-  function reflexQuestions(items) {
+  function reflexQuestions(items, n) {
     var pool = items.slice().sort(function (a, b) {
       var pa = S.prog[a.id] ? S.prog[a.id].box : 0, pb = S.prog[b.id] ? S.prog[b.id].box : 0;
       return pa - pb || Math.random() - 0.5;
-    }).slice(0, N_REFLEX);
+    }).slice(0, n || N_REFLEX);
     pool = shuffle(pool);
     var half = Math.ceil(pool.length / 2);
     return pool.map(function (it, i) {
@@ -680,22 +719,20 @@
     addScore(cur.score);
     var prev = S.best[key] || 0;
     S.best[key] = Math.max(prev, cur.score); save();
+    var chain = QP, again = cur.again;
+    if (chain && chain.next()) return;
+    if (chain) again = quickPractice;
     stopSpeech();
     go('result', {
-      kind: 'reflex', title: t('reflex_title'), back: cur.back, lid: cur.lid, again: cur.again,
+      kind: 'reflex', title: t('reflex_title'), back: cur.back, lid: cur.lid, again: again,
       stats: [[cur.correct + '/' + cur.qs.length, t('r_correct')], [cur.score, t('r_score')], [cur.maxStreak, t('r_streak')]],
       best: S.best[key], stars: cur.correct / cur.qs.length >= 0.9 ? 3 : cur.correct / cur.qs.length >= 0.6 ? 2 : 1
     });
   }
-  function startReflexWith(items, lid, back, again) {
-    var qs = reflexQuestions(items);
+  function startReflexWith(items, lid, back, again, n) {
+    var qs = reflexQuestions(items, n);
     if (!qs.length) { toast(t('nothing_due')); return; }
     go('reflex', { qs: qs, i: 0, q: qs[0], score: 0, correct: 0, streak: 0, maxStreak: 0, lid: lid, back: back, again: again });
-  }
-  function startReflex(lid) {
-    loadLesson(lid).then(function (L) {
-      startReflexWith(L.items, lid, 'lesson', function () { startReflex(lid); });
-    }).catch(function () { toast(t('load_fail')); });
   }
   function startReview() {
     var ids = dueIds();
@@ -718,28 +755,61 @@
     return h;
   }
   function finishSimple(kind, title, stats, stars, again) {
+    var chain = QP;
+    if (chain && chain.next()) return;
+    if (chain) again = quickPractice;
     stopSpeech();
-    go('result', { kind: kind, title: title, back: 'lesson', lid: cur.L.id, stats: stats, stars: stars, again: again });
+    go('result', { kind: kind, title: title, back: 'practice', lid: cur.L.id, stats: stats, stars: stars, again: again });
   }
 
-  /* ================= Mở bài và bắt đầu từng phần ================= */
-  function openLesson(id) {
-    loadLesson(id).then(function (L) { go('lesson', { L: L }); }).catch(function () { toast(t('load_fail')); });
+  /* ================= Chọn từ đã học và bắt đầu từng trò ================= */
+  var QP = null;
+  function learnedItems() {
+    var ids = Object.keys(S.prog).filter(function (id) { return S.prog[id].seen > 0; }), lids = {};
+    ids.forEach(function (id) { lids[lessonOf(id)] = 1; });
+    return Promise.all(Object.keys(lids).map(loadLesson)).then(function () { return ids.map(itemById).filter(Boolean); });
   }
-  function backToLesson() { var L = cur.L || LES[cur.lid]; if (L) go('lesson', { L: L }); else go('practice'); }
-  function startFill() {
-    var L = cur.L; go('fill', { L: L, qs: buildFill(L), i: 0, ok: 0 });
+  function mixL(items) { return { id: 'mix', level: lvOf(items[0].id).toUpperCase(), items: items, dialogue: [] }; }
+  function recentPool(items, n) {
+    return items.slice().sort(function (a, b) { return ((S.prog[b.id] || {}).at || 0) - ((S.prog[a.id] || {}).at || 0) || Math.random() - 0.5; }).slice(0, n);
   }
-  function startBuild() {
-    var L = cur.L; go('build', { L: L, qs: buildBuild(L), i: 0, ok: 0, tries: 0, bad: false });
+  function withPool(fn) {
+    if (!canPractice()) { toast(t('locked_reflex')); return; }
+    learnedItems().then(function (items) { if (items.length < 4) toast(t('locked_reflex')); else fn(items); }).catch(function () { toast(t('load_fail')); });
   }
-  function startMatch() {
-    var L = cur.L;
+  function backToLesson() { QP = null; go('practice'); }
+  function startFill(L, n, pool) { go('fill', { L: L, qs: buildFill(L, n, pool), i: 0, ok: 0 }); }
+  function startBuild(L, n, pool) { go('build', { L: L, qs: buildBuild(L, n, pool), i: 0, ok: 0, tries: 0, bad: false }); speak(cur.qs[0].it.ex); }
+  function startMatch(L) {
     var pool = L.items.filter(function (it) { var n = it.phrase.split(/\s+/); return n.length >= 3 && n.length <= 4; });
+    if (!pool.length) { toast(t('locked_reflex')); return; }
     var st = { L: L, items: pickN(pool, N_MATCH), pi: 0, turns: 0, ideal: 0 };
     st.ideal = st.items.reduce(function (s, it) { return s + it.phrase.split(/\s+/).length; }, 0);
     setupMatchPhrase(st);
     go('match', st);
+  }
+  function startReflexMix() {
+    if (dueIds().length) { startReview(); return; }
+    withPool(function (items) { startReflexWith(items, 'mix', 'practice', startReflexMix); });
+  }
+  function quickPractice() {
+    withPool(function (items) {
+      var pool = recentPool(items, 10), L = mixL(items);
+      var steps = [
+        function () { startFill(L, 4, pool); },
+        function () { startBuild(L, 3, pool); },
+        function () { startReflexWith(pool, 'mix', 'practice', quickPractice, 6); }
+      ];
+      QP = { i: 0, next: function () { if (QP.i >= steps.length - 1) { QP = null; return false; } QP.i++; steps[QP.i](); return true; } };
+      steps[0]();
+    });
+  }
+  function openDialogue() {
+    var best = null, m = allLessonMetas();
+    Object.keys(S.prog).forEach(function (id) { if (!best || (S.prog[id].at || 0) > (S.prog[best].at || 0)) best = id; });
+    var lid = best ? lessonOf(best) : (m[0] && m[0].id);
+    if (!lid) return;
+    loadLesson(lid).then(function (L) { go('dialogue', { L: L, on: -1 }); }).catch(function () { toast(t('load_fail')); });
   }
 
   /* ================= Sao lưu ================= */
@@ -761,12 +831,12 @@
           var p = d.prog[id];
           if (!p || typeof p.box !== 'number' || typeof p.due !== 'number') return;
           var q = S.prog[id];
-          if (!q || (p.seen || 0) > (q.seen || 0)) S.prog[id] = { box: p.box, due: p.due, seen: p.seen || 1 };
+          if (!q || (p.seen || 0) > (q.seen || 0)) S.prog[id] = { box: p.box, due: p.due, seen: p.seen || 1, at: p.at || 0 };
         });
         Object.keys(d.les || {}).forEach(function (id) { Object.keys(d.les[id] || {}).forEach(function (k) { if (d.les[id][k] === true) markLesson(id, k); }); });
         Object.keys(d.star || {}).forEach(function (k) { if (d.star[k]) S.star[k] = 1; });
         Object.keys(d.best || {}).forEach(function (k) { if (typeof d.best[k] === 'number') S.best[k] = Math.max(S.best[k] || 0, d.best[k]); });
-        save(); toast(t('restored')); openStudy();
+        save(); toast(t('restored')); go('home');
       } catch (e) { toast(t('bad_file')); }
     };
     rd.readAsText(file);
@@ -784,11 +854,11 @@
       case 'test': speak('Hello! Have a nice day.'); break;
       case 'settings': go('settings'); break;
       case 'tab':
-        k = el.getAttribute('data-t');
-        if (k === 'study') openStudy(); else if (k === 'words') openWords(); else go('practice');
+        QP = null; k = el.getAttribute('data-t');
+        if (k === 'study') openStudy(); else if (k === 'words') openWords(); else if (k === 'practice') go('practice'); else go('home');
         break;
       case 'review': startReview(); break;
-      case 'open': openLesson(el.getAttribute('data-id')); break;
+      case 'qp': quickPractice(); break;
       case 'export': exportData(); break;
       case 'import': $('#importFile').click(); break;
       case 'practice': go('practice'); break;
@@ -801,20 +871,20 @@
         if (S.star[sid]) delete S.star[sid]; else S.star[sid] = 1;
         save(); render(); break;
       }
-      case 'flip': cur.flip = true; render(); speak(cur.q[cur.i].it.phrase); break;
+      case 'flip': cur.flip = true; cur.fx = 'flip'; render(); cur.fx = null; speak(cur.q[cur.i].it.phrase); break;
       case 'learnnew': {
         var nid = cur.q[cur.i].it.id;
-        S.prog[nid] = { box: 1, due: Date.now() + DAY, seen: 1 };
-        newToday(); S.nw.n++; cur.done++; addScore(5); save(); studyNext(); break;
+        S.prog[nid] = { box: 1, due: Date.now() + DAY, seen: 1, at: Date.now() };
+        newToday(); S.nw.n++; cur.done++; bumpStudy(); addScore(5); save(); studyNext(); break;
       }
       case 'know': {
         var kc = cur.q[cur.i];
         if (kc.again) { S.prog[kc.it.id].due = Date.now() + DAY; save(); } else rec(kc.it.id, true);
-        cur.done++; addScore(3); studyNext(); break;
+        cur.done++; bumpStudy(); addScore(3); studyNext(); break;
       }
       case 'forgot': {
         var fc = cur.q[cur.i];
-        if (!fc.again) { rec(fc.it.id, false); cur.q.push({ it: fc.it, isNew: false, again: true }); }
+        if (!fc.again) { bumpStudy(); rec(fc.it.id, false); cur.q.push({ it: fc.it, isNew: false, again: true }); }
         else { S.prog[fc.it.id].due = Date.now() + DAY; save(); }
         studyNext(); break;
       }
@@ -831,14 +901,14 @@
         if (S.star[xid]) delete S.star[xid]; else S.star[xid] = 1;
         save(); $('#wlist').innerHTML = wlistHTML(); break;
       }
-      case 'exit': if (cur.name === 'reflex' && cur.back === 'practice') go('practice'); else backToLesson(); break;
+      case 'exit': backToLesson(); break;
       case 'lessonback': backToLesson(); break;
       case 'again': if (cur.again) cur.again(); break;
-      case 'dialogue': go('dialogue', { L: cur.L, on: -1 }); break;
+      case 'dialogue': openDialogue(); break;
       case 'dline': stopSpeech(); cur.on = Number(el.getAttribute('data-i')); render(); speak(cur.L.dialogue[cur.on].en); break;
       case 'dplay': playDialogue(0); break;
       case 'ddone': markLesson(cur.L.id, 'dialogue'); backToLesson(); break;
-      case 'fill': startFill(); break;
+      case 'fill': withPool(function (items) { startFill(mixL(items)); }); break;
       case 'fopt':
         Q = cur.qs[cur.i]; if (Q.res) break;
         k = Number(el.getAttribute('data-k'));
@@ -849,30 +919,29 @@
         break;
       case 'fnext':
         if (cur.i < cur.qs.length - 1) { cur.i++; render(); window.scrollTo(0, 0); }
-        else { markLesson(cur.L.id, 'fill'); finishSimple('fill', t('fill_title'), [[cur.ok + '/' + cur.qs.length, t('r_correct')]], cur.ok / cur.qs.length >= 0.9 ? 3 : cur.ok / cur.qs.length >= 0.6 ? 2 : 1, function () { startFill(); }); }
+        else { var L0 = cur.L; markLesson(L0.id, 'fill'); finishSimple('fill', t('fill_title'), [[cur.ok + '/' + cur.qs.length, t('r_correct')]], cur.ok / cur.qs.length >= 0.9 ? 3 : cur.ok / cur.qs.length >= 0.6 ? 2 : 1, function () { startFill(L0); }); }
         break;
-      case 'build': startBuild(); break;
+      case 'build': withPool(function (items) { startBuild(mixL(items)); }); break;
+      case 'bsay': speak(cur.qs[cur.i].it.ex); break;
       case 'bput': Q = cur.qs[cur.i]; if (Q.res || cur.bad) break; Q.placed.push(Number(el.getAttribute('data-t'))); render(); buildCheck(); break;
       case 'bunput': Q = cur.qs[cur.i]; if (Q.res || cur.bad) break; Q.placed.splice(Number(el.getAttribute('data-k')), 1); render(); break;
       case 'bnext':
-        if (cur.i < cur.qs.length - 1) { cur.i++; cur.tries = 0; render(); window.scrollTo(0, 0); }
-        else { markLesson(cur.L.id, 'build'); finishSimple('build', t('build_title'), [[cur.ok + '/' + cur.qs.length, t('r_correct')]], cur.ok / cur.qs.length >= 0.9 ? 3 : cur.ok / cur.qs.length >= 0.6 ? 2 : 1, function () { startBuild(); }); }
+        if (cur.i < cur.qs.length - 1) { cur.i++; cur.tries = 0; render(); window.scrollTo(0, 0); speak(cur.qs[cur.i].it.ex); }
+        else { var L0 = cur.L; markLesson(L0.id, 'build'); finishSimple('build', t('build_title'), [[cur.ok + '/' + cur.qs.length, t('r_correct')]], cur.ok / cur.qs.length >= 0.9 ? 3 : cur.ok / cur.qs.length >= 0.6 ? 2 : 1, function () { startBuild(L0); }); }
         break;
-      case 'match': startMatch(); break;
+      case 'match': withPool(function (items) { startMatch(mixL(items)); }); break;
       case 'mcard': flipCard(Number(el.getAttribute('data-i'))); break;
       case 'mput': if (cur.shown || cur.bad) break; cur.placed.push(Number(el.getAttribute('data-w'))); render(); matchOrderCheck(); break;
       case 'mput_': if (cur.shown || cur.bad) break; cur.placed.splice(Number(el.getAttribute('data-k')), 1); render(); break;
       case 'mnext':
         if (cur.pi < cur.items.length - 1) { cur.pi++; setupMatchPhrase(cur); render(); window.scrollTo(0, 0); }
         else {
-          var extra = cur.turns - cur.ideal, stars = extra <= 3 ? 3 : extra <= 8 ? 2 : 1;
+          var L0 = cur.L, extra = cur.turns - cur.ideal, stars = extra <= 3 ? 3 : extra <= 8 ? 2 : 1;
           markLesson(cur.L.id, 'match'); addScore(10 + stars * 5);
-          finishSimple('match', t('match_title'), [[cur.turns, t('r_turns')], [cur.ideal, t('r_min')]], stars, function () { startMatch(); });
+          finishSimple('match', t('match_title'), [[cur.turns, t('r_turns')], [cur.ideal, t('r_min')]], stars, function () { startMatch(L0); });
         }
         break;
-      case 'reflex':
-        if (!reflexOpen(cur.L.id)) { toast(t('locked_reflex')); break; }
-        startReflex(cur.L.id); break;
+      case 'reflex': startReflexMix(); break;
       case 'ropt': Q = cur.q; if (Q.done) break; k = Number(el.getAttribute('data-k')); reflexAnswer(Q.opts[k] === Q.ans, Q.opts[k], false); break;
       case 'rcheck': submitTyped(); break;
       case 'rnext': reflexNext(); break;
@@ -928,5 +997,5 @@
   fetchJSON('lessons/index.json').then(function (j) { IDX = j; }, function (e) {
     app.innerHTML = '<p class="note">' + esc(t('load_fail')) + '</p><p class="note">' + esc(String(e && e.message || e)) + '</p>';
     throw e;
-  }).then(function () { return openStudy(); }).catch(function () { /* đã hiện thông báo */ });
+  }).then(function () { go('home'); }).catch(function () { /* đã hiện thông báo */ });
 })();
