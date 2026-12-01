@@ -2,7 +2,7 @@
   "name": "vocabulary",
   "version": "1.0.0",
   "private": true,
-  "description": "Vocabulary - học 3000 từ tiếng Anh theo cụm từ (PWA)",
+  "description": "Vocabulary 2.0 - học 3000 từ tiếng Anh bằng luyện phản xạ và lịch ôn (PWA)",
   "scripts": {
     "build": "node gen-data.js && node build.js",
     "serve": "python3 -m http.server 8080 --directory dist",

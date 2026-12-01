@@ -1,8 +1,8 @@
 {
   "name": "Vocabulary",
   "short_name": "Vocabulary",
-  "description": "Learn English words by using them: phrases, listening, memory and reflex practice.",
-  "lang": "en",
+  "description": "Học 3000 từ tiếng Anh thông dụng bằng luyện phản xạ và lịch ôn thông minh.",
+  "lang": "vi",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
