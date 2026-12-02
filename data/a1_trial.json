@@ -12,7 +12,8 @@
     "w-three",
     "w-four",
     "w-five"
-   ]
+   ],
+   "title_en": "Counting 1–5"
   },
   {
    "id": "p2-02",
@@ -24,7 +25,8 @@
     "w-eight",
     "w-nine",
     "w-ten"
-   ]
+   ],
+   "title_en": "Counting 6–10"
   },
   {
    "id": "p2-03",
@@ -39,7 +41,8 @@
     "w-time",
     "w-hour",
     "w-minute"
-   ]
+   ],
+   "title_en": "My day"
   },
   {
    "id": "p2-04",
@@ -52,7 +55,8 @@
     "w-year",
     "w-birthday",
     "w-holiday"
-   ]
+   ],
+   "title_en": "Weeks, months, years"
   },
   {
    "id": "p2-05",
@@ -69,7 +73,8 @@
     "w-son",
     "w-daughter",
     "w-family"
-   ]
+   ],
+   "title_en": "Parents, brothers and sisters"
   },
   {
    "id": "p2-06",
@@ -87,7 +92,8 @@
     "w-friend",
     "w-people",
     "w-person"
-   ]
+   ],
+   "title_en": "People around me"
   },
   {
    "id": "p2-07",
@@ -101,7 +107,8 @@
     "w-nose",
     "w-mouth",
     "w-hair"
-   ]
+   ],
+   "title_en": "The face"
   },
   {
    "id": "p2-08",
@@ -114,7 +121,8 @@
     "w-foot",
     "w-body",
     "w-doctor"
-   ]
+   ],
+   "title_en": "The body"
   },
   {
    "id": "p2-09",
@@ -130,7 +138,8 @@
     "w-eat",
     "w-hungry",
     "w-cup"
-   ]
+   ],
+   "title_en": "Breakfast"
   },
   {
    "id": "p2-10",
@@ -146,7 +155,8 @@
     "w-chicken",
     "w-cook",
     "w-restaurant"
-   ]
+   ],
+   "title_en": "Lunch and dinner"
   },
   {
    "id": "p2-11",
@@ -162,7 +172,8 @@
     "w-banana",
     "w-orange",
     "w-food"
-   ]
+   ],
+   "title_en": "Drinks and fruit"
   },
   {
    "id": "p3-01",
@@ -177,7 +188,8 @@
     "w-kitchen",
     "w-door",
     "w-window"
-   ]
+   ],
+   "title_en": "Inside the house"
   },
   {
    "id": "p3-02",
@@ -190,7 +202,8 @@
     "w-floor",
     "w-wall",
     "w-clock"
-   ]
+   ],
+   "title_en": "Furniture"
   },
   {
    "id": "p3-03",
@@ -203,7 +216,8 @@
     "w-box",
     "w-paper",
     "w-pen"
-   ]
+   ],
+   "title_en": "Small things"
   },
   {
    "id": "p3-04",
@@ -216,7 +230,8 @@
     "w-wear",
     "w-red",
     "w-white"
-   ]
+   ],
+   "title_en": "What to wear today"
   },
   {
    "id": "p3-05",
@@ -230,7 +245,8 @@
     "w-green",
     "w-yellow",
     "w-colour"
-   ]
+   ],
+   "title_en": "Hats, coats and colours"
   },
   {
    "id": "p3-06",
@@ -244,7 +260,8 @@
     "w-world",
     "w-street",
     "w-shop"
-   ]
+   ],
+   "title_en": "The city"
   },
   {
    "id": "p3-07",
@@ -256,7 +273,8 @@
     "w-bank",
     "w-airport",
     "w-office"
-   ]
+   ],
+   "title_en": "Places in the city"
   },
   {
    "id": "p3-08",
@@ -270,7 +288,8 @@
     "w-village",
     "w-island",
     "w-farm"
-   ]
+   ],
+   "title_en": "Nature"
   }
  ],
  "words": [
