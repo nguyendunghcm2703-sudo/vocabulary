@@ -81,6 +81,11 @@ const reLit=x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 const gloss=w=>EN()?w.sense.def_en:w.sense.vi;
 const short=x=>EN()?x.sense.def_en.replace(new RegExp('\\b'+reLit(x.word)+'(s|es)?\\b','gi'),'____'):x.sense.vi.split(/[;(]/)[0].trim();
 const pt=p=>EN()?p.title_en:p.title_vi;
+const RT=document.documentElement;
+function theme(p){if(p&&p.theme)RT.style.setProperty('--h',p.theme.h);else RT.style.removeProperty('--h')}
+function fx(k){document.body.classList.remove('fx-ok','fx-no');if(k)document.body.classList.add(k)}
+const packOf=w=>DATA.packs.find(x=>x.id===w.pack);
+const ico=w=>w.icon||(packOf(w)&&packOf(w).theme.e)||'';
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const med=a=>{const b=[...a].sort((x,y)=>x-y);return b.length?b[Math.floor(b.length/2)]:0};
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -135,6 +140,7 @@ function onboarding(){
   <p class="note" style="margin-top:14px">Bản tạm chỉ có 137 từ A1 để học. Nếu bạn chọn từ A2 trở lên, các từ A1 này được coi như đã biết và app kiểm tra lại sau.</p>`;
 }
 function home(){
+  theme(null);fx(null);
   const li=learnedIds(),due=dueCount(),np=nextPack();
   const counts={};DATA.words.forEach(w=>{const s=st(w.id);counts[s]=(counts[s]||0)+1});
   const can=li.length>=4;
@@ -144,10 +150,10 @@ function home(){
   <div class="big"><div class="ser" style="font-size:30px;font-weight:700;line-height:1.1">${can?(due?due+t(' thẻ đang chờ bạn',' cards waiting for you'):'Hôm nay xong rồi'):'Học gói đầu tiên'}</div>
   <div style="font-size:14.5px;margin-top:4px">${can?(due?'Bạn có bao nhiêu thời gian?':(nextDueText()?nextDueText()+'. ':'')+'Bạn vẫn luyện thêm được.'):'Học ít nhất 4 từ để mở luyện phản xạ.'}</div>
   <div class="times">${[1,3,5].map(m=>`<button class="btn" data-a="nhip" data-v="${m}" ${can?'':'disabled'}>${m}<small>phút</small></button>`).join('')}</div></div>
-  ${np?`<div class="card" style="margin-top:14px"><div class="lbl">Gói tiếp theo</div>
-  <div class="ser" style="font-size:22px;font-weight:700;margin:4px 0">${esc(pt(np))}</div>
+  ${np?`<div class="card thc" style="margin-top:14px;--h:${np.theme.h}"><div class="row"><div class="emo sm">${np.theme.e}</div><div class="sp"><div class="lbl">Gói tiếp theo</div>
+  <div class="ser" style="font-size:22px;font-weight:700;margin:4px 0">${esc(pt(np))}</div></div></div>
   <div class="note">${np.words.filter(i=>!S.learned[i]).length}${t(' từ mới: ',' new words: ')}${np.words.slice(0,6).map(i=>esc(W[i].word)).join(', ')}…</div>
-  <button class="btn p" data-a="learn" data-v="${np.id}" style="width:100%;margin-top:12px">Học gói này</button></div>`:(assumedIds().length?`<div class="card" style="margin-top:14px"><div class="lbl">Từ coi như đã biết</div>
+  <button class="btn p thb" data-a="learn" data-v="${np.id}" style="width:100%;margin-top:12px">Học gói này</button></div>`:(assumedIds().length?`<div class="card" style="margin-top:14px"><div class="lbl">Từ coi như đã biết</div>
   <div class="note" style="font-size:15px;margin:6px 0 0">${t(assumedIds().length+' từ được bỏ qua vì mức bạn chọn. Kiểm tra nhanh 10 từ để chắc là bạn thật sự biết, từ nào sai sẽ quay lại bài học.',assumedIds().length+' words were skipped because of your level. Quickly check 10 to be sure you really know them; wrong ones come back into lessons.')}</div>
   <button class="btn p" data-a="spot" style="width:100%;margin-top:12px">Kiểm tra lại 10 từ</button></div>`:'')}
   <div class="card" style="margin-top:14px"><div class="row"><div class="ser sp" style="font-size:19px;font-weight:700">Bản đồ từ vựng</div><div class="note">${li.length}/${DATA.words.length} ${t("từ","words")}</div></div>
@@ -155,7 +161,7 @@ function home(){
   <div class="leg">${['instant','ok','slow','learning','assumed','new'].map(k=>`<span><b style="background:${COL[k]}"></b>${nm(k)} ${counts[k]||0}</span>`).join('')}</div>
   <p class="note" style="margin:8px 0 0">Màu theo tốc độ trả lời của bạn, không chỉ đúng hay sai. Lô thử mới có 137 trong 3000 từ.</p></div>
   <div class="card" style="margin-top:14px;padding:6px 16px"><div class="lbl" style="padding:10px 0 4px">Các gói</div>
-  ${DATA.packs.map(p=>`<button class="pk" data-a="learn" data-v="${p.id}"><span class="sp"><b class="ser" style="font-size:16px">${esc(pt(p))}</b><br><span class="note">${t('Đợt '+p.dot+' · '+p.words.length+' từ','Set '+p.dot+' · '+p.words.length+' words')}</span></span><span class="dots">${p.words.map(i=>`<i style="background:${COL[st(i)]}"></i>`).join('')}</span></button>`).join('')}</div>
+  ${DATA.packs.map(p=>`<button class="pk" data-a="learn" data-v="${p.id}" style="--h:${p.theme.h}"><span class="chip">${p.theme.e}</span><span class="sp"><b class="ser" style="font-size:16px">${esc(pt(p))}</b><br><span class="note">${t('Đợt '+p.dot+' · '+p.words.length+' từ','Set '+p.dot+' · '+p.words.length+' words')}</span></span><span class="dots">${p.words.map(i=>`<i style="background:${COL[st(i)]}"></i>`).join('')}</span></button>`).join('')}</div>
   <div class="card" style="margin-top:14px"><div class="row"><span class="sp">Tự phát âm khi luyện nghe</span><button class="btn g" data-a="audio">${S.audio===true?t('Đang bật','On'):S.audio===false?t('Đang tắt','Off'):t('Chưa chọn','Not set')}</button></div>
   <div class="row" style="margin-top:6px"><span class="sp">${t('Ngôn ngữ học','Study language')}</span><button class="btn g" data-a="mode">${EN()?'English → English':'Tiếng Việt → English'}</button></div>
   <div class="row" style="margin-top:6px"><span class="sp note">Thử lịch ôn: tua thời gian để thấy thẻ đến hạn.</span><button class="btn g" data-a="shift" data-v="1">${t("+1 ngày","+1 day")}</button><button class="btn g" data-a="shift" data-v="7">${t("+7 ngày","+7 days")}</button></div>
@@ -169,15 +175,15 @@ function learn(pid){
   L={p,i:0,got:[]};learnStep();
 }
 function learnStep(){
-  const id=L.p.words[L.i],w=W[id];
+  const id=L.p.words[L.i],w=W[id];theme(L.p);
   const others=shuffle(w.distractors.map(d=>byText[d]).filter(Boolean).map(short));
   const right=short(w);
   const opts=shuffle([right,...others.filter(o=>o!==right).slice(0,2)]);
   app.innerHTML=`
   <div class="top"><button class="x" data-a="home">×</button><div class="bar sp"><div style="width:${L.i/L.p.words.length*100}%"></div></div><b class="note">${L.i+1} / ${L.p.words.length}</b></div>
-  <span class="badge ok">${esc(pt(L.p))}</span>
+  <span class="badge th">${esc(pt(L.p))}</span>
   <p class="note" style="font-size:15px;margin:10px 0 0">Đoán nghĩa trước. Sai cũng không sao, đoán trước giúp nhớ lâu hơn.</p>
-  <div class="card q" style="margin-top:14px"><div class="w">${esc(w.word)}</div>
+  <div class="card q thc" style="margin-top:14px"><div class="emo hid" aria-hidden="true">${L.p.theme.e}</div><div class="w">${esc(w.word)}</div>
   <div style="margin-top:10px"><button class="snd" data-a="say" data-v="${esc(w.word)}" aria-label="Nghe">${ICON.snd}</button></div>
   <div class="ser" style="font-size:20px;margin-top:10px;color:#2b3445">${esc(w.phrase.en)}</div></div>
   <div class="opts">${opts.map(o=>`<button class="opt" data-a="guess" data-v="${esc(o)}" data-r="${esc(right)}">${esc(o)}</button>`).join('')}
@@ -185,21 +191,21 @@ function learnStep(){
   if(S.audio===true)speak(w.word);
 }
 function learnReveal(ok){
-  const id=L.p.words[L.i],w=W[id];
+  const id=L.p.words[L.i],w=W[id];theme(L.p);
   L.got.push(ok);
   const last=L.i===L.p.words.length-1;
   app.innerHTML=`
   <div class="top"><button class="x" data-a="home">×</button><div class="bar sp"><div style="width:${(L.i+1)/L.p.words.length*100}%"></div></div><b class="note">${L.i+1} / ${L.p.words.length}</b></div>
-  <div class="card rev"><span class="badge ${ok?'ok':'no'}">${ok?'Bạn đoán đúng':'Cùng xem nhé'}</span>
+  <div class="card rev thc"><div class="emo pop">${ico(w)}</div><span class="badge ${ok?'ok':'no'}">${ok?'Bạn đoán đúng':'Cùng xem nhé'}</span>
   <div class="w" style="margin-top:10px">${esc(w.word)} <button class="snd" data-a="say" data-v="${esc(w.word)}" aria-label="Nghe" style="width:44px;height:44px;vertical-align:middle">${ICON.snd}</button></div>
   <div class="vi">${esc(w.pos)} · ${esc(gloss(w))}</div>
   <div class="ph">${esc(w.phrase.en)}${EN()?'':`<div class="note" style="font-family:system-ui">${esc(w.phrase.vi)}</div>`}</div>
   <div class="ex">${w.examples.map(e=>`<div style="margin:4px 0"><button data-a="say" data-v="${esc(e.en)}" style="border:0;background:none;padding:0 6px 0 0;vertical-align:middle">${ICON.snd.replace(/26/g,'18')}</button><b>${esc(e.en)}</b>${EN()?'':`<br><span class="note">${esc(e.vi)}</span>`}</div>`).join('')}</div>
   ${EN()?'':`<div class="note" style="margin-top:10px;text-align:left">${esc(w.sense.def_en)}</div>`}</div>
-  <div class="row" style="margin-top:14px"><button class="btn g" data-a="known">Tôi đã biết từ này</button><span class="sp"></span><button class="btn p" data-a="lnext">${last?'Xong gói':'Tiếp tục'}</button></div>`;
+  <div class="row" style="margin-top:14px"><button class="btn g" data-a="known">Tôi đã biết từ này</button><span class="sp"></span><button class="btn p thb" data-a="lnext">${last?'Xong gói':'Tiếp tục'}</button></div>`;
 }
 function learnDone(){
-  const now=Date.now();
+  const now=Date.now();theme(L.p);
   L.p.words.forEach((id,k)=>{if(!S.learned[id])S.learned[id]=Sched.init({ms:L.got[k]?[3500]:[],streak:0,wrong:0,seen:1},now)});
   save();
   app.innerHTML=`<div style="padding-top:30px;text-align:center"><div class="ser" style="font-size:30px;font-weight:700">${t('Xong gói','Pack done:')} "${esc(pt(L.p))}"</div>
@@ -210,7 +216,7 @@ function learnDone(){
 
 /* ---------- Nhip (reflex) ---------- */
 let N=null,TM=null,TI=null;
-function stopN(){clearTimeout(TM);clearInterval(TI);N=null}
+function stopN(){clearTimeout(TM);clearInterval(TI);N=null;fx(null)}
 function askAudio(next){
   const m=document.createElement('div');m.className='modal';
   m.innerHTML=tx(`<div class="sheet"><div class="ser" style="font-size:22px;font-weight:700">Cho app tự phát âm?</div>
@@ -224,7 +230,7 @@ function nhip(mins){
   const ids=learnedIds();
   ids.forEach(i=>Sched.init(S.learned[i],Date.now()));
   if(nhipOnly){const only=nhipOnly;nhipOnly=null;
-    N={end:Date.now()+mins*60000,mins,ids:only,pending:[],recent:[],n:0,ok:0,ms:[],before:Object.fromEntries(only.map(i=>[i,st(i)])),cur:null};
+    N={streak:0,end:Date.now()+mins*60000,mins,ids:only,pending:[],recent:[],n:0,ok:0,ms:[],before:Object.fromEntries(only.map(i=>[i,st(i)])),cur:null};
     return nhipNext();}
   // chọn từ: ưu tiên thẻ đến hạn, thiếu thì bù bằng từ yếu nhất
   const due=ids.filter(isDue);
@@ -232,7 +238,7 @@ function nhip(mins){
   const rest=ids.filter(i=>!isDue(i)).sort((a,b)=>order[st(a)]-order[st(b)]);
   const need=Math.max(0,Math.min(ids.length,Math.max(6,mins*4))-due.length);
   const pick=[...due,...rest.slice(0,need)];
-  N={end:Date.now()+mins*60000,mins,ids:pick,pending:[],recent:[],n:0,ok:0,ms:[],before:Object.fromEntries(pick.map(i=>[i,st(i)])),cur:null};
+  N={streak:0,end:Date.now()+mins*60000,mins,ids:pick,pending:[],recent:[],n:0,ok:0,ms:[],before:Object.fromEntries(pick.map(i=>[i,st(i)])),cur:null};
   nhipNext();
 }
 function pickWord(){
@@ -264,7 +270,7 @@ function buildQ(id){
 function nhipShell(){
   const left=Math.max(0,N.end-Date.now());
   app.innerHTML=`
-  <div class="top"><button class="x" data-a="nhipquit">×</button><div class="bar sp"><div id="tleft" class="tb"></div></div><b class="note tn" id="tnum">${Math.ceil(left/1000)}s</b></div>
+  <div class="top"><button class="x" data-a="nhipquit">×</button><div class="bar sp"><div id="tleft" class="tb"></div></div><b class="stk" id="stk"></b><b class="note tn" id="tnum">${Math.ceil(left/1000)}s</b></div>
   <div class="bar dl"><div id="dlbar" class="tb"></div></div>
   <div id="qwrap"></div>`;
   const tl=$('#tleft');tl.style.transform='scaleX('+left/(N.mins*60000)+')';void tl.offsetWidth;
@@ -281,6 +287,7 @@ function nhipNext(){
   N.recent=[id,...N.recent].slice(0,2);
   const q=buildQ(id);N.cur=q;
   const p=S.learned[id];const base=p&&p.ms.length?Math.min(7000,Math.max(2500,med(p.ms.slice(-5))*1.6)):7000;q.dl=base;
+  fx(null);
   const qw=$('#qwrap');
   const b=$('#dlbar');b.style.transition='none';b.style.transform='scaleX(1)';
   qw.innerHTML=tx(`<div class="q">${q.prompt}</div>
@@ -302,13 +309,17 @@ function answer(choice){
   const bb=$('#dlbar');if(bb){const m=getComputedStyle(bb).transform;bb.style.transition='none';bb.style.transform=m}
   document.querySelectorAll('.opt').forEach(b=>{if(b.dataset.v===q.right)b.classList.add('ok');else if(b.dataset.v===choice)b.classList.add('no');b.disabled=true});
   const w=W[q.id],fb=$('#fb');
-  if(ok)fb.innerHTML=`<b style="color:var(--grn)">${t<2000?T9('Nhanh!','Fast!'):T9('Đúng','Correct')}</b> · ${(t/1000).toFixed(1)}s`;
-  else fb.innerHTML=`<b style="color:var(--red)">${choice===null?T9('Chậm quá giờ','Too slow'):T9('Chưa đúng','Not quite')}</b><br><span class="ser" style="font-size:18px;color:var(--ink)">${esc(w.word)} = ${esc(gloss(w))}</span>`;
+  N.streak=ok?N.streak+1:0;
+  const sk=$('#stk');if(sk){sk.textContent=N.streak>=3?'🔥 '+N.streak:'';if(N.streak>=3){sk.classList.remove('bump');void sk.offsetWidth;sk.classList.add('bump')}}
+  fx(ok?'fx-ok':'fx-no');
+  try{navigator.vibrate&&navigator.vibrate(ok?12:[35,40,35])}catch(e){}
+  if(ok)fb.innerHTML=`<div class="ms" style="color:var(--grn)">${(t/1000).toFixed(1)}s</div><b style="color:var(--grn)">${t<2000?T9('Nhanh!','Fast!'):T9('Đúng','Correct')}</b>`;
+  else fb.innerHTML=`<b style="color:var(--red)">${choice===null?T9('Chậm quá giờ','Too slow'):T9('Chưa đúng','Not quite')}</b><br><span class="ser" style="font-size:18px;color:var(--ink)">${ico(w)} ${esc(w.word)} = ${esc(gloss(w))}</span>`;
   setTimeout(nhipNext,ok?550:1700);
 }
 const T9=(vi,en)=>EN()?en:vi;
 function nhipEnd(){
-  clearTimeout(TM);clearInterval(TI);const up=N.ids.filter(i=>{const o=['new','learning','slow','ok','instant'];return o.indexOf(st(i))>o.indexOf(N.before[i])}).length;
+  clearTimeout(TM);clearInterval(TI);fx(null);const up=N.ids.filter(i=>{const o=['new','learning','slow','ok','instant'];return o.indexOf(st(i))>o.indexOf(N.before[i])}).length;
   const avg=N.ms.length?Math.round(med(N.ms)/100)/10:0;
   app.innerHTML=`<div style="padding-top:24px;text-align:center"><div class="lbl">Hết giờ</div>
   <div class="ser" style="font-size:34px;font-weight:700;margin:8px 0">${N.ok} / ${N.n} ${t('đúng','correct')}</div>
