@@ -3,7 +3,7 @@
 const W={};DATA.words.forEach(w=>W[w.id]=w);
 const byText={};DATA.words.forEach(w=>byText[w.word]=w);
 const KEY='vocab_v2';
-const VER='local · 2026-12-05 07:51';
+const VER='local · 2026-12-05 12:37';
 let S=Store.state;
 function save(){Store.save()}
 const $=s=>document.querySelector(s);
@@ -143,7 +143,7 @@ const frn=k=>(FRN[k]||FRN.unknown)[EN()?1:0];
 const SKILL={e2v:'rcl',v2e:'rec',gap:'use',listen:'lis'};
 function status(id){if(!S.learned[id])return 'new';return Store.needsReview(S,id)?'review':Store.statusOf(S,id)}
 const stat=id=>Store.statusOf(S,id);
-function record(id,skill,ok,o){o=o||{};Store.recordEvent(S,id,{act:o.act||skill,sk:skill,ok:ok,hint:o.hint,ms:o.ms,ans:o.ans,kind:o.kind||'pr',reflex:o.reflex})}
+function record(id,skill,ok,o){o=o||{};Store.recordEvent(S,id,{act:o.act||skill,sk:skill,ok:ok,hint:o.hint,ms:o.ms,ans:o.ans,kind:o.kind||'pr',reflex:o.reflex,m:o.m})}
 function skillStats(k){let a=0,c=0;Object.values(S.learned).forEach(p=>{const x=p.sk&&p.sk[k];if(x){a+=x.a;c+=x.c}});return {a,c,acc:a?c/a:null}}
 function recommend(){
   const r=SK.filter(k=>k!=='lis'||S.audio===true).map(k=>({k,...skillStats(k)}));
@@ -457,22 +457,37 @@ function learnBody(){
   <div class="pgrid">${ps.map(p=>packCard(p,np&&np.id===p.id)).join('')}</div>`;
 }
 
+const AI={
+  mix:'<path d="M4 7h3l10 10h3M4 17h3l3-3M14 7h6M18 4l3 3-3 3M18 14l3 3-3 3"/>',
+  rec:'<circle cx="12" cy="12" r="8"/><path d="M8.5 12.5l2.5 2.5 4.5-5.5"/>',
+  lis:'<path d="M4 15v-3a8 8 0 0116 0v3"/><path d="M4 15h3v5H4zM20 15h-3v5h3z"/>',
+  mean:'<path d="M4 8h14l-3-3M20 16H6l3 3"/>',
+  recall:'<path d="M9 18h6M10 21h4M12 3a6 6 0 00-4 10.5V15h8v-1.5A6 6 0 0012 3z"/>',
+  ctx:'<path d="M4 6h16M4 12h6M14 12h6M4 18h16"/><path d="M10 12h4" stroke-width="4" opacity=".35"/>',
+  gap:'<path d="M8 5H5v14h3M16 5h3v14h-3M9 15h6"/>',
+  build:'<path d="M4 5h7v7H4zM13 12h7v7h-7zM13 5h7v4h-7z"/>'
+};
+const aico=k=>`<span class="aic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${AI[k]}</svg></span>`;
+const PGROUPS=[[['Nhận diện','Recognition'],['rec','lis']],[['Nhớ lại','Recall'],['mean','recall']],[['Sử dụng','Usage'],['ctx','gap','build']]];
+function actCard(a){
+  return `<button class="acard" data-a="pstart" data-k="practice" data-v="${a}">${aico(a)}<span class="atx"><b>${actn(a)}</b><span class="note">${ACTS[a].d[EN()?1:0]}${a==='lis'&&S.audio===false?' · '+t('đang tắt âm thanh','audio is off'):''}</span></span></button>`;
+}
 function practiceBody(){
-  const n=learnedIds().length,rec=recommend(),first=ACT_OF[rec.k][0];
-  const lock=n<1;
+  const n=learnedIds().length,rec=recommend();
+  if(n<1)return `<div class="top"><div class="ser sp" style="font-size:26px;font-weight:700">${t('Luyện tập','Practice')}</div></div>
+  <div class="card"><b>${t('Học một gói trước đã.','Learn a pack first.')}</b><div class="note">${t('Luyện tập dùng các từ bạn đã gặp.','Practice uses words you have met.')}</div><button class="btn p" data-a="tab" data-v="learn" style="width:100%;margin-top:10px">${t('Đến phần Học','Go to Learn')}</button></div>`;
   return `
   <div class="top"><div class="ser sp" style="font-size:26px;font-weight:700">${t('Luyện tập','Practice')}</div></div>
-  <!--cols-->${lock?`<div class="card"><b>${t('Học một gói trước đã.','Learn a pack first.')}</b><div class="note">${t('Luyện tập dùng các từ bạn đã gặp.','Practice uses words you have met.')}</div><button class="btn p" data-a="tab" data-v="learn" style="width:100%;margin-top:10px">${t('Đến phần Học','Go to Learn')}</button></div>`:`
-  <div class="card thc" style="--h:150"><div class="lbl">${t('Gợi ý cho bạn','Suggested for you')}</div>
-  <div class="ser" style="font-size:20px;font-weight:700;margin:4px 0">${actn(first)}</div><div class="note" style="font-size:14px">${rec.why}</div>
-  <button class="btn p thb" data-a="pstart" data-k="practice" data-v="${first}" style="width:100%;margin-top:10px">${t('Bắt đầu','Start')}</button></div>
-  <div class="card" style="margin-top:12px;padding:6px 16px"><div class="lbl" style="padding:10px 0 4px">${t('Các dạng bài','Activities')}</div>
-  <button class="pk" data-a="pstart" data-k="practice" data-v="mix"><span class="sp"><b>${t('Trộn nhiều dạng','Mixed')}</b><br><span class="note">${t('Dạng bài chọn theo kỹ năng còn yếu','Chosen by your weaker skills')}</span></span><span aria-hidden="true">›</span></button>
-  ${Object.keys(ACTS).map(a=>`<button class="pk" data-a="pstart" data-k="practice" data-v="${a}"><span class="sp"><b>${actn(a)}</b> <span class="chp">${skn(ACTS[a].sk)}</span><br><span class="note">${ACTS[a].d[EN()?1:0]}${a==='lis'&&S.audio===false?' · '+t('đang tắt âm thanh','audio is off'):''}</span></span><span aria-hidden="true">›</span></button>`).join('')}</div>`}
-  <div class="card" style="margin-top:12px"><div class="lbl">${t('Nhịp: luyện phản xạ có giờ','Reflex: timed practice')}</div>
-  <p class="note" style="margin:6px 0 0">${t('Đúng và nhanh. Thời gian chỉ là bằng chứng về độ quen, không bị phạt.','Right and fast. Time is only evidence of fluency, never a penalty.')}</p>
+  <div class="pmenu">
+  <div class="feat">${aico('mix')}<div class="atx"><div class="ser" style="font-size:22px;font-weight:700">${t('Luyện tập trộn','Mixed Practice')}</div>
+  <div class="note" style="font-size:14.5px">${t('Bài luyện cá nhân hoá theo kỹ năng còn yếu của bạn.','Personalized practice based on your weaker skills.')}</div>
+  <div class="note" style="margin-top:4px"><span class="chp">${t('Nên cải thiện','Focus')}: ${skn(rec.k)}</span> ${rec.why}</div></div>
+  <button class="btn p fstart" data-a="pstart" data-k="practice" data-v="mix">${t('Bắt đầu','Start')}</button></div>
+  ${PGROUPS.map(g=>`<section class="agroup" aria-label="${g[0][EN()?1:0]}"><h2 class="lbl">${g[0][EN()?1:0]}</h2><div class="agrid">${g[1].map(actCard).join('')}</div></section>`).join('')}
+  <section class="agroup"><h2 class="lbl">${t('Nhịp: luyện phản xạ có giờ','Reflex: timed practice')}</h2>
+  <div class="card"><p class="note" style="margin:0">${t('Đúng và nhanh. Thời gian chỉ là bằng chứng về độ quen, không bị phạt.','Right and fast. Time is only evidence of fluency, never a penalty.')}</p>
   <div class="times">${[1,3,5].map(m=>`<button class="btn" data-a="nhip" data-v="${m}" ${n>=4?'':'disabled'}>${m}<small>${t('phút','min')}</small></button>`).join('')}</div>
-  ${n<4?`<p class="note">${t('Học ít nhất 4 từ để mở Nhịp.','Learn at least 4 words to unlock Reflex.')}</p>`:''}</div>`;
+  ${n<4?`<p class="note">${t('Học ít nhất 4 từ để mở Nhịp.','Learn at least 4 words to unlock Reflex.')}</p>`:''}</div></section></div>`;
 }
 function reviewBody(){
   const li=learnedIds(),due=li.filter(i=>isDue(i)||status(i)==='review');
@@ -675,7 +690,7 @@ function buildP(id,act){
   else if(act==='rec'){ch(w.word,d.map(x=>x.word));q.prompt=`<div class="v d">${esc(short(w))}</div><div class="s">${t('Từ nào khớp nghĩa này?','Which word matches this meaning?')}</div>`}
   else if(act==='ctx'){ch(short(w),d.map(short));q.prompt=`<div class="sent">${esc(ex.en).replace(re,m=>'<b class="hl">'+m+'</b>')}</div><div class="s">${t('Từ in đậm có nghĩa là gì?','What does the bold word mean?')}</div>`}
   else if(act==='gap'){ch(w.word,d.map(x=>x.word));q.prompt=`<div class="sent">${esc(ex.en).replace(re,(m,s)=>'_____'+(s||''))}</div><div class="s">${t('Điền từ còn thiếu','Fill in the missing word')}</div>`}
-  else if(act==='recall'){q.kind='recall';q.prompt=`<div class="v d">${esc(short(w))}</div><div class="s">${t('Tự nhớ từ tiếng Anh, rồi bấm xem đáp án.','Think of the English word, then check.')}</div>`}
+  else if(act==='recall'){q.kind='recall';q.prompt=`<div class="v d">${esc(short(w))}</div>`}
   return q;
 }
 function pStart(kind,act){
@@ -701,11 +716,12 @@ function bRender(){
   $('#bchk').disabled=q.ans.length!==q.n;
 }
 function pRender(){
+  stopRec();
   const q=P.cur=buildP(P.ids[P.i],P.acts[P.i]);
   const w=W[q.id];
   const body=q.kind==='choice'?`<div class="opts">${q.opts.map(o=>`<button class="opt" data-a="pans" data-v="${esc(o)}">${esc(o)}</button>`).join('')}</div>`
    :q.kind==='build'?`<div class="slots" id="slots" aria-live="polite"></div><div class="bank" id="bank"></div><button class="btn p" data-a="bcheck" id="bchk" disabled style="width:100%;margin-top:12px">${t('Kiểm tra','Check')}</button>`
-   :`<div id="rans"><button class="btn p" data-a="rshow" style="width:100%">${t('Xem đáp án','Show answer')}</button></div>`;
+   :recallHtml();
   app.innerHTML=`
   <div class="top"><button class="x" data-a="pquit" aria-label="${t('Đóng','Close')}">×</button><div class="bar sp"><div style="width:${P.i/P.ids.length*100}%"></div></div><b class="note">${P.i+1} / ${P.ids.length}</b></div>
   <div class="note" style="text-align:center">${actn(q.act)} · ${skn(q.sk)}</div>
@@ -716,16 +732,119 @@ function pRender(){
   if(q.kind==='build')bRender();
   if(S.audio===true&&(q.act==='lis'||q.act==='mean'))speak(w.word);
 }
+
+/* ---------- Active Recall: Think / Speak / Type, dùng chung một bộ kiểm tra đáp án ---------- */
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+const MIC='<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg>';
+const NUMW=['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen','twenty'];
+const normA=x=>String(x||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[’'`]/g,'').replace(/[^a-z0-9]+/g,' ').trim().replace(/\s+/g,' ');
+const normS=x=>normA(x).split(' ').map(k=>/^\d+$/.test(k)&&NUMW[+k]?NUMW[+k]:k).join(' ');
+function acceptedOf(w){
+  const set=new Set(),add=x=>{const n=normA(x);if(n)set.add(n)};
+  add(w.word);(w.accepted||[]).forEach(add);
+  String(w.word).split(/\s*(?:\/|\bor\b)\s*/).forEach(add);add(String(w.word).replace(/\([^)]*\)/g,' '));
+  if(/^v/.test(w.pos||''))[...set].forEach(a=>set.add('to '+a));
+  return [...set];
+}
+let OWN=null;
+const ownerOf=n=>{if(!OWN){OWN={};DATA.words.forEach(w=>acceptedOf(w).forEach(a=>{(OWN[a]=OWN[a]||new Set()).add(w.id)}))}return OWN[n]};
+/* trả về {k:'correct'|'close'|'incorrect',heard}. Gần đúng chỉ khi chưa khớp một từ KHÁC trong kho. */
+function judgeAnswer(texts,w){
+  const acc=acceptedOf(w),list=texts.map(x=>[x,normS(x)]).filter(x=>x[1]);
+  for(const [raw,n] of list)if(acc.includes(n))return {k:'correct',heard:raw};
+  for(const [raw,n] of list){
+    const o=ownerOf(n);if(o&&[...o].some(i=>i!==w.id))continue;
+    for(const a of acc){if(a.length<4||n.length<3)continue;if(lev(n,a,a.length>=9?2:1)<=(a.length>=9?2:1))return {k:'close',heard:raw}}
+  }
+  return {k:'incorrect',heard:list.length?list[0][0]:''};
+}
+function recallHtml(){
+  return `<div id="rans" class="rbox">
+  <p class="note rhelp">${t('Nghĩ ra từ tiếng Anh, hoặc nói hay gõ câu trả lời.','Think of the English word, or say or type your answer.')}</p>
+  ${SR?`<button class="btn p mic" id="mic" data-a="rspeak" data-state="idle" aria-describedby="micst"><span class="micic">${MIC}</span><span class="mict"><b>${t('Nói','Speak')}</b><small>${t('Đọc to từ tiếng Anh','Say the English word aloud')}</small></span></button><div class="micst note" id="micst" role="status" aria-live="polite"></div>`
+  :`<p class="note">${t('Trình duyệt này chưa hỗ trợ nhận giọng nói. Bạn có thể gõ hoặc xem đáp án.','Speech recognition is not supported in this browser. You can type or show the answer.')}</p>`}
+  <div class="rrow"><button class="btn sec" data-a="rtype">${t('Gõ câu trả lời','Type your answer')}</button><button class="btn g" data-a="rshow">${t('Xem đáp án','Show answer')}</button></div>
+  <div id="rtypebox"></div></div>`;
+}
+let REC=null,RTO=null;
+function stopRec(){clearTimeout(RTO);if(REC){const r=REC;REC=null;r.onresult=r.onerror=r.onend=null;try{r.abort()}catch(e){}}}
+function setMic(state,msg){const m=$('#mic');if(m)m.dataset.state=state;const s=$('#micst');if(s)s.textContent=msg||''}
+function fbBox(kind,o){
+  o=o||{};const w=P&&P.cur?W[P.cur.id]:null;
+  const M={correct:[t('Đúng rồi! Làm tốt lắm.','Correct! Well done.'),'ok'],close:[t('Gần đúng rồi! Xem lại một chút nhé.','Almost there! Take another look.'),'near'],incorrect:[t('Chưa đúng. Cùng học từ này nhé.','Not quite. Let’s learn this word.'),'no'],failed:[o.msg||t('Chưa nhận ra câu trả lời của bạn. Hãy thử lại.','We couldn’t recognize your answer. Please try again.'),'near']}[kind];
+  return `<div class="fbx ${M[1]}" role="status"><b>${M[0]}</b>${o.heard?`<div class="fbl">${o.method==='speak'?t('Bạn nói','You said'):t('Bạn gõ','You wrote')}: <b>${esc(o.heard)}</b></div>`:''}${o.exp&&w?`<div class="fbl">${t('Đáp án','Answer')}: <b class="ser" style="font-size:20px">${esc(w.word)}</b> <span class="note">${esc(gloss(w))}</span></div>`:''}${o.note?`<div class="note" style="margin-top:4px">${o.note}</div>`:''}${o.btns||''}</div>`;
+}
+function recAnswer(texts,method){
+  const q=P&&P.cur;if(!q||q.done||q.kind!=='recall')return;
+  const w=W[q.id],r=judgeAnswer(texts,w),fb=$('#fb');
+  q.method=method;
+  if(r.k==='correct'){
+    if(q.retry)q.hint=true;
+    q.fbHtml=fbBox('correct',{exp:true,heard:r.heard,method,note:method==='speak'?t('Đã nhận ra từ bạn nói. Đây chưa phải điểm phát âm.','We recognised the word you said. This is not a pronunciation score.'):''});
+    if(method==='speak')setMic('success',t('Đã nghe: ','Heard: ')+r.heard);
+    pFinish(true);
+  }else if(r.k==='close'){
+    q.tried=true;q.retry=true;q.last=r.heard;
+    fb.innerHTML=fbBox('close',{heard:r.heard,exp:true,method,btns:`<div class="rrow" style="margin-top:10px"><button class="btn p" data-a="rretry">${t('Thử lại','Try again')}</button><button class="btn g" data-a="rshow">${t('Xem đáp án','Show answer')}</button></div>`});
+    if(method==='speak')setMic('idle','');
+  }else{
+    q.tried=true;q.last=r.heard;
+    q.fbHtml=fbBox('incorrect',{heard:r.heard,exp:true,method});
+    if(method==='speak')setMic('error',t('Chưa khớp','Not matched'));
+    pFinish(false);
+  }
+}
+function recFailed(kind){
+  const q=P&&P.cur;if(!q||q.done)return;
+  const MS={denied:t('Micro đang bị chặn. Hãy cho phép micro trong cài đặt trình duyệt, hoặc gõ câu trả lời.','Microphone access is blocked. Allow it in your browser settings, or type your answer.'),
+    network:t('Không kết nối được dịch vụ nhận giọng nói. Kiểm tra mạng, hoặc gõ câu trả lời.','Could not reach the speech service. Check your connection, or type your answer.'),
+    nomic:t('Không tìm thấy micro. Bạn có thể gõ câu trả lời.','No microphone found. You can type your answer.'),
+    unsupported:t('Trình duyệt này chưa hỗ trợ nhận giọng nói.','Speech recognition is not supported here.')};
+  const hard=kind in MS;
+  setMic('error',t('Không nhận ra','Not recognised'));
+  $('#fb').innerHTML=fbBox('failed',{msg:MS[kind],btns:`<div class="rrow" style="margin-top:10px">${hard?'':`<button class="btn p" data-a="rspeak">${t('Nói lại','Speak again')}</button>`}<button class="btn sec" data-a="rtype">${t('Gõ câu trả lời','Type your answer')}</button><button class="btn g" data-a="rshow">${t('Xem đáp án','Show answer')}</button></div>`});
+}
+function speakStart(){
+  const q=P&&P.cur;if(!q||q.done)return;
+  if(!SR)return recFailed('unsupported');
+  if(REC){const r=REC;try{r.stop()}catch(e){}return}
+  try{synth&&synth.cancel()}catch(e){}
+  $('#fb').innerHTML='';q.method='speak';
+  const r=new SR();REC=r;let got=false,err='';
+  r.lang='en-US';r.interimResults=false;r.continuous=false;r.maxAlternatives=5;
+  r.onstart=()=>setMic('listening',t('Đang nghe… hãy nói từ tiếng Anh','Listening… say the English word'));
+  r.onresult=e=>{got=true;clearTimeout(RTO);setMic('processing',t('Đang xử lý…','Processing…'));const alts=[...e.results[0]].map(a=>a.transcript);REC=null;recAnswer(alts,'speak')};
+  r.onerror=e=>{err=e.error||'error'};
+  r.onend=()=>{clearTimeout(RTO);if(REC===r)REC=null;if(got)return;
+    recFailed(err==='not-allowed'||err==='service-not-allowed'?'denied':err==='network'?'network':err==='audio-capture'?'nomic':'')};
+  RTO=setTimeout(()=>{if(REC===r){try{r.stop()}catch(e){}}},9000);
+  setMic('listening',t('Đang nghe…','Listening…'));
+  try{r.start()}catch(e){REC=null;recFailed('')}
+}
+function typeOpen(){
+  const q=P&&P.cur;if(!q||q.done)return;
+  stopRec();setMic('idle','');q.method='type';
+  const bx=$('#rtypebox');if(!bx)return;
+  if(!$('#rin'))bx.innerHTML=`<form id="rform" class="tform" autocomplete="off"><input id="rin" type="text" enterkeyhint="done" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" placeholder="${t('Gõ câu trả lời...','Type your answer...')}" aria-label="${t('Câu trả lời của bạn','Your answer')}"><button class="btn p" type="submit">${t('Kiểm tra','Check answer')}</button></form>`;
+  const i=$('#rin');i.focus();setTimeout(()=>{try{i.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}},300);
+}
+function typeCheck(){
+  const q=P&&P.cur,i=$('#rin');if(!q||q.done||!i)return;
+  const v=i.value.trim();if(!v){i.focus();return}
+  recAnswer([v],'type');
+}
 function pFinish(ok){
   const q=P.cur;if(q.done)return;q.done=true;
-  record(q.id,q.sk,ok,{act:q.act,hint:q.hint,kind:P.kind==='review'?'rv':'pr'});
+  record(q.id,q.sk,ok,{act:q.act,hint:q.hint,kind:P.kind==='review'?'rv':'pr',m:q.kind==='recall'?(q.method||'think'):null});
+  stopRec();if(q.kind==='recall')document.querySelectorAll('#rans button,#rans input').forEach(x=>{x.disabled=true});
   P.n++;if(ok)P.ok++;else P.miss.push(q.id);
   const b=P.bySk[q.sk]=P.bySk[q.sk]||{a:0,c:0};b.a++;if(ok)b.c++;
   const w=W[q.id],fb=$('#fb');
   const hb=$('#hb');if(hb)hb.hidden=true;
-  if(ok)fb.innerHTML=`<b style="color:var(--grn)">✓ ${t('Đúng','Correct')}</b>`;
+  if(q.fbHtml)fb.innerHTML=q.fbHtml;
+  else if(ok)fb.innerHTML=`<b style="color:var(--grn)">✓ ${t('Đúng','Correct')}</b>`;
   else fb.innerHTML=`<b style="color:var(--red)">✗ ${t('Chưa đúng','Not quite')}</b><br><span class="ser" style="font-size:18px;color:var(--ink)">${ico(w)} ${esc(w.word)} = ${esc(gloss(w))}</span>${q.kind==='build'?`<br><span class="ser" style="font-size:17px">${esc(q.sent)}</span>`:''}`;
-  if(ok&&!q.hint)setTimeout(()=>{if(P&&P.cur===q)pNext()},700);
+  if(ok&&!q.hint&&q.kind!=='recall')setTimeout(()=>{if(P&&P.cur===q)pNext()},700);
   else $('#pnext').innerHTML=`<button class="btn p" data-a="pnext" style="width:100%;margin-top:12px">${t('Tiếp tục','Continue')}</button>`;
 }
 function pNext(){if(!P)return;P.i++;P.i>=P.ids.length?pEnd():pRender()}
@@ -812,6 +931,7 @@ document.addEventListener('input',e=>{
   clearTimeout(DT);DT=setTimeout(()=>dUpdate('res'),120);
 });
 window.matchMedia('(min-width:1024px)').addEventListener('change',()=>{if(DOPEN)dUpdate()});
+document.addEventListener('submit',e=>{if(e.target&&e.target.id==='rform'){e.preventDefault();typeCheck()}});
 window.addEventListener('popstate',()=>{if(DOPEN)closeDict()});
 document.addEventListener('keydown',e=>{
   if(e.key!=='Escape')return;
@@ -844,7 +964,7 @@ document.addEventListener('click',e=>{
   else if(a==='mclose'){const m=document.querySelector('.wm');if(m)m.remove()}
   else if(a==='tr'){const w=b.nextElementSibling;if(w){w.hidden=!w.hidden;b.textContent=w.hidden?t('Hiện bản dịch','Show translation'):t('Ẩn bản dịch','Hide translation')}}
   else if(a==='pstart')pStart(b.dataset.k,v);
-  else if(a==='pquit'){P=null;home()}
+  else if(a==='pquit'){stopRec();P=null;home()}
   else if(a==='pnext')pNext();
   else if(a==='pans'){const q=P&&P.cur;if(!q||q.done)return;const ok=v===q.right;document.querySelectorAll('.opt').forEach(x=>{x.disabled=true;if(x.dataset.v===q.right)x.classList.add('ok');else if(x===b)x.classList.add('no')});pFinish(ok)}
   else if(a==='phint'){const q=P&&P.cur;if(!q)return;q.hint=true;const h=$('#hw');h.textContent=q.kind==='build'?q.vi:W[q.id].sense.vi;h.hidden=false;b.hidden=true}
@@ -852,6 +972,10 @@ document.addEventListener('click',e=>{
   else if(a==='btok'){const q=P&&P.cur;if(!q||q.done)return;const x=q.bank.find(y=>y.i===+v);if(x&&!q.ans.some(z=>z.i===x.i)){q.ans.push(x);bRender()}}
   else if(a==='atok'){const q=P&&P.cur;if(!q||q.done)return;q.ans=q.ans.filter(z=>z.i!==+v);bRender()}
   else if(a==='bcheck'){const q=P&&P.cur;if(!q||q.done)return;const ok=q.ans.map(x=>x.t).join(' ')===q.sent;document.querySelectorAll('.tok').forEach(x=>x.disabled=true);pFinish(ok)}
+  else if(a==='rspeak')speakStart();
+  else if(a==='rtype')typeOpen();
+  else if(a==='rretry'){const q=P&&P.cur;if(!q||q.done)return;$('#fb').innerHTML='';if(q.method==='type'){const i=$('#rin');if(i){i.focus();i.select()}}else speakStart()}
+  else if(a==='rshow'&&P&&P.cur&&P.cur.tried&&!P.cur.done){const q=P.cur;stopRec();q.fbHtml=fbBox('incorrect',{heard:q.last,exp:true,method:q.method});pFinish(false)}
   else if(a==='rshow'){const q=P&&P.cur;if(!q)return;const w=W[q.id];$('#rans').innerHTML=`<div class="card thc" style="margin-top:6px;text-align:center"><div class="ser" style="font-size:34px;font-weight:700">${esc(w.word)}</div><div class="note" style="font-size:15px">${esc(gloss(w))}</div></div><div class="row" style="gap:10px;margin-top:10px"><button class="btn sp" style="background:var(--chipbg)" data-a="rres" data-v="0">${t('Chưa nhớ','Not yet')}</button><button class="btn p sp" data-a="rres" data-v="1">${t('Đã nhớ','I remembered')}</button></div>`;if(S.audio===true)speak(w.word)}
   else if(a==='rres'){const q=P&&P.cur;if(!q||q.done)return;document.querySelectorAll('#rans button').forEach(x=>x.disabled=true);pFinish(v==='1')}
   else if(a==='lvl'){
@@ -876,7 +1000,7 @@ document.addEventListener('click',e=>{
   else if(a==='dlbk'){const raw=Store.rawBackup()||(Store.error&&Store.error.raw)||'';const b=new Blob([raw],{type:'application/json'}),u=URL.createObjectURL(b),l=document.createElement('a');l.href=u;l.download='vocabulary-reflex-backup.json';document.body.appendChild(l);l.click();l.remove()}
   else if(a==='ro'){Store.proceedReadonly();S=Store.state;home()}
 });
-window.__dbg={S:()=>S,home,learn,renderTab,status};
+window.__dbg={P:()=>P,judge:(t,id)=>judgeAnswer(t,W[id]),S:()=>S,home,learn,renderTab,status};
 
 if('serviceWorker' in navigator&&/^https?:/.test(location.protocol)){
   const had=!!navigator.serviceWorker.controller;

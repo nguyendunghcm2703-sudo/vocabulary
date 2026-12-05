@@ -1,8 +1,8 @@
 /* Service worker Vocabulary Reflex
  * - Giao diện (HTML/CSS/JS): stale-while-revalidate, chạy offline
  * - Bản mới tải xong sẽ CHỜ, đến khi người dùng bấm "Cập nhật" trong app mới được kích hoạt
- * local-mx9p5vug và danh sách ASSETS do build.js điền khi deploy. */
-const VERSION = 'vocabulary-local-mx9p5vug';
+ * local-mx9ze6na và danh sách ASSETS do build.js điền khi deploy. */
+const VERSION = 'vocabulary-local-mx9ze6na';
 const ASSETS = ["./","app.js","data.js","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","icons/icon.svg","index.html","manifest.json","sched.js","store.js","style.css"];
 
 /* Safari từ chối phản hồi đã bị chuyển hướng (redirect) khi trả cho trang. Cloudflare chuyển /index.html về /,

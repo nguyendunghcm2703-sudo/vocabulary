@@ -180,7 +180,7 @@ var Store=(function(){
     Sched.review(p,g,now);
     updStatus(p);
     bump(S,e.kind||'pr',1);
-    pushEv({t:now,w:id,a:e.act,s:e.sk,ok:e.ok?1:0,h:e.hint?1:0,ms:e.ms!=null?Math.round(e.ms):null,x:e.ans==null?null:String(e.ans).slice(0,60)});
+    pushEv({t:now,w:id,a:e.act,s:e.sk,ok:e.ok?1:0,h:e.hint?1:0,ms:e.ms!=null?Math.round(e.ms):null,x:e.ans==null?null:String(e.ans).slice(0,60),m:e.m||null});
     save();
   }
 
