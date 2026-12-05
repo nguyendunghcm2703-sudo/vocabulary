@@ -1,4 +1,4 @@
-/* Service worker Vocabulary
+/* Service worker Vocabulary Reflex
  * - Giao diện (HTML/CSS/JS): stale-while-revalidate, chạy offline
  * - Bản mới tải xong sẽ CHỜ, đến khi người dùng bấm "Cập nhật" trong app mới được kích hoạt
  * __BUILD__ và danh sách ASSETS do build.js điền khi deploy. */

@@ -400,7 +400,14 @@
     "six"
    ],
    "status": "draft",
-   "icon": "1️⃣"
+   "icon": "1️⃣",
+   "normalized_word": "one",
+   "topics": [
+    "p2-01"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-two",
@@ -433,7 +440,14 @@
     "five"
    ],
    "status": "draft",
-   "icon": "2️⃣"
+   "icon": "2️⃣",
+   "normalized_word": "two",
+   "topics": [
+    "p2-01"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-three",
@@ -466,7 +480,14 @@
     "seven"
    ],
    "status": "draft",
-   "icon": "3️⃣"
+   "icon": "3️⃣",
+   "normalized_word": "three",
+   "topics": [
+    "p2-01"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-four",
@@ -499,7 +520,14 @@
     "nine"
    ],
    "status": "draft",
-   "icon": "4️⃣"
+   "icon": "4️⃣",
+   "normalized_word": "four",
+   "topics": [
+    "p2-01"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-five",
@@ -532,7 +560,14 @@
     "three"
    ],
    "status": "draft",
-   "icon": "5️⃣"
+   "icon": "5️⃣",
+   "normalized_word": "five",
+   "topics": [
+    "p2-01"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-six",
@@ -565,7 +600,14 @@
     "one"
    ],
    "status": "draft",
-   "icon": "6️⃣"
+   "icon": "6️⃣",
+   "normalized_word": "six",
+   "topics": [
+    "p2-02"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-seven",
@@ -598,7 +640,14 @@
     "ten"
    ],
    "status": "draft",
-   "icon": "7️⃣"
+   "icon": "7️⃣",
+   "normalized_word": "seven",
+   "topics": [
+    "p2-02"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-eight",
@@ -631,7 +680,14 @@
     "five"
    ],
    "status": "draft",
-   "icon": "8️⃣"
+   "icon": "8️⃣",
+   "normalized_word": "eight",
+   "topics": [
+    "p2-02"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-nine",
@@ -664,7 +720,14 @@
     "one"
    ],
    "status": "draft",
-   "icon": "9️⃣"
+   "icon": "9️⃣",
+   "normalized_word": "nine",
+   "topics": [
+    "p2-02"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-ten",
@@ -697,7 +760,14 @@
     "three"
    ],
    "status": "draft",
-   "icon": "🔟"
+   "icon": "🔟",
+   "normalized_word": "ten",
+   "topics": [
+    "p2-02"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-day",
@@ -730,7 +800,14 @@
     "door"
    ],
    "status": "draft",
-   "icon": "☀️"
+   "icon": "☀️",
+   "normalized_word": "day",
+   "topics": [
+    "p2-03"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-morning",
@@ -763,7 +840,14 @@
     "month"
    ],
    "status": "draft",
-   "icon": "🌅"
+   "icon": "🌅",
+   "normalized_word": "morning",
+   "topics": [
+    "p2-03"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-afternoon",
@@ -796,7 +880,14 @@
     "apple"
    ],
    "status": "draft",
-   "icon": "🌤️"
+   "icon": "🌤️",
+   "normalized_word": "afternoon",
+   "topics": [
+    "p2-03"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-evening",
@@ -829,7 +920,14 @@
     "man"
    ],
    "status": "draft",
-   "icon": "🌇"
+   "icon": "🌇",
+   "normalized_word": "evening",
+   "topics": [
+    "p2-03"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-night",
@@ -862,7 +960,14 @@
     "minute"
    ],
    "status": "draft",
-   "icon": "🌙"
+   "icon": "🌙",
+   "normalized_word": "night",
+   "topics": [
+    "p2-03"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-time",
@@ -895,7 +1000,14 @@
     "mother"
    ],
    "status": "draft",
-   "icon": "⏰"
+   "icon": "⏰",
+   "normalized_word": "time",
+   "topics": [
+    "p2-03"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-hour",
@@ -928,7 +1040,14 @@
     "rice"
    ],
    "status": "draft",
-   "icon": "🕐"
+   "icon": "🕐",
+   "normalized_word": "hour",
+   "topics": [
+    "p2-03"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-minute",
@@ -961,7 +1080,14 @@
     "dinner"
    ],
    "status": "draft",
-   "icon": "⏱️"
+   "icon": "⏱️",
+   "normalized_word": "minute",
+   "topics": [
+    "p2-03"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-week",
@@ -994,7 +1120,14 @@
     "year"
    ],
    "status": "draft",
-   "icon": "🗓️"
+   "icon": "🗓️",
+   "normalized_word": "week",
+   "topics": [
+    "p2-04"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-weekend",
@@ -1027,7 +1160,14 @@
     "people"
    ],
    "status": "draft",
-   "icon": "🎉"
+   "icon": "🎉",
+   "normalized_word": "weekend",
+   "topics": [
+    "p2-04"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-month",
@@ -1060,7 +1200,14 @@
     "mother"
    ],
    "status": "draft",
-   "icon": "📆"
+   "icon": "📆",
+   "normalized_word": "month",
+   "topics": [
+    "p2-04"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-year",
@@ -1093,7 +1240,14 @@
     "room"
    ],
    "status": "draft",
-   "icon": "🎆"
+   "icon": "🎆",
+   "normalized_word": "year",
+   "topics": [
+    "p2-04"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-birthday",
@@ -1126,7 +1280,14 @@
     "meal"
    ],
    "status": "draft",
-   "icon": "🎂"
+   "icon": "🎂",
+   "normalized_word": "birthday",
+   "topics": [
+    "p2-04"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-holiday",
@@ -1159,7 +1320,14 @@
     "minute"
    ],
    "status": "draft",
-   "icon": "🏖️"
+   "icon": "🏖️",
+   "normalized_word": "holiday",
+   "topics": [
+    "p2-04"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-mother",
@@ -1192,7 +1360,14 @@
     "garden"
    ],
    "status": "draft",
-   "icon": "👩"
+   "icon": "👩",
+   "normalized_word": "mother",
+   "topics": [
+    "p2-05"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-father",
@@ -1225,7 +1400,14 @@
     "boy"
    ],
    "status": "draft",
-   "icon": "👨"
+   "icon": "👨",
+   "normalized_word": "father",
+   "topics": [
+    "p2-05"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-mum",
@@ -1258,7 +1440,14 @@
     "hair"
    ],
    "status": "draft",
-   "icon": "👩"
+   "icon": "👩",
+   "normalized_word": "mum",
+   "topics": [
+    "p2-05"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-dad",
@@ -1291,7 +1480,14 @@
     "shoe"
    ],
    "status": "draft",
-   "icon": "👨"
+   "icon": "👨",
+   "normalized_word": "dad",
+   "topics": [
+    "p2-05"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-parent",
@@ -1324,7 +1520,14 @@
     "shoe"
    ],
    "status": "draft",
-   "icon": "👨‍👩‍👦"
+   "icon": "👨‍👩‍👦",
+   "normalized_word": "parent",
+   "topics": [
+    "p2-05"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-brother",
@@ -1357,7 +1560,14 @@
     "bag"
    ],
    "status": "draft",
-   "icon": "👦"
+   "icon": "👦",
+   "normalized_word": "brother",
+   "topics": [
+    "p2-05"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-sister",
@@ -1390,7 +1600,14 @@
     "week"
    ],
    "status": "draft",
-   "icon": "👧"
+   "icon": "👧",
+   "normalized_word": "sister",
+   "topics": [
+    "p2-05"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-son",
@@ -1423,7 +1640,14 @@
     "key"
    ],
    "status": "draft",
-   "icon": "👦"
+   "icon": "👦",
+   "normalized_word": "son",
+   "topics": [
+    "p2-05"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-daughter",
@@ -1456,7 +1680,14 @@
     "bag"
    ],
    "status": "draft",
-   "icon": "👧"
+   "icon": "👧",
+   "normalized_word": "daughter",
+   "topics": [
+    "p2-05"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-family",
@@ -1489,7 +1720,14 @@
     "tea"
    ],
    "status": "draft",
-   "icon": "👨‍👩‍👧‍👦"
+   "icon": "👨‍👩‍👧‍👦",
+   "normalized_word": "family",
+   "topics": [
+    "p2-05"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-husband",
@@ -1522,7 +1760,14 @@
     "hour"
    ],
    "status": "draft",
-   "icon": "🤵"
+   "icon": "🤵",
+   "normalized_word": "husband",
+   "topics": [
+    "p2-06"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-wife",
@@ -1555,7 +1800,14 @@
     "hair"
    ],
    "status": "draft",
-   "icon": "👰"
+   "icon": "👰",
+   "normalized_word": "wife",
+   "topics": [
+    "p2-06"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-baby",
@@ -1588,7 +1840,14 @@
     "time"
    ],
    "status": "draft",
-   "icon": "👶"
+   "icon": "👶",
+   "normalized_word": "baby",
+   "topics": [
+    "p2-06"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-child",
@@ -1621,7 +1880,14 @@
     "bed"
    ],
    "status": "draft",
-   "icon": "🧒"
+   "icon": "🧒",
+   "normalized_word": "child",
+   "topics": [
+    "p2-06"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-boy",
@@ -1654,7 +1920,14 @@
     "dad"
    ],
    "status": "draft",
-   "icon": "👦"
+   "icon": "👦",
+   "normalized_word": "boy",
+   "topics": [
+    "p2-06"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-girl",
@@ -1687,7 +1960,14 @@
     "doctor"
    ],
    "status": "draft",
-   "icon": "👧"
+   "icon": "👧",
+   "normalized_word": "girl",
+   "topics": [
+    "p2-06"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-man",
@@ -1720,7 +2000,14 @@
     "water"
    ],
    "status": "draft",
-   "icon": "👨"
+   "icon": "👨",
+   "normalized_word": "man",
+   "topics": [
+    "p2-06"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-woman",
@@ -1753,7 +2040,14 @@
     "parent"
    ],
    "status": "draft",
-   "icon": "👩"
+   "icon": "👩",
+   "normalized_word": "woman",
+   "topics": [
+    "p2-06"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-friend",
@@ -1786,7 +2080,14 @@
     "home"
    ],
    "status": "draft",
-   "icon": "🤝"
+   "icon": "🤝",
+   "normalized_word": "friend",
+   "topics": [
+    "p2-06"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-people",
@@ -1819,7 +2120,14 @@
     "father"
    ],
    "status": "draft",
-   "icon": "👥"
+   "icon": "👥",
+   "normalized_word": "people",
+   "topics": [
+    "p2-06"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-person",
@@ -1852,7 +2160,14 @@
     "wall"
    ],
    "status": "draft",
-   "icon": "🧍"
+   "icon": "🧍",
+   "normalized_word": "person",
+   "topics": [
+    "p2-06"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-head",
@@ -1885,7 +2200,14 @@
     "hand"
    ],
    "status": "draft",
-   "icon": "🗣️"
+   "icon": "🗣️",
+   "normalized_word": "head",
+   "topics": [
+    "p2-07"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-face",
@@ -1918,7 +2240,14 @@
     "bedroom"
    ],
    "status": "draft",
-   "icon": "🙂"
+   "icon": "🙂",
+   "normalized_word": "face",
+   "topics": [
+    "p2-07"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-eye",
@@ -1951,7 +2280,14 @@
     "airport"
    ],
    "status": "draft",
-   "icon": "👁️"
+   "icon": "👁️",
+   "normalized_word": "eye",
+   "topics": [
+    "p2-07"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-ear",
@@ -1984,7 +2320,14 @@
     "pen"
    ],
    "status": "draft",
-   "icon": "👂"
+   "icon": "👂",
+   "normalized_word": "ear",
+   "topics": [
+    "p2-07"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-nose",
@@ -2017,7 +2360,14 @@
     "family"
    ],
    "status": "draft",
-   "icon": "👃"
+   "icon": "👃",
+   "normalized_word": "nose",
+   "topics": [
+    "p2-07"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-mouth",
@@ -2050,7 +2400,14 @@
     "holiday"
    ],
    "status": "draft",
-   "icon": "👄"
+   "icon": "👄",
+   "normalized_word": "mouth",
+   "topics": [
+    "p2-07"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-hair",
@@ -2083,7 +2440,14 @@
     "door"
    ],
    "status": "draft",
-   "icon": "💇"
+   "icon": "💇",
+   "normalized_word": "hair",
+   "topics": [
+    "p2-07"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-hand",
@@ -2116,7 +2480,14 @@
     "kitchen"
    ],
    "status": "draft",
-   "icon": "✋"
+   "icon": "✋",
+   "normalized_word": "hand",
+   "topics": [
+    "p2-08"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-arm",
@@ -2149,7 +2520,14 @@
     "clock"
    ],
    "status": "draft",
-   "icon": "💪"
+   "icon": "💪",
+   "normalized_word": "arm",
+   "topics": [
+    "p2-08"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-leg",
@@ -2182,7 +2560,14 @@
     "husband"
    ],
    "status": "draft",
-   "icon": "🦵"
+   "icon": "🦵",
+   "normalized_word": "leg",
+   "topics": [
+    "p2-08"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-foot",
@@ -2215,7 +2600,14 @@
     "egg"
    ],
    "status": "draft",
-   "icon": "🦶"
+   "icon": "🦶",
+   "normalized_word": "foot",
+   "topics": [
+    "p2-08"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-body",
@@ -2248,7 +2640,14 @@
     "birthday"
    ],
    "status": "draft",
-   "icon": "🧍"
+   "icon": "🧍",
+   "normalized_word": "body",
+   "topics": [
+    "p2-08"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-doctor",
@@ -2281,7 +2680,14 @@
     "room"
    ],
    "status": "draft",
-   "icon": "🧑‍⚕️"
+   "icon": "🧑‍⚕️",
+   "normalized_word": "doctor",
+   "topics": [
+    "p2-08"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-breakfast",
@@ -2314,7 +2720,14 @@
     "place"
    ],
    "status": "draft",
-   "icon": "🍳"
+   "icon": "🍳",
+   "normalized_word": "breakfast",
+   "topics": [
+    "p2-09"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-bread",
@@ -2347,7 +2760,14 @@
     "week"
    ],
    "status": "draft",
-   "icon": "🍞"
+   "icon": "🍞",
+   "normalized_word": "bread",
+   "topics": [
+    "p2-09"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-egg",
@@ -2380,7 +2800,14 @@
     "bathroom"
    ],
    "status": "draft",
-   "icon": "🥚"
+   "icon": "🥚",
+   "normalized_word": "egg",
+   "topics": [
+    "p2-09"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-milk",
@@ -2413,7 +2840,14 @@
     "minute"
    ],
    "status": "draft",
-   "icon": "🥛"
+   "icon": "🥛",
+   "normalized_word": "milk",
+   "topics": [
+    "p2-09"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-coffee",
@@ -2446,7 +2880,14 @@
     "garden"
    ],
    "status": "draft",
-   "icon": "☕"
+   "icon": "☕",
+   "normalized_word": "coffee",
+   "topics": [
+    "p2-09"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-tea",
@@ -2479,7 +2920,14 @@
     "baby"
    ],
    "status": "draft",
-   "icon": "🍵"
+   "icon": "🍵",
+   "normalized_word": "tea",
+   "topics": [
+    "p2-09"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-eat",
@@ -2512,7 +2960,14 @@
     "wear"
    ],
    "status": "draft",
-   "icon": "🍽️"
+   "icon": "🍽️",
+   "normalized_word": "eat",
+   "topics": [
+    "p2-09"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-hungry",
@@ -2545,7 +3000,14 @@
     "yellow"
    ],
    "status": "draft",
-   "icon": "😋"
+   "icon": "😋",
+   "normalized_word": "hungry",
+   "topics": [
+    "p2-09"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-cup",
@@ -2578,7 +3040,14 @@
     "park"
    ],
    "status": "draft",
-   "icon": "🥤"
+   "icon": "🥤",
+   "normalized_word": "cup",
+   "topics": [
+    "p2-09"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-lunch",
@@ -2611,7 +3080,14 @@
     "mouth"
    ],
    "status": "draft",
-   "icon": "🍱"
+   "icon": "🍱",
+   "normalized_word": "lunch",
+   "topics": [
+    "p2-10"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-dinner",
@@ -2644,7 +3120,14 @@
     "bottle"
    ],
    "status": "draft",
-   "icon": "🍲"
+   "icon": "🍲",
+   "normalized_word": "dinner",
+   "topics": [
+    "p2-10"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-meal",
@@ -2677,7 +3160,14 @@
     "key"
    ],
    "status": "draft",
-   "icon": "🍽️"
+   "icon": "🍽️",
+   "normalized_word": "meal",
+   "topics": [
+    "p2-10"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-rice",
@@ -2710,7 +3200,14 @@
     "bottle"
    ],
    "status": "draft",
-   "icon": "🍚"
+   "icon": "🍚",
+   "normalized_word": "rice",
+   "topics": [
+    "p2-10"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-meat",
@@ -2743,7 +3240,14 @@
     "body"
    ],
    "status": "draft",
-   "icon": "🥩"
+   "icon": "🥩",
+   "normalized_word": "meat",
+   "topics": [
+    "p2-10"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-fish",
@@ -2776,7 +3280,14 @@
     "ear"
    ],
    "status": "draft",
-   "icon": "🐟"
+   "icon": "🐟",
+   "normalized_word": "fish",
+   "topics": [
+    "p2-10"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-chicken",
@@ -2809,7 +3320,14 @@
     "woman"
    ],
    "status": "draft",
-   "icon": "🍗"
+   "icon": "🍗",
+   "normalized_word": "chicken",
+   "topics": [
+    "p2-10"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-cook",
@@ -2842,7 +3360,14 @@
     "wear"
    ],
    "status": "draft",
-   "icon": "👨‍🍳"
+   "icon": "👨‍🍳",
+   "normalized_word": "cook",
+   "topics": [
+    "p2-10"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-restaurant",
@@ -2875,7 +3400,14 @@
     "shirt"
    ],
    "status": "draft",
-   "icon": "🍴"
+   "icon": "🍴",
+   "normalized_word": "restaurant",
+   "topics": [
+    "p2-10"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-drink",
@@ -2908,7 +3440,14 @@
     "wear"
    ],
    "status": "draft",
-   "icon": "🥤"
+   "icon": "🥤",
+   "normalized_word": "drink",
+   "topics": [
+    "p2-11"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-water",
@@ -2941,7 +3480,14 @@
     "month"
    ],
    "status": "draft",
-   "icon": "💧"
+   "icon": "💧",
+   "normalized_word": "water",
+   "topics": [
+    "p2-11"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-glass",
@@ -2974,7 +3520,14 @@
     "window"
    ],
    "status": "draft",
-   "icon": "🥛"
+   "icon": "🥛",
+   "normalized_word": "glass",
+   "topics": [
+    "p2-11"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-bottle",
@@ -3007,7 +3560,14 @@
     "ear"
    ],
    "status": "draft",
-   "icon": "🍼"
+   "icon": "🍼",
+   "normalized_word": "bottle",
+   "topics": [
+    "p2-11"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-fruit",
@@ -3040,7 +3600,14 @@
     "kitchen"
    ],
    "status": "draft",
-   "icon": "🍇"
+   "icon": "🍇",
+   "normalized_word": "fruit",
+   "topics": [
+    "p2-11"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-apple",
@@ -3073,7 +3640,14 @@
     "bottle"
    ],
    "status": "draft",
-   "icon": "🍎"
+   "icon": "🍎",
+   "normalized_word": "apple",
+   "topics": [
+    "p2-11"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-banana",
@@ -3106,7 +3680,14 @@
     "farm"
    ],
    "status": "draft",
-   "icon": "🍌"
+   "icon": "🍌",
+   "normalized_word": "banana",
+   "topics": [
+    "p2-11"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-orange",
@@ -3139,7 +3720,14 @@
     "arm"
    ],
    "status": "draft",
-   "icon": "🍊"
+   "icon": "🍊",
+   "normalized_word": "orange",
+   "topics": [
+    "p2-11"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-food",
@@ -3172,7 +3760,14 @@
     "street"
    ],
    "status": "draft",
-   "icon": "🍔"
+   "icon": "🍔",
+   "normalized_word": "food",
+   "topics": [
+    "p2-11"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-house",
@@ -3205,7 +3800,14 @@
     "meal"
    ],
    "status": "draft",
-   "icon": "🏠"
+   "icon": "🏠",
+   "normalized_word": "house",
+   "topics": [
+    "p3-01"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-home",
@@ -3238,7 +3840,14 @@
     "face"
    ],
    "status": "draft",
-   "icon": "🏡"
+   "icon": "🏡",
+   "normalized_word": "home",
+   "topics": [
+    "p3-01"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-room",
@@ -3271,7 +3880,14 @@
     "clock"
    ],
    "status": "draft",
-   "icon": "🚪"
+   "icon": "🚪",
+   "normalized_word": "room",
+   "topics": [
+    "p3-01"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-bedroom",
@@ -3304,7 +3920,14 @@
     "weekend"
    ],
    "status": "draft",
-   "icon": "🛏️"
+   "icon": "🛏️",
+   "normalized_word": "bedroom",
+   "topics": [
+    "p3-01"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-bathroom",
@@ -3337,7 +3960,14 @@
     "father"
    ],
    "status": "draft",
-   "icon": "🚿"
+   "icon": "🚿",
+   "normalized_word": "bathroom",
+   "topics": [
+    "p3-01"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-kitchen",
@@ -3370,7 +4000,14 @@
     "bottle"
    ],
    "status": "draft",
-   "icon": "🍳"
+   "icon": "🍳",
+   "normalized_word": "kitchen",
+   "topics": [
+    "p3-01"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-door",
@@ -3403,7 +4040,14 @@
     "tea"
    ],
    "status": "draft",
-   "icon": "🚪"
+   "icon": "🚪",
+   "normalized_word": "door",
+   "topics": [
+    "p3-01"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-window",
@@ -3436,7 +4080,14 @@
     "son"
    ],
    "status": "draft",
-   "icon": "🪟"
+   "icon": "🪟",
+   "normalized_word": "window",
+   "topics": [
+    "p3-01"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-table",
@@ -3469,7 +4120,14 @@
     "town"
    ],
    "status": "draft",
-   "icon": "🪵"
+   "icon": "🪵",
+   "normalized_word": "table",
+   "topics": [
+    "p3-02"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-chair",
@@ -3502,7 +4160,14 @@
     "arm"
    ],
    "status": "draft",
-   "icon": "🪑"
+   "icon": "🪑",
+   "normalized_word": "chair",
+   "topics": [
+    "p3-02"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-bed",
@@ -3535,7 +4200,14 @@
     "brother"
    ],
    "status": "draft",
-   "icon": "🛏️"
+   "icon": "🛏️",
+   "normalized_word": "bed",
+   "topics": [
+    "p3-02"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-floor",
@@ -3568,7 +4240,14 @@
     "restaurant"
    ],
    "status": "draft",
-   "icon": "🟫"
+   "icon": "🟫",
+   "normalized_word": "floor",
+   "topics": [
+    "p3-02"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-wall",
@@ -3601,7 +4280,14 @@
     "tea"
    ],
    "status": "draft",
-   "icon": "🧱"
+   "icon": "🧱",
+   "normalized_word": "wall",
+   "topics": [
+    "p3-02"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-clock",
@@ -3634,7 +4320,14 @@
     "time"
    ],
    "status": "draft",
-   "icon": "🕰️"
+   "icon": "🕰️",
+   "normalized_word": "clock",
+   "topics": [
+    "p3-02"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-garden",
@@ -3667,7 +4360,14 @@
     "box"
    ],
    "status": "draft",
-   "icon": "🌷"
+   "icon": "🌷",
+   "normalized_word": "garden",
+   "topics": [
+    "p3-03"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-key",
@@ -3700,7 +4400,14 @@
     "weekend"
    ],
    "status": "draft",
-   "icon": "🔑"
+   "icon": "🔑",
+   "normalized_word": "key",
+   "topics": [
+    "p3-03"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-bag",
@@ -3733,7 +4440,14 @@
     "country"
    ],
    "status": "draft",
-   "icon": "👜"
+   "icon": "👜",
+   "normalized_word": "bag",
+   "topics": [
+    "p3-03"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-box",
@@ -3766,7 +4480,14 @@
     "house"
    ],
    "status": "draft",
-   "icon": "📦"
+   "icon": "📦",
+   "normalized_word": "box",
+   "topics": [
+    "p3-03"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-paper",
@@ -3799,7 +4520,14 @@
     "room"
    ],
    "status": "draft",
-   "icon": "📄"
+   "icon": "📄",
+   "normalized_word": "paper",
+   "topics": [
+    "p3-03"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-pen",
@@ -3832,7 +4560,14 @@
     "park"
    ],
    "status": "draft",
-   "icon": "🖊️"
+   "icon": "🖊️",
+   "normalized_word": "pen",
+   "topics": [
+    "p3-03"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-clothes",
@@ -3865,7 +4600,14 @@
     "sea"
    ],
    "status": "draft",
-   "icon": "👚"
+   "icon": "👚",
+   "normalized_word": "clothes",
+   "topics": [
+    "p3-04"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-shirt",
@@ -3898,7 +4640,14 @@
     "hair"
    ],
    "status": "draft",
-   "icon": "👕"
+   "icon": "👕",
+   "normalized_word": "shirt",
+   "topics": [
+    "p3-04"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-shoe",
@@ -3931,7 +4680,14 @@
     "arm"
    ],
    "status": "draft",
-   "icon": "👟"
+   "icon": "👟",
+   "normalized_word": "shoe",
+   "topics": [
+    "p3-04"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-wear",
@@ -3964,7 +4720,14 @@
     "drink"
    ],
    "status": "draft",
-   "icon": "🧥"
+   "icon": "🧥",
+   "normalized_word": "wear",
+   "topics": [
+    "p3-04"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-red",
@@ -3997,7 +4760,14 @@
     "yellow"
    ],
    "status": "draft",
-   "icon": "🔴"
+   "icon": "🔴",
+   "normalized_word": "red",
+   "topics": [
+    "p3-04"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-white",
@@ -4030,7 +4800,14 @@
     "yellow"
    ],
    "status": "draft",
-   "icon": "⚪"
+   "icon": "⚪",
+   "normalized_word": "white",
+   "topics": [
+    "p3-04"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-hat",
@@ -4063,7 +4840,14 @@
     "weekend"
    ],
    "status": "draft",
-   "icon": "🎩"
+   "icon": "🎩",
+   "normalized_word": "hat",
+   "topics": [
+    "p3-05"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-coat",
@@ -4096,7 +4880,14 @@
     "village"
    ],
    "status": "draft",
-   "icon": "🧥"
+   "icon": "🧥",
+   "normalized_word": "coat",
+   "topics": [
+    "p3-05"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-blue",
@@ -4129,7 +4920,14 @@
     "hungry"
    ],
    "status": "draft",
-   "icon": "🔵"
+   "icon": "🔵",
+   "normalized_word": "blue",
+   "topics": [
+    "p3-05"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-black",
@@ -4162,7 +4960,14 @@
     "white"
    ],
    "status": "draft",
-   "icon": "⚫"
+   "icon": "⚫",
+   "normalized_word": "black",
+   "topics": [
+    "p3-05"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-green",
@@ -4195,7 +5000,14 @@
     "yellow"
    ],
    "status": "draft",
-   "icon": "🟢"
+   "icon": "🟢",
+   "normalized_word": "green",
+   "topics": [
+    "p3-05"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-yellow",
@@ -4228,7 +5040,14 @@
     "hungry"
    ],
    "status": "draft",
-   "icon": "🟡"
+   "icon": "🟡",
+   "normalized_word": "yellow",
+   "topics": [
+    "p3-05"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-colour",
@@ -4261,7 +5080,14 @@
     "minute"
    ],
    "status": "draft",
-   "icon": "🎨"
+   "icon": "🎨",
+   "normalized_word": "colour",
+   "topics": [
+    "p3-05"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-place",
@@ -4294,7 +5120,14 @@
     "shoe"
    ],
    "status": "draft",
-   "icon": "📍"
+   "icon": "📍",
+   "normalized_word": "place",
+   "topics": [
+    "p3-06"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-city",
@@ -4327,7 +5160,14 @@
     "paper"
    ],
    "status": "draft",
-   "icon": "🏙️"
+   "icon": "🏙️",
+   "normalized_word": "city",
+   "topics": [
+    "p3-06"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-town",
@@ -4360,7 +5200,14 @@
     "nose"
    ],
    "status": "draft",
-   "icon": "🏘️"
+   "icon": "🏘️",
+   "normalized_word": "town",
+   "topics": [
+    "p3-06"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-country",
@@ -4393,7 +5240,14 @@
     "floor"
    ],
    "status": "draft",
-   "icon": "🗺️"
+   "icon": "🗺️",
+   "normalized_word": "country",
+   "topics": [
+    "p3-06"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-world",
@@ -4426,7 +5280,14 @@
     "room"
    ],
    "status": "draft",
-   "icon": "🌍"
+   "icon": "🌍",
+   "normalized_word": "world",
+   "topics": [
+    "p3-06"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-street",
@@ -4459,7 +5320,14 @@
     "bag"
    ],
    "status": "draft",
-   "icon": "🛣️"
+   "icon": "🛣️",
+   "normalized_word": "street",
+   "topics": [
+    "p3-06"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-shop",
@@ -4492,7 +5360,14 @@
     "office"
    ],
    "status": "draft",
-   "icon": "🏪"
+   "icon": "🏪",
+   "normalized_word": "shop",
+   "topics": [
+    "p3-06"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-park",
@@ -4525,7 +5400,14 @@
     "meal"
    ],
    "status": "draft",
-   "icon": "🌳"
+   "icon": "🌳",
+   "normalized_word": "park",
+   "topics": [
+    "p3-07"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-hotel",
@@ -4558,7 +5440,14 @@
     "face"
    ],
    "status": "draft",
-   "icon": "🏨"
+   "icon": "🏨",
+   "normalized_word": "hotel",
+   "topics": [
+    "p3-07"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-bank",
@@ -4591,7 +5480,14 @@
     "clothes"
    ],
    "status": "draft",
-   "icon": "🏦"
+   "icon": "🏦",
+   "normalized_word": "bank",
+   "topics": [
+    "p3-07"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-airport",
@@ -4624,7 +5520,14 @@
     "bread"
    ],
    "status": "draft",
-   "icon": "✈️"
+   "icon": "✈️",
+   "normalized_word": "airport",
+   "topics": [
+    "p3-07"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-office",
@@ -4657,7 +5560,14 @@
     "garden"
    ],
    "status": "draft",
-   "icon": "🏢"
+   "icon": "🏢",
+   "normalized_word": "office",
+   "topics": [
+    "p3-07"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-beach",
@@ -4690,7 +5600,14 @@
     "leg"
    ],
    "status": "draft",
-   "icon": "🏖️"
+   "icon": "🏖️",
+   "normalized_word": "beach",
+   "topics": [
+    "p3-08"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-sea",
@@ -4723,7 +5640,14 @@
     "afternoon"
    ],
    "status": "draft",
-   "icon": "🌊"
+   "icon": "🌊",
+   "normalized_word": "sea",
+   "topics": [
+    "p3-08"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-river",
@@ -4756,7 +5680,14 @@
     "meat"
    ],
    "status": "draft",
-   "icon": "🏞️"
+   "icon": "🏞️",
+   "normalized_word": "river",
+   "topics": [
+    "p3-08"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-mountain",
@@ -4789,7 +5720,14 @@
     "foot"
    ],
    "status": "draft",
-   "icon": "⛰️"
+   "icon": "⛰️",
+   "normalized_word": "mountain",
+   "topics": [
+    "p3-08"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-village",
@@ -4822,7 +5760,14 @@
     "son"
    ],
    "status": "draft",
-   "icon": "🛖"
+   "icon": "🛖",
+   "normalized_word": "village",
+   "topics": [
+    "p3-08"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-island",
@@ -4855,7 +5800,14 @@
     "window"
    ],
    "status": "draft",
-   "icon": "🏝️"
+   "icon": "🏝️",
+   "normalized_word": "island",
+   "topics": [
+    "p3-08"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   },
   {
    "id": "w-farm",
@@ -4888,7 +5840,43 @@
     "mother"
    ],
    "status": "draft",
-   "icon": "🚜"
+   "icon": "🚜",
+   "normalized_word": "farm",
+   "topics": [
+    "p3-08"
+   ],
+   "phonetic": null,
+   "audio": null,
+   "frequency": null
   }
- ]
+ ],
+ "meta": {
+  "schema": 2,
+  "updated": "2026-12-05",
+  "provenance": {
+   "word_pos_level": {
+    "source": "Oxford 3000 (danh sách chính thức, trích từ PDF của người dùng)",
+    "status": "verified"
+   },
+   "sense_phrase_examples_distractors": {
+    "source": "Soạn thảo bởi Claude, chưa có người duyệt",
+    "status": "draft"
+   },
+   "phonetic": {
+    "source": null,
+    "status": "missing",
+    "note": "Không tự suy đoán. Cần nguồn thật."
+   },
+   "audio": {
+    "source": null,
+    "status": "missing",
+    "note": "App dùng giọng đọc của thiết bị, không phải file audio đã xác minh."
+   },
+   "frequency": {
+    "source": null,
+    "status": "missing",
+    "note": "Không tự suy đoán."
+   }
+  }
+ }
 }
