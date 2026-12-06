@@ -673,6 +673,40 @@
       },
       "file": "packs/p2-18.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-19",
+      "dot": 2,
+      "title_vi": "Giao tiếp và đời sống",
+      "title_en": "Communication and everyday life",
+      "words": [
+        "w-common",
+        "w-company",
+        "w-complete",
+        "w-concert",
+        "w-conversation",
+        "w-cool",
+        "w-correct",
+        "w-cost",
+        "w-could",
+        "w-course",
+        "w-cow",
+        "w-cream",
+        "w-create",
+        "w-culture",
+        "w-cut",
+        "w-dance",
+        "w-dark",
+        "w-date",
+        "w-daughter",
+        "w-delicious"
+      ],
+      "theme": {
+        "h": 155,
+        "e": "💬"
+      },
+      "file": "packs/p2-19.json",
+      "word_count": 20
     }
   ]
 }
