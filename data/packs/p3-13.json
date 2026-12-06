@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-13",
+    "dot": 3,
+    "title_vi": "Học tập, cơ thể và sinh hoạt",
+    "title_en": "Learning, Body & Daily Life",
+    "words": [
+      "w-bin",
+      "w-biology",
+      "w-birth",
+      "w-biscuit",
+      "w-bit",
+      "w-blood",
+      "w-blow",
+      "w-board",
+      "w-boil",
+      "w-bone",
+      "w-borrow",
+      "w-boss",
+      "w-bottom",
+      "w-bowl",
+      "w-brain",
+      "w-bridge",
+      "w-bright",
+      "w-brilliant",
+      "w-broken",
+      "w-brush"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-bin",
+      "word": "bin",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-13",
+      "sense": {
+        "vi": "thùng rác; thùng chứa",
+        "def_en": "a container for putting rubbish or storing things"
+      },
+      "phrase": {
+        "en": "put it in the bin",
+        "vi": "bỏ nó vào thùng rác"
+      },
+      "examples": [
+        {
+          "en": "Please put your empty bottle in the bin.",
+          "vi": "Vui lòng bỏ chai rỗng vào thùng rác."
+        },
+        {
+          "en": "The kitchen bin is full.",
+          "vi": "Thùng rác trong bếp đã đầy."
+        }
+      ],
+      "distractors": [
+        "bag",
+        "box",
+        "shelf"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "bin",
+      "topics": [
+        "p3-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-biology",
+      "word": "biology",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-13",
+      "sense": {
+        "vi": "sinh học",
+        "def_en": "the scientific study of living things"
+      },
+      "phrase": {
+        "en": "study biology",
+        "vi": "học môn sinh học"
+      },
+      "examples": [
+        {
+          "en": "Biology was my favourite subject at school.",
+          "vi": "Sinh học là môn học yêu thích của tôi ở trường."
+        },
+        {
+          "en": "She wants to study biology at university.",
+          "vi": "Cô ấy muốn học sinh học ở đại học."
+        }
+      ],
+      "distractors": [
+        "geography",
+        "history",
+        "physics"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "biology",
+      "topics": [
+        "p3-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-birth",
+      "word": "birth",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-13",
+      "sense": {
+        "vi": "sự ra đời; ngày sinh",
+        "def_en": "the time when a person or animal is born"
+      },
+      "phrase": {
+        "en": "date of birth",
+        "vi": "ngày sinh"
+      },
+      "examples": [
+        {
+          "en": "What is your date of birth?",
+          "vi": "Ngày sinh của bạn là ngày nào?"
+        },
+        {
+          "en": "The birth of their first child changed their lives.",
+          "vi": "Sự ra đời của đứa con đầu lòng đã thay đổi cuộc sống của họ."
+        }
+      ],
+      "distractors": [
+        "death",
+        "marriage",
+        "holiday"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "birth",
+      "topics": [
+        "p3-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-biscuit",
+      "word": "biscuit",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-13",
+      "sense": {
+        "vi": "bánh quy",
+        "def_en": "a small, usually sweet, baked food that is often eaten with tea"
+      },
+      "phrase": {
+        "en": "a packet of biscuits",
+        "vi": "một gói bánh quy"
+      },
+      "examples": [
+        {
+          "en": "Would you like a biscuit with your tea?",
+          "vi": "Bạn có muốn ăn bánh quy cùng trà không?"
+        },
+        {
+          "en": "I bought some biscuits for the children.",
+          "vi": "Tôi mua ít bánh quy cho bọn trẻ."
+        }
+      ],
+      "distractors": [
+        "sandwich",
+        "noodle",
+        "cheese"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "biscuit",
+      "topics": [
+        "p3-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bit",
+      "word": "bit",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-13",
+      "sense": {
+        "vi": "một chút; một phần nhỏ",
+        "def_en": "a small amount or piece of something"
+      },
+      "phrase": {
+        "en": "a bit tired",
+        "vi": "hơi mệt"
+      },
+      "examples": [
+        {
+          "en": "I'm a bit busy at the moment.",
+          "vi": "Hiện giờ tôi hơi bận."
+        },
+        {
+          "en": "Could you move a bit closer?",
+          "vi": "Bạn có thể dịch lại gần một chút không?"
+        }
+      ],
+      "distractors": [
+        "whole",
+        "lot",
+        "plenty"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "bit",
+      "topics": [
+        "p3-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-blood",
+      "word": "blood",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-13",
+      "sense": {
+        "vi": "máu",
+        "def_en": "the red liquid that moves around inside the body"
+      },
+      "phrase": {
+        "en": "blood pressure",
+        "vi": "huyết áp"
+      },
+      "examples": [
+        {
+          "en": "The doctor took a small sample of blood.",
+          "vi": "Bác sĩ đã lấy một mẫu máu nhỏ."
+        },
+        {
+          "en": "Exercise is good for your heart and blood circulation.",
+          "vi": "Tập thể dục tốt cho tim và tuần hoàn máu."
+        }
+      ],
+      "distractors": [
+        "water",
+        "sweat",
+        "skin"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "blood",
+      "topics": [
+        "p3-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-blow",
+      "word": "blow",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-13",
+      "sense": {
+        "vi": "thổi",
+        "def_en": "to move air out of your mouth or to move something with air"
+      },
+      "phrase": {
+        "en": "blow out a candle",
+        "vi": "thổi tắt một cây nến"
+      },
+      "examples": [
+        {
+          "en": "Please blow on your soup; it's hot.",
+          "vi": "Hãy thổi bát súp vì nó nóng."
+        },
+        {
+          "en": "The wind blew the door shut.",
+          "vi": "Gió thổi làm cánh cửa đóng lại."
+        }
+      ],
+      "distractors": [
+        "breathe",
+        "swallow",
+        "pour"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "blow",
+      "topics": [
+        "p3-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-board",
+      "word": "board",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-13",
+      "sense": {
+        "vi": "tấm bảng; tấm ván",
+        "def_en": "a flat, usually rectangular piece of wood or another material"
+      },
+      "phrase": {
+        "en": "a notice board",
+        "vi": "bảng thông báo"
+      },
+      "examples": [
+        {
+          "en": "There is a map on the classroom board.",
+          "vi": "Có một tấm bản đồ trên bảng lớp học."
+        },
+        {
+          "en": "Write your name on the board, please.",
+          "vi": "Vui lòng viết tên bạn lên bảng."
+        }
+      ],
+      "distractors": [
+        "screen",
+        "curtain",
+        "carpet"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "board",
+      "topics": [
+        "p3-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-boil",
+      "word": "boil",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-13",
+      "sense": {
+        "vi": "đun sôi; luộc",
+        "def_en": "to heat a liquid until it becomes very hot and bubbles"
+      },
+      "phrase": {
+        "en": "boil an egg",
+        "vi": "luộc một quả trứng"
+      },
+      "examples": [
+        {
+          "en": "Boil the water before you make the tea.",
+          "vi": "Đun sôi nước trước khi pha trà."
+        },
+        {
+          "en": "I usually boil potatoes for twenty minutes.",
+          "vi": "Tôi thường luộc khoai tây trong hai mươi phút."
+        }
+      ],
+      "distractors": [
+        "freeze",
+        "cool",
+        "fry"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "boil",
+      "topics": [
+        "p3-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bone",
+      "word": "bone",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-13",
+      "sense": {
+        "vi": "xương",
+        "def_en": "one of the hard parts inside a person's or animal's body"
+      },
+      "phrase": {
+        "en": "broken bone",
+        "vi": "xương bị gãy"
+      },
+      "examples": [
+        {
+          "en": "Milk contains calcium, which helps keep your bones strong.",
+          "vi": "Sữa chứa canxi, giúp xương chắc khỏe."
+        },
+        {
+          "en": "The dog buried a bone in the garden.",
+          "vi": "Con chó chôn một khúc xương trong vườn."
+        }
+      ],
+      "distractors": [
+        "muscle",
+        "organ",
+        "feather"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "bone",
+      "topics": [
+        "p3-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-borrow",
+      "word": "borrow",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-13",
+      "sense": {
+        "vi": "mượn",
+        "def_en": "to take and use something that belongs to someone else and return it later"
+      },
+      "phrase": {
+        "en": "borrow money",
+        "vi": "mượn tiền"
+      },
+      "examples": [
+        {
+          "en": "Can I borrow your pen for a moment?",
+          "vi": "Tôi có thể mượn bút của bạn một lát không?"
+        },
+        {
+          "en": "She borrowed a book from the library.",
+          "vi": "Cô ấy mượn một cuốn sách từ thư viện."
+        }
+      ],
+      "distractors": [
+        "lend",
+        "give",
+        "own"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "borrow",
+      "topics": [
+        "p3-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-boss",
+      "word": "boss",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-13",
+      "sense": {
+        "vi": "sếp; người quản lý",
+        "def_en": "the person who is in charge of you at work"
+      },
+      "phrase": {
+        "en": "talk to your boss",
+        "vi": "nói chuyện với sếp"
+      },
+      "examples": [
+        {
+          "en": "My boss asked me to finish the report today.",
+          "vi": "Sếp yêu cầu tôi hoàn thành báo cáo hôm nay."
+        },
+        {
+          "en": "He has a very friendly boss.",
+          "vi": "Anh ấy có một người sếp rất thân thiện."
+        }
+      ],
+      "distractors": [
+        "customer",
+        "colleague",
+        "visitor"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "boss",
+      "topics": [
+        "p3-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bottom",
+      "word": "bottom",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-13",
+      "sense": {
+        "vi": "đáy; phần dưới",
+        "def_en": "the lowest part of something"
+      },
+      "phrase": {
+        "en": "at the bottom of the page",
+        "vi": "ở cuối trang"
+      },
+      "examples": [
+        {
+          "en": "Your name is at the bottom of the list.",
+          "vi": "Tên bạn ở cuối danh sách."
+        },
+        {
+          "en": "The keys were at the bottom of my bag.",
+          "vi": "Chìa khóa nằm dưới đáy túi của tôi."
+        }
+      ],
+      "distractors": [
+        "top",
+        "middle",
+        "surface"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "bottom",
+      "topics": [
+        "p3-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bowl",
+      "word": "bowl",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-13",
+      "sense": {
+        "vi": "cái bát; cái tô",
+        "def_en": "a round, deep dish used for holding food or liquid"
+      },
+      "phrase": {
+        "en": "a bowl of rice",
+        "vi": "một bát cơm"
+      },
+      "examples": [
+        {
+          "en": "She ate a bowl of soup for lunch.",
+          "vi": "Cô ấy ăn một bát súp vào bữa trưa."
+        },
+        {
+          "en": "Put the fruit in a large bowl.",
+          "vi": "Hãy đặt trái cây vào một cái bát lớn."
+        }
+      ],
+      "distractors": [
+        "plate",
+        "cup",
+        "fork"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "bowl",
+      "topics": [
+        "p3-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-brain",
+      "word": "brain",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-13",
+      "sense": {
+        "vi": "não; bộ não",
+        "def_en": "the organ inside your head that controls thought, memory and movement"
+      },
+      "phrase": {
+        "en": "the human brain",
+        "vi": "bộ não con người"
+      },
+      "examples": [
+        {
+          "en": "The brain helps us think and remember things.",
+          "vi": "Bộ não giúp chúng ta suy nghĩ và ghi nhớ mọi thứ."
+        },
+        {
+          "en": "Sleep is important for a healthy brain.",
+          "vi": "Giấc ngủ rất quan trọng đối với một bộ não khỏe mạnh."
+        }
+      ],
+      "distractors": [
+        "heart",
+        "lung",
+        "stomach"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "brain",
+      "topics": [
+        "p3-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bridge",
+      "word": "bridge",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-13",
+      "sense": {
+        "vi": "cây cầu",
+        "def_en": "a structure built over a river, road or railway so people can cross"
+      },
+      "phrase": {
+        "en": "cross the bridge",
+        "vi": "băng qua cầu"
+      },
+      "examples": [
+        {
+          "en": "We walked across the bridge to the other side of the river.",
+          "vi": "Chúng tôi đi bộ qua cầu sang bờ bên kia của con sông."
+        },
+        {
+          "en": "The old bridge is closed to cars.",
+          "vi": "Cây cầu cũ đã đóng cửa đối với ô tô."
+        }
+      ],
+      "distractors": [
+        "tunnel",
+        "road",
+        "station"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "bridge",
+      "topics": [
+        "p3-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bright",
+      "word": "bright",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-13",
+      "sense": {
+        "vi": "sáng; thông minh",
+        "def_en": "full of light, or quick to learn and understand"
+      },
+      "phrase": {
+        "en": "bright sunlight",
+        "vi": "ánh nắng rực rỡ"
+      },
+      "examples": [
+        {
+          "en": "The room is bright in the morning.",
+          "vi": "Căn phòng sáng vào buổi sáng."
+        },
+        {
+          "en": "She's a bright student who learns quickly.",
+          "vi": "Cô ấy là một học sinh thông minh và tiếp thu nhanh."
+        }
+      ],
+      "distractors": [
+        "dark",
+        "dull",
+        "stupid"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "bright",
+      "topics": [
+        "p3-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-brilliant",
+      "word": "brilliant",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-13",
+      "sense": {
+        "vi": "xuất sắc; tuyệt vời",
+        "def_en": "extremely good, clever or impressive"
+      },
+      "phrase": {
+        "en": "a brilliant idea",
+        "vi": "một ý tưởng tuyệt vời"
+      },
+      "examples": [
+        {
+          "en": "That was a brilliant idea.",
+          "vi": "Đó là một ý tưởng tuyệt vời."
+        },
+        {
+          "en": "You did a brilliant job on the project.",
+          "vi": "Bạn đã làm rất tốt dự án đó."
+        }
+      ],
+      "distractors": [
+        "terrible",
+        "ordinary",
+        "poor"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "brilliant",
+      "topics": [
+        "p3-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-broken",
+      "word": "broken",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-13",
+      "sense": {
+        "vi": "bị hỏng; bị vỡ",
+        "def_en": "damaged and no longer working or in one piece"
+      },
+      "phrase": {
+        "en": "a broken phone",
+        "vi": "một chiếc điện thoại bị hỏng"
+      },
+      "examples": [
+        {
+          "en": "The lift is broken, so we have to use the stairs.",
+          "vi": "Thang máy bị hỏng nên chúng ta phải đi cầu thang bộ."
+        },
+        {
+          "en": "He found a broken cup on the floor.",
+          "vi": "Anh ấy thấy một chiếc cốc vỡ trên sàn."
+        }
+      ],
+      "distractors": [
+        "working",
+        "whole",
+        "fixed"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "broken",
+      "topics": [
+        "p3-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-brush",
+      "word": "brush",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-13",
+      "sense": {
+        "vi": "chải; đánh (răng/tóc)",
+        "def_en": "to clean or smooth something using a brush"
+      },
+      "phrase": {
+        "en": "brush your teeth",
+        "vi": "đánh răng"
+      },
+      "examples": [
+        {
+          "en": "I brush my teeth twice a day.",
+          "vi": "Tôi đánh răng hai lần mỗi ngày."
+        },
+        {
+          "en": "She brushed her hair before leaving.",
+          "vi": "Cô ấy chải tóc trước khi đi."
+        }
+      ],
+      "distractors": [
+        "wash",
+        "cut",
+        "dry"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "brush",
+      "topics": [
+        "p3-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
