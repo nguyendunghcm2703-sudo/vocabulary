@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-19",
+    "dot": 3,
+    "title_vi": "Giao tiếp, khám phá và trải nghiệm",
+    "title_en": "Communication, Discovery & Experience",
+    "words": [
+      "w-diary",
+      "w-differently",
+      "w-digital",
+      "w-direct",
+      "w-direction",
+      "w-director",
+      "w-disagree",
+      "w-disappear",
+      "w-disaster",
+      "w-discover",
+      "w-discovery",
+      "w-discussion",
+      "w-disease",
+      "w-distance",
+      "w-divorced",
+      "w-document",
+      "w-double",
+      "w-download",
+      "w-drama",
+      "w-drawing"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-diary",
+      "word": "diary",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-19",
+      "sense": {
+        "vi": "nhật ký",
+        "def_en": "a book in which you write about your daily experiences and thoughts"
+      },
+      "phrase": {
+        "en": "keep a diary",
+        "vi": "viết nhật ký"
+      },
+      "examples": [
+        {
+          "en": "She writes in her diary every evening.",
+          "vi": "Cô ấy viết nhật ký mỗi tối."
+        },
+        {
+          "en": "I found an old diary in a box.",
+          "vi": "Tôi tìm thấy một cuốn nhật ký cũ trong hộp."
+        }
+      ],
+      "distractors": [
+        "calendar",
+        "dictionary",
+        "recipe book"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "diary",
+      "topics": [
+        "p3-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-differently",
+      "word": "differently",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-19",
+      "sense": {
+        "vi": "một cách khác; khác đi",
+        "def_en": "in a way that is not the same as another way"
+      },
+      "phrase": {
+        "en": "think differently",
+        "vi": "suy nghĩ khác đi"
+      },
+      "examples": [
+        {
+          "en": "People learn languages differently.",
+          "vi": "Mọi người học ngôn ngữ theo những cách khác nhau."
+        },
+        {
+          "en": "We need to look at the problem differently.",
+          "vi": "Chúng ta cần nhìn vấn đề theo một cách khác."
+        }
+      ],
+      "distractors": [
+        "similarly",
+        "equally",
+        "together"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "differently",
+      "topics": [
+        "p3-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-digital",
+      "word": "digital",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-19",
+      "sense": {
+        "vi": "kỹ thuật số",
+        "def_en": "using electronic technology to store and share information"
+      },
+      "phrase": {
+        "en": "digital camera",
+        "vi": "máy ảnh kỹ thuật số"
+      },
+      "examples": [
+        {
+          "en": "Many people read books on digital devices.",
+          "vi": "Nhiều người đọc sách trên các thiết bị kỹ thuật số."
+        },
+        {
+          "en": "The library has a large collection of digital books.",
+          "vi": "Thư viện có một bộ sưu tập lớn sách kỹ thuật số."
+        }
+      ],
+      "distractors": [
+        "traditional",
+        "printed",
+        "manual"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "digital",
+      "topics": [
+        "p3-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-direct",
+      "word": "direct",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-19",
+      "sense": {
+        "vi": "trực tiếp; thẳng",
+        "def_en": "going straight to a place or being clear and honest"
+      },
+      "phrase": {
+        "en": "direct flight",
+        "vi": "chuyến bay thẳng"
+      },
+      "examples": [
+        {
+          "en": "There is a direct train to the airport.",
+          "vi": "Có chuyến tàu thẳng đến sân bay."
+        },
+        {
+          "en": "I prefer a direct answer to a long explanation.",
+          "vi": "Tôi thích một câu trả lời thẳng thắn hơn là lời giải thích dài."
+        }
+      ],
+      "distractors": [
+        "indirect",
+        "complicated",
+        "unclear"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "direct",
+      "topics": [
+        "p3-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-direction",
+      "word": "direction",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-19",
+      "sense": {
+        "vi": "phương hướng; chỉ dẫn",
+        "def_en": "the way that someone or something moves or faces, or instructions about how to get somewhere"
+      },
+      "phrase": {
+        "en": "in the right direction",
+        "vi": "đúng hướng"
+      },
+      "examples": [
+        {
+          "en": "We walked in the wrong direction and got lost.",
+          "vi": "Chúng tôi đi sai hướng và bị lạc."
+        },
+        {
+          "en": "Could you give me directions to the station?",
+          "vi": "Bạn có thể chỉ đường đến nhà ga cho tôi không?"
+        }
+      ],
+      "distractors": [
+        "distance",
+        "speed",
+        "height"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "direction",
+      "topics": [
+        "p3-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-director",
+      "word": "director",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-19",
+      "sense": {
+        "vi": "giám đốc; đạo diễn",
+        "def_en": "a person who is in charge of an organization or who controls a film or play"
+      },
+      "phrase": {
+        "en": "company director",
+        "vi": "giám đốc công ty"
+      },
+      "examples": [
+        {
+          "en": "The director introduced the new plan to the team.",
+          "vi": "Giám đốc giới thiệu kế hoạch mới với nhóm."
+        },
+        {
+          "en": "The film's director won an award.",
+          "vi": "Đạo diễn bộ phim đã giành được một giải thưởng."
+        }
+      ],
+      "distractors": [
+        "employee",
+        "customer",
+        "actor"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "director",
+      "topics": [
+        "p3-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-disagree",
+      "word": "disagree",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-19",
+      "sense": {
+        "vi": "không đồng ý; bất đồng",
+        "def_en": "to have a different opinion from someone"
+      },
+      "phrase": {
+        "en": "disagree with someone",
+        "vi": "không đồng ý với ai"
+      },
+      "examples": [
+        {
+          "en": "I disagree with your opinion, but I understand it.",
+          "vi": "Tôi không đồng ý với ý kiến của bạn, nhưng tôi hiểu điều đó."
+        },
+        {
+          "en": "The two friends sometimes disagree about football.",
+          "vi": "Hai người bạn đôi khi bất đồng về bóng đá."
+        }
+      ],
+      "distractors": [
+        "agree",
+        "accept",
+        "support"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "disagree",
+      "topics": [
+        "p3-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-disappear",
+      "word": "disappear",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-19",
+      "sense": {
+        "vi": "biến mất; mất tích",
+        "def_en": "to become impossible to see or find"
+      },
+      "phrase": {
+        "en": "disappear suddenly",
+        "vi": "đột nhiên biến mất"
+      },
+      "examples": [
+        {
+          "en": "The sun disappeared behind the clouds.",
+          "vi": "Mặt trời khuất sau những đám mây."
+        },
+        {
+          "en": "My keys seem to disappear whenever I need them.",
+          "vi": "Chìa khóa của tôi dường như cứ biến mất mỗi khi tôi cần."
+        }
+      ],
+      "distractors": [
+        "appear",
+        "arrive",
+        "remain"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "disappear",
+      "topics": [
+        "p3-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-disaster",
+      "word": "disaster",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-19",
+      "sense": {
+        "vi": "thảm họa; tai họa",
+        "def_en": "an event that causes great damage or suffering"
+      },
+      "phrase": {
+        "en": "natural disaster",
+        "vi": "thảm họa thiên nhiên"
+      },
+      "examples": [
+        {
+          "en": "The flood was a serious disaster for the town.",
+          "vi": "Trận lũ là một thảm họa nghiêm trọng đối với thị trấn."
+        },
+        {
+          "en": "The event was well organized and not a disaster at all.",
+          "vi": "Sự kiện được tổ chức tốt và hoàn toàn không phải là một thảm họa."
+        }
+      ],
+      "distractors": [
+        "success",
+        "celebration",
+        "improvement"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "disaster",
+      "topics": [
+        "p3-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-discover",
+      "word": "discover",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-19",
+      "sense": {
+        "vi": "khám phá; phát hiện",
+        "def_en": "to find something for the first time or learn something that was not known before"
+      },
+      "phrase": {
+        "en": "discover a new place",
+        "vi": "khám phá một địa điểm mới"
+      },
+      "examples": [
+        {
+          "en": "We discovered a quiet beach near the village.",
+          "vi": "Chúng tôi khám phá ra một bãi biển yên tĩnh gần ngôi làng."
+        },
+        {
+          "en": "Scientists hope to discover more about the ocean.",
+          "vi": "Các nhà khoa học hy vọng khám phá thêm về đại dương."
+        }
+      ],
+      "distractors": [
+        "hide",
+        "forget",
+        "lose"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "discover",
+      "topics": [
+        "p3-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-discovery",
+      "word": "discovery",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-19",
+      "sense": {
+        "vi": "sự khám phá; phát hiện",
+        "def_en": "the act of finding something or something that is found for the first time"
+      },
+      "phrase": {
+        "en": "make a discovery",
+        "vi": "có một phát hiện"
+      },
+      "examples": [
+        {
+          "en": "The discovery changed how people understood the past.",
+          "vi": "Phát hiện đó đã thay đổi cách mọi người hiểu về quá khứ."
+        },
+        {
+          "en": "The team celebrated its latest discovery.",
+          "vi": "Nhóm đã ăn mừng phát hiện mới nhất của mình."
+        }
+      ],
+      "distractors": [
+        "failure",
+        "loss",
+        "invention"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "discovery",
+      "topics": [
+        "p3-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-discussion",
+      "word": "discussion",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-19",
+      "sense": {
+        "vi": "cuộc thảo luận",
+        "def_en": "a conversation in which people talk about a subject and share ideas"
+      },
+      "phrase": {
+        "en": "have a discussion",
+        "vi": "có một cuộc thảo luận"
+      },
+      "examples": [
+        {
+          "en": "We had a useful discussion about the new project.",
+          "vi": "Chúng tôi đã có một cuộc thảo luận hữu ích về dự án mới."
+        },
+        {
+          "en": "The discussion lasted for almost an hour.",
+          "vi": "Cuộc thảo luận kéo dài gần một giờ."
+        }
+      ],
+      "distractors": [
+        "argument",
+        "silence",
+        "announcement"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "discussion",
+      "topics": [
+        "p3-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-disease",
+      "word": "disease",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-19",
+      "sense": {
+        "vi": "bệnh; căn bệnh",
+        "def_en": "an illness that affects a person, animal or plant"
+      },
+      "phrase": {
+        "en": "heart disease",
+        "vi": "bệnh tim"
+      },
+      "examples": [
+        {
+          "en": "The doctor explained how the disease can affect people.",
+          "vi": "Bác sĩ giải thích căn bệnh có thể ảnh hưởng đến mọi người như thế nào."
+        },
+        {
+          "en": "Some diseases can be prevented through vaccination.",
+          "vi": "Một số bệnh có thể được phòng ngừa bằng tiêm chủng."
+        }
+      ],
+      "distractors": [
+        "health",
+        "fitness",
+        "treatment"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "disease",
+      "topics": [
+        "p3-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-distance",
+      "word": "distance",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-19",
+      "sense": {
+        "vi": "khoảng cách",
+        "def_en": "the amount of space between two places or things"
+      },
+      "phrase": {
+        "en": "at a distance",
+        "vi": "ở một khoảng cách"
+      },
+      "examples": [
+        {
+          "en": "The hotel is within walking distance of the station.",
+          "vi": "Khách sạn nằm trong khoảng cách có thể đi bộ từ nhà ga."
+        },
+        {
+          "en": "We could see the mountains in the distance.",
+          "vi": "Chúng tôi có thể nhìn thấy những ngọn núi ở phía xa."
+        }
+      ],
+      "distractors": [
+        "direction",
+        "height",
+        "weight"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "distance",
+      "topics": [
+        "p3-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-divorced",
+      "word": "divorced",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-19",
+      "sense": {
+        "vi": "đã ly hôn",
+        "def_en": "no longer married because a marriage has legally ended"
+      },
+      "phrase": {
+        "en": "get divorced",
+        "vi": "ly hôn"
+      },
+      "examples": [
+        {
+          "en": "Her parents are divorced, but they both support her.",
+          "vi": "Bố mẹ cô ấy đã ly hôn, nhưng cả hai đều hỗ trợ cô ấy."
+        },
+        {
+          "en": "He is divorced and lives near his family.",
+          "vi": "Anh ấy đã ly hôn và sống gần gia đình."
+        }
+      ],
+      "distractors": [
+        "married",
+        "single",
+        "engaged"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "divorced",
+      "topics": [
+        "p3-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-document",
+      "word": "document",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-19",
+      "sense": {
+        "vi": "tài liệu; văn bản",
+        "def_en": "an official or written piece of information"
+      },
+      "phrase": {
+        "en": "important document",
+        "vi": "tài liệu quan trọng"
+      },
+      "examples": [
+        {
+          "en": "Please save the document before closing the computer.",
+          "vi": "Vui lòng lưu tài liệu trước khi tắt máy tính."
+        },
+        {
+          "en": "You need to bring an identity document.",
+          "vi": "Bạn cần mang theo giấy tờ tùy thân."
+        }
+      ],
+      "distractors": [
+        "device",
+        "furniture",
+        "journey"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "document",
+      "topics": [
+        "p3-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-double",
+      "word": "double",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-19",
+      "sense": {
+        "vi": "gấp đôi; đôi",
+        "def_en": "twice as much or as many as usual or as something else"
+      },
+      "phrase": {
+        "en": "double room",
+        "vi": "phòng đôi"
+      },
+      "examples": [
+        {
+          "en": "We booked a double room at the hotel.",
+          "vi": "Chúng tôi đã đặt một phòng đôi ở khách sạn."
+        },
+        {
+          "en": "The new screen is double the size of the old one.",
+          "vi": "Màn hình mới có kích thước gấp đôi màn hình cũ."
+        }
+      ],
+      "distractors": [
+        "single",
+        "half",
+        "ordinary"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "double",
+      "topics": [
+        "p3-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-download",
+      "word": "download",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-19",
+      "sense": {
+        "vi": "tải xuống",
+        "def_en": "to copy information or a file from the internet to your computer or phone"
+      },
+      "phrase": {
+        "en": "download an app",
+        "vi": "tải một ứng dụng"
+      },
+      "examples": [
+        {
+          "en": "You can download the guide from the website.",
+          "vi": "Bạn có thể tải hướng dẫn từ trang web."
+        },
+        {
+          "en": "I downloaded the map before the trip.",
+          "vi": "Tôi đã tải bản đồ xuống trước chuyến đi."
+        }
+      ],
+      "distractors": [
+        "upload",
+        "delete",
+        "print"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "download",
+      "topics": [
+        "p3-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-drama",
+      "word": "drama",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-19",
+      "sense": {
+        "vi": "kịch; phim truyền hình chính kịch",
+        "def_en": "a play for the theatre, or a television or film story with serious events"
+      },
+      "phrase": {
+        "en": "television drama",
+        "vi": "phim truyền hình chính kịch"
+      },
+      "examples": [
+        {
+          "en": "We watched a historical drama last night.",
+          "vi": "Tối qua chúng tôi xem một bộ phim chính kịch lịch sử."
+        },
+        {
+          "en": "The school drama begins at seven.",
+          "vi": "Vở kịch của trường bắt đầu lúc bảy giờ."
+        }
+      ],
+      "distractors": [
+        "comedy",
+        "documentary",
+        "cartoon"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "drama",
+      "topics": [
+        "p3-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-drawing",
+      "word": "drawing",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-19",
+      "sense": {
+        "vi": "bức vẽ; việc vẽ",
+        "def_en": "a picture made with a pen or pencil, or the activity of making such pictures"
+      },
+      "phrase": {
+        "en": "make a drawing",
+        "vi": "vẽ một bức tranh"
+      },
+      "examples": [
+        {
+          "en": "The children made a drawing of their classroom.",
+          "vi": "Các em nhỏ vẽ một bức tranh về lớp học."
+        },
+        {
+          "en": "Her drawing is on the wall.",
+          "vi": "Bức vẽ của cô ấy ở trên tường."
+        }
+      ],
+      "distractors": [
+        "photograph",
+        "song",
+        "story"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "drawing",
+      "topics": [
+        "p3-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
