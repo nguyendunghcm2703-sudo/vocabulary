@@ -2083,7 +2083,41 @@
       },
       "file": "packs/p3-18.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-19",
+      "dot": 3,
+      "title_vi": "Giao tiếp, khám phá và trải nghiệm",
+      "title_en": "Communication, Discovery & Experience",
+      "words": [
+        "w-diary",
+        "w-differently",
+        "w-digital",
+        "w-direct",
+        "w-direction",
+        "w-director",
+        "w-disagree",
+        "w-disappear",
+        "w-disaster",
+        "w-discover",
+        "w-discovery",
+        "w-discussion",
+        "w-disease",
+        "w-distance",
+        "w-divorced",
+        "w-document",
+        "w-double",
+        "w-download",
+        "w-drama",
+        "w-drawing"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-19.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1099
+  "total_words": 1119
 }
