@@ -1014,6 +1014,40 @@
       },
       "file": "packs/p2-28.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-29",
+      "dot": 2,
+      "title_vi": "Địa điểm, giao tiếp và hoạt động",
+      "title_en": "Places, Communication & Activities",
+      "words": [
+        "w-machine",
+        "w-magazine",
+        "w-main",
+        "w-many",
+        "w-map",
+        "w-march",
+        "w-market",
+        "w-married",
+        "w-match",
+        "w-maybe",
+        "w-me",
+        "w-mean",
+        "w-meaning",
+        "w-meet",
+        "w-meeting",
+        "w-member",
+        "w-menu",
+        "w-message",
+        "w-metre",
+        "w-midnight"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "📘"
+      },
+      "file": "packs/p2-29.json",
+      "word_count": 20
     }
   ]
 }
