@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-21",
+    "dot": 2,
+    "title_vi": "Giao tiếp và cảm xúc",
+    "title_en": "Communication and feelings",
+    "words": [
+      "w-email",
+      "w-end",
+      "w-enjoy",
+      "w-enough",
+      "w-especially",
+      "w-even",
+      "w-ever",
+      "w-every",
+      "w-everybody",
+      "w-everyone",
+      "w-everything",
+      "w-example",
+      "w-excited",
+      "w-exciting",
+      "w-exercise",
+      "w-explain",
+      "w-fact",
+      "w-fall",
+      "w-far",
+      "w-fast"
+    ],
+    "theme": {
+      "h": 275,
+      "e": "💡"
+    }
+  },
+  "words": [
+    {
+      "id": "w-email",
+      "word": "email",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-21",
+      "sense": {
+        "vi": "thư điện tử; email",
+        "def_en": "a message sent from one computer or phone to another using the internet"
+      },
+      "phrase": {
+        "en": "send an email",
+        "vi": "gửi email"
+      },
+      "examples": [
+        {
+          "en": "I'll send you an email this afternoon.",
+          "vi": "Chiều nay tôi sẽ gửi email cho bạn."
+        },
+        {
+          "en": "I received an email from my manager.",
+          "vi": "Tôi nhận được email từ quản lý."
+        }
+      ],
+      "distractors": [
+        "letter",
+        "phone call",
+        " postcard"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "email",
+      "topics": [
+        "p2-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-end",
+      "word": "end",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-21",
+      "sense": {
+        "vi": "phần kết thúc; cuối",
+        "def_en": "the final part of something"
+      },
+      "phrase": {
+        "en": "at the end",
+        "vi": "ở cuối"
+      },
+      "examples": [
+        {
+          "en": "There is a small shop at the end of the street.",
+          "vi": "Có một cửa hàng nhỏ ở cuối con phố."
+        },
+        {
+          "en": "We stayed until the end of the film.",
+          "vi": "Chúng tôi ở lại đến cuối bộ phim."
+        }
+      ],
+      "distractors": [
+        "beginning",
+        "middle",
+        "entrance"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "end",
+      "topics": [
+        "p2-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-enjoy",
+      "word": "enjoy",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-21",
+      "sense": {
+        "vi": "thích; tận hưởng",
+        "def_en": "to get pleasure from something"
+      },
+      "phrase": {
+        "en": "enjoy your holiday",
+        "vi": "tận hưởng kỳ nghỉ"
+      },
+      "examples": [
+        {
+          "en": "I really enjoy learning English.",
+          "vi": "Tôi thực sự thích học tiếng Anh."
+        },
+        {
+          "en": "Did you enjoy the football match?",
+          "vi": "Bạn có thích trận bóng đá không?"
+        }
+      ],
+      "distractors": [
+        "avoid",
+        "hate",
+        "refuse"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "enjoy",
+      "topics": [
+        "p2-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-enough",
+      "word": "enough",
+      "pos": "det.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-21",
+      "sense": {
+        "vi": "đủ",
+        "def_en": "as much or as many as is needed"
+      },
+      "phrase": {
+        "en": "enough time",
+        "vi": "đủ thời gian"
+      },
+      "examples": [
+        {
+          "en": "We have enough time to catch the bus.",
+          "vi": "Chúng ta có đủ thời gian để bắt xe buýt."
+        },
+        {
+          "en": "I don't have enough money for a new phone.",
+          "vi": "Tôi không có đủ tiền để mua điện thoại mới."
+        }
+      ],
+      "distractors": [
+        "too much",
+        "little",
+        "extra"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "enough",
+      "topics": [
+        "p2-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-especially",
+      "word": "especially",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 2,
+      "pack": "p2-21",
+      "sense": {
+        "vi": "đặc biệt là",
+        "def_en": "more than usual or more than others"
+      },
+      "phrase": {
+        "en": "especially important",
+        "vi": "đặc biệt quan trọng"
+      },
+      "examples": [
+        {
+          "en": "I like fruit, especially oranges.",
+          "vi": "Tôi thích trái cây, đặc biệt là cam."
+        },
+        {
+          "en": "This advice is especially useful for beginners.",
+          "vi": "Lời khuyên này đặc biệt hữu ích cho người mới bắt đầu."
+        }
+      ],
+      "distractors": [
+        "rarely",
+        "never",
+        "almost"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "especially",
+      "topics": [
+        "p2-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-even",
+      "word": "even",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-21",
+      "sense": {
+        "vi": "thậm chí; ngay cả",
+        "def_en": "used to emphasize something surprising"
+      },
+      "phrase": {
+        "en": "even better",
+        "vi": "thậm chí còn tốt hơn"
+      },
+      "examples": [
+        {
+          "en": "Even my father knows how to use this app.",
+          "vi": "Ngay cả bố tôi cũng biết cách sử dụng ứng dụng này."
+        },
+        {
+          "en": "It was cold, even inside the house.",
+          "vi": "Trời lạnh, ngay cả bên trong nhà cũng vậy."
+        }
+      ],
+      "distractors": [
+        "only",
+        "perhaps",
+        "usually"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "even",
+      "topics": [
+        "p2-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ever",
+      "word": "ever",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-21",
+      "sense": {
+        "vi": "đã từng; bao giờ",
+        "def_en": "at any time"
+      },
+      "phrase": {
+        "en": "have you ever...?",
+        "vi": "bạn đã từng...?"
+      },
+      "examples": [
+        {
+          "en": "Have you ever visited Singapore?",
+          "vi": "Bạn đã từng đến Singapore chưa?"
+        },
+        {
+          "en": "It's the best film I've ever seen.",
+          "vi": "Đó là bộ phim hay nhất tôi từng xem."
+        }
+      ],
+      "distractors": [
+        "never",
+        "soon",
+        "already"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "ever",
+      "topics": [
+        "p2-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-every",
+      "word": "every",
+      "pos": "det.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-21",
+      "sense": {
+        "vi": "mọi; mỗi",
+        "def_en": "each one of a group, without exception"
+      },
+      "phrase": {
+        "en": "every day",
+        "vi": "mỗi ngày"
+      },
+      "examples": [
+        {
+          "en": "I practise English every morning.",
+          "vi": "Tôi luyện tiếng Anh mỗi sáng."
+        },
+        {
+          "en": "Every room has a window.",
+          "vi": "Mỗi phòng đều có một cửa sổ."
+        }
+      ],
+      "distractors": [
+        "some",
+        "few",
+        "another"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "every",
+      "topics": [
+        "p2-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-everybody",
+      "word": "everybody",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-21",
+      "sense": {
+        "vi": "mọi người",
+        "def_en": "all the people in a group"
+      },
+      "phrase": {
+        "en": "everybody knows",
+        "vi": "mọi người đều biết"
+      },
+      "examples": [
+        {
+          "en": "Everybody is ready for the meeting.",
+          "vi": "Mọi người đã sẵn sàng cho cuộc họp."
+        },
+        {
+          "en": "Everybody enjoyed the meal.",
+          "vi": "Mọi người đều thích bữa ăn."
+        }
+      ],
+      "distractors": [
+        "nobody",
+        "somebody",
+        "anywhere"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "everybody",
+      "topics": [
+        "p2-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-everyone",
+      "word": "everyone",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-21",
+      "sense": {
+        "vi": "mọi người",
+        "def_en": "every person"
+      },
+      "phrase": {
+        "en": "everyone is welcome",
+        "vi": "mọi người đều được chào đón"
+      },
+      "examples": [
+        {
+          "en": "Everyone needs a little rest sometimes.",
+          "vi": "Đôi khi ai cũng cần nghỉ ngơi một chút."
+        },
+        {
+          "en": "Is everyone here now?",
+          "vi": "Bây giờ mọi người đã có mặt đầy đủ chưa?"
+        }
+      ],
+      "distractors": [
+        "no one",
+        "someone",
+        "nothing"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "everyone",
+      "topics": [
+        "p2-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-everything",
+      "word": "everything",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-21",
+      "sense": {
+        "vi": "mọi thứ; tất cả",
+        "def_en": "all the things in a situation or group"
+      },
+      "phrase": {
+        "en": "everything is ready",
+        "vi": "mọi thứ đã sẵn sàng"
+      },
+      "examples": [
+        {
+          "en": "Everything is ready for the trip.",
+          "vi": "Mọi thứ đã sẵn sàng cho chuyến đi."
+        },
+        {
+          "en": "I told her everything about the problem.",
+          "vi": "Tôi đã kể cho cô ấy mọi chuyện về vấn đề đó."
+        }
+      ],
+      "distractors": [
+        "nothing",
+        "nobody",
+        "somewhere"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "everything",
+      "topics": [
+        "p2-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-example",
+      "word": "example",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-21",
+      "sense": {
+        "vi": "ví dụ",
+        "def_en": "something that shows what a thing is like"
+      },
+      "phrase": {
+        "en": "for example",
+        "vi": "ví dụ như"
+      },
+      "examples": [
+        {
+          "en": "Can you give me an example?",
+          "vi": "Bạn có thể cho tôi một ví dụ không?"
+        },
+        {
+          "en": "This is a good example of clear writing.",
+          "vi": "Đây là một ví dụ hay về cách viết rõ ràng."
+        }
+      ],
+      "distractors": [
+        "reason",
+        "question",
+        "result"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "example",
+      "topics": [
+        "p2-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-excited",
+      "word": "excited",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-21",
+      "sense": {
+        "vi": "hào hứng; phấn khích",
+        "def_en": "feeling very happy and interested about something"
+      },
+      "phrase": {
+        "en": "feel excited",
+        "vi": "cảm thấy hào hứng"
+      },
+      "examples": [
+        {
+          "en": "The children are excited about the school trip.",
+          "vi": "Bọn trẻ rất hào hứng về chuyến đi của trường."
+        },
+        {
+          "en": "I'm excited to start my new job.",
+          "vi": "Tôi rất hào hứng khi bắt đầu công việc mới."
+        }
+      ],
+      "distractors": [
+        "bored",
+        "worried",
+        "tired"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "excited",
+      "topics": [
+        "p2-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-exciting",
+      "word": "exciting",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-21",
+      "sense": {
+        "vi": "thú vị; hào hứng",
+        "def_en": "making you feel very happy and interested"
+      },
+      "phrase": {
+        "en": "an exciting game",
+        "vi": "một trận đấu hấp dẫn"
+      },
+      "examples": [
+        {
+          "en": "It was an exciting football match.",
+          "vi": "Đó là một trận bóng đá hấp dẫn."
+        },
+        {
+          "en": "We have some exciting news for you.",
+          "vi": "Chúng tôi có một vài tin thú vị dành cho bạn."
+        }
+      ],
+      "distractors": [
+        "boring",
+        "ordinary",
+        "quiet"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "exciting",
+      "topics": [
+        "p2-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-exercise",
+      "word": "exercise",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-21",
+      "sense": {
+        "vi": "bài tập; việc tập thể dục",
+        "def_en": "physical activity that keeps your body healthy, or a task for practice"
+      },
+      "phrase": {
+        "en": "do exercise",
+        "vi": "tập thể dục"
+      },
+      "examples": [
+        {
+          "en": "I do some exercise every morning.",
+          "vi": "Tôi tập thể dục một chút mỗi sáng."
+        },
+        {
+          "en": "This grammar exercise is quite easy.",
+          "vi": "Bài tập ngữ pháp này khá dễ."
+        }
+      ],
+      "distractors": [
+        "rest",
+        "sleep",
+        "holiday"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "exercise",
+      "topics": [
+        "p2-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-explain",
+      "word": "explain",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-21",
+      "sense": {
+        "vi": "giải thích",
+        "def_en": "to make something clear or easy to understand"
+      },
+      "phrase": {
+        "en": "explain a problem",
+        "vi": "giải thích một vấn đề"
+      },
+      "examples": [
+        {
+          "en": "Could you explain this word to me?",
+          "vi": "Bạn có thể giải thích từ này cho tôi không?"
+        },
+        {
+          "en": "The teacher explained the answer clearly.",
+          "vi": "Giáo viên đã giải thích câu trả lời rất rõ."
+        }
+      ],
+      "distractors": [
+        "confuse",
+        "hide",
+        "repeat"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "explain",
+      "topics": [
+        "p2-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fact",
+      "word": "fact",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-21",
+      "sense": {
+        "vi": "sự thật; thực tế",
+        "def_en": "something that is known to be true"
+      },
+      "phrase": {
+        "en": "in fact",
+        "vi": "thực ra"
+      },
+      "examples": [
+        {
+          "en": "In fact, I have never been there.",
+          "vi": "Thực ra, tôi chưa từng đến đó."
+        },
+        {
+          "en": "The story is based on real facts.",
+          "vi": "Câu chuyện dựa trên những sự thật có thật."
+        }
+      ],
+      "distractors": [
+        "lie",
+        "idea",
+        "guess"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fact",
+      "topics": [
+        "p2-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fall",
+      "word": "fall",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-21",
+      "sense": {
+        "vi": "rơi; ngã",
+        "def_en": "to move down towards the ground, often by accident"
+      },
+      "phrase": {
+        "en": "fall down",
+        "vi": "bị ngã"
+      },
+      "examples": [
+        {
+          "en": "Be careful not to fall on the wet floor.",
+          "vi": "Hãy cẩn thận để không bị ngã trên sàn ướt."
+        },
+        {
+          "en": "The leaves fall from the trees in autumn.",
+          "vi": "Lá rụng khỏi cây vào mùa thu."
+        }
+      ],
+      "distractors": [
+        "rise",
+        "stand",
+        "climb"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fall",
+      "topics": [
+        "p2-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-far",
+      "word": "far",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-21",
+      "sense": {
+        "vi": "xa",
+        "def_en": "at or to a great distance"
+      },
+      "phrase": {
+        "en": "far away",
+        "vi": "ở rất xa"
+      },
+      "examples": [
+        {
+          "en": "The station is not far from here.",
+          "vi": "Nhà ga không xa nơi này."
+        },
+        {
+          "en": "How far is your office from home?",
+          "vi": "Văn phòng của bạn cách nhà bao xa?"
+        }
+      ],
+      "distractors": [
+        "near",
+        "close",
+        "next"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "far",
+      "topics": [
+        "p2-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fast",
+      "word": "fast",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-21",
+      "sense": {
+        "vi": "nhanh",
+        "def_en": "moving or able to move at high speed"
+      },
+      "phrase": {
+        "en": "a fast car",
+        "vi": "một chiếc xe chạy nhanh"
+      },
+      "examples": [
+        {
+          "en": "This train is faster than the bus.",
+          "vi": "Tàu này nhanh hơn xe buýt."
+        },
+        {
+          "en": "He can run very fast.",
+          "vi": "Anh ấy có thể chạy rất nhanh."
+        }
+      ],
+      "distractors": [
+        "slow",
+        "weak",
+        "late"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fast",
+      "topics": [
+        "p2-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
