@@ -2219,6 +2219,40 @@
       },
       "file": "packs/p3-22.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-23",
+      "dot": 3,
+      "title_vi": "Hoạt động, thiên nhiên và giao tiếp",
+      "title_en": "Activities, Nature & Communication",
+      "words": [
+        "w-figure",
+        "w-finally",
+        "w-finger",
+        "w-firstly",
+        "w-fishing",
+        "w-fit",
+        "w-fix",
+        "w-flu",
+        "w-flying",
+        "w-focus",
+        "w-following",
+        "w-foreign",
+        "w-forest",
+        "w-fork",
+        "w-formal",
+        "w-fortunately",
+        "w-forward",
+        "w-fresh",
+        "w-fridge",
+        "w-frog"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-23.json",
+      "word_count": 20
     }
   ],
   "total_words": 1159
