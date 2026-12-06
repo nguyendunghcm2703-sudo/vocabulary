@@ -75,8 +75,8 @@
       },
       "examples": [
         {
-          "en": "He has a bag on his arm.",
-          "vi": "Anh ấy khoác cái túi trên tay."
+          "en": "He carries a bag on his arm.",
+          "vi": "Anh ấy xách một chiếc túi trên cánh tay."
         },
         {
           "en": "The baby is in her arms.",
@@ -199,8 +199,8 @@
           "vi": "Cơ thể có hai tay và hai chân."
         },
         {
-          "en": "Water is good for the body.",
-          "vi": "Nước tốt cho cơ thể."
+          "en": "Exercise is good for your body.",
+          "vi": "Vận động tốt cho cơ thể bạn."
         }
       ],
       "distractors": [
@@ -239,8 +239,8 @@
           "vi": "Mẹ tôi là bác sĩ."
         },
         {
-          "en": "The doctor is in the hospital.",
-          "vi": "Bác sĩ ở trong bệnh viện."
+          "en": "I need to see a doctor.",
+          "vi": "Tôi cần đi khám bác sĩ."
         }
       ],
       "distractors": [
