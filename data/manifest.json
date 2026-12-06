@@ -2253,6 +2253,40 @@
       },
       "file": "packs/p3-23.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-24",
+      "dot": 3,
+      "title_vi": "Nhà cửa, xã hội và mục tiêu",
+      "title_en": "Home, Society & Goals",
+      "words": [
+        "w-furniture",
+        "w-further",
+        "w-gallery",
+        "w-gap",
+        "w-gas",
+        "w-gate",
+        "w-general",
+        "w-gift",
+        "w-goal",
+        "w-god",
+        "w-gold",
+        "w-golf",
+        "w-government",
+        "w-grass",
+        "w-greet",
+        "w-ground",
+        "w-guest",
+        "w-guide",
+        "w-gun",
+        "w-guy"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-24.json",
+      "word_count": 20
     }
   ],
   "total_words": 1159
