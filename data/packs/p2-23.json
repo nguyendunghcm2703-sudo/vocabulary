@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-23",
+    "dot": 2,
+    "title_vi": "Con người và cuộc sống",
+    "title_en": "People and everyday life",
+    "words": [
+      "w-good",
+      "w-goodbye",
+      "w-great",
+      "w-group",
+      "w-grow",
+      "w-guess",
+      "w-guitar",
+      "w-half",
+      "w-happen",
+      "w-happy",
+      "w-hard",
+      "w-have",
+      "w-he",
+      "w-health",
+      "w-hear",
+      "w-hello",
+      "w-her",
+      "w-here",
+      "w-high",
+      "w-him"
+    ],
+    "theme": {
+      "h": 190,
+      "e": "🌱"
+    }
+  },
+  "words": [
+    {
+      "id": "w-good",
+      "word": "good",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-23",
+      "sense": {
+        "vi": "tốt; hay",
+        "def_en": "of a high quality or a pleasant kind"
+      },
+      "phrase": {
+        "en": "good idea",
+        "vi": "ý tưởng hay"
+      },
+      "examples": [
+        {
+          "en": "That's a good idea.",
+          "vi": "Đó là một ý tưởng hay."
+        },
+        {
+          "en": "We had a good time together.",
+          "vi": "Chúng tôi đã có khoảng thời gian vui vẻ bên nhau."
+        }
+      ],
+      "distractors": [
+        "bad",
+        "poor",
+        "wrong"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "good",
+      "topics": [
+        "p2-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-goodbye",
+      "word": "goodbye",
+      "pos": "exclam.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-23",
+      "sense": {
+        "vi": "tạm biệt",
+        "def_en": "something you say when you leave someone"
+      },
+      "phrase": {
+        "en": "say goodbye",
+        "vi": "nói lời tạm biệt"
+      },
+      "examples": [
+        {
+          "en": "I said goodbye to my colleagues.",
+          "vi": "Tôi đã nói lời tạm biệt với các đồng nghiệp."
+        },
+        {
+          "en": "Goodbye, and have a safe journey.",
+          "vi": "Tạm biệt, chúc bạn có chuyến đi an toàn."
+        }
+      ],
+      "distractors": [
+        "hello",
+        "please",
+        "thanks"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "goodbye",
+      "topics": [
+        "p2-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-great",
+      "word": "great",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-23",
+      "sense": {
+        "vi": "tuyệt; rất tốt",
+        "def_en": "very good or enjoyable"
+      },
+      "phrase": {
+        "en": "great job",
+        "vi": "làm rất tốt"
+      },
+      "examples": [
+        {
+          "en": "You did a great job.",
+          "vi": "Bạn đã làm rất tốt."
+        },
+        {
+          "en": "We had a great weekend by the sea.",
+          "vi": "Chúng tôi đã có một cuối tuần tuyệt vời bên biển."
+        }
+      ],
+      "distractors": [
+        "terrible",
+        "ordinary",
+        "weak"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "great",
+      "topics": [
+        "p2-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-group",
+      "word": "group",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-23",
+      "sense": {
+        "vi": "nhóm",
+        "def_en": "a number of people or things considered together"
+      },
+      "phrase": {
+        "en": "work in a group",
+        "vi": "làm việc theo nhóm"
+      },
+      "examples": [
+        {
+          "en": "We worked in a small group.",
+          "vi": "Chúng tôi làm việc trong một nhóm nhỏ."
+        },
+        {
+          "en": "A group of students visited the museum.",
+          "vi": "Một nhóm học sinh đã đến thăm bảo tàng."
+        }
+      ],
+      "distractors": [
+        "individual",
+        "single",
+        "pair"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "group",
+      "topics": [
+        "p2-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-grow",
+      "word": "grow",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-23",
+      "sense": {
+        "vi": "lớn lên; phát triển; trồng",
+        "def_en": "to become bigger or develop, or to make plants develop"
+      },
+      "phrase": {
+        "en": "grow vegetables",
+        "vi": "trồng rau"
+      },
+      "examples": [
+        {
+          "en": "They grow vegetables in their garden.",
+          "vi": "Họ trồng rau trong vườn."
+        },
+        {
+          "en": "Children grow quickly at this age.",
+          "vi": "Trẻ em lớn rất nhanh ở độ tuổi này."
+        }
+      ],
+      "distractors": [
+        "shrink",
+        "stop",
+        "break"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "grow",
+      "topics": [
+        "p2-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-guess",
+      "word": "guess",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-23",
+      "sense": {
+        "vi": "đoán",
+        "def_en": "to give an answer without being sure it is correct"
+      },
+      "phrase": {
+        "en": "guess the answer",
+        "vi": "đoán câu trả lời"
+      },
+      "examples": [
+        {
+          "en": "Can you guess my age?",
+          "vi": "Bạn có đoán được tuổi của tôi không?"
+        },
+        {
+          "en": "I don't know, so I'll have to guess.",
+          "vi": "Tôi không biết nên đành phải đoán."
+        }
+      ],
+      "distractors": [
+        "know",
+        "prove",
+        "explain"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "guess",
+      "topics": [
+        "p2-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-guitar",
+      "word": "guitar",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-23",
+      "sense": {
+        "vi": "đàn ghi-ta",
+        "def_en": "a musical instrument with strings that you play by holding and moving your fingers over them"
+      },
+      "phrase": {
+        "en": "play the guitar",
+        "vi": "chơi đàn ghi-ta"
+      },
+      "examples": [
+        {
+          "en": "My brother plays the guitar in a band.",
+          "vi": "Anh trai tôi chơi ghi-ta trong một ban nhạc."
+        },
+        {
+          "en": "She is learning to play the guitar.",
+          "vi": "Cô ấy đang học chơi đàn ghi-ta."
+        }
+      ],
+      "distractors": [
+        "piano",
+        "drum",
+        "violin"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "guitar",
+      "topics": [
+        "p2-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-half",
+      "word": "half",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-23",
+      "sense": {
+        "vi": "một nửa",
+        "def_en": "one of two equal parts of something"
+      },
+      "phrase": {
+        "en": "half an hour",
+        "vi": "nửa tiếng"
+      },
+      "examples": [
+        {
+          "en": "The journey takes about half an hour.",
+          "vi": "Chuyến đi mất khoảng nửa tiếng."
+        },
+        {
+          "en": "I ate half of the sandwich.",
+          "vi": "Tôi đã ăn một nửa chiếc bánh mì kẹp."
+        }
+      ],
+      "distractors": [
+        "double",
+        "quarter",
+        "whole"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "half",
+      "topics": [
+        "p2-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-happen",
+      "word": "happen",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-23",
+      "sense": {
+        "vi": "xảy ra",
+        "def_en": "to take place, especially without being planned"
+      },
+      "phrase": {
+        "en": "what happened?",
+        "vi": "chuyện gì đã xảy ra?"
+      },
+      "examples": [
+        {
+          "en": "What happened at the meeting?",
+          "vi": "Chuyện gì đã xảy ra ở cuộc họp?"
+        },
+        {
+          "en": "Accidents can happen at any time.",
+          "vi": "Tai nạn có thể xảy ra bất cứ lúc nào."
+        }
+      ],
+      "distractors": [
+        "prevent",
+        "plan",
+        "avoid"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "happen",
+      "topics": [
+        "p2-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-happy",
+      "word": "happy",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-23",
+      "sense": {
+        "vi": "vui; hạnh phúc",
+        "def_en": "feeling pleased or showing pleasure"
+      },
+      "phrase": {
+        "en": "feel happy",
+        "vi": "cảm thấy vui"
+      },
+      "examples": [
+        {
+          "en": "I'm happy to see you again.",
+          "vi": "Tôi rất vui khi gặp lại bạn."
+        },
+        {
+          "en": "She looks happy with her new job.",
+          "vi": "Cô ấy có vẻ hài lòng với công việc mới."
+        }
+      ],
+      "distractors": [
+        "sad",
+        "angry",
+        "afraid"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "happy",
+      "topics": [
+        "p2-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hard",
+      "word": "hard",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-23",
+      "sense": {
+        "vi": "khó; vất vả; cứng",
+        "def_en": "difficult to do or understand; not soft"
+      },
+      "phrase": {
+        "en": "work hard",
+        "vi": "làm việc chăm chỉ"
+      },
+      "examples": [
+        {
+          "en": "Learning a new language can be hard.",
+          "vi": "Học một ngôn ngữ mới có thể khó khăn."
+        },
+        {
+          "en": "This bread is too hard to eat.",
+          "vi": "Bánh mì này cứng quá, không ăn được."
+        }
+      ],
+      "distractors": [
+        "easy",
+        "soft",
+        "simple"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "hard",
+      "topics": [
+        "p2-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-have",
+      "word": "have",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-23",
+      "sense": {
+        "vi": "có; sở hữu",
+        "def_en": "to own, hold or possess something"
+      },
+      "phrase": {
+        "en": "have a question",
+        "vi": "có một câu hỏi"
+      },
+      "examples": [
+        {
+          "en": "I have a question about this lesson.",
+          "vi": "Tôi có một câu hỏi về bài học này."
+        },
+        {
+          "en": "They have two children.",
+          "vi": "Họ có hai người con."
+        }
+      ],
+      "distractors": [
+        "lack",
+        "lose",
+        "give"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "have",
+      "topics": [
+        "p2-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-he",
+      "word": "he",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-23",
+      "sense": {
+        "vi": "anh ấy; ông ấy",
+        "def_en": "used to refer to a man or boy who has already been mentioned"
+      },
+      "phrase": {
+        "en": "he is here",
+        "vi": "anh ấy ở đây"
+      },
+      "examples": [
+        {
+          "en": "He works in a bank.",
+          "vi": "Anh ấy làm việc ở ngân hàng."
+        },
+        {
+          "en": "I think he is at home now.",
+          "vi": "Tôi nghĩ bây giờ anh ấy đang ở nhà."
+        }
+      ],
+      "distractors": [
+        "she",
+        "they",
+        "we"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "he",
+      "topics": [
+        "p2-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-health",
+      "word": "health",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-23",
+      "sense": {
+        "vi": "sức khỏe",
+        "def_en": "the condition of your body and mind"
+      },
+      "phrase": {
+        "en": "good health",
+        "vi": "sức khỏe tốt"
+      },
+      "examples": [
+        {
+          "en": "Walking is good for your health.",
+          "vi": "Đi bộ tốt cho sức khỏe của bạn."
+        },
+        {
+          "en": "She is worried about her father's health.",
+          "vi": "Cô ấy lo lắng về sức khỏe của bố mình."
+        }
+      ],
+      "distractors": [
+        "wealth",
+        "height",
+        "weather"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "health",
+      "topics": [
+        "p2-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hear",
+      "word": "hear",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-23",
+      "sense": {
+        "vi": "nghe thấy",
+        "def_en": "to notice sounds with your ears"
+      },
+      "phrase": {
+        "en": "hear a noise",
+        "vi": "nghe thấy tiếng động"
+      },
+      "examples": [
+        {
+          "en": "Can you hear the music?",
+          "vi": "Bạn có nghe thấy tiếng nhạc không?"
+        },
+        {
+          "en": "I heard someone calling my name.",
+          "vi": "Tôi nghe thấy ai đó gọi tên mình."
+        }
+      ],
+      "distractors": [
+        "see",
+        "touch",
+        "smell"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "hear",
+      "topics": [
+        "p2-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hello",
+      "word": "hello",
+      "pos": "exclam.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-23",
+      "sense": {
+        "vi": "xin chào",
+        "def_en": "something you say when you meet or speak to someone"
+      },
+      "phrase": {
+        "en": "say hello",
+        "vi": "nói lời chào"
+      },
+      "examples": [
+        {
+          "en": "She smiled and said hello.",
+          "vi": "Cô ấy mỉm cười và nói xin chào."
+        },
+        {
+          "en": "Hello, can I speak to Mr Lee?",
+          "vi": "Xin chào, tôi có thể nói chuyện với ông Lee không?"
+        }
+      ],
+      "distractors": [
+        "goodbye",
+        "sorry",
+        "thanks"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "hello",
+      "topics": [
+        "p2-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-her",
+      "word": "her",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-23",
+      "sense": {
+        "vi": "cô ấy; bà ấy",
+        "def_en": "used to refer to a woman or girl as the object of a verb or preposition"
+      },
+      "phrase": {
+        "en": "give her a call",
+        "vi": "gọi điện cho cô ấy"
+      },
+      "examples": [
+        {
+          "en": "I met her at the station.",
+          "vi": "Tôi đã gặp cô ấy ở nhà ga."
+        },
+        {
+          "en": "Please give her this message.",
+          "vi": "Vui lòng chuyển lời nhắn này cho cô ấy."
+        }
+      ],
+      "distractors": [
+        "him",
+        "them",
+        "us"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "her",
+      "topics": [
+        "p2-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-here",
+      "word": "here",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-23",
+      "sense": {
+        "vi": "ở đây",
+        "def_en": "in or to this place"
+      },
+      "phrase": {
+        "en": "come here",
+        "vi": "đến đây"
+      },
+      "examples": [
+        {
+          "en": "Please come here for a moment.",
+          "vi": "Vui lòng đến đây một lát."
+        },
+        {
+          "en": "I live near here.",
+          "vi": "Tôi sống gần đây."
+        }
+      ],
+      "distractors": [
+        "there",
+        "away",
+        "outside"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "here",
+      "topics": [
+        "p2-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-high",
+      "word": "high",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-23",
+      "sense": {
+        "vi": "cao",
+        "def_en": "having a large distance from the bottom to the top"
+      },
+      "phrase": {
+        "en": "high mountains",
+        "vi": "những ngọn núi cao"
+      },
+      "examples": [
+        {
+          "en": "The wall is too high to climb.",
+          "vi": "Bức tường quá cao để trèo qua."
+        },
+        {
+          "en": "They live in a high building.",
+          "vi": "Họ sống trong một tòa nhà cao."
+        }
+      ],
+      "distractors": [
+        "low",
+        "short",
+        "deep"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "high",
+      "topics": [
+        "p2-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-him",
+      "word": "him",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-23",
+      "sense": {
+        "vi": "anh ấy; ông ấy",
+        "def_en": "used to refer to a man or boy as the object of a verb or preposition"
+      },
+      "phrase": {
+        "en": "talk to him",
+        "vi": "nói chuyện với anh ấy"
+      },
+      "examples": [
+        {
+          "en": "I saw him outside the office.",
+          "vi": "Tôi nhìn thấy anh ấy bên ngoài văn phòng."
+        },
+        {
+          "en": "Can you help him with his English?",
+          "vi": "Bạn có thể giúp anh ấy học tiếng Anh không?"
+        }
+      ],
+      "distractors": [
+        "her",
+        "them",
+        "us"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "him",
+      "topics": [
+        "p2-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
