@@ -1,4 +1,4 @@
-// Build dữ liệu từ manifest + từng gói chủ đề vào src/data.js.
+// Build dữ liệu từ data/manifest.json + từng gói chủ đề vào src/data.js.
 // Giữ window.DATA và window.BANK để không phải sửa app.js.
 'use strict';
 const fs = require('fs');
