@@ -18345,11 +18345,11 @@
         "modal v.",
         "n."
       ],
-      "level": "A2",
+      "level": "A1",
       "source_text": "may modal v. A2 | May n. A1",
       "levels": [
-        "A2",
-        "A1"
+        "A1",
+        "A2"
       ]
     },
     {
@@ -20127,12 +20127,12 @@
         "n.",
         "v."
       ],
-      "level": "B1",
+      "level": "A1",
       "source_text": "nuclear adj. B1 number n. A1, v. A2",
       "levels": [
-        "B1",
         "A1",
-        "A2"
+        "A2",
+        "B1"
       ]
     },
     {
