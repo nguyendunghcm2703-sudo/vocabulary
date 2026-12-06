@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-30",
+    "dot": 2,
+    "title_vi": "Danh sách, thời gian và cuộc sống",
+    "title_en": "Lists, Time & Everyday Life",
+    "words": [
+      "w-lion",
+      "w-list",
+      "w-mile",
+      "w-million",
+      "w-minute",
+      "w-miss",
+      "w-mistake",
+      "w-model",
+      "w-modern",
+      "w-moment",
+      "w-monday",
+      "w-money",
+      "w-mouse",
+      "w-move",
+      "w-movie",
+      "w-museum",
+      "w-music",
+      "w-name",
+      "w-natural",
+      "w-neighbour"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-lion",
+      "word": "lion",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-30",
+      "sense": {
+        "vi": "sư tử",
+        "def_en": "a large wild animal of the cat family"
+      },
+      "phrase": {
+        "en": "a young lion",
+        "vi": "một con sư tử con"
+      },
+      "examples": [
+        {
+          "en": "We saw a lion at the zoo.",
+          "vi": "Chúng tôi nhìn thấy một con sư tử ở sở thú."
+        },
+        {
+          "en": "The lion rested under a tree.",
+          "vi": "Con sư tử nằm nghỉ dưới một cái cây."
+        }
+      ],
+      "distractors": [
+        "tiger",
+        "elephant",
+        "horse"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "lion",
+      "topics": [
+        "p2-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-list",
+      "word": "list",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-30",
+      "sense": {
+        "vi": "danh sách; liệt kê",
+        "def_en": "a set of names or things written or spoken one after another"
+      },
+      "phrase": {
+        "en": "make a list",
+        "vi": "lập danh sách"
+      },
+      "examples": [
+        {
+          "en": "I made a list of things to buy.",
+          "vi": "Tôi lập danh sách những thứ cần mua."
+        },
+        {
+          "en": "Please list the names in order.",
+          "vi": "Vui lòng liệt kê tên theo thứ tự."
+        }
+      ],
+      "distractors": [
+        "story",
+        "letter",
+        "picture"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "list",
+      "topics": [
+        "p2-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mile",
+      "word": "mile",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-30",
+      "sense": {
+        "vi": "dặm",
+        "def_en": "a unit of distance equal to 1,760 yards or about 1.6 kilometres"
+      },
+      "phrase": {
+        "en": "half a mile",
+        "vi": "nửa dặm"
+      },
+      "examples": [
+        {
+          "en": "The beach is about a mile away.",
+          "vi": "Bãi biển cách đây khoảng một dặm."
+        },
+        {
+          "en": "We walked a mile along the river.",
+          "vi": "Chúng tôi đi bộ một dặm dọc bờ sông."
+        }
+      ],
+      "distractors": [
+        "metre",
+        "minute",
+        "kilogram"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "mile",
+      "topics": [
+        "p2-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-million",
+      "word": "million",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-30",
+      "sense": {
+        "vi": "một triệu",
+        "def_en": "the number 1,000,000"
+      },
+      "phrase": {
+        "en": "a million people",
+        "vi": "một triệu người"
+      },
+      "examples": [
+        {
+          "en": "The city has over a million people.",
+          "vi": "Thành phố có hơn một triệu dân."
+        },
+        {
+          "en": "This video has a million views.",
+          "vi": "Video này có một triệu lượt xem."
+        }
+      ],
+      "distractors": [
+        "thousand",
+        "hundred",
+        "dozen"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "million",
+      "topics": [
+        "p2-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-minute",
+      "word": "minute",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-30",
+      "sense": {
+        "vi": "phút",
+        "def_en": "a unit of time equal to 60 seconds"
+      },
+      "phrase": {
+        "en": "wait a minute",
+        "vi": "đợi một phút"
+      },
+      "examples": [
+        {
+          "en": "Can you wait a minute?",
+          "vi": "Bạn có thể đợi một phút không?"
+        },
+        {
+          "en": "The train leaves in five minutes.",
+          "vi": "Tàu sẽ khởi hành sau năm phút."
+        }
+      ],
+      "distractors": [
+        "hour",
+        "day",
+        "week"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "minute",
+      "topics": [
+        "p2-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-miss",
+      "word": "miss",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-30",
+      "sense": {
+        "vi": "nhớ; bỏ lỡ; không gặp",
+        "def_en": "to feel sad because someone or something is not with you, or to fail to see or catch something"
+      },
+      "phrase": {
+        "en": "miss the bus",
+        "vi": "lỡ chuyến xe buýt"
+      },
+      "examples": [
+        {
+          "en": "I miss my friends when I'm away.",
+          "vi": "Tôi nhớ bạn bè khi đi xa."
+        },
+        {
+          "en": "Don't miss the last bus.",
+          "vi": "Đừng lỡ chuyến xe buýt cuối cùng."
+        }
+      ],
+      "distractors": [
+        "find",
+        "catch",
+        "meet"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "miss",
+      "topics": [
+        "p2-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mistake",
+      "word": "mistake",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-30",
+      "sense": {
+        "vi": "lỗi; sai lầm",
+        "def_en": "something that is not correct, or an action that is wrong"
+      },
+      "phrase": {
+        "en": "make a mistake",
+        "vi": "mắc lỗi"
+      },
+      "examples": [
+        {
+          "en": "I made a small mistake in the report.",
+          "vi": "Tôi mắc một lỗi nhỏ trong bản báo cáo."
+        },
+        {
+          "en": "Everyone makes mistakes sometimes.",
+          "vi": "Đôi khi ai cũng mắc lỗi."
+        }
+      ],
+      "distractors": [
+        "success",
+        "answer",
+        "plan"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "mistake",
+      "topics": [
+        "p2-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-model",
+      "word": "model",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-30",
+      "sense": {
+        "vi": "mô hình; mẫu; người mẫu",
+        "def_en": "a representation of something, or a person who shows clothes"
+      },
+      "phrase": {
+        "en": "a model of the city",
+        "vi": "mô hình thành phố"
+      },
+      "examples": [
+        {
+          "en": "The students built a model of a house.",
+          "vi": "Các học sinh làm mô hình một ngôi nhà."
+        },
+        {
+          "en": "She works as a fashion model.",
+          "vi": "Cô ấy làm người mẫu thời trang."
+        }
+      ],
+      "distractors": [
+        "original",
+        "reality",
+        "customer"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "model",
+      "topics": [
+        "p2-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-modern",
+      "word": "modern",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-30",
+      "sense": {
+        "vi": "hiện đại",
+        "def_en": "using or relating to the present time"
+      },
+      "phrase": {
+        "en": "modern technology",
+        "vi": "công nghệ hiện đại"
+      },
+      "examples": [
+        {
+          "en": "The library has modern computers.",
+          "vi": "Thư viện có máy tính hiện đại."
+        },
+        {
+          "en": "They live in a modern apartment.",
+          "vi": "Họ sống trong một căn hộ hiện đại."
+        }
+      ],
+      "distractors": [
+        "ancient",
+        "old-fashioned",
+        "traditional"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "modern",
+      "topics": [
+        "p2-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-moment",
+      "word": "moment",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-30",
+      "sense": {
+        "vi": "khoảnh khắc; lát nữa",
+        "def_en": "a very short period of time"
+      },
+      "phrase": {
+        "en": "just a moment",
+        "vi": "chờ một lát"
+      },
+      "examples": [
+        {
+          "en": "I'll be ready in a moment.",
+          "vi": "Tôi sẽ sẵn sàng ngay thôi."
+        },
+        {
+          "en": "We enjoyed every moment of the trip.",
+          "vi": "Chúng tôi tận hưởng từng khoảnh khắc của chuyến đi."
+        }
+      ],
+      "distractors": [
+        "century",
+        "year",
+        "season"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "moment",
+      "topics": [
+        "p2-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-monday",
+      "word": "Monday",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-30",
+      "sense": {
+        "vi": "thứ Hai",
+        "def_en": "the day of the week after Sunday"
+      },
+      "phrase": {
+        "en": "on Monday morning",
+        "vi": "vào sáng thứ Hai"
+      },
+      "examples": [
+        {
+          "en": "I have an English class on Monday.",
+          "vi": "Tôi có lớp tiếng Anh vào thứ Hai."
+        },
+        {
+          "en": "The office is closed on Monday.",
+          "vi": "Văn phòng đóng cửa vào thứ Hai."
+        }
+      ],
+      "distractors": [
+        "Sunday",
+        "Tuesday",
+        "Friday"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "monday",
+      "topics": [
+        "p2-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-money",
+      "word": "money",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-30",
+      "sense": {
+        "vi": "tiền",
+        "def_en": "what people use to buy and pay for things"
+      },
+      "phrase": {
+        "en": "save money",
+        "vi": "tiết kiệm tiền"
+      },
+      "examples": [
+        {
+          "en": "I need to save money for my trip.",
+          "vi": "Tôi cần tiết kiệm tiền cho chuyến đi."
+        },
+        {
+          "en": "How much money do you have?",
+          "vi": "Bạn có bao nhiêu tiền?"
+        }
+      ],
+      "distractors": [
+        "time",
+        "advice",
+        "weather"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "money",
+      "topics": [
+        "p2-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mouse",
+      "word": "mouse",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-30",
+      "sense": {
+        "vi": "con chuột; chuột máy tính",
+        "def_en": "a small animal with a long tail, or a device used to control a computer"
+      },
+      "phrase": {
+        "en": "a computer mouse",
+        "vi": "chuột máy tính"
+      },
+      "examples": [
+        {
+          "en": "The mouse is under the table.",
+          "vi": "Con chuột ở dưới bàn."
+        },
+        {
+          "en": "I need a new mouse for my computer.",
+          "vi": "Tôi cần một con chuột máy tính mới."
+        }
+      ],
+      "distractors": [
+        "rabbit",
+        "bird",
+        "fish"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "mouse",
+      "topics": [
+        "p2-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-move",
+      "word": "move",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-30",
+      "sense": {
+        "vi": "di chuyển; chuyển nhà",
+        "def_en": "to change position or go to another place"
+      },
+      "phrase": {
+        "en": "move to a new house",
+        "vi": "chuyển đến nhà mới"
+      },
+      "examples": [
+        {
+          "en": "We plan to move next month.",
+          "vi": "Chúng tôi dự định chuyển nhà vào tháng tới."
+        },
+        {
+          "en": "Please move your chair closer.",
+          "vi": "Vui lòng di chuyển ghế lại gần hơn."
+        }
+      ],
+      "distractors": [
+        "stay",
+        "stop",
+        "remain"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "move",
+      "topics": [
+        "p2-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-movie",
+      "word": "movie",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-30",
+      "sense": {
+        "vi": "phim",
+        "def_en": "a story shown on a screen, usually in a cinema or on television"
+      },
+      "phrase": {
+        "en": "watch a movie",
+        "vi": "xem phim"
+      },
+      "examples": [
+        {
+          "en": "We watched a movie last night.",
+          "vi": "Tối qua chúng tôi đã xem một bộ phim."
+        },
+        {
+          "en": "What's your favourite movie?",
+          "vi": "Bộ phim yêu thích của bạn là gì?"
+        }
+      ],
+      "distractors": [
+        "song",
+        "book",
+        "game"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "movie",
+      "topics": [
+        "p2-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-museum",
+      "word": "museum",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-30",
+      "sense": {
+        "vi": "bảo tàng",
+        "def_en": "a building where objects of historical, scientific or artistic interest are shown"
+      },
+      "phrase": {
+        "en": "visit a museum",
+        "vi": "tham quan bảo tàng"
+      },
+      "examples": [
+        {
+          "en": "The museum opens at ten.",
+          "vi": "Bảo tàng mở cửa lúc mười giờ."
+        },
+        {
+          "en": "We saw old paintings at the museum.",
+          "vi": "Chúng tôi xem những bức tranh cổ ở bảo tàng."
+        }
+      ],
+      "distractors": [
+        "stadium",
+        "airport",
+        "supermarket"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "museum",
+      "topics": [
+        "p2-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-music",
+      "word": "music",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-30",
+      "sense": {
+        "vi": "âm nhạc",
+        "def_en": "sounds arranged in a way that people enjoy listening to"
+      },
+      "phrase": {
+        "en": "listen to music",
+        "vi": "nghe nhạc"
+      },
+      "examples": [
+        {
+          "en": "I listen to music on the bus.",
+          "vi": "Tôi nghe nhạc trên xe buýt."
+        },
+        {
+          "en": "This music makes me feel calm.",
+          "vi": "Âm nhạc này khiến tôi cảm thấy bình yên."
+        }
+      ],
+      "distractors": [
+        "silence",
+        "noise",
+        "speech"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "music",
+      "topics": [
+        "p2-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-name",
+      "word": "name",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-30",
+      "sense": {
+        "vi": "tên; đặt tên",
+        "def_en": "the word or words used to identify a person, place or thing"
+      },
+      "phrase": {
+        "en": "What's your name?",
+        "vi": "Bạn tên là gì?"
+      },
+      "examples": [
+        {
+          "en": "Please write your full name here.",
+          "vi": "Vui lòng viết họ tên đầy đủ vào đây."
+        },
+        {
+          "en": "They named their dog Max.",
+          "vi": "Họ đặt tên cho chú chó là Max."
+        }
+      ],
+      "distractors": [
+        "number",
+        "address",
+        "age"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "name",
+      "topics": [
+        "p2-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-natural",
+      "word": "natural",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-30",
+      "sense": {
+        "vi": "tự nhiên; thuộc thiên nhiên",
+        "def_en": "existing in nature and not made by people"
+      },
+      "phrase": {
+        "en": "natural light",
+        "vi": "ánh sáng tự nhiên"
+      },
+      "examples": [
+        {
+          "en": "The area is famous for its natural beauty.",
+          "vi": "Khu vực này nổi tiếng với vẻ đẹp thiên nhiên."
+        },
+        {
+          "en": "This juice contains natural ingredients.",
+          "vi": "Nước ép này có các thành phần tự nhiên."
+        }
+      ],
+      "distractors": [
+        "artificial",
+        "plastic",
+        "false"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "natural",
+      "topics": [
+        "p2-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-neighbour",
+      "word": "neighbour",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-30",
+      "sense": {
+        "vi": "hàng xóm",
+        "def_en": "a person who lives near you"
+      },
+      "phrase": {
+        "en": "next-door neighbour",
+        "vi": "người hàng xóm bên cạnh"
+      },
+      "examples": [
+        {
+          "en": "Our neighbour is very helpful.",
+          "vi": "Người hàng xóm của chúng tôi rất nhiệt tình."
+        },
+        {
+          "en": "I met my new neighbour yesterday.",
+          "vi": "Hôm qua tôi đã gặp người hàng xóm mới."
+        }
+      ],
+      "distractors": [
+        "visitor",
+        "stranger",
+        "tourist"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "neighbour",
+      "topics": [
+        "p2-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
