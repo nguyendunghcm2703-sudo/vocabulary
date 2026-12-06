@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-20",
+    "dot": 3,
+    "title_vi": "Công việc, công nghệ và đời sống",
+    "title_en": "Work, Technology & Everyday Life",
+    "words": [
+      "w-dream",
+      "w-driving",
+      "w-drop",
+      "w-drug",
+      "w-dry",
+      "w-earn",
+      "w-earth",
+      "w-easily",
+      "w-education",
+      "w-effect",
+      "w-either",
+      "w-electric",
+      "w-electrical",
+      "w-electricity",
+      "w-electronic",
+      "w-employ",
+      "w-employee",
+      "w-employer",
+      "w-empty",
+      "w-ending"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-dream",
+      "word": "dream",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-20",
+      "sense": {
+        "vi": "giấc mơ; v. mơ",
+        "def_en": "a series of thoughts or images during sleep, or something you hope to achieve"
+      },
+      "phrase": {
+        "en": "have a dream",
+        "vi": "có một ước mơ"
+      },
+      "examples": [
+        {
+          "en": "I had a strange dream last night.",
+          "vi": "Tối qua tôi có một giấc mơ kỳ lạ."
+        },
+        {
+          "en": "Her dream is to become a teacher.",
+          "vi": "Ước mơ của cô ấy là trở thành giáo viên."
+        }
+      ],
+      "distractors": [
+        "reality",
+        "fact",
+        "memory"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "dream",
+      "topics": [
+        "p3-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-driving",
+      "word": "driving",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-20",
+      "sense": {
+        "vi": "việc lái xe",
+        "def_en": "the activity of controlling and operating a car"
+      },
+      "phrase": {
+        "en": "driving lesson",
+        "vi": "buổi học lái xe"
+      },
+      "examples": [
+        {
+          "en": "Driving in heavy rain requires extra care.",
+          "vi": "Lái xe dưới trời mưa lớn cần cẩn thận hơn."
+        },
+        {
+          "en": "He enjoys driving in the countryside.",
+          "vi": "Anh ấy thích lái xe ở vùng nông thôn."
+        }
+      ],
+      "distractors": [
+        "walking",
+        "flying",
+        "cycling"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "driving",
+      "topics": [
+        "p3-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-drop",
+      "word": "drop",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-20",
+      "sense": {
+        "vi": "làm rơi; thả; giảm; n. giọt",
+        "def_en": "to let something fall, or to become lower in amount or level"
+      },
+      "phrase": {
+        "en": "drop a glass",
+        "vi": "làm rơi một chiếc cốc"
+      },
+      "examples": [
+        {
+          "en": "Be careful not to drop your phone.",
+          "vi": "Hãy cẩn thận đừng làm rơi điện thoại."
+        },
+        {
+          "en": "Temperatures usually drop at night.",
+          "vi": "Nhiệt độ thường giảm vào ban đêm."
+        }
+      ],
+      "distractors": [
+        "lift",
+        "raise",
+        "catch"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "drop",
+      "topics": [
+        "p3-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-drug",
+      "word": "drug",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-20",
+      "sense": {
+        "vi": "thuốc; dược chất",
+        "def_en": "a substance used as a medicine or one that affects the body or mind"
+      },
+      "phrase": {
+        "en": "drug treatment",
+        "vi": "điều trị bằng thuốc"
+      },
+      "examples": [
+        {
+          "en": "The doctor explained the purpose of the drug.",
+          "vi": "Bác sĩ giải thích mục đích của loại thuốc này."
+        },
+        {
+          "en": "Some drugs are only available with a prescription.",
+          "vi": "Một số loại thuốc chỉ được bán khi có đơn của bác sĩ."
+        }
+      ],
+      "distractors": [
+        "food",
+        "furniture",
+        "clothing"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "drug",
+      "topics": [
+        "p3-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dry",
+      "word": "dry",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-20",
+      "sense": {
+        "vi": "khô; v. làm khô",
+        "def_en": "not wet or covered with water; to remove water from something"
+      },
+      "phrase": {
+        "en": "dry clothes",
+        "vi": "quần áo khô"
+      },
+      "examples": [
+        {
+          "en": "Leave the clothes outside so they can dry.",
+          "vi": "Hãy phơi quần áo bên ngoài để chúng khô."
+        },
+        {
+          "en": "The ground is very dry after weeks without rain.",
+          "vi": "Mặt đất rất khô sau nhiều tuần không mưa."
+        }
+      ],
+      "distractors": [
+        "wet",
+        "damp",
+        "soaked"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "dry",
+      "topics": [
+        "p3-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-earn",
+      "word": "earn",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-20",
+      "sense": {
+        "vi": "kiếm được; nhận được (tiền/lương)",
+        "def_en": "to receive money for work that you do"
+      },
+      "phrase": {
+        "en": "earn money",
+        "vi": "kiếm tiền"
+      },
+      "examples": [
+        {
+          "en": "She earns enough money to support herself.",
+          "vi": "Cô ấy kiếm đủ tiền để tự trang trải."
+        },
+        {
+          "en": "You can earn extra money by working at weekends.",
+          "vi": "Bạn có thể kiếm thêm tiền bằng cách làm việc vào cuối tuần."
+        }
+      ],
+      "distractors": [
+        "spend",
+        "borrow",
+        "owe"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "earn",
+      "topics": [
+        "p3-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-earth",
+      "word": "earth",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-20",
+      "sense": {
+        "vi": "Trái Đất; đất",
+        "def_en": "the planet on which we live, or the substance that covers the ground"
+      },
+      "phrase": {
+        "en": "planet Earth",
+        "vi": "hành tinh Trái Đất"
+      },
+      "examples": [
+        {
+          "en": "The Earth moves around the Sun.",
+          "vi": "Trái Đất quay quanh Mặt Trời."
+        },
+        {
+          "en": "The children planted seeds in the earth.",
+          "vi": "Bọn trẻ gieo hạt xuống đất."
+        }
+      ],
+      "distractors": [
+        "moon",
+        "star",
+        "sky"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "earth",
+      "topics": [
+        "p3-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-easily",
+      "word": "easily",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-20",
+      "sense": {
+        "vi": "dễ dàng",
+        "def_en": "without difficulty or effort"
+      },
+      "phrase": {
+        "en": "easily understand",
+        "vi": "dễ dàng hiểu"
+      },
+      "examples": [
+        {
+          "en": "You can easily find the station from here.",
+          "vi": "Từ đây bạn có thể dễ dàng tìm thấy nhà ga."
+        },
+        {
+          "en": "She learns new words easily.",
+          "vi": "Cô ấy học từ mới rất dễ dàng."
+        }
+      ],
+      "distractors": [
+        "hardly",
+        "carefully",
+        "rarely"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "easily",
+      "topics": [
+        "p3-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-education",
+      "word": "education",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-20",
+      "sense": {
+        "vi": "giáo dục; sự học tập",
+        "def_en": "the process of teaching and learning, especially in schools and colleges"
+      },
+      "phrase": {
+        "en": "higher education",
+        "vi": "giáo dục đại học"
+      },
+      "examples": [
+        {
+          "en": "Education can open up many opportunities.",
+          "vi": "Giáo dục có thể mở ra nhiều cơ hội."
+        },
+        {
+          "en": "The country is investing more in education.",
+          "vi": "Đất nước đang đầu tư nhiều hơn cho giáo dục."
+        }
+      ],
+      "distractors": [
+        "entertainment",
+        "employment",
+        "transport"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "education",
+      "topics": [
+        "p3-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-effect",
+      "word": "effect",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-20",
+      "sense": {
+        "vi": "tác động; ảnh hưởng; hiệu quả",
+        "def_en": "a change that is caused by an action or event"
+      },
+      "phrase": {
+        "en": "have an effect on",
+        "vi": "có ảnh hưởng đến"
+      },
+      "examples": [
+        {
+          "en": "The weather has a big effect on our plans.",
+          "vi": "Thời tiết ảnh hưởng lớn đến kế hoạch của chúng tôi."
+        },
+        {
+          "en": "The new rule had a positive effect on the team.",
+          "vi": "Quy định mới có tác động tích cực đến đội."
+        }
+      ],
+      "distractors": [
+        "cause",
+        "reason",
+        "choice"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "effect",
+      "topics": [
+        "p3-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-either",
+      "word": "either",
+      "pos": "det.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-20",
+      "sense": {
+        "vi": "một trong hai; bất kỳ bên nào trong hai",
+        "def_en": "used before two choices to mean one or the other"
+      },
+      "phrase": {
+        "en": "either option",
+        "vi": "một trong hai lựa chọn"
+      },
+      "examples": [
+        {
+          "en": "You can choose either colour.",
+          "vi": "Bạn có thể chọn một trong hai màu."
+        },
+        {
+          "en": "Either answer is acceptable.",
+          "vi": "Cả hai câu trả lời đều có thể chấp nhận được."
+        }
+      ],
+      "distractors": [
+        "neither",
+        "both",
+        "all"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "either",
+      "topics": [
+        "p3-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-electric",
+      "word": "electric",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-20",
+      "sense": {
+        "vi": "chạy bằng điện; thuộc về điện",
+        "def_en": "using electricity to work or relating to electricity"
+      },
+      "phrase": {
+        "en": "electric car",
+        "vi": "ô tô điện"
+      },
+      "examples": [
+        {
+          "en": "They bought an electric car last year.",
+          "vi": "Họ mua một chiếc ô tô điện vào năm ngoái."
+        },
+        {
+          "en": "The building has an electric heating system.",
+          "vi": "Tòa nhà có hệ thống sưởi bằng điện."
+        }
+      ],
+      "distractors": [
+        "manual",
+        "wooden",
+        "natural"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "electric",
+      "topics": [
+        "p3-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-electrical",
+      "word": "electrical",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-20",
+      "sense": {
+        "vi": "thuộc về điện; liên quan đến hệ thống điện",
+        "def_en": "relating to electricity or the equipment that uses it"
+      },
+      "phrase": {
+        "en": "electrical equipment",
+        "vi": "thiết bị điện"
+      },
+      "examples": [
+        {
+          "en": "Do not touch the electrical equipment with wet hands.",
+          "vi": "Đừng chạm vào thiết bị điện khi tay ướt."
+        },
+        {
+          "en": "The electrician checked the building's electrical system.",
+          "vi": "Thợ điện kiểm tra hệ thống điện của tòa nhà."
+        }
+      ],
+      "distractors": [
+        "musical",
+        "chemical",
+        "mechanical"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "electrical",
+      "topics": [
+        "p3-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-electricity",
+      "word": "electricity",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-20",
+      "sense": {
+        "vi": "điện; điện năng",
+        "def_en": "a form of energy used to provide light, heat and power"
+      },
+      "phrase": {
+        "en": "save electricity",
+        "vi": "tiết kiệm điện"
+      },
+      "examples": [
+        {
+          "en": "We should turn off lights to save electricity.",
+          "vi": "Chúng ta nên tắt đèn để tiết kiệm điện."
+        },
+        {
+          "en": "The storm caused a loss of electricity in the area.",
+          "vi": "Cơn bão khiến khu vực mất điện."
+        }
+      ],
+      "distractors": [
+        "water",
+        "sunlight",
+        "fuel"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "electricity",
+      "topics": [
+        "p3-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-electronic",
+      "word": "electronic",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-20",
+      "sense": {
+        "vi": "điện tử",
+        "def_en": "using or relating to equipment that works with electricity and small electronic parts"
+      },
+      "phrase": {
+        "en": "electronic device",
+        "vi": "thiết bị điện tử"
+      },
+      "examples": [
+        {
+          "en": "Most students use electronic dictionaries.",
+          "vi": "Hầu hết học sinh sử dụng từ điển điện tử."
+        },
+        {
+          "en": "The shop sells electronic equipment.",
+          "vi": "Cửa hàng bán thiết bị điện tử."
+        }
+      ],
+      "distractors": [
+        "wooden",
+        "paper",
+        "mechanical"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "electronic",
+      "topics": [
+        "p3-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-employ",
+      "word": "employ",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-20",
+      "sense": {
+        "vi": "thuê; tuyển dụng",
+        "def_en": "to give someone a paid job"
+      },
+      "phrase": {
+        "en": "employ new staff",
+        "vi": "tuyển nhân viên mới"
+      },
+      "examples": [
+        {
+          "en": "The company plans to employ ten more people.",
+          "vi": "Công ty dự định tuyển thêm mười người."
+        },
+        {
+          "en": "The hotel employs people from the local area.",
+          "vi": "Khách sạn tuyển dụng người dân trong khu vực."
+        }
+      ],
+      "distractors": [
+        "dismiss",
+        "retire",
+        "unemploy"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "employ",
+      "topics": [
+        "p3-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-employee",
+      "word": "employee",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-20",
+      "sense": {
+        "vi": "nhân viên; người lao động",
+        "def_en": "a person who is paid to work for an organization or another person"
+      },
+      "phrase": {
+        "en": "full-time employee",
+        "vi": "nhân viên toàn thời gian"
+      },
+      "examples": [
+        {
+          "en": "Every employee receives a work email address.",
+          "vi": "Mỗi nhân viên đều được cấp một địa chỉ email công việc."
+        },
+        {
+          "en": "The company has over fifty employees.",
+          "vi": "Công ty có hơn năm mươi nhân viên."
+        }
+      ],
+      "distractors": [
+        "employer",
+        "customer",
+        "visitor"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "employee",
+      "topics": [
+        "p3-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-employer",
+      "word": "employer",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-20",
+      "sense": {
+        "vi": "người sử dụng lao động; chủ lao động",
+        "def_en": "a person or organization that pays people to work for them"
+      },
+      "phrase": {
+        "en": "current employer",
+        "vi": "người sử dụng lao động hiện tại"
+      },
+      "examples": [
+        {
+          "en": "You should tell your employer if you need time off.",
+          "vi": "Bạn nên báo với người sử dụng lao động nếu cần nghỉ phép."
+        },
+        {
+          "en": "The employer provides training for new staff.",
+          "vi": "Chủ lao động cung cấp khóa đào tạo cho nhân viên mới."
+        }
+      ],
+      "distractors": [
+        "employee",
+        "applicant",
+        "colleague"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "employer",
+      "topics": [
+        "p3-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-empty",
+      "word": "empty",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-20",
+      "sense": {
+        "vi": "trống; rỗng; v. làm trống",
+        "def_en": "with nothing or nobody inside"
+      },
+      "phrase": {
+        "en": "empty bottle",
+        "vi": "chai rỗng"
+      },
+      "examples": [
+        {
+          "en": "The room was empty when we arrived.",
+          "vi": "Căn phòng trống khi chúng tôi đến."
+        },
+        {
+          "en": "Please empty the box before you move it.",
+          "vi": "Vui lòng lấy hết đồ trong hộp trước khi di chuyển nó."
+        }
+      ],
+      "distractors": [
+        "full",
+        "crowded",
+        "occupied"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "empty",
+      "topics": [
+        "p3-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ending",
+      "word": "ending",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-20",
+      "sense": {
+        "vi": "phần kết; kết thúc",
+        "def_en": "the final part of a story, event or period of time"
+      },
+      "phrase": {
+        "en": "happy ending",
+        "vi": "kết thúc có hậu"
+      },
+      "examples": [
+        {
+          "en": "The film has a surprising ending.",
+          "vi": "Bộ phim có một cái kết bất ngờ."
+        },
+        {
+          "en": "I liked the ending of the book.",
+          "vi": "Tôi thích phần kết của cuốn sách."
+        }
+      ],
+      "distractors": [
+        "beginning",
+        "opening",
+        "introduction"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "ending",
+      "topics": [
+        "p3-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
