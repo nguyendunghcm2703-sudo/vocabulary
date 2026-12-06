@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-12",
+    "dot": 2,
+    "title_vi": "Hành động và giao tiếp",
+    "title_en": "Actions and communication",
+    "words": [
+      "w-add",
+      "w-answer",
+      "w-ask",
+      "w-call",
+      "w-come",
+      "w-get",
+      "w-give",
+      "w-go",
+      "w-help",
+      "w-know",
+      "w-learn",
+      "w-look",
+      "w-make",
+      "w-need",
+      "w-play",
+      "w-read",
+      "w-say",
+      "w-see",
+      "w-speak",
+      "w-work"
+    ],
+    "theme": {
+      "h": 25,
+      "e": "🗣️"
+    }
+  },
+  "words": [
+    {
+      "id": "w-add",
+      "word": "add",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-12",
+      "sense": {
+        "vi": "thêm",
+        "def_en": "to put something with something else"
+      },
+      "phrase": {
+        "en": "add sugar",
+        "vi": "thêm đường"
+      },
+      "examples": [
+        {
+          "en": "Please add your name here.",
+          "vi": "Vui lòng ghi thêm tên của bạn vào đây."
+        },
+        {
+          "en": "Add some milk to the coffee.",
+          "vi": "Thêm một ít sữa vào cà phê."
+        }
+      ],
+      "distractors": [
+        "remove",
+        "open",
+        "close"
+      ],
+      "status": "draft",
+      "icon": "➕",
+      "normalized_word": "add",
+      "topics": [
+        "p2-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-answer",
+      "word": "answer",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-12",
+      "sense": {
+        "vi": "câu trả lời; trả lời",
+        "def_en": "to say or write something when someone asks you a question"
+      },
+      "phrase": {
+        "en": "answer a question",
+        "vi": "trả lời một câu hỏi"
+      },
+      "examples": [
+        {
+          "en": "Can you answer this question?",
+          "vi": "Bạn có thể trả lời câu hỏi này không?"
+        },
+        {
+          "en": "I don't know the answer.",
+          "vi": "Tôi không biết câu trả lời."
+        }
+      ],
+      "distractors": [
+        "ask",
+        "listen",
+        "repeat"
+      ],
+      "status": "draft",
+      "icon": "💬",
+      "normalized_word": "answer",
+      "topics": [
+        "p2-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ask",
+      "word": "ask",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-12",
+      "sense": {
+        "vi": "hỏi; yêu cầu",
+        "def_en": "to say something because you want information or help"
+      },
+      "phrase": {
+        "en": "ask a question",
+        "vi": "đặt câu hỏi"
+      },
+      "examples": [
+        {
+          "en": "May I ask you a question?",
+          "vi": "Tôi có thể hỏi bạn một câu không?"
+        },
+        {
+          "en": "She asked me for help.",
+          "vi": "Cô ấy nhờ tôi giúp đỡ."
+        }
+      ],
+      "distractors": [
+        "answer",
+        "tell",
+        "listen"
+      ],
+      "status": "draft",
+      "icon": "❓",
+      "normalized_word": "ask",
+      "topics": [
+        "p2-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-call",
+      "word": "call",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-12",
+      "sense": {
+        "vi": "gọi điện; gọi",
+        "def_en": "to phone someone"
+      },
+      "phrase": {
+        "en": "call my friend",
+        "vi": "gọi điện cho bạn tôi"
+      },
+      "examples": [
+        {
+          "en": "I'll call you tonight.",
+          "vi": "Tối nay tôi sẽ gọi cho bạn."
+        },
+        {
+          "en": "Please call me after work.",
+          "vi": "Vui lòng gọi cho tôi sau giờ làm."
+        }
+      ],
+      "distractors": [
+        "text",
+        "meet",
+        "visit"
+      ],
+      "status": "draft",
+      "icon": "📞",
+      "normalized_word": "call",
+      "topics": [
+        "p2-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-come",
+      "word": "come",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-12",
+      "sense": {
+        "vi": "đến; đi tới",
+        "def_en": "to move or travel to a place where the speaker is"
+      },
+      "phrase": {
+        "en": "come home",
+        "vi": "về nhà"
+      },
+      "examples": [
+        {
+          "en": "What time do you come home?",
+          "vi": "Bạn về nhà lúc mấy giờ?"
+        },
+        {
+          "en": "Come and sit with us.",
+          "vi": "Đến ngồi cùng chúng tôi nhé."
+        }
+      ],
+      "distractors": [
+        "go",
+        "leave",
+        "stay"
+      ],
+      "status": "draft",
+      "icon": "👋",
+      "normalized_word": "come",
+      "topics": [
+        "p2-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-get",
+      "word": "get",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-12",
+      "sense": {
+        "vi": "nhận; lấy; có được",
+        "def_en": "to receive or obtain something"
+      },
+      "phrase": {
+        "en": "get a message",
+        "vi": "nhận một tin nhắn"
+      },
+      "examples": [
+        {
+          "en": "Did you get my email?",
+          "vi": "Bạn đã nhận được email của tôi chưa?"
+        },
+        {
+          "en": "I get the bus to work.",
+          "vi": "Tôi đi làm bằng xe buýt."
+        }
+      ],
+      "distractors": [
+        "give",
+        "take",
+        "make"
+      ],
+      "status": "draft",
+      "icon": "📥",
+      "normalized_word": "get",
+      "topics": [
+        "p2-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-give",
+      "word": "give",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-12",
+      "sense": {
+        "vi": "đưa; cho; tặng",
+        "def_en": "to let someone have something"
+      },
+      "phrase": {
+        "en": "give me a hand",
+        "vi": "giúp tôi một tay"
+      },
+      "examples": [
+        {
+          "en": "Please give me your phone number.",
+          "vi": "Vui lòng cho tôi số điện thoại của bạn."
+        },
+        {
+          "en": "He gave her a present.",
+          "vi": "Anh ấy tặng cô ấy một món quà."
+        }
+      ],
+      "distractors": [
+        "take",
+        "bring",
+        "show"
+      ],
+      "status": "draft",
+      "icon": "🎁",
+      "normalized_word": "give",
+      "topics": [
+        "p2-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-go",
+      "word": "go",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-12",
+      "sense": {
+        "vi": "đi",
+        "def_en": "to move or travel from one place to another"
+      },
+      "phrase": {
+        "en": "go to school",
+        "vi": "đi học"
+      },
+      "examples": [
+        {
+          "en": "We go to school by bus.",
+          "vi": "Chúng tôi đi học bằng xe buýt."
+        },
+        {
+          "en": "I want to go home now.",
+          "vi": "Bây giờ tôi muốn về nhà."
+        }
+      ],
+      "distractors": [
+        "come",
+        "stay",
+        "leave"
+      ],
+      "status": "draft",
+      "icon": "🚶",
+      "normalized_word": "go",
+      "topics": [
+        "p2-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-help",
+      "word": "help",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-12",
+      "sense": {
+        "vi": "giúp đỡ",
+        "def_en": "to make it easier for someone to do something"
+      },
+      "phrase": {
+        "en": "help my parents",
+        "vi": "giúp bố mẹ"
+      },
+      "examples": [
+        {
+          "en": "Can you help me with this bag?",
+          "vi": "Bạn có thể giúp tôi với chiếc túi này không?"
+        },
+        {
+          "en": "My brother helps me study English.",
+          "vi": "Anh trai tôi giúp tôi học tiếng Anh."
+        }
+      ],
+      "distractors": [
+        "ask",
+        "teach",
+        "call"
+      ],
+      "status": "draft",
+      "icon": "🤝",
+      "normalized_word": "help",
+      "topics": [
+        "p2-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-know",
+      "word": "know",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-12",
+      "sense": {
+        "vi": "biết",
+        "def_en": "to have information or understanding about something"
+      },
+      "phrase": {
+        "en": "know the answer",
+        "vi": "biết câu trả lời"
+      },
+      "examples": [
+        {
+          "en": "Do you know her name?",
+          "vi": "Bạn có biết tên cô ấy không?"
+        },
+        {
+          "en": "I know this place.",
+          "vi": "Tôi biết nơi này."
+        }
+      ],
+      "distractors": [
+        "learn",
+        "think",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "🧠",
+      "normalized_word": "know",
+      "topics": [
+        "p2-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-learn",
+      "word": "learn",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-12",
+      "sense": {
+        "vi": "học; tiếp thu",
+        "def_en": "to get knowledge or a new skill"
+      },
+      "phrase": {
+        "en": "learn English",
+        "vi": "học tiếng Anh"
+      },
+      "examples": [
+        {
+          "en": "I want to learn English.",
+          "vi": "Tôi muốn học tiếng Anh."
+        },
+        {
+          "en": "Children learn new words at school.",
+          "vi": "Trẻ em học từ mới ở trường."
+        }
+      ],
+      "distractors": [
+        "teach",
+        "remember",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📚",
+      "normalized_word": "learn",
+      "topics": [
+        "p2-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-look",
+      "word": "look",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-12",
+      "sense": {
+        "vi": "nhìn; ngắm",
+        "def_en": "to direct your eyes towards something"
+      },
+      "phrase": {
+        "en": "look at the picture",
+        "vi": "nhìn vào bức tranh"
+      },
+      "examples": [
+        {
+          "en": "Look at this photo.",
+          "vi": "Hãy nhìn bức ảnh này."
+        },
+        {
+          "en": "She looked out of the window.",
+          "vi": "Cô ấy nhìn ra ngoài cửa sổ."
+        }
+      ],
+      "distractors": [
+        "see",
+        "watch",
+        "find"
+      ],
+      "status": "draft",
+      "icon": "👀",
+      "normalized_word": "look",
+      "topics": [
+        "p2-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-make",
+      "word": "make",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-12",
+      "sense": {
+        "vi": "làm; tạo ra",
+        "def_en": "to create or produce something"
+      },
+      "phrase": {
+        "en": "make a cake",
+        "vi": "làm bánh"
+      },
+      "examples": [
+        {
+          "en": "Let's make dinner together.",
+          "vi": "Chúng ta cùng nấu bữa tối nhé."
+        },
+        {
+          "en": "He makes toys for children.",
+          "vi": "Anh ấy làm đồ chơi cho trẻ em."
+        }
+      ],
+      "distractors": [
+        "do",
+        "build",
+        "buy"
+      ],
+      "status": "draft",
+      "icon": "🛠️",
+      "normalized_word": "make",
+      "topics": [
+        "p2-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-need",
+      "word": "need",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-12",
+      "sense": {
+        "vi": "cần",
+        "def_en": "to have to have something or do something"
+      },
+      "phrase": {
+        "en": "need some help",
+        "vi": "cần một chút giúp đỡ"
+      },
+      "examples": [
+        {
+          "en": "I need a glass of water.",
+          "vi": "Tôi cần một cốc nước."
+        },
+        {
+          "en": "Do we need to leave now?",
+          "vi": "Chúng ta có cần rời đi ngay không?"
+        }
+      ],
+      "distractors": [
+        "want",
+        "like",
+        "have"
+      ],
+      "status": "draft",
+      "icon": "🧩",
+      "normalized_word": "need",
+      "topics": [
+        "p2-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-play",
+      "word": "play",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-12",
+      "sense": {
+        "vi": "chơi",
+        "def_en": "to do an activity or sport for enjoyment"
+      },
+      "phrase": {
+        "en": "play football",
+        "vi": "chơi bóng đá"
+      },
+      "examples": [
+        {
+          "en": "The children play in the park.",
+          "vi": "Bọn trẻ chơi trong công viên."
+        },
+        {
+          "en": "Do you play the piano?",
+          "vi": "Bạn có chơi đàn piano không?"
+        }
+      ],
+      "distractors": [
+        "work",
+        "read",
+        "watch"
+      ],
+      "status": "draft",
+      "icon": "⚽",
+      "normalized_word": "play",
+      "topics": [
+        "p2-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-read",
+      "word": "read",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-12",
+      "sense": {
+        "vi": "đọc",
+        "def_en": "to look at written words and understand them"
+      },
+      "phrase": {
+        "en": "read a book",
+        "vi": "đọc sách"
+      },
+      "examples": [
+        {
+          "en": "I read a book every night.",
+          "vi": "Tôi đọc sách mỗi tối."
+        },
+        {
+          "en": "Can you read this message?",
+          "vi": "Bạn có thể đọc tin nhắn này không?"
+        }
+      ],
+      "distractors": [
+        "write",
+        "listen",
+        "speak"
+      ],
+      "status": "draft",
+      "icon": "📖",
+      "normalized_word": "read",
+      "topics": [
+        "p2-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-say",
+      "word": "say",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-12",
+      "sense": {
+        "vi": "nói; bảo",
+        "def_en": "to speak words or express something using words"
+      },
+      "phrase": {
+        "en": "say hello",
+        "vi": "nói lời chào"
+      },
+      "examples": [
+        {
+          "en": "What did you say?",
+          "vi": "Bạn vừa nói gì?"
+        },
+        {
+          "en": "Please say your name slowly.",
+          "vi": "Vui lòng nói tên bạn chậm thôi."
+        }
+      ],
+      "distractors": [
+        "tell",
+        "ask",
+        "listen"
+      ],
+      "status": "draft",
+      "icon": "🗣️",
+      "normalized_word": "say",
+      "topics": [
+        "p2-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-see",
+      "word": "see",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-12",
+      "sense": {
+        "vi": "nhìn thấy; gặp",
+        "def_en": "to notice something with your eyes"
+      },
+      "phrase": {
+        "en": "see a bird",
+        "vi": "nhìn thấy một con chim"
+      },
+      "examples": [
+        {
+          "en": "I can see the sea from here.",
+          "vi": "Tôi có thể nhìn thấy biển từ đây."
+        },
+        {
+          "en": "See you tomorrow.",
+          "vi": "Hẹn gặp bạn ngày mai."
+        }
+      ],
+      "distractors": [
+        "look",
+        "watch",
+        "hear"
+      ],
+      "status": "draft",
+      "icon": "👁️",
+      "normalized_word": "see",
+      "topics": [
+        "p2-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-speak",
+      "word": "speak",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-12",
+      "sense": {
+        "vi": "nói; trò chuyện",
+        "def_en": "to talk to someone using words"
+      },
+      "phrase": {
+        "en": "speak English",
+        "vi": "nói tiếng Anh"
+      },
+      "examples": [
+        {
+          "en": "She speaks English at work.",
+          "vi": "Cô ấy nói tiếng Anh ở nơi làm việc."
+        },
+        {
+          "en": "Can I speak to Anna?",
+          "vi": "Tôi có thể nói chuyện với Anna không?"
+        }
+      ],
+      "distractors": [
+        "listen",
+        "write",
+        "read"
+      ],
+      "status": "draft",
+      "icon": "🎤",
+      "normalized_word": "speak",
+      "topics": [
+        "p2-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-work",
+      "word": "work",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-12",
+      "sense": {
+        "vi": "làm việc",
+        "def_en": "to do a job or task"
+      },
+      "phrase": {
+        "en": "work from home",
+        "vi": "làm việc tại nhà"
+      },
+      "examples": [
+        {
+          "en": "My father works in a hospital.",
+          "vi": "Bố tôi làm việc ở bệnh viện."
+        },
+        {
+          "en": "I work from Monday to Friday.",
+          "vi": "Tôi làm việc từ thứ Hai đến thứ Sáu."
+        }
+      ],
+      "distractors": [
+        "rest",
+        "play",
+        "study"
+      ],
+      "status": "draft",
+      "icon": "💼",
+      "normalized_word": "work",
+      "topics": [
+        "p2-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
