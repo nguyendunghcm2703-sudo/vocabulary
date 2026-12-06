@@ -912,6 +912,40 @@
       },
       "file": "packs/p2-25.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-26",
+      "dot": 2,
+      "title_vi": "Gia đình, sức khỏe và giao tiếp",
+      "title_en": "Family, Health & Everyday Communication",
+      "words": [
+        "w-grandmother",
+        "w-grandparent",
+        "w-grey",
+        "w-gym",
+        "w-hate",
+        "w-have-to",
+        "w-healthy",
+        "w-hey",
+        "w-hi",
+        "w-his",
+        "w-hobby",
+        "w-homework",
+        "w-hope",
+        "w-hospital",
+        "w-hot",
+        "w-how",
+        "w-however",
+        "w-hundred",
+        "w-ice",
+        "w-ice-cream"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "📘"
+      },
+      "file": "packs/p2-26.json",
+      "word_count": 20
     }
   ]
 }
