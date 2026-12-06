@@ -707,6 +707,40 @@
       },
       "file": "packs/p2-19.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-20",
+      "dot": 2,
+      "title_vi": "Mô tả và sinh hoạt hằng ngày",
+      "title_en": "Descriptions and daily life",
+      "words": [
+        "w-describe",
+        "w-design",
+        "w-desk",
+        "w-detail",
+        "w-difficult",
+        "w-dirty",
+        "w-dog",
+        "w-dollar",
+        "w-down",
+        "w-draw",
+        "w-dress",
+        "w-drive",
+        "w-during",
+        "w-each",
+        "w-early",
+        "w-east",
+        "w-easy",
+        "w-eighteen",
+        "w-eighty",
+        "w-elephant"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "📝"
+      },
+      "file": "packs/p2-20.json",
+      "word_count": 20
     }
   ]
 }
