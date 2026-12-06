@@ -23,7 +23,7 @@
       "w-dance",
       "w-dark",
       "w-date",
-      "w-daughter",
+      "w-dear",
       "w-delicious"
     ],
     "theme": {
@@ -753,38 +753,38 @@
       "frequency": null
     },
     {
-      "id": "w-daughter",
-      "word": "daughter",
-      "pos": "n.",
+      "id": "w-dear",
+      "word": "dear",
+      "pos": "adj.",
       "level": "A1",
       "dot": 2,
       "pack": "p2-19",
       "sense": {
-        "vi": "con gái",
-        "def_en": "a person's female child"
+        "vi": "thân mến; quý mến",
+        "def_en": "used when speaking or writing politely to someone you know"
       },
       "phrase": {
-        "en": "their daughter",
-        "vi": "con gái của họ"
+        "en": "Dear Anna",
+        "vi": "Anna thân mến"
       },
       "examples": [
         {
-          "en": "Their daughter is studying at university.",
-          "vi": "Con gái họ đang học đại học."
+          "en": "Dear Mr Brown, thank you for your letter.",
+          "vi": "Thưa ông Brown, cảm ơn ông vì lá thư."
         },
         {
-          "en": "My daughter loves reading stories.",
-          "vi": "Con gái tôi thích đọc truyện."
+          "en": "She's a dear friend of mine.",
+          "vi": "Cô ấy là một người bạn thân thiết của tôi."
         }
       ],
       "distractors": [
-        "son",
-        "father",
-        "uncle"
+        "strange",
+        "rude",
+        "distant"
       ],
       "status": "draft",
       "icon": "📘",
-      "normalized_word": "daughter",
+      "normalized_word": "dear",
       "topics": [
         "p2-19"
       ],
