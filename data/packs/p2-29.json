@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-29",
+    "dot": 2,
+    "title_vi": "Địa điểm, giao tiếp và hoạt động",
+    "title_en": "Places, Communication & Activities",
+    "words": [
+      "w-machine",
+      "w-magazine",
+      "w-main",
+      "w-many",
+      "w-map",
+      "w-march",
+      "w-market",
+      "w-married",
+      "w-match",
+      "w-maybe",
+      "w-me",
+      "w-mean",
+      "w-meaning",
+      "w-meet",
+      "w-meeting",
+      "w-member",
+      "w-menu",
+      "w-message",
+      "w-metre",
+      "w-midnight"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-machine",
+      "word": "machine",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-29",
+      "sense": {
+        "vi": "máy móc; máy",
+        "def_en": "a piece of equipment that uses power to do a particular job"
+      },
+      "phrase": {
+        "en": "washing machine",
+        "vi": "máy giặt"
+      },
+      "examples": [
+        {
+          "en": "This machine makes coffee.",
+          "vi": "Chiếc máy này pha cà phê."
+        },
+        {
+          "en": "The washing machine is in the kitchen.",
+          "vi": "Máy giặt ở trong bếp."
+        }
+      ],
+      "distractors": [
+        "tool",
+        "device",
+        "furniture"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "machine",
+      "topics": [
+        "p2-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-magazine",
+      "word": "magazine",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-29",
+      "sense": {
+        "vi": "tạp chí",
+        "def_en": "a type of large, thin book with articles and pictures, published regularly"
+      },
+      "phrase": {
+        "en": "read a magazine",
+        "vi": "đọc tạp chí"
+      },
+      "examples": [
+        {
+          "en": "I read a travel magazine on the train.",
+          "vi": "Tôi đọc một tạp chí du lịch trên tàu."
+        },
+        {
+          "en": "She writes articles for a magazine.",
+          "vi": "Cô ấy viết bài cho một tạp chí."
+        }
+      ],
+      "distractors": [
+        "newspaper",
+        "dictionary",
+        "notebook"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "magazine",
+      "topics": [
+        "p2-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-main",
+      "word": "main",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-29",
+      "sense": {
+        "vi": "chính; chủ yếu",
+        "def_en": "more important than anything else"
+      },
+      "phrase": {
+        "en": "the main reason",
+        "vi": "lý do chính"
+      },
+      "examples": [
+        {
+          "en": "What's the main idea of the story?",
+          "vi": "Ý chính của câu chuyện là gì?"
+        },
+        {
+          "en": "The main entrance is on the left.",
+          "vi": "Lối vào chính ở bên trái."
+        }
+      ],
+      "distractors": [
+        "minor",
+        "extra",
+        "final"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "main",
+      "topics": [
+        "p2-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-many",
+      "word": "many",
+      "pos": "det.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-29",
+      "sense": {
+        "vi": "nhiều",
+        "def_en": "a large number of people or things"
+      },
+      "phrase": {
+        "en": "many people",
+        "vi": "nhiều người"
+      },
+      "examples": [
+        {
+          "en": "How many people are coming?",
+          "vi": "Có bao nhiêu người sẽ đến?"
+        },
+        {
+          "en": "I don't have many free evenings.",
+          "vi": "Tôi không có nhiều buổi tối rảnh."
+        }
+      ],
+      "distractors": [
+        "few",
+        "little",
+        "one"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "many",
+      "topics": [
+        "p2-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-map",
+      "word": "map",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-29",
+      "sense": {
+        "vi": "bản đồ",
+        "def_en": "a drawing that shows places, roads or areas"
+      },
+      "phrase": {
+        "en": "look at the map",
+        "vi": "xem bản đồ"
+      },
+      "examples": [
+        {
+          "en": "Can you show me on the map?",
+          "vi": "Bạn có thể chỉ cho tôi trên bản đồ không?"
+        },
+        {
+          "en": "We used a map to find the hotel.",
+          "vi": "Chúng tôi dùng bản đồ để tìm khách sạn."
+        }
+      ],
+      "distractors": [
+        "menu",
+        "letter",
+        "photo"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "map",
+      "topics": [
+        "p2-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-march",
+      "word": "March",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-29",
+      "sense": {
+        "vi": "tháng Ba",
+        "def_en": "the third month of the year"
+      },
+      "phrase": {
+        "en": "in March",
+        "vi": "vào tháng Ba"
+      },
+      "examples": [
+        {
+          "en": "The weather gets warmer in March.",
+          "vi": "Thời tiết trở nên ấm hơn vào tháng Ba."
+        },
+        {
+          "en": "Our course finishes in March.",
+          "vi": "Khóa học của chúng tôi kết thúc vào tháng Ba."
+        }
+      ],
+      "distractors": [
+        "May",
+        "April",
+        "June"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "march",
+      "topics": [
+        "p2-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-market",
+      "word": "market",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-29",
+      "sense": {
+        "vi": "chợ; thị trường",
+        "def_en": "a place where people buy and sell things"
+      },
+      "phrase": {
+        "en": "go to the market",
+        "vi": "đi chợ"
+      },
+      "examples": [
+        {
+          "en": "The market is busy on Sunday morning.",
+          "vi": "Chợ đông đúc vào sáng Chủ nhật."
+        },
+        {
+          "en": "They sell fresh fruit at the market.",
+          "vi": "Họ bán trái cây tươi ở chợ."
+        }
+      ],
+      "distractors": [
+        "museum",
+        "station",
+        "hospital"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "market",
+      "topics": [
+        "p2-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-married",
+      "word": "married",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-29",
+      "sense": {
+        "vi": "đã kết hôn",
+        "def_en": "having a husband or wife"
+      },
+      "phrase": {
+        "en": "get married",
+        "vi": "kết hôn"
+      },
+      "examples": [
+        {
+          "en": "They have been married for ten years.",
+          "vi": "Họ đã kết hôn được mười năm."
+        },
+        {
+          "en": "Is your brother married?",
+          "vi": "Anh trai/em trai bạn đã kết hôn chưa?"
+        }
+      ],
+      "distractors": [
+        "single",
+        "young",
+        "lonely"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "married",
+      "topics": [
+        "p2-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-match",
+      "word": "match",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-29",
+      "sense": {
+        "vi": "trận đấu; sự phù hợp",
+        "def_en": "a sports competition, or something that is suitable for another thing"
+      },
+      "phrase": {
+        "en": "a football match",
+        "vi": "một trận bóng đá"
+      },
+      "examples": [
+        {
+          "en": "We watched the match together.",
+          "vi": "Chúng tôi cùng xem trận đấu."
+        },
+        {
+          "en": "This colour is a good match for your room.",
+          "vi": "Màu này rất hợp với căn phòng của bạn."
+        }
+      ],
+      "distractors": [
+        "practice",
+        "lesson",
+        "training"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "match",
+      "topics": [
+        "p2-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-maybe",
+      "word": "maybe",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-29",
+      "sense": {
+        "vi": "có lẽ; có thể",
+        "def_en": "used to show that something is possible but not certain"
+      },
+      "phrase": {
+        "en": "maybe tomorrow",
+        "vi": "có lẽ vào ngày mai"
+      },
+      "examples": [
+        {
+          "en": "Maybe we can meet next week.",
+          "vi": "Có lẽ chúng ta có thể gặp nhau tuần tới."
+        },
+        {
+          "en": "Maybe he is still at work.",
+          "vi": "Có thể anh ấy vẫn đang ở chỗ làm."
+        }
+      ],
+      "distractors": [
+        "certainly",
+        "never",
+        "always"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "maybe",
+      "topics": [
+        "p2-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-me",
+      "word": "me",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-29",
+      "sense": {
+        "vi": "tôi; mình",
+        "def_en": "the person speaking or writing, used as the object of a verb or preposition"
+      },
+      "phrase": {
+        "en": "tell me",
+        "vi": "nói cho tôi biết"
+      },
+      "examples": [
+        {
+          "en": "Please give me your email address.",
+          "vi": "Vui lòng cho tôi địa chỉ email của bạn."
+        },
+        {
+          "en": "Can you wait for me here?",
+          "vi": "Bạn có thể đợi tôi ở đây không?"
+        }
+      ],
+      "distractors": [
+        "you",
+        "him",
+        "her"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "me",
+      "topics": [
+        "p2-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mean",
+      "word": "mean",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-29",
+      "sense": {
+        "vi": "có nghĩa là; muốn nói",
+        "def_en": "to have a particular meaning or intention"
+      },
+      "phrase": {
+        "en": "What do you mean?",
+        "vi": "Ý bạn là gì?"
+      },
+      "examples": [
+        {
+          "en": "What does this word mean?",
+          "vi": "Từ này có nghĩa là gì?"
+        },
+        {
+          "en": "I didn't mean to upset you.",
+          "vi": "Tôi không có ý làm bạn buồn."
+        }
+      ],
+      "distractors": [
+        "ask",
+        "answer",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "mean",
+      "topics": [
+        "p2-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-meaning",
+      "word": "meaning",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-29",
+      "sense": {
+        "vi": "ý nghĩa",
+        "def_en": "what a word, sign or action expresses"
+      },
+      "phrase": {
+        "en": "the meaning of a word",
+        "vi": "nghĩa của một từ"
+      },
+      "examples": [
+        {
+          "en": "Can you explain the meaning of this sentence?",
+          "vi": "Bạn có thể giải thích nghĩa của câu này không?"
+        },
+        {
+          "en": "The word has a different meaning here.",
+          "vi": "Từ này có nghĩa khác ở đây."
+        }
+      ],
+      "distractors": [
+        "spelling",
+        "sound",
+        "letter"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "meaning",
+      "topics": [
+        "p2-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-meet",
+      "word": "meet",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-29",
+      "sense": {
+        "vi": "gặp; gặp gỡ",
+        "def_en": "to see and speak to someone"
+      },
+      "phrase": {
+        "en": "meet a friend",
+        "vi": "gặp một người bạn"
+      },
+      "examples": [
+        {
+          "en": "Let's meet outside the station.",
+          "vi": "Hãy gặp nhau bên ngoài nhà ga."
+        },
+        {
+          "en": "I hope to meet your family soon.",
+          "vi": "Tôi hy vọng sớm được gặp gia đình bạn."
+        }
+      ],
+      "distractors": [
+        "leave",
+        "avoid",
+        "miss"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "meet",
+      "topics": [
+        "p2-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-meeting",
+      "word": "meeting",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-29",
+      "sense": {
+        "vi": "cuộc họp; buổi gặp",
+        "def_en": "an event where people come together to discuss something"
+      },
+      "phrase": {
+        "en": "attend a meeting",
+        "vi": "tham dự một cuộc họp"
+      },
+      "examples": [
+        {
+          "en": "The meeting starts at ten.",
+          "vi": "Cuộc họp bắt đầu lúc mười giờ."
+        },
+        {
+          "en": "I have a meeting with my manager today.",
+          "vi": "Hôm nay tôi có cuộc họp với quản lý."
+        }
+      ],
+      "distractors": [
+        "holiday",
+        "journey",
+        "lesson"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "meeting",
+      "topics": [
+        "p2-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-member",
+      "word": "member",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-29",
+      "sense": {
+        "vi": "thành viên",
+        "def_en": "a person who belongs to a group or organization"
+      },
+      "phrase": {
+        "en": "a team member",
+        "vi": "một thành viên trong đội"
+      },
+      "examples": [
+        {
+          "en": "Every member has a different role.",
+          "vi": "Mỗi thành viên có một vai trò khác nhau."
+        },
+        {
+          "en": "She is a member of our club.",
+          "vi": "Cô ấy là thành viên câu lạc bộ của chúng tôi."
+        }
+      ],
+      "distractors": [
+        "visitor",
+        "customer",
+        "stranger"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "member",
+      "topics": [
+        "p2-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-menu",
+      "word": "menu",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-29",
+      "sense": {
+        "vi": "thực đơn",
+        "def_en": "a list of food and drinks available in a restaurant"
+      },
+      "phrase": {
+        "en": "the lunch menu",
+        "vi": "thực đơn bữa trưa"
+      },
+      "examples": [
+        {
+          "en": "Could I see the menu, please?",
+          "vi": "Cho tôi xem thực đơn được không?"
+        },
+        {
+          "en": "The restaurant has a lunch menu.",
+          "vi": "Nhà hàng có thực đơn bữa trưa."
+        }
+      ],
+      "distractors": [
+        "map",
+        "magazine",
+        "message"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "menu",
+      "topics": [
+        "p2-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-message",
+      "word": "message",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-29",
+      "sense": {
+        "vi": "tin nhắn; thông điệp",
+        "def_en": "a piece of information sent to someone"
+      },
+      "phrase": {
+        "en": "send a message",
+        "vi": "gửi tin nhắn"
+      },
+      "examples": [
+        {
+          "en": "I left you a message this morning.",
+          "vi": "Tôi đã để lại tin nhắn cho bạn sáng nay."
+        },
+        {
+          "en": "Did you get my message?",
+          "vi": "Bạn đã nhận được tin nhắn của tôi chưa?"
+        }
+      ],
+      "distractors": [
+        "meeting",
+        "letter",
+        "menu"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "message",
+      "topics": [
+        "p2-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-metre",
+      "word": "metre",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-29",
+      "sense": {
+        "vi": "mét",
+        "def_en": "a unit of length equal to 100 centimetres"
+      },
+      "phrase": {
+        "en": "one metre long",
+        "vi": "dài một mét"
+      },
+      "examples": [
+        {
+          "en": "The table is one metre wide.",
+          "vi": "Chiếc bàn rộng một mét."
+        },
+        {
+          "en": "The shop is only fifty metres away.",
+          "vi": "Cửa hàng chỉ cách đây năm mươi mét."
+        }
+      ],
+      "distractors": [
+        "kilogram",
+        "litre",
+        "minute"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "metre",
+      "topics": [
+        "p2-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-midnight",
+      "word": "midnight",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-29",
+      "sense": {
+        "vi": "nửa đêm",
+        "def_en": "twelve o'clock at night"
+      },
+      "phrase": {
+        "en": "at midnight",
+        "vi": "vào lúc nửa đêm"
+      },
+      "examples": [
+        {
+          "en": "The train arrives just after midnight.",
+          "vi": "Chuyến tàu đến ngay sau nửa đêm."
+        },
+        {
+          "en": "I usually go to bed before midnight.",
+          "vi": "Tôi thường đi ngủ trước nửa đêm."
+        }
+      ],
+      "distractors": [
+        "midday",
+        "morning",
+        "afternoon"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "midnight",
+      "topics": [
+        "p2-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
