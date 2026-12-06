@@ -53,5 +53,5 @@ console.log('Còn thiếu: phonetic', miss('phonetic'), '· audio', miss('audio'
 console.log('Nháp chưa duyệt (nghĩa/cụm/ví dụ):', W.filter(w => w.status === 'draft').length);
 const lv = {}; W.forEach(w => lv[w.level] = (lv[w.level] || 0) + 1);
 console.log('Theo level:', JSON.stringify(lv));
-console.log(err.length ? 'LỖI (' + err.length + '):\\n' + err.join('\\n') : 'Không có lỗi cấu trúc.');
+console.log(err.length ? 'LỖI (' + err.length + '):\n' + err.join('\n') : 'Không có lỗi cấu trúc.');
 process.exit(err.length ? 1 : 0);
