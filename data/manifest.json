@@ -2287,6 +2287,40 @@
       },
       "file": "packs/p3-24.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-25",
+      "dot": 3,
+      "title_vi": "Thói quen, sức khỏe và hoạt động",
+      "title_en": "Habits, Health & Activities",
+      "words": [
+        "w-habit",
+        "w-hall",
+        "w-happily",
+        "w-headache",
+        "w-heart",
+        "w-heat",
+        "w-heavy",
+        "w-height",
+        "w-helpful",
+        "w-hero",
+        "w-hers",
+        "w-herself",
+        "w-hide",
+        "w-hike",
+        "w-hill",
+        "w-himself",
+        "w-hit",
+        "w-hockey",
+        "w-hold",
+        "w-hole"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-25.json",
+      "word_count": 20
     }
   ],
   "total_words": 1159
