@@ -1591,6 +1591,40 @@
       },
       "file": "packs/p2-45.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-46",
+      "dot": 2,
+      "title_vi": "Đồ vật, gia đình và sinh hoạt",
+      "title_en": "Objects, Family & Everyday Life",
+      "words": [
+        "w-tv",
+        "w-twelve",
+        "w-twenty",
+        "w-twice",
+        "w-type",
+        "w-umbrella",
+        "w-uncle",
+        "w-under",
+        "w-understand",
+        "w-university",
+        "w-until",
+        "w-up",
+        "w-upstairs",
+        "w-us",
+        "w-use",
+        "w-useful",
+        "w-usually",
+        "w-vacation",
+        "w-vegetable",
+        "w-very"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "📘"
+      },
+      "file": "packs/p2-46.json",
+      "word_count": 20
     }
   ]
 }
