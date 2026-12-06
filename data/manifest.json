@@ -2389,6 +2389,40 @@
       },
       "file": "packs/p3-27.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-28",
+      "dot": 3,
+      "title_vi": "Con người, công việc và cuộc sống",
+      "title_en": "People, Work & Everyday Life",
+      "words": [
+        "w-journalist",
+        "w-jump",
+        "w-kid",
+        "w-kill",
+        "w-king",
+        "w-knee",
+        "w-knife",
+        "w-knock",
+        "w-knowledge",
+        "w-lab",
+        "w-lady",
+        "w-lake",
+        "w-lamp",
+        "w-laptop",
+        "w-laughter",
+        "w-law",
+        "w-lawyer",
+        "w-lazy",
+        "w-lead",
+        "w-leader"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-28.json",
+      "word_count": 20
     }
   ],
   "total_words": 1159
