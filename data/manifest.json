@@ -1625,6 +1625,40 @@
       },
       "file": "packs/p2-46.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-47",
+      "dot": 2,
+      "title_vi": "Con người, thói quen và giao tiếp",
+      "title_en": "People, Routines & Communication",
+      "words": [
+        "w-visit",
+        "w-visitor",
+        "w-wait",
+        "w-waiter",
+        "w-wake",
+        "w-walk",
+        "w-want",
+        "w-warm",
+        "w-wash",
+        "w-watch",
+        "w-way",
+        "w-weather",
+        "w-website",
+        "w-wednesday",
+        "w-welcome",
+        "w-well",
+        "w-west",
+        "w-who",
+        "w-why",
+        "w-win"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "📘"
+      },
+      "file": "packs/p2-47.json",
+      "word_count": 20
     }
   ]
 }
