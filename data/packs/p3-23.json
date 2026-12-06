@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-23",
+    "dot": 3,
+    "title_vi": "Hoạt động, thiên nhiên và giao tiếp",
+    "title_en": "Activities, Nature & Communication",
+    "words": [
+      "w-figure",
+      "w-finally",
+      "w-finger",
+      "w-firstly",
+      "w-fishing",
+      "w-fit",
+      "w-fix",
+      "w-flu",
+      "w-flying",
+      "w-focus",
+      "w-following",
+      "w-foreign",
+      "w-forest",
+      "w-fork",
+      "w-formal",
+      "w-fortunately",
+      "w-forward",
+      "w-fresh",
+      "w-fridge",
+      "w-frog"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-figure",
+      "word": "figure",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-23",
+      "sense": {
+        "vi": "con số; hình dáng; nhân vật",
+        "def_en": "a number, shape, or person, especially one who is important"
+      },
+      "phrase": {
+        "en": "a large figure",
+        "vi": "một con số lớn"
+      },
+      "examples": [
+        {
+          "en": "The final figure was higher than we expected.",
+          "vi": "Con số cuối cùng cao hơn chúng tôi mong đợi."
+        },
+        {
+          "en": "The book includes a figure of a famous scientist.",
+          "vi": "Cuốn sách có hình minh họa một nhà khoa học nổi tiếng."
+        }
+      ],
+      "distractors": [
+        "letter",
+        "colour",
+        "sound"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "figure",
+      "topics": [
+        "p3-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-finally",
+      "word": "finally",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-23",
+      "sense": {
+        "vi": "cuối cùng; sau cùng",
+        "def_en": "after a long time or at the end of a series of events"
+      },
+      "phrase": {
+        "en": "finally arrive",
+        "vi": "cuối cùng cũng đến"
+      },
+      "examples": [
+        {
+          "en": "After two hours, we finally reached the village.",
+          "vi": "Sau hai giờ, cuối cùng chúng tôi cũng đến ngôi làng."
+        },
+        {
+          "en": "She finally found the answer.",
+          "vi": "Cuối cùng cô ấy cũng tìm ra câu trả lời."
+        }
+      ],
+      "distractors": [
+        "immediately",
+        "usually",
+        "perhaps"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "finally",
+      "topics": [
+        "p3-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-finger",
+      "word": "finger",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-23",
+      "sense": {
+        "vi": "ngón tay",
+        "def_en": "one of the five long parts at the end of your hand"
+      },
+      "phrase": {
+        "en": "point a finger",
+        "vi": "chỉ tay"
+      },
+      "examples": [
+        {
+          "en": "He cut his finger while preparing dinner.",
+          "vi": "Anh ấy bị đứt ngón tay khi chuẩn bị bữa tối."
+        },
+        {
+          "en": "She wore a ring on her finger.",
+          "vi": "Cô ấy đeo một chiếc nhẫn trên ngón tay."
+        }
+      ],
+      "distractors": [
+        "shoulder",
+        "knee",
+        "elbow"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "finger",
+      "topics": [
+        "p3-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-firstly",
+      "word": "firstly",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-23",
+      "sense": {
+        "vi": "thứ nhất; trước tiên",
+        "def_en": "used to introduce the first point in a list or explanation"
+      },
+      "phrase": {
+        "en": "firstly and secondly",
+        "vi": "thứ nhất và thứ hai"
+      },
+      "examples": [
+        {
+          "en": "Firstly, we need to understand the problem.",
+          "vi": "Trước tiên, chúng ta cần hiểu vấn đề."
+        },
+        {
+          "en": "Firstly, check the date on the form.",
+          "vi": "Đầu tiên, hãy kiểm tra ngày trên biểu mẫu."
+        }
+      ],
+      "distractors": [
+        "finally",
+        "however",
+        "instead"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "firstly",
+      "topics": [
+        "p3-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fishing",
+      "word": "fishing",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-23",
+      "sense": {
+        "vi": "việc câu cá; hoạt động đánh bắt cá",
+        "def_en": "the activity of catching fish for food or sport"
+      },
+      "phrase": {
+        "en": "go fishing",
+        "vi": "đi câu cá"
+      },
+      "examples": [
+        {
+          "en": "We went fishing by the lake last Sunday.",
+          "vi": "Chủ nhật trước chúng tôi đi câu cá bên hồ."
+        },
+        {
+          "en": "Fishing is an important activity in this coastal town.",
+          "vi": "Đánh bắt cá là hoạt động quan trọng ở thị trấn ven biển này."
+        }
+      ],
+      "distractors": [
+        "cycling",
+        "cooking",
+        "climbing"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "fishing",
+      "topics": [
+        "p3-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fit",
+      "word": "fit",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-23",
+      "sense": {
+        "vi": "vừa; lắp vừa; phù hợp",
+        "def_en": "to be the right size or shape for someone or something"
+      },
+      "phrase": {
+        "en": "fit into a space",
+        "vi": "vừa với một khoảng trống"
+      },
+      "examples": [
+        {
+          "en": "These shoes fit me well.",
+          "vi": "Đôi giày này vừa chân tôi."
+        },
+        {
+          "en": "The table will not fit through the doorway.",
+          "vi": "Chiếc bàn không lọt qua cửa ra vào."
+        }
+      ],
+      "distractors": [
+        "belong",
+        "weigh",
+        "cost"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "fit",
+      "topics": [
+        "p3-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fix",
+      "word": "fix",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-23",
+      "sense": {
+        "vi": "sửa chữa; khắc phục",
+        "def_en": "to repair something or make it work correctly again"
+      },
+      "phrase": {
+        "en": "fix a problem",
+        "vi": "khắc phục vấn đề"
+      },
+      "examples": [
+        {
+          "en": "Can you fix my bicycle?",
+          "vi": "Bạn có thể sửa xe đạp giúp tôi không?"
+        },
+        {
+          "en": "We need to fix the broken window.",
+          "vi": "Chúng ta cần sửa chiếc cửa sổ bị hỏng."
+        }
+      ],
+      "distractors": [
+        "damage",
+        "borrow",
+        "hide"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "fix",
+      "topics": [
+        "p3-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-flu",
+      "word": "flu",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-23",
+      "sense": {
+        "vi": "bệnh cúm",
+        "def_en": "an infectious illness that causes fever, aches, and tiredness"
+      },
+      "phrase": {
+        "en": "have the flu",
+        "vi": "bị cúm"
+      },
+      "examples": [
+        {
+          "en": "He stayed home because he had the flu.",
+          "vi": "Anh ấy ở nhà vì bị cúm."
+        },
+        {
+          "en": "The flu kept several students away from school.",
+          "vi": "Bệnh cúm khiến một số học sinh phải nghỉ học."
+        }
+      ],
+      "distractors": [
+        "allergy",
+        "headache",
+        "injury"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "flu",
+      "topics": [
+        "p3-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-flying",
+      "word": "flying",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-23",
+      "sense": {
+        "vi": "việc bay; hoạt động di chuyển bằng máy bay",
+        "def_en": "the activity of travelling through the air in an aircraft"
+      },
+      "phrase": {
+        "en": "the experience of flying",
+        "vi": "trải nghiệm bay"
+      },
+      "examples": [
+        {
+          "en": "Flying can save time on long journeys.",
+          "vi": "Đi máy bay có thể tiết kiệm thời gian trong những chuyến đi dài."
+        },
+        {
+          "en": "She is nervous about flying for the first time.",
+          "vi": "Cô ấy lo lắng khi lần đầu đi máy bay."
+        }
+      ],
+      "distractors": [
+        "driving",
+        "swimming",
+        "sailing"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "flying",
+      "topics": [
+        "p3-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-focus",
+      "word": "focus",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-23",
+      "sense": {
+        "vi": "tập trung",
+        "def_en": "to give all your attention to one thing"
+      },
+      "phrase": {
+        "en": "focus on a task",
+        "vi": "tập trung vào một nhiệm vụ"
+      },
+      "examples": [
+        {
+          "en": "I find it easier to focus in a quiet room.",
+          "vi": "Tôi thấy dễ tập trung hơn trong một căn phòng yên tĩnh."
+        },
+        {
+          "en": "Try to focus on the main idea.",
+          "vi": "Hãy cố gắng tập trung vào ý chính."
+        }
+      ],
+      "distractors": [
+        "avoid",
+        "compare",
+        "repeat"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "focus",
+      "topics": [
+        "p3-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-following",
+      "word": "following",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-23",
+      "sense": {
+        "vi": "tiếp theo; sau đây",
+        "def_en": "coming after something in time or order"
+      },
+      "phrase": {
+        "en": "the following day",
+        "vi": "ngày hôm sau"
+      },
+      "examples": [
+        {
+          "en": "We discussed the plan at the following meeting.",
+          "vi": "Chúng tôi thảo luận kế hoạch trong cuộc họp tiếp theo."
+        },
+        {
+          "en": "Please answer the following questions.",
+          "vi": "Vui lòng trả lời những câu hỏi sau đây."
+        }
+      ],
+      "distractors": [
+        "previous",
+        "similar",
+        "distant"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "following",
+      "topics": [
+        "p3-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-foreign",
+      "word": "foreign",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-23",
+      "sense": {
+        "vi": "nước ngoài; ngoại quốc",
+        "def_en": "belonging to or coming from another country"
+      },
+      "phrase": {
+        "en": "a foreign language",
+        "vi": "một ngoại ngữ"
+      },
+      "examples": [
+        {
+          "en": "She wants to learn a foreign language.",
+          "vi": "Cô ấy muốn học một ngoại ngữ."
+        },
+        {
+          "en": "The company does business with foreign customers.",
+          "vi": "Công ty làm ăn với khách hàng nước ngoài."
+        }
+      ],
+      "distractors": [
+        "local",
+        "usual",
+        "personal"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "foreign",
+      "topics": [
+        "p3-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-forest",
+      "word": "forest",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-23",
+      "sense": {
+        "vi": "rừng",
+        "def_en": "a large area covered with trees"
+      },
+      "phrase": {
+        "en": "a tropical forest",
+        "vi": "rừng nhiệt đới"
+      },
+      "examples": [
+        {
+          "en": "Many birds live in this forest.",
+          "vi": "Nhiều loài chim sống trong khu rừng này."
+        },
+        {
+          "en": "We walked through the forest in the morning.",
+          "vi": "Chúng tôi đi bộ xuyên rừng vào buổi sáng."
+        }
+      ],
+      "distractors": [
+        "desert",
+        "island",
+        "field"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "forest",
+      "topics": [
+        "p3-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fork",
+      "word": "fork",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-23",
+      "sense": {
+        "vi": "cái nĩa; cái chĩa",
+        "def_en": "a tool with a handle and two or more sharp points, used for eating"
+      },
+      "phrase": {
+        "en": "a knife and fork",
+        "vi": "dao và nĩa"
+      },
+      "examples": [
+        {
+          "en": "Could I have another fork, please?",
+          "vi": "Cho tôi xin thêm một chiếc nĩa được không?"
+        },
+        {
+          "en": "He ate the salad with a fork.",
+          "vi": "Anh ấy ăn món salad bằng nĩa."
+        }
+      ],
+      "distractors": [
+        "spoon",
+        "plate",
+        "glass"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "fork",
+      "topics": [
+        "p3-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-formal",
+      "word": "formal",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-23",
+      "sense": {
+        "vi": "trang trọng; chính thức",
+        "def_en": "suitable for an official or serious situation"
+      },
+      "phrase": {
+        "en": "formal clothes",
+        "vi": "trang phục trang trọng"
+      },
+      "examples": [
+        {
+          "en": "You should wear formal clothes to the ceremony.",
+          "vi": "Bạn nên mặc trang phục trang trọng đến buổi lễ."
+        },
+        {
+          "en": "The letter uses very formal language.",
+          "vi": "Bức thư sử dụng ngôn ngữ rất trang trọng."
+        }
+      ],
+      "distractors": [
+        "casual",
+        "friendly",
+        "ordinary"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "formal",
+      "topics": [
+        "p3-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fortunately",
+      "word": "fortunately",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-23",
+      "sense": {
+        "vi": "may mắn thay",
+        "def_en": "used when something good happens by chance"
+      },
+      "phrase": {
+        "en": "fortunately for us",
+        "vi": "may mắn cho chúng tôi"
+      },
+      "examples": [
+        {
+          "en": "Fortunately, the rain stopped before the match.",
+          "vi": "May mắn thay, trời đã tạnh mưa trước trận đấu."
+        },
+        {
+          "en": "Fortunately, nobody was late for the train.",
+          "vi": "May mắn thay, không ai bị lỡ chuyến tàu."
+        }
+      ],
+      "distractors": [
+        "unfortunately",
+        "suddenly",
+        "probably"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "fortunately",
+      "topics": [
+        "p3-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-forward",
+      "word": "forward",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-23",
+      "sense": {
+        "vi": "về phía trước; tiến lên",
+        "def_en": "towards a place or position in front"
+      },
+      "phrase": {
+        "en": "move forward",
+        "vi": "tiến về phía trước"
+      },
+      "examples": [
+        {
+          "en": "Please move forward so others can enter.",
+          "vi": "Vui lòng tiến lên phía trước để những người khác có thể vào."
+        },
+        {
+          "en": "The project is moving forward slowly.",
+          "vi": "Dự án đang tiến triển chậm."
+        }
+      ],
+      "distractors": [
+        "backward",
+        "outside",
+        "upstairs"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "forward",
+      "topics": [
+        "p3-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fresh",
+      "word": "fresh",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-23",
+      "sense": {
+        "vi": "tươi; mới; trong lành",
+        "def_en": "recently made, collected, or prepared; not old"
+      },
+      "phrase": {
+        "en": "fresh fruit",
+        "vi": "trái cây tươi"
+      },
+      "examples": [
+        {
+          "en": "We bought fresh vegetables at the market.",
+          "vi": "Chúng tôi mua rau tươi ở chợ."
+        },
+        {
+          "en": "Open the window and let in some fresh air.",
+          "vi": "Hãy mở cửa sổ để không khí trong lành tràn vào."
+        }
+      ],
+      "distractors": [
+        "stale",
+        "broken",
+        "empty"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "fresh",
+      "topics": [
+        "p3-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fridge",
+      "word": "fridge",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-23",
+      "sense": {
+        "vi": "tủ lạnh",
+        "def_en": "a piece of electrical equipment used to keep food and drinks cold"
+      },
+      "phrase": {
+        "en": "put it in the fridge",
+        "vi": "đặt nó vào tủ lạnh"
+      },
+      "examples": [
+        {
+          "en": "There is some milk in the fridge.",
+          "vi": "Có một ít sữa trong tủ lạnh."
+        },
+        {
+          "en": "Please put the vegetables in the fridge.",
+          "vi": "Vui lòng cho rau vào tủ lạnh."
+        }
+      ],
+      "distractors": [
+        "oven",
+        "cupboard",
+        "freezer"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "fridge",
+      "topics": [
+        "p3-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-frog",
+      "word": "frog",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-23",
+      "sense": {
+        "vi": "con ếch",
+        "def_en": "a small animal with long back legs that can jump and usually lives near water"
+      },
+      "phrase": {
+        "en": "a green frog",
+        "vi": "một con ếch xanh"
+      },
+      "examples": [
+        {
+          "en": "A frog jumped into the pond.",
+          "vi": "Một con ếch nhảy xuống ao."
+        },
+        {
+          "en": "We heard frogs near the river at night.",
+          "vi": "Chúng tôi nghe tiếng ếch gần bờ sông vào ban đêm."
+        }
+      ],
+      "distractors": [
+        "rabbit",
+        "lizard",
+        "turtle"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "frog",
+      "topics": [
+        "p3-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
