@@ -810,6 +810,40 @@
       },
       "file": "packs/p2-22.json",
       "word_count": 21
+    },
+    {
+      "id": "p2-23",
+      "dot": 2,
+      "title_vi": "Con người và cuộc sống",
+      "title_en": "People and everyday life",
+      "words": [
+        "w-good",
+        "w-goodbye",
+        "w-great",
+        "w-group",
+        "w-grow",
+        "w-guess",
+        "w-guitar",
+        "w-half",
+        "w-happen",
+        "w-happy",
+        "w-hard",
+        "w-have",
+        "w-he",
+        "w-health",
+        "w-hear",
+        "w-hello",
+        "w-her",
+        "w-here",
+        "w-high",
+        "w-him"
+      ],
+      "theme": {
+        "h": 190,
+        "e": "🌱"
+      },
+      "file": "packs/p2-23.json",
+      "word_count": 20
     }
   ]
 }
