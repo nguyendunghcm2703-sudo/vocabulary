@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-10",
+    "dot": 3,
+    "title_vi": "Giao tiếp, lựa chọn và cuộc sống",
+    "title_en": "Communication, Choices & Everyday Life",
+    "words": [
+      "w-against",
+      "w-ah",
+      "w-airline",
+      "w-alive",
+      "w-all-right",
+      "w-allow",
+      "w-almost",
+      "w-alone",
+      "w-along",
+      "w-already",
+      "w-alternative",
+      "w-although",
+      "w-among",
+      "w-amount",
+      "w-ancient",
+      "w-ankle",
+      "w-any-more",
+      "w-anybody",
+      "w-anyway",
+      "w-anywhere"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-against",
+      "word": "against",
+      "pos": "prep.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-10",
+      "sense": {
+        "vi": "chống lại; đối lập với",
+        "def_en": "opposing or disagreeing with someone or something"
+      },
+      "phrase": {
+        "en": "play against a strong team",
+        "vi": "thi đấu với một đội mạnh"
+      },
+      "examples": [
+        {
+          "en": "Our team played against the school champions.",
+          "vi": "Đội chúng tôi thi đấu với đội vô địch của trường."
+        },
+        {
+          "en": "I'm not against the idea.",
+          "vi": "Tôi không phản đối ý tưởng đó."
+        }
+      ],
+      "distractors": [
+        "for",
+        "with",
+        "among"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "against",
+      "topics": [
+        "p3-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ah",
+      "word": "ah",
+      "pos": "exclam.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-10",
+      "sense": {
+        "vi": "à; ồ (biểu thị nhận ra hoặc hiểu ra)",
+        "def_en": "used to show that you have understood or noticed something"
+      },
+      "phrase": {
+        "en": "ah, I see",
+        "vi": "à, tôi hiểu rồi"
+      },
+      "examples": [
+        {
+          "en": "Ah, now I understand the problem.",
+          "vi": "À, giờ tôi hiểu vấn đề rồi."
+        },
+        {
+          "en": "Ah, that's where I left my phone.",
+          "vi": "À, hóa ra tôi để điện thoại ở đó."
+        }
+      ],
+      "distractors": [
+        "oh no",
+        "goodbye",
+        "please"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "ah",
+      "topics": [
+        "p3-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-airline",
+      "word": "airline",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-10",
+      "sense": {
+        "vi": "hãng hàng không",
+        "def_en": "a company that provides air transport for passengers or goods"
+      },
+      "phrase": {
+        "en": "an international airline",
+        "vi": "hãng hàng không quốc tế"
+      },
+      "examples": [
+        {
+          "en": "Which airline are you flying with?",
+          "vi": "Bạn sẽ bay với hãng hàng không nào?"
+        },
+        {
+          "en": "The airline changed our flight time.",
+          "vi": "Hãng hàng không đã thay đổi giờ bay của chúng tôi."
+        }
+      ],
+      "distractors": [
+        "airport",
+        "railway",
+        "hotel"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "airline",
+      "topics": [
+        "p3-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-alive",
+      "word": "alive",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-10",
+      "sense": {
+        "vi": "còn sống; sống",
+        "def_en": "living, not dead"
+      },
+      "phrase": {
+        "en": "stay alive",
+        "vi": "sống sót"
+      },
+      "examples": [
+        {
+          "en": "The firefighters found the missing dog alive.",
+          "vi": "Lính cứu hỏa tìm thấy chú chó mất tích vẫn còn sống."
+        },
+        {
+          "en": "He was lucky to be alive after the accident.",
+          "vi": "Anh ấy may mắn còn sống sau vụ tai nạn."
+        }
+      ],
+      "distractors": [
+        "dead",
+        "asleep",
+        "missing"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "alive",
+      "topics": [
+        "p3-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-all-right",
+      "word": "all right",
+      "pos": "exclam.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-10",
+      "sense": {
+        "vi": "được; ổn; không sao",
+        "def_en": "used to show agreement or to say that something is acceptable"
+      },
+      "phrase": {
+        "en": "all right, let's go",
+        "vi": "được rồi, đi thôi"
+      },
+      "examples": [
+        {
+          "en": "“Can we leave now?” “All right.”",
+          "vi": "“Bây giờ chúng ta đi được chưa?” “Được.”"
+        },
+        {
+          "en": "All right, I'll meet you at six.",
+          "vi": "Được, tôi sẽ gặp bạn lúc sáu giờ."
+        }
+      ],
+      "distractors": [
+        "never mind",
+        "not yet",
+        "of course not"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "all right",
+      "topics": [
+        "p3-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-allow",
+      "word": "allow",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-10",
+      "sense": {
+        "vi": "cho phép",
+        "def_en": "to let someone do something or let something happen"
+      },
+      "phrase": {
+        "en": "allow someone to enter",
+        "vi": "cho phép ai vào"
+      },
+      "examples": [
+        {
+          "en": "The teacher doesn't allow phones in class.",
+          "vi": "Giáo viên không cho phép sử dụng điện thoại trong lớp."
+        },
+        {
+          "en": "My parents allow me to travel alone.",
+          "vi": "Bố mẹ cho phép tôi đi du lịch một mình."
+        }
+      ],
+      "distractors": [
+        "prevent",
+        "refuse",
+        "avoid"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "allow",
+      "topics": [
+        "p3-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-almost",
+      "word": "almost",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-10",
+      "sense": {
+        "vi": "gần như; hầu như",
+        "def_en": "not quite; very nearly"
+      },
+      "phrase": {
+        "en": "almost finished",
+        "vi": "gần xong"
+      },
+      "examples": [
+        {
+          "en": "I've almost finished my homework.",
+          "vi": "Tôi gần làm xong bài tập rồi."
+        },
+        {
+          "en": "The train was almost empty.",
+          "vi": "Chuyến tàu gần như không có hành khách."
+        }
+      ],
+      "distractors": [
+        "completely",
+        "never",
+        "rarely"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "almost",
+      "topics": [
+        "p3-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-alone",
+      "word": "alone",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-10",
+      "sense": {
+        "vi": "một mình; cô độc",
+        "def_en": "without other people"
+      },
+      "phrase": {
+        "en": "live alone",
+        "vi": "sống một mình"
+      },
+      "examples": [
+        {
+          "en": "She lives alone in a small flat.",
+          "vi": "Cô ấy sống một mình trong một căn hộ nhỏ."
+        },
+        {
+          "en": "I prefer to work alone sometimes.",
+          "vi": "Đôi khi tôi thích làm việc một mình."
+        }
+      ],
+      "distractors": [
+        "together",
+        "crowded",
+        "married"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "alone",
+      "topics": [
+        "p3-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-along",
+      "word": "along",
+      "pos": "prep.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-10",
+      "sense": {
+        "vi": "dọc theo",
+        "def_en": "from one part of a place to another, following the side or length of it"
+      },
+      "phrase": {
+        "en": "walk along the beach",
+        "vi": "đi dọc bãi biển"
+      },
+      "examples": [
+        {
+          "en": "We walked along the river after dinner.",
+          "vi": "Chúng tôi đi dọc bờ sông sau bữa tối."
+        },
+        {
+          "en": "There are many cafés along this street.",
+          "vi": "Có nhiều quán cà phê dọc con phố này."
+        }
+      ],
+      "distractors": [
+        "across",
+        "through",
+        "between"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "along",
+      "topics": [
+        "p3-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-already",
+      "word": "already",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-10",
+      "sense": {
+        "vi": "đã; rồi",
+        "def_en": "before now or before a particular time"
+      },
+      "phrase": {
+        "en": "already know",
+        "vi": "đã biết"
+      },
+      "examples": [
+        {
+          "en": "I've already seen that film.",
+          "vi": "Tôi đã xem bộ phim đó rồi."
+        },
+        {
+          "en": "Is dinner ready already?",
+          "vi": "Bữa tối đã sẵn sàng rồi sao?"
+        }
+      ],
+      "distractors": [
+        "yet",
+        "soon",
+        "still"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "already",
+      "topics": [
+        "p3-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-alternative",
+      "word": "alternative",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-10",
+      "sense": {
+        "vi": "lựa chọn thay thế; phương án khác",
+        "def_en": "something that you can choose instead of something else"
+      },
+      "phrase": {
+        "en": "an alternative plan",
+        "vi": "một kế hoạch thay thế"
+      },
+      "examples": [
+        {
+          "en": "We need to find an alternative to driving.",
+          "vi": "Chúng ta cần tìm một phương án khác ngoài việc lái xe."
+        },
+        {
+          "en": "Is there a cheaper alternative?",
+          "vi": "Có lựa chọn nào rẻ hơn không?"
+        }
+      ],
+      "distractors": [
+        "problem",
+        "decision",
+        "result"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "alternative",
+      "topics": [
+        "p3-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-although",
+      "word": "although",
+      "pos": "conj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-10",
+      "sense": {
+        "vi": "mặc dù",
+        "def_en": "used to introduce a fact that makes another fact seem surprising"
+      },
+      "phrase": {
+        "en": "although it was raining",
+        "vi": "mặc dù trời đang mưa"
+      },
+      "examples": [
+        {
+          "en": "Although it was late, we continued working.",
+          "vi": "Mặc dù đã muộn, chúng tôi vẫn tiếp tục làm việc."
+        },
+        {
+          "en": "I enjoyed the film although it was quite long.",
+          "vi": "Tôi thích bộ phim mặc dù nó khá dài."
+        }
+      ],
+      "distractors": [
+        "because",
+        "so",
+        "unless"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "although",
+      "topics": [
+        "p3-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-among",
+      "word": "among",
+      "pos": "prep.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-10",
+      "sense": {
+        "vi": "trong số; giữa (nhiều người/vật)",
+        "def_en": "in the middle of or surrounded by a group of people or things"
+      },
+      "phrase": {
+        "en": "among friends",
+        "vi": "giữa bạn bè"
+      },
+      "examples": [
+        {
+          "en": "She felt comfortable among her friends.",
+          "vi": "Cô ấy cảm thấy thoải mái giữa những người bạn."
+        },
+        {
+          "en": "The house is hidden among the trees.",
+          "vi": "Ngôi nhà ẩn mình giữa những hàng cây."
+        }
+      ],
+      "distractors": [
+        "between",
+        "outside",
+        "behind"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "among",
+      "topics": [
+        "p3-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-amount",
+      "word": "amount",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-10",
+      "sense": {
+        "vi": "lượng; số lượng",
+        "def_en": "a quantity of something"
+      },
+      "phrase": {
+        "en": "a large amount of time",
+        "vi": "một lượng thời gian lớn"
+      },
+      "examples": [
+        {
+          "en": "We spend a small amount of money on food.",
+          "vi": "Chúng tôi dành một khoản tiền nhỏ cho thực phẩm."
+        },
+        {
+          "en": "The amount of work surprised me.",
+          "vi": "Khối lượng công việc khiến tôi ngạc nhiên."
+        }
+      ],
+      "distractors": [
+        "number",
+        "size",
+        "price"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "amount",
+      "topics": [
+        "p3-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ancient",
+      "word": "ancient",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-10",
+      "sense": {
+        "vi": "cổ đại; rất xưa",
+        "def_en": "belonging to a period of history thousands of years ago"
+      },
+      "phrase": {
+        "en": "ancient history",
+        "vi": "lịch sử cổ đại"
+      },
+      "examples": [
+        {
+          "en": "They visited an ancient temple.",
+          "vi": "Họ đã thăm một ngôi đền cổ."
+        },
+        {
+          "en": "The city has many ancient buildings.",
+          "vi": "Thành phố có nhiều công trình cổ."
+        }
+      ],
+      "distractors": [
+        "modern",
+        "recent",
+        "new"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "ancient",
+      "topics": [
+        "p3-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ankle",
+      "word": "ankle",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-10",
+      "sense": {
+        "vi": "mắt cá chân",
+        "def_en": "the joint between the foot and the leg"
+      },
+      "phrase": {
+        "en": "twist your ankle",
+        "vi": "bị trẹo mắt cá chân"
+      },
+      "examples": [
+        {
+          "en": "He hurt his ankle while playing football.",
+          "vi": "Anh ấy bị đau mắt cá chân khi chơi bóng đá."
+        },
+        {
+          "en": "These shoes are tight around my ankles.",
+          "vi": "Đôi giày này bó quanh mắt cá chân của tôi."
+        }
+      ],
+      "distractors": [
+        "knee",
+        "elbow",
+        "wrist"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "ankle",
+      "topics": [
+        "p3-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-any-more",
+      "word": "any more",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-10",
+      "sense": {
+        "vi": "nữa; thêm nữa (thường dùng trong câu phủ định)",
+        "def_en": "used to mean any longer, especially in negative sentences"
+      },
+      "phrase": {
+        "en": "not work here any more",
+        "vi": "không còn làm việc ở đây nữa"
+      },
+      "examples": [
+        {
+          "en": "I don't live there any more.",
+          "vi": "Tôi không còn sống ở đó nữa."
+        },
+        {
+          "en": "She doesn't play tennis any more.",
+          "vi": "Cô ấy không chơi quần vợt nữa."
+        }
+      ],
+      "distractors": [
+        "again",
+        "already",
+        "sometimes"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "any more",
+      "topics": [
+        "p3-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-anybody",
+      "word": "anybody",
+      "pos": "pron.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-10",
+      "sense": {
+        "vi": "bất kỳ ai; có ai",
+        "def_en": "any person; used especially in questions and negative sentences"
+      },
+      "phrase": {
+        "en": "anybody else",
+        "vi": "bất kỳ ai khác"
+      },
+      "examples": [
+        {
+          "en": "Does anybody know the answer?",
+          "vi": "Có ai biết câu trả lời không?"
+        },
+        {
+          "en": "I didn't see anybody in the office.",
+          "vi": "Tôi không thấy ai trong văn phòng."
+        }
+      ],
+      "distractors": [
+        "nobody",
+        "somebody",
+        "everywhere"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "anybody",
+      "topics": [
+        "p3-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-anyway",
+      "word": "anyway",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-10",
+      "sense": {
+        "vi": "dù sao đi nữa; dù thế nào",
+        "def_en": "used to return to an earlier subject or to say that something happens despite another fact"
+      },
+      "phrase": {
+        "en": "anyway, let's begin",
+        "vi": "dù sao, chúng ta bắt đầu nhé"
+      },
+      "examples": [
+        {
+          "en": "It was raining, but we went out anyway.",
+          "vi": "Trời đang mưa, nhưng dù sao chúng tôi vẫn ra ngoài."
+        },
+        {
+          "en": "Anyway, what were you saying?",
+          "vi": "Mà này, bạn đang nói đến đâu rồi?"
+        }
+      ],
+      "distractors": [
+        "therefore",
+        "instead",
+        "perhaps"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "anyway",
+      "topics": [
+        "p3-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-anywhere",
+      "word": "anywhere",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-10",
+      "sense": {
+        "vi": "bất cứ đâu; nơi nào đó",
+        "def_en": "in, at or to any place"
+      },
+      "phrase": {
+        "en": "go anywhere",
+        "vi": "đi bất cứ đâu"
+      },
+      "examples": [
+        {
+          "en": "You can sit anywhere you like.",
+          "vi": "Bạn có thể ngồi ở bất cứ chỗ nào bạn thích."
+        },
+        {
+          "en": "I can't find my keys anywhere.",
+          "vi": "Tôi không thể tìm thấy chìa khóa ở đâu cả."
+        }
+      ],
+      "distractors": [
+        "nowhere",
+        "somewhere",
+        "everywhere"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "anywhere",
+      "topics": [
+        "p3-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
