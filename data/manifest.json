@@ -435,6 +435,40 @@
       },
       "file": "packs/p3-08.json",
       "word_count": 7
+    },
+    {
+      "id": "p2-12",
+      "dot": 2,
+      "title_vi": "Hành động và giao tiếp",
+      "title_en": "Actions and communication",
+      "words": [
+        "w-add",
+        "w-answer",
+        "w-ask",
+        "w-call",
+        "w-come",
+        "w-get",
+        "w-give",
+        "w-go",
+        "w-help",
+        "w-know",
+        "w-learn",
+        "w-look",
+        "w-make",
+        "w-need",
+        "w-play",
+        "w-read",
+        "w-say",
+        "w-see",
+        "w-speak",
+        "w-work"
+      ],
+      "theme": {
+        "h": 25,
+        "e": "🗣️"
+      },
+      "file": "packs/p2-12.json",
+      "word_count": 20
     }
   ]
 }
