@@ -2491,6 +2491,40 @@
       },
       "file": "packs/p3-30.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-31",
+      "dot": 3,
+      "title_vi": "Đời sống, thiên nhiên và tư duy",
+      "title_en": "Life, Nature & Thinking",
+      "words": [
+        "w-middle",
+        "w-might",
+        "w-mind",
+        "w-mine",
+        "w-mirror",
+        "w-missing",
+        "w-mobile",
+        "w-monkey",
+        "w-moon",
+        "w-mostly",
+        "w-motorcycle",
+        "w-movement",
+        "w-musical",
+        "w-musician",
+        "w-myself",
+        "w-narrow",
+        "w-national",
+        "w-nature",
+        "w-nearly",
+        "w-necessary"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-31.json",
+      "word_count": 20
     }
   ],
   "total_words": 1159
