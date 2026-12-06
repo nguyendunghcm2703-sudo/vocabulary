@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-18",
+    "dot": 2,
+    "title_vi": "Giao thông, học tập và lựa chọn",
+    "title_en": "Transport, study and choices",
+    "words": [
+      "w-can",
+      "w-cannot",
+      "w-car",
+      "w-card",
+      "w-career",
+      "w-carrot",
+      "w-cent",
+      "w-centre",
+      "w-century",
+      "w-change",
+      "w-chart",
+      "w-cheap",
+      "w-check",
+      "w-cheese",
+      "w-chocolate",
+      "w-choose",
+      "w-cinema",
+      "w-climb",
+      "w-club",
+      "w-college"
+    ],
+    "theme": {
+      "h": 35,
+      "e": "🚗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-can",
+      "word": "can",
+      "pos": "modal v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-18",
+      "sense": {
+        "vi": "có thể; biết cách",
+        "def_en": "used to say that someone is able to do something"
+      },
+      "phrase": {
+        "en": "can swim",
+        "vi": "biết bơi"
+      },
+      "examples": [
+        {
+          "en": "I can speak a little English.",
+          "vi": "Tôi có thể nói một chút tiếng Anh."
+        },
+        {
+          "en": "Can you help me with this bag?",
+          "vi": "Bạn có thể giúp tôi với chiếc túi này không?"
+        }
+      ],
+      "distractors": [
+        "must",
+        "should",
+        "might"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "can",
+      "topics": [
+        "p2-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cannot",
+      "word": "cannot",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-18",
+      "sense": {
+        "vi": "không thể",
+        "def_en": "used to say that someone is not able to do something"
+      },
+      "phrase": {
+        "en": "cannot come",
+        "vi": "không thể đến"
+      },
+      "examples": [
+        {
+          "en": "I cannot come to the meeting today.",
+          "vi": "Hôm nay tôi không thể đến cuộc họp."
+        },
+        {
+          "en": "You cannot park your car here.",
+          "vi": "Bạn không được đỗ xe ở đây."
+        }
+      ],
+      "distractors": [
+        "can",
+        "will",
+        "should"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "cannot",
+      "topics": [
+        "p2-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-car",
+      "word": "car",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-18",
+      "sense": {
+        "vi": "ô tô; xe hơi",
+        "def_en": "a road vehicle with four wheels"
+      },
+      "phrase": {
+        "en": "by car",
+        "vi": "bằng ô tô"
+      },
+      "examples": [
+        {
+          "en": "We usually travel by car.",
+          "vi": "Chúng tôi thường đi du lịch bằng ô tô."
+        },
+        {
+          "en": "Her car is outside the house.",
+          "vi": "Xe của cô ấy ở bên ngoài ngôi nhà."
+        }
+      ],
+      "distractors": [
+        "bike",
+        "boat",
+        "train"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "car",
+      "topics": [
+        "p2-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-card",
+      "word": "card",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-18",
+      "sense": {
+        "vi": "thẻ; thiệp",
+        "def_en": "a small piece of stiff paper or plastic used for a particular purpose"
+      },
+      "phrase": {
+        "en": "credit card",
+        "vi": "thẻ tín dụng"
+      },
+      "examples": [
+        {
+          "en": "Can I pay by card?",
+          "vi": "Tôi có thể thanh toán bằng thẻ không?"
+        },
+        {
+          "en": "I sent my mother a birthday card.",
+          "vi": "Tôi gửi mẹ một tấm thiệp sinh nhật."
+        }
+      ],
+      "distractors": [
+        "ticket",
+        "letter",
+        "book"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "card",
+      "topics": [
+        "p2-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-career",
+      "word": "career",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-18",
+      "sense": {
+        "vi": "sự nghiệp; nghề nghiệp",
+        "def_en": "the job or series of jobs that you do during your working life"
+      },
+      "phrase": {
+        "en": "career change",
+        "vi": "thay đổi nghề nghiệp"
+      },
+      "examples": [
+        {
+          "en": "She wants a career in medicine.",
+          "vi": "Cô ấy muốn theo đuổi sự nghiệp trong ngành y."
+        },
+        {
+          "en": "He started his career as a teacher.",
+          "vi": "Anh ấy bắt đầu sự nghiệp với nghề giáo viên."
+        }
+      ],
+      "distractors": [
+        "holiday",
+        "hobby",
+        "subject"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "career",
+      "topics": [
+        "p2-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-carrot",
+      "word": "carrot",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-18",
+      "sense": {
+        "vi": "cà rốt",
+        "def_en": "a long orange vegetable"
+      },
+      "phrase": {
+        "en": "carrot soup",
+        "vi": "súp cà rốt"
+      },
+      "examples": [
+        {
+          "en": "I put a carrot in the soup.",
+          "vi": "Tôi cho một củ cà rốt vào món súp."
+        },
+        {
+          "en": "Rabbits like eating carrots.",
+          "vi": "Thỏ thích ăn cà rốt."
+        }
+      ],
+      "distractors": [
+        "potato",
+        "onion",
+        "apple"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "carrot",
+      "topics": [
+        "p2-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cent",
+      "word": "cent",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-18",
+      "sense": {
+        "vi": "xu; đồng xu nhỏ",
+        "def_en": "a unit of money equal to one hundredth of a dollar or euro"
+      },
+      "phrase": {
+        "en": "fifty cents",
+        "vi": "năm mươi xu"
+      },
+      "examples": [
+        {
+          "en": "This pen costs fifty cents.",
+          "vi": "Chiếc bút này giá năm mươi xu."
+        },
+        {
+          "en": "I only have a few cents.",
+          "vi": "Tôi chỉ có vài xu."
+        }
+      ],
+      "distractors": [
+        "pound",
+        "metre",
+        "minute"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "cent",
+      "topics": [
+        "p2-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-centre",
+      "word": "centre",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-18",
+      "sense": {
+        "vi": "trung tâm",
+        "def_en": "the middle point or part of something"
+      },
+      "phrase": {
+        "en": "city centre",
+        "vi": "trung tâm thành phố"
+      },
+      "examples": [
+        {
+          "en": "The hotel is in the city centre.",
+          "vi": "Khách sạn nằm ở trung tâm thành phố."
+        },
+        {
+          "en": "Please stand in the centre of the room.",
+          "vi": "Vui lòng đứng ở giữa căn phòng."
+        }
+      ],
+      "distractors": [
+        "edge",
+        "corner",
+        "outside"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "centre",
+      "topics": [
+        "p2-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-century",
+      "word": "century",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-18",
+      "sense": {
+        "vi": "thế kỷ",
+        "def_en": "a period of one hundred years"
+      },
+      "phrase": {
+        "en": "twenty-first century",
+        "vi": "thế kỷ hai mươi mốt"
+      },
+      "examples": [
+        {
+          "en": "The building was built in the last century.",
+          "vi": "Tòa nhà được xây dựng trong thế kỷ trước."
+        },
+        {
+          "en": "We live in the twenty-first century.",
+          "vi": "Chúng ta đang sống trong thế kỷ hai mươi mốt."
+        }
+      ],
+      "distractors": [
+        "decade",
+        "year",
+        "month"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "century",
+      "topics": [
+        "p2-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-change",
+      "word": "change",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-18",
+      "sense": {
+        "vi": "thay đổi; đổi",
+        "def_en": "to become different or make something different"
+      },
+      "phrase": {
+        "en": "change your mind",
+        "vi": "đổi ý"
+      },
+      "examples": [
+        {
+          "en": "I need to change my plans.",
+          "vi": "Tôi cần thay đổi kế hoạch."
+        },
+        {
+          "en": "The weather can change quickly here.",
+          "vi": "Thời tiết ở đây có thể thay đổi nhanh chóng."
+        }
+      ],
+      "distractors": [
+        "keep",
+        "continue",
+        "stay"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "change",
+      "topics": [
+        "p2-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-chart",
+      "word": "chart",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-18",
+      "sense": {
+        "vi": "biểu đồ",
+        "def_en": "a drawing or diagram that shows information"
+      },
+      "phrase": {
+        "en": "bar chart",
+        "vi": "biểu đồ cột"
+      },
+      "examples": [
+        {
+          "en": "The chart shows our sales this year.",
+          "vi": "Biểu đồ cho thấy doanh số năm nay của chúng tôi."
+        },
+        {
+          "en": "Please look at the chart on page two.",
+          "vi": "Vui lòng xem biểu đồ ở trang hai."
+        }
+      ],
+      "distractors": [
+        "story",
+        "letter",
+        "photo"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "chart",
+      "topics": [
+        "p2-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cheap",
+      "word": "cheap",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-18",
+      "sense": {
+        "vi": "rẻ; giá thấp",
+        "def_en": "low in price"
+      },
+      "phrase": {
+        "en": "cheap hotel",
+        "vi": "khách sạn giá rẻ"
+      },
+      "examples": [
+        {
+          "en": "We found a cheap hotel near the station.",
+          "vi": "Chúng tôi tìm được một khách sạn giá rẻ gần nhà ga."
+        },
+        {
+          "en": "These shoes are cheap but comfortable.",
+          "vi": "Đôi giày này rẻ nhưng thoải mái."
+        }
+      ],
+      "distractors": [
+        "expensive",
+        "valuable",
+        "modern"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "cheap",
+      "topics": [
+        "p2-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-check",
+      "word": "check",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-18",
+      "sense": {
+        "vi": "kiểm tra; xem lại",
+        "def_en": "to look at something to make sure that it is correct or safe"
+      },
+      "phrase": {
+        "en": "check your email",
+        "vi": "kiểm tra email"
+      },
+      "examples": [
+        {
+          "en": "Please check your answers.",
+          "vi": "Vui lòng kiểm tra câu trả lời của bạn."
+        },
+        {
+          "en": "I need to check the train times.",
+          "vi": "Tôi cần kiểm tra giờ tàu chạy."
+        }
+      ],
+      "distractors": [
+        "forget",
+        "guess",
+        "ignore"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "check",
+      "topics": [
+        "p2-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cheese",
+      "word": "cheese",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-18",
+      "sense": {
+        "vi": "phô mai; pho mát",
+        "def_en": "a food made from milk"
+      },
+      "phrase": {
+        "en": "a piece of cheese",
+        "vi": "một miếng phô mai"
+      },
+      "examples": [
+        {
+          "en": "Would you like some cheese with your bread?",
+          "vi": "Bạn có muốn ăn chút phô mai với bánh mì không?"
+        },
+        {
+          "en": "This cheese comes from France.",
+          "vi": "Loại phô mai này đến từ Pháp."
+        }
+      ],
+      "distractors": [
+        "butter",
+        "rice",
+        "sugar"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "cheese",
+      "topics": [
+        "p2-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-chocolate",
+      "word": "chocolate",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-18",
+      "sense": {
+        "vi": "sô-cô-la",
+        "def_en": "a sweet food made from cocoa"
+      },
+      "phrase": {
+        "en": "hot chocolate",
+        "vi": "sô-cô-la nóng"
+      },
+      "examples": [
+        {
+          "en": "I like dark chocolate.",
+          "vi": "Tôi thích sô-cô-la đen."
+        },
+        {
+          "en": "She bought a box of chocolates.",
+          "vi": "Cô ấy mua một hộp kẹo sô-cô-la."
+        }
+      ],
+      "distractors": [
+        "cheese",
+        "bread",
+        "carrot"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "chocolate",
+      "topics": [
+        "p2-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-choose",
+      "word": "choose",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-18",
+      "sense": {
+        "vi": "chọn; lựa chọn",
+        "def_en": "to decide which person or thing you want"
+      },
+      "phrase": {
+        "en": "choose a seat",
+        "vi": "chọn chỗ ngồi"
+      },
+      "examples": [
+        {
+          "en": "You can choose any colour.",
+          "vi": "Bạn có thể chọn bất kỳ màu nào."
+        },
+        {
+          "en": "I can't choose between these two books.",
+          "vi": "Tôi không thể chọn giữa hai cuốn sách này."
+        }
+      ],
+      "distractors": [
+        "follow",
+        "share",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "choose",
+      "topics": [
+        "p2-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cinema",
+      "word": "cinema",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-18",
+      "sense": {
+        "vi": "rạp chiếu phim",
+        "def_en": "a building where people go to watch films"
+      },
+      "phrase": {
+        "en": "go to the cinema",
+        "vi": "đi xem phim"
+      },
+      "examples": [
+        {
+          "en": "We are going to the cinema tonight.",
+          "vi": "Tối nay chúng tôi sẽ đi xem phim."
+        },
+        {
+          "en": "The cinema is next to the shopping centre.",
+          "vi": "Rạp chiếu phim nằm cạnh trung tâm mua sắm."
+        }
+      ],
+      "distractors": [
+        "theatre",
+        "museum",
+        "library"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "cinema",
+      "topics": [
+        "p2-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-climb",
+      "word": "climb",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-18",
+      "sense": {
+        "vi": "leo; trèo",
+        "def_en": "to move up or down something using your hands and feet"
+      },
+      "phrase": {
+        "en": "climb a mountain",
+        "vi": "leo núi"
+      },
+      "examples": [
+        {
+          "en": "They want to climb the mountain.",
+          "vi": "Họ muốn leo ngọn núi."
+        },
+        {
+          "en": "The children climbed the tree.",
+          "vi": "Bọn trẻ trèo lên cây."
+        }
+      ],
+      "distractors": [
+        "fall",
+        "swim",
+        "drive"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "climb",
+      "topics": [
+        "p2-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-club",
+      "word": "club",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-18",
+      "sense": {
+        "vi": "câu lạc bộ",
+        "def_en": "an organization for people who share an interest or activity"
+      },
+      "phrase": {
+        "en": "join a club",
+        "vi": "tham gia câu lạc bộ"
+      },
+      "examples": [
+        {
+          "en": "I joined a football club at school.",
+          "vi": "Tôi tham gia câu lạc bộ bóng đá ở trường."
+        },
+        {
+          "en": "The club meets every Wednesday.",
+          "vi": "Câu lạc bộ họp vào mỗi thứ Tư."
+        }
+      ],
+      "distractors": [
+        "team",
+        "office",
+        "shop"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "club",
+      "topics": [
+        "p2-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-college",
+      "word": "college",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-18",
+      "sense": {
+        "vi": "trường cao đẳng; trường đại học",
+        "def_en": "a place where people go to study after leaving school"
+      },
+      "phrase": {
+        "en": "go to college",
+        "vi": "học cao đẳng/đại học"
+      },
+      "examples": [
+        {
+          "en": "My sister is at college.",
+          "vi": "Chị gái tôi đang học cao đẳng."
+        },
+        {
+          "en": "He wants to study engineering at college.",
+          "vi": "Anh ấy muốn học ngành kỹ thuật ở trường cao đẳng."
+        }
+      ],
+      "distractors": [
+        "hospital",
+        "factory",
+        "cinema"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "college",
+      "topics": [
+        "p2-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
