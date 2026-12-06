@@ -1809,6 +1809,40 @@
       },
       "file": "packs/p3-10.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-11",
+      "dot": 3,
+      "title_vi": "Công nghệ, công việc và giao tiếp",
+      "title_en": "Technology, Work & Communication",
+      "words": [
+        "w-app",
+        "w-appear",
+        "w-appearance",
+        "w-apply",
+        "w-architect",
+        "w-architecture",
+        "w-argue",
+        "w-argument",
+        "w-army",
+        "w-arrange",
+        "w-arrangement",
+        "w-asleep",
+        "w-assistant",
+        "w-athlete",
+        "w-attack",
+        "w-attend",
+        "w-attention",
+        "w-attractive",
+        "w-audience",
+        "w-audio"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-11.json",
+      "word_count": 20
     }
   ]
 }
