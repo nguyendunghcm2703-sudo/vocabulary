@@ -1,0 +1,221 @@
+{
+  "pack": {
+    "id": "p2-02",
+    "dot": 2,
+    "title_vi": "Đếm 6–10",
+    "words": [
+      "w-six",
+      "w-seven",
+      "w-eight",
+      "w-nine",
+      "w-ten"
+    ],
+    "title_en": "Counting 6–10",
+    "theme": {
+      "h": 40,
+      "e": "🔟"
+    }
+  },
+  "words": [
+    {
+      "id": "w-six",
+      "word": "six",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-02",
+      "sense": {
+        "vi": "sáu",
+        "def_en": "the number 6"
+      },
+      "phrase": {
+        "en": "six eggs",
+        "vi": "sáu quả trứng"
+      },
+      "examples": [
+        {
+          "en": "I get up at six.",
+          "vi": "Tôi dậy lúc sáu giờ."
+        },
+        {
+          "en": "My son is six.",
+          "vi": "Con trai tôi sáu tuổi."
+        }
+      ],
+      "distractors": [
+        "seven",
+        "eight",
+        "one"
+      ],
+      "status": "draft",
+      "icon": "6️⃣",
+      "normalized_word": "six",
+      "topics": [
+        "p2-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-seven",
+      "word": "seven",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-02",
+      "sense": {
+        "vi": "bảy",
+        "def_en": "the number 7"
+      },
+      "phrase": {
+        "en": "seven days",
+        "vi": "bảy ngày"
+      },
+      "examples": [
+        {
+          "en": "There are seven days in a week.",
+          "vi": "Một tuần có bảy ngày."
+        },
+        {
+          "en": "I sleep seven hours.",
+          "vi": "Tôi ngủ bảy tiếng."
+        }
+      ],
+      "distractors": [
+        "six",
+        "eight",
+        "ten"
+      ],
+      "status": "draft",
+      "icon": "7️⃣",
+      "normalized_word": "seven",
+      "topics": [
+        "p2-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-eight",
+      "word": "eight",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-02",
+      "sense": {
+        "vi": "tám",
+        "def_en": "the number 8"
+      },
+      "phrase": {
+        "en": "eight hours",
+        "vi": "tám tiếng"
+      },
+      "examples": [
+        {
+          "en": "I work eight hours a day.",
+          "vi": "Tôi làm việc tám tiếng một ngày."
+        },
+        {
+          "en": "She is eight years old.",
+          "vi": "Cô bé tám tuổi."
+        }
+      ],
+      "distractors": [
+        "six",
+        "seven",
+        "five"
+      ],
+      "status": "draft",
+      "icon": "8️⃣",
+      "normalized_word": "eight",
+      "topics": [
+        "p2-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-nine",
+      "word": "nine",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-02",
+      "sense": {
+        "vi": "chín",
+        "def_en": "the number 9"
+      },
+      "phrase": {
+        "en": "nine people",
+        "vi": "chín người"
+      },
+      "examples": [
+        {
+          "en": "We have nine students.",
+          "vi": "Chúng tôi có chín học sinh."
+        },
+        {
+          "en": "It is nine in the morning.",
+          "vi": "Bây giờ là chín giờ sáng."
+        }
+      ],
+      "distractors": [
+        "six",
+        "seven",
+        "one"
+      ],
+      "status": "draft",
+      "icon": "9️⃣",
+      "normalized_word": "nine",
+      "topics": [
+        "p2-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ten",
+      "word": "ten",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-02",
+      "sense": {
+        "vi": "mười",
+        "def_en": "the number 10"
+      },
+      "phrase": {
+        "en": "ten minutes",
+        "vi": "mười phút"
+      },
+      "examples": [
+        {
+          "en": "I wait ten minutes.",
+          "vi": "Tôi đợi mười phút."
+        },
+        {
+          "en": "He has ten books.",
+          "vi": "Anh ấy có mười quyển sách."
+        }
+      ],
+      "distractors": [
+        "six",
+        "seven",
+        "three"
+      ],
+      "status": "draft",
+      "icon": "🔟",
+      "normalized_word": "ten",
+      "topics": [
+        "p2-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
