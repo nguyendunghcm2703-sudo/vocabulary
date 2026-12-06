@@ -2423,6 +2423,40 @@
       },
       "file": "packs/p3-28.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-29",
+      "dot": 3,
+      "title_vi": "Học tập, giao tiếp và đời sống",
+      "title_en": "Learning, Communication & Daily Life",
+      "words": [
+        "w-learning",
+        "w-least",
+        "w-lecture",
+        "w-lemon",
+        "w-lend",
+        "w-less",
+        "w-level",
+        "w-lifestyle",
+        "w-lift",
+        "w-likely",
+        "w-link",
+        "w-listener",
+        "w-lock",
+        "w-lorry",
+        "w-lost",
+        "w-loud",
+        "w-loudly",
+        "w-lovely",
+        "w-low",
+        "w-luck"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-29.json",
+      "word_count": 20
     }
   ],
   "total_words": 1159
