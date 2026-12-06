@@ -980,6 +980,40 @@
       },
       "file": "packs/p2-27.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-28",
+      "dot": 2,
+      "title_vi": "Thói quen, thời gian và cuộc sống",
+      "title_en": "Habits, Time & Everyday Life",
+      "words": [
+        "w-keep",
+        "w-kilometre",
+        "w-large",
+        "w-late",
+        "w-later",
+        "w-laugh",
+        "w-leave",
+        "w-left",
+        "w-lesson",
+        "w-let",
+        "w-letter",
+        "w-life",
+        "w-light",
+        "w-listen",
+        "w-little",
+        "w-live",
+        "w-local",
+        "w-long",
+        "w-lose",
+        "w-lot"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "📘"
+      },
+      "file": "packs/p2-28.json",
+      "word_count": 20
     }
   ]
 }
