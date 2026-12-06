@@ -2,7 +2,7 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
-const file = path.join(__dirname, '..', 'data', 'oxford3002-index.json');
+const file = path.join(__dirname, '..', 'data', 'oxford3000-index.json');
 const data = JSON.parse(fs.readFileSync(file, 'utf8'));
 const errors = [];
 const allowed = new Set(['A1', 'A2', 'B1', 'B2']);
@@ -20,5 +20,5 @@ for (const [i, r] of records.entries()) {
   if (!r.source_text) errors.push(key + ': missing source trace');
 }
 if (seen.size !== 3002) errors.push('Expected 3002 distinct headwords, got ' + seen.size);
-if (errors.length) { console.error(errors.join('\\n')); process.exit(1); }
+if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 console.log('Oxford extracted candidate index OK: ' + records.length + ' distinct headwords');
