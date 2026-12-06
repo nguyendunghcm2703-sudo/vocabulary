@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-15",
+    "dot": 3,
+    "title_vi": "Giao tiếp, học tập và xã hội",
+    "title_en": "Communication, Learning & Society",
+    "words": [
+      "w-character",
+      "w-charity",
+      "w-chat",
+      "w-chef",
+      "w-chemistry",
+      "w-chip",
+      "w-choice",
+      "w-church",
+      "w-cigarette",
+      "w-circle",
+      "w-classical",
+      "w-clear",
+      "w-clearly",
+      "w-clever",
+      "w-climate",
+      "w-closed",
+      "w-clothing",
+      "w-cloud",
+      "w-coach",
+      "w-coast"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-character",
+      "word": "character",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-15",
+      "sense": {
+        "vi": "nhân vật; tính cách",
+        "def_en": "a person in a story, film or play, or the qualities that make someone different"
+      },
+      "phrase": {
+        "en": "main character",
+        "vi": "nhân vật chính"
+      },
+      "examples": [
+        {
+          "en": "My favourite character is the young detective.",
+          "vi": "Nhân vật yêu thích của tôi là chàng thám tử trẻ."
+        },
+        {
+          "en": "The story has several interesting characters.",
+          "vi": "Câu chuyện có một số nhân vật thú vị."
+        }
+      ],
+      "distractors": [
+        "audience",
+        "setting",
+        "plot"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "character",
+      "topics": [
+        "p3-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-charity",
+      "word": "charity",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-15",
+      "sense": {
+        "vi": "tổ chức từ thiện; hoạt động từ thiện",
+        "def_en": "an organization that helps people in need, or the act of giving help or money"
+      },
+      "phrase": {
+        "en": "give to charity",
+        "vi": "quyên góp cho tổ chức từ thiện"
+      },
+      "examples": [
+        {
+          "en": "Our school raised money for charity.",
+          "vi": "Trường chúng tôi đã quyên góp tiền cho hoạt động từ thiện."
+        },
+        {
+          "en": "She works for a children's charity.",
+          "vi": "Cô ấy làm việc cho một tổ chức từ thiện dành cho trẻ em."
+        }
+      ],
+      "distractors": [
+        "business",
+        "competition",
+        "factory"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "charity",
+      "topics": [
+        "p3-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-chat",
+      "word": "chat",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-15",
+      "sense": {
+        "vi": "trò chuyện; tán gẫu",
+        "def_en": "to talk in a friendly, informal way"
+      },
+      "phrase": {
+        "en": "chat with a friend",
+        "vi": "trò chuyện với một người bạn"
+      },
+      "examples": [
+        {
+          "en": "I like to chat with my neighbours.",
+          "vi": "Tôi thích trò chuyện với hàng xóm."
+        },
+        {
+          "en": "We chatted about our plans for the weekend.",
+          "vi": "Chúng tôi trò chuyện về kế hoạch cuối tuần."
+        }
+      ],
+      "distractors": [
+        "argue",
+        "whisper",
+        "shout"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "chat",
+      "topics": [
+        "p3-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-chef",
+      "word": "chef",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-15",
+      "sense": {
+        "vi": "đầu bếp chuyên nghiệp",
+        "def_en": "a professional cook, especially the main cook in a restaurant"
+      },
+      "phrase": {
+        "en": "head chef",
+        "vi": "bếp trưởng"
+      },
+      "examples": [
+        {
+          "en": "The chef prepared a special meal for us.",
+          "vi": "Đầu bếp đã chuẩn bị một bữa ăn đặc biệt cho chúng tôi."
+        },
+        {
+          "en": "He works as a chef in a hotel.",
+          "vi": "Anh ấy làm đầu bếp tại một khách sạn."
+        }
+      ],
+      "distractors": [
+        "waiter",
+        "farmer",
+        "driver"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "chef",
+      "topics": [
+        "p3-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-chemistry",
+      "word": "chemistry",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-15",
+      "sense": {
+        "vi": "hóa học",
+        "def_en": "the scientific study of substances and how they change"
+      },
+      "phrase": {
+        "en": "chemistry lesson",
+        "vi": "tiết học hóa học"
+      },
+      "examples": [
+        {
+          "en": "We have chemistry on Tuesday morning.",
+          "vi": "Chúng tôi có tiết hóa học vào sáng thứ Ba."
+        },
+        {
+          "en": "She is interested in chemistry and biology.",
+          "vi": "Cô ấy quan tâm đến hóa học và sinh học."
+        }
+      ],
+      "distractors": [
+        "history",
+        "literature",
+        "geography"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "chemistry",
+      "topics": [
+        "p3-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-chip",
+      "word": "chip",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-15",
+      "sense": {
+        "vi": "khoai tây chiên; miếng nhỏ",
+        "def_en": "a thin piece of potato cooked in hot oil, or a small piece of something"
+      },
+      "phrase": {
+        "en": "fish and chips",
+        "vi": "cá và khoai tây chiên"
+      },
+      "examples": [
+        {
+          "en": "Would you like some chips with your burger?",
+          "vi": "Bạn có muốn ăn khoai tây chiên cùng bánh burger không?"
+        },
+        {
+          "en": "There was a small chip in the glass.",
+          "vi": "Có một vết mẻ nhỏ trên chiếc cốc."
+        }
+      ],
+      "distractors": [
+        "slice",
+        "loaf",
+        "bowl"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "chip",
+      "topics": [
+        "p3-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-choice",
+      "word": "choice",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-15",
+      "sense": {
+        "vi": "sự lựa chọn; lựa chọn",
+        "def_en": "the act of choosing, or something that you can choose"
+      },
+      "phrase": {
+        "en": "make a choice",
+        "vi": "đưa ra lựa chọn"
+      },
+      "examples": [
+        {
+          "en": "You have a choice of tea or coffee.",
+          "vi": "Bạn có thể chọn trà hoặc cà phê."
+        },
+        {
+          "en": "It was a difficult choice for the team.",
+          "vi": "Đó là một lựa chọn khó khăn đối với đội."
+        }
+      ],
+      "distractors": [
+        "decision",
+        "chance",
+        "reason"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "choice",
+      "topics": [
+        "p3-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-church",
+      "word": "church",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-15",
+      "sense": {
+        "vi": "nhà thờ",
+        "def_en": "a building where Christians meet for religious services"
+      },
+      "phrase": {
+        "en": "go to church",
+        "vi": "đi lễ nhà thờ"
+      },
+      "examples": [
+        {
+          "en": "There is a small church near my house.",
+          "vi": "Có một nhà thờ nhỏ gần nhà tôi."
+        },
+        {
+          "en": "The church was built over two hundred years ago.",
+          "vi": "Nhà thờ được xây dựng cách đây hơn hai trăm năm."
+        }
+      ],
+      "distractors": [
+        "museum",
+        "library",
+        "theatre"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "church",
+      "topics": [
+        "p3-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cigarette",
+      "word": "cigarette",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-15",
+      "sense": {
+        "vi": "điếu thuốc lá",
+        "def_en": "a thin roll of tobacco that people smoke"
+      },
+      "phrase": {
+        "en": "a packet of cigarettes",
+        "vi": "một bao thuốc lá"
+      },
+      "examples": [
+        {
+          "en": "Smoking a cigarette is harmful to your health.",
+          "vi": "Hút thuốc lá có hại cho sức khỏe."
+        },
+        {
+          "en": "He went outside but did not take a cigarette.",
+          "vi": "Anh ấy đi ra ngoài nhưng không hút thuốc."
+        }
+      ],
+      "distractors": [
+        "cigar",
+        "candy",
+        "match"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "cigarette",
+      "topics": [
+        "p3-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-circle",
+      "word": "circle",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-15",
+      "sense": {
+        "vi": "hình tròn; vòng tròn",
+        "def_en": "a round shape in which every point is the same distance from the centre"
+      },
+      "phrase": {
+        "en": "draw a circle",
+        "vi": "vẽ một hình tròn"
+      },
+      "examples": [
+        {
+          "en": "Draw a circle around the correct answer.",
+          "vi": "Hãy khoanh tròn câu trả lời đúng."
+        },
+        {
+          "en": "The children sat in a circle.",
+          "vi": "Bọn trẻ ngồi thành một vòng tròn."
+        }
+      ],
+      "distractors": [
+        "square",
+        "triangle",
+        "line"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "circle",
+      "topics": [
+        "p3-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-classical",
+      "word": "classical",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-15",
+      "sense": {
+        "vi": "cổ điển",
+        "def_en": "connected with traditional art, music or literature from the past"
+      },
+      "phrase": {
+        "en": "classical music",
+        "vi": "nhạc cổ điển"
+      },
+      "examples": [
+        {
+          "en": "My father enjoys listening to classical music.",
+          "vi": "Bố tôi thích nghe nhạc cổ điển."
+        },
+        {
+          "en": "The city has a beautiful classical building.",
+          "vi": "Thành phố có một tòa nhà mang phong cách cổ điển rất đẹp."
+        }
+      ],
+      "distractors": [
+        "modern",
+        "temporary",
+        "popular"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "classical",
+      "topics": [
+        "p3-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-clear",
+      "word": "clear",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-15",
+      "sense": {
+        "vi": "rõ ràng; trong; dễ hiểu",
+        "def_en": "easy to see, hear or understand, or free from clouds"
+      },
+      "phrase": {
+        "en": "a clear explanation",
+        "vi": "một lời giải thích rõ ràng"
+      },
+      "examples": [
+        {
+          "en": "The teacher gave us clear instructions.",
+          "vi": "Giáo viên đưa ra hướng dẫn rõ ràng cho chúng tôi."
+        },
+        {
+          "en": "The sky is clear today.",
+          "vi": "Hôm nay trời quang đãng."
+        }
+      ],
+      "distractors": [
+        "unclear",
+        "confusing",
+        "cloudy"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "clear",
+      "topics": [
+        "p3-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-clearly",
+      "word": "clearly",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-15",
+      "sense": {
+        "vi": "một cách rõ ràng",
+        "def_en": "in a way that is easy to see, hear or understand"
+      },
+      "phrase": {
+        "en": "speak clearly",
+        "vi": "nói rõ ràng"
+      },
+      "examples": [
+        {
+          "en": "Please speak clearly so everyone can hear you.",
+          "vi": "Vui lòng nói rõ để mọi người đều nghe được."
+        },
+        {
+          "en": "She clearly explained the problem.",
+          "vi": "Cô ấy giải thích vấn đề một cách rõ ràng."
+        }
+      ],
+      "distractors": [
+        "quietly",
+        "vaguely",
+        "secretly"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "clearly",
+      "topics": [
+        "p3-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-clever",
+      "word": "clever",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-15",
+      "sense": {
+        "vi": "thông minh; khéo léo",
+        "def_en": "quick to learn and understand things, or showing skill and imagination"
+      },
+      "phrase": {
+        "en": "a clever idea",
+        "vi": "một ý tưởng thông minh"
+      },
+      "examples": [
+        {
+          "en": "That was a clever way to solve the problem.",
+          "vi": "Đó là một cách thông minh để giải quyết vấn đề."
+        },
+        {
+          "en": "He's a clever student who asks good questions.",
+          "vi": "Cậu ấy là một học sinh thông minh và thường đặt những câu hỏi hay."
+        }
+      ],
+      "distractors": [
+        "foolish",
+        "careless",
+        "lazy"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "clever",
+      "topics": [
+        "p3-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-climate",
+      "word": "climate",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-15",
+      "sense": {
+        "vi": "khí hậu",
+        "def_en": "the usual weather conditions of a particular area"
+      },
+      "phrase": {
+        "en": "climate change",
+        "vi": "biến đổi khí hậu"
+      },
+      "examples": [
+        {
+          "en": "The climate here is warm and wet.",
+          "vi": "Khí hậu ở đây ấm và ẩm ướt."
+        },
+        {
+          "en": "Climate change affects people around the world.",
+          "vi": "Biến đổi khí hậu ảnh hưởng đến người dân trên khắp thế giới."
+        }
+      ],
+      "distractors": [
+        "forecast",
+        "season",
+        "temperature"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "climate",
+      "topics": [
+        "p3-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-closed",
+      "word": "closed",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-15",
+      "sense": {
+        "vi": "đóng cửa; khép kín",
+        "def_en": "not open or not available for people to enter or use"
+      },
+      "phrase": {
+        "en": "be closed",
+        "vi": "đóng cửa"
+      },
+      "examples": [
+        {
+          "en": "The bank is closed on Sundays.",
+          "vi": "Ngân hàng đóng cửa vào Chủ nhật."
+        },
+        {
+          "en": "The road is closed because of the construction work.",
+          "vi": "Con đường bị đóng do công trình xây dựng."
+        }
+      ],
+      "distractors": [
+        "open",
+        "available",
+        "empty"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "closed",
+      "topics": [
+        "p3-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-clothing",
+      "word": "clothing",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-15",
+      "sense": {
+        "vi": "quần áo; trang phục",
+        "def_en": "the things that people wear, such as shirts, trousers and dresses"
+      },
+      "phrase": {
+        "en": "warm clothing",
+        "vi": "quần áo ấm"
+      },
+      "examples": [
+        {
+          "en": "Take some warm clothing because it may get cold.",
+          "vi": "Hãy mang theo quần áo ấm vì trời có thể trở lạnh."
+        },
+        {
+          "en": "The shop sells clothing for children.",
+          "vi": "Cửa hàng bán quần áo trẻ em."
+        }
+      ],
+      "distractors": [
+        "furniture",
+        "equipment",
+        "jewellery"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "clothing",
+      "topics": [
+        "p3-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cloud",
+      "word": "cloud",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-15",
+      "sense": {
+        "vi": "đám mây",
+        "def_en": "a white or grey mass in the sky made of very small drops of water"
+      },
+      "phrase": {
+        "en": "a dark cloud",
+        "vi": "một đám mây đen"
+      },
+      "examples": [
+        {
+          "en": "A large cloud covered the sun.",
+          "vi": "Một đám mây lớn che khuất mặt trời."
+        },
+        {
+          "en": "There isn't a cloud in the sky.",
+          "vi": "Trên trời không có một gợn mây."
+        }
+      ],
+      "distractors": [
+        "fog",
+        "wind",
+        "storm"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "cloud",
+      "topics": [
+        "p3-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-coach",
+      "word": "coach",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-15",
+      "sense": {
+        "vi": "huấn luyện viên",
+        "def_en": "a person who trains a sports team or player"
+      },
+      "phrase": {
+        "en": "football coach",
+        "vi": "huấn luyện viên bóng đá"
+      },
+      "examples": [
+        {
+          "en": "Our coach gave us advice before the match.",
+          "vi": "Huấn luyện viên đưa ra lời khuyên cho chúng tôi trước trận đấu."
+        },
+        {
+          "en": "She wants to become a swimming coach.",
+          "vi": "Cô ấy muốn trở thành huấn luyện viên bơi lội."
+        }
+      ],
+      "distractors": [
+        "captain",
+        "referee",
+        "spectator"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "coach",
+      "topics": [
+        "p3-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-coast",
+      "word": "coast",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-15",
+      "sense": {
+        "vi": "bờ biển; vùng ven biển",
+        "def_en": "the land beside the sea"
+      },
+      "phrase": {
+        "en": "on the coast",
+        "vi": "ở vùng ven biển"
+      },
+      "examples": [
+        {
+          "en": "We spent our holiday on the south coast.",
+          "vi": "Chúng tôi dành kỳ nghỉ ở bờ biển phía nam."
+        },
+        {
+          "en": "The town is on the west coast of the island.",
+          "vi": "Thị trấn nằm ở bờ biển phía tây của hòn đảo."
+        }
+      ],
+      "distractors": [
+        "inland",
+        "desert",
+        "valley"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "coast",
+      "topics": [
+        "p3-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
