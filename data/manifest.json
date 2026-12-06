@@ -1251,6 +1251,40 @@
       },
       "file": "packs/p2-35.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-36",
+      "dot": 2,
+      "title_vi": "Hành động, câu hỏi và trạng thái",
+      "title_en": "Actions, Questions & States",
+      "words": [
+        "w-put",
+        "w-quarter",
+        "w-question",
+        "w-quick",
+        "w-quickly",
+        "w-quiet",
+        "w-quite",
+        "w-radio",
+        "w-rain",
+        "w-ready",
+        "w-real",
+        "w-really",
+        "w-reason",
+        "w-relax",
+        "w-remember",
+        "w-repeat",
+        "w-report",
+        "w-result",
+        "w-return",
+        "w-rich"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "📘"
+      },
+      "file": "packs/p2-36.json",
+      "word_count": 20
     }
   ]
 }
