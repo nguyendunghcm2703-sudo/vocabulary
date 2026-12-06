@@ -1387,6 +1387,40 @@
       },
       "file": "packs/p2-39.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-40",
+      "dot": 2,
+      "title_vi": "Học tập, công việc và giao tiếp",
+      "title_en": "Learning, Work & Communication",
+      "words": [
+        "w-personal",
+        "w-phone",
+        "w-photo",
+        "w-photograph",
+        "w-phrase",
+        "w-pound",
+        "w-practice",
+        "w-practise",
+        "w-prefer",
+        "w-prepare",
+        "w-present",
+        "w-pretty",
+        "w-price",
+        "w-probably",
+        "w-problem",
+        "w-product",
+        "w-programme",
+        "w-project",
+        "w-purple",
+        "w-reader"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "📘"
+      },
+      "file": "packs/p2-40.json",
+      "word_count": 20
     }
   ]
 }
