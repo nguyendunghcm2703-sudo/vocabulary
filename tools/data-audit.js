@@ -41,5 +41,5 @@ const draft = words.filter(w => w.status === 'draft').length;
 console.log('Từ:', words.length, '| gói:', packIds.size);
 console.log('Nháp cần duyệt:', draft);
 console.log('Thiếu IPA:', missing('phonetic'), '| audio:', missing('audio'), '| frequency:', missing('frequency'));
-if (errors.length) { console.error('LỖI (' + errors.length + '):\\n- ' + errors.join('\\n- ')); process.exit(1); }
+if (errors.length) { console.error('LỖI (' + errors.length + '):\n- ' + errors.join('\n- ')); process.exit(1); }
 console.log('Không có lỗi cấu trúc.');
