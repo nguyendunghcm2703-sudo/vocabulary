@@ -1,0 +1,344 @@
+{
+  "pack": {
+    "id": "p2-03",
+    "dot": 2,
+    "title_vi": "Một ngày của tôi",
+    "words": [
+      "w-day",
+      "w-morning",
+      "w-afternoon",
+      "w-evening",
+      "w-night",
+      "w-time",
+      "w-hour",
+      "w-minute"
+    ],
+    "title_en": "My day",
+    "theme": {
+      "h": 215,
+      "e": "🌅"
+    }
+  },
+  "words": [
+    {
+      "id": "w-day",
+      "word": "day",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-03",
+      "sense": {
+        "vi": "ngày",
+        "def_en": "a period of 24 hours"
+      },
+      "phrase": {
+        "en": "every day",
+        "vi": "mỗi ngày"
+      },
+      "examples": [
+        {
+          "en": "I walk every day.",
+          "vi": "Tôi đi bộ mỗi ngày."
+        },
+        {
+          "en": "Today is a good day.",
+          "vi": "Hôm nay là một ngày tốt."
+        }
+      ],
+      "distractors": [
+        "morning",
+        "afternoon",
+        "door"
+      ],
+      "status": "draft",
+      "icon": "☀️",
+      "normalized_word": "day",
+      "topics": [
+        "p2-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-morning",
+      "word": "morning",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-03",
+      "sense": {
+        "vi": "buổi sáng",
+        "def_en": "the early part of the day"
+      },
+      "phrase": {
+        "en": "in the morning",
+        "vi": "vào buổi sáng"
+      },
+      "examples": [
+        {
+          "en": "I drink coffee in the morning.",
+          "vi": "Tôi uống cà phê vào buổi sáng."
+        },
+        {
+          "en": "Good morning!",
+          "vi": "Chào buổi sáng!"
+        }
+      ],
+      "distractors": [
+        "day",
+        "afternoon",
+        "month"
+      ],
+      "status": "draft",
+      "icon": "🌅",
+      "normalized_word": "morning",
+      "topics": [
+        "p2-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-afternoon",
+      "word": "afternoon",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-03",
+      "sense": {
+        "vi": "buổi chiều",
+        "def_en": "the time between lunch and evening"
+      },
+      "phrase": {
+        "en": "in the afternoon",
+        "vi": "vào buổi chiều"
+      },
+      "examples": [
+        {
+          "en": "I sleep in the afternoon.",
+          "vi": "Tôi ngủ vào buổi chiều."
+        },
+        {
+          "en": "See you this afternoon.",
+          "vi": "Hẹn gặp bạn chiều nay."
+        }
+      ],
+      "distractors": [
+        "day",
+        "morning",
+        "apple"
+      ],
+      "status": "draft",
+      "icon": "🌤️",
+      "normalized_word": "afternoon",
+      "topics": [
+        "p2-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-evening",
+      "word": "evening",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-03",
+      "sense": {
+        "vi": "buổi tối",
+        "def_en": "the time between afternoon and night"
+      },
+      "phrase": {
+        "en": "in the evening",
+        "vi": "vào buổi tối"
+      },
+      "examples": [
+        {
+          "en": "We eat dinner in the evening.",
+          "vi": "Chúng tôi ăn bữa tối vào buổi tối."
+        },
+        {
+          "en": "Good evening, everyone.",
+          "vi": "Chào buổi tối mọi người."
+        }
+      ],
+      "distractors": [
+        "day",
+        "morning",
+        "man"
+      ],
+      "status": "draft",
+      "icon": "🌇",
+      "normalized_word": "evening",
+      "topics": [
+        "p2-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-night",
+      "word": "night",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-03",
+      "sense": {
+        "vi": "đêm; ban đêm",
+        "def_en": "the time when it is dark and people sleep"
+      },
+      "phrase": {
+        "en": "at night",
+        "vi": "vào ban đêm"
+      },
+      "examples": [
+        {
+          "en": "I sleep at night.",
+          "vi": "Tôi ngủ vào ban đêm."
+        },
+        {
+          "en": "It is dark at night.",
+          "vi": "Trời tối vào ban đêm."
+        }
+      ],
+      "distractors": [
+        "day",
+        "morning",
+        "minute"
+      ],
+      "status": "draft",
+      "icon": "🌙",
+      "normalized_word": "night",
+      "topics": [
+        "p2-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-time",
+      "word": "time",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-03",
+      "sense": {
+        "vi": "thời gian; giờ",
+        "def_en": "what a clock shows; hours and minutes"
+      },
+      "phrase": {
+        "en": "what time",
+        "vi": "mấy giờ"
+      },
+      "examples": [
+        {
+          "en": "What time is it?",
+          "vi": "Bây giờ là mấy giờ?"
+        },
+        {
+          "en": "I have no time today.",
+          "vi": "Hôm nay tôi không có thời gian."
+        }
+      ],
+      "distractors": [
+        "day",
+        "morning",
+        "mother"
+      ],
+      "status": "draft",
+      "icon": "⏰",
+      "normalized_word": "time",
+      "topics": [
+        "p2-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hour",
+      "word": "hour",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-03",
+      "sense": {
+        "vi": "giờ; tiếng đồng hồ",
+        "def_en": "60 minutes"
+      },
+      "phrase": {
+        "en": "one hour",
+        "vi": "một tiếng"
+      },
+      "examples": [
+        {
+          "en": "The class is one hour.",
+          "vi": "Lớp học dài một tiếng."
+        },
+        {
+          "en": "I wait for an hour.",
+          "vi": "Tôi đợi một tiếng."
+        }
+      ],
+      "distractors": [
+        "day",
+        "morning",
+        "rice"
+      ],
+      "status": "draft",
+      "icon": "🕐",
+      "normalized_word": "hour",
+      "topics": [
+        "p2-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-minute",
+      "word": "minute",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-03",
+      "sense": {
+        "vi": "phút",
+        "def_en": "60 seconds"
+      },
+      "phrase": {
+        "en": "five minutes",
+        "vi": "năm phút"
+      },
+      "examples": [
+        {
+          "en": "Wait a minute, please.",
+          "vi": "Làm ơn đợi một phút."
+        },
+        {
+          "en": "The bus comes in ten minutes.",
+          "vi": "Mười phút nữa xe buýt đến."
+        }
+      ],
+      "distractors": [
+        "day",
+        "morning",
+        "dinner"
+      ],
+      "status": "draft",
+      "icon": "⏱️",
+      "normalized_word": "minute",
+      "topics": [
+        "p2-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
