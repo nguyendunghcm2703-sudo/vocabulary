@@ -1945,7 +1945,41 @@
       },
       "file": "packs/p3-14.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-15",
+      "dot": 3,
+      "title_vi": "Giao tiếp, học tập và xã hội",
+      "title_en": "Communication, Learning & Society",
+      "words": [
+        "w-character",
+        "w-charity",
+        "w-chat",
+        "w-chef",
+        "w-chemistry",
+        "w-chip",
+        "w-choice",
+        "w-church",
+        "w-cigarette",
+        "w-circle",
+        "w-classical",
+        "w-clear",
+        "w-clearly",
+        "w-clever",
+        "w-climate",
+        "w-closed",
+        "w-clothing",
+        "w-cloud",
+        "w-coach",
+        "w-coast"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-15.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1017
+  "total_words": 1037
 }
