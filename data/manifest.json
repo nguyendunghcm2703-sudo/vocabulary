@@ -1116,6 +1116,40 @@
       },
       "file": "packs/p2-31.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-32",
+      "dot": 2,
+      "title_vi": "Sở thích, hoạt động và sinh hoạt",
+      "title_en": "Interests, Activities & Daily Life",
+      "words": [
+        "w-piano",
+        "w-picture",
+        "w-piece",
+        "w-pig",
+        "w-pink",
+        "w-pizza",
+        "w-plan",
+        "w-plane",
+        "w-plant",
+        "w-player",
+        "w-please",
+        "w-point",
+        "w-police",
+        "w-pool",
+        "w-poor",
+        "w-popular",
+        "w-positive",
+        "w-possible",
+        "w-post",
+        "w-potato"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "📘"
+      },
+      "file": "packs/p2-32.json",
+      "word_count": 20
     }
   ]
 }
