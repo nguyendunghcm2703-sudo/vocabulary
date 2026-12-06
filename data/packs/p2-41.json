@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-41",
+    "dot": 2,
+    "title_vi": "Thói quen, cảm xúc và cuộc sống",
+    "title_en": "Routines, Feelings & Everyday Life",
+    "words": [
+      "w-reading",
+      "w-right",
+      "w-road",
+      "w-routine",
+      "w-rule",
+      "w-run",
+      "w-sad",
+      "w-salad",
+      "w-somebody",
+      "w-someone",
+      "w-something",
+      "w-sometimes",
+      "w-song",
+      "w-soon",
+      "w-sorry",
+      "w-sound",
+      "w-soup",
+      "w-south",
+      "w-space",
+      "w-special"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-reading",
+      "word": "reading",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-41",
+      "sense": {
+        "vi": "việc đọc; bài đọc",
+        "def_en": "the activity of looking at and understanding written words"
+      },
+      "phrase": {
+        "en": "reading practice",
+        "vi": "luyện đọc"
+      },
+      "examples": [
+        {
+          "en": "Reading before bed helps me relax.",
+          "vi": "Đọc sách trước khi ngủ giúp tôi thư giãn."
+        },
+        {
+          "en": "The reading is about life in a small town.",
+          "vi": "Bài đọc nói về cuộc sống ở một thị trấn nhỏ."
+        }
+      ],
+      "distractors": [
+        "writing",
+        "speaking",
+        "listening"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "reading",
+      "topics": [
+        "p2-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-right",
+      "word": "right",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-41",
+      "sense": {
+        "vi": "đúng; phải; bên phải",
+        "def_en": "correct or suitable, or on the side opposite to the left"
+      },
+      "phrase": {
+        "en": "the right answer",
+        "vi": "câu trả lời đúng"
+      },
+      "examples": [
+        {
+          "en": "I think you are right.",
+          "vi": "Tôi nghĩ bạn đúng."
+        },
+        {
+          "en": "Take the first road on the right.",
+          "vi": "Rẽ vào con đường đầu tiên bên phải."
+        }
+      ],
+      "distractors": [
+        "wrong",
+        "left",
+        "false"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "right",
+      "topics": [
+        "p2-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-road",
+      "word": "road",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-41",
+      "sense": {
+        "vi": "con đường",
+        "def_en": "a hard surface built for vehicles to travel on"
+      },
+      "phrase": {
+        "en": "cross the road",
+        "vi": "băng qua đường"
+      },
+      "examples": [
+        {
+          "en": "The road is busy in the morning.",
+          "vi": "Con đường đông đúc vào buổi sáng."
+        },
+        {
+          "en": "We stopped at a small café by the road.",
+          "vi": "Chúng tôi dừng ở một quán cà phê nhỏ bên đường."
+        }
+      ],
+      "distractors": [
+        "river",
+        "path",
+        "bridge"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "road",
+      "topics": [
+        "p2-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-routine",
+      "word": "routine",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-41",
+      "sense": {
+        "vi": "thói quen; lịch sinh hoạt",
+        "def_en": "the usual way you do things, especially regularly"
+      },
+      "phrase": {
+        "en": "daily routine",
+        "vi": "thói quen hằng ngày"
+      },
+      "examples": [
+        {
+          "en": "Running is part of my morning routine.",
+          "vi": "Chạy bộ là một phần trong lịch sinh hoạt buổi sáng của tôi."
+        },
+        {
+          "en": "It takes time to build a new routine.",
+          "vi": "Cần thời gian để xây dựng một thói quen mới."
+        }
+      ],
+      "distractors": [
+        "accident",
+        "surprise",
+        "holiday"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "routine",
+      "topics": [
+        "p2-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rule",
+      "word": "rule",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-41",
+      "sense": {
+        "vi": "quy tắc; luật lệ",
+        "def_en": "an instruction that says what people are allowed or expected to do"
+      },
+      "phrase": {
+        "en": "follow the rules",
+        "vi": "tuân theo quy tắc"
+      },
+      "examples": [
+        {
+          "en": "Everyone must follow the school rules.",
+          "vi": "Mọi người phải tuân theo nội quy trường học."
+        },
+        {
+          "en": "There is a simple rule for this game.",
+          "vi": "Có một quy tắc đơn giản cho trò chơi này."
+        }
+      ],
+      "distractors": [
+        "choice",
+        "story",
+        "reason"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "rule",
+      "topics": [
+        "p2-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-run",
+      "word": "run",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-41",
+      "sense": {
+        "vi": "chạy; vận hành",
+        "def_en": "to move quickly on your feet, or to make something operate"
+      },
+      "phrase": {
+        "en": "run every morning",
+        "vi": "chạy bộ mỗi sáng"
+      },
+      "examples": [
+        {
+          "en": "I run in the park before breakfast.",
+          "vi": "Tôi chạy bộ trong công viên trước bữa sáng."
+        },
+        {
+          "en": "She runs a small shop near her home.",
+          "vi": "Cô ấy điều hành một cửa hàng nhỏ gần nhà."
+        }
+      ],
+      "distractors": [
+        "walk",
+        "sit",
+        "sleep"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "run",
+      "topics": [
+        "p2-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sad",
+      "word": "sad",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-41",
+      "sense": {
+        "vi": "buồn; không vui",
+        "def_en": "feeling unhappy"
+      },
+      "phrase": {
+        "en": "feel sad",
+        "vi": "cảm thấy buồn"
+      },
+      "examples": [
+        {
+          "en": "He felt sad when his friend moved away.",
+          "vi": "Anh ấy buồn khi bạn mình chuyển đi nơi khác."
+        },
+        {
+          "en": "It's a sad story, but it has a hopeful ending.",
+          "vi": "Đó là một câu chuyện buồn nhưng có kết thúc đầy hy vọng."
+        }
+      ],
+      "distractors": [
+        "happy",
+        "excited",
+        "relaxed"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sad",
+      "topics": [
+        "p2-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-salad",
+      "word": "salad",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-41",
+      "sense": {
+        "vi": "món rau trộn; sa lát",
+        "def_en": "a mixture of raw vegetables, often served with dressing"
+      },
+      "phrase": {
+        "en": "a green salad",
+        "vi": "món sa lát rau xanh"
+      },
+      "examples": [
+        {
+          "en": "I usually have a salad for lunch.",
+          "vi": "Tôi thường ăn sa lát vào bữa trưa."
+        },
+        {
+          "en": "Would you like some salad with your meal?",
+          "vi": "Bạn có muốn ăn sa lát cùng bữa không?"
+        }
+      ],
+      "distractors": [
+        "soup",
+        "sandwich",
+        "dessert"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "salad",
+      "topics": [
+        "p2-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-somebody",
+      "word": "somebody",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-41",
+      "sense": {
+        "vi": "ai đó; một người nào đó",
+        "def_en": "an unknown or unnamed person"
+      },
+      "phrase": {
+        "en": "somebody else",
+        "vi": "một người khác"
+      },
+      "examples": [
+        {
+          "en": "Somebody left a bag here.",
+          "vi": "Ai đó đã để quên một chiếc túi ở đây."
+        },
+        {
+          "en": "I need somebody to help me.",
+          "vi": "Tôi cần ai đó giúp mình."
+        }
+      ],
+      "distractors": [
+        "nobody",
+        "nothing",
+        "somewhere"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "somebody",
+      "topics": [
+        "p2-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-someone",
+      "word": "someone",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-41",
+      "sense": {
+        "vi": "ai đó; một người nào đó",
+        "def_en": "a person who is not known or not named"
+      },
+      "phrase": {
+        "en": "someone special",
+        "vi": "một người đặc biệt"
+      },
+      "examples": [
+        {
+          "en": "Someone is waiting for you outside.",
+          "vi": "Có người đang đợi bạn ở bên ngoài."
+        },
+        {
+          "en": "I think someone called my name.",
+          "vi": "Tôi nghĩ có ai đó đã gọi tên tôi."
+        }
+      ],
+      "distractors": [
+        "something",
+        "anywhere",
+        "nobody"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "someone",
+      "topics": [
+        "p2-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-something",
+      "word": "something",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-41",
+      "sense": {
+        "vi": "một điều gì đó; thứ gì đó",
+        "def_en": "a thing that is not known or not stated"
+      },
+      "phrase": {
+        "en": "something important",
+        "vi": "một điều quan trọng"
+      },
+      "examples": [
+        {
+          "en": "I have something to tell you.",
+          "vi": "Tôi có điều muốn nói với bạn."
+        },
+        {
+          "en": "Would you like something to drink?",
+          "vi": "Bạn có muốn uống thứ gì không?"
+        }
+      ],
+      "distractors": [
+        "someone",
+        "somewhere",
+        "nothing"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "something",
+      "topics": [
+        "p2-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sometimes",
+      "word": "sometimes",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-41",
+      "sense": {
+        "vi": "đôi khi; thỉnh thoảng",
+        "def_en": "on some occasions but not always"
+      },
+      "phrase": {
+        "en": "sometimes at night",
+        "vi": "đôi khi vào ban đêm"
+      },
+      "examples": [
+        {
+          "en": "I sometimes listen to English podcasts.",
+          "vi": "Đôi khi tôi nghe podcast tiếng Anh."
+        },
+        {
+          "en": "Sometimes we eat dinner outside.",
+          "vi": "Đôi khi chúng tôi ăn tối bên ngoài."
+        }
+      ],
+      "distractors": [
+        "always",
+        "never",
+        "usually"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sometimes",
+      "topics": [
+        "p2-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-song",
+      "word": "song",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-41",
+      "sense": {
+        "vi": "bài hát",
+        "def_en": "a piece of music with words that people sing"
+      },
+      "phrase": {
+        "en": "a favourite song",
+        "vi": "bài hát yêu thích"
+      },
+      "examples": [
+        {
+          "en": "This is my favourite song.",
+          "vi": "Đây là bài hát yêu thích của tôi."
+        },
+        {
+          "en": "They sang a song together.",
+          "vi": "Họ cùng nhau hát một bài."
+        }
+      ],
+      "distractors": [
+        "story",
+        "poem",
+        "speech"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "song",
+      "topics": [
+        "p2-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-soon",
+      "word": "soon",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-41",
+      "sense": {
+        "vi": "sớm; chẳng bao lâu nữa",
+        "def_en": "in a short time from now or after a short time"
+      },
+      "phrase": {
+        "en": "see you soon",
+        "vi": "hẹn sớm gặp lại"
+      },
+      "examples": [
+        {
+          "en": "The bus will be here soon.",
+          "vi": "Xe buýt sẽ đến đây sớm thôi."
+        },
+        {
+          "en": "I hope to hear from you soon.",
+          "vi": "Tôi hy vọng sớm nhận được tin từ bạn."
+        }
+      ],
+      "distractors": [
+        "later",
+        "yesterday",
+        "never"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "soon",
+      "topics": [
+        "p2-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sorry",
+      "word": "sorry",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-41",
+      "sense": {
+        "vi": "xin lỗi; lấy làm tiếc",
+        "def_en": "feeling sad or unhappy about something, or used to apologize"
+      },
+      "phrase": {
+        "en": "be sorry for",
+        "vi": "lấy làm tiếc về"
+      },
+      "examples": [
+        {
+          "en": "I'm sorry I'm late.",
+          "vi": "Tôi xin lỗi vì đến muộn."
+        },
+        {
+          "en": "She was sorry to hear the news.",
+          "vi": "Cô ấy rất tiếc khi nghe tin đó."
+        }
+      ],
+      "distractors": [
+        "pleased",
+        "angry",
+        "certain"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sorry",
+      "topics": [
+        "p2-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sound",
+      "word": "sound",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-41",
+      "sense": {
+        "vi": "âm thanh; tiếng động",
+        "def_en": "something that you can hear"
+      },
+      "phrase": {
+        "en": "a strange sound",
+        "vi": "một âm thanh lạ"
+      },
+      "examples": [
+        {
+          "en": "I heard a strange sound outside.",
+          "vi": "Tôi nghe thấy một âm thanh lạ bên ngoài."
+        },
+        {
+          "en": "The sound of rain helps me relax.",
+          "vi": "Âm thanh mưa giúp tôi thư giãn."
+        }
+      ],
+      "distractors": [
+        "smell",
+        "taste",
+        "colour"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sound",
+      "topics": [
+        "p2-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-soup",
+      "word": "soup",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-41",
+      "sense": {
+        "vi": "súp; canh",
+        "def_en": "a liquid food made by cooking vegetables, meat or other ingredients in water"
+      },
+      "phrase": {
+        "en": "a bowl of soup",
+        "vi": "một bát súp"
+      },
+      "examples": [
+        {
+          "en": "Would you like some soup?",
+          "vi": "Bạn có muốn ăn một chút súp không?"
+        },
+        {
+          "en": "The soup is still hot.",
+          "vi": "Món súp vẫn còn nóng."
+        }
+      ],
+      "distractors": [
+        "salad",
+        "bread",
+        "cake"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "soup",
+      "topics": [
+        "p2-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-south",
+      "word": "south",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-41",
+      "sense": {
+        "vi": "phía nam; miền nam",
+        "def_en": "the direction that is opposite to north"
+      },
+      "phrase": {
+        "en": "in the south",
+        "vi": "ở phía nam"
+      },
+      "examples": [
+        {
+          "en": "They live in the south of the country.",
+          "vi": "Họ sống ở miền nam đất nước."
+        },
+        {
+          "en": "The birds fly south in winter.",
+          "vi": "Những con chim bay về phía nam vào mùa đông."
+        }
+      ],
+      "distractors": [
+        "north",
+        "east",
+        "west"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "south",
+      "topics": [
+        "p2-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-space",
+      "word": "space",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-41",
+      "sense": {
+        "vi": "không gian; chỗ trống",
+        "def_en": "the area around and between things, or an empty place"
+      },
+      "phrase": {
+        "en": "make some space",
+        "vi": "chừa một chút chỗ"
+      },
+      "examples": [
+        {
+          "en": "Is there enough space for another chair?",
+          "vi": "Có đủ chỗ cho một chiếc ghế nữa không?"
+        },
+        {
+          "en": "Leave some space at the top of the page.",
+          "vi": "Hãy chừa một khoảng trống ở đầu trang."
+        }
+      ],
+      "distractors": [
+        "time",
+        "noise",
+        "weight"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "space",
+      "topics": [
+        "p2-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-special",
+      "word": "special",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-41",
+      "sense": {
+        "vi": "đặc biệt; riêng biệt",
+        "def_en": "different from what is usual, often in a way that is important or better"
+      },
+      "phrase": {
+        "en": "a special occasion",
+        "vi": "một dịp đặc biệt"
+      },
+      "examples": [
+        {
+          "en": "Today is a special day for our family.",
+          "vi": "Hôm nay là một ngày đặc biệt đối với gia đình tôi."
+        },
+        {
+          "en": "She made a special meal for the guests.",
+          "vi": "Cô ấy chuẩn bị một bữa ăn đặc biệt cho khách."
+        }
+      ],
+      "distractors": [
+        "ordinary",
+        "usual",
+        "common"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "special",
+      "topics": [
+        "p2-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
