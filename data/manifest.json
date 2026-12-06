@@ -1150,6 +1150,40 @@
       },
       "file": "packs/p2-32.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-33",
+      "dot": 2,
+      "title_vi": "Giới từ, ý tưởng và thời gian",
+      "title_en": "Prepositions, Ideas & Time",
+      "words": [
+        "w-about",
+        "w-after",
+        "w-any",
+        "w-as",
+        "w-at",
+        "w-but",
+        "w-by",
+        "w-eleven",
+        "w-for",
+        "w-from",
+        "w-idea",
+        "w-if",
+        "w-in",
+        "w-interest",
+        "w-into",
+        "w-its",
+        "w-january",
+        "w-july",
+        "w-june",
+        "w-just"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "📘"
+      },
+      "file": "packs/p2-33.json",
+      "word_count": 20
     }
   ]
 }
