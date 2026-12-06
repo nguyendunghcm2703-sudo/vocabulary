@@ -1,0 +1,795 @@
+{
+  "pack": {
+    "id": "p2-34",
+    "dot": 2,
+    "title_vi": "Giao tiếp, vị trí và ý kiến",
+    "title_en": "Communication, Position & Opinions",
+    "words": [
+      "w-of",
+      "w-oh",
+      "w-ok",
+      "w-on",
+      "w-only",
+      "w-open",
+      "w-opinion",
+      "w-opposite",
+      "w-or",
+      "w-order",
+      "w-other",
+      "w-our",
+      "w-out",
+      "w-outside",
+      "w-over",
+      "w-own",
+      "w-page",
+      "w-paint",
+      "w-painting"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-of",
+      "word": "of",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-34",
+      "sense": {
+        "vi": "của; thuộc về; trong số",
+        "def_en": "showing what something belongs to, contains or is connected with"
+      },
+      "phrase": {
+        "en": "a cup of tea",
+        "vi": "một tách trà"
+      },
+      "examples": [
+        {
+          "en": "This is a photo of my family.",
+          "vi": "Đây là ảnh gia đình tôi."
+        },
+        {
+          "en": "A lot of people came to the meeting.",
+          "vi": "Rất nhiều người đã đến cuộc họp."
+        }
+      ],
+      "distractors": [
+        "between",
+        "towards",
+        "across"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "of",
+      "topics": [
+        "p2-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-oh",
+      "word": "oh",
+      "pos": "exclam.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-34",
+      "sense": {
+        "vi": "ồ; ôi",
+        "def_en": "used to show a reaction such as surprise, interest or disappointment"
+      },
+      "phrase": {
+        "en": "Oh, I see.",
+        "vi": "Ồ, tôi hiểu rồi."
+      },
+      "examples": [
+        {
+          "en": "Oh, that's a lovely picture!",
+          "vi": "Ồ, đó là một bức tranh đẹp!"
+        },
+        {
+          "en": "Oh, I forgot my keys.",
+          "vi": "Ôi, tôi quên chìa khóa rồi."
+        }
+      ],
+      "distractors": [
+        "because",
+        "although",
+        "perhaps"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "oh",
+      "topics": [
+        "p2-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ok",
+      "word": "OK",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-34",
+      "sense": {
+        "vi": "ổn; được; chấp nhận được",
+        "def_en": "good or acceptable, but not especially good"
+      },
+      "phrase": {
+        "en": "That's OK.",
+        "vi": "Thế cũng được."
+      },
+      "examples": [
+        {
+          "en": "Is it OK if I sit here?",
+          "vi": "Tôi ngồi đây có được không?"
+        },
+        {
+          "en": "The food was OK, but not special.",
+          "vi": "Đồ ăn ổn, nhưng không có gì đặc biệt."
+        }
+      ],
+      "distractors": [
+        "terrible",
+        "impossible",
+        "broken"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "ok",
+      "topics": [
+        "p2-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-on",
+      "word": "on",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-34",
+      "sense": {
+        "vi": "trên; vào (ngày)",
+        "def_en": "touching or supported by a surface, or used with days and dates"
+      },
+      "phrase": {
+        "en": "on the table",
+        "vi": "trên bàn"
+      },
+      "examples": [
+        {
+          "en": "Your phone is on the desk.",
+          "vi": "Điện thoại của bạn ở trên bàn."
+        },
+        {
+          "en": "We have a meeting on Monday.",
+          "vi": "Chúng tôi có cuộc họp vào thứ Hai."
+        }
+      ],
+      "distractors": [
+        "under",
+        "inside",
+        "between"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "on",
+      "topics": [
+        "p2-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-only",
+      "word": "only",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-34",
+      "sense": {
+        "vi": "chỉ; duy nhất",
+        "def_en": "no more than a particular amount, or no one or nothing else"
+      },
+      "phrase": {
+        "en": "only one ticket",
+        "vi": "chỉ một vé"
+      },
+      "examples": [
+        {
+          "en": "I only have ten minutes.",
+          "vi": "Tôi chỉ có mười phút."
+        },
+        {
+          "en": "She is the only person who knows.",
+          "vi": "Cô ấy là người duy nhất biết."
+        }
+      ],
+      "distractors": [
+        "also",
+        "almost",
+        "usually"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "only",
+      "topics": [
+        "p2-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-open",
+      "word": "open",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-34",
+      "sense": {
+        "vi": "mở; đang mở",
+        "def_en": "not closed or locked"
+      },
+      "phrase": {
+        "en": "keep the window open",
+        "vi": "để cửa sổ mở"
+      },
+      "examples": [
+        {
+          "en": "The library is open until six.",
+          "vi": "Thư viện mở cửa đến sáu giờ."
+        },
+        {
+          "en": "Please leave the door open.",
+          "vi": "Vui lòng để cửa mở."
+        }
+      ],
+      "distractors": [
+        "closed",
+        "empty",
+        "quiet"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "open",
+      "topics": [
+        "p2-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-opinion",
+      "word": "opinion",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-34",
+      "sense": {
+        "vi": "ý kiến; quan điểm",
+        "def_en": "a thought or belief about something or someone"
+      },
+      "phrase": {
+        "en": "in my opinion",
+        "vi": "theo ý kiến của tôi"
+      },
+      "examples": [
+        {
+          "en": "In my opinion, this is the best choice.",
+          "vi": "Theo ý kiến của tôi, đây là lựa chọn tốt nhất."
+        },
+        {
+          "en": "I'd like to hear your opinion.",
+          "vi": "Tôi muốn nghe ý kiến của bạn."
+        }
+      ],
+      "distractors": [
+        "fact",
+        "address",
+        "schedule"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "opinion",
+      "topics": [
+        "p2-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-opposite",
+      "word": "opposite",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-34",
+      "sense": {
+        "vi": "đối diện; trái ngược",
+        "def_en": "completely different, or on the other side of a place"
+      },
+      "phrase": {
+        "en": "the opposite side",
+        "vi": "phía đối diện"
+      },
+      "examples": [
+        {
+          "en": "The bank is opposite the station.",
+          "vi": "Ngân hàng nằm đối diện nhà ga."
+        },
+        {
+          "en": "We have opposite opinions.",
+          "vi": "Chúng tôi có những ý kiến trái ngược."
+        }
+      ],
+      "distractors": [
+        "similar",
+        "nearby",
+        "usual"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "opposite",
+      "topics": [
+        "p2-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-or",
+      "word": "or",
+      "pos": "conj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-34",
+      "sense": {
+        "vi": "hoặc; hay là",
+        "def_en": "used to connect two or more choices or possibilities"
+      },
+      "phrase": {
+        "en": "tea or coffee",
+        "vi": "trà hoặc cà phê"
+      },
+      "examples": [
+        {
+          "en": "Would you like water or juice?",
+          "vi": "Bạn muốn nước lọc hay nước ép?"
+        },
+        {
+          "en": "We can walk or take a bus.",
+          "vi": "Chúng ta có thể đi bộ hoặc đi xe buýt."
+        }
+      ],
+      "distractors": [
+        "and",
+        "because",
+        "although"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "or",
+      "topics": [
+        "p2-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-order",
+      "word": "order",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-34",
+      "sense": {
+        "vi": "thứ tự; đơn đặt hàng",
+        "def_en": "the way things are arranged, or a request for food or goods"
+      },
+      "phrase": {
+        "en": "in alphabetical order",
+        "vi": "theo thứ tự bảng chữ cái"
+      },
+      "examples": [
+        {
+          "en": "Please put the names in order.",
+          "vi": "Vui lòng sắp xếp các tên theo thứ tự."
+        },
+        {
+          "en": "Our food order is ready.",
+          "vi": "Đơn đồ ăn của chúng tôi đã sẵn sàng."
+        }
+      ],
+      "distractors": [
+        "mess",
+        "accident",
+        "choice"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "order",
+      "topics": [
+        "p2-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-other",
+      "word": "other",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-34",
+      "sense": {
+        "vi": "khác; còn lại",
+        "def_en": "used to refer to a person or thing that is different from the one already mentioned"
+      },
+      "phrase": {
+        "en": "the other day",
+        "vi": "hôm trước"
+      },
+      "examples": [
+        {
+          "en": "Do you have any other questions?",
+          "vi": "Bạn còn câu hỏi nào khác không?"
+        },
+        {
+          "en": "I have one other idea.",
+          "vi": "Tôi còn một ý tưởng khác."
+        }
+      ],
+      "distractors": [
+        "same",
+        "first",
+        "main"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "other",
+      "topics": [
+        "p2-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-our",
+      "word": "our",
+      "pos": "det.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-34",
+      "sense": {
+        "vi": "của chúng tôi; của chúng ta",
+        "def_en": "belonging to or connected with the speaker and one or more other people"
+      },
+      "phrase": {
+        "en": "our family",
+        "vi": "gia đình chúng tôi"
+      },
+      "examples": [
+        {
+          "en": "Our house is near the park.",
+          "vi": "Nhà chúng tôi ở gần công viên."
+        },
+        {
+          "en": "We invited our friends to dinner.",
+          "vi": "Chúng tôi mời bạn bè đến ăn tối."
+        }
+      ],
+      "distractors": [
+        "their",
+        "your",
+        "his"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "our",
+      "topics": [
+        "p2-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-out",
+      "word": "out",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-34",
+      "sense": {
+        "vi": "ra ngoài; ở ngoài",
+        "def_en": "away from the inside of a place or not at home"
+      },
+      "phrase": {
+        "en": "go out",
+        "vi": "đi ra ngoài"
+      },
+      "examples": [
+        {
+          "en": "Let's eat out tonight.",
+          "vi": "Tối nay chúng ta đi ăn bên ngoài nhé."
+        },
+        {
+          "en": "The children are playing out in the garden.",
+          "vi": "Bọn trẻ đang chơi ngoài vườn."
+        }
+      ],
+      "distractors": [
+        "inside",
+        "upstairs",
+        "nearby"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "out",
+      "topics": [
+        "p2-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-outside",
+      "word": "outside",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-34",
+      "sense": {
+        "vi": "ở bên ngoài; ra ngoài",
+        "def_en": "not inside a building or other enclosed place"
+      },
+      "phrase": {
+        "en": "wait outside",
+        "vi": "đợi ở bên ngoài"
+      },
+      "examples": [
+        {
+          "en": "I'll wait for you outside.",
+          "vi": "Tôi sẽ đợi bạn ở bên ngoài."
+        },
+        {
+          "en": "It's cold outside today.",
+          "vi": "Hôm nay bên ngoài trời lạnh."
+        }
+      ],
+      "distractors": [
+        "indoors",
+        "upstairs",
+        "ahead"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "outside",
+      "topics": [
+        "p2-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-over",
+      "word": "over",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-34",
+      "sense": {
+        "vi": "bên trên; qua; hơn",
+        "def_en": "above or across something, sometimes covering it"
+      },
+      "phrase": {
+        "en": "over the bridge",
+        "vi": "qua cây cầu"
+      },
+      "examples": [
+        {
+          "en": "The plane flew over the city.",
+          "vi": "Máy bay bay qua thành phố."
+        },
+        {
+          "en": "Put a blanket over the chair.",
+          "vi": "Hãy phủ một tấm chăn lên ghế."
+        }
+      ],
+      "distractors": [
+        "under",
+        "below",
+        "inside"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "over",
+      "topics": [
+        "p2-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-own",
+      "word": "own",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-34",
+      "sense": {
+        "vi": "riêng; của chính mình",
+        "def_en": "belonging to a particular person and not shared with others"
+      },
+      "phrase": {
+        "en": "my own room",
+        "vi": "phòng riêng của tôi"
+      },
+      "examples": [
+        {
+          "en": "She has her own business.",
+          "vi": "Cô ấy có công việc kinh doanh riêng."
+        },
+        {
+          "en": "I want to make my own decision.",
+          "vi": "Tôi muốn tự đưa ra quyết định của mình."
+        }
+      ],
+      "distractors": [
+        "borrowed",
+        "shared",
+        "public"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "own",
+      "topics": [
+        "p2-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-page",
+      "word": "page",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-34",
+      "sense": {
+        "vi": "trang sách; trang",
+        "def_en": "one side of a sheet of paper in a book, magazine or document"
+      },
+      "phrase": {
+        "en": "turn the page",
+        "vi": "lật trang"
+      },
+      "examples": [
+        {
+          "en": "Please read page ten.",
+          "vi": "Vui lòng đọc trang mười."
+        },
+        {
+          "en": "I wrote the address on the last page.",
+          "vi": "Tôi viết địa chỉ ở trang cuối."
+        }
+      ],
+      "distractors": [
+        "chapter",
+        "cover",
+        "title"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "page",
+      "topics": [
+        "p2-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-paint",
+      "word": "paint",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-34",
+      "sense": {
+        "vi": "sơn; vẽ bằng màu",
+        "def_en": "to put colour on a surface, or to make a picture using paint"
+      },
+      "phrase": {
+        "en": "paint a picture",
+        "vi": "vẽ một bức tranh"
+      },
+      "examples": [
+        {
+          "en": "They want to paint the kitchen blue.",
+          "vi": "Họ muốn sơn nhà bếp màu xanh."
+        },
+        {
+          "en": "My brother likes to paint landscapes.",
+          "vi": "Anh/em trai tôi thích vẽ tranh phong cảnh."
+        }
+      ],
+      "distractors": [
+        "wash",
+        "cut",
+        "repair"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "paint",
+      "topics": [
+        "p2-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-painting",
+      "word": "painting",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-34",
+      "sense": {
+        "vi": "bức tranh; nghệ thuật hội họa",
+        "def_en": "a picture made using paint"
+      },
+      "phrase": {
+        "en": "an oil painting",
+        "vi": "một bức tranh sơn dầu"
+      },
+      "examples": [
+        {
+          "en": "The painting is above the sofa.",
+          "vi": "Bức tranh ở phía trên ghế sofa."
+        },
+        {
+          "en": "We saw a beautiful painting at the museum.",
+          "vi": "Chúng tôi thấy một bức tranh đẹp ở bảo tàng."
+        }
+      ],
+      "distractors": [
+        "photograph",
+        "sculpture",
+        "letter"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "painting",
+      "topics": [
+        "p2-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
