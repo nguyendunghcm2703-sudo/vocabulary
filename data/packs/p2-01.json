@@ -35,7 +35,7 @@
       "examples": [
         {
           "en": "I have one brother.",
-          "vi": "Tôi có một anh trai."
+          "vi": "Tôi có một anh hoặc em trai."
         },
         {
           "en": "One cup of tea, please.",
@@ -154,7 +154,7 @@
       },
       "examples": [
         {
-          "en": "We are four people in my family.",
+          "en": "There are four people in my family.",
           "vi": "Gia đình tôi có bốn người."
         },
         {
