@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-44",
+    "dot": 2,
+    "title_vi": "Giao tiếp, học tập và hoạt động",
+    "title_en": "Communication, Learning & Activities",
+    "words": [
+      "w-telephone",
+      "w-television",
+      "w-tell",
+      "w-tennis",
+      "w-terrible",
+      "w-test",
+      "w-text",
+      "w-thank",
+      "w-thanks",
+      "w-theatre",
+      "w-thing",
+      "w-think",
+      "w-thirsty",
+      "w-thirteen",
+      "w-thirty",
+      "w-thousand",
+      "w-thursday",
+      "w-ticket",
+      "w-tired",
+      "w-title"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-telephone",
+      "word": "telephone",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-44",
+      "sense": {
+        "vi": "điện thoại; máy điện thoại",
+        "def_en": "a system or device used to speak to someone who is far away"
+      },
+      "phrase": {
+        "en": "on the telephone",
+        "vi": "đang nói chuyện điện thoại"
+      },
+      "examples": [
+        {
+          "en": "I spoke to my sister on the telephone.",
+          "vi": "Tôi nói chuyện với chị gái qua điện thoại."
+        },
+        {
+          "en": "The telephone rang during dinner.",
+          "vi": "Điện thoại reo trong bữa tối."
+        }
+      ],
+      "distractors": [
+        "computer",
+        "camera",
+        "television"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "telephone",
+      "topics": [
+        "p2-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-television",
+      "word": "television",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-44",
+      "sense": {
+        "vi": "ti vi; truyền hình",
+        "def_en": "a piece of electrical equipment used for watching programmes and films"
+      },
+      "phrase": {
+        "en": "watch television",
+        "vi": "xem ti vi"
+      },
+      "examples": [
+        {
+          "en": "We watch television after dinner.",
+          "vi": "Chúng tôi xem ti vi sau bữa tối."
+        },
+        {
+          "en": "There is a good film on television tonight.",
+          "vi": "Tối nay có một bộ phim hay trên ti vi."
+        }
+      ],
+      "distractors": [
+        "radio",
+        "fridge",
+        "telephone"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "television",
+      "topics": [
+        "p2-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tell",
+      "word": "tell",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-44",
+      "sense": {
+        "vi": "nói; kể; cho biết",
+        "def_en": "to give information to someone by speaking or writing"
+      },
+      "phrase": {
+        "en": "tell a story",
+        "vi": "kể một câu chuyện"
+      },
+      "examples": [
+        {
+          "en": "Please tell me your name.",
+          "vi": "Vui lòng cho tôi biết tên bạn."
+        },
+        {
+          "en": "He told us about his new job.",
+          "vi": "Anh ấy kể cho chúng tôi về công việc mới."
+        }
+      ],
+      "distractors": [
+        "ask",
+        "listen",
+        "hide"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "tell",
+      "topics": [
+        "p2-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tennis",
+      "word": "tennis",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-44",
+      "sense": {
+        "vi": "quần vợt",
+        "def_en": "a game in which two or four players hit a ball over a net"
+      },
+      "phrase": {
+        "en": "play tennis",
+        "vi": "chơi quần vợt"
+      },
+      "examples": [
+        {
+          "en": "They play tennis every weekend.",
+          "vi": "Họ chơi quần vợt vào mỗi cuối tuần."
+        },
+        {
+          "en": "I need a new racket for tennis.",
+          "vi": "Tôi cần một cây vợt mới để chơi quần vợt."
+        }
+      ],
+      "distractors": [
+        "football",
+        "swimming",
+        "chess"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "tennis",
+      "topics": [
+        "p2-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-terrible",
+      "word": "terrible",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-44",
+      "sense": {
+        "vi": "tồi tệ; kinh khủng",
+        "def_en": "very bad or unpleasant"
+      },
+      "phrase": {
+        "en": "terrible weather",
+        "vi": "thời tiết rất tệ"
+      },
+      "examples": [
+        {
+          "en": "We had terrible weather on holiday.",
+          "vi": "Chúng tôi gặp thời tiết rất tệ trong kỳ nghỉ."
+        },
+        {
+          "en": "I feel terrible about being late.",
+          "vi": "Tôi cảm thấy rất áy náy vì đến muộn."
+        }
+      ],
+      "distractors": [
+        "excellent",
+        "wonderful",
+        "pleasant"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "terrible",
+      "topics": [
+        "p2-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-test",
+      "word": "test",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-44",
+      "sense": {
+        "vi": "bài kiểm tra; cuộc kiểm tra",
+        "def_en": "a set of questions or tasks used to find out what someone knows or can do"
+      },
+      "phrase": {
+        "en": "take a test",
+        "vi": "làm bài kiểm tra"
+      },
+      "examples": [
+        {
+          "en": "We have an English test tomorrow.",
+          "vi": "Ngày mai chúng tôi có bài kiểm tra tiếng Anh."
+        },
+        {
+          "en": "The test was easier than I expected.",
+          "vi": "Bài kiểm tra dễ hơn tôi mong đợi."
+        }
+      ],
+      "distractors": [
+        "lesson",
+        "holiday",
+        "break"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "test",
+      "topics": [
+        "p2-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-text",
+      "word": "text",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-44",
+      "sense": {
+        "vi": "tin nhắn; văn bản",
+        "def_en": "a written message, especially one sent by phone"
+      },
+      "phrase": {
+        "en": "send a text",
+        "vi": "gửi tin nhắn"
+      },
+      "examples": [
+        {
+          "en": "I'll send you a text when I arrive.",
+          "vi": "Tôi sẽ nhắn tin cho bạn khi tôi đến."
+        },
+        {
+          "en": "She got a text from her teacher.",
+          "vi": "Cô ấy nhận được tin nhắn từ giáo viên."
+        }
+      ],
+      "distractors": [
+        "call",
+        "song",
+        "picture"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "text",
+      "topics": [
+        "p2-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-thank",
+      "word": "thank",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-44",
+      "sense": {
+        "vi": "cảm ơn",
+        "def_en": "to say that you are pleased or grateful for something"
+      },
+      "phrase": {
+        "en": "thank someone for something",
+        "vi": "cảm ơn ai vì điều gì"
+      },
+      "examples": [
+        {
+          "en": "I want to thank you for your help.",
+          "vi": "Tôi muốn cảm ơn bạn vì đã giúp đỡ."
+        },
+        {
+          "en": "She thanked the driver before getting off.",
+          "vi": "Cô ấy cảm ơn tài xế trước khi xuống xe."
+        }
+      ],
+      "distractors": [
+        "blame",
+        "invite",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "thank",
+      "topics": [
+        "p2-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-thanks",
+      "word": "thanks",
+      "pos": "exclam.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-44",
+      "sense": {
+        "vi": "cảm ơn",
+        "def_en": "a polite expression used to show that you are grateful"
+      },
+      "phrase": {
+        "en": "many thanks",
+        "vi": "cảm ơn rất nhiều"
+      },
+      "examples": [
+        {
+          "en": "Thanks for waiting for me.",
+          "vi": "Cảm ơn bạn đã đợi tôi."
+        },
+        {
+          "en": "No, thanks. I've already eaten.",
+          "vi": "Không, cảm ơn. Tôi ăn rồi."
+        }
+      ],
+      "distractors": [
+        "hello",
+        "goodbye",
+        "sorry"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "thanks",
+      "topics": [
+        "p2-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-theatre",
+      "word": "theatre",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-44",
+      "sense": {
+        "vi": "nhà hát; rạp hát",
+        "def_en": "a building or place where people watch plays and performances"
+      },
+      "phrase": {
+        "en": "go to the theatre",
+        "vi": "đi xem kịch"
+      },
+      "examples": [
+        {
+          "en": "We went to the theatre on Friday.",
+          "vi": "Chúng tôi đã đi xem kịch vào thứ Sáu."
+        },
+        {
+          "en": "The theatre is near the city centre.",
+          "vi": "Nhà hát nằm gần trung tâm thành phố."
+        }
+      ],
+      "distractors": [
+        "museum",
+        "supermarket",
+        "airport"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "theatre",
+      "topics": [
+        "p2-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-thing",
+      "word": "thing",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-44",
+      "sense": {
+        "vi": "vật; điều; thứ",
+        "def_en": "an object, fact, event or idea"
+      },
+      "phrase": {
+        "en": "the most important thing",
+        "vi": "điều quan trọng nhất"
+      },
+      "examples": [
+        {
+          "en": "The first thing I do is make coffee.",
+          "vi": "Việc đầu tiên tôi làm là pha cà phê."
+        },
+        {
+          "en": "There are many things to learn.",
+          "vi": "Có rất nhiều điều cần học."
+        }
+      ],
+      "distractors": [
+        "person",
+        "place",
+        "time"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "thing",
+      "topics": [
+        "p2-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-think",
+      "word": "think",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-44",
+      "sense": {
+        "vi": "nghĩ; suy nghĩ",
+        "def_en": "to have an idea or opinion about something"
+      },
+      "phrase": {
+        "en": "think about something",
+        "vi": "suy nghĩ về điều gì"
+      },
+      "examples": [
+        {
+          "en": "I need time to think about your idea.",
+          "vi": "Tôi cần thời gian suy nghĩ về ý tưởng của bạn."
+        },
+        {
+          "en": "What do you think of this film?",
+          "vi": "Bạn nghĩ gì về bộ phim này?"
+        }
+      ],
+      "distractors": [
+        "forget",
+        "borrow",
+        "shout"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "think",
+      "topics": [
+        "p2-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-thirsty",
+      "word": "thirsty",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-44",
+      "sense": {
+        "vi": "khát nước",
+        "def_en": "needing or wanting something to drink"
+      },
+      "phrase": {
+        "en": "feel thirsty",
+        "vi": "cảm thấy khát nước"
+      },
+      "examples": [
+        {
+          "en": "I'm thirsty. Can I have some water?",
+          "vi": "Tôi khát nước. Tôi có thể uống chút nước không?"
+        },
+        {
+          "en": "You may feel thirsty after exercise.",
+          "vi": "Bạn có thể cảm thấy khát sau khi tập thể dục."
+        }
+      ],
+      "distractors": [
+        "hungry",
+        "sleepy",
+        "cold"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "thirsty",
+      "topics": [
+        "p2-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-thirteen",
+      "word": "thirteen",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-44",
+      "sense": {
+        "vi": "mười ba",
+        "def_en": "the number 13"
+      },
+      "phrase": {
+        "en": "thirteen years old",
+        "vi": "mười ba tuổi"
+      },
+      "examples": [
+        {
+          "en": "My cousin is thirteen years old.",
+          "vi": "Em họ tôi mười ba tuổi."
+        },
+        {
+          "en": "There are thirteen students in the room.",
+          "vi": "Có mười ba học sinh trong phòng."
+        }
+      ],
+      "distractors": [
+        "twelve",
+        "fourteen",
+        "thirty"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "thirteen",
+      "topics": [
+        "p2-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-thirty",
+      "word": "thirty",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-44",
+      "sense": {
+        "vi": "ba mươi",
+        "def_en": "the number 30"
+      },
+      "phrase": {
+        "en": "thirty minutes",
+        "vi": "ba mươi phút"
+      },
+      "examples": [
+        {
+          "en": "The journey takes thirty minutes.",
+          "vi": "Chuyến đi mất ba mươi phút."
+        },
+        {
+          "en": "There are thirty days in this month.",
+          "vi": "Tháng này có ba mươi ngày."
+        }
+      ],
+      "distractors": [
+        "thirteen",
+        "three",
+        "forty"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "thirty",
+      "topics": [
+        "p2-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-thousand",
+      "word": "thousand",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-44",
+      "sense": {
+        "vi": "một nghìn",
+        "def_en": "the number 1,000"
+      },
+      "phrase": {
+        "en": "a thousand people",
+        "vi": "một nghìn người"
+      },
+      "examples": [
+        {
+          "en": "More than a thousand people came.",
+          "vi": "Hơn một nghìn người đã đến."
+        },
+        {
+          "en": "The town is about a thousand years old.",
+          "vi": "Thị trấn này khoảng một nghìn năm tuổi."
+        }
+      ],
+      "distractors": [
+        "hundred",
+        "million",
+        "dozen"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "thousand",
+      "topics": [
+        "p2-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-thursday",
+      "word": "Thursday",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-44",
+      "sense": {
+        "vi": "thứ Năm",
+        "def_en": "the day of the week after Wednesday and before Friday"
+      },
+      "phrase": {
+        "en": "on Thursday",
+        "vi": "vào thứ Năm"
+      },
+      "examples": [
+        {
+          "en": "I have a meeting on Thursday morning.",
+          "vi": "Tôi có cuộc họp vào sáng thứ Năm."
+        },
+        {
+          "en": "Thursday is the day before Friday.",
+          "vi": "Thứ Năm là ngày trước thứ Sáu."
+        }
+      ],
+      "distractors": [
+        "Tuesday",
+        "Wednesday",
+        "Saturday"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "thursday",
+      "topics": [
+        "p2-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ticket",
+      "word": "ticket",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-44",
+      "sense": {
+        "vi": "vé",
+        "def_en": "a piece of paper or digital record that allows you to travel or enter a place"
+      },
+      "phrase": {
+        "en": "a train ticket",
+        "vi": "vé tàu"
+      },
+      "examples": [
+        {
+          "en": "I bought a ticket to London.",
+          "vi": "Tôi đã mua vé đi London."
+        },
+        {
+          "en": "Keep your ticket until the end of the journey.",
+          "vi": "Hãy giữ vé cho đến cuối hành trình."
+        }
+      ],
+      "distractors": [
+        "passport",
+        "map",
+        "receipt"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "ticket",
+      "topics": [
+        "p2-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tired",
+      "word": "tired",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-44",
+      "sense": {
+        "vi": "mệt; mệt mỏi",
+        "def_en": "needing to rest or sleep"
+      },
+      "phrase": {
+        "en": "feel tired",
+        "vi": "cảm thấy mệt"
+      },
+      "examples": [
+        {
+          "en": "I'm too tired to go out tonight.",
+          "vi": "Tôi quá mệt để ra ngoài tối nay."
+        },
+        {
+          "en": "She looked tired after the long journey.",
+          "vi": "Cô ấy trông mệt mỏi sau chuyến đi dài."
+        }
+      ],
+      "distractors": [
+        "excited",
+        "awake",
+        "strong"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "tired",
+      "topics": [
+        "p2-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-title",
+      "word": "title",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-44",
+      "sense": {
+        "vi": "tiêu đề; tên tác phẩm",
+        "def_en": "the name of a book, film, song or other work"
+      },
+      "phrase": {
+        "en": "the title of a book",
+        "vi": "tiêu đề của một cuốn sách"
+      },
+      "examples": [
+        {
+          "en": "I can't remember the title of that film.",
+          "vi": "Tôi không thể nhớ tên bộ phim đó."
+        },
+        {
+          "en": "Write your name and the title at the top.",
+          "vi": "Hãy viết tên bạn và tiêu đề ở phía trên."
+        }
+      ],
+      "distractors": [
+        "author",
+        "page",
+        "story"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "title",
+      "topics": [
+        "p2-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
