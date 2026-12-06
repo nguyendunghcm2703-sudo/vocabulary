@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-31",
+    "dot": 3,
+    "title_vi": "Đời sống, thiên nhiên và tư duy",
+    "title_en": "Life, Nature & Thinking",
+    "words": [
+      "w-middle",
+      "w-might",
+      "w-mind",
+      "w-mine",
+      "w-mirror",
+      "w-missing",
+      "w-mobile",
+      "w-monkey",
+      "w-moon",
+      "w-mostly",
+      "w-motorcycle",
+      "w-movement",
+      "w-musical",
+      "w-musician",
+      "w-myself",
+      "w-narrow",
+      "w-national",
+      "w-nature",
+      "w-nearly",
+      "w-necessary"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-middle",
+      "word": "middle",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-31",
+      "sense": {
+        "vi": "ở giữa; phần giữa",
+        "def_en": "the central part or point of something"
+      },
+      "phrase": {
+        "en": "in the middle",
+        "vi": "ở chính giữa"
+      },
+      "examples": [
+        {
+          "en": "Our house is in the middle of the street.",
+          "vi": "Nhà chúng tôi nằm ở giữa con phố."
+        },
+        {
+          "en": "She sat in the middle of the room.",
+          "vi": "Cô ấy ngồi ở giữa căn phòng."
+        }
+      ],
+      "distractors": [
+        "edge",
+        "end",
+        "corner"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "middle",
+      "topics": [
+        "p3-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-might",
+      "word": "might",
+      "pos": "modal v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-31",
+      "sense": {
+        "vi": "có thể; có lẽ",
+        "def_en": "used to say that something is possible or that someone may do something"
+      },
+      "phrase": {
+        "en": "might be late",
+        "vi": "có thể đến muộn"
+      },
+      "examples": [
+        {
+          "en": "It might rain this afternoon.",
+          "vi": "Chiều nay trời có thể sẽ mưa."
+        },
+        {
+          "en": "I might visit my cousin this weekend.",
+          "vi": "Cuối tuần này tôi có thể đến thăm anh họ."
+        }
+      ],
+      "distractors": [
+        "must",
+        "cannot",
+        "should"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "might",
+      "topics": [
+        "p3-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mind",
+      "word": "mind",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-31",
+      "sense": {
+        "vi": "tâm trí; trí óc",
+        "def_en": "the part of a person that thinks, remembers and understands"
+      },
+      "phrase": {
+        "en": "change your mind",
+        "vi": "đổi ý"
+      },
+      "examples": [
+        {
+          "en": "I changed my mind about the trip.",
+          "vi": "Tôi đã đổi ý về chuyến đi."
+        },
+        {
+          "en": "A good book can keep your mind active.",
+          "vi": "Một cuốn sách hay có thể giúp trí óc bạn luôn hoạt động."
+        }
+      ],
+      "distractors": [
+        "body",
+        "voice",
+        "face"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "mind",
+      "topics": [
+        "p3-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mine",
+      "word": "mine (belongs to me)",
+      "pos": "pron.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-31",
+      "sense": {
+        "vi": "của tôi",
+        "def_en": "used to refer to something that belongs to the person speaking"
+      },
+      "phrase": {
+        "en": "a friend of mine",
+        "vi": "một người bạn của tôi"
+      },
+      "examples": [
+        {
+          "en": "This seat is mine.",
+          "vi": "Chỗ ngồi này là của tôi."
+        },
+        {
+          "en": "That blue bag is mine, not hers.",
+          "vi": "Chiếc túi màu xanh đó là của tôi, không phải của cô ấy."
+        }
+      ],
+      "distractors": [
+        "yours",
+        "theirs",
+        "ours"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "mine",
+      "topics": [
+        "p3-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mirror",
+      "word": "mirror",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-31",
+      "sense": {
+        "vi": "gương",
+        "def_en": "a piece of glass that shows a reflection of what is in front of it"
+      },
+      "phrase": {
+        "en": "look in the mirror",
+        "vi": "soi gương"
+      },
+      "examples": [
+        {
+          "en": "There is a mirror above the bathroom sink.",
+          "vi": "Có một chiếc gương phía trên bồn rửa mặt trong phòng tắm."
+        },
+        {
+          "en": "He checked his hair in the mirror.",
+          "vi": "Anh ấy chỉnh lại tóc trước gương."
+        }
+      ],
+      "distractors": [
+        "window",
+        "picture",
+        "screen"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "mirror",
+      "topics": [
+        "p3-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-missing",
+      "word": "missing",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-31",
+      "sense": {
+        "vi": "bị mất; thất lạc; vắng mặt",
+        "def_en": "not present or not able to be found"
+      },
+      "phrase": {
+        "en": "a missing person",
+        "vi": "người mất tích"
+      },
+      "examples": [
+        {
+          "en": "One page is missing from this book.",
+          "vi": "Cuốn sách này bị thiếu một trang."
+        },
+        {
+          "en": "The teacher asked about the missing student.",
+          "vi": "Giáo viên hỏi về học sinh vắng mặt."
+        }
+      ],
+      "distractors": [
+        "present",
+        "found",
+        "available"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "missing",
+      "topics": [
+        "p3-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mobile",
+      "word": "mobile",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-31",
+      "sense": {
+        "vi": "di động; có thể di chuyển",
+        "def_en": "able to move or be moved easily, or relating to a mobile phone"
+      },
+      "phrase": {
+        "en": "mobile phone",
+        "vi": "điện thoại di động"
+      },
+      "examples": [
+        {
+          "en": "I usually check messages on my mobile phone.",
+          "vi": "Tôi thường kiểm tra tin nhắn trên điện thoại di động."
+        },
+        {
+          "en": "The library has a mobile service for small villages.",
+          "vi": "Thư viện có dịch vụ lưu động dành cho các ngôi làng nhỏ."
+        }
+      ],
+      "distractors": [
+        "fixed",
+        "static",
+        "heavy"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "mobile",
+      "topics": [
+        "p3-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-monkey",
+      "word": "monkey",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-31",
+      "sense": {
+        "vi": "con khỉ",
+        "def_en": "an animal that lives mainly in trees and has a long tail"
+      },
+      "phrase": {
+        "en": "a young monkey",
+        "vi": "một con khỉ con"
+      },
+      "examples": [
+        {
+          "en": "The children watched a monkey climbing a tree.",
+          "vi": "Bọn trẻ xem một con khỉ trèo cây."
+        },
+        {
+          "en": "A monkey was eating fruit near the river.",
+          "vi": "Một con khỉ đang ăn trái cây gần bờ sông."
+        }
+      ],
+      "distractors": [
+        "rabbit",
+        "tiger",
+        "horse"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "monkey",
+      "topics": [
+        "p3-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-moon",
+      "word": "moon",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-31",
+      "sense": {
+        "vi": "mặt trăng",
+        "def_en": "the large natural object that travels around the Earth"
+      },
+      "phrase": {
+        "en": "the full moon",
+        "vi": "trăng tròn"
+      },
+      "examples": [
+        {
+          "en": "The moon looks bright tonight.",
+          "vi": "Mặt trăng tối nay trông rất sáng."
+        },
+        {
+          "en": "We could see the moon above the sea.",
+          "vi": "Chúng tôi có thể nhìn thấy mặt trăng phía trên biển."
+        }
+      ],
+      "distractors": [
+        "sun",
+        "star",
+        "cloud"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "moon",
+      "topics": [
+        "p3-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mostly",
+      "word": "mostly",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-31",
+      "sense": {
+        "vi": "phần lớn; chủ yếu",
+        "def_en": "mainly or usually, but not completely"
+      },
+      "phrase": {
+        "en": "mostly people",
+        "vi": "hầu hết mọi người"
+      },
+      "examples": [
+        {
+          "en": "The audience was mostly made up of students.",
+          "vi": "Khán giả phần lớn là sinh viên."
+        },
+        {
+          "en": "I mostly work from home these days.",
+          "vi": "Dạo này tôi chủ yếu làm việc tại nhà."
+        }
+      ],
+      "distractors": [
+        "rarely",
+        "never",
+        "equally"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "mostly",
+      "topics": [
+        "p3-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-motorcycle",
+      "word": "motorcycle",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-31",
+      "sense": {
+        "vi": "xe máy",
+        "def_en": "a vehicle with two wheels and an engine"
+      },
+      "phrase": {
+        "en": "ride a motorcycle",
+        "vi": "đi xe máy"
+      },
+      "examples": [
+        {
+          "en": "He goes to work by motorcycle.",
+          "vi": "Anh ấy đi làm bằng xe máy."
+        },
+        {
+          "en": "They parked the motorcycle outside the shop.",
+          "vi": "Họ đỗ xe máy bên ngoài cửa hàng."
+        }
+      ],
+      "distractors": [
+        "bicycle",
+        "bus",
+        "train"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "motorcycle",
+      "topics": [
+        "p3-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-movement",
+      "word": "movement",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-31",
+      "sense": {
+        "vi": "sự di chuyển; chuyển động",
+        "def_en": "the act or process of changing position or moving"
+      },
+      "phrase": {
+        "en": "freedom of movement",
+        "vi": "sự tự do đi lại"
+      },
+      "examples": [
+        {
+          "en": "The movement of the train made it hard to read.",
+          "vi": "Chuyển động của tàu khiến việc đọc sách trở nên khó khăn."
+        },
+        {
+          "en": "Regular movement is important for a healthy lifestyle.",
+          "vi": "Vận động thường xuyên rất quan trọng đối với lối sống lành mạnh."
+        }
+      ],
+      "distractors": [
+        "silence",
+        "rest",
+        "stillness"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "movement",
+      "topics": [
+        "p3-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-musical",
+      "word": "musical",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-31",
+      "sense": {
+        "vi": "thuộc âm nhạc; có năng khiếu âm nhạc",
+        "def_en": "connected with music or having a natural ability to understand or make music"
+      },
+      "phrase": {
+        "en": "musical instrument",
+        "vi": "nhạc cụ"
+      },
+      "examples": [
+        {
+          "en": "She comes from a very musical family.",
+          "vi": "Cô ấy sinh ra trong một gia đình rất yêu âm nhạc."
+        },
+        {
+          "en": "The school is putting on a musical show.",
+          "vi": "Trường đang tổ chức một chương trình biểu diễn âm nhạc."
+        }
+      ],
+      "distractors": [
+        "medical",
+        "physical",
+        "political"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "musical",
+      "topics": [
+        "p3-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-musician",
+      "word": "musician",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-31",
+      "sense": {
+        "vi": "nhạc sĩ; nhạc công",
+        "def_en": "a person who plays a musical instrument or writes music"
+      },
+      "phrase": {
+        "en": "professional musician",
+        "vi": "nhạc công chuyên nghiệp"
+      },
+      "examples": [
+        {
+          "en": "The musician played the piano beautifully.",
+          "vi": "Nhạc công chơi đàn piano rất hay."
+        },
+        {
+          "en": "He hopes to become a musician one day.",
+          "vi": "Một ngày nào đó anh ấy hy vọng sẽ trở thành nhạc sĩ."
+        }
+      ],
+      "distractors": [
+        "artist",
+        "athlete",
+        "scientist"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "musician",
+      "topics": [
+        "p3-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-myself",
+      "word": "myself",
+      "pos": "pron.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-31",
+      "sense": {
+        "vi": "bản thân tôi; chính tôi",
+        "def_en": "used when the speaker is both the person doing and receiving an action"
+      },
+      "phrase": {
+        "en": "by myself",
+        "vi": "một mình; tự mình"
+      },
+      "examples": [
+        {
+          "en": "I made this cake myself.",
+          "vi": "Chính tôi đã làm chiếc bánh này."
+        },
+        {
+          "en": "I taught myself to use the new software.",
+          "vi": "Tôi tự học cách sử dụng phần mềm mới."
+        }
+      ],
+      "distractors": [
+        "yourself",
+        "himself",
+        "ourselves"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "myself",
+      "topics": [
+        "p3-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-narrow",
+      "word": "narrow",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-31",
+      "sense": {
+        "vi": "hẹp; chật",
+        "def_en": "having a small distance from one side to the other"
+      },
+      "phrase": {
+        "en": "a narrow street",
+        "vi": "một con phố hẹp"
+      },
+      "examples": [
+        {
+          "en": "The car went slowly along the narrow road.",
+          "vi": "Chiếc xe đi chậm dọc theo con đường hẹp."
+        },
+        {
+          "en": "There is a narrow path through the garden.",
+          "vi": "Có một lối đi hẹp xuyên qua khu vườn."
+        }
+      ],
+      "distractors": [
+        "wide",
+        "deep",
+        "long"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "narrow",
+      "topics": [
+        "p3-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-national",
+      "word": "national",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-31",
+      "sense": {
+        "vi": "thuộc quốc gia; toàn quốc",
+        "def_en": "relating to a whole country rather than a particular area"
+      },
+      "phrase": {
+        "en": "national holiday",
+        "vi": "ngày lễ toàn quốc"
+      },
+      "examples": [
+        {
+          "en": "The team won the national competition.",
+          "vi": "Đội đã thắng cuộc thi cấp quốc gia."
+        },
+        {
+          "en": "English is used as a national language in some countries.",
+          "vi": "Tiếng Anh được sử dụng như ngôn ngữ quốc gia ở một số nước."
+        }
+      ],
+      "distractors": [
+        "local",
+        "personal",
+        "private"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "national",
+      "topics": [
+        "p3-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-nature",
+      "word": "nature",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-31",
+      "sense": {
+        "vi": "thiên nhiên; bản chất",
+        "def_en": "all the plants, animals and natural features of the world"
+      },
+      "phrase": {
+        "en": "protect nature",
+        "vi": "bảo vệ thiên nhiên"
+      },
+      "examples": [
+        {
+          "en": "We spent the weekend enjoying nature.",
+          "vi": "Chúng tôi dành cuối tuần để tận hưởng thiên nhiên."
+        },
+        {
+          "en": "The nature of the problem is still unclear.",
+          "vi": "Bản chất của vấn đề vẫn chưa rõ ràng."
+        }
+      ],
+      "distractors": [
+        "industry",
+        "technology",
+        "society"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "nature",
+      "topics": [
+        "p3-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-nearly",
+      "word": "nearly",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-31",
+      "sense": {
+        "vi": "gần như; suýt",
+        "def_en": "almost, but not completely"
+      },
+      "phrase": {
+        "en": "nearly finished",
+        "vi": "gần xong"
+      },
+      "examples": [
+        {
+          "en": "The work is nearly finished.",
+          "vi": "Công việc gần như đã hoàn thành."
+        },
+        {
+          "en": "I nearly missed the bus this morning.",
+          "vi": "Sáng nay tôi suýt lỡ xe buýt."
+        }
+      ],
+      "distractors": [
+        "completely",
+        "exactly",
+        "hardly"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "nearly",
+      "topics": [
+        "p3-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-necessary",
+      "word": "necessary",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-31",
+      "sense": {
+        "vi": "cần thiết",
+        "def_en": "needed in order to do something or achieve a particular result"
+      },
+      "phrase": {
+        "en": "if necessary",
+        "vi": "nếu cần thiết"
+      },
+      "examples": [
+        {
+          "en": "It is necessary to bring your passport.",
+          "vi": "Bạn cần mang theo hộ chiếu."
+        },
+        {
+          "en": "Good communication is necessary for teamwork.",
+          "vi": "Giao tiếp tốt là điều cần thiết khi làm việc nhóm."
+        }
+      ],
+      "distractors": [
+        "optional",
+        "unnecessary",
+        "extra"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "necessary",
+      "topics": [
+        "p3-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
