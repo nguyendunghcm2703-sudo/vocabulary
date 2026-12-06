@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-14",
+    "dot": 3,
+    "title_vi": "Cắm trại, giao tiếp và sự kiện",
+    "title_en": "Camping, Communication & Events",
+    "words": [
+      "w-burn",
+      "w-businessman",
+      "w-button",
+      "w-camp",
+      "w-camping",
+      "w-care",
+      "w-careful",
+      "w-carefully",
+      "w-carpet",
+      "w-cartoon",
+      "w-case",
+      "w-cash",
+      "w-castle",
+      "w-catch",
+      "w-cause",
+      "w-celebrate",
+      "w-celebrity",
+      "w-certain",
+      "w-certainly",
+      "w-chance"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-burn",
+      "word": "burn",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-14",
+      "sense": {
+        "vi": "đốt; cháy",
+        "def_en": "to be on fire or to make something catch fire"
+      },
+      "phrase": {
+        "en": "burn wood",
+        "vi": "đốt củi"
+      },
+      "examples": [
+        {
+          "en": "Be careful not to burn the food.",
+          "vi": "Hãy cẩn thận đừng làm cháy thức ăn."
+        },
+        {
+          "en": "The candle burned all evening.",
+          "vi": "Ngọn nến cháy suốt buổi tối."
+        }
+      ],
+      "distractors": [
+        "freeze",
+        "flood",
+        "cool"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "burn",
+      "topics": [
+        "p3-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-businessman",
+      "word": "businessman",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-14",
+      "sense": {
+        "vi": "doanh nhân",
+        "def_en": "a man who works in business, especially someone who owns or manages a company"
+      },
+      "phrase": {
+        "en": "a successful businessman",
+        "vi": "một doanh nhân thành đạt"
+      },
+      "examples": [
+        {
+          "en": "Her father is a businessman.",
+          "vi": "Bố cô ấy là một doanh nhân."
+        },
+        {
+          "en": "The businessman opened a new office in the city.",
+          "vi": "Doanh nhân đó đã mở một văn phòng mới trong thành phố."
+        }
+      ],
+      "distractors": [
+        "customer",
+        "employee",
+        "student"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "businessman",
+      "topics": [
+        "p3-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-button",
+      "word": "button",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-14",
+      "sense": {
+        "vi": "cái nút; nút bấm",
+        "def_en": "a small object on a machine or piece of clothing that you press or fasten"
+      },
+      "phrase": {
+        "en": "press a button",
+        "vi": "nhấn một nút"
+      },
+      "examples": [
+        {
+          "en": "Press this button to start the machine.",
+          "vi": "Nhấn nút này để khởi động máy."
+        },
+        {
+          "en": "One button is missing from my shirt.",
+          "vi": "Áo sơ mi của tôi bị thiếu một chiếc cúc."
+        }
+      ],
+      "distractors": [
+        "screen",
+        "handle",
+        "zipper"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "button",
+      "topics": [
+        "p3-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-camp",
+      "word": "camp",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-14",
+      "sense": {
+        "vi": "trại; khu cắm trại",
+        "def_en": "a place where people stay in tents or temporary buildings"
+      },
+      "phrase": {
+        "en": "a summer camp",
+        "vi": "trại hè"
+      },
+      "examples": [
+        {
+          "en": "The children stayed at a camp near the lake.",
+          "vi": "Bọn trẻ ở tại một khu trại gần hồ."
+        },
+        {
+          "en": "We put up our tent at the campsite.",
+          "vi": "Chúng tôi dựng lều tại khu cắm trại."
+        }
+      ],
+      "distractors": [
+        "hotel",
+        "office",
+        "station"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "camp",
+      "topics": [
+        "p3-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-camping",
+      "word": "camping",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-14",
+      "sense": {
+        "vi": "việc cắm trại",
+        "def_en": "the activity of staying outdoors in a tent or similar shelter"
+      },
+      "phrase": {
+        "en": "go camping",
+        "vi": "đi cắm trại"
+      },
+      "examples": [
+        {
+          "en": "We are going camping this weekend.",
+          "vi": "Cuối tuần này chúng tôi sẽ đi cắm trại."
+        },
+        {
+          "en": "Camping is a good way to enjoy nature.",
+          "vi": "Cắm trại là một cách hay để tận hưởng thiên nhiên."
+        }
+      ],
+      "distractors": [
+        "shopping",
+        "sailing",
+        "cooking"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "camping",
+      "topics": [
+        "p3-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-care",
+      "word": "care",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-14",
+      "sense": {
+        "vi": "sự chăm sóc; sự quan tâm",
+        "def_en": "attention or help given to someone or something"
+      },
+      "phrase": {
+        "en": "take care of",
+        "vi": "chăm sóc"
+      },
+      "examples": [
+        {
+          "en": "She takes care of her younger brother.",
+          "vi": "Cô ấy chăm sóc em trai mình."
+        },
+        {
+          "en": "This plant needs a lot of care.",
+          "vi": "Cây này cần được chăm sóc nhiều."
+        }
+      ],
+      "distractors": [
+        "damage",
+        "noise",
+        "distance"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "care",
+      "topics": [
+        "p3-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-careful",
+      "word": "careful",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-14",
+      "sense": {
+        "vi": "cẩn thận",
+        "def_en": "giving attention to what you are doing to avoid mistakes or danger"
+      },
+      "phrase": {
+        "en": "be careful",
+        "vi": "hãy cẩn thận"
+      },
+      "examples": [
+        {
+          "en": "Be careful when you cross the road.",
+          "vi": "Hãy cẩn thận khi băng qua đường."
+        },
+        {
+          "en": "He's always careful with money.",
+          "vi": "Anh ấy luôn cẩn thận trong việc chi tiêu."
+        }
+      ],
+      "distractors": [
+        "careless",
+        "reckless",
+        "rude"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "careful",
+      "topics": [
+        "p3-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-carefully",
+      "word": "carefully",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-14",
+      "sense": {
+        "vi": "một cách cẩn thận",
+        "def_en": "in a way that gives attention to avoiding mistakes or danger"
+      },
+      "phrase": {
+        "en": "listen carefully",
+        "vi": "lắng nghe cẩn thận"
+      },
+      "examples": [
+        {
+          "en": "Please read the instructions carefully.",
+          "vi": "Vui lòng đọc kỹ hướng dẫn."
+        },
+        {
+          "en": "She carefully placed the glass on the table.",
+          "vi": "Cô ấy cẩn thận đặt chiếc cốc lên bàn."
+        }
+      ],
+      "distractors": [
+        "carelessly",
+        "quickly",
+        "loudly"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "carefully",
+      "topics": [
+        "p3-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-carpet",
+      "word": "carpet",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-14",
+      "sense": {
+        "vi": "thảm trải sàn",
+        "def_en": "a thick material used to cover the floor of a room"
+      },
+      "phrase": {
+        "en": "a soft carpet",
+        "vi": "một tấm thảm mềm"
+      },
+      "examples": [
+        {
+          "en": "There is a red carpet in the living room.",
+          "vi": "Có một tấm thảm đỏ trong phòng khách."
+        },
+        {
+          "en": "Please take off your shoes before walking on the carpet.",
+          "vi": "Vui lòng cởi giày trước khi bước lên thảm."
+        }
+      ],
+      "distractors": [
+        "curtain",
+        "ceiling",
+        "blanket"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "carpet",
+      "topics": [
+        "p3-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cartoon",
+      "word": "cartoon",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-14",
+      "sense": {
+        "vi": "phim hoạt hình; tranh biếm họa",
+        "def_en": "a film or television programme with drawings instead of real people"
+      },
+      "phrase": {
+        "en": "watch a cartoon",
+        "vi": "xem phim hoạt hình"
+      },
+      "examples": [
+        {
+          "en": "My little brother watches cartoons every morning.",
+          "vi": "Em trai tôi xem phim hoạt hình mỗi sáng."
+        },
+        {
+          "en": "The children laughed at the funny cartoon.",
+          "vi": "Bọn trẻ cười trước bộ phim hoạt hình vui nhộn."
+        }
+      ],
+      "distractors": [
+        "documentary",
+        "news",
+        "concert"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "cartoon",
+      "topics": [
+        "p3-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-case",
+      "word": "case",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-14",
+      "sense": {
+        "vi": "trường hợp; vụ việc; hộp đựng",
+        "def_en": "a particular situation or an object used to protect or hold something"
+      },
+      "phrase": {
+        "en": "in this case",
+        "vi": "trong trường hợp này"
+      },
+      "examples": [
+        {
+          "en": "In this case, I think we should wait.",
+          "vi": "Trong trường hợp này, tôi nghĩ chúng ta nên chờ."
+        },
+        {
+          "en": "I keep my glasses in a small case.",
+          "vi": "Tôi để kính trong một chiếc hộp nhỏ."
+        }
+      ],
+      "distractors": [
+        "reason",
+        "result",
+        "answer"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "case",
+      "topics": [
+        "p3-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cash",
+      "word": "cash",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-14",
+      "sense": {
+        "vi": "tiền mặt",
+        "def_en": "money in the form of coins or notes rather than cards"
+      },
+      "phrase": {
+        "en": "pay in cash",
+        "vi": "trả bằng tiền mặt"
+      },
+      "examples": [
+        {
+          "en": "Can I pay for this in cash?",
+          "vi": "Tôi có thể trả món này bằng tiền mặt không?"
+        },
+        {
+          "en": "I don't have much cash with me.",
+          "vi": "Tôi không mang theo nhiều tiền mặt."
+        }
+      ],
+      "distractors": [
+        "credit",
+        "debt",
+        "receipt"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "cash",
+      "topics": [
+        "p3-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-castle",
+      "word": "castle",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-14",
+      "sense": {
+        "vi": "lâu đài",
+        "def_en": "a large strong building from the past, often built to protect people"
+      },
+      "phrase": {
+        "en": "an old castle",
+        "vi": "một lâu đài cổ"
+      },
+      "examples": [
+        {
+          "en": "We visited a beautiful castle in Scotland.",
+          "vi": "Chúng tôi đã thăm một lâu đài đẹp ở Scotland."
+        },
+        {
+          "en": "The castle stands on top of a hill.",
+          "vi": "Lâu đài nằm trên đỉnh một ngọn đồi."
+        }
+      ],
+      "distractors": [
+        "cottage",
+        "factory",
+        "bridge"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "castle",
+      "topics": [
+        "p3-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-catch",
+      "word": "catch",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-14",
+      "sense": {
+        "vi": "bắt; đón; kịp",
+        "def_en": "to stop and hold something moving through the air, or to get a bus or train"
+      },
+      "phrase": {
+        "en": "catch a bus",
+        "vi": "bắt xe buýt"
+      },
+      "examples": [
+        {
+          "en": "I have to leave now to catch the train.",
+          "vi": "Tôi phải đi ngay để kịp chuyến tàu."
+        },
+        {
+          "en": "Can you catch the ball?",
+          "vi": "Bạn có thể bắt quả bóng không?"
+        }
+      ],
+      "distractors": [
+        "throw",
+        "drop",
+        "miss"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "catch",
+      "topics": [
+        "p3-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cause",
+      "word": "cause",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-14",
+      "sense": {
+        "vi": "nguyên nhân",
+        "def_en": "the reason why something happens"
+      },
+      "phrase": {
+        "en": "the cause of a problem",
+        "vi": "nguyên nhân của một vấn đề"
+      },
+      "examples": [
+        {
+          "en": "Nobody knows the cause of the accident.",
+          "vi": "Không ai biết nguyên nhân của vụ tai nạn."
+        },
+        {
+          "en": "What was the cause of the delay?",
+          "vi": "Nguyên nhân của sự chậm trễ là gì?"
+        }
+      ],
+      "distractors": [
+        "effect",
+        "solution",
+        "result"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "cause",
+      "topics": [
+        "p3-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-celebrate",
+      "word": "celebrate",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-14",
+      "sense": {
+        "vi": "ăn mừng; kỷ niệm",
+        "def_en": "to do something enjoyable because of a special event or achievement"
+      },
+      "phrase": {
+        "en": "celebrate a birthday",
+        "vi": "tổ chức sinh nhật"
+      },
+      "examples": [
+        {
+          "en": "We are going to celebrate her birthday tonight.",
+          "vi": "Tối nay chúng tôi sẽ tổ chức sinh nhật cho cô ấy."
+        },
+        {
+          "en": "They celebrated their team's victory.",
+          "vi": "Họ ăn mừng chiến thắng của đội mình."
+        }
+      ],
+      "distractors": [
+        "forget",
+        "cancel",
+        "complain"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "celebrate",
+      "topics": [
+        "p3-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-celebrity",
+      "word": "celebrity",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-14",
+      "sense": {
+        "vi": "người nổi tiếng",
+        "def_en": "a person who is famous, especially in entertainment or sport"
+      },
+      "phrase": {
+        "en": "a famous celebrity",
+        "vi": "một người nổi tiếng"
+      },
+      "examples": [
+        {
+          "en": "The event attracted several celebrities.",
+          "vi": "Sự kiện thu hút một số người nổi tiếng."
+        },
+        {
+          "en": "She became a celebrity after appearing on television.",
+          "vi": "Cô ấy trở thành người nổi tiếng sau khi xuất hiện trên truyền hình."
+        }
+      ],
+      "distractors": [
+        "stranger",
+        "audience",
+        "reporter"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "celebrity",
+      "topics": [
+        "p3-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-certain",
+      "word": "certain",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-14",
+      "sense": {
+        "vi": "chắc chắn; nhất định",
+        "def_en": "sure about something, or particular but not named"
+      },
+      "phrase": {
+        "en": "be certain about",
+        "vi": "chắc chắn về"
+      },
+      "examples": [
+        {
+          "en": "I'm not certain about the time of the meeting.",
+          "vi": "Tôi không chắc về thời gian cuộc họp."
+        },
+        {
+          "en": "There are certain things we cannot change.",
+          "vi": "Có những điều nhất định chúng ta không thể thay đổi."
+        }
+      ],
+      "distractors": [
+        "uncertain",
+        "doubtful",
+        "impossible"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "certain",
+      "topics": [
+        "p3-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-certainly",
+      "word": "certainly",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-14",
+      "sense": {
+        "vi": "chắc chắn; tất nhiên",
+        "def_en": "used to show that something is definite or to agree politely"
+      },
+      "phrase": {
+        "en": "certainly not",
+        "vi": "chắc chắn là không"
+      },
+      "examples": [
+        {
+          "en": "Certainly, I can help you with that.",
+          "vi": "Tất nhiên, tôi có thể giúp bạn việc đó."
+        },
+        {
+          "en": "She will certainly enjoy the trip.",
+          "vi": "Cô ấy chắc chắn sẽ thích chuyến đi."
+        }
+      ],
+      "distractors": [
+        "perhaps",
+        "rarely",
+        "hardly"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "certainly",
+      "topics": [
+        "p3-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-chance",
+      "word": "chance",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-14",
+      "sense": {
+        "vi": "cơ hội; khả năng",
+        "def_en": "an opportunity to do something or the possibility that something will happen"
+      },
+      "phrase": {
+        "en": "have a chance",
+        "vi": "có cơ hội"
+      },
+      "examples": [
+        {
+          "en": "I hope I get the chance to visit Japan.",
+          "vi": "Tôi hy vọng có cơ hội đến thăm Nhật Bản."
+        },
+        {
+          "en": "There is a good chance of rain tomorrow.",
+          "vi": "Ngày mai có khả năng cao trời sẽ mưa."
+        }
+      ],
+      "distractors": [
+        "certainty",
+        "rule",
+        "habit"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "chance",
+      "topics": [
+        "p3-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
