@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-27",
+    "dot": 3,
+    "title_vi": "Giao tiếp, ý tưởng và sáng tạo",
+    "title_en": "Communication, Ideas & Creativity",
+    "words": [
+      "w-inside",
+      "w-instead",
+      "w-instead-of",
+      "w-instruction",
+      "w-instructor",
+      "w-instrument",
+      "w-intelligent",
+      "w-international",
+      "w-introduction",
+      "w-invent",
+      "w-invention",
+      "w-invitation",
+      "w-invite",
+      "w-involve",
+      "w-item",
+      "w-itself",
+      "w-jam",
+      "w-jazz",
+      "w-jewellery",
+      "w-joke"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-inside",
+      "word": "inside",
+      "pos": "prep.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-27",
+      "sense": {
+        "vi": "bên trong; ở trong",
+        "def_en": "in or to the inner part of something"
+      },
+      "phrase": {
+        "en": "inside the house",
+        "vi": "bên trong ngôi nhà"
+      },
+      "examples": [
+        {
+          "en": "Please wait inside the building.",
+          "vi": "Vui lòng đợi bên trong tòa nhà."
+        },
+        {
+          "en": "There is a small garden inside the hotel.",
+          "vi": "Có một khu vườn nhỏ bên trong khách sạn."
+        }
+      ],
+      "distractors": [
+        "outside",
+        "above",
+        "behind"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "inside",
+      "topics": [
+        "p3-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-instead",
+      "word": "instead",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-27",
+      "sense": {
+        "vi": "thay vào đó",
+        "def_en": "in place of someone or something"
+      },
+      "phrase": {
+        "en": "choose tea instead",
+        "vi": "chọn trà thay vào đó"
+      },
+      "examples": [
+        {
+          "en": "I didn't take a taxi; I walked instead.",
+          "vi": "Tôi không đi taxi; thay vào đó tôi đi bộ."
+        },
+        {
+          "en": "We can meet on Friday instead.",
+          "vi": "Thay vào đó, chúng ta có thể gặp nhau vào thứ Sáu."
+        }
+      ],
+      "distractors": [
+        "also",
+        "together",
+        "perhaps"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "instead",
+      "topics": [
+        "p3-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-instead-of",
+      "word": "instead of",
+      "pos": "prep.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-27",
+      "sense": {
+        "vi": "thay vì",
+        "def_en": "in place of someone or something"
+      },
+      "phrase": {
+        "en": "instead of driving",
+        "vi": "thay vì lái xe"
+      },
+      "examples": [
+        {
+          "en": "Let's take the bus instead of a taxi.",
+          "vi": "Chúng ta hãy đi xe buýt thay vì taxi."
+        },
+        {
+          "en": "She had water instead of coffee.",
+          "vi": "Cô ấy uống nước thay vì cà phê."
+        }
+      ],
+      "distractors": [
+        "because of",
+        "next to",
+        "apart from"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "insteadof",
+      "topics": [
+        "p3-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-instruction",
+      "word": "instruction",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-27",
+      "sense": {
+        "vi": "hướng dẫn; chỉ dẫn",
+        "def_en": "information about how to do or use something"
+      },
+      "phrase": {
+        "en": "follow the instructions",
+        "vi": "làm theo hướng dẫn"
+      },
+      "examples": [
+        {
+          "en": "Read the instructions before you begin.",
+          "vi": "Hãy đọc hướng dẫn trước khi bắt đầu."
+        },
+        {
+          "en": "The teacher gave us clear instructions.",
+          "vi": "Giáo viên đưa ra chỉ dẫn rõ ràng cho chúng tôi."
+        }
+      ],
+      "distractors": [
+        "invitation",
+        "description",
+        "conversation"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "instruction",
+      "topics": [
+        "p3-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-instructor",
+      "word": "instructor",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-27",
+      "sense": {
+        "vi": "người hướng dẫn; giáo viên",
+        "def_en": "a person who teaches a particular skill or activity"
+      },
+      "phrase": {
+        "en": "a driving instructor",
+        "vi": "giáo viên dạy lái xe"
+      },
+      "examples": [
+        {
+          "en": "Our swimming instructor is very patient.",
+          "vi": "Huấn luyện viên bơi của chúng tôi rất kiên nhẫn."
+        },
+        {
+          "en": "The instructor showed us how to use the equipment safely.",
+          "vi": "Người hướng dẫn chỉ cho chúng tôi cách sử dụng thiết bị an toàn."
+        }
+      ],
+      "distractors": [
+        "student",
+        "customer",
+        "manager"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "instructor",
+      "topics": [
+        "p3-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-instrument",
+      "word": "instrument",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-27",
+      "sense": {
+        "vi": "nhạc cụ; dụng cụ",
+        "def_en": "an object used for making music or doing a particular task"
+      },
+      "phrase": {
+        "en": "a musical instrument",
+        "vi": "một nhạc cụ"
+      },
+      "examples": [
+        {
+          "en": "The guitar is my favourite instrument.",
+          "vi": "Đàn ghi-ta là nhạc cụ yêu thích của tôi."
+        },
+        {
+          "en": "The doctor used a special instrument during the examination.",
+          "vi": "Bác sĩ sử dụng một dụng cụ đặc biệt trong lúc khám."
+        }
+      ],
+      "distractors": [
+        "furniture",
+        "clothing",
+        "vehicle"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "instrument",
+      "topics": [
+        "p3-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-intelligent",
+      "word": "intelligent",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-27",
+      "sense": {
+        "vi": "thông minh; sáng dạ",
+        "def_en": "good at learning, understanding and thinking"
+      },
+      "phrase": {
+        "en": "an intelligent student",
+        "vi": "một học sinh thông minh"
+      },
+      "examples": [
+        {
+          "en": "She is intelligent and learns new languages quickly.",
+          "vi": "Cô ấy thông minh và học ngôn ngữ mới rất nhanh."
+        },
+        {
+          "en": "Dolphins are highly intelligent animals.",
+          "vi": "Cá heo là loài động vật rất thông minh."
+        }
+      ],
+      "distractors": [
+        "careless",
+        "lazy",
+        "weak"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "intelligent",
+      "topics": [
+        "p3-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-international",
+      "word": "international",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-27",
+      "sense": {
+        "vi": "quốc tế",
+        "def_en": "involving or relating to two or more countries"
+      },
+      "phrase": {
+        "en": "international travel",
+        "vi": "du lịch quốc tế"
+      },
+      "examples": [
+        {
+          "en": "The city hosts an international film festival.",
+          "vi": "Thành phố tổ chức một liên hoan phim quốc tế."
+        },
+        {
+          "en": "English is often used for international communication.",
+          "vi": "Tiếng Anh thường được sử dụng trong giao tiếp quốc tế."
+        }
+      ],
+      "distractors": [
+        "local",
+        "private",
+        "personal"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "international",
+      "topics": [
+        "p3-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-introduction",
+      "word": "introduction",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-27",
+      "sense": {
+        "vi": "lời giới thiệu; phần mở đầu",
+        "def_en": "the act of presenting someone or something, or the first part of something"
+      },
+      "phrase": {
+        "en": "make an introduction",
+        "vi": "giới thiệu"
+      },
+      "examples": [
+        {
+          "en": "The meeting began with a short introduction.",
+          "vi": "Cuộc họp bắt đầu bằng một lời giới thiệu ngắn."
+        },
+        {
+          "en": "This chapter provides an introduction to the topic.",
+          "vi": "Chương này cung cấp phần giới thiệu về chủ đề."
+        }
+      ],
+      "distractors": [
+        "conclusion",
+        "argument",
+        "instruction"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "introduction",
+      "topics": [
+        "p3-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-invent",
+      "word": "invent",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-27",
+      "sense": {
+        "vi": "phát minh; sáng chế",
+        "def_en": "to create something new that has not existed before"
+      },
+      "phrase": {
+        "en": "invent a machine",
+        "vi": "phát minh một cỗ máy"
+      },
+      "examples": [
+        {
+          "en": "Who invented the first telephone?",
+          "vi": "Ai đã phát minh ra chiếc điện thoại đầu tiên?"
+        },
+        {
+          "en": "The children invented a new game.",
+          "vi": "Bọn trẻ nghĩ ra một trò chơi mới."
+        }
+      ],
+      "distractors": [
+        "copy",
+        "borrow",
+        "destroy"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "invent",
+      "topics": [
+        "p3-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-invention",
+      "word": "invention",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-27",
+      "sense": {
+        "vi": "sự phát minh; phát minh",
+        "def_en": "a new device, method or idea that someone has created"
+      },
+      "phrase": {
+        "en": "a useful invention",
+        "vi": "một phát minh hữu ích"
+      },
+      "examples": [
+        {
+          "en": "The internet is an important invention.",
+          "vi": "Internet là một phát minh quan trọng."
+        },
+        {
+          "en": "Her latest invention makes everyday tasks easier.",
+          "vi": "Phát minh mới nhất của cô ấy giúp công việc hằng ngày dễ dàng hơn."
+        }
+      ],
+      "distractors": [
+        "discovery",
+        "tradition",
+        "mistake"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "invention",
+      "topics": [
+        "p3-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-invitation",
+      "word": "invitation",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-27",
+      "sense": {
+        "vi": "lời mời; thiệp mời",
+        "def_en": "a request asking someone to come to an event or do something"
+      },
+      "phrase": {
+        "en": "accept an invitation",
+        "vi": "nhận lời mời"
+      },
+      "examples": [
+        {
+          "en": "Thank you for the invitation to your party.",
+          "vi": "Cảm ơn bạn đã mời tôi đến bữa tiệc."
+        },
+        {
+          "en": "We received an invitation to the opening ceremony.",
+          "vi": "Chúng tôi nhận được lời mời tham dự lễ khai mạc."
+        }
+      ],
+      "distractors": [
+        "warning",
+        "complaint",
+        "instruction"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "invitation",
+      "topics": [
+        "p3-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-invite",
+      "word": "invite",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-27",
+      "sense": {
+        "vi": "mời",
+        "def_en": "to ask someone to come to an event or to do something"
+      },
+      "phrase": {
+        "en": "invite someone to dinner",
+        "vi": "mời ai đó ăn tối"
+      },
+      "examples": [
+        {
+          "en": "I will invite my neighbours for dinner.",
+          "vi": "Tôi sẽ mời hàng xóm đến ăn tối."
+        },
+        {
+          "en": "They invited us to visit their new home.",
+          "vi": "Họ mời chúng tôi đến thăm ngôi nhà mới."
+        }
+      ],
+      "distractors": [
+        "refuse",
+        "avoid",
+        "cancel"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "invite",
+      "topics": [
+        "p3-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-involve",
+      "word": "involve",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-27",
+      "sense": {
+        "vi": "liên quan đến; bao gồm; khiến tham gia",
+        "def_en": "to include someone or something in an activity or situation"
+      },
+      "phrase": {
+        "en": "involve everyone",
+        "vi": "để mọi người cùng tham gia"
+      },
+      "examples": [
+        {
+          "en": "The project will involve several local schools.",
+          "vi": "Dự án sẽ có sự tham gia của một số trường học địa phương."
+        },
+        {
+          "en": "Good teamwork involves listening to each other.",
+          "vi": "Làm việc nhóm tốt bao gồm việc lắng nghe lẫn nhau."
+        }
+      ],
+      "distractors": [
+        "exclude",
+        "remove",
+        "separate"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "involve",
+      "topics": [
+        "p3-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-item",
+      "word": "item",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-27",
+      "sense": {
+        "vi": "món đồ; mặt hàng; mục",
+        "def_en": "one thing in a group or list of things"
+      },
+      "phrase": {
+        "en": "a list of items",
+        "vi": "danh sách các món đồ"
+      },
+      "examples": [
+        {
+          "en": "Please check each item on the list.",
+          "vi": "Vui lòng kiểm tra từng mục trong danh sách."
+        },
+        {
+          "en": "This is the most expensive item in the shop.",
+          "vi": "Đây là món hàng đắt nhất trong cửa hàng."
+        }
+      ],
+      "distractors": [
+        "person",
+        "place",
+        "event"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "item",
+      "topics": [
+        "p3-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-itself",
+      "word": "itself",
+      "pos": "pron.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-27",
+      "sense": {
+        "vi": "chính nó; tự nó",
+        "def_en": "used to refer to a thing or animal already mentioned"
+      },
+      "phrase": {
+        "en": "the machine itself",
+        "vi": "chính chiếc máy đó"
+      },
+      "examples": [
+        {
+          "en": "The door closes by itself.",
+          "vi": "Cánh cửa tự đóng lại."
+        },
+        {
+          "en": "The problem itself is not difficult to solve.",
+          "vi": "Bản thân vấn đề không khó giải quyết."
+        }
+      ],
+      "distractors": [
+        "himself",
+        "herself",
+        "ourselves"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "itself",
+      "topics": [
+        "p3-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-jam",
+      "word": "jam",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-27",
+      "sense": {
+        "vi": "mứt; tình trạng ùn tắc",
+        "def_en": "a sweet food made from fruit and sugar; also a situation where vehicles cannot move easily"
+      },
+      "phrase": {
+        "en": "strawberry jam",
+        "vi": "mứt dâu"
+      },
+      "examples": [
+        {
+          "en": "I usually have toast with jam for breakfast.",
+          "vi": "Tôi thường ăn bánh mì nướng với mứt vào bữa sáng."
+        },
+        {
+          "en": "There was a traffic jam near the station.",
+          "vi": "Có một vụ ùn tắc giao thông gần nhà ga."
+        }
+      ],
+      "distractors": [
+        "soup",
+        "cheese",
+        "butter"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "jam",
+      "topics": [
+        "p3-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-jazz",
+      "word": "jazz",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-27",
+      "sense": {
+        "vi": "nhạc jazz",
+        "def_en": "a style of music with strong rhythms and often improvised melodies"
+      },
+      "phrase": {
+        "en": "jazz music",
+        "vi": "nhạc jazz"
+      },
+      "examples": [
+        {
+          "en": "My father listens to jazz in the evening.",
+          "vi": "Bố tôi nghe nhạc jazz vào buổi tối."
+        },
+        {
+          "en": "The band played jazz at the small club.",
+          "vi": "Ban nhạc chơi nhạc jazz tại câu lạc bộ nhỏ."
+        }
+      ],
+      "distractors": [
+        "rock",
+        "classical music",
+        "folk dance"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "jazz",
+      "topics": [
+        "p3-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-jewellery",
+      "word": "jewellery",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-27",
+      "sense": {
+        "vi": "đồ trang sức",
+        "def_en": "objects such as rings, necklaces and bracelets that people wear as decoration"
+      },
+      "phrase": {
+        "en": "a piece of jewellery",
+        "vi": "một món đồ trang sức"
+      },
+      "examples": [
+        {
+          "en": "She keeps her jewellery in a small box.",
+          "vi": "Cô ấy cất đồ trang sức trong một chiếc hộp nhỏ."
+        },
+        {
+          "en": "The shop sells handmade silver jewellery.",
+          "vi": "Cửa hàng bán đồ trang sức bạc làm thủ công."
+        }
+      ],
+      "distractors": [
+        "furniture",
+        "equipment",
+        "stationery"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "jewellery",
+      "topics": [
+        "p3-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-joke",
+      "word": "joke",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-27",
+      "sense": {
+        "vi": "trò đùa; câu chuyện cười",
+        "def_en": "something said or done to make people laugh"
+      },
+      "phrase": {
+        "en": "tell a joke",
+        "vi": "kể chuyện cười"
+      },
+      "examples": [
+        {
+          "en": "He told a funny joke at lunch.",
+          "vi": "Anh ấy kể một câu chuyện cười vui nhộn vào bữa trưa."
+        },
+        {
+          "en": "It was only a joke, so nobody was upset.",
+          "vi": "Đó chỉ là một trò đùa nên không ai buồn."
+        }
+      ],
+      "distractors": [
+        "secret",
+        "promise",
+        "warning"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "joke",
+      "topics": [
+        "p3-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
