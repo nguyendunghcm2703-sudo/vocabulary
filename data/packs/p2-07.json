@@ -1,0 +1,303 @@
+{
+  "pack": {
+    "id": "p2-07",
+    "dot": 2,
+    "title_vi": "Khuôn mặt",
+    "words": [
+      "w-head",
+      "w-face",
+      "w-eye",
+      "w-ear",
+      "w-nose",
+      "w-mouth",
+      "w-hair"
+    ],
+    "title_en": "The face",
+    "theme": {
+      "h": 28,
+      "e": "🙂"
+    }
+  },
+  "words": [
+    {
+      "id": "w-head",
+      "word": "head",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-07",
+      "sense": {
+        "vi": "cái đầu",
+        "def_en": "the top part of the body with the face"
+      },
+      "phrase": {
+        "en": "my head",
+        "vi": "đầu tôi"
+      },
+      "examples": [
+        {
+          "en": "She has a hat on her head.",
+          "vi": "Cô ấy đội mũ trên đầu."
+        },
+        {
+          "en": "He has a big head.",
+          "vi": "Anh ấy có cái đầu to."
+        }
+      ],
+      "distractors": [
+        "face",
+        "eye",
+        "hand"
+      ],
+      "status": "draft",
+      "icon": "🗣️",
+      "normalized_word": "head",
+      "topics": [
+        "p2-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-face",
+      "word": "face",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-07",
+      "sense": {
+        "vi": "khuôn mặt",
+        "def_en": "the front part of the head"
+      },
+      "phrase": {
+        "en": "a happy face",
+        "vi": "gương mặt vui vẻ"
+      },
+      "examples": [
+        {
+          "en": "I wash my face in the morning.",
+          "vi": "Tôi rửa mặt vào buổi sáng."
+        },
+        {
+          "en": "She has a nice face.",
+          "vi": "Cô ấy có khuôn mặt đẹp."
+        }
+      ],
+      "distractors": [
+        "head",
+        "eye",
+        "bedroom"
+      ],
+      "status": "draft",
+      "icon": "🙂",
+      "normalized_word": "face",
+      "topics": [
+        "p2-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-eye",
+      "word": "eye",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-07",
+      "sense": {
+        "vi": "con mắt",
+        "def_en": "the part of the body you see with"
+      },
+      "phrase": {
+        "en": "blue eyes",
+        "vi": "đôi mắt xanh"
+      },
+      "examples": [
+        {
+          "en": "She has blue eyes.",
+          "vi": "Cô ấy có đôi mắt xanh."
+        },
+        {
+          "en": "Close your eyes.",
+          "vi": "Hãy nhắm mắt lại."
+        }
+      ],
+      "distractors": [
+        "head",
+        "face",
+        "airport"
+      ],
+      "status": "draft",
+      "icon": "👁️",
+      "normalized_word": "eye",
+      "topics": [
+        "p2-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ear",
+      "word": "ear",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-07",
+      "sense": {
+        "vi": "cái tai",
+        "def_en": "the part of the body you hear with"
+      },
+      "phrase": {
+        "en": "my ears",
+        "vi": "đôi tai tôi"
+      },
+      "examples": [
+        {
+          "en": "I hear with my ears.",
+          "vi": "Tôi nghe bằng tai."
+        },
+        {
+          "en": "He has big ears.",
+          "vi": "Anh ấy có đôi tai to."
+        }
+      ],
+      "distractors": [
+        "head",
+        "face",
+        "pen"
+      ],
+      "status": "draft",
+      "icon": "👂",
+      "normalized_word": "ear",
+      "topics": [
+        "p2-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-nose",
+      "word": "nose",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-07",
+      "sense": {
+        "vi": "cái mũi",
+        "def_en": "the part of the face above your mouth"
+      },
+      "phrase": {
+        "en": "a big nose",
+        "vi": "một cái mũi to"
+      },
+      "examples": [
+        {
+          "en": "He has a big nose.",
+          "vi": "Anh ấy có cái mũi to."
+        },
+        {
+          "en": "My nose is cold.",
+          "vi": "Mũi tôi lạnh."
+        }
+      ],
+      "distractors": [
+        "head",
+        "face",
+        "family"
+      ],
+      "status": "draft",
+      "icon": "👃",
+      "normalized_word": "nose",
+      "topics": [
+        "p2-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mouth",
+      "word": "mouth",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-07",
+      "sense": {
+        "vi": "cái miệng",
+        "def_en": "the part of the face you eat and speak with"
+      },
+      "phrase": {
+        "en": "open your mouth",
+        "vi": "há miệng ra"
+      },
+      "examples": [
+        {
+          "en": "Open your mouth, please.",
+          "vi": "Làm ơn há miệng ra."
+        },
+        {
+          "en": "Her mouth is small.",
+          "vi": "Miệng cô ấy nhỏ."
+        }
+      ],
+      "distractors": [
+        "head",
+        "face",
+        "holiday"
+      ],
+      "status": "draft",
+      "icon": "👄",
+      "normalized_word": "mouth",
+      "topics": [
+        "p2-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hair",
+      "word": "hair",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-07",
+      "sense": {
+        "vi": "tóc",
+        "def_en": "the things that grow on your head"
+      },
+      "phrase": {
+        "en": "long hair",
+        "vi": "tóc dài"
+      },
+      "examples": [
+        {
+          "en": "She has long black hair.",
+          "vi": "Cô ấy có mái tóc đen dài."
+        },
+        {
+          "en": "I wash my hair every day.",
+          "vi": "Tôi gội đầu mỗi ngày."
+        }
+      ],
+      "distractors": [
+        "head",
+        "face",
+        "door"
+      ],
+      "status": "draft",
+      "icon": "💇",
+      "normalized_word": "hair",
+      "topics": [
+        "p2-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
