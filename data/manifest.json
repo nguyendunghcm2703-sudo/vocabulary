@@ -1979,7 +1979,41 @@
       },
       "file": "packs/p3-15.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-16",
+      "dot": 3,
+      "title_vi": "Công nghệ, giao tiếp và cộng đồng",
+      "title_en": "Technology, Communication & Community",
+      "words": [
+        "w-code",
+        "w-colleague",
+        "w-collect",
+        "w-column",
+        "w-comedy",
+        "w-comfortable",
+        "w-comment",
+        "w-communicate",
+        "w-community",
+        "w-compete",
+        "w-competition",
+        "w-complain",
+        "w-completely",
+        "w-condition",
+        "w-conference",
+        "w-connect",
+        "w-connected",
+        "w-consider",
+        "w-contain",
+        "w-context"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-16.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1037
+  "total_words": 1057
 }
