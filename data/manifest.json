@@ -1843,6 +1843,41 @@
       },
       "file": "packs/p3-11.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-12",
+      "dot": 3,
+      "title_vi": "Con người, thể thao và đời sống",
+      "title_en": "People, Sport & Everyday Life",
+      "words": [
+        "w-author",
+        "w-available",
+        "w-average",
+        "w-avoid",
+        "w-award",
+        "w-awful",
+        "w-background",
+        "w-badly",
+        "w-baseball",
+        "w-based",
+        "w-basketball",
+        "w-bean",
+        "w-bear",
+        "w-beef",
+        "w-behave",
+        "w-behaviour",
+        "w-belong",
+        "w-belt",
+        "w-benefit",
+        "w-billion"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-12.json",
+      "word_count": 20
     }
-  ]
+  ],
+  "total_words": 977
 }
