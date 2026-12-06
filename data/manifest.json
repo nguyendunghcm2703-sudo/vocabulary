@@ -2185,6 +2185,40 @@
       },
       "file": "packs/p3-21.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-22",
+      "dot": 3,
+      "title_vi": "Diễn đạt, con người và đời sống",
+      "title_en": "Expression, People & Everyday Life",
+      "words": [
+        "w-expert",
+        "w-explanation",
+        "w-express",
+        "w-expression",
+        "w-extreme",
+        "w-extremely",
+        "w-factor",
+        "w-factory",
+        "w-fail",
+        "w-fair",
+        "w-fan",
+        "w-farming",
+        "w-fashion",
+        "w-fear",
+        "w-feature",
+        "w-feed",
+        "w-female",
+        "w-fiction",
+        "w-field",
+        "w-fight"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-22.json",
+      "word_count": 20
     }
   ],
   "total_words": 1159
