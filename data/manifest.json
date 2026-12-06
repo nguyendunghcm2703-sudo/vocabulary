@@ -2151,7 +2151,41 @@
       },
       "file": "packs/p3-20.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-21",
+      "dot": 3,
+      "title_vi": "Năng lượng, môi trường và học tập",
+      "title_en": "Energy, Environment & Learning",
+      "words": [
+        "w-energy",
+        "w-engine",
+        "w-engineer",
+        "w-enormous",
+        "w-enter",
+        "w-environment",
+        "w-equipment",
+        "w-error",
+        "w-essay",
+        "w-everyday",
+        "w-everywhere",
+        "w-evidence",
+        "w-exact",
+        "w-exactly",
+        "w-excellent",
+        "w-except",
+        "w-exist",
+        "w-expect",
+        "w-experience",
+        "w-experiment"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-21.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1139
+  "total_words": 1159
 }
