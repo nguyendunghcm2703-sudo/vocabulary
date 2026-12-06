@@ -1353,6 +1353,40 @@
       },
       "file": "packs/p2-38.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-39",
+      "dot": 2,
+      "title_vi": "Học tập, xã hội và đời sống",
+      "title_en": "Learning, Society & Everyday Life",
+      "words": [
+        "w-salt",
+        "w-same",
+        "w-sandwich",
+        "w-saturday",
+        "w-school",
+        "w-science",
+        "w-scientist",
+        "w-second",
+        "w-section",
+        "w-sell",
+        "w-send",
+        "w-sentence",
+        "w-september",
+        "w-seventeen",
+        "w-seventy",
+        "w-she",
+        "w-snake",
+        "w-snow",
+        "w-so",
+        "w-some"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "📘"
+      },
+      "file": "packs/p2-39.json",
+      "word_count": 20
     }
   ]
 }
