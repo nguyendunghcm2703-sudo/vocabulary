@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-24",
+    "dot": 2,
+    "title_vi": "Mô tả, hoạt động và sự kiện",
+    "title_en": "Descriptions, Activities & Events",
+    "words": [
+      "w-beginning",
+      "w-below",
+      "w-book",
+      "w-compare",
+      "w-cooking",
+      "w-customer",
+      "w-dancer",
+      "w-dancing",
+      "w-dangerous",
+      "w-december",
+      "w-description",
+      "w-dialogue",
+      "w-dictionary",
+      "w-difference",
+      "w-discuss",
+      "w-dish",
+      "w-downstairs",
+      "w-driver",
+      "w-else",
+      "w-event"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-beginning",
+      "word": "beginning",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-24",
+      "sense": {
+        "vi": "sự bắt đầu; phần đầu",
+        "def_en": "the time when something starts"
+      },
+      "phrase": {
+        "en": "at the beginning",
+        "vi": "ở phần đầu"
+      },
+      "examples": [
+        {
+          "en": "Let's meet at the beginning of the film.",
+          "vi": "Hãy gặp nhau ở đầu bộ phim."
+        },
+        {
+          "en": "The beginning of the book is interesting.",
+          "vi": "Phần đầu cuốn sách rất thú vị."
+        }
+      ],
+      "distractors": [
+        "ending",
+        "middle",
+        "result"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "beginning",
+      "topics": [
+        "p2-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-below",
+      "word": "below",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-24",
+      "sense": {
+        "vi": "ở dưới; thấp hơn",
+        "def_en": "in a lower place or position"
+      },
+      "phrase": {
+        "en": "below zero",
+        "vi": "dưới 0 độ"
+      },
+      "examples": [
+        {
+          "en": "The temperature is below zero today.",
+          "vi": "Hôm nay nhiệt độ dưới 0 độ."
+        },
+        {
+          "en": "Please write your name below the picture.",
+          "vi": "Vui lòng viết tên bạn bên dưới bức tranh."
+        }
+      ],
+      "distractors": [
+        "above",
+        "inside",
+        "behind"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "below",
+      "topics": [
+        "p2-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-book",
+      "word": "book",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-24",
+      "sense": {
+        "vi": "đặt trước; đặt chỗ",
+        "def_en": "to arrange to have or use something at a particular time"
+      },
+      "phrase": {
+        "en": "book a table",
+        "vi": "đặt bàn"
+      },
+      "examples": [
+        {
+          "en": "I'd like to book a table for two.",
+          "vi": "Tôi muốn đặt bàn cho hai người."
+        },
+        {
+          "en": "We need to book our tickets early.",
+          "vi": "Chúng ta cần đặt vé sớm."
+        }
+      ],
+      "distractors": [
+        "cancel",
+        "borrow",
+        "return"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "book",
+      "topics": [
+        "p2-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-compare",
+      "word": "compare",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-24",
+      "sense": {
+        "vi": "so sánh",
+        "def_en": "to look at two or more things to see how they are similar or different"
+      },
+      "phrase": {
+        "en": "compare prices",
+        "vi": "so sánh giá"
+      },
+      "examples": [
+        {
+          "en": "Let's compare these two phones.",
+          "vi": "Hãy so sánh hai chiếc điện thoại này."
+        },
+        {
+          "en": "You should compare prices before you buy.",
+          "vi": "Bạn nên so sánh giá trước khi mua."
+        }
+      ],
+      "distractors": [
+        "describe",
+        "choose",
+        "count"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "compare",
+      "topics": [
+        "p2-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cooking",
+      "word": "cooking",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-24",
+      "sense": {
+        "vi": "việc nấu ăn",
+        "def_en": "the activity of preparing food"
+      },
+      "phrase": {
+        "en": "enjoy cooking",
+        "vi": "thích nấu ăn"
+      },
+      "examples": [
+        {
+          "en": "My father enjoys cooking at weekends.",
+          "vi": "Bố tôi thích nấu ăn vào cuối tuần."
+        },
+        {
+          "en": "Cooking at home can be fun.",
+          "vi": "Nấu ăn ở nhà có thể rất vui."
+        }
+      ],
+      "distractors": [
+        "cleaning",
+        "shopping",
+        "driving"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "cooking",
+      "topics": [
+        "p2-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-customer",
+      "word": "customer",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-24",
+      "sense": {
+        "vi": "khách hàng",
+        "def_en": "a person who buys goods or services"
+      },
+      "phrase": {
+        "en": "customer service",
+        "vi": "dịch vụ khách hàng"
+      },
+      "examples": [
+        {
+          "en": "The customer asked for more information.",
+          "vi": "Khách hàng hỏi thêm thông tin."
+        },
+        {
+          "en": "We try to help every customer.",
+          "vi": "Chúng tôi cố gắng giúp đỡ mọi khách hàng."
+        }
+      ],
+      "distractors": [
+        "seller",
+        "worker",
+        "visitor"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "customer",
+      "topics": [
+        "p2-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dancer",
+      "word": "dancer",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-24",
+      "sense": {
+        "vi": "vũ công",
+        "def_en": "a person who dances"
+      },
+      "phrase": {
+        "en": "a professional dancer",
+        "vi": "vũ công chuyên nghiệp"
+      },
+      "examples": [
+        {
+          "en": "The dancer moved beautifully across the stage.",
+          "vi": "Vũ công di chuyển rất đẹp trên sân khấu."
+        },
+        {
+          "en": "She wants to become a dancer.",
+          "vi": "Cô ấy muốn trở thành vũ công."
+        }
+      ],
+      "distractors": [
+        "singer",
+        "actor",
+        "player"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "dancer",
+      "topics": [
+        "p2-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dancing",
+      "word": "dancing",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-24",
+      "sense": {
+        "vi": "việc nhảy; khiêu vũ",
+        "def_en": "moving your body to music"
+      },
+      "phrase": {
+        "en": "go dancing",
+        "vi": "đi khiêu vũ"
+      },
+      "examples": [
+        {
+          "en": "They go dancing every Friday.",
+          "vi": "Họ đi khiêu vũ vào mỗi thứ Sáu."
+        },
+        {
+          "en": "Dancing makes him feel happy.",
+          "vi": "Nhảy múa khiến anh ấy cảm thấy vui."
+        }
+      ],
+      "distractors": [
+        "singing",
+        "running",
+        "reading"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "dancing",
+      "topics": [
+        "p2-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dangerous",
+      "word": "dangerous",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-24",
+      "sense": {
+        "vi": "nguy hiểm",
+        "def_en": "likely to cause harm or injury"
+      },
+      "phrase": {
+        "en": "a dangerous road",
+        "vi": "con đường nguy hiểm"
+      },
+      "examples": [
+        {
+          "en": "It is dangerous to drive too fast.",
+          "vi": "Lái xe quá nhanh rất nguy hiểm."
+        },
+        {
+          "en": "That road can be dangerous at night.",
+          "vi": "Con đường đó có thể nguy hiểm vào ban đêm."
+        }
+      ],
+      "distractors": [
+        "safe",
+        "quiet",
+        "comfortable"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "dangerous",
+      "topics": [
+        "p2-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-december",
+      "word": "December",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-24",
+      "sense": {
+        "vi": "tháng Mười Hai",
+        "def_en": "the twelfth month of the year"
+      },
+      "phrase": {
+        "en": "in December",
+        "vi": "vào tháng Mười Hai"
+      },
+      "examples": [
+        {
+          "en": "My birthday is in December.",
+          "vi": "Sinh nhật tôi vào tháng Mười Hai."
+        },
+        {
+          "en": "It often gets cold here in December.",
+          "vi": "Ở đây trời thường trở lạnh vào tháng Mười Hai."
+        }
+      ],
+      "distractors": [
+        "November",
+        "January",
+        "February"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "december",
+      "topics": [
+        "p2-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-description",
+      "word": "description",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-24",
+      "sense": {
+        "vi": "sự mô tả; lời miêu tả",
+        "def_en": "words that tell you what someone or something is like"
+      },
+      "phrase": {
+        "en": "a short description",
+        "vi": "mô tả ngắn"
+      },
+      "examples": [
+        {
+          "en": "Can you give me a short description?",
+          "vi": "Bạn có thể mô tả ngắn gọn cho tôi không?"
+        },
+        {
+          "en": "The description does not match the photo.",
+          "vi": "Phần mô tả không khớp với bức ảnh."
+        }
+      ],
+      "distractors": [
+        "question",
+        "instruction",
+        "invitation"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "description",
+      "topics": [
+        "p2-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dialogue",
+      "word": "dialogue",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-24",
+      "sense": {
+        "vi": "đoạn hội thoại; lời thoại",
+        "def_en": "a conversation between two or more people"
+      },
+      "phrase": {
+        "en": "a short dialogue",
+        "vi": "đoạn hội thoại ngắn"
+      },
+      "examples": [
+        {
+          "en": "Listen to the dialogue and answer the questions.",
+          "vi": "Hãy nghe đoạn hội thoại và trả lời câu hỏi."
+        },
+        {
+          "en": "The dialogue is between a teacher and a student.",
+          "vi": "Đoạn hội thoại diễn ra giữa một giáo viên và một học sinh."
+        }
+      ],
+      "distractors": [
+        "monologue",
+        "announcement",
+        "story"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "dialogue",
+      "topics": [
+        "p2-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dictionary",
+      "word": "dictionary",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-24",
+      "sense": {
+        "vi": "từ điển",
+        "def_en": "a book or digital resource that explains words"
+      },
+      "phrase": {
+        "en": "look it up in a dictionary",
+        "vi": "tra từ đó trong từ điển"
+      },
+      "examples": [
+        {
+          "en": "I use an online dictionary every day.",
+          "vi": "Tôi dùng từ điển trực tuyến mỗi ngày."
+        },
+        {
+          "en": "Look up the word in your dictionary.",
+          "vi": "Hãy tra từ đó trong từ điển của bạn."
+        }
+      ],
+      "distractors": [
+        "calendar",
+        "notebook",
+        "magazine"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "dictionary",
+      "topics": [
+        "p2-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-difference",
+      "word": "difference",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-24",
+      "sense": {
+        "vi": "sự khác biệt",
+        "def_en": "the way in which two or more things are not the same"
+      },
+      "phrase": {
+        "en": "make a difference",
+        "vi": "tạo ra sự khác biệt"
+      },
+      "examples": [
+        {
+          "en": "What's the difference between these words?",
+          "vi": "Sự khác nhau giữa những từ này là gì?"
+        },
+        {
+          "en": "There is a big difference in price.",
+          "vi": "Có sự khác biệt lớn về giá."
+        }
+      ],
+      "distractors": [
+        "similarity",
+        "reason",
+        "result"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "difference",
+      "topics": [
+        "p2-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-discuss",
+      "word": "discuss",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-24",
+      "sense": {
+        "vi": "thảo luận",
+        "def_en": "to talk about something with another person or group"
+      },
+      "phrase": {
+        "en": "discuss a problem",
+        "vi": "thảo luận một vấn đề"
+      },
+      "examples": [
+        {
+          "en": "We need to discuss the plan.",
+          "vi": "Chúng ta cần thảo luận về kế hoạch."
+        },
+        {
+          "en": "Let's discuss it after the meeting.",
+          "vi": "Hãy thảo luận việc đó sau cuộc họp."
+        }
+      ],
+      "distractors": [
+        "ignore",
+        "repeat",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "discuss",
+      "topics": [
+        "p2-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dish",
+      "word": "dish",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-24",
+      "sense": {
+        "vi": "món ăn; đĩa",
+        "def_en": "food prepared in a particular way, or a plate"
+      },
+      "phrase": {
+        "en": "a popular dish",
+        "vi": "món ăn phổ biến"
+      },
+      "examples": [
+        {
+          "en": "This is my favourite dish.",
+          "vi": "Đây là món ăn yêu thích của tôi."
+        },
+        {
+          "en": "Would you like another dish?",
+          "vi": "Bạn có muốn thêm một món nữa không?"
+        }
+      ],
+      "distractors": [
+        "drink",
+        "dessert",
+        "ingredient"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "dish",
+      "topics": [
+        "p2-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-downstairs",
+      "word": "downstairs",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-24",
+      "sense": {
+        "vi": "ở tầng dưới",
+        "def_en": "on or to a lower floor of a building"
+      },
+      "phrase": {
+        "en": "go downstairs",
+        "vi": "đi xuống tầng dưới"
+      },
+      "examples": [
+        {
+          "en": "The children are playing downstairs.",
+          "vi": "Bọn trẻ đang chơi ở tầng dưới."
+        },
+        {
+          "en": "I'll wait for you downstairs.",
+          "vi": "Tôi sẽ đợi bạn ở tầng dưới."
+        }
+      ],
+      "distractors": [
+        "upstairs",
+        "outside",
+        "abroad"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "downstairs",
+      "topics": [
+        "p2-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-driver",
+      "word": "driver",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-24",
+      "sense": {
+        "vi": "tài xế; người lái xe",
+        "def_en": "a person who drives a vehicle"
+      },
+      "phrase": {
+        "en": "a bus driver",
+        "vi": "tài xế xe buýt"
+      },
+      "examples": [
+        {
+          "en": "The driver stopped near the station.",
+          "vi": "Người lái xe dừng gần nhà ga."
+        },
+        {
+          "en": "Ask the driver where to get off.",
+          "vi": "Hãy hỏi tài xế nên xuống ở đâu."
+        }
+      ],
+      "distractors": [
+        "passenger",
+        "pilot",
+        "mechanic"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "driver",
+      "topics": [
+        "p2-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-else",
+      "word": "else",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-24",
+      "sense": {
+        "vi": "khác; nữa",
+        "def_en": "in addition to what has been mentioned"
+      },
+      "phrase": {
+        "en": "anything else",
+        "vi": "còn gì khác nữa"
+      },
+      "examples": [
+        {
+          "en": "Would you like anything else?",
+          "vi": "Bạn có muốn thêm gì nữa không?"
+        },
+        {
+          "en": "Who else is coming to the party?",
+          "vi": "Còn ai sẽ đến bữa tiệc nữa?"
+        }
+      ],
+      "distractors": [
+        "already",
+        "almost",
+        "only"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "else",
+      "topics": [
+        "p2-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-event",
+      "word": "event",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-24",
+      "sense": {
+        "vi": "sự kiện",
+        "def_en": "something important or interesting that happens"
+      },
+      "phrase": {
+        "en": "a special event",
+        "vi": "sự kiện đặc biệt"
+      },
+      "examples": [
+        {
+          "en": "The school is planning a special event.",
+          "vi": "Trường đang lên kế hoạch cho một sự kiện đặc biệt."
+        },
+        {
+          "en": "A lot of people came to the event.",
+          "vi": "Rất nhiều người đã đến sự kiện."
+        }
+      ],
+      "distractors": [
+        "habit",
+        "journey",
+        "opinion"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "event",
+      "topics": [
+        "p2-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
