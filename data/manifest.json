@@ -1217,6 +1217,40 @@
       },
       "file": "packs/p2-34.json",
       "word_count": 19
+    },
+    {
+      "id": "p2-35",
+      "dot": 2,
+      "title_vi": "Động từ, ý niệm và mô tả",
+      "title_en": "Actions, Ideas & Descriptions",
+      "words": [
+        "w-close",
+        "w-euro",
+        "w-kind",
+        "w-land",
+        "w-last",
+        "w-lie",
+        "w-like",
+        "w-line",
+        "w-love",
+        "w-may",
+        "w-more",
+        "w-most",
+        "w-much",
+        "w-must",
+        "w-my",
+        "w-near",
+        "w-negative",
+        "w-never",
+        "w-new",
+        "w-news"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "📘"
+      },
+      "file": "packs/p2-35.json",
+      "word_count": 20
     }
   ]
 }
