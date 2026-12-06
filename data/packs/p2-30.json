@@ -9,7 +9,7 @@
       "w-list",
       "w-mile",
       "w-million",
-      "w-minute",
+      "w-online",
       "w-miss",
       "w-mistake",
       "w-model",
@@ -193,38 +193,38 @@
       "frequency": null
     },
     {
-      "id": "w-minute",
-      "word": "minute",
-      "pos": "n.",
+      "id": "w-online",
+      "word": "online",
+      "pos": "adj.",
       "level": "A1",
       "dot": 2,
       "pack": "p2-30",
       "sense": {
-        "vi": "phút",
-        "def_en": "a unit of time equal to 60 seconds"
+        "vi": "trực tuyến; trên mạng",
+        "def_en": "connected to or available through the internet"
       },
       "phrase": {
-        "en": "wait a minute",
-        "vi": "đợi một phút"
+        "en": "shop online",
+        "vi": "mua sắm trực tuyến"
       },
       "examples": [
         {
-          "en": "Can you wait a minute?",
-          "vi": "Bạn có thể đợi một phút không?"
+          "en": "I usually read the news online.",
+          "vi": "Tôi thường đọc tin tức trên mạng."
         },
         {
-          "en": "The train leaves in five minutes.",
-          "vi": "Tàu sẽ khởi hành sau năm phút."
+          "en": "You can book your ticket online.",
+          "vi": "Bạn có thể đặt vé trực tuyến."
         }
       ],
       "distractors": [
-        "hour",
-        "day",
-        "week"
+        "offline",
+        "face to face",
+        "in person"
       ],
       "status": "draft",
       "icon": "📘",
-      "normalized_word": "minute",
+      "normalized_word": "online",
       "topics": [
         "p2-30"
       ],
