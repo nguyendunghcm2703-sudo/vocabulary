@@ -2355,6 +2355,40 @@
       },
       "file": "packs/p3-26.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-27",
+      "dot": 3,
+      "title_vi": "Giao tiếp, ý tưởng và sáng tạo",
+      "title_en": "Communication, Ideas & Creativity",
+      "words": [
+        "w-inside",
+        "w-instead",
+        "w-instead-of",
+        "w-instruction",
+        "w-instructor",
+        "w-instrument",
+        "w-intelligent",
+        "w-international",
+        "w-introduction",
+        "w-invent",
+        "w-invention",
+        "w-invitation",
+        "w-invite",
+        "w-involve",
+        "w-item",
+        "w-itself",
+        "w-jam",
+        "w-jazz",
+        "w-jewellery",
+        "w-joke"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-27.json",
+      "word_count": 20
     }
   ],
   "total_words": 1159
