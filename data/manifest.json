@@ -1,0 +1,440 @@
+{
+  "schema": 1,
+  "version": 1,
+  "level": "A1",
+  "updated": "2026-12-06",
+  "meta": {
+    "schema": 2,
+    "updated": "2026-12-05",
+    "provenance": {
+      "word_pos_level": {
+        "source": "Oxford 3000 (danh sách chính thức, trích từ PDF của người dùng)",
+        "status": "verified"
+      },
+      "sense_phrase_examples_distractors": {
+        "source": "Soạn thảo bởi Claude, chưa có người duyệt",
+        "status": "draft"
+      },
+      "phonetic": {
+        "source": null,
+        "status": "missing",
+        "note": "Không tự suy đoán. Cần nguồn thật."
+      },
+      "audio": {
+        "source": null,
+        "status": "missing",
+        "note": "App dùng giọng đọc của thiết bị, không phải file audio đã xác minh."
+      },
+      "frequency": {
+        "source": null,
+        "status": "missing",
+        "note": "Không tự suy đoán."
+      }
+    }
+  },
+  "packs": [
+    {
+      "id": "p2-01",
+      "dot": 2,
+      "title_vi": "Đếm 1–5",
+      "words": [
+        "w-one",
+        "w-two",
+        "w-three",
+        "w-four",
+        "w-five"
+      ],
+      "title_en": "Counting 1–5",
+      "theme": {
+        "h": 45,
+        "e": "1️⃣"
+      },
+      "file": "packs/p2-01.json",
+      "word_count": 5
+    },
+    {
+      "id": "p2-02",
+      "dot": 2,
+      "title_vi": "Đếm 6–10",
+      "words": [
+        "w-six",
+        "w-seven",
+        "w-eight",
+        "w-nine",
+        "w-ten"
+      ],
+      "title_en": "Counting 6–10",
+      "theme": {
+        "h": 40,
+        "e": "🔟"
+      },
+      "file": "packs/p2-02.json",
+      "word_count": 5
+    },
+    {
+      "id": "p2-03",
+      "dot": 2,
+      "title_vi": "Một ngày của tôi",
+      "words": [
+        "w-day",
+        "w-morning",
+        "w-afternoon",
+        "w-evening",
+        "w-night",
+        "w-time",
+        "w-hour",
+        "w-minute"
+      ],
+      "title_en": "My day",
+      "theme": {
+        "h": 215,
+        "e": "🌅"
+      },
+      "file": "packs/p2-03.json",
+      "word_count": 8
+    },
+    {
+      "id": "p2-04",
+      "dot": 2,
+      "title_vi": "Tuần, tháng, năm",
+      "words": [
+        "w-week",
+        "w-weekend",
+        "w-month",
+        "w-year",
+        "w-birthday",
+        "w-holiday"
+      ],
+      "title_en": "Weeks, months, years",
+      "theme": {
+        "h": 280,
+        "e": "📅"
+      },
+      "file": "packs/p2-04.json",
+      "word_count": 6
+    },
+    {
+      "id": "p2-05",
+      "dot": 2,
+      "title_vi": "Bố mẹ và anh chị em",
+      "words": [
+        "w-mother",
+        "w-father",
+        "w-mum",
+        "w-dad",
+        "w-parent",
+        "w-brother",
+        "w-sister",
+        "w-son",
+        "w-daughter",
+        "w-family"
+      ],
+      "title_en": "Parents, brothers and sisters",
+      "theme": {
+        "h": 340,
+        "e": "👨‍👩‍👧"
+      },
+      "file": "packs/p2-05.json",
+      "word_count": 10
+    },
+    {
+      "id": "p2-06",
+      "dot": 2,
+      "title_vi": "Mọi người quanh tôi",
+      "words": [
+        "w-husband",
+        "w-wife",
+        "w-baby",
+        "w-child",
+        "w-boy",
+        "w-girl",
+        "w-man",
+        "w-woman",
+        "w-friend",
+        "w-people",
+        "w-person"
+      ],
+      "title_en": "People around me",
+      "theme": {
+        "h": 15,
+        "e": "🧑‍🤝‍🧑"
+      },
+      "file": "packs/p2-06.json",
+      "word_count": 11
+    },
+    {
+      "id": "p2-07",
+      "dot": 2,
+      "title_vi": "Khuôn mặt",
+      "words": [
+        "w-head",
+        "w-face",
+        "w-eye",
+        "w-ear",
+        "w-nose",
+        "w-mouth",
+        "w-hair"
+      ],
+      "title_en": "The face",
+      "theme": {
+        "h": 28,
+        "e": "🙂"
+      },
+      "file": "packs/p2-07.json",
+      "word_count": 7
+    },
+    {
+      "id": "p2-08",
+      "dot": 2,
+      "title_vi": "Cơ thể",
+      "words": [
+        "w-hand",
+        "w-arm",
+        "w-leg",
+        "w-foot",
+        "w-body",
+        "w-doctor"
+      ],
+      "title_en": "The body",
+      "theme": {
+        "h": 5,
+        "e": "🖐️"
+      },
+      "file": "packs/p2-08.json",
+      "word_count": 6
+    },
+    {
+      "id": "p2-09",
+      "dot": 2,
+      "title_vi": "Bữa sáng",
+      "words": [
+        "w-breakfast",
+        "w-bread",
+        "w-egg",
+        "w-milk",
+        "w-coffee",
+        "w-tea",
+        "w-eat",
+        "w-hungry",
+        "w-cup"
+      ],
+      "title_en": "Breakfast",
+      "theme": {
+        "h": 35,
+        "e": "🍳"
+      },
+      "file": "packs/p2-09.json",
+      "word_count": 9
+    },
+    {
+      "id": "p2-10",
+      "dot": 2,
+      "title_vi": "Bữa trưa và bữa tối",
+      "words": [
+        "w-lunch",
+        "w-dinner",
+        "w-meal",
+        "w-rice",
+        "w-meat",
+        "w-fish",
+        "w-chicken",
+        "w-cook",
+        "w-restaurant"
+      ],
+      "title_en": "Lunch and dinner",
+      "theme": {
+        "h": 18,
+        "e": "🍚"
+      },
+      "file": "packs/p2-10.json",
+      "word_count": 9
+    },
+    {
+      "id": "p2-11",
+      "dot": 2,
+      "title_vi": "Đồ uống và trái cây",
+      "words": [
+        "w-drink",
+        "w-water",
+        "w-glass",
+        "w-bottle",
+        "w-fruit",
+        "w-apple",
+        "w-banana",
+        "w-orange",
+        "w-food"
+      ],
+      "title_en": "Drinks and fruit",
+      "theme": {
+        "h": 140,
+        "e": "🥤"
+      },
+      "file": "packs/p2-11.json",
+      "word_count": 9
+    },
+    {
+      "id": "p3-01",
+      "dot": 3,
+      "title_vi": "Trong nhà",
+      "words": [
+        "w-house",
+        "w-home",
+        "w-room",
+        "w-bedroom",
+        "w-bathroom",
+        "w-kitchen",
+        "w-door",
+        "w-window"
+      ],
+      "title_en": "Inside the house",
+      "theme": {
+        "h": 200,
+        "e": "🏠"
+      },
+      "file": "packs/p3-01.json",
+      "word_count": 8
+    },
+    {
+      "id": "p3-02",
+      "dot": 3,
+      "title_vi": "Đồ đạc",
+      "words": [
+        "w-table",
+        "w-chair",
+        "w-bed",
+        "w-floor",
+        "w-wall",
+        "w-clock"
+      ],
+      "title_en": "Furniture",
+      "theme": {
+        "h": 30,
+        "e": "🪑"
+      },
+      "file": "packs/p3-02.json",
+      "word_count": 6
+    },
+    {
+      "id": "p3-03",
+      "dot": 3,
+      "title_vi": "Đồ dùng nhỏ",
+      "words": [
+        "w-garden",
+        "w-key",
+        "w-bag",
+        "w-box",
+        "w-paper",
+        "w-pen"
+      ],
+      "title_en": "Small things",
+      "theme": {
+        "h": 260,
+        "e": "🔑"
+      },
+      "file": "packs/p3-03.json",
+      "word_count": 6
+    },
+    {
+      "id": "p3-04",
+      "dot": 3,
+      "title_vi": "Mặc gì hôm nay",
+      "words": [
+        "w-clothes",
+        "w-shirt",
+        "w-shoe",
+        "w-wear",
+        "w-red",
+        "w-white"
+      ],
+      "title_en": "What to wear today",
+      "theme": {
+        "h": 320,
+        "e": "👕"
+      },
+      "file": "packs/p3-04.json",
+      "word_count": 6
+    },
+    {
+      "id": "p3-05",
+      "dot": 3,
+      "title_vi": "Mũ, áo khoác và màu sắc",
+      "words": [
+        "w-hat",
+        "w-coat",
+        "w-blue",
+        "w-black",
+        "w-green",
+        "w-yellow",
+        "w-colour"
+      ],
+      "title_en": "Hats, coats and colours",
+      "theme": {
+        "h": 300,
+        "e": "🎨"
+      },
+      "file": "packs/p3-05.json",
+      "word_count": 7
+    },
+    {
+      "id": "p3-06",
+      "dot": 3,
+      "title_vi": "Thành phố",
+      "words": [
+        "w-place",
+        "w-city",
+        "w-town",
+        "w-country",
+        "w-world",
+        "w-street",
+        "w-shop"
+      ],
+      "title_en": "The city",
+      "theme": {
+        "h": 215,
+        "e": "🏙️"
+      },
+      "file": "packs/p3-06.json",
+      "word_count": 7
+    },
+    {
+      "id": "p3-07",
+      "dot": 3,
+      "title_vi": "Chỗ đi lại trong thành phố",
+      "words": [
+        "w-park",
+        "w-hotel",
+        "w-bank",
+        "w-airport",
+        "w-office"
+      ],
+      "title_en": "Places in the city",
+      "theme": {
+        "h": 190,
+        "e": "🏨"
+      },
+      "file": "packs/p3-07.json",
+      "word_count": 5
+    },
+    {
+      "id": "p3-08",
+      "dot": 3,
+      "title_vi": "Thiên nhiên",
+      "words": [
+        "w-beach",
+        "w-sea",
+        "w-river",
+        "w-mountain",
+        "w-village",
+        "w-island",
+        "w-farm"
+      ],
+      "title_en": "Nature",
+      "theme": {
+        "h": 150,
+        "e": "🏝️"
+      },
+      "file": "packs/p3-08.json",
+      "word_count": 7
+    }
+  ]
+}
