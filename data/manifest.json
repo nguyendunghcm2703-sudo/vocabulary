@@ -2321,6 +2321,40 @@
       },
       "file": "packs/p3-25.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-26",
+      "dot": 3,
+      "title_vi": "Con người, sức khỏe và xã hội",
+      "title_en": "People, Health & Society",
+      "words": [
+        "w-huge",
+        "w-human",
+        "w-hurt",
+        "w-ideal",
+        "w-identify",
+        "w-ill",
+        "w-illness",
+        "w-image",
+        "w-immediately",
+        "w-impossible",
+        "w-included",
+        "w-including",
+        "w-increase",
+        "w-incredible",
+        "w-independent",
+        "w-individual",
+        "w-industry",
+        "w-informal",
+        "w-injury",
+        "w-insect"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-26.json",
+      "word_count": 20
     }
   ],
   "total_words": 1159
