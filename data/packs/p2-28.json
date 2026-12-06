@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-28",
+    "dot": 2,
+    "title_vi": "Thói quen, thời gian và cuộc sống",
+    "title_en": "Habits, Time & Everyday Life",
+    "words": [
+      "w-keep",
+      "w-kilometre",
+      "w-large",
+      "w-late",
+      "w-later",
+      "w-laugh",
+      "w-leave",
+      "w-left",
+      "w-lesson",
+      "w-let",
+      "w-letter",
+      "w-life",
+      "w-light",
+      "w-listen",
+      "w-little",
+      "w-live",
+      "w-local",
+      "w-long",
+      "w-lose",
+      "w-lot"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-keep",
+      "word": "keep",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-28",
+      "sense": {
+        "vi": "giữ; tiếp tục",
+        "def_en": "to have or continue to have something; to continue doing something"
+      },
+      "phrase": {
+        "en": "keep in touch",
+        "vi": "giữ liên lạc"
+      },
+      "examples": [
+        {
+          "en": "Please keep this key in a safe place.",
+          "vi": "Vui lòng giữ chiếc chìa khóa này ở nơi an toàn."
+        },
+        {
+          "en": "I try to keep learning every day.",
+          "vi": "Tôi cố gắng tiếp tục học mỗi ngày."
+        }
+      ],
+      "distractors": [
+        "throw away",
+        "give up",
+        "break"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "keep",
+      "topics": [
+        "p2-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-kilometre",
+      "word": "kilometre",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-28",
+      "sense": {
+        "vi": "ki-lô-mét",
+        "def_en": "a unit of distance equal to 1,000 metres"
+      },
+      "phrase": {
+        "en": "five kilometres away",
+        "vi": "cách năm ki-lô-mét"
+      },
+      "examples": [
+        {
+          "en": "The station is two kilometres from here.",
+          "vi": "Nhà ga cách đây hai ki-lô-mét."
+        },
+        {
+          "en": "We walked five kilometres yesterday.",
+          "vi": "Hôm qua chúng tôi đã đi bộ năm ki-lô-mét."
+        }
+      ],
+      "distractors": [
+        "kilogram",
+        "litre",
+        "degree"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "kilometre",
+      "topics": [
+        "p2-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-large",
+      "word": "large",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-28",
+      "sense": {
+        "vi": "lớn; rộng",
+        "def_en": "big in size or amount"
+      },
+      "phrase": {
+        "en": "a large family",
+        "vi": "một gia đình đông người"
+      },
+      "examples": [
+        {
+          "en": "They live in a large house.",
+          "vi": "Họ sống trong một ngôi nhà lớn."
+        },
+        {
+          "en": "A large number of people came.",
+          "vi": "Một số lượng lớn người đã đến."
+        }
+      ],
+      "distractors": [
+        "tiny",
+        "narrow",
+        "short"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "large",
+      "topics": [
+        "p2-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-late",
+      "word": "late",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-28",
+      "sense": {
+        "vi": "muộn; trễ",
+        "def_en": "after the expected or usual time"
+      },
+      "phrase": {
+        "en": "arrive late",
+        "vi": "đến muộn"
+      },
+      "examples": [
+        {
+          "en": "Sorry I'm late for the meeting.",
+          "vi": "Xin lỗi tôi đến họp muộn."
+        },
+        {
+          "en": "The bus was twenty minutes late.",
+          "vi": "Xe buýt đã trễ hai mươi phút."
+        }
+      ],
+      "distractors": [
+        "early",
+        "quick",
+        "ready"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "late",
+      "topics": [
+        "p2-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-later",
+      "word": "later",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-28",
+      "sense": {
+        "vi": "sau đó; muộn hơn",
+        "def_en": "at a time in the future or after the time mentioned"
+      },
+      "phrase": {
+        "en": "see you later",
+        "vi": "hẹn gặp lại sau"
+      },
+      "examples": [
+        {
+          "en": "I'll call you later this evening.",
+          "vi": "Tôi sẽ gọi cho bạn vào tối nay."
+        },
+        {
+          "en": "We can talk about it later.",
+          "vi": "Chúng ta có thể nói về việc đó sau."
+        }
+      ],
+      "distractors": [
+        "earlier",
+        "now",
+        "before"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "later",
+      "topics": [
+        "p2-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-laugh",
+      "word": "laugh",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-28",
+      "sense": {
+        "vi": "cười; tiếng cười",
+        "def_en": "to make sounds with your voice when something is funny"
+      },
+      "phrase": {
+        "en": "laugh at a joke",
+        "vi": "cười vì một câu đùa"
+      },
+      "examples": [
+        {
+          "en": "We always laugh at his jokes.",
+          "vi": "Chúng tôi luôn cười vì những câu đùa của anh ấy."
+        },
+        {
+          "en": "Her story made everyone laugh.",
+          "vi": "Câu chuyện của cô ấy khiến mọi người bật cười."
+        }
+      ],
+      "distractors": [
+        "cry",
+        "shout",
+        "whisper"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "laugh",
+      "topics": [
+        "p2-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-leave",
+      "word": "leave",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-28",
+      "sense": {
+        "vi": "rời đi; để lại",
+        "def_en": "to go away from a place or person"
+      },
+      "phrase": {
+        "en": "leave home",
+        "vi": "rời khỏi nhà"
+      },
+      "examples": [
+        {
+          "en": "I usually leave work at six.",
+          "vi": "Tôi thường rời chỗ làm lúc sáu giờ."
+        },
+        {
+          "en": "Don't leave your bag on the bus.",
+          "vi": "Đừng để quên túi trên xe buýt."
+        }
+      ],
+      "distractors": [
+        "arrive",
+        "enter",
+        "stay"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "leave",
+      "topics": [
+        "p2-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-left",
+      "word": "left",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-28",
+      "sense": {
+        "vi": "bên trái; trái",
+        "def_en": "the side of your body or a direction opposite to right"
+      },
+      "phrase": {
+        "en": "turn left",
+        "vi": "rẽ trái"
+      },
+      "examples": [
+        {
+          "en": "Turn left at the next street.",
+          "vi": "Rẽ trái ở con phố tiếp theo."
+        },
+        {
+          "en": "There is a small shop on the left.",
+          "vi": "Có một cửa hàng nhỏ ở bên trái."
+        }
+      ],
+      "distractors": [
+        "right",
+        "straight",
+        "forward"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "left",
+      "topics": [
+        "p2-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lesson",
+      "word": "lesson",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-28",
+      "sense": {
+        "vi": "bài học; tiết học",
+        "def_en": "a period of time when someone teaches or learns something"
+      },
+      "phrase": {
+        "en": "English lesson",
+        "vi": "tiết học tiếng Anh"
+      },
+      "examples": [
+        {
+          "en": "Our English lesson starts at nine.",
+          "vi": "Tiết học tiếng Anh của chúng tôi bắt đầu lúc chín giờ."
+        },
+        {
+          "en": "I learned an important lesson today.",
+          "vi": "Hôm nay tôi đã học được một bài học quan trọng."
+        }
+      ],
+      "distractors": [
+        "holiday",
+        "journey",
+        "meeting"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "lesson",
+      "topics": [
+        "p2-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-let",
+      "word": "let",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-28",
+      "sense": {
+        "vi": "để; cho phép",
+        "def_en": "to allow someone to do something"
+      },
+      "phrase": {
+        "en": "let me know",
+        "vi": "cho tôi biết"
+      },
+      "examples": [
+        {
+          "en": "Let me help you with that.",
+          "vi": "Để tôi giúp bạn việc đó."
+        },
+        {
+          "en": "My parents let me travel alone.",
+          "vi": "Bố mẹ cho phép tôi đi du lịch một mình."
+        }
+      ],
+      "distractors": [
+        "stop",
+        "force",
+        "prevent"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "let",
+      "topics": [
+        "p2-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-letter",
+      "word": "letter",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-28",
+      "sense": {
+        "vi": "lá thư; chữ cái",
+        "def_en": "a written message sent to someone, or a character in the alphabet"
+      },
+      "phrase": {
+        "en": "write a letter",
+        "vi": "viết thư"
+      },
+      "examples": [
+        {
+          "en": "I received a letter from my friend.",
+          "vi": "Tôi nhận được một lá thư từ bạn mình."
+        },
+        {
+          "en": "The word starts with the letter B.",
+          "vi": "Từ này bắt đầu bằng chữ cái B."
+        }
+      ],
+      "distractors": [
+        "number",
+        "picture",
+        "sound"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "letter",
+      "topics": [
+        "p2-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-life",
+      "word": "life",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-28",
+      "sense": {
+        "vi": "cuộc sống; đời sống",
+        "def_en": "the period during which a person or thing is alive"
+      },
+      "phrase": {
+        "en": "daily life",
+        "vi": "cuộc sống hằng ngày"
+      },
+      "examples": [
+        {
+          "en": "Life in the countryside is quiet.",
+          "vi": "Cuộc sống ở nông thôn yên bình."
+        },
+        {
+          "en": "Music is an important part of her life.",
+          "vi": "Âm nhạc là một phần quan trọng trong cuộc sống của cô ấy."
+        }
+      ],
+      "distractors": [
+        "death",
+        "dream",
+        "story"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "life",
+      "topics": [
+        "p2-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-light",
+      "word": "light",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-28",
+      "sense": {
+        "vi": "ánh sáng; đèn",
+        "def_en": "the brightness that lets you see things"
+      },
+      "phrase": {
+        "en": "turn on the light",
+        "vi": "bật đèn"
+      },
+      "examples": [
+        {
+          "en": "Please turn on the light.",
+          "vi": "Vui lòng bật đèn."
+        },
+        {
+          "en": "There isn't enough light to read.",
+          "vi": "Không đủ ánh sáng để đọc sách."
+        }
+      ],
+      "distractors": [
+        "darkness",
+        "noise",
+        "heat"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "light",
+      "topics": [
+        "p2-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-listen",
+      "word": "listen",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-28",
+      "sense": {
+        "vi": "lắng nghe",
+        "def_en": "to pay attention to sounds or what someone says"
+      },
+      "phrase": {
+        "en": "listen carefully",
+        "vi": "lắng nghe cẩn thận"
+      },
+      "examples": [
+        {
+          "en": "I listen to English podcasts every morning.",
+          "vi": "Tôi nghe podcast tiếng Anh mỗi sáng."
+        },
+        {
+          "en": "Please listen to what she says.",
+          "vi": "Hãy lắng nghe những gì cô ấy nói."
+        }
+      ],
+      "distractors": [
+        "speak",
+        "ignore",
+        "shout"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "listen",
+      "topics": [
+        "p2-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-little",
+      "word": "little",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-28",
+      "sense": {
+        "vi": "ít; nhỏ",
+        "def_en": "small in size or amount"
+      },
+      "phrase": {
+        "en": "a little time",
+        "vi": "một chút thời gian"
+      },
+      "examples": [
+        {
+          "en": "We have a little time before the train.",
+          "vi": "Chúng ta còn một chút thời gian trước khi tàu chạy."
+        },
+        {
+          "en": "The little dog followed me home.",
+          "vi": "Chú chó nhỏ đi theo tôi về nhà."
+        }
+      ],
+      "distractors": [
+        "huge",
+        "many",
+        "much"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "little",
+      "topics": [
+        "p2-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-live",
+      "word": "live",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-28",
+      "sense": {
+        "vi": "sống; sinh sống",
+        "def_en": "to have your home in a particular place"
+      },
+      "phrase": {
+        "en": "live in the city",
+        "vi": "sống ở thành phố"
+      },
+      "examples": [
+        {
+          "en": "They live near the city centre.",
+          "vi": "Họ sống gần trung tâm thành phố."
+        },
+        {
+          "en": "Where do you live now?",
+          "vi": "Hiện tại bạn sống ở đâu?"
+        }
+      ],
+      "distractors": [
+        "die",
+        "leave",
+        "travel"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "live",
+      "topics": [
+        "p2-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-local",
+      "word": "local",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-28",
+      "sense": {
+        "vi": "địa phương; gần nơi ở",
+        "def_en": "belonging to or serving a particular area"
+      },
+      "phrase": {
+        "en": "local people",
+        "vi": "người dân địa phương"
+      },
+      "examples": [
+        {
+          "en": "We buy vegetables at the local market.",
+          "vi": "Chúng tôi mua rau ở chợ địa phương."
+        },
+        {
+          "en": "Ask a local person for directions.",
+          "vi": "Hãy hỏi một người dân địa phương đường đi."
+        }
+      ],
+      "distractors": [
+        "foreign",
+        "distant",
+        "global"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "local",
+      "topics": [
+        "p2-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-long",
+      "word": "long",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-28",
+      "sense": {
+        "vi": "dài; lâu",
+        "def_en": "having a great distance from one end to the other or lasting a lot of time"
+      },
+      "phrase": {
+        "en": "a long time",
+        "vi": "một thời gian dài"
+      },
+      "examples": [
+        {
+          "en": "It's a long journey by bus.",
+          "vi": "Đó là một chuyến đi dài bằng xe buýt."
+        },
+        {
+          "en": "We haven't seen each other for a long time.",
+          "vi": "Chúng tôi đã lâu không gặp nhau."
+        }
+      ],
+      "distractors": [
+        "short",
+        "brief",
+        "small"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "long",
+      "topics": [
+        "p2-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lose",
+      "word": "lose",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-28",
+      "sense": {
+        "vi": "mất; thua",
+        "def_en": "to no longer have something or to fail to win"
+      },
+      "phrase": {
+        "en": "lose your keys",
+        "vi": "làm mất chìa khóa"
+      },
+      "examples": [
+        {
+          "en": "Be careful not to lose your ticket.",
+          "vi": "Hãy cẩn thận đừng làm mất vé."
+        },
+        {
+          "en": "Our team doesn't want to lose the match.",
+          "vi": "Đội chúng tôi không muốn thua trận đấu."
+        }
+      ],
+      "distractors": [
+        "find",
+        "win",
+        "keep"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "lose",
+      "topics": [
+        "p2-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lot",
+      "word": "lot",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-28",
+      "sense": {
+        "vi": "nhiều; một số lượng lớn",
+        "def_en": "a large number or amount of something"
+      },
+      "phrase": {
+        "en": "a lot of people",
+        "vi": "rất nhiều người"
+      },
+      "examples": [
+        {
+          "en": "There are a lot of books on the table.",
+          "vi": "Có rất nhiều sách trên bàn."
+        },
+        {
+          "en": "Thanks a lot for your help.",
+          "vi": "Cảm ơn bạn rất nhiều vì đã giúp đỡ."
+        }
+      ],
+      "distractors": [
+        "few",
+        "little",
+        "none"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "lot",
+      "topics": [
+        "p2-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
