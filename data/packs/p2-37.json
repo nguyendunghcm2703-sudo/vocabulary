@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-37",
+    "dot": 2,
+    "title_vi": "Giao tiếp, kỹ năng và sinh hoạt",
+    "title_en": "Communication, Skills & Daily Life",
+    "words": [
+      "w-share",
+      "w-sheep",
+      "w-shopping",
+      "w-short",
+      "w-should",
+      "w-show",
+      "w-shower",
+      "w-sick",
+      "w-similar",
+      "w-sing",
+      "w-singer",
+      "w-sit",
+      "w-situation",
+      "w-sixteen",
+      "w-sixty",
+      "w-skill",
+      "w-skirt",
+      "w-sleep",
+      "w-slow",
+      "w-small"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-share",
+      "word": "share",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-37",
+      "sense": {
+        "vi": "chia sẻ; dùng chung",
+        "def_en": "to let someone use or know something that you have"
+      },
+      "phrase": {
+        "en": "share a photo",
+        "vi": "chia sẻ một bức ảnh"
+      },
+      "examples": [
+        {
+          "en": "Can you share the document with me?",
+          "vi": "Bạn có thể chia sẻ tài liệu với tôi không?"
+        },
+        {
+          "en": "We shared a taxi to the airport.",
+          "vi": "Chúng tôi đi chung taxi đến sân bay."
+        }
+      ],
+      "distractors": [
+        "hide",
+        "keep",
+        "refuse"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "share",
+      "topics": [
+        "p2-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sheep",
+      "word": "sheep",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-37",
+      "sense": {
+        "vi": "con cừu",
+        "def_en": "an animal with thick wool that is often kept on farms"
+      },
+      "phrase": {
+        "en": "a flock of sheep",
+        "vi": "một đàn cừu"
+      },
+      "examples": [
+        {
+          "en": "The sheep are eating grass.",
+          "vi": "Những con cừu đang ăn cỏ."
+        },
+        {
+          "en": "We saw some sheep in the field.",
+          "vi": "Chúng tôi nhìn thấy vài con cừu trên cánh đồng."
+        }
+      ],
+      "distractors": [
+        "goat",
+        "horse",
+        "rabbit"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sheep",
+      "topics": [
+        "p2-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shopping",
+      "word": "shopping",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-37",
+      "sense": {
+        "vi": "việc mua sắm",
+        "def_en": "the activity of going to shops to buy things"
+      },
+      "phrase": {
+        "en": "go shopping",
+        "vi": "đi mua sắm"
+      },
+      "examples": [
+        {
+          "en": "I usually go shopping on Saturday.",
+          "vi": "Tôi thường đi mua sắm vào thứ Bảy."
+        },
+        {
+          "en": "Online shopping is convenient.",
+          "vi": "Mua sắm trực tuyến rất tiện lợi."
+        }
+      ],
+      "distractors": [
+        "cooking",
+        "cleaning",
+        "driving"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "shopping",
+      "topics": [
+        "p2-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-short",
+      "word": "short",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-37",
+      "sense": {
+        "vi": "ngắn; thấp",
+        "def_en": "not long in distance, length or time"
+      },
+      "phrase": {
+        "en": "a short break",
+        "vi": "một giờ nghỉ ngắn"
+      },
+      "examples": [
+        {
+          "en": "We had a short meeting this morning.",
+          "vi": "Chúng tôi có một cuộc họp ngắn sáng nay."
+        },
+        {
+          "en": "The film is quite short.",
+          "vi": "Bộ phim khá ngắn."
+        }
+      ],
+      "distractors": [
+        "long",
+        "wide",
+        "deep"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "short",
+      "topics": [
+        "p2-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-should",
+      "word": "should",
+      "pos": "modal v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-37",
+      "sense": {
+        "vi": "nên; cần phải",
+        "def_en": "used to say what is the best or right thing to do"
+      },
+      "phrase": {
+        "en": "should try",
+        "vi": "nên thử"
+      },
+      "examples": [
+        {
+          "en": "You should get some rest.",
+          "vi": "Bạn nên nghỉ ngơi một chút."
+        },
+        {
+          "en": "We should leave early to avoid traffic.",
+          "vi": "Chúng ta nên đi sớm để tránh kẹt xe."
+        }
+      ],
+      "distractors": [
+        "mustn't",
+        "might",
+        "can't"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "should",
+      "topics": [
+        "p2-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-show",
+      "word": "show",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-37",
+      "sense": {
+        "vi": "cho xem; chỉ; trình bày",
+        "def_en": "to let someone see something or explain how something works"
+      },
+      "phrase": {
+        "en": "show me the way",
+        "vi": "chỉ đường cho tôi"
+      },
+      "examples": [
+        {
+          "en": "Can you show me your new phone?",
+          "vi": "Bạn có thể cho tôi xem điện thoại mới không?"
+        },
+        {
+          "en": "The map shows the nearest station.",
+          "vi": "Bản đồ chỉ nhà ga gần nhất."
+        }
+      ],
+      "distractors": [
+        "hide",
+        "cover",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "show",
+      "topics": [
+        "p2-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shower",
+      "word": "shower",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-37",
+      "sense": {
+        "vi": "vòi sen; việc tắm vòi sen",
+        "def_en": "a piece of equipment that sends water down over your body"
+      },
+      "phrase": {
+        "en": "take a shower",
+        "vi": "tắm vòi sen"
+      },
+      "examples": [
+        {
+          "en": "I take a shower every morning.",
+          "vi": "Tôi tắm vòi sen mỗi sáng."
+        },
+        {
+          "en": "The shower is in the bathroom.",
+          "vi": "Vòi sen ở trong phòng tắm."
+        }
+      ],
+      "distractors": [
+        "bath",
+        "sink",
+        "toilet"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "shower",
+      "topics": [
+        "p2-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sick",
+      "word": "sick",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-37",
+      "sense": {
+        "vi": "ốm; bị bệnh",
+        "def_en": "not well because of an illness"
+      },
+      "phrase": {
+        "en": "feel sick",
+        "vi": "cảm thấy buồn nôn; thấy không khỏe"
+      },
+      "examples": [
+        {
+          "en": "I'm feeling sick today.",
+          "vi": "Hôm nay tôi cảm thấy không khỏe."
+        },
+        {
+          "en": "She stayed home because her child was sick.",
+          "vi": "Cô ấy ở nhà vì con bị ốm."
+        }
+      ],
+      "distractors": [
+        "healthy",
+        "strong",
+        "well"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sick",
+      "topics": [
+        "p2-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-similar",
+      "word": "similar",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-37",
+      "sense": {
+        "vi": "tương tự; giống nhau",
+        "def_en": "almost the same as someone or something else"
+      },
+      "phrase": {
+        "en": "similar to mine",
+        "vi": "tương tự của tôi"
+      },
+      "examples": [
+        {
+          "en": "Our ideas are quite similar.",
+          "vi": "Ý tưởng của chúng tôi khá giống nhau."
+        },
+        {
+          "en": "The two rooms look similar.",
+          "vi": "Hai căn phòng trông tương tự nhau."
+        }
+      ],
+      "distractors": [
+        "different",
+        "opposite",
+        "unusual"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "similar",
+      "topics": [
+        "p2-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sing",
+      "word": "sing",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-37",
+      "sense": {
+        "vi": "hát",
+        "def_en": "to make musical sounds with your voice"
+      },
+      "phrase": {
+        "en": "sing a song",
+        "vi": "hát một bài hát"
+      },
+      "examples": [
+        {
+          "en": "They sing together every weekend.",
+          "vi": "Họ hát cùng nhau mỗi cuối tuần."
+        },
+        {
+          "en": "My daughter loves to sing.",
+          "vi": "Con gái tôi rất thích hát."
+        }
+      ],
+      "distractors": [
+        "dance",
+        "whisper",
+        "listen"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sing",
+      "topics": [
+        "p2-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-singer",
+      "word": "singer",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-37",
+      "sense": {
+        "vi": "ca sĩ",
+        "def_en": "a person who sings, especially as a job"
+      },
+      "phrase": {
+        "en": "a famous singer",
+        "vi": "một ca sĩ nổi tiếng"
+      },
+      "examples": [
+        {
+          "en": "The singer has a beautiful voice.",
+          "vi": "Ca sĩ đó có giọng hát hay."
+        },
+        {
+          "en": "My favourite singer is from Australia.",
+          "vi": "Ca sĩ yêu thích của tôi đến từ Úc."
+        }
+      ],
+      "distractors": [
+        "writer",
+        "driver",
+        "painter"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "singer",
+      "topics": [
+        "p2-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sit",
+      "word": "sit",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-37",
+      "sense": {
+        "vi": "ngồi",
+        "def_en": "to rest your body on a chair or another surface"
+      },
+      "phrase": {
+        "en": "sit down",
+        "vi": "ngồi xuống"
+      },
+      "examples": [
+        {
+          "en": "Please sit next to me.",
+          "vi": "Vui lòng ngồi cạnh tôi."
+        },
+        {
+          "en": "We sat outside and talked.",
+          "vi": "Chúng tôi ngồi bên ngoài và trò chuyện."
+        }
+      ],
+      "distractors": [
+        "stand",
+        "lie",
+        "walk"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sit",
+      "topics": [
+        "p2-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-situation",
+      "word": "situation",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-37",
+      "sense": {
+        "vi": "tình huống; hoàn cảnh",
+        "def_en": "the conditions or facts that affect what happens"
+      },
+      "phrase": {
+        "en": "a difficult situation",
+        "vi": "một tình huống khó khăn"
+      },
+      "examples": [
+        {
+          "en": "We need to understand the situation.",
+          "vi": "Chúng ta cần hiểu tình hình."
+        },
+        {
+          "en": "The situation has changed.",
+          "vi": "Tình hình đã thay đổi."
+        }
+      ],
+      "distractors": [
+        "location",
+        "instruction",
+        "celebration"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "situation",
+      "topics": [
+        "p2-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sixteen",
+      "word": "sixteen",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-37",
+      "sense": {
+        "vi": "mười sáu",
+        "def_en": "the number 16"
+      },
+      "phrase": {
+        "en": "sixteen years old",
+        "vi": "mười sáu tuổi"
+      },
+      "examples": [
+        {
+          "en": "My cousin is sixteen years old.",
+          "vi": "Anh/chị/em họ của tôi mười sáu tuổi."
+        },
+        {
+          "en": "There are sixteen chairs in the room.",
+          "vi": "Có mười sáu chiếc ghế trong phòng."
+        }
+      ],
+      "distractors": [
+        "fourteen",
+        "fifteen",
+        "eighteen"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sixteen",
+      "topics": [
+        "p2-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sixty",
+      "word": "sixty",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-37",
+      "sense": {
+        "vi": "sáu mươi",
+        "def_en": "the number 60"
+      },
+      "phrase": {
+        "en": "sixty minutes",
+        "vi": "sáu mươi phút"
+      },
+      "examples": [
+        {
+          "en": "The journey takes about sixty minutes.",
+          "vi": "Chuyến đi mất khoảng sáu mươi phút."
+        },
+        {
+          "en": "My grandfather is sixty.",
+          "vi": "Ông tôi sáu mươi tuổi."
+        }
+      ],
+      "distractors": [
+        "sixteen",
+        "seventy",
+        "ninety"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sixty",
+      "topics": [
+        "p2-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-skill",
+      "word": "skill",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-37",
+      "sense": {
+        "vi": "kỹ năng",
+        "def_en": "the ability to do something well, usually gained through practice"
+      },
+      "phrase": {
+        "en": "learn a new skill",
+        "vi": "học một kỹ năng mới"
+      },
+      "examples": [
+        {
+          "en": "Listening is an important skill.",
+          "vi": "Nghe là một kỹ năng quan trọng."
+        },
+        {
+          "en": "She has excellent communication skills.",
+          "vi": "Cô ấy có kỹ năng giao tiếp xuất sắc."
+        }
+      ],
+      "distractors": [
+        "habit",
+        "mistake",
+        "subject"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "skill",
+      "topics": [
+        "p2-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-skirt",
+      "word": "skirt",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-37",
+      "sense": {
+        "vi": "váy",
+        "def_en": "a piece of clothing that hangs from the waist and is not divided into legs"
+      },
+      "phrase": {
+        "en": "wear a skirt",
+        "vi": "mặc váy"
+      },
+      "examples": [
+        {
+          "en": "She wore a blue skirt to work.",
+          "vi": "Cô ấy mặc một chiếc váy xanh đi làm."
+        },
+        {
+          "en": "This skirt is too long for me.",
+          "vi": "Chiếc váy này quá dài đối với tôi."
+        }
+      ],
+      "distractors": [
+        "shirt",
+        "coat",
+        "trousers"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "skirt",
+      "topics": [
+        "p2-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sleep",
+      "word": "sleep",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-37",
+      "sense": {
+        "vi": "ngủ",
+        "def_en": "to rest with your eyes closed and your mind and body less active"
+      },
+      "phrase": {
+        "en": "sleep well",
+        "vi": "ngủ ngon"
+      },
+      "examples": [
+        {
+          "en": "I usually sleep for seven hours.",
+          "vi": "Tôi thường ngủ bảy tiếng."
+        },
+        {
+          "en": "The baby is sleeping now.",
+          "vi": "Em bé đang ngủ."
+        }
+      ],
+      "distractors": [
+        "wake",
+        "work",
+        "eat"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sleep",
+      "topics": [
+        "p2-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-slow",
+      "word": "slow",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-37",
+      "sense": {
+        "vi": "chậm; từ từ",
+        "def_en": "not moving or happening quickly"
+      },
+      "phrase": {
+        "en": "a slow train",
+        "vi": "một chuyến tàu chậm"
+      },
+      "examples": [
+        {
+          "en": "Traffic is slow this morning.",
+          "vi": "Giao thông sáng nay di chuyển chậm."
+        },
+        {
+          "en": "Please speak slowly; I'm learning English.",
+          "vi": "Vui lòng nói chậm; tôi đang học tiếng Anh."
+        }
+      ],
+      "distractors": [
+        "fast",
+        "quick",
+        "early"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "slow",
+      "topics": [
+        "p2-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-small",
+      "word": "small",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-37",
+      "sense": {
+        "vi": "nhỏ; bé",
+        "def_en": "not large in size, number or amount"
+      },
+      "phrase": {
+        "en": "a small room",
+        "vi": "một căn phòng nhỏ"
+      },
+      "examples": [
+        {
+          "en": "They live in a small apartment.",
+          "vi": "Họ sống trong một căn hộ nhỏ."
+        },
+        {
+          "en": "Could I have a small coffee?",
+          "vi": "Cho tôi một ly cà phê nhỏ được không?"
+        }
+      ],
+      "distractors": [
+        "large",
+        "huge",
+        "wide"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "small",
+      "topics": [
+        "p2-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
