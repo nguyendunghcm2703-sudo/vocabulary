@@ -1421,6 +1421,40 @@
       },
       "file": "packs/p2-40.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-41",
+      "dot": 2,
+      "title_vi": "Thói quen, cảm xúc và cuộc sống",
+      "title_en": "Routines, Feelings & Everyday Life",
+      "words": [
+        "w-reading",
+        "w-right",
+        "w-road",
+        "w-routine",
+        "w-rule",
+        "w-run",
+        "w-sad",
+        "w-salad",
+        "w-somebody",
+        "w-someone",
+        "w-something",
+        "w-sometimes",
+        "w-song",
+        "w-soon",
+        "w-sorry",
+        "w-sound",
+        "w-soup",
+        "w-south",
+        "w-space",
+        "w-special"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "📘"
+      },
+      "file": "packs/p2-41.json",
+      "word_count": 20
     }
   ]
 }
