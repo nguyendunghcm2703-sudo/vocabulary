@@ -844,6 +844,40 @@
       },
       "file": "packs/p2-23.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-24",
+      "dot": 2,
+      "title_vi": "Mô tả, hoạt động và sự kiện",
+      "title_en": "Descriptions, Activities & Events",
+      "words": [
+        "w-beginning",
+        "w-below",
+        "w-book",
+        "w-compare",
+        "w-cooking",
+        "w-customer",
+        "w-dancer",
+        "w-dancing",
+        "w-dangerous",
+        "w-december",
+        "w-description",
+        "w-dialogue",
+        "w-dictionary",
+        "w-difference",
+        "w-discuss",
+        "w-dish",
+        "w-downstairs",
+        "w-driver",
+        "w-else",
+        "w-event"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "📘"
+      },
+      "file": "packs/p2-24.json",
+      "word_count": 20
     }
   ]
 }
