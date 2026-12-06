@@ -1,7 +1,10 @@
 (function(){
 'use strict';
 const W={};DATA.words.forEach(w=>W[w.id]=w);
-const byText={};DATA.words.forEach(w=>byText[w.word]=w);
+const byText={};DATA.words.forEach(w=>{const k=String(w.word).toLowerCase();if(!byText[k])byText[k]=w;});
+// distractors mới có thể tham chiếu word ID để phân biệt các mục đồng tự.
+// Dữ liệu cũ dùng chuỗi headword nên vẫn được hỗ trợ tương thích.
+const resolveWordRef=ref=>W[ref]||byText[String(ref).toLowerCase()]||null;
 const KEY='vocab_v2';
 const VER='__APP_VERSION__';
 let S=Store.state;
@@ -511,7 +514,7 @@ function learn(pid){
 }
 function learnStep(){
   const id=L.p.words[L.i],w=W[id];theme(L.p);
-  const others=shuffle(w.distractors.map(d=>byText[d]).filter(Boolean).map(short));
+  const others=shuffle(w.distractors.map(resolveWordRef).filter(Boolean).map(short));
   const right=short(w);
   const opts=shuffle([right,...others.filter(o=>o!==right).slice(0,2)]);
   app.innerHTML=`
@@ -584,7 +587,7 @@ function buildQ(id){
   let types=s==='learning'||s==='slow'?['e2v','v2e']:['gap','v2e','e2v'];
   if(S.audio===true&&synth)types=types.concat(s==='ok'||s==='instant'?['listen','listen']:['listen']);
   let t=types[Math.random()*types.length|0];
-  const d=w.distractors.map(x=>byText[x]).filter(Boolean);
+  const d=w.distractors.map(resolveWordRef).filter(Boolean);
   const vi=short;
   let q={id,t};
   if(t==='gap'){
