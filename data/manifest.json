@@ -537,6 +537,40 @@
       },
       "file": "packs/p2-14.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-15",
+      "dot": 2,
+      "title_vi": "Hành động, con người và giao tiếp",
+      "title_en": "Actions, people and communication",
+      "words": [
+        "w-above",
+        "w-across",
+        "w-action",
+        "w-activity",
+        "w-actor",
+        "w-actress",
+        "w-address",
+        "w-advice",
+        "w-age",
+        "w-ago",
+        "w-agree",
+        "w-air",
+        "w-all",
+        "w-also",
+        "w-always",
+        "w-amazing",
+        "w-another",
+        "w-anyone",
+        "w-anything",
+        "w-apartment"
+      ],
+      "theme": {
+        "h": 190,
+        "e": "🗣️"
+      },
+      "file": "packs/p2-15.json",
+      "word_count": 20
     }
   ]
 }
