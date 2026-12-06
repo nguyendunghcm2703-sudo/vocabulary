@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-17",
+    "dot": 2,
+    "title_vi": "Giao tiếp và hoạt động thường ngày",
+    "title_en": "Communication and everyday activities",
+    "words": [
+      "w-best",
+      "w-better",
+      "w-between",
+      "w-bike",
+      "w-bill",
+      "w-blog",
+      "w-blonde",
+      "w-boat",
+      "w-boot",
+      "w-born",
+      "w-both",
+      "w-boyfriend",
+      "w-break",
+      "w-bring",
+      "w-build",
+      "w-building",
+      "w-business",
+      "w-butter",
+      "w-buy",
+      "w-bye"
+    ],
+    "theme": {
+      "h": 155,
+      "e": "🚲"
+    }
+  },
+  "words": [
+    {
+      "id": "w-best",
+      "word": "best",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-17",
+      "sense": {
+        "vi": "tốt nhất; hay nhất",
+        "def_en": "better than all others"
+      },
+      "phrase": {
+        "en": "the best way",
+        "vi": "cách tốt nhất"
+      },
+      "examples": [
+        {
+          "en": "This is the best book I have read.",
+          "vi": "Đây là cuốn sách hay nhất tôi từng đọc."
+        },
+        {
+          "en": "She is the best player on the team.",
+          "vi": "Cô ấy là cầu thủ giỏi nhất đội."
+        }
+      ],
+      "distractors": [
+        "worst",
+        "usual",
+        "least"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "best",
+      "topics": [
+        "p2-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-better",
+      "word": "better",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-17",
+      "sense": {
+        "vi": "tốt hơn",
+        "def_en": "of a higher quality or more suitable"
+      },
+      "phrase": {
+        "en": "feel better",
+        "vi": "cảm thấy khá hơn"
+      },
+      "examples": [
+        {
+          "en": "I feel better today.",
+          "vi": "Hôm nay tôi cảm thấy khá hơn."
+        },
+        {
+          "en": "This answer is better than the first one.",
+          "vi": "Câu trả lời này tốt hơn câu đầu tiên."
+        }
+      ],
+      "distractors": [
+        "worse",
+        "same",
+        "different"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "better",
+      "topics": [
+        "p2-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-between",
+      "word": "between",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-17",
+      "sense": {
+        "vi": "ở giữa; giữa hai bên",
+        "def_en": "in or into the space separating two things or people"
+      },
+      "phrase": {
+        "en": "between two buildings",
+        "vi": "giữa hai tòa nhà"
+      },
+      "examples": [
+        {
+          "en": "The café is between the bank and the shop.",
+          "vi": "Quán cà phê nằm giữa ngân hàng và cửa hàng."
+        },
+        {
+          "en": "There is a big difference between them.",
+          "vi": "Có sự khác biệt lớn giữa họ."
+        }
+      ],
+      "distractors": [
+        "among",
+        "behind",
+        "outside"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "between",
+      "topics": [
+        "p2-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bike",
+      "word": "bike",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-17",
+      "sense": {
+        "vi": "xe đạp",
+        "def_en": "a bicycle"
+      },
+      "phrase": {
+        "en": "ride a bike",
+        "vi": "đi xe đạp"
+      },
+      "examples": [
+        {
+          "en": "I go to work by bike.",
+          "vi": "Tôi đi làm bằng xe đạp."
+        },
+        {
+          "en": "He bought a new bike yesterday.",
+          "vi": "Hôm qua anh ấy mua một chiếc xe đạp mới."
+        }
+      ],
+      "distractors": [
+        "car",
+        "bus",
+        "train"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "bike",
+      "topics": [
+        "p2-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bill",
+      "word": "bill",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-17",
+      "sense": {
+        "vi": "hóa đơn",
+        "def_en": "a piece of paper that shows how much you must pay"
+      },
+      "phrase": {
+        "en": "pay the bill",
+        "vi": "thanh toán hóa đơn"
+      },
+      "examples": [
+        {
+          "en": "Could we have the bill, please?",
+          "vi": "Cho chúng tôi xin hóa đơn được không?"
+        },
+        {
+          "en": "I paid the electricity bill online.",
+          "vi": "Tôi đã thanh toán hóa đơn tiền điện trực tuyến."
+        }
+      ],
+      "distractors": [
+        "ticket",
+        "menu",
+        "letter"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "bill",
+      "topics": [
+        "p2-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-blog",
+      "word": "blog",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-17",
+      "sense": {
+        "vi": "blog; nhật ký trực tuyến",
+        "def_en": "a website where someone regularly writes about a subject"
+      },
+      "phrase": {
+        "en": "write a blog",
+        "vi": "viết blog"
+      },
+      "examples": [
+        {
+          "en": "She writes a blog about cooking.",
+          "vi": "Cô ấy viết blog về nấu ăn."
+        },
+        {
+          "en": "I found this place through a travel blog.",
+          "vi": "Tôi biết nơi này qua một blog du lịch."
+        }
+      ],
+      "distractors": [
+        "newspaper",
+        "dictionary",
+        "calendar"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "blog",
+      "topics": [
+        "p2-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-blonde",
+      "word": "blonde",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-17",
+      "sense": {
+        "vi": "tóc vàng hoe",
+        "def_en": "having pale yellow or gold-coloured hair"
+      },
+      "phrase": {
+        "en": "blonde hair",
+        "vi": "mái tóc vàng"
+      },
+      "examples": [
+        {
+          "en": "The child has blonde hair.",
+          "vi": "Đứa trẻ có mái tóc vàng."
+        },
+        {
+          "en": "She was blonde when she was young.",
+          "vi": "Cô ấy có tóc vàng khi còn trẻ."
+        }
+      ],
+      "distractors": [
+        "curly",
+        "dark",
+        "short"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "blonde",
+      "topics": [
+        "p2-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-boat",
+      "word": "boat",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-17",
+      "sense": {
+        "vi": "thuyền; tàu nhỏ",
+        "def_en": "a vehicle used for travelling on water"
+      },
+      "phrase": {
+        "en": "by boat",
+        "vi": "bằng thuyền"
+      },
+      "examples": [
+        {
+          "en": "We went to the island by boat.",
+          "vi": "Chúng tôi đến hòn đảo bằng thuyền."
+        },
+        {
+          "en": "There are two boats on the river.",
+          "vi": "Có hai chiếc thuyền trên sông."
+        }
+      ],
+      "distractors": [
+        "plane",
+        "truck",
+        "bicycle"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "boat",
+      "topics": [
+        "p2-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-boot",
+      "word": "boot",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-17",
+      "sense": {
+        "vi": "ủng; bốt",
+        "def_en": "a strong shoe that covers the foot and ankle"
+      },
+      "phrase": {
+        "en": "a pair of boots",
+        "vi": "một đôi bốt"
+      },
+      "examples": [
+        {
+          "en": "Wear your boots when it rains.",
+          "vi": "Hãy đi ủng khi trời mưa."
+        },
+        {
+          "en": "These boots are comfortable.",
+          "vi": "Đôi bốt này rất thoải mái."
+        }
+      ],
+      "distractors": [
+        "sandal",
+        "glove",
+        "hat"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "boot",
+      "topics": [
+        "p2-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-born",
+      "word": "born",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-17",
+      "sense": {
+        "vi": "được sinh ra",
+        "def_en": "brought into life by birth"
+      },
+      "phrase": {
+        "en": "be born in",
+        "vi": "được sinh ra ở"
+      },
+      "examples": [
+        {
+          "en": "I was born in Vietnam.",
+          "vi": "Tôi sinh ra ở Việt Nam."
+        },
+        {
+          "en": "Her son was born in June.",
+          "vi": "Con trai cô ấy sinh vào tháng Sáu."
+        }
+      ],
+      "distractors": [
+        "grow",
+        "marry",
+        "arrive"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "born",
+      "topics": [
+        "p2-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-both",
+      "word": "both",
+      "pos": "det.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-17",
+      "sense": {
+        "vi": "cả hai",
+        "def_en": "used to refer to two people or things together"
+      },
+      "phrase": {
+        "en": "both of us",
+        "vi": "cả hai chúng tôi"
+      },
+      "examples": [
+        {
+          "en": "Both of my parents work.",
+          "vi": "Cả bố và mẹ tôi đều đi làm."
+        },
+        {
+          "en": "I like both of these songs.",
+          "vi": "Tôi thích cả hai bài hát này."
+        }
+      ],
+      "distractors": [
+        "either",
+        "neither",
+        "all"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "both",
+      "topics": [
+        "p2-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-boyfriend",
+      "word": "boyfriend",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-17",
+      "sense": {
+        "vi": "bạn trai",
+        "def_en": "a person who is in a romantic relationship with someone"
+      },
+      "phrase": {
+        "en": "her boyfriend",
+        "vi": "bạn trai của cô ấy"
+      },
+      "examples": [
+        {
+          "en": "Her boyfriend lives in another city.",
+          "vi": "Bạn trai cô ấy sống ở một thành phố khác."
+        },
+        {
+          "en": "She went to the cinema with her boyfriend.",
+          "vi": "Cô ấy đi xem phim cùng bạn trai."
+        }
+      ],
+      "distractors": [
+        "brother",
+        "classmate",
+        "neighbour"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "boyfriend",
+      "topics": [
+        "p2-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-break",
+      "word": "break",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-17",
+      "sense": {
+        "vi": "làm vỡ; làm gãy; phá vỡ",
+        "def_en": "to separate something into pieces or damage it"
+      },
+      "phrase": {
+        "en": "break a glass",
+        "vi": "làm vỡ chiếc cốc"
+      },
+      "examples": [
+        {
+          "en": "Be careful not to break the glass.",
+          "vi": "Cẩn thận đừng làm vỡ chiếc cốc."
+        },
+        {
+          "en": "I dropped my phone, but it didn't break.",
+          "vi": "Tôi làm rơi điện thoại nhưng nó không bị vỡ."
+        }
+      ],
+      "distractors": [
+        "repair",
+        "clean",
+        "carry"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "break",
+      "topics": [
+        "p2-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bring",
+      "word": "bring",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-17",
+      "sense": {
+        "vi": "mang; đem đến",
+        "def_en": "to take someone or something with you to a place"
+      },
+      "phrase": {
+        "en": "bring a friend",
+        "vi": "dẫn theo một người bạn"
+      },
+      "examples": [
+        {
+          "en": "Please bring your book tomorrow.",
+          "vi": "Ngày mai vui lòng mang sách theo."
+        },
+        {
+          "en": "Can I bring my sister to the party?",
+          "vi": "Tôi có thể đưa em gái đến bữa tiệc không?"
+        }
+      ],
+      "distractors": [
+        "take",
+        "leave",
+        "send"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "bring",
+      "topics": [
+        "p2-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-build",
+      "word": "build",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-17",
+      "sense": {
+        "vi": "xây dựng",
+        "def_en": "to make something by putting parts or materials together"
+      },
+      "phrase": {
+        "en": "build a house",
+        "vi": "xây một ngôi nhà"
+      },
+      "examples": [
+        {
+          "en": "They want to build a new school.",
+          "vi": "Họ muốn xây một ngôi trường mới."
+        },
+        {
+          "en": "My uncle helped build this table.",
+          "vi": "Chú tôi đã giúp làm chiếc bàn này."
+        }
+      ],
+      "distractors": [
+        "destroy",
+        "break",
+        "borrow"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "build",
+      "topics": [
+        "p2-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-building",
+      "word": "building",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-17",
+      "sense": {
+        "vi": "tòa nhà; công trình",
+        "def_en": "a structure such as a house, school or office"
+      },
+      "phrase": {
+        "en": "office building",
+        "vi": "tòa nhà văn phòng"
+      },
+      "examples": [
+        {
+          "en": "That building is over one hundred years old.",
+          "vi": "Tòa nhà đó đã hơn một trăm năm tuổi."
+        },
+        {
+          "en": "Our office is in the next building.",
+          "vi": "Văn phòng chúng tôi ở tòa nhà bên cạnh."
+        }
+      ],
+      "distractors": [
+        "bridge",
+        "street",
+        "garden"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "building",
+      "topics": [
+        "p2-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-business",
+      "word": "business",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-17",
+      "sense": {
+        "vi": "doanh nghiệp; việc kinh doanh",
+        "def_en": "the activity of buying and selling goods or services"
+      },
+      "phrase": {
+        "en": "business meeting",
+        "vi": "cuộc họp kinh doanh"
+      },
+      "examples": [
+        {
+          "en": "She runs a small family business.",
+          "vi": "Cô ấy điều hành một doanh nghiệp gia đình nhỏ."
+        },
+        {
+          "en": "He is away on business this week.",
+          "vi": "Tuần này anh ấy đi công tác."
+        }
+      ],
+      "distractors": [
+        "holiday",
+        "hobby",
+        "lesson"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "business",
+      "topics": [
+        "p2-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-butter",
+      "word": "butter",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-17",
+      "sense": {
+        "vi": "bơ",
+        "def_en": "a soft yellow food made from milk or cream"
+      },
+      "phrase": {
+        "en": "a piece of butter",
+        "vi": "một miếng bơ"
+      },
+      "examples": [
+        {
+          "en": "Would you like butter on your bread?",
+          "vi": "Bạn có muốn phết bơ lên bánh mì không?"
+        },
+        {
+          "en": "Keep the butter in the fridge.",
+          "vi": "Hãy bảo quản bơ trong tủ lạnh."
+        }
+      ],
+      "distractors": [
+        "cheese",
+        "sugar",
+        "salt"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "butter",
+      "topics": [
+        "p2-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-buy",
+      "word": "buy",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-17",
+      "sense": {
+        "vi": "mua",
+        "def_en": "to get something by paying money for it"
+      },
+      "phrase": {
+        "en": "buy a ticket",
+        "vi": "mua vé"
+      },
+      "examples": [
+        {
+          "en": "I need to buy a new phone.",
+          "vi": "Tôi cần mua một chiếc điện thoại mới."
+        },
+        {
+          "en": "Where did you buy this bag?",
+          "vi": "Bạn mua chiếc túi này ở đâu?"
+        }
+      ],
+      "distractors": [
+        "sell",
+        "borrow",
+        "lend"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "buy",
+      "topics": [
+        "p2-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bye",
+      "word": "bye",
+      "pos": "exclam.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-17",
+      "sense": {
+        "vi": "tạm biệt",
+        "def_en": "used when saying goodbye to someone"
+      },
+      "phrase": {
+        "en": "say bye",
+        "vi": "nói lời tạm biệt"
+      },
+      "examples": [
+        {
+          "en": "I have to go now. Bye!",
+          "vi": "Bây giờ tôi phải đi. Tạm biệt nhé!"
+        },
+        {
+          "en": "She waved and said bye.",
+          "vi": "Cô ấy vẫy tay và nói tạm biệt."
+        }
+      ],
+      "distractors": [
+        "hello",
+        "welcome",
+        "please"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "bye",
+      "topics": [
+        "p2-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
