@@ -1,19 +1,19 @@
 {
   "source": "The Oxford 3000 PDF supplied by the user",
-  "extraction_note": "Source metadata extracted from the Oxford 3000 PDF supplied by the user. The 3,001 POS-level rows correspond to 3,000 distinct headwords; 'used to' appears in two POS/CEFR rows. Multi-POS entries retain all listed POS and CEFR levels. This file is a source index only, not learner-ready definitions, translations, collocations, examples, or audio.",
+  "extraction_note": "Normalized index of 3,000 distinct headwords extracted from the Oxford 3000 PDF supplied by the user. The combined entry 'a, an' is split into two searchable headwords; repeated POS/CEFR rows for 'used to' are merged while retaining both tags. This is source metadata only, not learner-ready definitions, translations, collocations, examples, or audio.",
   "row_count": 3002,
-  "distinct_headwords": 2999,
+  "distinct_headwords": 3002,
   "records": [
     {
-      "word": "a, an",
+      "word": "a",
       "pos": [
         "indefinite article"
       ],
       "level": "A1",
-      "source_text": "a, an indefinite article A1",
       "levels": [
         "A1"
-      ]
+      ],
+      "source_text": "a, an indefinite article A1"
     },
     {
       "word": "abandon",
@@ -1174,6 +1174,17 @@
         "A2",
         "B2"
       ]
+    },
+    {
+      "word": "an",
+      "pos": [
+        "indefinite article"
+      ],
+      "level": "A1",
+      "levels": [
+        "A1"
+      ],
+      "source_text": "a, an indefinite article A1"
     },
     {
       "word": "analyse",
@@ -21661,6 +21672,7 @@
     {
       "word": "per cent noun.,",
       "pos": [
+        "n.",
         "adj.",
         "adv."
       ],
@@ -32277,22 +32289,13 @@
     {
       "word": "used to",
       "pos": [
-        "modal v."
-      ],
-      "level": "A2",
-      "source_text": "used to modal v. A2",
-      "levels": [
-        "A2"
-      ]
-    },
-    {
-      "word": "used to",
-      "pos": [
+        "modal v.",
         "adj."
       ],
-      "level": "B1",
-      "source_text": "used to adj. B1",
+      "level": "A2",
+      "source_text": "used to modal v. A2 | used to adj. B1",
       "levels": [
+        "A2",
         "B1"
       ]
     },
