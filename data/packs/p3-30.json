@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-30",
+    "dot": 3,
+    "title_vi": "Công việc, học tập và xã hội",
+    "title_en": "Work, Learning & Society",
+    "words": [
+      "w-lucky",
+      "w-mail",
+      "w-major",
+      "w-male",
+      "w-manage",
+      "w-manager",
+      "w-manner",
+      "w-mark",
+      "w-marry",
+      "w-material",
+      "w-mathematics",
+      "w-maths",
+      "w-matter",
+      "w-media",
+      "w-medical",
+      "w-medicine",
+      "w-memory",
+      "w-mention",
+      "w-metal",
+      "w-method"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-lucky",
+      "word": "lucky",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-30",
+      "sense": {
+        "vi": "may mắn",
+        "def_en": "having good things happen to you by chance"
+      },
+      "phrase": {
+        "en": "a lucky day",
+        "vi": "một ngày may mắn"
+      },
+      "examples": [
+        {
+          "en": "We were lucky to find a table by the window.",
+          "vi": "Chúng tôi thật may mắn khi tìm được một bàn cạnh cửa sổ."
+        },
+        {
+          "en": "She was lucky that the rain stopped before the match.",
+          "vi": "Cô ấy may mắn vì mưa đã tạnh trước trận đấu."
+        }
+      ],
+      "distractors": [
+        "unlucky",
+        "unhappy",
+        "careful"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "lucky",
+      "topics": [
+        "p3-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mail",
+      "word": "mail",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-30",
+      "sense": {
+        "vi": "thư; bưu phẩm",
+        "def_en": "letters and parcels sent or received through a postal service"
+      },
+      "phrase": {
+        "en": "check the mail",
+        "vi": "kiểm tra thư"
+      },
+      "examples": [
+        {
+          "en": "There was a letter for you in the mail.",
+          "vi": "Có một lá thư gửi cho bạn trong hòm thư."
+        },
+        {
+          "en": "I received the package by mail yesterday.",
+          "vi": "Hôm qua tôi nhận được gói hàng qua đường bưu điện."
+        }
+      ],
+      "distractors": [
+        "news",
+        "message",
+        "call"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "mail",
+      "topics": [
+        "p3-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-major",
+      "word": "major",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-30",
+      "sense": {
+        "vi": "chính; quan trọng; lớn",
+        "def_en": "very important or serious, or larger than other things of the same type"
+      },
+      "phrase": {
+        "en": "a major problem",
+        "vi": "một vấn đề lớn"
+      },
+      "examples": [
+        {
+          "en": "The road is closed because of a major accident.",
+          "vi": "Con đường bị đóng do một vụ tai nạn nghiêm trọng."
+        },
+        {
+          "en": "This is a major change for the company.",
+          "vi": "Đây là một thay đổi lớn đối với công ty."
+        }
+      ],
+      "distractors": [
+        "minor",
+        "small",
+        "ordinary"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "major",
+      "topics": [
+        "p3-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-male",
+      "word": "male",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-30",
+      "sense": {
+        "vi": "nam; giống đực",
+        "def_en": "belonging to the sex that does not give birth to babies"
+      },
+      "phrase": {
+        "en": "a male student",
+        "vi": "một học sinh nam"
+      },
+      "examples": [
+        {
+          "en": "The male and female birds look different.",
+          "vi": "Chim trống và chim mái trông khác nhau."
+        },
+        {
+          "en": "The survey included both male and female participants.",
+          "vi": "Cuộc khảo sát có cả người tham gia nam và nữ."
+        }
+      ],
+      "distractors": [
+        "female",
+        "young",
+        "adult"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "male",
+      "topics": [
+        "p3-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-manage",
+      "word": "manage",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-30",
+      "sense": {
+        "vi": "xoay xở; quản lý; thành công làm được",
+        "def_en": "to succeed in doing something, especially when it is difficult"
+      },
+      "phrase": {
+        "en": "manage to finish",
+        "vi": "xoay xở hoàn thành"
+      },
+      "examples": [
+        {
+          "en": "I managed to finish the report before lunch.",
+          "vi": "Tôi đã xoay xở hoàn thành báo cáo trước bữa trưa."
+        },
+        {
+          "en": "Can you manage all these tasks today?",
+          "vi": "Hôm nay bạn có thể xử lý hết những nhiệm vụ này không?"
+        }
+      ],
+      "distractors": [
+        "fail",
+        "forget",
+        "refuse"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "manage",
+      "topics": [
+        "p3-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-manager",
+      "word": "manager",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-30",
+      "sense": {
+        "vi": "người quản lý; quản lý",
+        "def_en": "a person who is responsible for controlling or organizing a business, team or activity"
+      },
+      "phrase": {
+        "en": "a sales manager",
+        "vi": "quản lý bán hàng"
+      },
+      "examples": [
+        {
+          "en": "The manager spoke to the staff this morning.",
+          "vi": "Người quản lý đã nói chuyện với nhân viên sáng nay."
+        },
+        {
+          "en": "Ask your manager if you need more time.",
+          "vi": "Hãy hỏi người quản lý nếu bạn cần thêm thời gian."
+        }
+      ],
+      "distractors": [
+        "customer",
+        "visitor",
+        "employee"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "manager",
+      "topics": [
+        "p3-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-manner",
+      "word": "manner",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-30",
+      "sense": {
+        "vi": "cách thức; thái độ; phép lịch sự",
+        "def_en": "the way in which someone does something or behaves"
+      },
+      "phrase": {
+        "en": "in a friendly manner",
+        "vi": "một cách thân thiện"
+      },
+      "examples": [
+        {
+          "en": "She answered the question in a calm manner.",
+          "vi": "Cô ấy trả lời câu hỏi một cách bình tĩnh."
+        },
+        {
+          "en": "Good table manners are important when eating with others.",
+          "vi": "Phép lịch sự trên bàn ăn rất quan trọng khi dùng bữa cùng người khác."
+        }
+      ],
+      "distractors": [
+        "reason",
+        "result",
+        "place"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "manner",
+      "topics": [
+        "p3-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mark",
+      "word": "mark",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-30",
+      "sense": {
+        "vi": "đánh dấu; chấm điểm",
+        "def_en": "to write or make a sign on something, or to give a score to work"
+      },
+      "phrase": {
+        "en": "mark the answer",
+        "vi": "đánh dấu câu trả lời"
+      },
+      "examples": [
+        {
+          "en": "Please mark the correct answer with a tick.",
+          "vi": "Vui lòng đánh dấu vào câu trả lời đúng."
+        },
+        {
+          "en": "The teacher will mark our tests tomorrow.",
+          "vi": "Ngày mai giáo viên sẽ chấm bài kiểm tra của chúng tôi."
+        }
+      ],
+      "distractors": [
+        "erase",
+        "hide",
+        "lose"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "mark",
+      "topics": [
+        "p3-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-marry",
+      "word": "marry",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-30",
+      "sense": {
+        "vi": "kết hôn; cưới",
+        "def_en": "to become someone's husband or wife"
+      },
+      "phrase": {
+        "en": "get married",
+        "vi": "kết hôn"
+      },
+      "examples": [
+        {
+          "en": "They plan to marry next spring.",
+          "vi": "Họ dự định kết hôn vào mùa xuân năm sau."
+        },
+        {
+          "en": "Her grandparents married in 1965.",
+          "vi": "Ông bà cô ấy kết hôn vào năm 1965."
+        }
+      ],
+      "distractors": [
+        "divorce",
+        "separate",
+        "meet"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "marry",
+      "topics": [
+        "p3-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-material",
+      "word": "material",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-30",
+      "sense": {
+        "vi": "vật liệu; chất liệu",
+        "def_en": "a substance used for making things"
+      },
+      "phrase": {
+        "en": "building material",
+        "vi": "vật liệu xây dựng"
+      },
+      "examples": [
+        {
+          "en": "This jacket is made from a light material.",
+          "vi": "Chiếc áo khoác này được làm từ chất liệu nhẹ."
+        },
+        {
+          "en": "We need more material to finish the project.",
+          "vi": "Chúng tôi cần thêm vật liệu để hoàn thành dự án."
+        }
+      ],
+      "distractors": [
+        "shape",
+        "size",
+        "colour"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "material",
+      "topics": [
+        "p3-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mathematics",
+      "word": "mathematics",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-30",
+      "sense": {
+        "vi": "toán học",
+        "def_en": "the study of numbers, shapes and amounts"
+      },
+      "phrase": {
+        "en": "study mathematics",
+        "vi": "học toán"
+      },
+      "examples": [
+        {
+          "en": "Mathematics was her favourite subject at school.",
+          "vi": "Toán học là môn học yêu thích của cô ấy ở trường."
+        },
+        {
+          "en": "The course includes mathematics and science.",
+          "vi": "Khóa học bao gồm toán học và khoa học."
+        }
+      ],
+      "distractors": [
+        "history",
+        "music",
+        "geography"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "mathematics",
+      "topics": [
+        "p3-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-maths",
+      "word": "maths",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-30",
+      "sense": {
+        "vi": "môn toán; toán học",
+        "def_en": "the school subject that involves numbers, shapes and calculations"
+      },
+      "phrase": {
+        "en": "maths lesson",
+        "vi": "tiết học toán"
+      },
+      "examples": [
+        {
+          "en": "We have a maths test on Friday.",
+          "vi": "Chúng tôi có bài kiểm tra toán vào thứ Sáu."
+        },
+        {
+          "en": "He finds maths easier than science.",
+          "vi": "Cậu ấy thấy môn toán dễ hơn môn khoa học."
+        }
+      ],
+      "distractors": [
+        "English",
+        "art",
+        "music"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "maths",
+      "topics": [
+        "p3-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-matter",
+      "word": "matter",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-30",
+      "sense": {
+        "vi": "vấn đề; chuyện",
+        "def_en": "a subject or situation that needs to be considered or dealt with"
+      },
+      "phrase": {
+        "en": "a personal matter",
+        "vi": "một vấn đề cá nhân"
+      },
+      "examples": [
+        {
+          "en": "We need to discuss an important matter.",
+          "vi": "Chúng ta cần thảo luận một vấn đề quan trọng."
+        },
+        {
+          "en": "It is a small matter, so don't worry.",
+          "vi": "Đó chỉ là chuyện nhỏ, vì vậy đừng lo lắng."
+        }
+      ],
+      "distractors": [
+        "solution",
+        "answer",
+        "object"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "matter",
+      "topics": [
+        "p3-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-media",
+      "word": "media",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-30",
+      "sense": {
+        "vi": "truyền thông; các phương tiện truyền thông",
+        "def_en": "the main ways of communicating information to large numbers of people"
+      },
+      "phrase": {
+        "en": "social media",
+        "vi": "mạng xã hội"
+      },
+      "examples": [
+        {
+          "en": "Many people get their news from social media.",
+          "vi": "Nhiều người nhận tin tức từ mạng xã hội."
+        },
+        {
+          "en": "The media reported the event yesterday.",
+          "vi": "Truyền thông đưa tin về sự kiện hôm qua."
+        }
+      ],
+      "distractors": [
+        "audience",
+        "public",
+        "message"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "media",
+      "topics": [
+        "p3-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-medical",
+      "word": "medical",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-30",
+      "sense": {
+        "vi": "thuộc y tế; thuộc ngành y",
+        "def_en": "relating to the treatment of illness and injury"
+      },
+      "phrase": {
+        "en": "medical advice",
+        "vi": "lời khuyên y tế"
+      },
+      "examples": [
+        {
+          "en": "You should seek medical advice if the problem continues.",
+          "vi": "Bạn nên tìm lời khuyên y tế nếu vấn đề tiếp diễn."
+        },
+        {
+          "en": "The building is used for medical research.",
+          "vi": "Tòa nhà được sử dụng cho nghiên cứu y học."
+        }
+      ],
+      "distractors": [
+        "legal",
+        "educational",
+        "financial"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "medical",
+      "topics": [
+        "p3-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-medicine",
+      "word": "medicine",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-30",
+      "sense": {
+        "vi": "thuốc; y học",
+        "def_en": "a substance used to treat illness, or the science of treating people who are ill"
+      },
+      "phrase": {
+        "en": "take medicine",
+        "vi": "uống thuốc"
+      },
+      "examples": [
+        {
+          "en": "The doctor gave me some medicine for my cough.",
+          "vi": "Bác sĩ kê cho tôi một ít thuốc trị ho."
+        },
+        {
+          "en": "She is studying medicine at university.",
+          "vi": "Cô ấy đang học ngành y tại đại học."
+        }
+      ],
+      "distractors": [
+        "food",
+        "exercise",
+        "equipment"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "medicine",
+      "topics": [
+        "p3-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-memory",
+      "word": "memory",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-30",
+      "sense": {
+        "vi": "trí nhớ; ký ức",
+        "def_en": "the ability to remember things, or something remembered from the past"
+      },
+      "phrase": {
+        "en": "have a good memory",
+        "vi": "có trí nhớ tốt"
+      },
+      "examples": [
+        {
+          "en": "My grandfather has a very good memory.",
+          "vi": "Ông tôi có trí nhớ rất tốt."
+        },
+        {
+          "en": "That song brings back happy memories.",
+          "vi": "Bài hát đó gợi lại những ký ức vui vẻ."
+        }
+      ],
+      "distractors": [
+        "attention",
+        "knowledge",
+        "imagination"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "memory",
+      "topics": [
+        "p3-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mention",
+      "word": "mention",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-30",
+      "sense": {
+        "vi": "đề cập; nhắc đến",
+        "def_en": "to speak or write about someone or something briefly"
+      },
+      "phrase": {
+        "en": "mention a name",
+        "vi": "nhắc đến một cái tên"
+      },
+      "examples": [
+        {
+          "en": "She didn't mention the meeting in her email.",
+          "vi": "Cô ấy không đề cập đến cuộc họp trong email."
+        },
+        {
+          "en": "Please mention any changes at the next meeting.",
+          "vi": "Vui lòng đề cập mọi thay đổi trong cuộc họp tiếp theo."
+        }
+      ],
+      "distractors": [
+        "forget",
+        "avoid",
+        "repeat"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "mention",
+      "topics": [
+        "p3-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-metal",
+      "word": "metal",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-30",
+      "sense": {
+        "vi": "kim loại",
+        "def_en": "a hard substance such as iron, gold or steel"
+      },
+      "phrase": {
+        "en": "made of metal",
+        "vi": "làm bằng kim loại"
+      },
+      "examples": [
+        {
+          "en": "The gate is made of metal.",
+          "vi": "Cánh cổng được làm bằng kim loại."
+        },
+        {
+          "en": "Some metals can be recycled many times.",
+          "vi": "Một số kim loại có thể được tái chế nhiều lần."
+        }
+      ],
+      "distractors": [
+        "wood",
+        "paper",
+        "cloth"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "metal",
+      "topics": [
+        "p3-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-method",
+      "word": "method",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-30",
+      "sense": {
+        "vi": "phương pháp; cách thức",
+        "def_en": "a particular way of doing something"
+      },
+      "phrase": {
+        "en": "a useful method",
+        "vi": "một phương pháp hữu ích"
+      },
+      "examples": [
+        {
+          "en": "This method makes learning new words easier.",
+          "vi": "Phương pháp này giúp việc học từ mới dễ dàng hơn."
+        },
+        {
+          "en": "We tried a different method to solve the problem.",
+          "vi": "Chúng tôi đã thử một phương pháp khác để giải quyết vấn đề."
+        }
+      ],
+      "distractors": [
+        "result",
+        "reason",
+        "mistake"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "method",
+      "topics": [
+        "p3-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
