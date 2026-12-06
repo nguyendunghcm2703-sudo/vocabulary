@@ -1082,6 +1082,40 @@
       },
       "file": "packs/p2-30.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-31",
+      "dot": 2,
+      "title_vi": "Thời gian, giao tiếp và đời sống",
+      "title_en": "Time, Communication & Daily Life",
+      "words": [
+        "w-nice",
+        "w-nineteen",
+        "w-ninety",
+        "w-no",
+        "w-no-one",
+        "w-nobody",
+        "w-north",
+        "w-note",
+        "w-nothing",
+        "w-november",
+        "w-now",
+        "w-nurse",
+        "w-oclock",
+        "w-object",
+        "w-october",
+        "w-off",
+        "w-often",
+        "w-old",
+        "w-once",
+        "w-onion"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "📘"
+      },
+      "file": "packs/p2-31.json",
+      "word_count": 20
     }
   ]
 }
