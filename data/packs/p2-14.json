@@ -5,7 +5,7 @@
     "title_vi": "Địa điểm, con người và hành động",
     "title_en": "Places, people and actions",
     "words": [
-      "w-afraid",
+      "w-again",
       "w-arrive",
       "w-behind",
       "w-believe",
@@ -22,7 +22,7 @@
       "w-favourite",
       "w-history",
       "w-horse",
-      "w-island",
+      "w-adult",
       "w-language",
       "w-library"
     ],
@@ -33,38 +33,38 @@
   },
   "words": [
     {
-      "id": "w-afraid",
-      "word": "afraid",
-      "pos": "adj.",
+      "id": "w-again",
+      "word": "again",
+      "pos": "adv.",
       "level": "A1",
       "dot": 2,
       "pack": "p2-14",
       "sense": {
-        "vi": "sợ; lo sợ",
-        "def_en": "feeling fear"
+        "vi": "lại; một lần nữa",
+        "def_en": "one more time; another time"
       },
       "phrase": {
-        "en": "afraid of dogs",
-        "vi": "sợ chó"
+        "en": "try again",
+        "vi": "thử lại"
       },
       "examples": [
         {
-          "en": "My little brother is afraid of big dogs.",
-          "vi": "Em trai tôi sợ những con chó lớn."
+          "en": "Can you say that again, please?",
+          "vi": "Bạn có thể vui lòng nói lại điều đó không?"
         },
         {
-          "en": "Don't be afraid to ask for help.",
-          "vi": "Đừng ngại nhờ giúp đỡ."
+          "en": "I want to visit London again.",
+          "vi": "Tôi muốn đến thăm London một lần nữa."
         }
       ],
       "distractors": [
-        "brave",
-        "angry",
-        "happy"
+        "before",
+        "never",
+        "soon"
       ],
       "status": "draft",
-      "icon": "😟",
-      "normalized_word": "afraid",
+      "icon": "🔁",
+      "normalized_word": "again",
       "topics": [
         "p2-14"
       ],
@@ -713,38 +713,38 @@
       "frequency": null
     },
     {
-      "id": "w-island",
-      "word": "island",
+      "id": "w-adult",
+      "word": "adult",
       "pos": "n.",
       "level": "A1",
       "dot": 2,
       "pack": "p2-14",
       "sense": {
-        "vi": "hòn đảo",
-        "def_en": "an area of land surrounded by water"
+        "vi": "người trưởng thành; người lớn",
+        "def_en": "a person who is fully grown"
       },
       "phrase": {
-        "en": "small island",
-        "vi": "hòn đảo nhỏ"
+        "en": "adult ticket",
+        "vi": "vé người lớn"
       },
       "examples": [
         {
-          "en": "They live on a small island.",
-          "vi": "Họ sống trên một hòn đảo nhỏ."
+          "en": "Children must travel with an adult.",
+          "vi": "Trẻ em phải đi cùng một người lớn."
         },
         {
-          "en": "We took a boat to the island.",
-          "vi": "Chúng tôi đi thuyền ra đảo."
+          "en": "The film is for adults.",
+          "vi": "Bộ phim dành cho người trưởng thành."
         }
       ],
       "distractors": [
-        "mountain",
-        "forest",
-        "village"
+        "child",
+        "baby",
+        "teenager"
       ],
       "status": "draft",
-      "icon": "🏝️",
-      "normalized_word": "island",
+      "icon": "🧑",
+      "normalized_word": "adult",
       "topics": [
         "p2-14"
       ],
