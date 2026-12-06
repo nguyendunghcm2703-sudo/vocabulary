@@ -775,6 +775,41 @@
       },
       "file": "packs/p2-21.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-22",
+      "dot": 2,
+      "title_vi": "Cảm xúc, hoạt động và thời gian",
+      "title_en": "Feelings, actions and time",
+      "words": [
+        "w-feel",
+        "w-few",
+        "w-fifteen",
+        "w-fifth",
+        "w-fifty",
+        "w-fill",
+        "w-film",
+        "w-final",
+        "w-find",
+        "w-fine",
+        "w-finish",
+        "w-fire",
+        "w-first",
+        "w-fly",
+        "w-follow",
+        "w-football",
+        "w-forget",
+        "w-form",
+        "w-free",
+        "w-front",
+        "w-full"
+      ],
+      "theme": {
+        "h": 30,
+        "e": "⚽"
+      },
+      "file": "packs/p2-22.json",
+      "word_count": 21
     }
   ]
 }
