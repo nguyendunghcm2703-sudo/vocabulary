@@ -946,6 +946,40 @@
       },
       "file": "packs/p2-26.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-27",
+      "dot": 2,
+      "title_vi": "Học tập, công việc và cuộc sống",
+      "title_en": "Learning, Work & Everyday Life",
+      "words": [
+        "w-game",
+        "w-geography",
+        "w-girlfriend",
+        "w-grandfather",
+        "w-imagine",
+        "w-important",
+        "w-improve",
+        "w-include",
+        "w-information",
+        "w-interested",
+        "w-interesting",
+        "w-internet",
+        "w-interview",
+        "w-introduce",
+        "w-jacket",
+        "w-jeans",
+        "w-job",
+        "w-join",
+        "w-journey",
+        "w-juice"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "📘"
+      },
+      "file": "packs/p2-27.json",
+      "word_count": 20
     }
   ]
 }
