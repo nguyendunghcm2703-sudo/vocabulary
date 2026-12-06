@@ -1,6 +1,6 @@
 {
   "source": "The Oxford 3000 PDF supplied by the user",
-  "extraction_note": "Normalized index of 3,000 distinct headwords extracted from the Oxford 3000 PDF supplied by the user. The combined entry 'a, an' is split into two searchable headwords; repeated POS/CEFR rows for 'used to' are merged while retaining both tags. This is source metadata only, not learner-ready definitions, translations, collocations, examples, or audio.",
+  "extraction_note": "Candidate source index extracted from the Oxford 3000 PDF supplied by the user. The PDF describes a 3,000-word list, while this layout extraction currently yields 3,002 distinct searchable entries after splitting 'a, an'. Treat the two-entry discrepancy as unresolved; this index is not yet a canonical 3,000-item list. POS/CEFR tags are transcribed from the source. Learner definitions, translations, collocations, examples and distractors are authored separately.",
   "row_count": 3002,
   "distinct_headwords": 3002,
   "records": [
