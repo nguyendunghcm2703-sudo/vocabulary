@@ -878,6 +878,40 @@
       },
       "file": "packs/p2-24.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-25",
+      "dot": 2,
+      "title_vi": "Kỳ thi, cảm xúc và thời gian",
+      "title_en": "Exams, Feelings & Time",
+      "words": [
+        "w-exam",
+        "w-extra",
+        "w-false",
+        "w-fantastic",
+        "w-farmer",
+        "w-fat",
+        "w-february",
+        "w-feeling",
+        "w-festival",
+        "w-flat",
+        "w-flight",
+        "w-flower",
+        "w-forty",
+        "w-fourteen",
+        "w-fourth",
+        "w-friday",
+        "w-friendly",
+        "w-fun",
+        "w-funny",
+        "w-future"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "📘"
+      },
+      "file": "packs/p2-25.json",
+      "word_count": 20
     }
   ]
 }
