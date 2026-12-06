@@ -639,6 +639,40 @@
       },
       "file": "packs/p2-17.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-18",
+      "dot": 2,
+      "title_vi": "Giao thông, học tập và lựa chọn",
+      "title_en": "Transport, study and choices",
+      "words": [
+        "w-can",
+        "w-cannot",
+        "w-car",
+        "w-card",
+        "w-career",
+        "w-carrot",
+        "w-cent",
+        "w-centre",
+        "w-century",
+        "w-change",
+        "w-chart",
+        "w-cheap",
+        "w-check",
+        "w-cheese",
+        "w-chocolate",
+        "w-choose",
+        "w-cinema",
+        "w-climb",
+        "w-club",
+        "w-college"
+      ],
+      "theme": {
+        "h": 35,
+        "e": "🚗"
+      },
+      "file": "packs/p2-18.json",
+      "word_count": 20
     }
   ]
 }
