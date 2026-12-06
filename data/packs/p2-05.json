@@ -111,7 +111,7 @@
       "pack": "p2-05",
       "sense": {
         "vi": "mẹ (cách gọi thân mật)",
-        "def_en": "mother, in a friendly way"
+        "def_en": "an informal word for mother"
       },
       "phrase": {
         "en": "Mum, I am hungry.",
@@ -151,7 +151,7 @@
       "pack": "p2-05",
       "sense": {
         "vi": "bố; ba (cách gọi thân mật)",
-        "def_en": "father, in a friendly way"
+        "def_en": "an informal word for father"
       },
       "phrase": {
         "en": "Dad, look!",
@@ -235,7 +235,7 @@
       },
       "phrase": {
         "en": "my brother",
-        "vi": "anh trai (em trai) tôi"
+        "vi": "anh hoặc em trai tôi"
       },
       "examples": [
         {
@@ -275,7 +275,7 @@
       },
       "phrase": {
         "en": "my sister",
-        "vi": "chị gái (em gái) tôi"
+        "vi": "chị hoặc em gái tôi"
       },
       "examples": [
         {
