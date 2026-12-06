@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-42",
+    "dot": 2,
+    "title_vi": "Học tập, hoạt động và giao tiếp",
+    "title_en": "Learning, Activities & Communication",
+    "words": [
+      "w-ride",
+      "w-spell",
+      "w-spelling",
+      "w-spend",
+      "w-sport",
+      "w-spring",
+      "w-stand",
+      "w-star",
+      "w-start",
+      "w-statement",
+      "w-station",
+      "w-stay",
+      "w-still",
+      "w-stop",
+      "w-story",
+      "w-strong",
+      "w-student",
+      "w-study",
+      "w-style",
+      "w-subject"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-ride",
+      "word": "ride",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-42",
+      "sense": {
+        "vi": "đi; cưỡi; lái (xe)",
+        "def_en": "to travel in or on a vehicle, or on an animal"
+      },
+      "phrase": {
+        "en": "ride a bike",
+        "vi": "đi xe đạp"
+      },
+      "examples": [
+        {
+          "en": "I ride my bike to work.",
+          "vi": "Tôi đi xe đạp đến chỗ làm."
+        },
+        {
+          "en": "We rode the train to the city.",
+          "vi": "Chúng tôi đi tàu đến thành phố."
+        }
+      ],
+      "distractors": [
+        "walk",
+        "swim",
+        "sleep"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "ride",
+      "topics": [
+        "p2-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-spell",
+      "word": "spell",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-42",
+      "sense": {
+        "vi": "đánh vần",
+        "def_en": "to say or write the letters of a word in the correct order"
+      },
+      "phrase": {
+        "en": "spell your name",
+        "vi": "đánh vần tên bạn"
+      },
+      "examples": [
+        {
+          "en": "Could you spell your surname?",
+          "vi": "Bạn có thể đánh vần họ của mình không?"
+        },
+        {
+          "en": "I can spell this word now.",
+          "vi": "Bây giờ tôi có thể đánh vần từ này."
+        }
+      ],
+      "distractors": [
+        "read",
+        "translate",
+        "count"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "spell",
+      "topics": [
+        "p2-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-spelling",
+      "word": "spelling",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-42",
+      "sense": {
+        "vi": "cách đánh vần; chính tả",
+        "def_en": "the way a word is written using its letters"
+      },
+      "phrase": {
+        "en": "check the spelling",
+        "vi": "kiểm tra chính tả"
+      },
+      "examples": [
+        {
+          "en": "Please check the spelling of my name.",
+          "vi": "Vui lòng kiểm tra cách viết tên tôi."
+        },
+        {
+          "en": "English spelling can be difficult.",
+          "vi": "Chính tả tiếng Anh có thể khó."
+        }
+      ],
+      "distractors": [
+        "pronunciation",
+        "meaning",
+        "grammar"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "spelling",
+      "topics": [
+        "p2-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-spend",
+      "word": "spend",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-42",
+      "sense": {
+        "vi": "dành (thời gian/tiền); tiêu",
+        "def_en": "to use time doing something or money buying something"
+      },
+      "phrase": {
+        "en": "spend time together",
+        "vi": "dành thời gian bên nhau"
+      },
+      "examples": [
+        {
+          "en": "I spend an hour practising English.",
+          "vi": "Tôi dành một giờ luyện tiếng Anh."
+        },
+        {
+          "en": "We spent too much money on food.",
+          "vi": "Chúng tôi đã tiêu quá nhiều tiền cho thức ăn."
+        }
+      ],
+      "distractors": [
+        "save",
+        "earn",
+        "borrow"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "spend",
+      "topics": [
+        "p2-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sport",
+      "word": "sport",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-42",
+      "sense": {
+        "vi": "thể thao; môn thể thao",
+        "def_en": "an activity involving physical effort or skill, often played as a game"
+      },
+      "phrase": {
+        "en": "play a sport",
+        "vi": "chơi một môn thể thao"
+      },
+      "examples": [
+        {
+          "en": "Football is my favourite sport.",
+          "vi": "Bóng đá là môn thể thao yêu thích của tôi."
+        },
+        {
+          "en": "Sport can bring people together.",
+          "vi": "Thể thao có thể gắn kết mọi người."
+        }
+      ],
+      "distractors": [
+        "music",
+        "history",
+        "language"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sport",
+      "topics": [
+        "p2-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-spring",
+      "word": "spring",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-42",
+      "sense": {
+        "vi": "mùa xuân",
+        "def_en": "the season between winter and summer"
+      },
+      "phrase": {
+        "en": "in spring",
+        "vi": "vào mùa xuân"
+      },
+      "examples": [
+        {
+          "en": "The flowers bloom in spring.",
+          "vi": "Hoa nở vào mùa xuân."
+        },
+        {
+          "en": "Spring is a lovely time to travel.",
+          "vi": "Mùa xuân là thời điểm tuyệt vời để đi du lịch."
+        }
+      ],
+      "distractors": [
+        "autumn",
+        "winter",
+        "midnight"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "spring",
+      "topics": [
+        "p2-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-stand",
+      "word": "stand",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-42",
+      "sense": {
+        "vi": "đứng",
+        "def_en": "to be on your feet in an upright position"
+      },
+      "phrase": {
+        "en": "stand in a line",
+        "vi": "đứng thành hàng"
+      },
+      "examples": [
+        {
+          "en": "Please stand near the door.",
+          "vi": "Vui lòng đứng gần cửa."
+        },
+        {
+          "en": "He stood up when the teacher came in.",
+          "vi": "Anh ấy đứng dậy khi giáo viên bước vào."
+        }
+      ],
+      "distractors": [
+        "sit",
+        "lie",
+        "kneel"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "stand",
+      "topics": [
+        "p2-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-star",
+      "word": "star",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-42",
+      "sense": {
+        "vi": "ngôi sao; ngôi sao nổi tiếng",
+        "def_en": "a large ball of burning gas in space, or a famous performer"
+      },
+      "phrase": {
+        "en": "a bright star",
+        "vi": "một ngôi sao sáng"
+      },
+      "examples": [
+        {
+          "en": "We could see a star in the evening sky.",
+          "vi": "Chúng tôi có thể nhìn thấy một ngôi sao trên bầu trời tối."
+        },
+        {
+          "en": "She is the star of the new film.",
+          "vi": "Cô ấy là ngôi sao của bộ phim mới."
+        }
+      ],
+      "distractors": [
+        "cloud",
+        "planet",
+        "stone"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "star",
+      "topics": [
+        "p2-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-start",
+      "word": "start",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-42",
+      "sense": {
+        "vi": "bắt đầu; khởi đầu",
+        "def_en": "to begin doing something or to make something begin"
+      },
+      "phrase": {
+        "en": "start a conversation",
+        "vi": "bắt đầu một cuộc trò chuyện"
+      },
+      "examples": [
+        {
+          "en": "The meeting starts at nine.",
+          "vi": "Cuộc họp bắt đầu lúc chín giờ."
+        },
+        {
+          "en": "Let's start with an easy question.",
+          "vi": "Hãy bắt đầu bằng một câu hỏi dễ."
+        }
+      ],
+      "distractors": [
+        "finish",
+        "stop",
+        "end"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "start",
+      "topics": [
+        "p2-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-statement",
+      "word": "statement",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-42",
+      "sense": {
+        "vi": "lời tuyên bố; câu khẳng định",
+        "def_en": "something that someone says or writes, especially clearly or formally"
+      },
+      "phrase": {
+        "en": "make a statement",
+        "vi": "đưa ra tuyên bố"
+      },
+      "examples": [
+        {
+          "en": "The company made a short statement.",
+          "vi": "Công ty đưa ra một tuyên bố ngắn."
+        },
+        {
+          "en": "Is this statement true or false?",
+          "vi": "Câu khẳng định này đúng hay sai?"
+        }
+      ],
+      "distractors": [
+        "question",
+        "request",
+        "greeting"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "statement",
+      "topics": [
+        "p2-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-station",
+      "word": "station",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-42",
+      "sense": {
+        "vi": "nhà ga; trạm",
+        "def_en": "a place where trains stop or where a service is based"
+      },
+      "phrase": {
+        "en": "train station",
+        "vi": "nhà ga xe lửa"
+      },
+      "examples": [
+        {
+          "en": "I'll meet you at the station.",
+          "vi": "Tôi sẽ gặp bạn ở nhà ga."
+        },
+        {
+          "en": "The bus station is near the market.",
+          "vi": "Trạm xe buýt ở gần chợ."
+        }
+      ],
+      "distractors": [
+        "airport",
+        "museum",
+        "library"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "station",
+      "topics": [
+        "p2-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-stay",
+      "word": "stay",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-42",
+      "sense": {
+        "vi": "ở lại; lưu trú",
+        "def_en": "to remain in a place instead of leaving"
+      },
+      "phrase": {
+        "en": "stay at home",
+        "vi": "ở nhà"
+      },
+      "examples": [
+        {
+          "en": "I'm going to stay home tonight.",
+          "vi": "Tối nay tôi sẽ ở nhà."
+        },
+        {
+          "en": "We stayed in a small hotel by the sea.",
+          "vi": "Chúng tôi ở trong một khách sạn nhỏ bên bờ biển."
+        }
+      ],
+      "distractors": [
+        "leave",
+        "arrive",
+        "travel"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "stay",
+      "topics": [
+        "p2-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-still",
+      "word": "still",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-42",
+      "sense": {
+        "vi": "vẫn; vẫn còn",
+        "def_en": "continuing until now or at a particular time"
+      },
+      "phrase": {
+        "en": "still waiting",
+        "vi": "vẫn đang chờ"
+      },
+      "examples": [
+        {
+          "en": "Are you still working?",
+          "vi": "Bạn vẫn đang làm việc à?"
+        },
+        {
+          "en": "It was late, but the shops were still open.",
+          "vi": "Đã muộn nhưng các cửa hàng vẫn mở cửa."
+        }
+      ],
+      "distractors": [
+        "already",
+        "never",
+        "soon"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "still",
+      "topics": [
+        "p2-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-stop",
+      "word": "stop",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-42",
+      "sense": {
+        "vi": "dừng lại; ngừng",
+        "def_en": "to finish moving or doing something"
+      },
+      "phrase": {
+        "en": "stop talking",
+        "vi": "ngừng nói chuyện"
+      },
+      "examples": [
+        {
+          "en": "The bus stops outside the school.",
+          "vi": "Xe buýt dừng bên ngoài trường học."
+        },
+        {
+          "en": "Please stop making that noise.",
+          "vi": "Vui lòng ngừng tạo ra tiếng ồn đó."
+        }
+      ],
+      "distractors": [
+        "continue",
+        "begin",
+        "start"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "stop",
+      "topics": [
+        "p2-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-story",
+      "word": "story",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-42",
+      "sense": {
+        "vi": "câu chuyện; truyện",
+        "def_en": "a description of real or imaginary events"
+      },
+      "phrase": {
+        "en": "tell a story",
+        "vi": "kể một câu chuyện"
+      },
+      "examples": [
+        {
+          "en": "My grandfather told me a story.",
+          "vi": "Ông tôi kể cho tôi nghe một câu chuyện."
+        },
+        {
+          "en": "It's a story about friendship.",
+          "vi": "Đó là câu chuyện về tình bạn."
+        }
+      ],
+      "distractors": [
+        "rule",
+        "number",
+        "address"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "story",
+      "topics": [
+        "p2-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-strong",
+      "word": "strong",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-42",
+      "sense": {
+        "vi": "mạnh; khỏe; chắc chắn",
+        "def_en": "having a lot of physical power or force"
+      },
+      "phrase": {
+        "en": "strong coffee",
+        "vi": "cà phê đậm"
+      },
+      "examples": [
+        {
+          "en": "She is strong enough to carry the box.",
+          "vi": "Cô ấy đủ khỏe để mang chiếc hộp."
+        },
+        {
+          "en": "There was a strong wind last night.",
+          "vi": "Tối qua có gió mạnh."
+        }
+      ],
+      "distractors": [
+        "weak",
+        "soft",
+        "tiny"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "strong",
+      "topics": [
+        "p2-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-student",
+      "word": "student",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-42",
+      "sense": {
+        "vi": "học sinh; sinh viên",
+        "def_en": "a person who is learning at a school, college or university"
+      },
+      "phrase": {
+        "en": "a university student",
+        "vi": "một sinh viên đại học"
+      },
+      "examples": [
+        {
+          "en": "Every student has a different learning style.",
+          "vi": "Mỗi học sinh có một phong cách học khác nhau."
+        },
+        {
+          "en": "The students are preparing for an exam.",
+          "vi": "Các học sinh đang chuẩn bị cho kỳ thi."
+        }
+      ],
+      "distractors": [
+        "teacher",
+        "doctor",
+        "driver"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "student",
+      "topics": [
+        "p2-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-study",
+      "word": "study",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-42",
+      "sense": {
+        "vi": "học; nghiên cứu",
+        "def_en": "to spend time learning about a subject or examining something"
+      },
+      "phrase": {
+        "en": "study English",
+        "vi": "học tiếng Anh"
+      },
+      "examples": [
+        {
+          "en": "I study English for thirty minutes every day.",
+          "vi": "Tôi học tiếng Anh ba mươi phút mỗi ngày."
+        },
+        {
+          "en": "She wants to study medicine.",
+          "vi": "Cô ấy muốn học ngành y."
+        }
+      ],
+      "distractors": [
+        "teach",
+        "forget",
+        "play"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "study",
+      "topics": [
+        "p2-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-style",
+      "word": "style",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-42",
+      "sense": {
+        "vi": "phong cách; kiểu",
+        "def_en": "a particular way of doing, designing or presenting something"
+      },
+      "phrase": {
+        "en": "learning style",
+        "vi": "phong cách học tập"
+      },
+      "examples": [
+        {
+          "en": "I like the simple style of this website.",
+          "vi": "Tôi thích phong cách đơn giản của trang web này."
+        },
+        {
+          "en": "We have different ways of working and different styles.",
+          "vi": "Chúng tôi có cách làm việc và phong cách khác nhau."
+        }
+      ],
+      "distractors": [
+        "size",
+        "price",
+        "distance"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "style",
+      "topics": [
+        "p2-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-subject",
+      "word": "subject",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-42",
+      "sense": {
+        "vi": "môn học; chủ đề",
+        "def_en": "an area of knowledge studied at school or a topic that people discuss"
+      },
+      "phrase": {
+        "en": "school subject",
+        "vi": "môn học ở trường"
+      },
+      "examples": [
+        {
+          "en": "English is my favourite subject.",
+          "vi": "Tiếng Anh là môn học yêu thích của tôi."
+        },
+        {
+          "en": "We changed the subject after lunch.",
+          "vi": "Chúng tôi đổi chủ đề sau bữa trưa."
+        }
+      ],
+      "distractors": [
+        "answer",
+        "holiday",
+        "weather"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "subject",
+      "topics": [
+        "p2-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
