@@ -161,7 +161,7 @@
       "examples": [
         {
           "en": "The child is five years old.",
-          "vi": "Đứa trẻ năm tuổi."
+          "vi": "Đứa trẻ đó năm tuổi."
         },
         {
           "en": "They have one child.",
@@ -392,7 +392,7 @@
       "pack": "p2-06",
       "sense": {
         "vi": "mọi người; người ta",
-        "def_en": "more than one person"
+        "def_en": "human beings in general or considered as a group"
       },
       "phrase": {
         "en": "many people",
@@ -432,7 +432,7 @@
       "pack": "p2-06",
       "sense": {
         "vi": "một người",
-        "def_en": "a man, woman or child"
+        "def_en": "a human being"
       },
       "phrase": {
         "en": "a nice person",
