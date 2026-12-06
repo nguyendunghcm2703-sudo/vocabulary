@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-43",
+    "dot": 2,
+    "title_vi": "Thành công, thời tiết và sinh hoạt",
+    "title_en": "Success, Weather & Everyday Life",
+    "words": [
+      "w-success",
+      "w-sugar",
+      "w-summer",
+      "w-sun",
+      "w-sunday",
+      "w-sunny",
+      "w-supermarket",
+      "w-sure",
+      "w-sweater",
+      "w-swim",
+      "w-swimming",
+      "w-t-shirt",
+      "w-take",
+      "w-talk",
+      "w-tall",
+      "w-taxi",
+      "w-teach",
+      "w-teacher",
+      "w-team",
+      "w-teenager"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-success",
+      "word": "success",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-43",
+      "sense": {
+        "vi": "sự thành công",
+        "def_en": "something good that happens because you achieve what you wanted"
+      },
+      "phrase": {
+        "en": "have success",
+        "vi": "đạt được thành công"
+      },
+      "examples": [
+        {
+          "en": "She worked hard and found success in her new job.",
+          "vi": "Cô ấy làm việc chăm chỉ và đạt được thành công trong công việc mới."
+        },
+        {
+          "en": "Success takes time and practice.",
+          "vi": "Thành công cần thời gian và sự luyện tập."
+        }
+      ],
+      "distractors": [
+        "failure",
+        "problem",
+        "mistake"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "success",
+      "topics": [
+        "p2-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sugar",
+      "word": "sugar",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-43",
+      "sense": {
+        "vi": "đường",
+        "def_en": "a sweet substance used to make food and drinks taste sweet"
+      },
+      "phrase": {
+        "en": "a spoonful of sugar",
+        "vi": "một thìa đường"
+      },
+      "examples": [
+        {
+          "en": "Would you like sugar in your tea?",
+          "vi": "Bạn có muốn cho đường vào trà không?"
+        },
+        {
+          "en": "This cake has very little sugar.",
+          "vi": "Chiếc bánh này có rất ít đường."
+        }
+      ],
+      "distractors": [
+        "salt",
+        "pepper",
+        "flour"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sugar",
+      "topics": [
+        "p2-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-summer",
+      "word": "summer",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-43",
+      "sense": {
+        "vi": "mùa hè",
+        "def_en": "the warmest season of the year, between spring and autumn"
+      },
+      "phrase": {
+        "en": "in the summer",
+        "vi": "vào mùa hè"
+      },
+      "examples": [
+        {
+          "en": "We often visit the beach in summer.",
+          "vi": "Chúng tôi thường đi biển vào mùa hè."
+        },
+        {
+          "en": "The school closes for the summer.",
+          "vi": "Trường nghỉ vào mùa hè."
+        }
+      ],
+      "distractors": [
+        "winter",
+        "spring",
+        "autumn"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "summer",
+      "topics": [
+        "p2-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sun",
+      "word": "sun",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-43",
+      "sense": {
+        "vi": "mặt trời",
+        "def_en": "the star that gives the Earth light and heat"
+      },
+      "phrase": {
+        "en": "in the sun",
+        "vi": "dưới ánh nắng"
+      },
+      "examples": [
+        {
+          "en": "The sun is coming out after the rain.",
+          "vi": "Mặt trời đang ló ra sau cơn mưa."
+        },
+        {
+          "en": "The sun rises in the east.",
+          "vi": "Mặt trời mọc ở phía đông."
+        }
+      ],
+      "distractors": [
+        "moon",
+        "cloud",
+        "star"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sun",
+      "topics": [
+        "p2-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sunday",
+      "word": "Sunday",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-43",
+      "sense": {
+        "vi": "Chủ nhật",
+        "def_en": "the day of the week after Saturday and before Monday"
+      },
+      "phrase": {
+        "en": "on Sunday",
+        "vi": "vào Chủ nhật"
+      },
+      "examples": [
+        {
+          "en": "We usually have lunch together on Sunday.",
+          "vi": "Chúng tôi thường ăn trưa cùng nhau vào Chủ nhật."
+        },
+        {
+          "en": "The shop is closed every Sunday.",
+          "vi": "Cửa hàng đóng cửa vào mỗi Chủ nhật."
+        }
+      ],
+      "distractors": [
+        "Monday",
+        "Friday",
+        "Saturday"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sunday",
+      "topics": [
+        "p2-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sunny",
+      "word": "sunny",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-43",
+      "sense": {
+        "vi": "có nắng; trời nắng",
+        "def_en": "having a lot of bright sunlight"
+      },
+      "phrase": {
+        "en": "a sunny day",
+        "vi": "một ngày nắng"
+      },
+      "examples": [
+        {
+          "en": "It is sunny today, so let's go for a walk.",
+          "vi": "Hôm nay trời nắng, chúng ta đi dạo nhé."
+        },
+        {
+          "en": "The weather was warm and sunny.",
+          "vi": "Thời tiết ấm áp và có nắng."
+        }
+      ],
+      "distractors": [
+        "rainy",
+        "windy",
+        "cloudy"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sunny",
+      "topics": [
+        "p2-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-supermarket",
+      "word": "supermarket",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-43",
+      "sense": {
+        "vi": "siêu thị",
+        "def_en": "a large shop that sells food and many other things"
+      },
+      "phrase": {
+        "en": "go to the supermarket",
+        "vi": "đi siêu thị"
+      },
+      "examples": [
+        {
+          "en": "I need to go to the supermarket after work.",
+          "vi": "Tôi cần đi siêu thị sau giờ làm."
+        },
+        {
+          "en": "We buy fresh fruit at the supermarket.",
+          "vi": "Chúng tôi mua trái cây tươi ở siêu thị."
+        }
+      ],
+      "distractors": [
+        "school",
+        "hospital",
+        "station"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "supermarket",
+      "topics": [
+        "p2-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sure",
+      "word": "sure",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-43",
+      "sense": {
+        "vi": "chắc chắn; tin chắc",
+        "def_en": "certain that something is true or will happen"
+      },
+      "phrase": {
+        "en": "be sure about something",
+        "vi": "chắc chắn về điều gì"
+      },
+      "examples": [
+        {
+          "en": "Are you sure this is the right bus?",
+          "vi": "Bạn có chắc đây là đúng chuyến xe buýt không?"
+        },
+        {
+          "en": "I'm not sure about the answer.",
+          "vi": "Tôi không chắc về câu trả lời."
+        }
+      ],
+      "distractors": [
+        "afraid",
+        "wrong",
+        "uncertain"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sure",
+      "topics": [
+        "p2-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sweater",
+      "word": "sweater",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-43",
+      "sense": {
+        "vi": "áo len",
+        "def_en": "a warm piece of clothing that covers the upper body and arms"
+      },
+      "phrase": {
+        "en": "wear a sweater",
+        "vi": "mặc áo len"
+      },
+      "examples": [
+        {
+          "en": "Take a sweater because it may get cold.",
+          "vi": "Hãy mang áo len vì trời có thể trở lạnh."
+        },
+        {
+          "en": "He wore a blue sweater to school.",
+          "vi": "Cậu ấy mặc áo len màu xanh đến trường."
+        }
+      ],
+      "distractors": [
+        "shirt",
+        "shorts",
+        "skirt"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sweater",
+      "topics": [
+        "p2-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-swim",
+      "word": "swim",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-43",
+      "sense": {
+        "vi": "bơi",
+        "def_en": "to move through water using your arms and legs"
+      },
+      "phrase": {
+        "en": "swim in the sea",
+        "vi": "bơi ở biển"
+      },
+      "examples": [
+        {
+          "en": "Can you swim across the pool?",
+          "vi": "Bạn có thể bơi qua hồ không?"
+        },
+        {
+          "en": "They swim every Saturday morning.",
+          "vi": "Họ bơi vào mỗi sáng thứ Bảy."
+        }
+      ],
+      "distractors": [
+        "run",
+        "climb",
+        "dance"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "swim",
+      "topics": [
+        "p2-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-swimming",
+      "word": "swimming",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-43",
+      "sense": {
+        "vi": "việc bơi lội",
+        "def_en": "the activity or sport of moving through water using your arms and legs"
+      },
+      "phrase": {
+        "en": "go swimming",
+        "vi": "đi bơi"
+      },
+      "examples": [
+        {
+          "en": "Swimming is a popular activity here.",
+          "vi": "Bơi lội là hoạt động phổ biến ở đây."
+        },
+        {
+          "en": "We go swimming at the weekend.",
+          "vi": "Chúng tôi đi bơi vào cuối tuần."
+        }
+      ],
+      "distractors": [
+        "cycling",
+        "cooking",
+        "reading"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "swimming",
+      "topics": [
+        "p2-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-t-shirt",
+      "word": "T-shirt",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-43",
+      "sense": {
+        "vi": "áo phông",
+        "def_en": "a light shirt with short sleeves and no collar"
+      },
+      "phrase": {
+        "en": "wear a T-shirt",
+        "vi": "mặc áo phông"
+      },
+      "examples": [
+        {
+          "en": "He wears a white T-shirt and jeans.",
+          "vi": "Anh ấy mặc áo phông trắng và quần jean."
+        },
+        {
+          "en": "I bought a T-shirt for my brother.",
+          "vi": "Tôi mua một chiếc áo phông cho em trai."
+        }
+      ],
+      "distractors": [
+        "coat",
+        "sweater",
+        "scarf"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "t-shirt",
+      "topics": [
+        "p2-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-take",
+      "word": "take",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-43",
+      "sense": {
+        "vi": "lấy; mang; đưa",
+        "def_en": "to carry or move something with you, or to get hold of it"
+      },
+      "phrase": {
+        "en": "take a photo",
+        "vi": "chụp ảnh"
+      },
+      "examples": [
+        {
+          "en": "Please take your bag with you.",
+          "vi": "Vui lòng mang túi theo."
+        },
+        {
+          "en": "I take the bus to work every day.",
+          "vi": "Tôi đi xe buýt đến chỗ làm mỗi ngày."
+        }
+      ],
+      "distractors": [
+        "leave",
+        "drop",
+        "lend"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "take",
+      "topics": [
+        "p2-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-talk",
+      "word": "talk",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-43",
+      "sense": {
+        "vi": "nói chuyện; trò chuyện",
+        "def_en": "to say things to someone as part of a conversation"
+      },
+      "phrase": {
+        "en": "talk to a friend",
+        "vi": "nói chuyện với một người bạn"
+      },
+      "examples": [
+        {
+          "en": "Can I talk to you after class?",
+          "vi": "Tôi có thể nói chuyện với bạn sau giờ học không?"
+        },
+        {
+          "en": "They talked about their holiday.",
+          "vi": "Họ nói chuyện về kỳ nghỉ của mình."
+        }
+      ],
+      "distractors": [
+        "listen",
+        "sleep",
+        "write"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "talk",
+      "topics": [
+        "p2-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tall",
+      "word": "tall",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-43",
+      "sense": {
+        "vi": "cao",
+        "def_en": "having greater than average height"
+      },
+      "phrase": {
+        "en": "a tall building",
+        "vi": "một tòa nhà cao"
+      },
+      "examples": [
+        {
+          "en": "That is the tallest building in our town.",
+          "vi": "Đó là tòa nhà cao nhất thị trấn chúng tôi."
+        },
+        {
+          "en": "Her brother is very tall.",
+          "vi": "Anh trai cô ấy rất cao."
+        }
+      ],
+      "distractors": [
+        "short",
+        "low",
+        "small"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "tall",
+      "topics": [
+        "p2-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-taxi",
+      "word": "taxi",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-43",
+      "sense": {
+        "vi": "xe taxi",
+        "def_en": "a car with a driver that you pay to take you somewhere"
+      },
+      "phrase": {
+        "en": "take a taxi",
+        "vi": "đi taxi"
+      },
+      "examples": [
+        {
+          "en": "Let's take a taxi to the airport.",
+          "vi": "Chúng ta đi taxi ra sân bay nhé."
+        },
+        {
+          "en": "I called a taxi because it was raining.",
+          "vi": "Tôi gọi taxi vì trời đang mưa."
+        }
+      ],
+      "distractors": [
+        "train",
+        "bicycle",
+        "boat"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "taxi",
+      "topics": [
+        "p2-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-teach",
+      "word": "teach",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-43",
+      "sense": {
+        "vi": "dạy",
+        "def_en": "to give lessons or help someone learn something"
+      },
+      "phrase": {
+        "en": "teach English",
+        "vi": "dạy tiếng Anh"
+      },
+      "examples": [
+        {
+          "en": "She teaches English at a local school.",
+          "vi": "Cô ấy dạy tiếng Anh tại một trường học địa phương."
+        },
+        {
+          "en": "My father taught me to ride a bike.",
+          "vi": "Bố dạy tôi đi xe đạp."
+        }
+      ],
+      "distractors": [
+        "learn",
+        "study",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "teach",
+      "topics": [
+        "p2-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-teacher",
+      "word": "teacher",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-43",
+      "sense": {
+        "vi": "giáo viên",
+        "def_en": "a person whose job is to help students learn"
+      },
+      "phrase": {
+        "en": "English teacher",
+        "vi": "giáo viên tiếng Anh"
+      },
+      "examples": [
+        {
+          "en": "Our teacher gives us useful advice.",
+          "vi": "Giáo viên của chúng tôi đưa ra những lời khuyên hữu ích."
+        },
+        {
+          "en": "The new teacher is very friendly.",
+          "vi": "Giáo viên mới rất thân thiện."
+        }
+      ],
+      "distractors": [
+        "student",
+        "doctor",
+        "driver"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "teacher",
+      "topics": [
+        "p2-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-team",
+      "word": "team",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-43",
+      "sense": {
+        "vi": "đội; nhóm",
+        "def_en": "a group of people who work or play together"
+      },
+      "phrase": {
+        "en": "a football team",
+        "vi": "một đội bóng đá"
+      },
+      "examples": [
+        {
+          "en": "Our team practises twice a week.",
+          "vi": "Đội chúng tôi luyện tập hai lần mỗi tuần."
+        },
+        {
+          "en": "She is the youngest member of the team.",
+          "vi": "Cô ấy là thành viên trẻ nhất của đội."
+        }
+      ],
+      "distractors": [
+        "crowd",
+        "family",
+        "classroom"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "team",
+      "topics": [
+        "p2-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-teenager",
+      "word": "teenager",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-43",
+      "sense": {
+        "vi": "thiếu niên",
+        "def_en": "a person who is between thirteen and nineteen years old"
+      },
+      "phrase": {
+        "en": "teenage children",
+        "vi": "con cái ở tuổi thiếu niên"
+      },
+      "examples": [
+        {
+          "en": "The programme is designed for teenagers.",
+          "vi": "Chương trình được thiết kế dành cho thanh thiếu niên."
+        },
+        {
+          "en": "As a teenager, he enjoyed playing basketball.",
+          "vi": "Khi còn ở tuổi thiếu niên, cậu ấy thích chơi bóng rổ."
+        }
+      ],
+      "distractors": [
+        "adult",
+        "baby",
+        "parent"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "teenager",
+      "topics": [
+        "p2-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
