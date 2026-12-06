@@ -469,6 +469,40 @@
       },
       "file": "packs/p2-12.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-13",
+      "dot": 2,
+      "title_vi": "Cảm xúc và đồ vật quen thuộc",
+      "title_en": "Feelings and everyday things",
+      "words": [
+        "w-afraid",
+        "w-angry",
+        "w-animal",
+        "w-ball",
+        "w-beautiful",
+        "w-bicycle",
+        "w-big",
+        "w-bird",
+        "w-bored",
+        "w-boring",
+        "w-brown",
+        "w-bus",
+        "w-busy",
+        "w-cafe",
+        "w-cake",
+        "w-clean",
+        "w-cold",
+        "w-class",
+        "w-classroom",
+        "w-computer"
+      ],
+      "theme": {
+        "h": 325,
+        "e": "🌈"
+      },
+      "file": "packs/p2-13.json",
+      "word_count": 20
     }
   ]
 }
