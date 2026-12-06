@@ -1693,6 +1693,40 @@
       },
       "file": "packs/p2-48.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-49",
+      "dot": 2,
+      "title_vi": "Thời gian, kết nối và diễn đạt",
+      "title_en": "Time, Connections & Expression",
+      "words": [
+        "w-when",
+        "w-where",
+        "w-which",
+        "w-will",
+        "w-wine",
+        "w-winter",
+        "w-with",
+        "w-without",
+        "w-wonderful",
+        "w-word",
+        "w-worker",
+        "w-would",
+        "w-write",
+        "w-writer",
+        "w-writing",
+        "w-wrong",
+        "w-yeah",
+        "w-yes",
+        "w-yesterday",
+        "w-you"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "📘"
+      },
+      "file": "packs/p2-49.json",
+      "word_count": 20
     }
   ]
 }
