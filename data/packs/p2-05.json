@@ -1,0 +1,426 @@
+{
+  "pack": {
+    "id": "p2-05",
+    "dot": 2,
+    "title_vi": "Bố mẹ và anh chị em",
+    "words": [
+      "w-mother",
+      "w-father",
+      "w-mum",
+      "w-dad",
+      "w-parent",
+      "w-brother",
+      "w-sister",
+      "w-son",
+      "w-daughter",
+      "w-family"
+    ],
+    "title_en": "Parents, brothers and sisters",
+    "theme": {
+      "h": 340,
+      "e": "👨‍👩‍👧"
+    }
+  },
+  "words": [
+    {
+      "id": "w-mother",
+      "word": "mother",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-05",
+      "sense": {
+        "vi": "mẹ",
+        "def_en": "your female parent"
+      },
+      "phrase": {
+        "en": "my mother",
+        "vi": "mẹ tôi"
+      },
+      "examples": [
+        {
+          "en": "My mother cooks dinner.",
+          "vi": "Mẹ tôi nấu bữa tối."
+        },
+        {
+          "en": "She is a good mother.",
+          "vi": "Bà ấy là một người mẹ tốt."
+        }
+      ],
+      "distractors": [
+        "family",
+        "day",
+        "garden"
+      ],
+      "status": "draft",
+      "icon": "👩",
+      "normalized_word": "mother",
+      "topics": [
+        "p2-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-father",
+      "word": "father",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-05",
+      "sense": {
+        "vi": "bố; cha",
+        "def_en": "your male parent"
+      },
+      "phrase": {
+        "en": "my father",
+        "vi": "bố tôi"
+      },
+      "examples": [
+        {
+          "en": "My father works in an office.",
+          "vi": "Bố tôi làm việc ở văn phòng."
+        },
+        {
+          "en": "His father is a doctor.",
+          "vi": "Bố anh ấy là bác sĩ."
+        }
+      ],
+      "distractors": [
+        "family",
+        "day",
+        "boy"
+      ],
+      "status": "draft",
+      "icon": "👨",
+      "normalized_word": "father",
+      "topics": [
+        "p2-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mum",
+      "word": "mum",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-05",
+      "sense": {
+        "vi": "mẹ (cách gọi thân mật)",
+        "def_en": "mother, in a friendly way"
+      },
+      "phrase": {
+        "en": "Mum, I am hungry.",
+        "vi": "Mẹ ơi, con đói."
+      },
+      "examples": [
+        {
+          "en": "Mum, I am home.",
+          "vi": "Mẹ ơi, con về nhà rồi."
+        },
+        {
+          "en": "My mum likes tea.",
+          "vi": "Mẹ tôi thích trà."
+        }
+      ],
+      "distractors": [
+        "family",
+        "day",
+        "hair"
+      ],
+      "status": "draft",
+      "icon": "👩",
+      "normalized_word": "mum",
+      "topics": [
+        "p2-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dad",
+      "word": "dad",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-05",
+      "sense": {
+        "vi": "bố; ba (cách gọi thân mật)",
+        "def_en": "father, in a friendly way"
+      },
+      "phrase": {
+        "en": "Dad, look!",
+        "vi": "Bố ơi, nhìn kìa!"
+      },
+      "examples": [
+        {
+          "en": "Dad is in the kitchen.",
+          "vi": "Bố đang ở trong bếp."
+        },
+        {
+          "en": "My dad drives to work.",
+          "vi": "Bố tôi lái xe đi làm."
+        }
+      ],
+      "distractors": [
+        "family",
+        "day",
+        "shoe"
+      ],
+      "status": "draft",
+      "icon": "👨",
+      "normalized_word": "dad",
+      "topics": [
+        "p2-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-parent",
+      "word": "parent",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-05",
+      "sense": {
+        "vi": "cha hoặc mẹ; (số nhiều) bố mẹ",
+        "def_en": "a mother or a father"
+      },
+      "phrase": {
+        "en": "my parents",
+        "vi": "bố mẹ tôi"
+      },
+      "examples": [
+        {
+          "en": "My parents live in a small house.",
+          "vi": "Bố mẹ tôi sống trong một ngôi nhà nhỏ."
+        },
+        {
+          "en": "Her parents are at home.",
+          "vi": "Bố mẹ cô ấy ở nhà."
+        }
+      ],
+      "distractors": [
+        "family",
+        "day",
+        "shoe"
+      ],
+      "status": "draft",
+      "icon": "👨‍👩‍👦",
+      "normalized_word": "parent",
+      "topics": [
+        "p2-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-brother",
+      "word": "brother",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-05",
+      "sense": {
+        "vi": "anh trai; em trai",
+        "def_en": "a boy or man with the same parents as you"
+      },
+      "phrase": {
+        "en": "my brother",
+        "vi": "anh trai (em trai) tôi"
+      },
+      "examples": [
+        {
+          "en": "My brother is ten years old.",
+          "vi": "Em trai tôi mười tuổi."
+        },
+        {
+          "en": "I have one brother and one sister.",
+          "vi": "Tôi có một anh trai và một chị gái."
+        }
+      ],
+      "distractors": [
+        "family",
+        "day",
+        "bag"
+      ],
+      "status": "draft",
+      "icon": "👦",
+      "normalized_word": "brother",
+      "topics": [
+        "p2-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sister",
+      "word": "sister",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-05",
+      "sense": {
+        "vi": "chị gái; em gái",
+        "def_en": "a girl or woman with the same parents as you"
+      },
+      "phrase": {
+        "en": "my sister",
+        "vi": "chị gái (em gái) tôi"
+      },
+      "examples": [
+        {
+          "en": "My sister is in the kitchen.",
+          "vi": "Chị gái tôi ở trong bếp."
+        },
+        {
+          "en": "I have one sister.",
+          "vi": "Tôi có một em gái."
+        }
+      ],
+      "distractors": [
+        "family",
+        "day",
+        "week"
+      ],
+      "status": "draft",
+      "icon": "👧",
+      "normalized_word": "sister",
+      "topics": [
+        "p2-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-son",
+      "word": "son",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-05",
+      "sense": {
+        "vi": "con trai",
+        "def_en": "a boy or man who is someone's child"
+      },
+      "phrase": {
+        "en": "my son",
+        "vi": "con trai tôi"
+      },
+      "examples": [
+        {
+          "en": "Their son is two years old.",
+          "vi": "Con trai họ hai tuổi."
+        },
+        {
+          "en": "My son goes to school.",
+          "vi": "Con trai tôi đi học."
+        }
+      ],
+      "distractors": [
+        "family",
+        "day",
+        "key"
+      ],
+      "status": "draft",
+      "icon": "👦",
+      "normalized_word": "son",
+      "topics": [
+        "p2-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-daughter",
+      "word": "daughter",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-05",
+      "sense": {
+        "vi": "con gái",
+        "def_en": "a girl or woman who is someone's child"
+      },
+      "phrase": {
+        "en": "my daughter",
+        "vi": "con gái tôi"
+      },
+      "examples": [
+        {
+          "en": "My daughter likes books.",
+          "vi": "Con gái tôi thích sách."
+        },
+        {
+          "en": "They have a son and a daughter.",
+          "vi": "Họ có một con trai và một con gái."
+        }
+      ],
+      "distractors": [
+        "family",
+        "day",
+        "bag"
+      ],
+      "status": "draft",
+      "icon": "👧",
+      "normalized_word": "daughter",
+      "topics": [
+        "p2-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-family",
+      "word": "family",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-05",
+      "sense": {
+        "vi": "gia đình",
+        "def_en": "parents, children and other people in a home"
+      },
+      "phrase": {
+        "en": "my family",
+        "vi": "gia đình tôi"
+      },
+      "examples": [
+        {
+          "en": "I have a big family.",
+          "vi": "Tôi có một gia đình lớn."
+        },
+        {
+          "en": "My family eats dinner together.",
+          "vi": "Gia đình tôi ăn tối cùng nhau."
+        }
+      ],
+      "distractors": [
+        "mother",
+        "father",
+        "tea"
+      ],
+      "status": "draft",
+      "icon": "👨‍👩‍👧‍👦",
+      "normalized_word": "family",
+      "topics": [
+        "p2-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
