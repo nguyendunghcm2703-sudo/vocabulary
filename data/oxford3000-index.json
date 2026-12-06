@@ -1,8 +1,8 @@
 {
   "source": "The Oxford 3000 PDF supplied by the user",
-  "extraction_note": "Candidate source index extracted from the Oxford 3000 PDF supplied by the user. The PDF describes a 3,000-word list, while this layout extraction currently yields 3,002 distinct searchable entries after splitting 'a, an'. Treat the two-entry discrepancy as unresolved; this index is not yet a canonical 3,000-item list. POS/CEFR tags are transcribed from the source. Learner definitions, translations, collocations, examples and distractors are authored separately.",
-  "row_count": 3002,
-  "distinct_headwords": 3002,
+  "extraction_note": "Normalized source index of 3,000 distinct headwords extracted from the Oxford 3000 PDF supplied by the user. The combined entry 'a, an' is split into two searchable headwords. Repeated POS/CEFR rows for 'used to', 'it' and 'may' are merged while retaining all POS and CEFR tags. Source metadata only: learner definitions, translations, collocations, examples and practice content are authored separately.",
+  "row_count": 3000,
+  "distinct_headwords": 3000,
   "records": [
     {
       "word": "a",
@@ -16126,22 +16126,13 @@
     {
       "word": "it",
       "pos": [
-        "pron."
-      ],
-      "level": "A1",
-      "source_text": "it pron. A1",
-      "levels": [
-        "A1"
-      ]
-    },
-    {
-      "word": "IT",
-      "pos": [
+        "pron.",
         "n."
       ],
-      "level": "B1",
-      "source_text": "IT n. B1",
+      "level": "A1",
+      "source_text": "it pron. A1 | IT n. B1",
       "levels": [
+        "A1",
         "B1"
       ]
     },
@@ -18351,22 +18342,13 @@
     {
       "word": "may",
       "pos": [
-        "modal v."
-      ],
-      "level": "A2",
-      "source_text": "may modal v. A2",
-      "levels": [
-        "A2"
-      ]
-    },
-    {
-      "word": "May",
-      "pos": [
+        "modal v.",
         "n."
       ],
-      "level": "A1",
-      "source_text": "May n. A1",
+      "level": "A2",
+      "source_text": "may modal v. A2 | May n. A1",
       "levels": [
+        "A2",
         "A1"
       ]
     },
