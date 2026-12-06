@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-28",
+    "dot": 3,
+    "title_vi": "Con người, công việc và cuộc sống",
+    "title_en": "People, Work & Everyday Life",
+    "words": [
+      "w-journalist",
+      "w-jump",
+      "w-kid",
+      "w-kill",
+      "w-king",
+      "w-knee",
+      "w-knife",
+      "w-knock",
+      "w-knowledge",
+      "w-lab",
+      "w-lady",
+      "w-lake",
+      "w-lamp",
+      "w-laptop",
+      "w-laughter",
+      "w-law",
+      "w-lawyer",
+      "w-lazy",
+      "w-lead",
+      "w-leader"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-journalist",
+      "word": "journalist",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-28",
+      "sense": {
+        "vi": "nhà báo",
+        "def_en": "a person whose job is to collect, write or report news"
+      },
+      "phrase": {
+        "en": "a newspaper journalist",
+        "vi": "nhà báo của một tờ báo"
+      },
+      "examples": [
+        {
+          "en": "The journalist interviewed the new mayor.",
+          "vi": "Nhà báo đã phỏng vấn thị trưởng mới."
+        },
+        {
+          "en": "She works as a journalist for a local newspaper.",
+          "vi": "Cô ấy làm phóng viên cho một tờ báo địa phương."
+        }
+      ],
+      "distractors": [
+        "teacher",
+        "engineer",
+        "farmer"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "journalist",
+      "topics": [
+        "p3-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-jump",
+      "word": "jump",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-28",
+      "sense": {
+        "vi": "nhảy; bật nhảy",
+        "def_en": "to move quickly off the ground or away from a surface using your legs"
+      },
+      "phrase": {
+        "en": "jump over a fence",
+        "vi": "nhảy qua hàng rào"
+      },
+      "examples": [
+        {
+          "en": "The children jumped into the swimming pool.",
+          "vi": "Bọn trẻ nhảy xuống hồ bơi."
+        },
+        {
+          "en": "I had to jump to reach the shelf.",
+          "vi": "Tôi phải nhảy lên mới với tới cái kệ."
+        }
+      ],
+      "distractors": [
+        "crawl",
+        "sit",
+        "slide"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "jump",
+      "topics": [
+        "p3-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-kid",
+      "word": "kid",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-28",
+      "sense": {
+        "vi": "đứa trẻ; trẻ con",
+        "def_en": "a child or young person"
+      },
+      "phrase": {
+        "en": "a young kid",
+        "vi": "một đứa trẻ nhỏ"
+      },
+      "examples": [
+        {
+          "en": "The kids are playing in the garden.",
+          "vi": "Bọn trẻ đang chơi trong vườn."
+        },
+        {
+          "en": "He has two kids at primary school.",
+          "vi": "Anh ấy có hai đứa con đang học tiểu học."
+        }
+      ],
+      "distractors": [
+        "adult",
+        "parent",
+        "teacher"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "kid",
+      "topics": [
+        "p3-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-kill",
+      "word": "kill",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-28",
+      "sense": {
+        "vi": "giết; làm chết",
+        "def_en": "to cause a person, animal or plant to die"
+      },
+      "phrase": {
+        "en": "kill a plant",
+        "vi": "làm chết một cái cây"
+      },
+      "examples": [
+        {
+          "en": "Too little water can kill a plant.",
+          "vi": "Quá ít nước có thể làm chết cây."
+        },
+        {
+          "en": "The story is about a disease that can kill animals.",
+          "vi": "Câu chuyện nói về một căn bệnh có thể làm chết động vật."
+        }
+      ],
+      "distractors": [
+        "save",
+        "protect",
+        "feed"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "kill",
+      "topics": [
+        "p3-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-king",
+      "word": "king",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-28",
+      "sense": {
+        "vi": "vua",
+        "def_en": "a male ruler of a country or kingdom"
+      },
+      "phrase": {
+        "en": "a powerful king",
+        "vi": "một vị vua quyền lực"
+      },
+      "examples": [
+        {
+          "en": "The king welcomed visitors to the palace.",
+          "vi": "Nhà vua chào đón khách đến cung điện."
+        },
+        {
+          "en": "The story is about a kind king and his people.",
+          "vi": "Câu chuyện kể về một vị vua tốt bụng và thần dân của ông."
+        }
+      ],
+      "distractors": [
+        "queen",
+        "citizen",
+        "servant"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "king",
+      "topics": [
+        "p3-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-knee",
+      "word": "knee",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-28",
+      "sense": {
+        "vi": "đầu gối",
+        "def_en": "the joint in the middle of your leg"
+      },
+      "phrase": {
+        "en": "bend your knee",
+        "vi": "gập đầu gối"
+      },
+      "examples": [
+        {
+          "en": "He hurt his knee while playing basketball.",
+          "vi": "Anh ấy bị đau đầu gối khi chơi bóng rổ."
+        },
+        {
+          "en": "Please bend your knees when you pick up the box.",
+          "vi": "Hãy gập đầu gối khi bạn nhấc chiếc hộp lên."
+        }
+      ],
+      "distractors": [
+        "elbow",
+        "shoulder",
+        "ankle"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "knee",
+      "topics": [
+        "p3-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-knife",
+      "word": "knife",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-28",
+      "sense": {
+        "vi": "con dao",
+        "def_en": "a tool with a sharp blade used for cutting"
+      },
+      "phrase": {
+        "en": "a kitchen knife",
+        "vi": "dao nhà bếp"
+      },
+      "examples": [
+        {
+          "en": "Please put the kitchen knife back in its place.",
+          "vi": "Vui lòng đặt con dao nhà bếp về đúng chỗ."
+        },
+        {
+          "en": "The chef used a knife to cut the vegetables.",
+          "vi": "Đầu bếp dùng dao để cắt rau."
+        }
+      ],
+      "distractors": [
+        "spoon",
+        "plate",
+        "cup"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "knife",
+      "topics": [
+        "p3-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-knock",
+      "word": "knock",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-28",
+      "sense": {
+        "vi": "gõ cửa; gõ",
+        "def_en": "to hit a door or surface with your hand to attract attention"
+      },
+      "phrase": {
+        "en": "knock on the door",
+        "vi": "gõ cửa"
+      },
+      "examples": [
+        {
+          "en": "Someone knocked on the door this morning.",
+          "vi": "Sáng nay có người gõ cửa."
+        },
+        {
+          "en": "Please knock before you enter the room.",
+          "vi": "Vui lòng gõ cửa trước khi vào phòng."
+        }
+      ],
+      "distractors": [
+        "whisper",
+        "wave",
+        "smile"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "knock",
+      "topics": [
+        "p3-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-knowledge",
+      "word": "knowledge",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-28",
+      "sense": {
+        "vi": "kiến thức; sự hiểu biết",
+        "def_en": "the information, skills and understanding that someone has"
+      },
+      "phrase": {
+        "en": "gain knowledge",
+        "vi": "thu nhận kiến thức"
+      },
+      "examples": [
+        {
+          "en": "Reading helps us gain knowledge about the world.",
+          "vi": "Đọc sách giúp chúng ta thu nhận kiến thức về thế giới."
+        },
+        {
+          "en": "She has a good knowledge of local history.",
+          "vi": "Cô ấy có kiến thức tốt về lịch sử địa phương."
+        }
+      ],
+      "distractors": [
+        "ignorance",
+        "confusion",
+        "silence"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "knowledge",
+      "topics": [
+        "p3-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lab",
+      "word": "lab",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-28",
+      "sense": {
+        "vi": "phòng thí nghiệm",
+        "def_en": "a room or building where scientific work or tests are done"
+      },
+      "phrase": {
+        "en": "a science lab",
+        "vi": "phòng thí nghiệm khoa học"
+      },
+      "examples": [
+        {
+          "en": "Our science class is in the lab today.",
+          "vi": "Hôm nay lớp khoa học của chúng tôi học trong phòng thí nghiệm."
+        },
+        {
+          "en": "The students worked together in the school lab.",
+          "vi": "Các học sinh cùng làm việc trong phòng thí nghiệm của trường."
+        }
+      ],
+      "distractors": [
+        "library",
+        "canteen",
+        "office"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "lab",
+      "topics": [
+        "p3-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lady",
+      "word": "lady",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-28",
+      "sense": {
+        "vi": "quý cô; người phụ nữ",
+        "def_en": "a polite word for a woman"
+      },
+      "phrase": {
+        "en": "an elderly lady",
+        "vi": "một người phụ nữ lớn tuổi"
+      },
+      "examples": [
+        {
+          "en": "An elderly lady helped me find the station.",
+          "vi": "Một người phụ nữ lớn tuổi giúp tôi tìm nhà ga."
+        },
+        {
+          "en": "The lady at the front desk was very helpful.",
+          "vi": "Người phụ nữ ở quầy lễ tân rất nhiệt tình."
+        }
+      ],
+      "distractors": [
+        "gentleman",
+        "boy",
+        "child"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "lady",
+      "topics": [
+        "p3-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lake",
+      "word": "lake",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-28",
+      "sense": {
+        "vi": "hồ",
+        "def_en": "a large area of water surrounded by land"
+      },
+      "phrase": {
+        "en": "a deep lake",
+        "vi": "một hồ nước sâu"
+      },
+      "examples": [
+        {
+          "en": "We walked around the lake after lunch.",
+          "vi": "Chúng tôi đi dạo quanh hồ sau bữa trưa."
+        },
+        {
+          "en": "There are several small boats on the lake.",
+          "vi": "Có vài chiếc thuyền nhỏ trên hồ."
+        }
+      ],
+      "distractors": [
+        "river",
+        "desert",
+        "island"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "lake",
+      "topics": [
+        "p3-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lamp",
+      "word": "lamp",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-28",
+      "sense": {
+        "vi": "đèn; đèn bàn",
+        "def_en": "an object that produces light"
+      },
+      "phrase": {
+        "en": "a desk lamp",
+        "vi": "đèn bàn"
+      },
+      "examples": [
+        {
+          "en": "I use a small lamp when I read at night.",
+          "vi": "Tôi dùng một chiếc đèn nhỏ khi đọc sách vào buổi tối."
+        },
+        {
+          "en": "Please turn off the lamp before you leave.",
+          "vi": "Vui lòng tắt đèn trước khi rời đi."
+        }
+      ],
+      "distractors": [
+        "mirror",
+        "shelf",
+        "curtain"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "lamp",
+      "topics": [
+        "p3-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-laptop",
+      "word": "laptop",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-28",
+      "sense": {
+        "vi": "máy tính xách tay",
+        "def_en": "a small computer that you can carry and use easily"
+      },
+      "phrase": {
+        "en": "a laptop computer",
+        "vi": "máy tính xách tay"
+      },
+      "examples": [
+        {
+          "en": "I take my laptop to the office every day.",
+          "vi": "Tôi mang máy tính xách tay đến văn phòng mỗi ngày."
+        },
+        {
+          "en": "Her laptop needs a new battery.",
+          "vi": "Máy tính xách tay của cô ấy cần pin mới."
+        }
+      ],
+      "distractors": [
+        "printer",
+        "keyboard",
+        "camera"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "laptop",
+      "topics": [
+        "p3-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-laughter",
+      "word": "laughter",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-28",
+      "sense": {
+        "vi": "tiếng cười",
+        "def_en": "the sound or act of laughing"
+      },
+      "phrase": {
+        "en": "burst of laughter",
+        "vi": "bật cười"
+      },
+      "examples": [
+        {
+          "en": "The room was full of laughter.",
+          "vi": "Căn phòng tràn ngập tiếng cười."
+        },
+        {
+          "en": "We could hear laughter from the next room.",
+          "vi": "Chúng tôi có thể nghe thấy tiếng cười từ phòng bên cạnh."
+        }
+      ],
+      "distractors": [
+        "silence",
+        "anger",
+        "fear"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "laughter",
+      "topics": [
+        "p3-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-law",
+      "word": "law",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-28",
+      "sense": {
+        "vi": "luật; pháp luật",
+        "def_en": "a rule made by a government that people must obey"
+      },
+      "phrase": {
+        "en": "break the law",
+        "vi": "vi phạm pháp luật"
+      },
+      "examples": [
+        {
+          "en": "Everyone must follow the law.",
+          "vi": "Mọi người đều phải tuân theo pháp luật."
+        },
+        {
+          "en": "The new law will come into effect next month.",
+          "vi": "Luật mới sẽ có hiệu lực vào tháng tới."
+        }
+      ],
+      "distractors": [
+        "custom",
+        "suggestion",
+        "choice"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "law",
+      "topics": [
+        "p3-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lawyer",
+      "word": "lawyer",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-28",
+      "sense": {
+        "vi": "luật sư",
+        "def_en": "a person whose job is to advise people about the law and speak for them in legal matters"
+      },
+      "phrase": {
+        "en": "talk to a lawyer",
+        "vi": "nói chuyện với luật sư"
+      },
+      "examples": [
+        {
+          "en": "She wants to become a lawyer.",
+          "vi": "Cô ấy muốn trở thành luật sư."
+        },
+        {
+          "en": "The lawyer explained the document to his client.",
+          "vi": "Luật sư giải thích tài liệu cho khách hàng của mình."
+        }
+      ],
+      "distractors": [
+        "doctor",
+        "journalist",
+        "accountant"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "lawyer",
+      "topics": [
+        "p3-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lazy",
+      "word": "lazy",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-28",
+      "sense": {
+        "vi": "lười biếng",
+        "def_en": "not wanting to work or make an effort"
+      },
+      "phrase": {
+        "en": "feel lazy",
+        "vi": "cảm thấy lười"
+      },
+      "examples": [
+        {
+          "en": "I feel lazy on rainy afternoons.",
+          "vi": "Tôi cảm thấy lười biếng vào những buổi chiều mưa."
+        },
+        {
+          "en": "He is not lazy; he just needs a short rest.",
+          "vi": "Anh ấy không lười; anh ấy chỉ cần nghỉ ngơi một chút."
+        }
+      ],
+      "distractors": [
+        "active",
+        "hard-working",
+        "busy"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "lazy",
+      "topics": [
+        "p3-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lead",
+      "word": "lead",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-28",
+      "sense": {
+        "vi": "dẫn dắt; chỉ đường; lãnh đạo",
+        "def_en": "to guide or be in charge of a person or group"
+      },
+      "phrase": {
+        "en": "lead a team",
+        "vi": "dẫn dắt một đội"
+      },
+      "examples": [
+        {
+          "en": "She will lead the meeting tomorrow.",
+          "vi": "Ngày mai cô ấy sẽ chủ trì cuộc họp."
+        },
+        {
+          "en": "A narrow path leads to the beach.",
+          "vi": "Một con đường nhỏ dẫn ra bãi biển."
+        }
+      ],
+      "distractors": [
+        "follow",
+        "leave",
+        "wait"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "lead",
+      "topics": [
+        "p3-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-leader",
+      "word": "leader",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-28",
+      "sense": {
+        "vi": "người lãnh đạo; trưởng nhóm",
+        "def_en": "a person who is in charge of a group or organization"
+      },
+      "phrase": {
+        "en": "team leader",
+        "vi": "trưởng nhóm"
+      },
+      "examples": [
+        {
+          "en": "The team leader explained the plan.",
+          "vi": "Trưởng nhóm giải thích kế hoạch."
+        },
+        {
+          "en": "A good leader listens to different opinions.",
+          "vi": "Một người lãnh đạo giỏi biết lắng nghe những ý kiến khác nhau."
+        }
+      ],
+      "distractors": [
+        "follower",
+        "visitor",
+        "customer"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "leader",
+      "topics": [
+        "p3-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
