@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-21",
+    "dot": 3,
+    "title_vi": "Năng lượng, môi trường và học tập",
+    "title_en": "Energy, Environment & Learning",
+    "words": [
+      "w-energy",
+      "w-engine",
+      "w-engineer",
+      "w-enormous",
+      "w-enter",
+      "w-environment",
+      "w-equipment",
+      "w-error",
+      "w-essay",
+      "w-everyday",
+      "w-everywhere",
+      "w-evidence",
+      "w-exact",
+      "w-exactly",
+      "w-excellent",
+      "w-except",
+      "w-exist",
+      "w-expect",
+      "w-experience",
+      "w-experiment"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-energy",
+      "word": "energy",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-21",
+      "sense": {
+        "vi": "năng lượng; sức lực",
+        "def_en": "the power needed to make things work or to help people do activities"
+      },
+      "phrase": {
+        "en": "save energy",
+        "vi": "tiết kiệm năng lượng"
+      },
+      "examples": [
+        {
+          "en": "Turning off unused lights helps save energy.",
+          "vi": "Tắt những đèn không sử dụng giúp tiết kiệm năng lượng."
+        },
+        {
+          "en": "I don't have much energy after a long day at work.",
+          "vi": "Tôi không còn nhiều sức lực sau một ngày làm việc dài."
+        }
+      ],
+      "distractors": [
+        "weakness",
+        "silence",
+        "weight"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "energy",
+      "topics": [
+        "p3-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-engine",
+      "word": "engine",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-21",
+      "sense": {
+        "vi": "động cơ",
+        "def_en": "the part of a vehicle or machine that produces power"
+      },
+      "phrase": {
+        "en": "car engine",
+        "vi": "động cơ ô tô"
+      },
+      "examples": [
+        {
+          "en": "The mechanic checked the car engine.",
+          "vi": "Người thợ máy kiểm tra động cơ ô tô."
+        },
+        {
+          "en": "This machine has a powerful engine.",
+          "vi": "Máy này có động cơ mạnh."
+        }
+      ],
+      "distractors": [
+        "wheel",
+        "brake",
+        "seat"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "engine",
+      "topics": [
+        "p3-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-engineer",
+      "word": "engineer",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-21",
+      "sense": {
+        "vi": "kỹ sư",
+        "def_en": "a person whose job is to design, build or repair machines, roads, buildings or other systems"
+      },
+      "phrase": {
+        "en": "software engineer",
+        "vi": "kỹ sư phần mềm"
+      },
+      "examples": [
+        {
+          "en": "My brother works as a civil engineer.",
+          "vi": "Anh trai tôi làm kỹ sư xây dựng."
+        },
+        {
+          "en": "The engineer designed a safer bridge.",
+          "vi": "Kỹ sư đã thiết kế một cây cầu an toàn hơn."
+        }
+      ],
+      "distractors": [
+        "artist",
+        "lawyer",
+        "chef"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "engineer",
+      "topics": [
+        "p3-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-enormous",
+      "word": "enormous",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-21",
+      "sense": {
+        "vi": "khổng lồ; vô cùng lớn",
+        "def_en": "extremely large in size or amount"
+      },
+      "phrase": {
+        "en": "enormous building",
+        "vi": "tòa nhà khổng lồ"
+      },
+      "examples": [
+        {
+          "en": "They live in an enormous house near the river.",
+          "vi": "Họ sống trong một ngôi nhà khổng lồ gần sông."
+        },
+        {
+          "en": "The project requires an enormous amount of time.",
+          "vi": "Dự án đòi hỏi một lượng thời gian rất lớn."
+        }
+      ],
+      "distractors": [
+        "tiny",
+        "narrow",
+        "ordinary"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "enormous",
+      "topics": [
+        "p3-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-enter",
+      "word": "enter",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-21",
+      "sense": {
+        "vi": "đi vào; nhập; tham gia",
+        "def_en": "to go or come into a place, or to put information into a computer"
+      },
+      "phrase": {
+        "en": "enter a room",
+        "vi": "bước vào phòng"
+      },
+      "examples": [
+        {
+          "en": "Please knock before you enter the office.",
+          "vi": "Vui lòng gõ cửa trước khi bước vào văn phòng."
+        },
+        {
+          "en": "You need to enter your name and email address.",
+          "vi": "Bạn cần nhập tên và địa chỉ email."
+        }
+      ],
+      "distractors": [
+        "leave",
+        "exit",
+        "remove"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "enter",
+      "topics": [
+        "p3-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-environment",
+      "word": "environment",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-21",
+      "sense": {
+        "vi": "môi trường; môi trường sống/làm việc",
+        "def_en": "the natural world, or the conditions in which people live or work"
+      },
+      "phrase": {
+        "en": "protect the environment",
+        "vi": "bảo vệ môi trường"
+      },
+      "examples": [
+        {
+          "en": "Everyone can do something to protect the environment.",
+          "vi": "Mọi người đều có thể làm điều gì đó để bảo vệ môi trường."
+        },
+        {
+          "en": "A quiet environment helps me concentrate.",
+          "vi": "Môi trường yên tĩnh giúp tôi tập trung."
+        }
+      ],
+      "distractors": [
+        "pollution",
+        "weather",
+        "industry"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "environment",
+      "topics": [
+        "p3-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-equipment",
+      "word": "equipment",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-21",
+      "sense": {
+        "vi": "thiết bị; dụng cụ",
+        "def_en": "the things that are needed for a particular activity or purpose"
+      },
+      "phrase": {
+        "en": "sports equipment",
+        "vi": "dụng cụ thể thao"
+      },
+      "examples": [
+        {
+          "en": "The school bought new sports equipment.",
+          "vi": "Trường học đã mua thiết bị thể thao mới."
+        },
+        {
+          "en": "Please check that all the equipment is ready.",
+          "vi": "Vui lòng kiểm tra xem tất cả thiết bị đã sẵn sàng chưa."
+        }
+      ],
+      "distractors": [
+        "furniture",
+        "clothing",
+        "food"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "equipment",
+      "topics": [
+        "p3-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-error",
+      "word": "error",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-21",
+      "sense": {
+        "vi": "lỗi; sai sót",
+        "def_en": "a mistake, especially one made when doing or calculating something"
+      },
+      "phrase": {
+        "en": "make an error",
+        "vi": "mắc lỗi"
+      },
+      "examples": [
+        {
+          "en": "There is an error in this address.",
+          "vi": "Có một lỗi trong địa chỉ này."
+        },
+        {
+          "en": "The computer showed an error message.",
+          "vi": "Máy tính hiển thị một thông báo lỗi."
+        }
+      ],
+      "distractors": [
+        "success",
+        "answer",
+        "improvement"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "error",
+      "topics": [
+        "p3-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-essay",
+      "word": "essay",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-21",
+      "sense": {
+        "vi": "bài luận",
+        "def_en": "a short piece of writing on a particular subject, usually for school or university"
+      },
+      "phrase": {
+        "en": "write an essay",
+        "vi": "viết bài luận"
+      },
+      "examples": [
+        {
+          "en": "We have to write an essay about our hometown.",
+          "vi": "Chúng tôi phải viết một bài luận về quê hương."
+        },
+        {
+          "en": "She spent the evening checking her essay.",
+          "vi": "Cô ấy dành cả buổi tối để kiểm tra bài luận."
+        }
+      ],
+      "distractors": [
+        "poem",
+        "conversation",
+        "headline"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "essay",
+      "topics": [
+        "p3-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-everyday",
+      "word": "everyday",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-21",
+      "sense": {
+        "vi": "thường ngày; hằng ngày",
+        "def_en": "ordinary and used or happening every day"
+      },
+      "phrase": {
+        "en": "everyday life",
+        "vi": "cuộc sống thường ngày"
+      },
+      "examples": [
+        {
+          "en": "These are useful expressions for everyday conversation.",
+          "vi": "Đây là những cách diễn đạt hữu ích trong giao tiếp hằng ngày."
+        },
+        {
+          "en": "The book describes everyday life in the village.",
+          "vi": "Cuốn sách mô tả cuộc sống thường ngày ở ngôi làng."
+        }
+      ],
+      "distractors": [
+        "unusual",
+        "rare",
+        "special"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "everyday",
+      "topics": [
+        "p3-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-everywhere",
+      "word": "everywhere",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-21",
+      "sense": {
+        "vi": "khắp nơi; mọi nơi",
+        "def_en": "in or to all places"
+      },
+      "phrase": {
+        "en": "look everywhere",
+        "vi": "tìm khắp nơi"
+      },
+      "examples": [
+        {
+          "en": "I looked everywhere for my keys.",
+          "vi": "Tôi tìm chìa khóa khắp nơi."
+        },
+        {
+          "en": "There are small cafés everywhere in this area.",
+          "vi": "Có những quán cà phê nhỏ ở khắp khu vực này."
+        }
+      ],
+      "distractors": [
+        "nowhere",
+        "somewhere",
+        "nearby"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "everywhere",
+      "topics": [
+        "p3-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-evidence",
+      "word": "evidence",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-21",
+      "sense": {
+        "vi": "bằng chứng; chứng cứ",
+        "def_en": "facts, signs or information that show whether something is true"
+      },
+      "phrase": {
+        "en": "clear evidence",
+        "vi": "bằng chứng rõ ràng"
+      },
+      "examples": [
+        {
+          "en": "The police found evidence near the building.",
+          "vi": "Cảnh sát tìm thấy bằng chứng gần tòa nhà."
+        },
+        {
+          "en": "There is no evidence that the story is true.",
+          "vi": "Không có bằng chứng nào cho thấy câu chuyện là thật."
+        }
+      ],
+      "distractors": [
+        "opinion",
+        "rumour",
+        "question"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "evidence",
+      "topics": [
+        "p3-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-exact",
+      "word": "exact",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-21",
+      "sense": {
+        "vi": "chính xác; đúng từng chi tiết",
+        "def_en": "completely correct in every detail"
+      },
+      "phrase": {
+        "en": "exact time",
+        "vi": "thời gian chính xác"
+      },
+      "examples": [
+        {
+          "en": "Do you know the exact time of the meeting?",
+          "vi": "Bạn có biết chính xác thời gian cuộc họp không?"
+        },
+        {
+          "en": "Please follow the exact instructions.",
+          "vi": "Vui lòng làm theo đúng các hướng dẫn."
+        }
+      ],
+      "distractors": [
+        "approximate",
+        "unclear",
+        "different"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "exact",
+      "topics": [
+        "p3-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-exactly",
+      "word": "exactly",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-21",
+      "sense": {
+        "vi": "chính xác; đúng như vậy",
+        "def_en": "used to emphasize that something is completely correct or to ask for precise information"
+      },
+      "phrase": {
+        "en": "exactly the same",
+        "vi": "hoàn toàn giống nhau"
+      },
+      "examples": [
+        {
+          "en": "That's exactly what I wanted to say.",
+          "vi": "Đó chính xác là điều tôi muốn nói."
+        },
+        {
+          "en": "What exactly happened yesterday?",
+          "vi": "Chính xác thì chuyện gì đã xảy ra hôm qua?"
+        }
+      ],
+      "distractors": [
+        "approximately",
+        "perhaps",
+        "rarely"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "exactly",
+      "topics": [
+        "p3-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-excellent",
+      "word": "excellent",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-21",
+      "sense": {
+        "vi": "xuất sắc; tuyệt vời",
+        "def_en": "extremely good"
+      },
+      "phrase": {
+        "en": "excellent result",
+        "vi": "kết quả xuất sắc"
+      },
+      "examples": [
+        {
+          "en": "She did an excellent job on the project.",
+          "vi": "Cô ấy đã làm rất tốt dự án."
+        },
+        {
+          "en": "The restaurant has excellent service.",
+          "vi": "Nhà hàng có dịch vụ tuyệt vời."
+        }
+      ],
+      "distractors": [
+        "terrible",
+        "ordinary",
+        "poor"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "excellent",
+      "topics": [
+        "p3-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-except",
+      "word": "except",
+      "pos": "prep.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-21",
+      "sense": {
+        "vi": "ngoại trừ; trừ ra",
+        "def_en": "not including a particular person or thing"
+      },
+      "phrase": {
+        "en": "everyone except me",
+        "vi": "mọi người ngoại trừ tôi"
+      },
+      "examples": [
+        {
+          "en": "The shop is open every day except Sunday.",
+          "vi": "Cửa hàng mở cửa mỗi ngày trừ Chủ nhật."
+        },
+        {
+          "en": "All the students passed except one.",
+          "vi": "Tất cả học sinh đều đỗ ngoại trừ một người."
+        }
+      ],
+      "distractors": [
+        "including",
+        "besides",
+        "along"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "except",
+      "topics": [
+        "p3-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-exist",
+      "word": "exist",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-21",
+      "sense": {
+        "vi": "tồn tại; hiện hữu",
+        "def_en": "to be real or present"
+      },
+      "phrase": {
+        "en": "still exist",
+        "vi": "vẫn tồn tại"
+      },
+      "examples": [
+        {
+          "en": "Some old buildings still exist in the town centre.",
+          "vi": "Một số tòa nhà cổ vẫn tồn tại ở trung tâm thị trấn."
+        },
+        {
+          "en": "Does life exist on other planets?",
+          "vi": "Liệu sự sống có tồn tại trên những hành tinh khác không?"
+        }
+      ],
+      "distractors": [
+        "disappear",
+        "vanish",
+        "destroy"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "exist",
+      "topics": [
+        "p3-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-expect",
+      "word": "expect",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-21",
+      "sense": {
+        "vi": "mong đợi; dự kiến",
+        "def_en": "to think that something will happen or that someone will do something"
+      },
+      "phrase": {
+        "en": "expect a reply",
+        "vi": "mong nhận được hồi âm"
+      },
+      "examples": [
+        {
+          "en": "I expect the bus to arrive soon.",
+          "vi": "Tôi dự kiến xe buýt sẽ sớm đến."
+        },
+        {
+          "en": "We didn't expect so many people at the event.",
+          "vi": "Chúng tôi không ngờ có nhiều người đến sự kiện như vậy."
+        }
+      ],
+      "distractors": [
+        "doubt",
+        "forget",
+        "refuse"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "expect",
+      "topics": [
+        "p3-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-experience",
+      "word": "experience",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-21",
+      "sense": {
+        "vi": "kinh nghiệm; trải nghiệm",
+        "def_en": "knowledge or skill gained by doing something, or an event that happens to you"
+      },
+      "phrase": {
+        "en": "work experience",
+        "vi": "kinh nghiệm làm việc"
+      },
+      "examples": [
+        {
+          "en": "She has five years of experience in teaching.",
+          "vi": "Cô ấy có năm năm kinh nghiệm giảng dạy."
+        },
+        {
+          "en": "Travelling alone was a new experience for me.",
+          "vi": "Du lịch một mình là một trải nghiệm mới đối với tôi."
+        }
+      ],
+      "distractors": [
+        "inexperience",
+        "theory",
+        "plan"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "experience",
+      "topics": [
+        "p3-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-experiment",
+      "word": "experiment",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-21",
+      "sense": {
+        "vi": "thí nghiệm; v. thử nghiệm",
+        "def_en": "a scientific test to discover something, or to try a new idea or method"
+      },
+      "phrase": {
+        "en": "carry out an experiment",
+        "vi": "tiến hành thí nghiệm"
+      },
+      "examples": [
+        {
+          "en": "The students carried out a simple science experiment.",
+          "vi": "Các học sinh tiến hành một thí nghiệm khoa học đơn giản."
+        },
+        {
+          "en": "We can experiment with different ways of learning.",
+          "vi": "Chúng ta có thể thử nghiệm những cách học khác nhau."
+        }
+      ],
+      "distractors": [
+        "guess",
+        "routine",
+        "conclusion"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "experiment",
+      "topics": [
+        "p3-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
