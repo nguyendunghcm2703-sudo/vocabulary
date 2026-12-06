@@ -1,0 +1,262 @@
+{
+  "pack": {
+    "id": "p3-02",
+    "dot": 3,
+    "title_vi": "Đồ đạc",
+    "words": [
+      "w-table",
+      "w-chair",
+      "w-bed",
+      "w-floor",
+      "w-wall",
+      "w-clock"
+    ],
+    "title_en": "Furniture",
+    "theme": {
+      "h": 30,
+      "e": "🪑"
+    }
+  },
+  "words": [
+    {
+      "id": "w-table",
+      "word": "table",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-02",
+      "sense": {
+        "vi": "cái bàn",
+        "def_en": "a piece of furniture with a flat top and legs"
+      },
+      "phrase": {
+        "en": "on the table",
+        "vi": "ở trên bàn"
+      },
+      "examples": [
+        {
+          "en": "The cup is on the table.",
+          "vi": "Cái tách ở trên bàn."
+        },
+        {
+          "en": "We eat dinner at the table.",
+          "vi": "Chúng tôi ăn tối ở bàn."
+        }
+      ],
+      "distractors": [
+        "chair",
+        "bed",
+        "town"
+      ],
+      "status": "draft",
+      "icon": "🪵",
+      "normalized_word": "table",
+      "topics": [
+        "p3-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-chair",
+      "word": "chair",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-02",
+      "sense": {
+        "vi": "cái ghế",
+        "def_en": "a seat for one person"
+      },
+      "phrase": {
+        "en": "a chair",
+        "vi": "một cái ghế"
+      },
+      "examples": [
+        {
+          "en": "Sit on the chair.",
+          "vi": "Hãy ngồi lên ghế."
+        },
+        {
+          "en": "There are four chairs at the table.",
+          "vi": "Có bốn cái ghế quanh bàn."
+        }
+      ],
+      "distractors": [
+        "table",
+        "bed",
+        "arm"
+      ],
+      "status": "draft",
+      "icon": "🪑",
+      "normalized_word": "chair",
+      "topics": [
+        "p3-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bed",
+      "word": "bed",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-02",
+      "sense": {
+        "vi": "cái giường",
+        "def_en": "a piece of furniture for sleeping"
+      },
+      "phrase": {
+        "en": "go to bed",
+        "vi": "đi ngủ"
+      },
+      "examples": [
+        {
+          "en": "I go to bed at ten.",
+          "vi": "Tôi đi ngủ lúc mười giờ."
+        },
+        {
+          "en": "The baby is in bed.",
+          "vi": "Em bé đang ở trên giường."
+        }
+      ],
+      "distractors": [
+        "table",
+        "chair",
+        "brother"
+      ],
+      "status": "draft",
+      "icon": "🛏️",
+      "normalized_word": "bed",
+      "topics": [
+        "p3-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-floor",
+      "word": "floor",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-02",
+      "sense": {
+        "vi": "sàn nhà",
+        "def_en": "the flat surface you walk on in a room"
+      },
+      "phrase": {
+        "en": "on the floor",
+        "vi": "trên sàn nhà"
+      },
+      "examples": [
+        {
+          "en": "The bag is on the floor.",
+          "vi": "Cái túi ở trên sàn."
+        },
+        {
+          "en": "The cat is on the floor.",
+          "vi": "Con mèo ở trên sàn."
+        }
+      ],
+      "distractors": [
+        "table",
+        "chair",
+        "restaurant"
+      ],
+      "status": "draft",
+      "icon": "🟫",
+      "normalized_word": "floor",
+      "topics": [
+        "p3-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wall",
+      "word": "wall",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-02",
+      "sense": {
+        "vi": "bức tường",
+        "def_en": "a side of a room or house"
+      },
+      "phrase": {
+        "en": "on the wall",
+        "vi": "trên tường"
+      },
+      "examples": [
+        {
+          "en": "There is a clock on the wall.",
+          "vi": "Có một cái đồng hồ trên tường."
+        },
+        {
+          "en": "The wall is white.",
+          "vi": "Bức tường màu trắng."
+        }
+      ],
+      "distractors": [
+        "table",
+        "chair",
+        "tea"
+      ],
+      "status": "draft",
+      "icon": "🧱",
+      "normalized_word": "wall",
+      "topics": [
+        "p3-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-clock",
+      "word": "clock",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-02",
+      "sense": {
+        "vi": "đồng hồ (treo tường, để bàn)",
+        "def_en": "a thing on a wall or table that shows the time"
+      },
+      "phrase": {
+        "en": "a clock",
+        "vi": "một cái đồng hồ"
+      },
+      "examples": [
+        {
+          "en": "The clock is on the wall.",
+          "vi": "Đồng hồ ở trên tường."
+        },
+        {
+          "en": "Look at the clock.",
+          "vi": "Hãy nhìn đồng hồ."
+        }
+      ],
+      "distractors": [
+        "table",
+        "chair",
+        "time"
+      ],
+      "status": "draft",
+      "icon": "🕰️",
+      "normalized_word": "clock",
+      "topics": [
+        "p3-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
