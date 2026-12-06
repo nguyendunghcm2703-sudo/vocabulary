@@ -1,0 +1,385 @@
+{
+  "pack": {
+    "id": "p2-09",
+    "dot": 2,
+    "title_vi": "Bữa sáng",
+    "words": [
+      "w-breakfast",
+      "w-bread",
+      "w-egg",
+      "w-milk",
+      "w-coffee",
+      "w-tea",
+      "w-eat",
+      "w-hungry",
+      "w-cup"
+    ],
+    "title_en": "Breakfast",
+    "theme": {
+      "h": 35,
+      "e": "🍳"
+    }
+  },
+  "words": [
+    {
+      "id": "w-breakfast",
+      "word": "breakfast",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-09",
+      "sense": {
+        "vi": "bữa sáng",
+        "def_en": "the first meal of the day"
+      },
+      "phrase": {
+        "en": "have breakfast",
+        "vi": "ăn sáng"
+      },
+      "examples": [
+        {
+          "en": "I have breakfast at seven.",
+          "vi": "Tôi ăn sáng lúc bảy giờ."
+        },
+        {
+          "en": "What do you have for breakfast?",
+          "vi": "Bạn ăn gì cho bữa sáng?"
+        }
+      ],
+      "distractors": [
+        "bread",
+        "egg",
+        "place"
+      ],
+      "status": "draft",
+      "icon": "🍳",
+      "normalized_word": "breakfast",
+      "topics": [
+        "p2-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bread",
+      "word": "bread",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-09",
+      "sense": {
+        "vi": "bánh mì",
+        "def_en": "a food made from flour and baked"
+      },
+      "phrase": {
+        "en": "a piece of bread",
+        "vi": "một lát bánh mì"
+      },
+      "examples": [
+        {
+          "en": "I eat bread for breakfast.",
+          "vi": "Tôi ăn bánh mì cho bữa sáng."
+        },
+        {
+          "en": "The bread is hot.",
+          "vi": "Bánh mì còn nóng."
+        }
+      ],
+      "distractors": [
+        "breakfast",
+        "egg",
+        "week"
+      ],
+      "status": "draft",
+      "icon": "🍞",
+      "normalized_word": "bread",
+      "topics": [
+        "p2-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-egg",
+      "word": "egg",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-09",
+      "sense": {
+        "vi": "quả trứng",
+        "def_en": "a food that comes from a chicken"
+      },
+      "phrase": {
+        "en": "two eggs",
+        "vi": "hai quả trứng"
+      },
+      "examples": [
+        {
+          "en": "I have two eggs for breakfast.",
+          "vi": "Tôi ăn hai quả trứng cho bữa sáng."
+        },
+        {
+          "en": "The egg is on the table.",
+          "vi": "Quả trứng ở trên bàn."
+        }
+      ],
+      "distractors": [
+        "breakfast",
+        "bread",
+        "bathroom"
+      ],
+      "status": "draft",
+      "icon": "🥚",
+      "normalized_word": "egg",
+      "topics": [
+        "p2-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-milk",
+      "word": "milk",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-09",
+      "sense": {
+        "vi": "sữa",
+        "def_en": "a white drink from cows"
+      },
+      "phrase": {
+        "en": "a glass of milk",
+        "vi": "một ly sữa"
+      },
+      "examples": [
+        {
+          "en": "The baby drinks milk.",
+          "vi": "Em bé uống sữa."
+        },
+        {
+          "en": "I have milk in my coffee.",
+          "vi": "Tôi cho sữa vào cà phê."
+        }
+      ],
+      "distractors": [
+        "breakfast",
+        "bread",
+        "minute"
+      ],
+      "status": "draft",
+      "icon": "🥛",
+      "normalized_word": "milk",
+      "topics": [
+        "p2-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-coffee",
+      "word": "coffee",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-09",
+      "sense": {
+        "vi": "cà phê",
+        "def_en": "a hot brown drink"
+      },
+      "phrase": {
+        "en": "a cup of coffee",
+        "vi": "một tách cà phê"
+      },
+      "examples": [
+        {
+          "en": "I drink coffee in the morning.",
+          "vi": "Tôi uống cà phê vào buổi sáng."
+        },
+        {
+          "en": "He likes coffee with milk.",
+          "vi": "Anh ấy thích cà phê sữa."
+        }
+      ],
+      "distractors": [
+        "breakfast",
+        "bread",
+        "garden"
+      ],
+      "status": "draft",
+      "icon": "☕",
+      "normalized_word": "coffee",
+      "topics": [
+        "p2-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tea",
+      "word": "tea",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-09",
+      "sense": {
+        "vi": "trà",
+        "def_en": "a hot drink made with leaves"
+      },
+      "phrase": {
+        "en": "a cup of tea",
+        "vi": "một tách trà"
+      },
+      "examples": [
+        {
+          "en": "My mother drinks tea.",
+          "vi": "Mẹ tôi uống trà."
+        },
+        {
+          "en": "Tea or coffee?",
+          "vi": "Trà hay cà phê?"
+        }
+      ],
+      "distractors": [
+        "breakfast",
+        "bread",
+        "baby"
+      ],
+      "status": "draft",
+      "icon": "🍵",
+      "normalized_word": "tea",
+      "topics": [
+        "p2-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-eat",
+      "word": "eat",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-09",
+      "sense": {
+        "vi": "ăn",
+        "def_en": "to put food in your mouth and swallow it"
+      },
+      "phrase": {
+        "en": "eat breakfast",
+        "vi": "ăn sáng"
+      },
+      "examples": [
+        {
+          "en": "We eat dinner at seven.",
+          "vi": "Chúng tôi ăn tối lúc bảy giờ."
+        },
+        {
+          "en": "Do you eat fish?",
+          "vi": "Bạn có ăn cá không?"
+        }
+      ],
+      "distractors": [
+        "cook",
+        "drink",
+        "wear"
+      ],
+      "status": "draft",
+      "icon": "🍽️",
+      "normalized_word": "eat",
+      "topics": [
+        "p2-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hungry",
+      "word": "hungry",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-09",
+      "sense": {
+        "vi": "đói",
+        "def_en": "wanting to eat"
+      },
+      "phrase": {
+        "en": "I am hungry",
+        "vi": "tôi đói"
+      },
+      "examples": [
+        {
+          "en": "I am hungry. I want lunch.",
+          "vi": "Tôi đói. Tôi muốn ăn trưa."
+        },
+        {
+          "en": "The baby is hungry.",
+          "vi": "Em bé đói."
+        }
+      ],
+      "distractors": [
+        "red",
+        "white",
+        "yellow"
+      ],
+      "status": "draft",
+      "icon": "😋",
+      "normalized_word": "hungry",
+      "topics": [
+        "p2-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cup",
+      "word": "cup",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-09",
+      "sense": {
+        "vi": "cái tách",
+        "def_en": "a small container for tea or coffee"
+      },
+      "phrase": {
+        "en": "a cup of tea",
+        "vi": "một tách trà"
+      },
+      "examples": [
+        {
+          "en": "I have a cup of coffee.",
+          "vi": "Tôi uống một tách cà phê."
+        },
+        {
+          "en": "The cup is on the table.",
+          "vi": "Cái tách ở trên bàn."
+        }
+      ],
+      "distractors": [
+        "breakfast",
+        "bread",
+        "park"
+      ],
+      "status": "draft",
+      "icon": "🥤",
+      "normalized_word": "cup",
+      "topics": [
+        "p2-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
