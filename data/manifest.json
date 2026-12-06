@@ -2457,6 +2457,40 @@
       },
       "file": "packs/p3-29.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-30",
+      "dot": 3,
+      "title_vi": "Công việc, học tập và xã hội",
+      "title_en": "Work, Learning & Society",
+      "words": [
+        "w-lucky",
+        "w-mail",
+        "w-major",
+        "w-male",
+        "w-manage",
+        "w-manager",
+        "w-manner",
+        "w-mark",
+        "w-marry",
+        "w-material",
+        "w-mathematics",
+        "w-maths",
+        "w-matter",
+        "w-media",
+        "w-medical",
+        "w-medicine",
+        "w-memory",
+        "w-mention",
+        "w-metal",
+        "w-method"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-30.json",
+      "word_count": 20
     }
   ],
   "total_words": 1159
