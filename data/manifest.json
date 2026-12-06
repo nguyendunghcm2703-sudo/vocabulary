@@ -2049,7 +2049,41 @@
       },
       "file": "packs/p3-17.json",
       "word_count": 22
+    },
+    {
+      "id": "p3-18",
+      "dot": 3,
+      "title_vi": "Thông tin, quyết định và cuộc sống",
+      "title_en": "Information, Decisions & Life",
+      "words": [
+        "w-daily",
+        "w-danger",
+        "w-data",
+        "w-dead",
+        "w-deal",
+        "w-death",
+        "w-decision",
+        "w-deep",
+        "w-definitely",
+        "w-degree",
+        "w-dentist",
+        "w-department",
+        "w-depend",
+        "w-desert",
+        "w-designer",
+        "w-dessert",
+        "w-destroy",
+        "w-detective",
+        "w-develop",
+        "w-device"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-18.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1079
+  "total_words": 1099
 }
