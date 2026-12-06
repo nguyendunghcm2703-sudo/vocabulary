@@ -1048,6 +1048,40 @@
       },
       "file": "packs/p2-29.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-30",
+      "dot": 2,
+      "title_vi": "Danh sách, thời gian và cuộc sống",
+      "title_en": "Lists, Time & Everyday Life",
+      "words": [
+        "w-lion",
+        "w-list",
+        "w-mile",
+        "w-million",
+        "w-minute",
+        "w-miss",
+        "w-mistake",
+        "w-model",
+        "w-modern",
+        "w-moment",
+        "w-monday",
+        "w-money",
+        "w-mouse",
+        "w-move",
+        "w-movie",
+        "w-museum",
+        "w-music",
+        "w-name",
+        "w-natural",
+        "w-neighbour"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "📘"
+      },
+      "file": "packs/p2-30.json",
+      "word_count": 20
     }
   ]
 }
