@@ -1,0 +1,344 @@
+{
+  "pack": {
+    "id": "p3-01",
+    "dot": 3,
+    "title_vi": "Trong nhà",
+    "words": [
+      "w-house",
+      "w-home",
+      "w-room",
+      "w-bedroom",
+      "w-bathroom",
+      "w-kitchen",
+      "w-door",
+      "w-window"
+    ],
+    "title_en": "Inside the house",
+    "theme": {
+      "h": 200,
+      "e": "🏠"
+    }
+  },
+  "words": [
+    {
+      "id": "w-house",
+      "word": "house",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-01",
+      "sense": {
+        "vi": "ngôi nhà",
+        "def_en": "a building where people live"
+      },
+      "phrase": {
+        "en": "a big house",
+        "vi": "một ngôi nhà lớn"
+      },
+      "examples": [
+        {
+          "en": "We live in a small house.",
+          "vi": "Chúng tôi sống trong một ngôi nhà nhỏ."
+        },
+        {
+          "en": "My house has a garden.",
+          "vi": "Nhà tôi có một khu vườn."
+        }
+      ],
+      "distractors": [
+        "door",
+        "window",
+        "meal"
+      ],
+      "status": "draft",
+      "icon": "🏠",
+      "normalized_word": "house",
+      "topics": [
+        "p3-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-home",
+      "word": "home",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-01",
+      "sense": {
+        "vi": "nhà (nơi mình sống)",
+        "def_en": "the place where you live"
+      },
+      "phrase": {
+        "en": "at home",
+        "vi": "ở nhà"
+      },
+      "examples": [
+        {
+          "en": "I am at home today.",
+          "vi": "Hôm nay tôi ở nhà."
+        },
+        {
+          "en": "I go home at six.",
+          "vi": "Tôi về nhà lúc sáu giờ."
+        }
+      ],
+      "distractors": [
+        "room",
+        "bedroom",
+        "face"
+      ],
+      "status": "draft",
+      "icon": "🏡",
+      "normalized_word": "home",
+      "topics": [
+        "p3-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-room",
+      "word": "room",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-01",
+      "sense": {
+        "vi": "căn phòng",
+        "def_en": "a part of a house with walls and a door"
+      },
+      "phrase": {
+        "en": "my room",
+        "vi": "phòng của tôi"
+      },
+      "examples": [
+        {
+          "en": "My room is small.",
+          "vi": "Phòng của tôi nhỏ."
+        },
+        {
+          "en": "There are four rooms in the house.",
+          "vi": "Ngôi nhà có bốn phòng."
+        }
+      ],
+      "distractors": [
+        "home",
+        "door",
+        "clock"
+      ],
+      "status": "draft",
+      "icon": "🚪",
+      "normalized_word": "room",
+      "topics": [
+        "p3-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bedroom",
+      "word": "bedroom",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-01",
+      "sense": {
+        "vi": "phòng ngủ",
+        "def_en": "a room where you sleep"
+      },
+      "phrase": {
+        "en": "my bedroom",
+        "vi": "phòng ngủ của tôi"
+      },
+      "examples": [
+        {
+          "en": "I sleep in my bedroom.",
+          "vi": "Tôi ngủ trong phòng ngủ."
+        },
+        {
+          "en": "The house has two bedrooms.",
+          "vi": "Ngôi nhà có hai phòng ngủ."
+        }
+      ],
+      "distractors": [
+        "home",
+        "door",
+        "weekend"
+      ],
+      "status": "draft",
+      "icon": "🛏️",
+      "normalized_word": "bedroom",
+      "topics": [
+        "p3-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bathroom",
+      "word": "bathroom",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-01",
+      "sense": {
+        "vi": "phòng tắm",
+        "def_en": "a room where you wash"
+      },
+      "phrase": {
+        "en": "the bathroom",
+        "vi": "phòng tắm"
+      },
+      "examples": [
+        {
+          "en": "The bathroom is next to the bedroom.",
+          "vi": "Phòng tắm ở cạnh phòng ngủ."
+        },
+        {
+          "en": "I wash my face in the bathroom.",
+          "vi": "Tôi rửa mặt trong phòng tắm."
+        }
+      ],
+      "distractors": [
+        "home",
+        "door",
+        "father"
+      ],
+      "status": "draft",
+      "icon": "🚿",
+      "normalized_word": "bathroom",
+      "topics": [
+        "p3-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-kitchen",
+      "word": "kitchen",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-01",
+      "sense": {
+        "vi": "nhà bếp",
+        "def_en": "a room where you cook"
+      },
+      "phrase": {
+        "en": "in the kitchen",
+        "vi": "trong bếp"
+      },
+      "examples": [
+        {
+          "en": "My mother is in the kitchen.",
+          "vi": "Mẹ tôi ở trong bếp."
+        },
+        {
+          "en": "We eat breakfast in the kitchen.",
+          "vi": "Chúng tôi ăn sáng trong bếp."
+        }
+      ],
+      "distractors": [
+        "home",
+        "door",
+        "bottle"
+      ],
+      "status": "draft",
+      "icon": "🍳",
+      "normalized_word": "kitchen",
+      "topics": [
+        "p3-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-door",
+      "word": "door",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-01",
+      "sense": {
+        "vi": "cửa ra vào",
+        "def_en": "the part you open to go in or out of a room"
+      },
+      "phrase": {
+        "en": "open the door",
+        "vi": "mở cửa"
+      },
+      "examples": [
+        {
+          "en": "Please open the door.",
+          "vi": "Làm ơn mở cửa."
+        },
+        {
+          "en": "There is a woman at the door.",
+          "vi": "Có một người phụ nữ ở cửa."
+        }
+      ],
+      "distractors": [
+        "house",
+        "home",
+        "tea"
+      ],
+      "status": "draft",
+      "icon": "🚪",
+      "normalized_word": "door",
+      "topics": [
+        "p3-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-window",
+      "word": "window",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-01",
+      "sense": {
+        "vi": "cửa sổ",
+        "def_en": "an opening in a wall with glass"
+      },
+      "phrase": {
+        "en": "open the window",
+        "vi": "mở cửa sổ"
+      },
+      "examples": [
+        {
+          "en": "Open the window, please.",
+          "vi": "Làm ơn mở cửa sổ."
+        },
+        {
+          "en": "I look out of the window.",
+          "vi": "Tôi nhìn ra ngoài cửa sổ."
+        }
+      ],
+      "distractors": [
+        "house",
+        "home",
+        "son"
+      ],
+      "status": "draft",
+      "icon": "🪟",
+      "normalized_word": "window",
+      "topics": [
+        "p3-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
