@@ -1285,6 +1285,40 @@
       },
       "file": "packs/p2-36.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-37",
+      "dot": 2,
+      "title_vi": "Giao tiếp, kỹ năng và sinh hoạt",
+      "title_en": "Communication, Skills & Daily Life",
+      "words": [
+        "w-share",
+        "w-sheep",
+        "w-shopping",
+        "w-short",
+        "w-should",
+        "w-show",
+        "w-shower",
+        "w-sick",
+        "w-similar",
+        "w-sing",
+        "w-singer",
+        "w-sit",
+        "w-situation",
+        "w-sixteen",
+        "w-sixty",
+        "w-skill",
+        "w-skirt",
+        "w-sleep",
+        "w-slow",
+        "w-small"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "📘"
+      },
+      "file": "packs/p2-37.json",
+      "word_count": 20
     }
   ]
 }
