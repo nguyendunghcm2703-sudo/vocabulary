@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-32",
+    "dot": 2,
+    "title_vi": "Sở thích, hoạt động và sinh hoạt",
+    "title_en": "Interests, Activities & Daily Life",
+    "words": [
+      "w-piano",
+      "w-picture",
+      "w-piece",
+      "w-pig",
+      "w-pink",
+      "w-pizza",
+      "w-plan",
+      "w-plane",
+      "w-plant",
+      "w-player",
+      "w-please",
+      "w-point",
+      "w-police",
+      "w-pool",
+      "w-poor",
+      "w-popular",
+      "w-positive",
+      "w-possible",
+      "w-post",
+      "w-potato"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-piano",
+      "word": "piano",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-32",
+      "sense": {
+        "vi": "đàn piano",
+        "def_en": "a large musical instrument with black and white keys"
+      },
+      "phrase": {
+        "en": "play the piano",
+        "vi": "chơi đàn piano"
+      },
+      "examples": [
+        {
+          "en": "My daughter is learning to play the piano.",
+          "vi": "Con gái tôi đang học chơi đàn piano."
+        },
+        {
+          "en": "There is a piano in the music room.",
+          "vi": "Có một cây đàn piano trong phòng nhạc."
+        }
+      ],
+      "distractors": [
+        "guitar",
+        "violin",
+        "drum"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "piano",
+      "topics": [
+        "p2-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-picture",
+      "word": "picture",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-32",
+      "sense": {
+        "vi": "bức tranh; hình ảnh",
+        "def_en": "a drawing, painting or photograph"
+      },
+      "phrase": {
+        "en": "take a picture",
+        "vi": "chụp ảnh"
+      },
+      "examples": [
+        {
+          "en": "I took a picture of the garden.",
+          "vi": "Tôi chụp một bức ảnh khu vườn."
+        },
+        {
+          "en": "The picture is hanging on the wall.",
+          "vi": "Bức tranh đang treo trên tường."
+        }
+      ],
+      "distractors": [
+        "letter",
+        "list",
+        "map"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "picture",
+      "topics": [
+        "p2-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-piece",
+      "word": "piece",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-32",
+      "sense": {
+        "vi": "mảnh; miếng; phần",
+        "def_en": "a part of something, or an individual item"
+      },
+      "phrase": {
+        "en": "a piece of cake",
+        "vi": "một miếng bánh"
+      },
+      "examples": [
+        {
+          "en": "Would you like another piece of bread?",
+          "vi": "Bạn có muốn thêm một miếng bánh mì không?"
+        },
+        {
+          "en": "I need a piece of paper.",
+          "vi": "Tôi cần một tờ giấy."
+        }
+      ],
+      "distractors": [
+        "whole",
+        "group",
+        "pair"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "piece",
+      "topics": [
+        "p2-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pig",
+      "word": "pig",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-32",
+      "sense": {
+        "vi": "con lợn; con heo",
+        "def_en": "a farm animal with a short nose and a round body"
+      },
+      "phrase": {
+        "en": "a baby pig",
+        "vi": "một con lợn con"
+      },
+      "examples": [
+        {
+          "en": "The pig is eating in the field.",
+          "vi": "Con lợn đang ăn ở ngoài đồng."
+        },
+        {
+          "en": "They keep pigs on the farm.",
+          "vi": "Họ nuôi lợn trong trang trại."
+        }
+      ],
+      "distractors": [
+        "sheep",
+        "horse",
+        "lion"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pig",
+      "topics": [
+        "p2-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pink",
+      "word": "pink",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-32",
+      "sense": {
+        "vi": "màu hồng",
+        "def_en": "having a pale red colour"
+      },
+      "phrase": {
+        "en": "a pink shirt",
+        "vi": "một chiếc áo màu hồng"
+      },
+      "examples": [
+        {
+          "en": "She wore a pink dress.",
+          "vi": "Cô ấy mặc một chiếc váy màu hồng."
+        },
+        {
+          "en": "The flowers are bright pink.",
+          "vi": "Những bông hoa có màu hồng đậm."
+        }
+      ],
+      "distractors": [
+        "purple",
+        "brown",
+        "grey"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pink",
+      "topics": [
+        "p2-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pizza",
+      "word": "pizza",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-32",
+      "sense": {
+        "vi": "bánh pizza",
+        "def_en": "a flat round dish of bread covered with cheese, tomato and other food"
+      },
+      "phrase": {
+        "en": "order a pizza",
+        "vi": "gọi một chiếc pizza"
+      },
+      "examples": [
+        {
+          "en": "We ordered pizza for dinner.",
+          "vi": "Chúng tôi gọi pizza cho bữa tối."
+        },
+        {
+          "en": "Would you like a slice of pizza?",
+          "vi": "Bạn có muốn một miếng pizza không?"
+        }
+      ],
+      "distractors": [
+        "soup",
+        "salad",
+        "sandwich"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pizza",
+      "topics": [
+        "p2-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-plan",
+      "word": "plan",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-32",
+      "sense": {
+        "vi": "kế hoạch; lên kế hoạch",
+        "def_en": "an idea or set of actions for doing something"
+      },
+      "phrase": {
+        "en": "make a plan",
+        "vi": "lập kế hoạch"
+      },
+      "examples": [
+        {
+          "en": "We need a plan for the weekend.",
+          "vi": "Chúng ta cần một kế hoạch cho cuối tuần."
+        },
+        {
+          "en": "I plan to visit my family next month.",
+          "vi": "Tôi dự định thăm gia đình vào tháng tới."
+        }
+      ],
+      "distractors": [
+        "accident",
+        "mistake",
+        "memory"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "plan",
+      "topics": [
+        "p2-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-plane",
+      "word": "plane",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-32",
+      "sense": {
+        "vi": "máy bay",
+        "def_en": "a vehicle that flies and carries people or goods"
+      },
+      "phrase": {
+        "en": "by plane",
+        "vi": "bằng máy bay"
+      },
+      "examples": [
+        {
+          "en": "Our plane landed on time.",
+          "vi": "Máy bay của chúng tôi hạ cánh đúng giờ."
+        },
+        {
+          "en": "I've never travelled by plane.",
+          "vi": "Tôi chưa từng đi máy bay."
+        }
+      ],
+      "distractors": [
+        "train",
+        "boat",
+        "bicycle"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "plane",
+      "topics": [
+        "p2-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-plant",
+      "word": "plant",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-32",
+      "sense": {
+        "vi": "cây; trồng cây",
+        "def_en": "a living thing that grows in the ground, or to put it in the ground"
+      },
+      "phrase": {
+        "en": "water the plants",
+        "vi": "tưới cây"
+      },
+      "examples": [
+        {
+          "en": "This plant needs more sunlight.",
+          "vi": "Cây này cần thêm ánh nắng."
+        },
+        {
+          "en": "We planted two trees in the garden.",
+          "vi": "Chúng tôi trồng hai cây trong vườn."
+        }
+      ],
+      "distractors": [
+        "animal",
+        "stone",
+        "machine"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "plant",
+      "topics": [
+        "p2-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-player",
+      "word": "player",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-32",
+      "sense": {
+        "vi": "người chơi; cầu thủ",
+        "def_en": "a person who takes part in a game or sport"
+      },
+      "phrase": {
+        "en": "a football player",
+        "vi": "một cầu thủ bóng đá"
+      },
+      "examples": [
+        {
+          "en": "He is a good football player.",
+          "vi": "Anh ấy là một cầu thủ bóng đá giỏi."
+        },
+        {
+          "en": "Each player has a number.",
+          "vi": "Mỗi cầu thủ có một số áo."
+        }
+      ],
+      "distractors": [
+        "spectator",
+        "coach",
+        "referee"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "player",
+      "topics": [
+        "p2-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-please",
+      "word": "please",
+      "pos": "exclam.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-32",
+      "sense": {
+        "vi": "làm ơn; vui lòng",
+        "def_en": "used to make a request more polite"
+      },
+      "phrase": {
+        "en": "Could you help me, please?",
+        "vi": "Bạn có thể giúp tôi được không?"
+      },
+      "examples": [
+        {
+          "en": "Please close the door.",
+          "vi": "Vui lòng đóng cửa."
+        },
+        {
+          "en": "Could you speak more slowly, please?",
+          "vi": "Bạn có thể nói chậm hơn được không?"
+        }
+      ],
+      "distractors": [
+        "sorry",
+        "goodbye",
+        "never"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "please",
+      "topics": [
+        "p2-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-point",
+      "word": "point",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-32",
+      "sense": {
+        "vi": "điểm; ý; chỉ",
+        "def_en": "an idea, fact or detail, or to show something with your finger"
+      },
+      "phrase": {
+        "en": "the main point",
+        "vi": "ý chính"
+      },
+      "examples": [
+        {
+          "en": "You made a very good point.",
+          "vi": "Bạn đã nêu một ý rất hay."
+        },
+        {
+          "en": "She pointed to the map.",
+          "vi": "Cô ấy chỉ vào bản đồ."
+        }
+      ],
+      "distractors": [
+        "circle",
+        "colour",
+        "sound"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "point",
+      "topics": [
+        "p2-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-police",
+      "word": "police",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-32",
+      "sense": {
+        "vi": "cảnh sát",
+        "def_en": "the people whose job is to keep people safe and enforce the law"
+      },
+      "phrase": {
+        "en": "call the police",
+        "vi": "gọi cảnh sát"
+      },
+      "examples": [
+        {
+          "en": "The police arrived quickly.",
+          "vi": "Cảnh sát đã đến nhanh chóng."
+        },
+        {
+          "en": "He wants to work for the police.",
+          "vi": "Anh ấy muốn làm việc trong ngành cảnh sát."
+        }
+      ],
+      "distractors": [
+        "nurse",
+        "farmer",
+        "teacher"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "police",
+      "topics": [
+        "p2-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pool",
+      "word": "pool",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-32",
+      "sense": {
+        "vi": "hồ bơi; bể bơi",
+        "def_en": "a place filled with water for swimming"
+      },
+      "phrase": {
+        "en": "swimming pool",
+        "vi": "hồ bơi"
+      },
+      "examples": [
+        {
+          "en": "The children are playing in the pool.",
+          "vi": "Bọn trẻ đang chơi trong hồ bơi."
+        },
+        {
+          "en": "Our hotel has an outdoor pool.",
+          "vi": "Khách sạn của chúng tôi có hồ bơi ngoài trời."
+        }
+      ],
+      "distractors": [
+        "garden",
+        "museum",
+        "station"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pool",
+      "topics": [
+        "p2-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-poor",
+      "word": "poor",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-32",
+      "sense": {
+        "vi": "nghèo; kém",
+        "def_en": "having little money, or not good in quality"
+      },
+      "phrase": {
+        "en": "poor health",
+        "vi": "sức khỏe kém"
+      },
+      "examples": [
+        {
+          "en": "The family was poor but happy.",
+          "vi": "Gia đình đó nghèo nhưng hạnh phúc."
+        },
+        {
+          "en": "The road is in poor condition.",
+          "vi": "Con đường đang trong tình trạng kém."
+        }
+      ],
+      "distractors": [
+        "rich",
+        "wealthy",
+        "expensive"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "poor",
+      "topics": [
+        "p2-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-popular",
+      "word": "popular",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-32",
+      "sense": {
+        "vi": "phổ biến; được yêu thích",
+        "def_en": "liked or enjoyed by many people"
+      },
+      "phrase": {
+        "en": "popular music",
+        "vi": "nhạc phổ biến"
+      },
+      "examples": [
+        {
+          "en": "Football is popular in many countries.",
+          "vi": "Bóng đá phổ biến ở nhiều quốc gia."
+        },
+        {
+          "en": "This is a popular place for tourists.",
+          "vi": "Đây là địa điểm được du khách yêu thích."
+        }
+      ],
+      "distractors": [
+        "unknown",
+        "unusual",
+        "unpopular"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "popular",
+      "topics": [
+        "p2-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-positive",
+      "word": "positive",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-32",
+      "sense": {
+        "vi": "tích cực; khẳng định",
+        "def_en": "showing hope or confidence, or saying that something is present"
+      },
+      "phrase": {
+        "en": "a positive answer",
+        "vi": "một câu trả lời khẳng định"
+      },
+      "examples": [
+        {
+          "en": "Try to keep a positive attitude.",
+          "vi": "Hãy cố gắng giữ thái độ tích cực."
+        },
+        {
+          "en": "The test gave a positive result.",
+          "vi": "Xét nghiệm cho kết quả dương tính."
+        }
+      ],
+      "distractors": [
+        "negative",
+        "uncertain",
+        "false"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "positive",
+      "topics": [
+        "p2-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-possible",
+      "word": "possible",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-32",
+      "sense": {
+        "vi": "có thể; khả thi",
+        "def_en": "able to happen or be done"
+      },
+      "phrase": {
+        "en": "as soon as possible",
+        "vi": "sớm nhất có thể"
+      },
+      "examples": [
+        {
+          "en": "Is it possible to change the date?",
+          "vi": "Có thể thay đổi ngày không?"
+        },
+        {
+          "en": "We will reply as soon as possible.",
+          "vi": "Chúng tôi sẽ trả lời sớm nhất có thể."
+        }
+      ],
+      "distractors": [
+        "impossible",
+        "unlikely",
+        "unable"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "possible",
+      "topics": [
+        "p2-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-post",
+      "word": "post",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-32",
+      "sense": {
+        "vi": "bưu điện; gửi thư; đăng bài",
+        "def_en": "the public system for sending letters and packages, or to send something"
+      },
+      "phrase": {
+        "en": "send it by post",
+        "vi": "gửi nó qua đường bưu điện"
+      },
+      "examples": [
+        {
+          "en": "I need to post this letter today.",
+          "vi": "Hôm nay tôi cần gửi lá thư này."
+        },
+        {
+          "en": "The post arrives every morning.",
+          "vi": "Thư từ được chuyển đến mỗi sáng."
+        }
+      ],
+      "distractors": [
+        "email",
+        "phone call",
+        "meeting"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "post",
+      "topics": [
+        "p2-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-potato",
+      "word": "potato",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-32",
+      "sense": {
+        "vi": "khoai tây",
+        "def_en": "a round underground vegetable that is used as food"
+      },
+      "phrase": {
+        "en": "mashed potatoes",
+        "vi": "khoai tây nghiền"
+      },
+      "examples": [
+        {
+          "en": "Would you like potatoes with your fish?",
+          "vi": "Bạn có muốn ăn khoai tây cùng cá không?"
+        },
+        {
+          "en": "I bought a bag of potatoes.",
+          "vi": "Tôi mua một túi khoai tây."
+        }
+      ],
+      "distractors": [
+        "tomato",
+        "onion",
+        "apple"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "potato",
+      "topics": [
+        "p2-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
