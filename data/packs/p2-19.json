@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-19",
+    "dot": 2,
+    "title_vi": "Giao tiếp và đời sống",
+    "title_en": "Communication and everyday life",
+    "words": [
+      "w-common",
+      "w-company",
+      "w-complete",
+      "w-concert",
+      "w-conversation",
+      "w-cool",
+      "w-correct",
+      "w-cost",
+      "w-could",
+      "w-course",
+      "w-cow",
+      "w-cream",
+      "w-create",
+      "w-culture",
+      "w-cut",
+      "w-dance",
+      "w-dark",
+      "w-date",
+      "w-daughter",
+      "w-delicious"
+    ],
+    "theme": {
+      "h": 155,
+      "e": "💬"
+    }
+  },
+  "words": [
+    {
+      "id": "w-common",
+      "word": "common",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-19",
+      "sense": {
+        "vi": "phổ biến; thông thường",
+        "def_en": "happening often or found in many places"
+      },
+      "phrase": {
+        "en": "a common problem",
+        "vi": "một vấn đề phổ biến"
+      },
+      "examples": [
+        {
+          "en": "This is a common mistake.",
+          "vi": "Đây là một lỗi thường gặp."
+        },
+        {
+          "en": "English is a common language for travel.",
+          "vi": "Tiếng Anh là ngôn ngữ phổ biến khi đi du lịch."
+        }
+      ],
+      "distractors": [
+        "rare",
+        "special",
+        "unusual"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "common",
+      "topics": [
+        "p2-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-company",
+      "word": "company",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-19",
+      "sense": {
+        "vi": "công ty",
+        "def_en": "an organization that sells goods or provides services"
+      },
+      "phrase": {
+        "en": "work for a company",
+        "vi": "làm việc cho một công ty"
+      },
+      "examples": [
+        {
+          "en": "She works for a small company.",
+          "vi": "Cô ấy làm việc cho một công ty nhỏ."
+        },
+        {
+          "en": "The company has an office in Hanoi.",
+          "vi": "Công ty có một văn phòng ở Hà Nội."
+        }
+      ],
+      "distractors": [
+        "school",
+        "hospital",
+        "village"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "company",
+      "topics": [
+        "p2-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-complete",
+      "word": "complete",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-19",
+      "sense": {
+        "vi": "hoàn thành",
+        "def_en": "to finish doing or making something"
+      },
+      "phrase": {
+        "en": "complete a task",
+        "vi": "hoàn thành một nhiệm vụ"
+      },
+      "examples": [
+        {
+          "en": "I need to complete this report today.",
+          "vi": "Tôi cần hoàn thành báo cáo này hôm nay."
+        },
+        {
+          "en": "Have you completed your homework?",
+          "vi": "Bạn đã làm xong bài tập về nhà chưa?"
+        }
+      ],
+      "distractors": [
+        "start",
+        "forget",
+        "borrow"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "complete",
+      "topics": [
+        "p2-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-concert",
+      "word": "concert",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-19",
+      "sense": {
+        "vi": "buổi hòa nhạc",
+        "def_en": "a public performance of music"
+      },
+      "phrase": {
+        "en": "go to a concert",
+        "vi": "đi xem hòa nhạc"
+      },
+      "examples": [
+        {
+          "en": "We went to a concert last Saturday.",
+          "vi": "Chúng tôi đã đi xem hòa nhạc vào thứ Bảy tuần trước."
+        },
+        {
+          "en": "The concert starts at eight.",
+          "vi": "Buổi hòa nhạc bắt đầu lúc tám giờ."
+        }
+      ],
+      "distractors": [
+        "lesson",
+        "meeting",
+        "match"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "concert",
+      "topics": [
+        "p2-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-conversation",
+      "word": "conversation",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-19",
+      "sense": {
+        "vi": "cuộc trò chuyện",
+        "def_en": "an informal talk between two or more people"
+      },
+      "phrase": {
+        "en": "have a conversation",
+        "vi": "trò chuyện"
+      },
+      "examples": [
+        {
+          "en": "I had a short conversation with my neighbour.",
+          "vi": "Tôi đã trò chuyện một lát với hàng xóm."
+        },
+        {
+          "en": "We had a long conversation about work.",
+          "vi": "Chúng tôi đã có một cuộc trò chuyện dài về công việc."
+        }
+      ],
+      "distractors": [
+        "message",
+        "letter",
+        "announcement"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "conversation",
+      "topics": [
+        "p2-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cool",
+      "word": "cool",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-19",
+      "sense": {
+        "vi": "mát; dễ chịu",
+        "def_en": "slightly cold in a pleasant way"
+      },
+      "phrase": {
+        "en": "cool weather",
+        "vi": "thời tiết mát mẻ"
+      },
+      "examples": [
+        {
+          "en": "It is cool outside this morning.",
+          "vi": "Sáng nay bên ngoài trời mát."
+        },
+        {
+          "en": "The room feels cool after the rain.",
+          "vi": "Căn phòng có cảm giác mát mẻ sau cơn mưa."
+        }
+      ],
+      "distractors": [
+        "hot",
+        "boiling",
+        "dry"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "cool",
+      "topics": [
+        "p2-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-correct",
+      "word": "correct",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-19",
+      "sense": {
+        "vi": "đúng; chính xác",
+        "def_en": "right and without mistakes"
+      },
+      "phrase": {
+        "en": "the correct answer",
+        "vi": "câu trả lời đúng"
+      },
+      "examples": [
+        {
+          "en": "Your answer is correct.",
+          "vi": "Câu trả lời của bạn đúng."
+        },
+        {
+          "en": "Please write the correct date here.",
+          "vi": "Vui lòng viết ngày tháng chính xác vào đây."
+        }
+      ],
+      "distractors": [
+        "wrong",
+        "false",
+        "late"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "correct",
+      "topics": [
+        "p2-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cost",
+      "word": "cost",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-19",
+      "sense": {
+        "vi": "có giá; tốn",
+        "def_en": "to have a particular price"
+      },
+      "phrase": {
+        "en": "cost too much",
+        "vi": "quá đắt; tốn quá nhiều"
+      },
+      "examples": [
+        {
+          "en": "How much does this ticket cost?",
+          "vi": "Vé này giá bao nhiêu?"
+        },
+        {
+          "en": "The journey costs about ten dollars.",
+          "vi": "Chuyến đi có giá khoảng mười đô la."
+        }
+      ],
+      "distractors": [
+        "earn",
+        "save",
+        "lend"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "cost",
+      "topics": [
+        "p2-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-could",
+      "word": "could",
+      "pos": "modal v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-19",
+      "sense": {
+        "vi": "có thể; đã có thể",
+        "def_en": "used to ask politely or talk about possibility or past ability"
+      },
+      "phrase": {
+        "en": "could you help me?",
+        "vi": "bạn có thể giúp tôi không?"
+      },
+      "examples": [
+        {
+          "en": "Could you open the window, please?",
+          "vi": "Bạn có thể mở cửa sổ giúp tôi được không?"
+        },
+        {
+          "en": "When I was young, I could run very fast.",
+          "vi": "Khi còn trẻ, tôi có thể chạy rất nhanh."
+        }
+      ],
+      "distractors": [
+        "must",
+        "need",
+        "shall"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "could",
+      "topics": [
+        "p2-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-course",
+      "word": "course",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-19",
+      "sense": {
+        "vi": "khóa học; môn học",
+        "def_en": "a series of lessons about a subject"
+      },
+      "phrase": {
+        "en": "English course",
+        "vi": "khóa học tiếng Anh"
+      },
+      "examples": [
+        {
+          "en": "I'm taking an English course online.",
+          "vi": "Tôi đang học một khóa tiếng Anh trực tuyến."
+        },
+        {
+          "en": "The course lasts for three months.",
+          "vi": "Khóa học kéo dài ba tháng."
+        }
+      ],
+      "distractors": [
+        "holiday",
+        "concert",
+        "journey"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "course",
+      "topics": [
+        "p2-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cow",
+      "word": "cow",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-19",
+      "sense": {
+        "vi": "con bò",
+        "def_en": "a large farm animal kept for its milk or meat"
+      },
+      "phrase": {
+        "en": "a dairy cow",
+        "vi": "bò sữa"
+      },
+      "examples": [
+        {
+          "en": "There are two cows in the field.",
+          "vi": "Có hai con bò trên cánh đồng."
+        },
+        {
+          "en": "The farmer milks the cow every morning.",
+          "vi": "Người nông dân vắt sữa bò mỗi sáng."
+        }
+      ],
+      "distractors": [
+        "horse",
+        "sheep",
+        "goat"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "cow",
+      "topics": [
+        "p2-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cream",
+      "word": "cream",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-19",
+      "sense": {
+        "vi": "kem; kem sữa",
+        "def_en": "the thick, soft part of milk"
+      },
+      "phrase": {
+        "en": "ice cream",
+        "vi": "kem"
+      },
+      "examples": [
+        {
+          "en": "Would you like cream in your coffee?",
+          "vi": "Bạn có muốn thêm kem sữa vào cà phê không?"
+        },
+        {
+          "en": "We bought some ice cream after dinner.",
+          "vi": "Chúng tôi mua một ít kem sau bữa tối."
+        }
+      ],
+      "distractors": [
+        "juice",
+        "bread",
+        "rice"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "cream",
+      "topics": [
+        "p2-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-create",
+      "word": "create",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-19",
+      "sense": {
+        "vi": "tạo ra; sáng tạo",
+        "def_en": "to make something new"
+      },
+      "phrase": {
+        "en": "create a website",
+        "vi": "tạo một trang web"
+      },
+      "examples": [
+        {
+          "en": "I want to create a simple website.",
+          "vi": "Tôi muốn tạo một trang web đơn giản."
+        },
+        {
+          "en": "The students created a poster for the event.",
+          "vi": "Các học sinh đã làm một tấm áp phích cho sự kiện."
+        }
+      ],
+      "distractors": [
+        "destroy",
+        "lose",
+        "hide"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "create",
+      "topics": [
+        "p2-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-culture",
+      "word": "culture",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-19",
+      "sense": {
+        "vi": "văn hóa",
+        "def_en": "the ideas, customs and way of life of a group of people"
+      },
+      "phrase": {
+        "en": "local culture",
+        "vi": "văn hóa địa phương"
+      },
+      "examples": [
+        {
+          "en": "I enjoy learning about Vietnamese culture.",
+          "vi": "Tôi thích tìm hiểu về văn hóa Việt Nam."
+        },
+        {
+          "en": "Food is an important part of a country's culture.",
+          "vi": "Ẩm thực là một phần quan trọng trong văn hóa của một đất nước."
+        }
+      ],
+      "distractors": [
+        "weather",
+        "traffic",
+        "price"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "culture",
+      "topics": [
+        "p2-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cut",
+      "word": "cut",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-19",
+      "sense": {
+        "vi": "cắt",
+        "def_en": "to divide something into pieces with a knife or another sharp tool"
+      },
+      "phrase": {
+        "en": "cut the bread",
+        "vi": "cắt bánh mì"
+      },
+      "examples": [
+        {
+          "en": "Could you cut the cake into six pieces?",
+          "vi": "Bạn có thể cắt chiếc bánh thành sáu miếng không?"
+        },
+        {
+          "en": "He cut his sandwich in half.",
+          "vi": "Anh ấy cắt đôi chiếc bánh mì kẹp."
+        }
+      ],
+      "distractors": [
+        "join",
+        "repair",
+        "push"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "cut",
+      "topics": [
+        "p2-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dance",
+      "word": "dance",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-19",
+      "sense": {
+        "vi": "điệu nhảy; việc nhảy múa",
+        "def_en": "a series of movements to music"
+      },
+      "phrase": {
+        "en": "go dancing",
+        "vi": "đi nhảy"
+      },
+      "examples": [
+        {
+          "en": "Would you like to dance?",
+          "vi": "Bạn có muốn nhảy không?"
+        },
+        {
+          "en": "They learned a traditional dance.",
+          "vi": "Họ đã học một điệu nhảy truyền thống."
+        }
+      ],
+      "distractors": [
+        "sleep",
+        "swim",
+        "drive"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "dance",
+      "topics": [
+        "p2-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dark",
+      "word": "dark",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-19",
+      "sense": {
+        "vi": "tối; thiếu ánh sáng",
+        "def_en": "with little or no light"
+      },
+      "phrase": {
+        "en": "a dark room",
+        "vi": "một căn phòng tối"
+      },
+      "examples": [
+        {
+          "en": "It gets dark early in winter.",
+          "vi": "Trời tối sớm vào mùa đông."
+        },
+        {
+          "en": "The street was dark, so we walked carefully.",
+          "vi": "Con phố tối nên chúng tôi đi bộ cẩn thận."
+        }
+      ],
+      "distractors": [
+        "bright",
+        "sunny",
+        "clear"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "dark",
+      "topics": [
+        "p2-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-date",
+      "word": "date",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-19",
+      "sense": {
+        "vi": "ngày; ngày tháng",
+        "def_en": "a particular day of a month or year"
+      },
+      "phrase": {
+        "en": "what's the date?",
+        "vi": "hôm nay là ngày mấy?"
+      },
+      "examples": [
+        {
+          "en": "What's the date today?",
+          "vi": "Hôm nay là ngày mấy?"
+        },
+        {
+          "en": "Please write your name and date on the form.",
+          "vi": "Vui lòng ghi tên và ngày tháng vào mẫu đơn."
+        }
+      ],
+      "distractors": [
+        "price",
+        "place",
+        "time"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "date",
+      "topics": [
+        "p2-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-daughter",
+      "word": "daughter",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-19",
+      "sense": {
+        "vi": "con gái",
+        "def_en": "a person's female child"
+      },
+      "phrase": {
+        "en": "their daughter",
+        "vi": "con gái của họ"
+      },
+      "examples": [
+        {
+          "en": "Their daughter is studying at university.",
+          "vi": "Con gái họ đang học đại học."
+        },
+        {
+          "en": "My daughter loves reading stories.",
+          "vi": "Con gái tôi thích đọc truyện."
+        }
+      ],
+      "distractors": [
+        "son",
+        "father",
+        "uncle"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "daughter",
+      "topics": [
+        "p2-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-delicious",
+      "word": "delicious",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-19",
+      "sense": {
+        "vi": "ngon",
+        "def_en": "having a very pleasant taste"
+      },
+      "phrase": {
+        "en": "delicious food",
+        "vi": "món ăn ngon"
+      },
+      "examples": [
+        {
+          "en": "This soup is delicious.",
+          "vi": "Món súp này rất ngon."
+        },
+        {
+          "en": "We had a delicious meal at the new restaurant.",
+          "vi": "Chúng tôi đã có một bữa ăn ngon ở nhà hàng mới."
+        }
+      ],
+      "distractors": [
+        "awful",
+        "bitter",
+        "empty"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "delicious",
+      "topics": [
+        "p2-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
