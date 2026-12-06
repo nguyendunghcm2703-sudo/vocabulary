@@ -1727,6 +1727,24 @@
       },
       "file": "packs/p2-49.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-50",
+      "dot": 2,
+      "title_vi": "Bản thân và thế giới xung quanh",
+      "title_en": "People & The World Around Us",
+      "words": [
+        "w-nuclear",
+        "w-young",
+        "w-your",
+        "w-yourself"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "📘"
+      },
+      "file": "packs/p2-50.json",
+      "word_count": 4
     }
   ]
 }
