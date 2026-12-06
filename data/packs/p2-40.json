@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-40",
+    "dot": 2,
+    "title_vi": "Học tập, công việc và giao tiếp",
+    "title_en": "Learning, Work & Communication",
+    "words": [
+      "w-personal",
+      "w-phone",
+      "w-photo",
+      "w-photograph",
+      "w-phrase",
+      "w-pound",
+      "w-practice",
+      "w-practise",
+      "w-prefer",
+      "w-prepare",
+      "w-present",
+      "w-pretty",
+      "w-price",
+      "w-probably",
+      "w-problem",
+      "w-product",
+      "w-programme",
+      "w-project",
+      "w-purple",
+      "w-reader"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-personal",
+      "word": "personal",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-40",
+      "sense": {
+        "vi": "cá nhân; riêng tư",
+        "def_en": "belonging or relating to one particular person rather than to people in general"
+      },
+      "phrase": {
+        "en": "personal information",
+        "vi": "thông tin cá nhân"
+      },
+      "examples": [
+        {
+          "en": "Please keep your personal details safe.",
+          "vi": "Vui lòng giữ an toàn thông tin cá nhân của bạn."
+        },
+        {
+          "en": "This is my personal opinion.",
+          "vi": "Đây là ý kiến cá nhân của tôi."
+        }
+      ],
+      "distractors": [
+        "public",
+        "shared",
+        "general"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "personal",
+      "topics": [
+        "p2-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-phone",
+      "word": "phone",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-40",
+      "sense": {
+        "vi": "điện thoại",
+        "def_en": "a device used for speaking to someone who is somewhere else"
+      },
+      "phrase": {
+        "en": "answer the phone",
+        "vi": "nghe điện thoại"
+      },
+      "examples": [
+        {
+          "en": "I'll call you on my phone.",
+          "vi": "Tôi sẽ gọi cho bạn bằng điện thoại."
+        },
+        {
+          "en": "My phone battery is almost empty.",
+          "vi": "Pin điện thoại của tôi gần hết."
+        }
+      ],
+      "distractors": [
+        "camera",
+        "computer",
+        "radio"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "phone",
+      "topics": [
+        "p2-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-photo",
+      "word": "photo",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-40",
+      "sense": {
+        "vi": "ảnh; bức ảnh",
+        "def_en": "a picture made using a camera"
+      },
+      "phrase": {
+        "en": "take a photo",
+        "vi": "chụp ảnh"
+      },
+      "examples": [
+        {
+          "en": "Can you take a photo of us?",
+          "vi": "Bạn có thể chụp ảnh chúng tôi không?"
+        },
+        {
+          "en": "I sent her a photo of the beach.",
+          "vi": "Tôi gửi cô ấy một bức ảnh bãi biển."
+        }
+      ],
+      "distractors": [
+        "painting",
+        "map",
+        "letter"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "photo",
+      "topics": [
+        "p2-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-photograph",
+      "word": "photograph",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-40",
+      "sense": {
+        "vi": "bức ảnh; ảnh chụp",
+        "def_en": "a picture made with a camera"
+      },
+      "phrase": {
+        "en": "a family photograph",
+        "vi": "một bức ảnh gia đình"
+      },
+      "examples": [
+        {
+          "en": "This photograph was taken in 2010.",
+          "vi": "Bức ảnh này được chụp vào năm 2010."
+        },
+        {
+          "en": "He keeps old photographs in a box.",
+          "vi": "Anh ấy giữ những bức ảnh cũ trong một chiếc hộp."
+        }
+      ],
+      "distractors": [
+        "drawing",
+        "novel",
+        "ticket"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "photograph",
+      "topics": [
+        "p2-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-phrase",
+      "word": "phrase",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-40",
+      "sense": {
+        "vi": "cụm từ; cách diễn đạt",
+        "def_en": "a small group of words that has a particular meaning"
+      },
+      "phrase": {
+        "en": "a useful phrase",
+        "vi": "một cụm từ hữu ích"
+      },
+      "examples": [
+        {
+          "en": "Can you explain this phrase?",
+          "vi": "Bạn có thể giải thích cụm từ này không?"
+        },
+        {
+          "en": "I learned a new phrase today.",
+          "vi": "Hôm nay tôi học được một cụm từ mới."
+        }
+      ],
+      "distractors": [
+        "paragraph",
+        "letter",
+        "number"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "phrase",
+      "topics": [
+        "p2-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pound",
+      "word": "pound",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-40",
+      "sense": {
+        "vi": "bảng Anh; pao",
+        "def_en": "the unit of money used in the UK, or a unit of weight"
+      },
+      "phrase": {
+        "en": "ten pounds",
+        "vi": "mười bảng Anh"
+      },
+      "examples": [
+        {
+          "en": "The book costs five pounds.",
+          "vi": "Cuốn sách có giá năm bảng Anh."
+        },
+        {
+          "en": "I bought a pound of apples.",
+          "vi": "Tôi mua một pao táo."
+        }
+      ],
+      "distractors": [
+        "dollar",
+        "euro",
+        "kilometre"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pound",
+      "topics": [
+        "p2-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-practice",
+      "word": "practice",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-40",
+      "sense": {
+        "vi": "sự luyện tập; việc thực hành",
+        "def_en": "the activity of doing something regularly to improve your ability"
+      },
+      "phrase": {
+        "en": "English practice",
+        "vi": "luyện tập tiếng Anh"
+      },
+      "examples": [
+        {
+          "en": "Regular practice helps you improve.",
+          "vi": "Luyện tập thường xuyên giúp bạn tiến bộ."
+        },
+        {
+          "en": "I need more practice speaking English.",
+          "vi": "Tôi cần luyện nói tiếng Anh nhiều hơn."
+        }
+      ],
+      "distractors": [
+        "theory",
+        "holiday",
+        "mistake"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "practice",
+      "topics": [
+        "p2-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-practise",
+      "word": "practise",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-40",
+      "sense": {
+        "vi": "luyện tập; thực hành",
+        "def_en": "to do an activity regularly in order to become better at it"
+      },
+      "phrase": {
+        "en": "practise speaking",
+        "vi": "luyện nói"
+      },
+      "examples": [
+        {
+          "en": "I practise English every evening.",
+          "vi": "Tôi luyện tiếng Anh mỗi tối."
+        },
+        {
+          "en": "You should practise these sentences aloud.",
+          "vi": "Bạn nên luyện đọc to những câu này."
+        }
+      ],
+      "distractors": [
+        "avoid",
+        "forget",
+        "stop"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "practise",
+      "topics": [
+        "p2-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-prefer",
+      "word": "prefer",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-40",
+      "sense": {
+        "vi": "thích hơn; ưa chuộng hơn",
+        "def_en": "to like one thing or person more than another"
+      },
+      "phrase": {
+        "en": "prefer tea to coffee",
+        "vi": "thích trà hơn cà phê"
+      },
+      "examples": [
+        {
+          "en": "I prefer walking to driving.",
+          "vi": "Tôi thích đi bộ hơn lái xe."
+        },
+        {
+          "en": "Would you prefer a window seat?",
+          "vi": "Bạn thích chỗ ngồi cạnh cửa sổ hơn không?"
+        }
+      ],
+      "distractors": [
+        "dislike",
+        "refuse",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "prefer",
+      "topics": [
+        "p2-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-prepare",
+      "word": "prepare",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-40",
+      "sense": {
+        "vi": "chuẩn bị",
+        "def_en": "to make or get something ready for use or for an event"
+      },
+      "phrase": {
+        "en": "prepare for a meeting",
+        "vi": "chuẩn bị cho cuộc họp"
+      },
+      "examples": [
+        {
+          "en": "I need to prepare for tomorrow's lesson.",
+          "vi": "Tôi cần chuẩn bị cho bài học ngày mai."
+        },
+        {
+          "en": "She prepared dinner for the family.",
+          "vi": "Cô ấy chuẩn bị bữa tối cho gia đình."
+        }
+      ],
+      "distractors": [
+        "cancel",
+        "damage",
+        "ignore"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "prepare",
+      "topics": [
+        "p2-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-present",
+      "word": "present",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-40",
+      "sense": {
+        "vi": "có mặt; hiện tại",
+        "def_en": "being in a place, or happening now"
+      },
+      "phrase": {
+        "en": "all members present",
+        "vi": "tất cả thành viên có mặt"
+      },
+      "examples": [
+        {
+          "en": "Everyone was present at the meeting.",
+          "vi": "Mọi người đều có mặt tại cuộc họp."
+        },
+        {
+          "en": "The present situation is difficult.",
+          "vi": "Tình hình hiện tại khá khó khăn."
+        }
+      ],
+      "distractors": [
+        "absent",
+        "past",
+        "future"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "present",
+      "topics": [
+        "p2-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pretty",
+      "word": "pretty",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-40",
+      "sense": {
+        "vi": "xinh; đẹp; dễ thương",
+        "def_en": "pleasant to look at, especially in a delicate way"
+      },
+      "phrase": {
+        "en": "a pretty garden",
+        "vi": "một khu vườn xinh đẹp"
+      },
+      "examples": [
+        {
+          "en": "That's a pretty dress.",
+          "vi": "Đó là một chiếc váy đẹp."
+        },
+        {
+          "en": "We stayed in a pretty little village.",
+          "vi": "Chúng tôi ở trong một ngôi làng nhỏ xinh xắn."
+        }
+      ],
+      "distractors": [
+        "ugly",
+        "noisy",
+        "heavy"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pretty",
+      "topics": [
+        "p2-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-price",
+      "word": "price",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-40",
+      "sense": {
+        "vi": "giá; giá cả",
+        "def_en": "the amount of money that you pay for something"
+      },
+      "phrase": {
+        "en": "at a good price",
+        "vi": "với mức giá tốt"
+      },
+      "examples": [
+        {
+          "en": "The price includes breakfast.",
+          "vi": "Giá đã bao gồm bữa sáng."
+        },
+        {
+          "en": "I asked about the price of the ticket.",
+          "vi": "Tôi hỏi giá vé."
+        }
+      ],
+      "distractors": [
+        "quality",
+        "size",
+        "weight"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "price",
+      "topics": [
+        "p2-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-probably",
+      "word": "probably",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-40",
+      "sense": {
+        "vi": "có lẽ; chắc là",
+        "def_en": "used to say that something is likely to happen or be true"
+      },
+      "phrase": {
+        "en": "probably tomorrow",
+        "vi": "có lẽ là ngày mai"
+      },
+      "examples": [
+        {
+          "en": "It will probably rain this afternoon.",
+          "vi": "Chiều nay có lẽ trời sẽ mưa."
+        },
+        {
+          "en": "She's probably at home now.",
+          "vi": "Có lẽ cô ấy đang ở nhà."
+        }
+      ],
+      "distractors": [
+        "certainly",
+        "never",
+        "impossibly"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "probably",
+      "topics": [
+        "p2-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-problem",
+      "word": "problem",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-40",
+      "sense": {
+        "vi": "vấn đề; sự cố",
+        "def_en": "a situation that causes difficulty and needs to be dealt with"
+      },
+      "phrase": {
+        "en": "solve a problem",
+        "vi": "giải quyết một vấn đề"
+      },
+      "examples": [
+        {
+          "en": "We have a small problem with the computer.",
+          "vi": "Chúng tôi gặp một vấn đề nhỏ với máy tính."
+        },
+        {
+          "en": "Let's talk about the problem together.",
+          "vi": "Chúng ta cùng thảo luận về vấn đề này nhé."
+        }
+      ],
+      "distractors": [
+        "solution",
+        "success",
+        "holiday"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "problem",
+      "topics": [
+        "p2-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-product",
+      "word": "product",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-40",
+      "sense": {
+        "vi": "sản phẩm",
+        "def_en": "something that is made or grown to be sold"
+      },
+      "phrase": {
+        "en": "a new product",
+        "vi": "một sản phẩm mới"
+      },
+      "examples": [
+        {
+          "en": "This product is made in Vietnam.",
+          "vi": "Sản phẩm này được sản xuất tại Việt Nam."
+        },
+        {
+          "en": "The company sells beauty products.",
+          "vi": "Công ty bán các sản phẩm làm đẹp."
+        }
+      ],
+      "distractors": [
+        "service",
+        "customer",
+        "factory"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "product",
+      "topics": [
+        "p2-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-programme",
+      "word": "programme",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-40",
+      "sense": {
+        "vi": "chương trình",
+        "def_en": "a plan of activities, or a show on television or radio"
+      },
+      "phrase": {
+        "en": "a television programme",
+        "vi": "một chương trình truyền hình"
+      },
+      "examples": [
+        {
+          "en": "What's your favourite television programme?",
+          "vi": "Chương trình truyền hình yêu thích của bạn là gì?"
+        },
+        {
+          "en": "The school has a new music programme.",
+          "vi": "Trường có một chương trình âm nhạc mới."
+        }
+      ],
+      "distractors": [
+        "advertisement",
+        "newspaper",
+        "ticket"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "programme",
+      "topics": [
+        "p2-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-project",
+      "word": "project",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-40",
+      "sense": {
+        "vi": "dự án; đề án",
+        "def_en": "a piece of planned work that is done over a period of time"
+      },
+      "phrase": {
+        "en": "work on a project",
+        "vi": "làm một dự án"
+      },
+      "examples": [
+        {
+          "en": "Our team is working on a new project.",
+          "vi": "Nhóm chúng tôi đang thực hiện một dự án mới."
+        },
+        {
+          "en": "The project will take three months.",
+          "vi": "Dự án sẽ mất ba tháng."
+        }
+      ],
+      "distractors": [
+        "holiday",
+        "accident",
+        "question"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "project",
+      "topics": [
+        "p2-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-purple",
+      "word": "purple",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-40",
+      "sense": {
+        "vi": "màu tím",
+        "def_en": "having the colour that is between red and blue"
+      },
+      "phrase": {
+        "en": "a purple shirt",
+        "vi": "một chiếc áo màu tím"
+      },
+      "examples": [
+        {
+          "en": "She painted the wall purple.",
+          "vi": "Cô ấy sơn bức tường màu tím."
+        },
+        {
+          "en": "Purple is my sister's favourite colour.",
+          "vi": "Màu tím là màu yêu thích của chị/em gái tôi."
+        }
+      ],
+      "distractors": [
+        "orange",
+        "brown",
+        "silver"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "purple",
+      "topics": [
+        "p2-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-reader",
+      "word": "reader",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-40",
+      "sense": {
+        "vi": "người đọc; sách đọc",
+        "def_en": "a person who reads, or a book designed for learners"
+      },
+      "phrase": {
+        "en": "a regular reader",
+        "vi": "một người đọc thường xuyên"
+      },
+      "examples": [
+        {
+          "en": "The magazine has thousands of readers.",
+          "vi": "Tạp chí có hàng nghìn độc giả."
+        },
+        {
+          "en": "I'm a slow reader in English.",
+          "vi": "Tôi đọc tiếng Anh khá chậm."
+        }
+      ],
+      "distractors": [
+        "writer",
+        "speaker",
+        "listener"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "reader",
+      "topics": [
+        "p2-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
