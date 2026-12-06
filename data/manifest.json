@@ -2013,7 +2013,43 @@
       },
       "file": "packs/p3-16.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-17",
+      "dot": 3,
+      "title_vi": "Đời sống, hoạt động và xã hội",
+      "title_en": "Daily Life, Activities & Society",
+      "words": [
+        "w-continent",
+        "w-continue",
+        "w-control",
+        "w-cooker",
+        "w-copy",
+        "w-corner",
+        "w-correctly",
+        "w-count",
+        "w-couple",
+        "w-cover",
+        "w-crazy",
+        "w-creative",
+        "w-credit",
+        "w-crime",
+        "w-criminal",
+        "w-cross",
+        "w-crowd",
+        "w-crowded",
+        "w-cry",
+        "w-cupboard",
+        "w-curly",
+        "w-cycle"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-17.json",
+      "word_count": 22
     }
   ],
-  "total_words": 1057
+  "total_words": 1079
 }
