@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-25",
+    "dot": 3,
+    "title_vi": "Thói quen, sức khỏe và hoạt động",
+    "title_en": "Habits, Health & Activities",
+    "words": [
+      "w-habit",
+      "w-hall",
+      "w-happily",
+      "w-headache",
+      "w-heart",
+      "w-heat",
+      "w-heavy",
+      "w-height",
+      "w-helpful",
+      "w-hero",
+      "w-hers",
+      "w-herself",
+      "w-hide",
+      "w-hike",
+      "w-hill",
+      "w-himself",
+      "w-hit",
+      "w-hockey",
+      "w-hold",
+      "w-hole"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-habit",
+      "word": "habit",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-25",
+      "sense": {
+        "vi": "thói quen",
+        "def_en": "something that you do regularly, often without thinking about it"
+      },
+      "phrase": {
+        "en": "develop a habit",
+        "vi": "hình thành thói quen"
+      },
+      "examples": [
+        {
+          "en": "Reading every day is a good habit.",
+          "vi": "Đọc sách mỗi ngày là một thói quen tốt."
+        },
+        {
+          "en": "He has a habit of checking his phone during breaks.",
+          "vi": "Anh ấy có thói quen kiểm tra điện thoại trong giờ nghỉ."
+        }
+      ],
+      "distractors": [
+        "rule",
+        "plan",
+        "choice"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "habit",
+      "topics": [
+        "p3-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hall",
+      "word": "hall",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-25",
+      "sense": {
+        "vi": "hành lang; sảnh; hội trường",
+        "def_en": "a passage or large room inside a building"
+      },
+      "phrase": {
+        "en": "school hall",
+        "vi": "hội trường trường học"
+      },
+      "examples": [
+        {
+          "en": "The students waited in the hall before the concert.",
+          "vi": "Các học sinh chờ ở hội trường trước buổi hòa nhạc."
+        },
+        {
+          "en": "There is a small table in the entrance hall.",
+          "vi": "Có một chiếc bàn nhỏ ở sảnh vào."
+        }
+      ],
+      "distractors": [
+        "kitchen",
+        "garden",
+        "roof"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "hall",
+      "topics": [
+        "p3-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-happily",
+      "word": "happily",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-25",
+      "sense": {
+        "vi": "một cách vui vẻ; hạnh phúc",
+        "def_en": "in a happy way"
+      },
+      "phrase": {
+        "en": "live happily",
+        "vi": "sống hạnh phúc"
+      },
+      "examples": [
+        {
+          "en": "The children played happily in the garden.",
+          "vi": "Bọn trẻ vui vẻ chơi trong vườn."
+        },
+        {
+          "en": "They happily agreed to help us.",
+          "vi": "Họ vui vẻ đồng ý giúp chúng tôi."
+        }
+      ],
+      "distractors": [
+        "angrily",
+        "quietly",
+        "carefully"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "happily",
+      "topics": [
+        "p3-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-headache",
+      "word": "headache",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-25",
+      "sense": {
+        "vi": "cơn đau đầu",
+        "def_en": "a continuous pain in your head"
+      },
+      "phrase": {
+        "en": "have a headache",
+        "vi": "bị đau đầu"
+      },
+      "examples": [
+        {
+          "en": "I have a headache, so I need a quiet room.",
+          "vi": "Tôi bị đau đầu nên cần một căn phòng yên tĩnh."
+        },
+        {
+          "en": "She got a headache after a long day at work.",
+          "vi": "Cô ấy bị đau đầu sau một ngày làm việc dài."
+        }
+      ],
+      "distractors": [
+        "stomach ache",
+        "toothache",
+        "backache"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "headache",
+      "topics": [
+        "p3-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-heart",
+      "word": "heart",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-25",
+      "sense": {
+        "vi": "trái tim; tim; tình cảm",
+        "def_en": "the organ that pumps blood around the body; also the centre of feelings"
+      },
+      "phrase": {
+        "en": "heart disease",
+        "vi": "bệnh tim"
+      },
+      "examples": [
+        {
+          "en": "The heart pumps blood around the body.",
+          "vi": "Tim bơm máu đi khắp cơ thể."
+        },
+        {
+          "en": "He has a kind heart and always helps others.",
+          "vi": "Anh ấy có tấm lòng nhân hậu và luôn giúp đỡ người khác."
+        }
+      ],
+      "distractors": [
+        "lung",
+        "brain",
+        "skin"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "heart",
+      "topics": [
+        "p3-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-heat",
+      "word": "heat",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-25",
+      "sense": {
+        "vi": "sức nóng; nhiệt",
+        "def_en": "the quality of being hot, or the energy that makes something hot"
+      },
+      "phrase": {
+        "en": "in the heat",
+        "vi": "trong cái nóng"
+      },
+      "examples": [
+        {
+          "en": "The heat made it difficult to work outside.",
+          "vi": "Cái nóng khiến việc làm ngoài trời trở nên khó khăn."
+        },
+        {
+          "en": "Keep the food away from direct heat.",
+          "vi": "Để thức ăn tránh xa nguồn nhiệt trực tiếp."
+        }
+      ],
+      "distractors": [
+        "cold",
+        "shade",
+        "wind"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "heat",
+      "topics": [
+        "p3-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-heavy",
+      "word": "heavy",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-25",
+      "sense": {
+        "vi": "nặng; mạnh; nhiều",
+        "def_en": "weighing a lot, or greater than usual in amount or strength"
+      },
+      "phrase": {
+        "en": "heavy rain",
+        "vi": "mưa lớn"
+      },
+      "examples": [
+        {
+          "en": "Heavy rain caused delays on the roads.",
+          "vi": "Mưa lớn gây ra tình trạng chậm trễ trên đường."
+        },
+        {
+          "en": "This bag is too heavy for me to carry.",
+          "vi": "Chiếc túi này quá nặng để tôi mang."
+        }
+      ],
+      "distractors": [
+        "light",
+        "thin",
+        "soft"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "heavy",
+      "topics": [
+        "p3-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-height",
+      "word": "height",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-25",
+      "sense": {
+        "vi": "chiều cao; độ cao",
+        "def_en": "the measurement of how tall someone or something is"
+      },
+      "phrase": {
+        "en": "at a height of",
+        "vi": "ở độ cao"
+      },
+      "examples": [
+        {
+          "en": "What is the height of this building?",
+          "vi": "Tòa nhà này cao bao nhiêu?"
+        },
+        {
+          "en": "The tree has reached a height of ten metres.",
+          "vi": "Cây đã đạt chiều cao mười mét."
+        }
+      ],
+      "distractors": [
+        "width",
+        "weight",
+        "length"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "height",
+      "topics": [
+        "p3-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-helpful",
+      "word": "helpful",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-25",
+      "sense": {
+        "vi": "hữu ích; hay giúp đỡ",
+        "def_en": "useful, or willing to help other people"
+      },
+      "phrase": {
+        "en": "helpful advice",
+        "vi": "lời khuyên hữu ích"
+      },
+      "examples": [
+        {
+          "en": "Your explanation was very helpful.",
+          "vi": "Lời giải thích của bạn rất hữu ích."
+        },
+        {
+          "en": "The staff were friendly and helpful.",
+          "vi": "Nhân viên thân thiện và nhiệt tình giúp đỡ."
+        }
+      ],
+      "distractors": [
+        "useless",
+        "careless",
+        "harmful"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "helpful",
+      "topics": [
+        "p3-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hero",
+      "word": "hero",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-25",
+      "sense": {
+        "vi": "anh hùng; người được ngưỡng mộ",
+        "def_en": "a person who is admired for doing something brave or good"
+      },
+      "phrase": {
+        "en": "a national hero",
+        "vi": "anh hùng dân tộc"
+      },
+      "examples": [
+        {
+          "en": "The firefighter became a local hero.",
+          "vi": "Người lính cứu hỏa trở thành anh hùng địa phương."
+        },
+        {
+          "en": "Her mother has always been her hero.",
+          "vi": "Mẹ cô ấy luôn là người hùng trong mắt cô ấy."
+        }
+      ],
+      "distractors": [
+        "villain",
+        "stranger",
+        "enemy"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "hero",
+      "topics": [
+        "p3-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hers",
+      "word": "hers",
+      "pos": "pron.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-25",
+      "sense": {
+        "vi": "của cô ấy; của bà ấy",
+        "def_en": "used to refer to something belonging to a woman or girl"
+      },
+      "phrase": {
+        "en": "a friend of hers",
+        "vi": "một người bạn của cô ấy"
+      },
+      "examples": [
+        {
+          "en": "This umbrella is hers, not mine.",
+          "vi": "Chiếc ô này là của cô ấy, không phải của tôi."
+        },
+        {
+          "en": "The blue bag is hers.",
+          "vi": "Chiếc túi màu xanh là của cô ấy."
+        }
+      ],
+      "distractors": [
+        "his",
+        "theirs",
+        "ours"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "hers",
+      "topics": [
+        "p3-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-herself",
+      "word": "herself",
+      "pos": "pron.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-25",
+      "sense": {
+        "vi": "chính cô ấy; tự cô ấy",
+        "def_en": "used to refer to a female person or animal already mentioned"
+      },
+      "phrase": {
+        "en": "by herself",
+        "vi": "một mình cô ấy"
+      },
+      "examples": [
+        {
+          "en": "She taught herself to play the piano.",
+          "vi": "Cô ấy tự học chơi đàn piano."
+        },
+        {
+          "en": "Maya made the cake herself.",
+          "vi": "Maya tự tay làm chiếc bánh."
+        }
+      ],
+      "distractors": [
+        "himself",
+        "myself",
+        "yourself"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "herself",
+      "topics": [
+        "p3-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hide",
+      "word": "hide",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-25",
+      "sense": {
+        "vi": "giấu; trốn; che giấu",
+        "def_en": "to put something where it cannot be seen, or to stay somewhere others cannot see you"
+      },
+      "phrase": {
+        "en": "hide a key",
+        "vi": "giấu chìa khóa"
+      },
+      "examples": [
+        {
+          "en": "He tried to hide the present in a cupboard.",
+          "vi": "Anh ấy cố giấu món quà trong tủ."
+        },
+        {
+          "en": "The cat likes to hide under the sofa.",
+          "vi": "Con mèo thích trốn dưới ghế sofa."
+        }
+      ],
+      "distractors": [
+        "show",
+        "share",
+        "discover"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "hide",
+      "topics": [
+        "p3-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hike",
+      "word": "hike",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-25",
+      "sense": {
+        "vi": "chuyến đi bộ đường dài; cuộc đi bộ đường dài",
+        "def_en": "a long walk in the countryside or mountains"
+      },
+      "phrase": {
+        "en": "go for a hike",
+        "vi": "đi bộ đường dài"
+      },
+      "examples": [
+        {
+          "en": "We went for a hike in the hills.",
+          "vi": "Chúng tôi đi bộ đường dài trên những ngọn đồi."
+        },
+        {
+          "en": "The hike took about three hours.",
+          "vi": "Chuyến đi bộ đường dài mất khoảng ba giờ."
+        }
+      ],
+      "distractors": [
+        "flight",
+        "race",
+        "drive"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "hike",
+      "topics": [
+        "p3-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hill",
+      "word": "hill",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-25",
+      "sense": {
+        "vi": "đồi",
+        "def_en": "an area of land that is higher than the land around it, but smaller than a mountain"
+      },
+      "phrase": {
+        "en": "climb a hill",
+        "vi": "leo đồi"
+      },
+      "examples": [
+        {
+          "en": "Their house is on a hill above the village.",
+          "vi": "Nhà họ nằm trên một ngọn đồi phía trên ngôi làng."
+        },
+        {
+          "en": "We could see the sea from the top of the hill.",
+          "vi": "Chúng tôi có thể nhìn thấy biển từ đỉnh đồi."
+        }
+      ],
+      "distractors": [
+        "valley",
+        "coast",
+        "cave"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "hill",
+      "topics": [
+        "p3-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-himself",
+      "word": "himself",
+      "pos": "pron.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-25",
+      "sense": {
+        "vi": "chính anh ấy; tự anh ấy",
+        "def_en": "used to refer to a male person or animal already mentioned"
+      },
+      "phrase": {
+        "en": "by himself",
+        "vi": "một mình anh ấy"
+      },
+      "examples": [
+        {
+          "en": "He built the bookshelf himself.",
+          "vi": "Anh ấy tự đóng chiếc giá sách."
+        },
+        {
+          "en": "Tom introduced himself to the new students.",
+          "vi": "Tom tự giới thiệu với các học sinh mới."
+        }
+      ],
+      "distractors": [
+        "herself",
+        "myself",
+        "themselves"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "himself",
+      "topics": [
+        "p3-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hit",
+      "word": "hit",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-25",
+      "sense": {
+        "vi": "đánh; va vào; chạm mạnh",
+        "def_en": "to touch someone or something with force"
+      },
+      "phrase": {
+        "en": "hit the ball",
+        "vi": "đánh bóng"
+      },
+      "examples": [
+        {
+          "en": "She hit the ball over the net.",
+          "vi": "Cô ấy đánh bóng qua lưới."
+        },
+        {
+          "en": "The car hit a tree during the storm.",
+          "vi": "Chiếc xe đâm vào một cái cây trong cơn bão."
+        }
+      ],
+      "distractors": [
+        "catch",
+        "miss",
+        "avoid"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "hit",
+      "topics": [
+        "p3-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hockey",
+      "word": "hockey",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-25",
+      "sense": {
+        "vi": "môn khúc côn cầu",
+        "def_en": "a team sport in which players use sticks to hit a ball or puck"
+      },
+      "phrase": {
+        "en": "play hockey",
+        "vi": "chơi khúc côn cầu"
+      },
+      "examples": [
+        {
+          "en": "Our school has a hockey team.",
+          "vi": "Trường chúng tôi có một đội khúc côn cầu."
+        },
+        {
+          "en": "They play hockey every Saturday.",
+          "vi": "Họ chơi khúc côn cầu vào mỗi thứ Bảy."
+        }
+      ],
+      "distractors": [
+        "basketball",
+        "volleyball",
+        "golf"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "hockey",
+      "topics": [
+        "p3-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hold",
+      "word": "hold",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-25",
+      "sense": {
+        "vi": "cầm; giữ; nắm",
+        "def_en": "to carry or keep something in your hands or arms"
+      },
+      "phrase": {
+        "en": "hold a cup",
+        "vi": "cầm một chiếc cốc"
+      },
+      "examples": [
+        {
+          "en": "Could you hold this bag for a moment?",
+          "vi": "Bạn có thể giữ chiếc túi này một lát không?"
+        },
+        {
+          "en": "She held the door open for the visitors.",
+          "vi": "Cô ấy giữ cửa mở cho khách."
+        }
+      ],
+      "distractors": [
+        "drop",
+        "throw",
+        "release"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "hold",
+      "topics": [
+        "p3-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hole",
+      "word": "hole",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-25",
+      "sense": {
+        "vi": "cái lỗ; hố",
+        "def_en": "an empty space in something solid or in the ground"
+      },
+      "phrase": {
+        "en": "a hole in the wall",
+        "vi": "một cái lỗ trên tường"
+      },
+      "examples": [
+        {
+          "en": "There is a hole in my pocket.",
+          "vi": "Có một cái lỗ trong túi áo của tôi."
+        },
+        {
+          "en": "The dog dug a hole in the garden.",
+          "vi": "Con chó đào một cái hố trong vườn."
+        }
+      ],
+      "distractors": [
+        "surface",
+        "edge",
+        "corner"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "hole",
+      "topics": [
+        "p3-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
