@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-47",
+    "dot": 2,
+    "title_vi": "Con người, thói quen và giao tiếp",
+    "title_en": "People, Routines & Communication",
+    "words": [
+      "w-visit",
+      "w-visitor",
+      "w-wait",
+      "w-waiter",
+      "w-wake",
+      "w-walk",
+      "w-want",
+      "w-warm",
+      "w-wash",
+      "w-watch",
+      "w-way",
+      "w-weather",
+      "w-website",
+      "w-wednesday",
+      "w-welcome",
+      "w-well",
+      "w-west",
+      "w-who",
+      "w-why",
+      "w-win"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-visit",
+      "word": "visit",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-47",
+      "sense": {
+        "vi": "thăm; ghé thăm",
+        "def_en": "to go to see a person or place for a short time"
+      },
+      "phrase": {
+        "en": "visit a friend",
+        "vi": "thăm một người bạn"
+      },
+      "examples": [
+        {
+          "en": "We visit our grandparents every Sunday.",
+          "vi": "Chúng tôi thăm ông bà mỗi Chủ nhật."
+        },
+        {
+          "en": "I'd like to visit the old town.",
+          "vi": "Tôi muốn ghé thăm khu phố cổ."
+        }
+      ],
+      "distractors": [
+        "leave",
+        "invite",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "visit",
+      "topics": [
+        "p2-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-visitor",
+      "word": "visitor",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-47",
+      "sense": {
+        "vi": "khách; người đến thăm",
+        "def_en": "a person who comes to see a person or place"
+      },
+      "phrase": {
+        "en": "a first-time visitor",
+        "vi": "khách đến lần đầu"
+      },
+      "examples": [
+        {
+          "en": "The museum welcomes thousands of visitors.",
+          "vi": "Bảo tàng đón hàng nghìn lượt khách."
+        },
+        {
+          "en": "A visitor is waiting for you downstairs.",
+          "vi": "Có một vị khách đang đợi bạn ở tầng dưới."
+        }
+      ],
+      "distractors": [
+        "owner",
+        "worker",
+        "neighbour"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "visitor",
+      "topics": [
+        "p2-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wait",
+      "word": "wait",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-47",
+      "sense": {
+        "vi": "đợi; chờ",
+        "def_en": "to stay somewhere until someone or something comes or happens"
+      },
+      "phrase": {
+        "en": "wait for a bus",
+        "vi": "đợi xe buýt"
+      },
+      "examples": [
+        {
+          "en": "I'll wait for you outside the station.",
+          "vi": "Tôi sẽ đợi bạn bên ngoài nhà ga."
+        },
+        {
+          "en": "We had to wait an hour for the train.",
+          "vi": "Chúng tôi phải đợi tàu một tiếng."
+        }
+      ],
+      "distractors": [
+        "leave",
+        "follow",
+        "arrive"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "wait",
+      "topics": [
+        "p2-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-waiter",
+      "word": "waiter",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-47",
+      "sense": {
+        "vi": "nhân viên phục vụ bàn nam",
+        "def_en": "a man whose job is to serve food and drinks in a restaurant"
+      },
+      "phrase": {
+        "en": "ask the waiter",
+        "vi": "gọi nhân viên phục vụ"
+      },
+      "examples": [
+        {
+          "en": "The waiter brought us the menu.",
+          "vi": "Nhân viên phục vụ mang thực đơn cho chúng tôi."
+        },
+        {
+          "en": "We asked the waiter for some water.",
+          "vi": "Chúng tôi nhờ nhân viên phục vụ mang nước."
+        }
+      ],
+      "distractors": [
+        "customer",
+        "chef",
+        "driver"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "waiter",
+      "topics": [
+        "p2-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wake",
+      "word": "wake",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-47",
+      "sense": {
+        "vi": "thức dậy; đánh thức",
+        "def_en": "to stop sleeping or to make someone stop sleeping"
+      },
+      "phrase": {
+        "en": "wake up early",
+        "vi": "thức dậy sớm"
+      },
+      "examples": [
+        {
+          "en": "I wake up at six every morning.",
+          "vi": "Tôi thức dậy lúc sáu giờ mỗi sáng."
+        },
+        {
+          "en": "Please wake me up at seven.",
+          "vi": "Làm ơn đánh thức tôi lúc bảy giờ."
+        }
+      ],
+      "distractors": [
+        "sleep",
+        "rest",
+        "dream"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "wake",
+      "topics": [
+        "p2-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-walk",
+      "word": "walk",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-47",
+      "sense": {
+        "vi": "đi bộ",
+        "def_en": "to move forward by putting one foot in front of the other"
+      },
+      "phrase": {
+        "en": "walk to work",
+        "vi": "đi bộ đến chỗ làm"
+      },
+      "examples": [
+        {
+          "en": "I walk to the office when the weather is nice.",
+          "vi": "Tôi đi bộ đến văn phòng khi thời tiết đẹp."
+        },
+        {
+          "en": "We walked along the river.",
+          "vi": "Chúng tôi đi bộ dọc bờ sông."
+        }
+      ],
+      "distractors": [
+        "run",
+        "drive",
+        "fly"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "walk",
+      "topics": [
+        "p2-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-want",
+      "word": "want",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-47",
+      "sense": {
+        "vi": "muốn",
+        "def_en": "to feel that you would like to have or do something"
+      },
+      "phrase": {
+        "en": "want to learn",
+        "vi": "muốn học"
+      },
+      "examples": [
+        {
+          "en": "I want to improve my English listening.",
+          "vi": "Tôi muốn cải thiện kỹ năng nghe tiếng Anh."
+        },
+        {
+          "en": "Do you want a cup of tea?",
+          "vi": "Bạn có muốn một tách trà không?"
+        }
+      ],
+      "distractors": [
+        "need",
+        "avoid",
+        "refuse"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "want",
+      "topics": [
+        "p2-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-warm",
+      "word": "warm",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-47",
+      "sense": {
+        "vi": "ấm; ấm áp",
+        "def_en": "having a comfortable temperature that is not cold"
+      },
+      "phrase": {
+        "en": "warm weather",
+        "vi": "thời tiết ấm áp"
+      },
+      "examples": [
+        {
+          "en": "It's warm today, so we can eat outside.",
+          "vi": "Hôm nay trời ấm nên chúng ta có thể ăn bên ngoài."
+        },
+        {
+          "en": "She put on a warm coat.",
+          "vi": "Cô ấy mặc một chiếc áo khoác ấm."
+        }
+      ],
+      "distractors": [
+        "cold",
+        "cool",
+        "freezing"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "warm",
+      "topics": [
+        "p2-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wash",
+      "word": "wash",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-47",
+      "sense": {
+        "vi": "rửa; giặt",
+        "def_en": "to clean something with water and usually soap"
+      },
+      "phrase": {
+        "en": "wash your hands",
+        "vi": "rửa tay"
+      },
+      "examples": [
+        {
+          "en": "Please wash your hands before lunch.",
+          "vi": "Vui lòng rửa tay trước bữa trưa."
+        },
+        {
+          "en": "I wash my clothes at the weekend.",
+          "vi": "Tôi giặt quần áo vào cuối tuần."
+        }
+      ],
+      "distractors": [
+        "dry",
+        "dirty",
+        "paint"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "wash",
+      "topics": [
+        "p2-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-watch",
+      "word": "watch",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-47",
+      "sense": {
+        "vi": "xem; theo dõi",
+        "def_en": "to look at something for a period of time, paying attention to it"
+      },
+      "phrase": {
+        "en": "watch a match",
+        "vi": "xem một trận đấu"
+      },
+      "examples": [
+        {
+          "en": "We watched the football match together.",
+          "vi": "Chúng tôi cùng xem trận bóng đá."
+        },
+        {
+          "en": "Watch the road when you cross.",
+          "vi": "Hãy chú ý quan sát đường khi băng qua."
+        }
+      ],
+      "distractors": [
+        "listen",
+        "ignore",
+        "touch"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "watch",
+      "topics": [
+        "p2-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-way",
+      "word": "way",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-47",
+      "sense": {
+        "vi": "cách; con đường",
+        "def_en": "a method of doing something or a route to a place"
+      },
+      "phrase": {
+        "en": "a good way to learn",
+        "vi": "một cách học tốt"
+      },
+      "examples": [
+        {
+          "en": "Is there another way to solve this problem?",
+          "vi": "Có cách nào khác để giải quyết vấn đề này không?"
+        },
+        {
+          "en": "Can you show me the way to the station?",
+          "vi": "Bạn có thể chỉ cho tôi đường đến nhà ga không?"
+        }
+      ],
+      "distractors": [
+        "reason",
+        "result",
+        "question"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "way",
+      "topics": [
+        "p2-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-weather",
+      "word": "weather",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-47",
+      "sense": {
+        "vi": "thời tiết",
+        "def_en": "the condition of the air outside, such as whether it is hot, cold, wet or dry"
+      },
+      "phrase": {
+        "en": "bad weather",
+        "vi": "thời tiết xấu"
+      },
+      "examples": [
+        {
+          "en": "The weather changes quickly here.",
+          "vi": "Thời tiết ở đây thay đổi nhanh chóng."
+        },
+        {
+          "en": "What's the weather like tomorrow?",
+          "vi": "Ngày mai thời tiết thế nào?"
+        }
+      ],
+      "distractors": [
+        "season",
+        "climate",
+        "temperature"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "weather",
+      "topics": [
+        "p2-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-website",
+      "word": "website",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-47",
+      "sense": {
+        "vi": "trang web",
+        "def_en": "a set of pages on the internet that belong to a person or organization"
+      },
+      "phrase": {
+        "en": "visit a website",
+        "vi": "truy cập một trang web"
+      },
+      "examples": [
+        {
+          "en": "I found the information on this website.",
+          "vi": "Tôi tìm thấy thông tin trên trang web này."
+        },
+        {
+          "en": "Our school has a new website.",
+          "vi": "Trường chúng tôi có một trang web mới."
+        }
+      ],
+      "distractors": [
+        "application",
+        "message",
+        "document"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "website",
+      "topics": [
+        "p2-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wednesday",
+      "word": "Wednesday",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-47",
+      "sense": {
+        "vi": "thứ Tư",
+        "def_en": "the day of the week after Tuesday and before Thursday"
+      },
+      "phrase": {
+        "en": "on Wednesday",
+        "vi": "vào thứ Tư"
+      },
+      "examples": [
+        {
+          "en": "The library is closed on Wednesday.",
+          "vi": "Thư viện đóng cửa vào thứ Tư."
+        },
+        {
+          "en": "Let's meet next Wednesday.",
+          "vi": "Chúng ta gặp nhau vào thứ Tư tuần tới nhé."
+        }
+      ],
+      "distractors": [
+        "Monday",
+        "Tuesday",
+        "Friday"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "wednesday",
+      "topics": [
+        "p2-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-welcome",
+      "word": "welcome",
+      "pos": "exclam.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-47",
+      "sense": {
+        "vi": "chào mừng; hoan nghênh",
+        "def_en": "used to greet someone who has just arrived"
+      },
+      "phrase": {
+        "en": "welcome home",
+        "vi": "chào mừng về nhà"
+      },
+      "examples": [
+        {
+          "en": "Welcome to our English class!",
+          "vi": "Chào mừng bạn đến với lớp tiếng Anh của chúng tôi!"
+        },
+        {
+          "en": "The hotel staff gave us a warm welcome.",
+          "vi": "Nhân viên khách sạn chào đón chúng tôi nồng nhiệt."
+        }
+      ],
+      "distractors": [
+        "goodbye",
+        "sorry",
+        "please"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "welcome",
+      "topics": [
+        "p2-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-well",
+      "word": "well",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-47",
+      "sense": {
+        "vi": "tốt; giỏi",
+        "def_en": "in a good or satisfactory way"
+      },
+      "phrase": {
+        "en": "speak English well",
+        "vi": "nói tiếng Anh tốt"
+      },
+      "examples": [
+        {
+          "en": "She speaks English very well.",
+          "vi": "Cô ấy nói tiếng Anh rất tốt."
+        },
+        {
+          "en": "The meeting went well.",
+          "vi": "Cuộc họp diễn ra tốt đẹp."
+        }
+      ],
+      "distractors": [
+        "badly",
+        "slowly",
+        "rarely"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "well",
+      "topics": [
+        "p2-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-west",
+      "word": "west",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-47",
+      "sense": {
+        "vi": "phía tây",
+        "def_en": "the direction in which the sun goes down"
+      },
+      "phrase": {
+        "en": "in the west",
+        "vi": "ở phía tây"
+      },
+      "examples": [
+        {
+          "en": "The sun sets in the west.",
+          "vi": "Mặt trời lặn ở phía tây."
+        },
+        {
+          "en": "They live in the west of the city.",
+          "vi": "Họ sống ở phía tây thành phố."
+        }
+      ],
+      "distractors": [
+        "east",
+        "north",
+        "south"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "west",
+      "topics": [
+        "p2-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-who",
+      "word": "who",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-47",
+      "sense": {
+        "vi": "ai; người nào",
+        "def_en": "used to ask which person or people"
+      },
+      "phrase": {
+        "en": "who is that?",
+        "vi": "đó là ai?"
+      },
+      "examples": [
+        {
+          "en": "Who is your English teacher?",
+          "vi": "Ai là giáo viên tiếng Anh của bạn?"
+        },
+        {
+          "en": "I know the woman who works here.",
+          "vi": "Tôi biết người phụ nữ làm việc ở đây."
+        }
+      ],
+      "distractors": [
+        "what",
+        "where",
+        "when"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "who",
+      "topics": [
+        "p2-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-why",
+      "word": "why",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-47",
+      "sense": {
+        "vi": "tại sao; vì sao",
+        "def_en": "used to ask the reason for something"
+      },
+      "phrase": {
+        "en": "why not?",
+        "vi": "tại sao không?"
+      },
+      "examples": [
+        {
+          "en": "Why are you learning English?",
+          "vi": "Tại sao bạn học tiếng Anh?"
+        },
+        {
+          "en": "I don't know why he is late.",
+          "vi": "Tôi không biết tại sao anh ấy đến muộn."
+        }
+      ],
+      "distractors": [
+        "when",
+        "where",
+        "how"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "why",
+      "topics": [
+        "p2-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-win",
+      "word": "win",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-47",
+      "sense": {
+        "vi": "thắng; chiến thắng",
+        "def_en": "to be the best or first in a competition, game or election"
+      },
+      "phrase": {
+        "en": "win a game",
+        "vi": "thắng một trận đấu"
+      },
+      "examples": [
+        {
+          "en": "Our team wants to win the final.",
+          "vi": "Đội chúng tôi muốn thắng trận chung kết."
+        },
+        {
+          "en": "You don't have to win every time.",
+          "vi": "Bạn không cần phải thắng mọi lần."
+        }
+      ],
+      "distractors": [
+        "lose",
+        "draw",
+        "miss"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "win",
+      "topics": [
+        "p2-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
