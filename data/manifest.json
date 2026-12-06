@@ -1745,6 +1745,36 @@
       },
       "file": "packs/p2-50.json",
       "word_count": 4
+    },
+    {
+      "id": "p3-09",
+      "dot": 3,
+      "title_vi": "Khả năng, thành tựu và trải nghiệm",
+      "title_en": "Ability, Achievement & Experience",
+      "words": [
+        "w-ability",
+        "w-able",
+        "w-abroad",
+        "w-accept",
+        "w-accident",
+        "w-according-to",
+        "w-achieve",
+        "w-act",
+        "w-active",
+        "w-actually",
+        "w-advantage",
+        "w-adventure",
+        "w-advertise",
+        "w-advertisement",
+        "w-advertising",
+        "w-affect"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-09.json",
+      "word_count": 16
     }
   ]
 }
