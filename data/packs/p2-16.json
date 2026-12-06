@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-16",
+    "dot": 2,
+    "title_vi": "Thời gian, nghệ thuật và cuộc sống",
+    "title_en": "Time, art and everyday life",
+    "words": [
+      "w-April",
+      "w-area",
+      "w-around",
+      "w-art",
+      "w-article",
+      "w-artist",
+      "w-August",
+      "w-aunt",
+      "w-autumn",
+      "w-away",
+      "w-back",
+      "w-bad",
+      "w-band",
+      "w-bar",
+      "w-bath",
+      "w-be",
+      "w-because",
+      "w-because-of",
+      "w-become",
+      "w-before"
+    ],
+    "theme": {
+      "h": 265,
+      "e": "🎨"
+    }
+  },
+  "words": [
+    {
+      "id": "w-April",
+      "word": "April",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-16",
+      "sense": {
+        "vi": "tháng Tư",
+        "def_en": "the fourth month of the year"
+      },
+      "phrase": {
+        "en": "in April",
+        "vi": "vào tháng Tư"
+      },
+      "examples": [
+        {
+          "en": "My birthday is in April.",
+          "vi": "Sinh nhật tôi vào tháng Tư."
+        },
+        {
+          "en": "The weather is warm in April.",
+          "vi": "Thời tiết ấm áp vào tháng Tư."
+        }
+      ],
+      "distractors": [
+        "March",
+        "May",
+        "June"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "April",
+      "topics": [
+        "p2-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-area",
+      "word": "area",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-16",
+      "sense": {
+        "vi": "khu vực; diện tích",
+        "def_en": "a part of a place, town or country"
+      },
+      "phrase": {
+        "en": "shopping area",
+        "vi": "khu mua sắm"
+      },
+      "examples": [
+        {
+          "en": "This is a quiet area.",
+          "vi": "Đây là một khu vực yên tĩnh."
+        },
+        {
+          "en": "There is a park in this area.",
+          "vi": "Có một công viên trong khu vực này."
+        }
+      ],
+      "distractors": [
+        "person",
+        "time",
+        "reason"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "area",
+      "topics": [
+        "p2-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-around",
+      "word": "around",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-16",
+      "sense": {
+        "vi": "xung quanh; quanh",
+        "def_en": "on every side of something or in a place near it"
+      },
+      "phrase": {
+        "en": "around the world",
+        "vi": "vòng quanh thế giới"
+      },
+      "examples": [
+        {
+          "en": "We walked around the city.",
+          "vi": "Chúng tôi đi dạo quanh thành phố."
+        },
+        {
+          "en": "There are trees around the house.",
+          "vi": "Có cây cối xung quanh ngôi nhà."
+        }
+      ],
+      "distractors": [
+        "through",
+        "between",
+        "above"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "around",
+      "topics": [
+        "p2-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-art",
+      "word": "art",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-16",
+      "sense": {
+        "vi": "nghệ thuật; mỹ thuật",
+        "def_en": "the use of imagination and skill to create things such as paintings"
+      },
+      "phrase": {
+        "en": "art gallery",
+        "vi": "phòng trưng bày nghệ thuật"
+      },
+      "examples": [
+        {
+          "en": "She loves modern art.",
+          "vi": "Cô ấy yêu nghệ thuật hiện đại."
+        },
+        {
+          "en": "We have an art lesson on Friday.",
+          "vi": "Chúng tôi có tiết mỹ thuật vào thứ Sáu."
+        }
+      ],
+      "distractors": [
+        "sport",
+        "science",
+        "history"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "art",
+      "topics": [
+        "p2-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-article",
+      "word": "article",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-16",
+      "sense": {
+        "vi": "bài báo; bài viết",
+        "def_en": "a piece of writing in a newspaper, magazine or online"
+      },
+      "phrase": {
+        "en": "newspaper article",
+        "vi": "bài báo"
+      },
+      "examples": [
+        {
+          "en": "I read an interesting article this morning.",
+          "vi": "Sáng nay tôi đọc một bài báo thú vị."
+        },
+        {
+          "en": "She wrote an article about travel.",
+          "vi": "Cô ấy viết một bài về du lịch."
+        }
+      ],
+      "distractors": [
+        "letter",
+        "story",
+        "message"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "article",
+      "topics": [
+        "p2-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-artist",
+      "word": "artist",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-16",
+      "sense": {
+        "vi": "nghệ sĩ; họa sĩ",
+        "def_en": "a person who creates works of art"
+      },
+      "phrase": {
+        "en": "local artist",
+        "vi": "nghệ sĩ địa phương"
+      },
+      "examples": [
+        {
+          "en": "The artist is painting a picture.",
+          "vi": "Người họa sĩ đang vẽ một bức tranh."
+        },
+        {
+          "en": "My aunt is a talented artist.",
+          "vi": "Dì tôi là một nghệ sĩ tài năng."
+        }
+      ],
+      "distractors": [
+        "actor",
+        "athlete",
+        "engineer"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "artist",
+      "topics": [
+        "p2-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-August",
+      "word": "August",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-16",
+      "sense": {
+        "vi": "tháng Tám",
+        "def_en": "the eighth month of the year"
+      },
+      "phrase": {
+        "en": "in August",
+        "vi": "vào tháng Tám"
+      },
+      "examples": [
+        {
+          "en": "We usually visit our grandparents in August.",
+          "vi": "Chúng tôi thường thăm ông bà vào tháng Tám."
+        },
+        {
+          "en": "The school year starts in August here.",
+          "vi": "Năm học ở đây bắt đầu vào tháng Tám."
+        }
+      ],
+      "distractors": [
+        "July",
+        "September",
+        "October"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "August",
+      "topics": [
+        "p2-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-aunt",
+      "word": "aunt",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-16",
+      "sense": {
+        "vi": "cô; dì; bác gái",
+        "def_en": "the sister of your mother or father, or your uncle's wife"
+      },
+      "phrase": {
+        "en": "my aunt",
+        "vi": "cô/dì của tôi"
+      },
+      "examples": [
+        {
+          "en": "My aunt lives in Da Nang.",
+          "vi": "Dì tôi sống ở Đà Nẵng."
+        },
+        {
+          "en": "We are having lunch with our aunt.",
+          "vi": "Chúng tôi ăn trưa cùng cô."
+        }
+      ],
+      "distractors": [
+        "uncle",
+        "cousin",
+        "neighbour"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "aunt",
+      "topics": [
+        "p2-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-autumn",
+      "word": "autumn",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-16",
+      "sense": {
+        "vi": "mùa thu",
+        "def_en": "the season between summer and winter"
+      },
+      "phrase": {
+        "en": "in autumn",
+        "vi": "vào mùa thu"
+      },
+      "examples": [
+        {
+          "en": "The leaves turn yellow in autumn.",
+          "vi": "Lá chuyển sang màu vàng vào mùa thu."
+        },
+        {
+          "en": "Autumn is cool in this part of the country.",
+          "vi": "Mùa thu ở vùng này khá mát."
+        }
+      ],
+      "distractors": [
+        "spring",
+        "summer",
+        "winter"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "autumn",
+      "topics": [
+        "p2-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-away",
+      "word": "away",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-16",
+      "sense": {
+        "vi": "xa; đi khỏi",
+        "def_en": "not here; at a distance from a place"
+      },
+      "phrase": {
+        "en": "go away",
+        "vi": "đi khỏi"
+      },
+      "examples": [
+        {
+          "en": "My parents are away this weekend.",
+          "vi": "Cuối tuần này bố mẹ tôi đi vắng."
+        },
+        {
+          "en": "The station is five minutes away.",
+          "vi": "Nhà ga cách đây năm phút."
+        }
+      ],
+      "distractors": [
+        "near",
+        "here",
+        "inside"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "away",
+      "topics": [
+        "p2-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-back",
+      "word": "back",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-16",
+      "sense": {
+        "vi": "trở lại; quay về",
+        "def_en": "to or towards the place or person where someone was before"
+      },
+      "phrase": {
+        "en": "come back",
+        "vi": "quay trở lại"
+      },
+      "examples": [
+        {
+          "en": "What time will you come back?",
+          "vi": "Mấy giờ bạn sẽ quay lại?"
+        },
+        {
+          "en": "I will be back soon.",
+          "vi": "Tôi sẽ sớm quay lại."
+        }
+      ],
+      "distractors": [
+        "away",
+        "forward",
+        "outside"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "back",
+      "topics": [
+        "p2-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bad",
+      "word": "bad",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-16",
+      "sense": {
+        "vi": "xấu; tệ; không tốt",
+        "def_en": "not good; unpleasant or of poor quality"
+      },
+      "phrase": {
+        "en": "bad weather",
+        "vi": "thời tiết xấu"
+      },
+      "examples": [
+        {
+          "en": "The weather is bad today.",
+          "vi": "Hôm nay thời tiết xấu."
+        },
+        {
+          "en": "I made a bad mistake.",
+          "vi": "Tôi đã mắc một lỗi nghiêm trọng."
+        }
+      ],
+      "distractors": [
+        "good",
+        "kind",
+        "easy"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "bad",
+      "topics": [
+        "p2-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-band",
+      "word": "band",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-16",
+      "sense": {
+        "vi": "ban nhạc",
+        "def_en": "a group of people who play music together"
+      },
+      "phrase": {
+        "en": "rock band",
+        "vi": "ban nhạc rock"
+      },
+      "examples": [
+        {
+          "en": "The band plays every Saturday.",
+          "vi": "Ban nhạc biểu diễn vào mỗi thứ Bảy."
+        },
+        {
+          "en": "My brother plays guitar in a band.",
+          "vi": "Anh trai tôi chơi guitar trong một ban nhạc."
+        }
+      ],
+      "distractors": [
+        "team",
+        "class",
+        "crowd"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "band",
+      "topics": [
+        "p2-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bar",
+      "word": "bar",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-16",
+      "sense": {
+        "vi": "thanh; thỏi",
+        "def_en": "a long, narrow piece of something"
+      },
+      "phrase": {
+        "en": "a bar of chocolate",
+        "vi": "một thanh sô-cô-la"
+      },
+      "examples": [
+        {
+          "en": "He bought a bar of chocolate.",
+          "vi": "Anh ấy mua một thanh sô-cô-la."
+        },
+        {
+          "en": "There is a bar of soap by the sink.",
+          "vi": "Có một bánh xà phòng cạnh bồn rửa."
+        }
+      ],
+      "distractors": [
+        "bottle",
+        "bowl",
+        "plate"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "bar",
+      "topics": [
+        "p2-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bath",
+      "word": "bath",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-16",
+      "sense": {
+        "vi": "bồn tắm; việc tắm bồn",
+        "def_en": "the act of washing your body in a bath"
+      },
+      "phrase": {
+        "en": "have a bath",
+        "vi": "tắm bồn"
+      },
+      "examples": [
+        {
+          "en": "The children are having a bath.",
+          "vi": "Bọn trẻ đang tắm."
+        },
+        {
+          "en": "I like a warm bath after a long day.",
+          "vi": "Tôi thích tắm nước ấm sau một ngày dài."
+        }
+      ],
+      "distractors": [
+        "shower",
+        "meal",
+        "sleep"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "bath",
+      "topics": [
+        "p2-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-be",
+      "word": "be",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-16",
+      "sense": {
+        "vi": "thì; là; ở",
+        "def_en": "used to say what or who someone or something is, or how they feel"
+      },
+      "phrase": {
+        "en": "be ready",
+        "vi": "sẵn sàng"
+      },
+      "examples": [
+        {
+          "en": "I am ready for the meeting.",
+          "vi": "Tôi đã sẵn sàng cho cuộc họp."
+        },
+        {
+          "en": "They are at home now.",
+          "vi": "Bây giờ họ đang ở nhà."
+        }
+      ],
+      "distractors": [
+        "have",
+        "do",
+        "make"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "be",
+      "topics": [
+        "p2-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-because",
+      "word": "because",
+      "pos": "conj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-16",
+      "sense": {
+        "vi": "bởi vì",
+        "def_en": "for the reason that"
+      },
+      "phrase": {
+        "en": "because I think",
+        "vi": "bởi vì tôi nghĩ"
+      },
+      "examples": [
+        {
+          "en": "I stayed home because I was tired.",
+          "vi": "Tôi ở nhà vì tôi mệt."
+        },
+        {
+          "en": "She is happy because she passed the test.",
+          "vi": "Cô ấy vui vì đã vượt qua bài kiểm tra."
+        }
+      ],
+      "distractors": [
+        "although",
+        "unless",
+        "while"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "because",
+      "topics": [
+        "p2-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-because-of",
+      "word": "because of",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-16",
+      "sense": {
+        "vi": "bởi vì; do",
+        "def_en": "for the reason of something"
+      },
+      "phrase": {
+        "en": "because of the rain",
+        "vi": "vì trời mưa"
+      },
+      "examples": [
+        {
+          "en": "The match was cancelled because of the rain.",
+          "vi": "Trận đấu bị hủy vì trời mưa."
+        },
+        {
+          "en": "We were late because of traffic.",
+          "vi": "Chúng tôi đến muộn vì giao thông."
+        }
+      ],
+      "distractors": [
+        "instead of",
+        "next to",
+        "away from"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "because of",
+      "topics": [
+        "p2-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-become",
+      "word": "become",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-16",
+      "sense": {
+        "vi": "trở thành; trở nên",
+        "def_en": "to start to be something or to change into a different state"
+      },
+      "phrase": {
+        "en": "become a teacher",
+        "vi": "trở thành giáo viên"
+      },
+      "examples": [
+        {
+          "en": "She wants to become a doctor.",
+          "vi": "Cô ấy muốn trở thành bác sĩ."
+        },
+        {
+          "en": "The days become shorter in winter.",
+          "vi": "Ngày trở nên ngắn hơn vào mùa đông."
+        }
+      ],
+      "distractors": [
+        "remain",
+        "seem",
+        "belong"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "become",
+      "topics": [
+        "p2-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-before",
+      "word": "before",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-16",
+      "sense": {
+        "vi": "trước",
+        "def_en": "earlier than a particular time or event"
+      },
+      "phrase": {
+        "en": "before lunch",
+        "vi": "trước bữa trưa"
+      },
+      "examples": [
+        {
+          "en": "Please call me before you leave.",
+          "vi": "Vui lòng gọi cho tôi trước khi bạn đi."
+        },
+        {
+          "en": "I always wash my hands before dinner.",
+          "vi": "Tôi luôn rửa tay trước bữa tối."
+        }
+      ],
+      "distractors": [
+        "after",
+        "during",
+        "until"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "before",
+      "topics": [
+        "p2-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
