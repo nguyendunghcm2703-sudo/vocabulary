@@ -1911,7 +1911,41 @@
       },
       "file": "packs/p3-13.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-14",
+      "dot": 3,
+      "title_vi": "Cắm trại, giao tiếp và sự kiện",
+      "title_en": "Camping, Communication & Events",
+      "words": [
+        "w-burn",
+        "w-businessman",
+        "w-button",
+        "w-camp",
+        "w-camping",
+        "w-care",
+        "w-careful",
+        "w-carefully",
+        "w-carpet",
+        "w-cartoon",
+        "w-case",
+        "w-cash",
+        "w-castle",
+        "w-catch",
+        "w-cause",
+        "w-celebrate",
+        "w-celebrity",
+        "w-certain",
+        "w-certainly",
+        "w-chance"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-14.json",
+      "word_count": 20
     }
   ],
-  "total_words": 997
+  "total_words": 1017
 }
