@@ -1489,6 +1489,40 @@
       },
       "file": "packs/p2-42.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-43",
+      "dot": 2,
+      "title_vi": "Thành công, thời tiết và sinh hoạt",
+      "title_en": "Success, Weather & Everyday Life",
+      "words": [
+        "w-success",
+        "w-sugar",
+        "w-summer",
+        "w-sun",
+        "w-sunday",
+        "w-sunny",
+        "w-supermarket",
+        "w-sure",
+        "w-sweater",
+        "w-swim",
+        "w-swimming",
+        "w-t-shirt",
+        "w-take",
+        "w-talk",
+        "w-tall",
+        "w-taxi",
+        "w-teach",
+        "w-teacher",
+        "w-team",
+        "w-teenager"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "📘"
+      },
+      "file": "packs/p2-43.json",
+      "word_count": 20
     }
   ]
 }
