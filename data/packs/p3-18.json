@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-18",
+    "dot": 3,
+    "title_vi": "Thông tin, quyết định và cuộc sống",
+    "title_en": "Information, Decisions & Life",
+    "words": [
+      "w-daily",
+      "w-danger",
+      "w-data",
+      "w-dead",
+      "w-deal",
+      "w-death",
+      "w-decision",
+      "w-deep",
+      "w-definitely",
+      "w-degree",
+      "w-dentist",
+      "w-department",
+      "w-depend",
+      "w-desert",
+      "w-designer",
+      "w-dessert",
+      "w-destroy",
+      "w-detective",
+      "w-develop",
+      "w-device"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-daily",
+      "word": "daily",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-18",
+      "sense": {
+        "vi": "hằng ngày; mỗi ngày",
+        "def_en": "happening or done every day"
+      },
+      "phrase": {
+        "en": "daily routine",
+        "vi": "thói quen hằng ngày"
+      },
+      "examples": [
+        {
+          "en": "Walking is part of my daily routine.",
+          "vi": "Đi bộ là một phần trong thói quen hằng ngày của tôi."
+        },
+        {
+          "en": "The website publishes daily news.",
+          "vi": "Trang web đăng tin tức hằng ngày."
+        }
+      ],
+      "distractors": [
+        "weekly",
+        "monthly",
+        "yearly"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "daily",
+      "topics": [
+        "p3-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-danger",
+      "word": "danger",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-18",
+      "sense": {
+        "vi": "sự nguy hiểm; mối nguy",
+        "def_en": "the possibility that someone or something may be harmed"
+      },
+      "phrase": {
+        "en": "in danger",
+        "vi": "gặp nguy hiểm"
+      },
+      "examples": [
+        {
+          "en": "The sign warns people of danger.",
+          "vi": "Biển báo cảnh báo mọi người về nguy hiểm."
+        },
+        {
+          "en": "Keep these tools away from children because they can be a danger.",
+          "vi": "Hãy để những dụng cụ này xa tầm tay trẻ em vì chúng có thể gây nguy hiểm."
+        }
+      ],
+      "distractors": [
+        "safety",
+        "comfort",
+        "protection"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "danger",
+      "topics": [
+        "p3-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-data",
+      "word": "data",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-18",
+      "sense": {
+        "vi": "dữ liệu",
+        "def_en": "facts or information, often collected for study or use"
+      },
+      "phrase": {
+        "en": "collect data",
+        "vi": "thu thập dữ liệu"
+      },
+      "examples": [
+        {
+          "en": "The app stores data on your phone.",
+          "vi": "Ứng dụng lưu dữ liệu trên điện thoại của bạn."
+        },
+        {
+          "en": "We need more data to understand the results.",
+          "vi": "Chúng ta cần thêm dữ liệu để hiểu kết quả."
+        }
+      ],
+      "distractors": [
+        "opinion",
+        "fiction",
+        "guess"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "data",
+      "topics": [
+        "p3-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dead",
+      "word": "dead",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-18",
+      "sense": {
+        "vi": "đã chết; không còn hoạt động",
+        "def_en": "no longer alive, or no longer working"
+      },
+      "phrase": {
+        "en": "a dead battery",
+        "vi": "pin hết điện"
+      },
+      "examples": [
+        {
+          "en": "My phone is dead, so I can't call you.",
+          "vi": "Điện thoại tôi hết pin nên không thể gọi cho bạn."
+        },
+        {
+          "en": "They found a dead tree in the garden.",
+          "vi": "Họ tìm thấy một cái cây đã chết trong vườn."
+        }
+      ],
+      "distractors": [
+        "alive",
+        "living",
+        "active"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "dead",
+      "topics": [
+        "p3-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-deal",
+      "word": "deal",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-18",
+      "sense": {
+        "vi": "giải quyết; xử lý; n.",
+        "def_en": "thỏa thuận; giao dịch"
+      },
+      "phrase": {
+        "en": "to take action to manage a situation or problem; an agreement",
+        "vi": "deal with a problem"
+      },
+      "examples": [
+        {
+          "en": "giải quyết một vấn đề",
+          "vi": "We need to deal with this problem today."
+        },
+        {
+          "en": "Chúng ta cần xử lý vấn đề này hôm nay.",
+          "vi": "The two companies made a business deal."
+        }
+      ],
+      "distractors": [
+        "Hai công ty đã đạt được một thỏa thuận kinh doanh.",
+        "avoid",
+        "ignore"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "deal",
+      "topics": [
+        "p3-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-death",
+      "word": "death",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-18",
+      "sense": {
+        "vi": "cái chết; sự qua đời",
+        "def_en": "the end of a person's or animal's life"
+      },
+      "phrase": {
+        "en": "the cause of death",
+        "vi": "nguyên nhân cái chết"
+      },
+      "examples": [
+        {
+          "en": "The story deals with life and death.",
+          "vi": "Câu chuyện đề cập đến sự sống và cái chết."
+        },
+        {
+          "en": "The family received support after his death.",
+          "vi": "Gia đình nhận được sự hỗ trợ sau khi ông ấy qua đời."
+        }
+      ],
+      "distractors": [
+        "birth",
+        "life",
+        "health"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "death",
+      "topics": [
+        "p3-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-decision",
+      "word": "decision",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-18",
+      "sense": {
+        "vi": "quyết định",
+        "def_en": "a choice that you make after thinking about something"
+      },
+      "phrase": {
+        "en": "make a decision",
+        "vi": "đưa ra quyết định"
+      },
+      "examples": [
+        {
+          "en": "I need more time to make a decision.",
+          "vi": "Tôi cần thêm thời gian để đưa ra quyết định."
+        },
+        {
+          "en": "It was a difficult decision for the whole team.",
+          "vi": "Đó là một quyết định khó khăn đối với cả đội."
+        }
+      ],
+      "distractors": [
+        "question",
+        "suggestion",
+        "discussion"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "decision",
+      "topics": [
+        "p3-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-deep",
+      "word": "deep",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-18",
+      "sense": {
+        "vi": "sâu; adv. sâu",
+        "def_en": "going a long way down from the top or surface"
+      },
+      "phrase": {
+        "en": "deep water",
+        "vi": "nước sâu"
+      },
+      "examples": [
+        {
+          "en": "The lake is very deep near the centre.",
+          "vi": "Hồ rất sâu ở gần giữa."
+        },
+        {
+          "en": "Take a deep breath and relax.",
+          "vi": "Hãy hít một hơi thật sâu và thư giãn."
+        }
+      ],
+      "distractors": [
+        "shallow",
+        "surface",
+        "high"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "deep",
+      "topics": [
+        "p3-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-definitely",
+      "word": "definitely",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-18",
+      "sense": {
+        "vi": "chắc chắn; nhất định",
+        "def_en": "without any doubt"
+      },
+      "phrase": {
+        "en": "definitely agree",
+        "vi": "hoàn toàn đồng ý"
+      },
+      "examples": [
+        {
+          "en": "I will definitely call you tomorrow.",
+          "vi": "Tôi chắc chắn sẽ gọi cho bạn vào ngày mai."
+        },
+        {
+          "en": "This is definitely the right address.",
+          "vi": "Đây chắc chắn là địa chỉ đúng."
+        }
+      ],
+      "distractors": [
+        "possibly",
+        "perhaps",
+        "uncertainly"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "definitely",
+      "topics": [
+        "p3-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-degree",
+      "word": "degree",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-18",
+      "sense": {
+        "vi": "bằng cấp; độ",
+        "def_en": "a qualification from a university, or a unit for measuring temperature or angles"
+      },
+      "phrase": {
+        "en": "university degree",
+        "vi": "bằng đại học"
+      },
+      "examples": [
+        {
+          "en": "She has a degree in biology.",
+          "vi": "Cô ấy có bằng đại học ngành sinh học."
+        },
+        {
+          "en": "The temperature reached 30 degrees today.",
+          "vi": "Nhiệt độ hôm nay lên đến 30 độ."
+        }
+      ],
+      "distractors": [
+        "lesson",
+        "subject",
+        "minute"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "degree",
+      "topics": [
+        "p3-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dentist",
+      "word": "dentist",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-18",
+      "sense": {
+        "vi": "nha sĩ",
+        "def_en": "a person whose job is to look after people's teeth"
+      },
+      "phrase": {
+        "en": "visit the dentist",
+        "vi": "đi khám nha sĩ"
+      },
+      "examples": [
+        {
+          "en": "I have an appointment with the dentist on Friday.",
+          "vi": "Tôi có lịch hẹn với nha sĩ vào thứ Sáu."
+        },
+        {
+          "en": "The dentist checked my teeth.",
+          "vi": "Nha sĩ đã kiểm tra răng của tôi."
+        }
+      ],
+      "distractors": [
+        "pilot",
+        "nurse",
+        "mechanic"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "dentist",
+      "topics": [
+        "p3-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-department",
+      "word": "department",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-18",
+      "sense": {
+        "vi": "phòng ban; khoa; bộ phận",
+        "def_en": "one part of a large organization, business or store"
+      },
+      "phrase": {
+        "en": "sales department",
+        "vi": "phòng kinh doanh"
+      },
+      "examples": [
+        {
+          "en": "Please send the form to the finance department.",
+          "vi": "Vui lòng gửi biểu mẫu đến phòng tài chính."
+        },
+        {
+          "en": "She works in the history department at the university.",
+          "vi": "Cô ấy làm việc tại khoa lịch sử của trường đại học."
+        }
+      ],
+      "distractors": [
+        "customer",
+        "building",
+        "meeting"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "department",
+      "topics": [
+        "p3-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-depend",
+      "word": "depend",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-18",
+      "sense": {
+        "vi": "phụ thuộc; tùy thuộc",
+        "def_en": "to be affected or decided by something or someone"
+      },
+      "phrase": {
+        "en": "depend on the weather",
+        "vi": "phụ thuộc vào thời tiết"
+      },
+      "examples": [
+        {
+          "en": "Our plans depend on the weather.",
+          "vi": "Kế hoạch của chúng tôi phụ thuộc vào thời tiết."
+        },
+        {
+          "en": "Children depend on adults for support.",
+          "vi": "Trẻ em phụ thuộc vào người lớn để được hỗ trợ."
+        }
+      ],
+      "distractors": [
+        "control",
+        "avoid",
+        "separate"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "depend",
+      "topics": [
+        "p3-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-desert",
+      "word": "desert",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-18",
+      "sense": {
+        "vi": "sa mạc",
+        "def_en": "a large area of land with very little rain and few plants"
+      },
+      "phrase": {
+        "en": "cross the desert",
+        "vi": "băng qua sa mạc"
+      },
+      "examples": [
+        {
+          "en": "Camels can travel across the desert.",
+          "vi": "Lạc đà có thể đi qua sa mạc."
+        },
+        {
+          "en": "The desert is very cold at night.",
+          "vi": "Sa mạc rất lạnh vào ban đêm."
+        }
+      ],
+      "distractors": [
+        "forest",
+        "jungle",
+        "island"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "desert",
+      "topics": [
+        "p3-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-designer",
+      "word": "designer",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-18",
+      "sense": {
+        "vi": "nhà thiết kế",
+        "def_en": "a person whose job is to plan how something will look or work"
+      },
+      "phrase": {
+        "en": "fashion designer",
+        "vi": "nhà thiết kế thời trang"
+      },
+      "examples": [
+        {
+          "en": "The designer showed us her new collection.",
+          "vi": "Nhà thiết kế giới thiệu bộ sưu tập mới của cô ấy."
+        },
+        {
+          "en": "He works as a graphic designer.",
+          "vi": "Anh ấy làm nghề thiết kế đồ họa."
+        }
+      ],
+      "distractors": [
+        "customer",
+        "athlete",
+        "reporter"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "designer",
+      "topics": [
+        "p3-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dessert",
+      "word": "dessert",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-18",
+      "sense": {
+        "vi": "món tráng miệng",
+        "def_en": "sweet food that is eaten at the end of a meal"
+      },
+      "phrase": {
+        "en": "for dessert",
+        "vi": "dùng làm món tráng miệng"
+      },
+      "examples": [
+        {
+          "en": "We had fruit for dessert.",
+          "vi": "Chúng tôi ăn trái cây tráng miệng."
+        },
+        {
+          "en": "Would you like ice cream for dessert?",
+          "vi": "Bạn có muốn ăn kem tráng miệng không?"
+        }
+      ],
+      "distractors": [
+        "starter",
+        "main course",
+        "snack"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "dessert",
+      "topics": [
+        "p3-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-destroy",
+      "word": "destroy",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-18",
+      "sense": {
+        "vi": "phá hủy; phá hoại",
+        "def_en": "to damage something so badly that it no longer exists or cannot be used"
+      },
+      "phrase": {
+        "en": "destroy a building",
+        "vi": "phá hủy một tòa nhà"
+      },
+      "examples": [
+        {
+          "en": "The fire destroyed several old buildings.",
+          "vi": "Vụ hỏa hoạn phá hủy một số tòa nhà cũ."
+        },
+        {
+          "en": "Be careful not to destroy the original document.",
+          "vi": "Hãy cẩn thận đừng làm hỏng tài liệu gốc."
+        }
+      ],
+      "distractors": [
+        "repair",
+        "build",
+        "protect"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "destroy",
+      "topics": [
+        "p3-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-detective",
+      "word": "detective",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-18",
+      "sense": {
+        "vi": "thám tử; điều tra viên",
+        "def_en": "a police officer whose job is to investigate crimes"
+      },
+      "phrase": {
+        "en": "a police detective",
+        "vi": "một thám tử cảnh sát"
+      },
+      "examples": [
+        {
+          "en": "The detective asked the neighbours some questions.",
+          "vi": "Thám tử hỏi những người hàng xóm vài câu."
+        },
+        {
+          "en": "She wants to become a detective.",
+          "vi": "Cô ấy muốn trở thành một thám tử."
+        }
+      ],
+      "distractors": [
+        "suspect",
+        "tourist",
+        "lawyer"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "detective",
+      "topics": [
+        "p3-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-develop",
+      "word": "develop",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-18",
+      "sense": {
+        "vi": "phát triển; xây dựng; hình thành",
+        "def_en": "to grow or change into a more advanced or complete form"
+      },
+      "phrase": {
+        "en": "develop a skill",
+        "vi": "phát triển một kỹ năng"
+      },
+      "examples": [
+        {
+          "en": "Reading helps children develop their language skills.",
+          "vi": "Đọc sách giúp trẻ phát triển kỹ năng ngôn ngữ."
+        },
+        {
+          "en": "The company plans to develop a new app.",
+          "vi": "Công ty dự định phát triển một ứng dụng mới."
+        }
+      ],
+      "distractors": [
+        "reduce",
+        "stop",
+        "destroy"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "develop",
+      "topics": [
+        "p3-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-device",
+      "word": "device",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-18",
+      "sense": {
+        "vi": "thiết bị",
+        "def_en": "a piece of equipment made for a particular purpose"
+      },
+      "phrase": {
+        "en": "digital device",
+        "vi": "thiết bị kỹ thuật số"
+      },
+      "examples": [
+        {
+          "en": "This device measures the room temperature.",
+          "vi": "Thiết bị này đo nhiệt độ trong phòng."
+        },
+        {
+          "en": "Turn off your electronic devices during the meeting.",
+          "vi": "Hãy tắt các thiết bị điện tử trong cuộc họp."
+        }
+      ],
+      "distractors": [
+        "material",
+        "method",
+        "location"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "device",
+      "topics": [
+        "p3-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
