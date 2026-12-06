@@ -1877,7 +1877,41 @@
       },
       "file": "packs/p3-12.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-13",
+      "dot": 3,
+      "title_vi": "Học tập, cơ thể và sinh hoạt",
+      "title_en": "Learning, Body & Daily Life",
+      "words": [
+        "w-bin",
+        "w-biology",
+        "w-birth",
+        "w-biscuit",
+        "w-bit",
+        "w-blood",
+        "w-blow",
+        "w-board",
+        "w-boil",
+        "w-bone",
+        "w-borrow",
+        "w-boss",
+        "w-bottom",
+        "w-bowl",
+        "w-brain",
+        "w-bridge",
+        "w-bright",
+        "w-brilliant",
+        "w-broken",
+        "w-brush"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-13.json",
+      "word_count": 20
     }
   ],
-  "total_words": 977
+  "total_words": 997
 }
