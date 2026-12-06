@@ -35,5 +35,5 @@ const DATA = { version: manifest.version, level: manifest.level, packs, words, m
 const BANK = read('bank.json');
 const bank = BANK.map(x => ({ w: x.w, bin: x.bin, vi: x.vi, d: x.d }));
 fs.writeFileSync(path.join(__dirname, 'src', 'data.js'),
-  'window.DATA=' + JSON.stringify(DATA) + ';\\nwindow.BANK=' + JSON.stringify(bank) + ';\\n');
+  'window.DATA=' + JSON.stringify(DATA) + ';\nwindow.BANK=' + JSON.stringify(bank) + ';\n');
 console.log('data.js:', words.length, 'từ,', packs.length, 'gói,', bank.length, 'câu kiểm tra');
