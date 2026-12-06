@@ -1,0 +1,672 @@
+{
+  "pack": {
+    "id": "p3-09",
+    "dot": 3,
+    "title_vi": "Khả năng, thành tựu và trải nghiệm",
+    "title_en": "Ability, Achievement & Experience",
+    "words": [
+      "w-ability",
+      "w-able",
+      "w-abroad",
+      "w-accept",
+      "w-accident",
+      "w-according-to",
+      "w-achieve",
+      "w-act",
+      "w-active",
+      "w-actually",
+      "w-advantage",
+      "w-adventure",
+      "w-advertise",
+      "w-advertisement",
+      "w-advertising",
+      "w-affect"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-ability",
+      "word": "ability",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-09",
+      "sense": {
+        "vi": "khả năng; năng lực",
+        "def_en": "the fact that someone or something can do something"
+      },
+      "phrase": {
+        "en": "have the ability to learn",
+        "vi": "có khả năng học"
+      },
+      "examples": [
+        {
+          "en": "She has the ability to explain difficult ideas clearly.",
+          "vi": "Cô ấy có khả năng giải thích những ý tưởng khó một cách rõ ràng."
+        },
+        {
+          "en": "This job requires the ability to work in a team.",
+          "vi": "Công việc này đòi hỏi khả năng làm việc nhóm."
+        }
+      ],
+      "distractors": [
+        "skill",
+        "problem",
+        "chance"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "ability",
+      "topics": [
+        "p3-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-able",
+      "word": "able",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-09",
+      "sense": {
+        "vi": "có thể; có khả năng",
+        "def_en": "having the power, skill or opportunity to do something"
+      },
+      "phrase": {
+        "en": "be able to",
+        "vi": "có thể"
+      },
+      "examples": [
+        {
+          "en": "Will you be able to come tomorrow?",
+          "vi": "Ngày mai bạn có thể đến được không?"
+        },
+        {
+          "en": "I'm happy to be able to help.",
+          "vi": "Tôi rất vui vì có thể giúp đỡ."
+        }
+      ],
+      "distractors": [
+        "unable",
+        "afraid",
+        "likely"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "able",
+      "topics": [
+        "p3-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-abroad",
+      "word": "abroad",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-09",
+      "sense": {
+        "vi": "ở nước ngoài; ra nước ngoài",
+        "def_en": "in or to a foreign country"
+      },
+      "phrase": {
+        "en": "study abroad",
+        "vi": "du học"
+      },
+      "examples": [
+        {
+          "en": "She wants to study abroad next year.",
+          "vi": "Cô ấy muốn đi du học vào năm tới."
+        },
+        {
+          "en": "Have you ever travelled abroad?",
+          "vi": "Bạn đã từng đi nước ngoài chưa?"
+        }
+      ],
+      "distractors": [
+        "overseas",
+        "nearby",
+        "indoors"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "abroad",
+      "topics": [
+        "p3-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-accept",
+      "word": "accept",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-09",
+      "sense": {
+        "vi": "chấp nhận; nhận",
+        "def_en": "to take something that someone offers you, or agree to something"
+      },
+      "phrase": {
+        "en": "accept an offer",
+        "vi": "chấp nhận một lời đề nghị"
+      },
+      "examples": [
+        {
+          "en": "He decided to accept the job.",
+          "vi": "Anh ấy quyết định nhận công việc đó."
+        },
+        {
+          "en": "Please accept my apology.",
+          "vi": "Xin hãy chấp nhận lời xin lỗi của tôi."
+        }
+      ],
+      "distractors": [
+        "refuse",
+        "avoid",
+        "return"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "accept",
+      "topics": [
+        "p3-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-accident",
+      "word": "accident",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-09",
+      "sense": {
+        "vi": "tai nạn; sự cố",
+        "def_en": "an unpleasant event, especially one that causes damage or injury"
+      },
+      "phrase": {
+        "en": "have an accident",
+        "vi": "gặp tai nạn"
+      },
+      "examples": [
+        {
+          "en": "There was an accident on the main road.",
+          "vi": "Đã xảy ra một vụ tai nạn trên đường chính."
+        },
+        {
+          "en": "Luckily, nobody was hurt in the accident.",
+          "vi": "May mắn là không ai bị thương trong vụ tai nạn."
+        }
+      ],
+      "distractors": [
+        "appointment",
+        "journey",
+        "competition"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "accident",
+      "topics": [
+        "p3-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-according-to",
+      "word": "according to",
+      "pos": "prep.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-09",
+      "sense": {
+        "vi": "theo như; căn cứ theo",
+        "def_en": "as stated or reported by someone or something"
+      },
+      "phrase": {
+        "en": "according to the report",
+        "vi": "theo báo cáo"
+      },
+      "examples": [
+        {
+          "en": "According to the weather forecast, it will rain.",
+          "vi": "Theo dự báo thời tiết, trời sẽ mưa."
+        },
+        {
+          "en": "According to the teacher, the test is easy.",
+          "vi": "Theo giáo viên, bài kiểm tra khá dễ."
+        }
+      ],
+      "distractors": [
+        "instead of",
+        "because of",
+        "in front of"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "according to",
+      "topics": [
+        "p3-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-achieve",
+      "word": "achieve",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-09",
+      "sense": {
+        "vi": "đạt được; hoàn thành",
+        "def_en": "to succeed in doing something after trying hard"
+      },
+      "phrase": {
+        "en": "achieve a goal",
+        "vi": "đạt được mục tiêu"
+      },
+      "examples": [
+        {
+          "en": "You can achieve a lot with regular practice.",
+          "vi": "Bạn có thể đạt được nhiều điều nhờ luyện tập đều đặn."
+        },
+        {
+          "en": "She worked hard to achieve her dream.",
+          "vi": "Cô ấy đã nỗ lực để đạt được ước mơ."
+        }
+      ],
+      "distractors": [
+        "fail",
+        "lose",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "achieve",
+      "topics": [
+        "p3-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-act",
+      "word": "act",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-09",
+      "sense": {
+        "vi": "hành động; cư xử",
+        "def_en": "to do something or behave in a particular way"
+      },
+      "phrase": {
+        "en": "act quickly",
+        "vi": "hành động nhanh chóng"
+      },
+      "examples": [
+        {
+          "en": "We need to act now.",
+          "vi": "Chúng ta cần hành động ngay bây giờ."
+        },
+        {
+          "en": "He acted calmly in a difficult situation.",
+          "vi": "Anh ấy đã cư xử bình tĩnh trong tình huống khó khăn."
+        }
+      ],
+      "distractors": [
+        "wait",
+        "stop",
+        "rest"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "act",
+      "topics": [
+        "p3-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-active",
+      "word": "active",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-09",
+      "sense": {
+        "vi": "năng động; tích cực",
+        "def_en": "doing things regularly, especially physical activities"
+      },
+      "phrase": {
+        "en": "stay active",
+        "vi": "duy trì vận động"
+      },
+      "examples": [
+        {
+          "en": "My grandfather is still very active.",
+          "vi": "Ông tôi vẫn rất năng động."
+        },
+        {
+          "en": "Children need an active outdoor life.",
+          "vi": "Trẻ em cần một cuộc sống năng động ngoài trời."
+        }
+      ],
+      "distractors": [
+        "lazy",
+        "quiet",
+        "passive"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "active",
+      "topics": [
+        "p3-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-actually",
+      "word": "actually",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-09",
+      "sense": {
+        "vi": "thực ra; thật ra",
+        "def_en": "used to add new information or to show that something is different from what was expected"
+      },
+      "phrase": {
+        "en": "actually quite easy",
+        "vi": "thực ra khá dễ"
+      },
+      "examples": [
+        {
+          "en": "I thought it was expensive, but it was actually cheap.",
+          "vi": "Tôi tưởng nó đắt, nhưng thực ra nó rẻ."
+        },
+        {
+          "en": "Actually, I've never been there.",
+          "vi": "Thực ra, tôi chưa từng đến đó."
+        }
+      ],
+      "distractors": [
+        "perhaps",
+        "usually",
+        "nearly"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "actually",
+      "topics": [
+        "p3-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-advantage",
+      "word": "advantage",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-09",
+      "sense": {
+        "vi": "lợi thế; ưu điểm",
+        "def_en": "something that makes a person or thing better or more likely to succeed"
+      },
+      "phrase": {
+        "en": "have an advantage",
+        "vi": "có lợi thế"
+      },
+      "examples": [
+        {
+          "en": "Speaking two languages is a real advantage.",
+          "vi": "Nói được hai ngôn ngữ là một lợi thế thực sự."
+        },
+        {
+          "en": "One advantage of this app is its simple design.",
+          "vi": "Một ưu điểm của ứng dụng này là thiết kế đơn giản."
+        }
+      ],
+      "distractors": [
+        "disadvantage",
+        "difficulty",
+        "mistake"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "advantage",
+      "topics": [
+        "p3-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-adventure",
+      "word": "adventure",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-09",
+      "sense": {
+        "vi": "cuộc phiêu lưu; trải nghiệm mạo hiểm",
+        "def_en": "an unusual, exciting or sometimes dangerous experience"
+      },
+      "phrase": {
+        "en": "go on an adventure",
+        "vi": "tham gia một chuyến phiêu lưu"
+      },
+      "examples": [
+        {
+          "en": "Their trip became a great adventure.",
+          "vi": "Chuyến đi của họ trở thành một cuộc phiêu lưu tuyệt vời."
+        },
+        {
+          "en": "Travelling alone can be an adventure.",
+          "vi": "Đi du lịch một mình có thể là một trải nghiệm thú vị."
+        }
+      ],
+      "distractors": [
+        "routine",
+        "holiday",
+        "lesson"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "adventure",
+      "topics": [
+        "p3-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-advertise",
+      "word": "advertise",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-09",
+      "sense": {
+        "vi": "quảng cáo",
+        "def_en": "to tell the public about a product or service in order to encourage them to buy or use it"
+      },
+      "phrase": {
+        "en": "advertise a product",
+        "vi": "quảng cáo một sản phẩm"
+      },
+      "examples": [
+        {
+          "en": "The company advertises its services online.",
+          "vi": "Công ty quảng cáo dịch vụ của mình trên mạng."
+        },
+        {
+          "en": "They plan to advertise the new course.",
+          "vi": "Họ dự định quảng cáo khóa học mới."
+        }
+      ],
+      "distractors": [
+        "hide",
+        "cancel",
+        "repair"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "advertise",
+      "topics": [
+        "p3-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-advertisement",
+      "word": "advertisement",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-09",
+      "sense": {
+        "vi": "quảng cáo; mẩu quảng cáo",
+        "def_en": "a notice, picture or short film that tells people about a product or service"
+      },
+      "phrase": {
+        "en": "a television advertisement",
+        "vi": "quảng cáo trên truyền hình"
+      },
+      "examples": [
+        {
+          "en": "I saw an advertisement for a language course.",
+          "vi": "Tôi thấy một quảng cáo về khóa học ngôn ngữ."
+        },
+        {
+          "en": "The advertisement appeared in a local newspaper.",
+          "vi": "Mẩu quảng cáo xuất hiện trên một tờ báo địa phương."
+        }
+      ],
+      "distractors": [
+        "instruction",
+        "invitation",
+        "conversation"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "advertisement",
+      "topics": [
+        "p3-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-advertising",
+      "word": "advertising",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-09",
+      "sense": {
+        "vi": "hoạt động quảng cáo; ngành quảng cáo",
+        "def_en": "the business or activity of making advertisements"
+      },
+      "phrase": {
+        "en": "advertising campaign",
+        "vi": "chiến dịch quảng cáo"
+      },
+      "examples": [
+        {
+          "en": "She works in advertising.",
+          "vi": "Cô ấy làm trong ngành quảng cáo."
+        },
+        {
+          "en": "Advertising can influence what people buy.",
+          "vi": "Quảng cáo có thể ảnh hưởng đến những gì mọi người mua."
+        }
+      ],
+      "distractors": [
+        "education",
+        "transport",
+        "production"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "advertising",
+      "topics": [
+        "p3-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-affect",
+      "word": "affect",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-09",
+      "sense": {
+        "vi": "ảnh hưởng; tác động",
+        "def_en": "to produce a change in someone or something"
+      },
+      "phrase": {
+        "en": "affect your health",
+        "vi": "ảnh hưởng đến sức khỏe"
+      },
+      "examples": [
+        {
+          "en": "Lack of sleep can affect your concentration.",
+          "vi": "Thiếu ngủ có thể ảnh hưởng đến khả năng tập trung."
+        },
+        {
+          "en": "The weather affects how we travel.",
+          "vi": "Thời tiết ảnh hưởng đến cách chúng ta di chuyển."
+        }
+      ],
+      "distractors": [
+        "protect",
+        "improve",
+        "create"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "affect",
+      "topics": [
+        "p3-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
