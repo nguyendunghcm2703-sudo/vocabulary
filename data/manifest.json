@@ -1775,6 +1775,40 @@
       },
       "file": "packs/p3-09.json",
       "word_count": 16
+    },
+    {
+      "id": "p3-10",
+      "dot": 3,
+      "title_vi": "Giao tiếp, lựa chọn và cuộc sống",
+      "title_en": "Communication, Choices & Everyday Life",
+      "words": [
+        "w-against",
+        "w-ah",
+        "w-airline",
+        "w-alive",
+        "w-all-right",
+        "w-allow",
+        "w-almost",
+        "w-alone",
+        "w-along",
+        "w-already",
+        "w-alternative",
+        "w-although",
+        "w-among",
+        "w-amount",
+        "w-ancient",
+        "w-ankle",
+        "w-any-more",
+        "w-anybody",
+        "w-anyway",
+        "w-anywhere"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-10.json",
+      "word_count": 20
     }
   ]
 }
