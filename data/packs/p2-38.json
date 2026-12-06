@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-38",
+    "dot": 2,
+    "title_vi": "Ngôn ngữ, giao tiếp và đời sống",
+    "title_en": "Language, Communication & Everyday Life",
+    "words": [
+      "w-and",
+      "w-do",
+      "w-i",
+      "w-it",
+      "w-newspaper",
+      "w-next",
+      "w-next-to",
+      "w-not",
+      "w-pair",
+      "w-paragraph",
+      "w-part",
+      "w-partner",
+      "w-party",
+      "w-passport",
+      "w-past",
+      "w-pay",
+      "w-pencil",
+      "w-pepper",
+      "w-perfect",
+      "w-period"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-and",
+      "word": "and",
+      "pos": "conj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-38",
+      "sense": {
+        "vi": "và; rồi",
+        "def_en": "used to connect words, phrases or parts of a sentence"
+      },
+      "phrase": {
+        "en": "you and me",
+        "vi": "bạn và tôi"
+      },
+      "examples": [
+        {
+          "en": "I bought bread and milk.",
+          "vi": "Tôi đã mua bánh mì và sữa."
+        },
+        {
+          "en": "She opened the door and walked in.",
+          "vi": "Cô ấy mở cửa rồi bước vào."
+        }
+      ],
+      "distractors": [
+        "but",
+        "because",
+        "although"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "and",
+      "topics": [
+        "p2-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-do",
+      "word": "do1",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-38",
+      "sense": {
+        "vi": "làm; thực hiện",
+        "def_en": "to perform an action, activity or task"
+      },
+      "phrase": {
+        "en": "do your homework",
+        "vi": "làm bài tập về nhà"
+      },
+      "examples": [
+        {
+          "en": "What do you do after work?",
+          "vi": "Bạn làm gì sau giờ làm?"
+        },
+        {
+          "en": "I need to do the washing.",
+          "vi": "Tôi cần giặt quần áo."
+        }
+      ],
+      "distractors": [
+        "make",
+        "have",
+        "be"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "do",
+      "topics": [
+        "p2-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-i",
+      "word": "I",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-38",
+      "sense": {
+        "vi": "tôi; mình",
+        "def_en": "the word used by the speaker to refer to themselves"
+      },
+      "phrase": {
+        "en": "I think so",
+        "vi": "Tôi nghĩ vậy"
+      },
+      "examples": [
+        {
+          "en": "I live near the city centre.",
+          "vi": "Tôi sống gần trung tâm thành phố."
+        },
+        {
+          "en": "I usually walk to work.",
+          "vi": "Tôi thường đi bộ đi làm."
+        }
+      ],
+      "distractors": [
+        "you",
+        "he",
+        "they"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "i",
+      "topics": [
+        "p2-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-it",
+      "word": "it",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-38",
+      "sense": {
+        "vi": "nó; điều đó",
+        "def_en": "used to refer to a thing, animal or situation already mentioned"
+      },
+      "phrase": {
+        "en": "it is important",
+        "vi": "điều đó quan trọng"
+      },
+      "examples": [
+        {
+          "en": "I bought a new phone. It was quite expensive.",
+          "vi": "Tôi mua điện thoại mới. Nó khá đắt."
+        },
+        {
+          "en": "It's raining outside.",
+          "vi": "Trời đang mưa bên ngoài."
+        }
+      ],
+      "distractors": [
+        "they",
+        "we",
+        "he"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "it",
+      "topics": [
+        "p2-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-newspaper",
+      "word": "newspaper",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-38",
+      "sense": {
+        "vi": "báo; tờ báo",
+        "def_en": "a set of large printed pages containing news and other information"
+      },
+      "phrase": {
+        "en": "read the newspaper",
+        "vi": "đọc báo"
+      },
+      "examples": [
+        {
+          "en": "My father reads the newspaper every morning.",
+          "vi": "Bố tôi đọc báo mỗi sáng."
+        },
+        {
+          "en": "I saw the story in yesterday's newspaper.",
+          "vi": "Tôi thấy câu chuyện trên tờ báo hôm qua."
+        }
+      ],
+      "distractors": [
+        "magazine",
+        "dictionary",
+        "notebook"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "newspaper",
+      "topics": [
+        "p2-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-next",
+      "word": "next",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-38",
+      "sense": {
+        "vi": "tiếp theo; kế tiếp",
+        "def_en": "coming immediately after the present one in time or order"
+      },
+      "phrase": {
+        "en": "next week",
+        "vi": "tuần tới"
+      },
+      "examples": [
+        {
+          "en": "Our next lesson is on Friday.",
+          "vi": "Bài học tiếp theo của chúng tôi vào thứ Sáu."
+        },
+        {
+          "en": "Who is next in the queue?",
+          "vi": "Ai là người tiếp theo trong hàng?"
+        }
+      ],
+      "distractors": [
+        "previous",
+        "last",
+        "earlier"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "next",
+      "topics": [
+        "p2-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-next-to",
+      "word": "next to",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-38",
+      "sense": {
+        "vi": "bên cạnh; sát cạnh",
+        "def_en": "in the position immediately beside someone or something"
+      },
+      "phrase": {
+        "en": "sit next to me",
+        "vi": "ngồi cạnh tôi"
+      },
+      "examples": [
+        {
+          "en": "The pharmacy is next to the bank.",
+          "vi": "Hiệu thuốc nằm cạnh ngân hàng."
+        },
+        {
+          "en": "Please put your bag next to the chair.",
+          "vi": "Vui lòng đặt túi cạnh chiếc ghế."
+        }
+      ],
+      "distractors": [
+        "far from",
+        "behind",
+        "opposite"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "next to",
+      "topics": [
+        "p2-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-not",
+      "word": "not",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-38",
+      "sense": {
+        "vi": "không; chẳng",
+        "def_en": "used to make a word, phrase or sentence negative"
+      },
+      "phrase": {
+        "en": "not at all",
+        "vi": "hoàn toàn không"
+      },
+      "examples": [
+        {
+          "en": "I'm not ready yet.",
+          "vi": "Tôi vẫn chưa sẵn sàng."
+        },
+        {
+          "en": "This answer is not correct.",
+          "vi": "Câu trả lời này không đúng."
+        }
+      ],
+      "distractors": [
+        "always",
+        "very",
+        "also"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "not",
+      "topics": [
+        "p2-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pair",
+      "word": "pair",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-38",
+      "sense": {
+        "vi": "một đôi; cặp",
+        "def_en": "two things of the same type that are used together"
+      },
+      "phrase": {
+        "en": "a pair of shoes",
+        "vi": "một đôi giày"
+      },
+      "examples": [
+        {
+          "en": "I need a new pair of glasses.",
+          "vi": "Tôi cần một cặp kính mới."
+        },
+        {
+          "en": "She bought two pairs of socks.",
+          "vi": "Cô ấy mua hai đôi tất."
+        }
+      ],
+      "distractors": [
+        "single",
+        "group",
+        "row"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pair",
+      "topics": [
+        "p2-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-paragraph",
+      "word": "paragraph",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-38",
+      "sense": {
+        "vi": "đoạn văn",
+        "def_en": "a section of writing that deals with one main idea"
+      },
+      "phrase": {
+        "en": "write a paragraph",
+        "vi": "viết một đoạn văn"
+      },
+      "examples": [
+        {
+          "en": "Please read the first paragraph.",
+          "vi": "Vui lòng đọc đoạn văn đầu tiên."
+        },
+        {
+          "en": "Each paragraph should have one main idea.",
+          "vi": "Mỗi đoạn văn nên có một ý chính."
+        }
+      ],
+      "distractors": [
+        "sentence",
+        "chapter",
+        "letter"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "paragraph",
+      "topics": [
+        "p2-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-part",
+      "word": "part",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-38",
+      "sense": {
+        "vi": "phần; bộ phận",
+        "def_en": "one of the pieces or sections that make up something"
+      },
+      "phrase": {
+        "en": "the best part",
+        "vi": "phần tốt nhất"
+      },
+      "examples": [
+        {
+          "en": "This is the most difficult part of the job.",
+          "vi": "Đây là phần khó nhất của công việc."
+        },
+        {
+          "en": "I agree with part of your idea.",
+          "vi": "Tôi đồng ý với một phần ý tưởng của bạn."
+        }
+      ],
+      "distractors": [
+        "whole",
+        "centre",
+        "beginning"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "part",
+      "topics": [
+        "p2-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-partner",
+      "word": "partner",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-38",
+      "sense": {
+        "vi": "bạn đồng hành; đối tác",
+        "def_en": "a person you do an activity or work with"
+      },
+      "phrase": {
+        "en": "work with a partner",
+        "vi": "làm việc cùng một người bạn"
+      },
+      "examples": [
+        {
+          "en": "Please discuss the question with your partner.",
+          "vi": "Vui lòng thảo luận câu hỏi với bạn cùng cặp."
+        },
+        {
+          "en": "My business partner lives in Singapore.",
+          "vi": "Đối tác kinh doanh của tôi sống ở Singapore."
+        }
+      ],
+      "distractors": [
+        "stranger",
+        "customer",
+        "visitor"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "partner",
+      "topics": [
+        "p2-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-party",
+      "word": "party",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-38",
+      "sense": {
+        "vi": "bữa tiệc; buổi liên hoan",
+        "def_en": "a social event where people meet to enjoy themselves"
+      },
+      "phrase": {
+        "en": "have a party",
+        "vi": "tổ chức tiệc"
+      },
+      "examples": [
+        {
+          "en": "We're having a party on Saturday.",
+          "vi": "Chúng tôi tổ chức tiệc vào thứ Bảy."
+        },
+        {
+          "en": "Everyone enjoyed the birthday party.",
+          "vi": "Mọi người đều thích bữa tiệc sinh nhật."
+        }
+      ],
+      "distractors": [
+        "meeting",
+        "lesson",
+        "journey"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "party",
+      "topics": [
+        "p2-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-passport",
+      "word": "passport",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-38",
+      "sense": {
+        "vi": "hộ chiếu",
+        "def_en": "an official document that proves who you are and allows you to travel to other countries"
+      },
+      "phrase": {
+        "en": "show your passport",
+        "vi": "xuất trình hộ chiếu"
+      },
+      "examples": [
+        {
+          "en": "Please have your passport ready.",
+          "vi": "Vui lòng chuẩn bị sẵn hộ chiếu."
+        },
+        {
+          "en": "I need to renew my passport.",
+          "vi": "Tôi cần gia hạn hộ chiếu."
+        }
+      ],
+      "distractors": [
+        "ticket",
+        "receipt",
+        " карта"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "passport",
+      "topics": [
+        "p2-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-past",
+      "word": "past",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-38",
+      "sense": {
+        "vi": "quá; qua; sau (một mốc thời gian)",
+        "def_en": "later than a particular time, or beyond a place or point"
+      },
+      "phrase": {
+        "en": "half past six",
+        "vi": "sáu giờ rưỡi"
+      },
+      "examples": [
+        {
+          "en": "It's twenty past four.",
+          "vi": "Bây giờ là bốn giờ hai mươi."
+        },
+        {
+          "en": "We walked past the old school.",
+          "vi": "Chúng tôi đi ngang qua ngôi trường cũ."
+        }
+      ],
+      "distractors": [
+        "before",
+        "until",
+        "inside"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "past",
+      "topics": [
+        "p2-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pay",
+      "word": "pay",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-38",
+      "sense": {
+        "vi": "trả tiền; thanh toán",
+        "def_en": "to give money in exchange for goods, services or work"
+      },
+      "phrase": {
+        "en": "pay by card",
+        "vi": "thanh toán bằng thẻ"
+      },
+      "examples": [
+        {
+          "en": "Can I pay by credit card?",
+          "vi": "Tôi có thể thanh toán bằng thẻ tín dụng không?"
+        },
+        {
+          "en": "We paid for dinner together.",
+          "vi": "Chúng tôi cùng trả tiền bữa tối."
+        }
+      ],
+      "distractors": [
+        "borrow",
+        "lend",
+        "save"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pay",
+      "topics": [
+        "p2-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pencil",
+      "word": "pencil",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-38",
+      "sense": {
+        "vi": "bút chì",
+        "def_en": "a tool for writing or drawing with a thin piece of graphite inside"
+      },
+      "phrase": {
+        "en": "a pencil case",
+        "vi": "hộp bút chì"
+      },
+      "examples": [
+        {
+          "en": "Can I borrow your pencil?",
+          "vi": "Tôi có thể mượn bút chì của bạn không?"
+        },
+        {
+          "en": "Write your answer in pencil.",
+          "vi": "Hãy viết câu trả lời bằng bút chì."
+        }
+      ],
+      "distractors": [
+        "pen",
+        "brush",
+        "ruler"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pencil",
+      "topics": [
+        "p2-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pepper",
+      "word": "pepper",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-38",
+      "sense": {
+        "vi": "hạt tiêu; ớt chuông",
+        "def_en": "a spice made from dried berries, or a vegetable with a hollow shape"
+      },
+      "phrase": {
+        "en": "salt and pepper",
+        "vi": "muối và tiêu"
+      },
+      "examples": [
+        {
+          "en": "Could you pass the pepper, please?",
+          "vi": "Bạn vui lòng đưa lọ tiêu giúp tôi được không?"
+        },
+        {
+          "en": "I added some green pepper to the salad.",
+          "vi": "Tôi thêm một ít ớt chuông xanh vào món salad."
+        }
+      ],
+      "distractors": [
+        "sugar",
+        "salt",
+        "flour"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pepper",
+      "topics": [
+        "p2-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-perfect",
+      "word": "perfect",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-38",
+      "sense": {
+        "vi": "hoàn hảo; tuyệt vời",
+        "def_en": "having everything as good as it can possibly be"
+      },
+      "phrase": {
+        "en": "a perfect day",
+        "vi": "một ngày tuyệt vời"
+      },
+      "examples": [
+        {
+          "en": "The weather is perfect for a walk.",
+          "vi": "Thời tiết rất lý tưởng để đi dạo."
+        },
+        {
+          "en": "That sounds like a perfect plan.",
+          "vi": "Nghe có vẻ là một kế hoạch hoàn hảo."
+        }
+      ],
+      "distractors": [
+        "terrible",
+        "broken",
+        "ordinary"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "perfect",
+      "topics": [
+        "p2-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-period",
+      "word": "period",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-38",
+      "sense": {
+        "vi": "khoảng thời gian; tiết học; dấu chấm",
+        "def_en": "a length of time, or a lesson at school"
+      },
+      "phrase": {
+        "en": "a short period of time",
+        "vi": "một khoảng thời gian ngắn"
+      },
+      "examples": [
+        {
+          "en": "I lived there for a short period.",
+          "vi": "Tôi đã sống ở đó trong một khoảng thời gian ngắn."
+        },
+        {
+          "en": "Our English period starts at ten.",
+          "vi": "Tiết tiếng Anh của chúng tôi bắt đầu lúc mười giờ."
+        }
+      ],
+      "distractors": [
+        "moment",
+        "place",
+        "person"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "period",
+      "topics": [
+        "p2-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
