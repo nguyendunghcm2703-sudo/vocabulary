@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-48",
+    "dot": 2,
+    "title_vi": "Từ nền tảng và giao tiếp hằng ngày",
+    "title_en": "Core Words & Everyday Communication",
+    "words": [
+      "w-a",
+      "w-an",
+      "w-beer",
+      "w-die",
+      "w-diet",
+      "w-than",
+      "w-that",
+      "w-the",
+      "w-their",
+      "w-them",
+      "w-then",
+      "w-there",
+      "w-they",
+      "w-third",
+      "w-this",
+      "w-through",
+      "w-to",
+      "w-video",
+      "w-we",
+      "w-what"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-a",
+      "word": "a",
+      "pos": "indefinite article",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-48",
+      "sense": {
+        "vi": "một (đứng trước danh từ đếm được số ít)",
+        "def_en": "used before a singular countable noun when mentioning something for the first time"
+      },
+      "phrase": {
+        "en": "a cup of tea",
+        "vi": "một tách trà"
+      },
+      "examples": [
+        {
+          "en": "I have a question.",
+          "vi": "Tôi có một câu hỏi."
+        },
+        {
+          "en": "She works in a small office.",
+          "vi": "Cô ấy làm việc trong một văn phòng nhỏ."
+        }
+      ],
+      "distractors": [
+        "the",
+        "some",
+        "many"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "a",
+      "topics": [
+        "p2-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-an",
+      "word": "an",
+      "pos": "indefinite article",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-48",
+      "sense": {
+        "vi": "một (đứng trước từ bắt đầu bằng âm nguyên âm)",
+        "def_en": "used before a singular countable noun that begins with a vowel sound"
+      },
+      "phrase": {
+        "en": "an apple",
+        "vi": "một quả táo"
+      },
+      "examples": [
+        {
+          "en": "He ate an orange after lunch.",
+          "vi": "Anh ấy ăn một quả cam sau bữa trưa."
+        },
+        {
+          "en": "I need an answer today.",
+          "vi": "Hôm nay tôi cần một câu trả lời."
+        }
+      ],
+      "distractors": [
+        "the",
+        "these",
+        "those"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "an",
+      "topics": [
+        "p2-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-beer",
+      "word": "beer",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-48",
+      "sense": {
+        "vi": "bia",
+        "def_en": "an alcoholic drink made from grain"
+      },
+      "phrase": {
+        "en": "a glass of beer",
+        "vi": "một cốc bia"
+      },
+      "examples": [
+        {
+          "en": "The restaurant serves local beer.",
+          "vi": "Nhà hàng phục vụ bia địa phương."
+        },
+        {
+          "en": "He ordered a beer with his meal.",
+          "vi": "Anh ấy gọi một cốc bia cùng bữa ăn."
+        }
+      ],
+      "distractors": [
+        "juice",
+        "milk",
+        "bread"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "beer",
+      "topics": [
+        "p2-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-die",
+      "word": "die",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-48",
+      "sense": {
+        "vi": "chết; qua đời",
+        "def_en": "to stop living"
+      },
+      "phrase": {
+        "en": "die of an illness",
+        "vi": "chết vì bệnh"
+      },
+      "examples": [
+        {
+          "en": "Many plants die without water.",
+          "vi": "Nhiều cây sẽ chết nếu không có nước."
+        },
+        {
+          "en": "The flowers may die in this heat.",
+          "vi": "Những bông hoa có thể chết vì cái nóng này."
+        }
+      ],
+      "distractors": [
+        "live",
+        "grow",
+        "survive"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "die",
+      "topics": [
+        "p2-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-diet",
+      "word": "diet",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-48",
+      "sense": {
+        "vi": "chế độ ăn uống",
+        "def_en": "the food that a person or animal usually eats"
+      },
+      "phrase": {
+        "en": "a healthy diet",
+        "vi": "chế độ ăn uống lành mạnh"
+      },
+      "examples": [
+        {
+          "en": "A balanced diet is important for good health.",
+          "vi": "Một chế độ ăn cân bằng rất quan trọng đối với sức khỏe."
+        },
+        {
+          "en": "I'm trying to improve my diet.",
+          "vi": "Tôi đang cố gắng cải thiện chế độ ăn uống."
+        }
+      ],
+      "distractors": [
+        "exercise",
+        "medicine",
+        "routine"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "diet",
+      "topics": [
+        "p2-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-than",
+      "word": "than",
+      "pos": "conj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-48",
+      "sense": {
+        "vi": "hơn (dùng trong so sánh)",
+        "def_en": "used to compare two people, things or situations"
+      },
+      "phrase": {
+        "en": "bigger than",
+        "vi": "lớn hơn"
+      },
+      "examples": [
+        {
+          "en": "This room is brighter than the other one.",
+          "vi": "Căn phòng này sáng hơn căn phòng kia."
+        },
+        {
+          "en": "She is younger than her brother.",
+          "vi": "Cô ấy trẻ hơn anh trai mình."
+        }
+      ],
+      "distractors": [
+        "because",
+        "although",
+        "while"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "than",
+      "topics": [
+        "p2-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-that",
+      "word": "that",
+      "pos": "det.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-48",
+      "sense": {
+        "vi": "đó; kia",
+        "def_en": "used to refer to a person or thing that is not near you"
+      },
+      "phrase": {
+        "en": "that book",
+        "vi": "quyển sách kia"
+      },
+      "examples": [
+        {
+          "en": "Can you pass me that blue pen?",
+          "vi": "Bạn đưa giúp tôi cây bút xanh kia được không?"
+        },
+        {
+          "en": "That house belongs to my uncle.",
+          "vi": "Ngôi nhà kia thuộc về chú tôi."
+        }
+      ],
+      "distractors": [
+        "this",
+        "these",
+        "those"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "that",
+      "topics": [
+        "p2-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-the",
+      "word": "the",
+      "pos": "definite article",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-48",
+      "sense": {
+        "vi": "(mạo từ xác định)",
+        "def_en": "used before a noun when the listener or reader knows which person or thing is meant"
+      },
+      "phrase": {
+        "en": "the front door",
+        "vi": "cửa trước"
+      },
+      "examples": [
+        {
+          "en": "Please close the window.",
+          "vi": "Làm ơn đóng cửa sổ."
+        },
+        {
+          "en": "The bus is late again.",
+          "vi": "Xe buýt lại đến muộn."
+        }
+      ],
+      "distractors": [
+        "a",
+        "an",
+        "some"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "the",
+      "topics": [
+        "p2-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-their",
+      "word": "their",
+      "pos": "det.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-48",
+      "sense": {
+        "vi": "của họ; của chúng",
+        "def_en": "belonging to or connected with them"
+      },
+      "phrase": {
+        "en": "their own home",
+        "vi": "ngôi nhà của họ"
+      },
+      "examples": [
+        {
+          "en": "The children are doing their homework.",
+          "vi": "Bọn trẻ đang làm bài tập về nhà."
+        },
+        {
+          "en": "They invited us to their wedding.",
+          "vi": "Họ mời chúng tôi đến đám cưới của họ."
+        }
+      ],
+      "distractors": [
+        "our",
+        "your",
+        "his"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "their",
+      "topics": [
+        "p2-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-them",
+      "word": "them",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-48",
+      "sense": {
+        "vi": "họ; chúng (tân ngữ)",
+        "def_en": "used to refer to two or more people or things as the object of a verb or preposition"
+      },
+      "phrase": {
+        "en": "help them",
+        "vi": "giúp họ"
+      },
+      "examples": [
+        {
+          "en": "I saw them at the station.",
+          "vi": "Tôi đã gặp họ ở nhà ga."
+        },
+        {
+          "en": "Please give the keys to them.",
+          "vi": "Làm ơn đưa chìa khóa cho họ."
+        }
+      ],
+      "distractors": [
+        "they",
+        "their",
+        "we"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "them",
+      "topics": [
+        "p2-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-then",
+      "word": "then",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-48",
+      "sense": {
+        "vi": "sau đó; lúc đó",
+        "def_en": "next or after that; at a particular time in the past or future"
+      },
+      "phrase": {
+        "en": "and then",
+        "vi": "và sau đó"
+      },
+      "examples": [
+        {
+          "en": "We had dinner and then watched a film.",
+          "vi": "Chúng tôi ăn tối rồi sau đó xem phim."
+        },
+        {
+          "en": "I lived in Da Nang then.",
+          "vi": "Lúc đó tôi sống ở Đà Nẵng."
+        }
+      ],
+      "distractors": [
+        "now",
+        "before",
+        "soon"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "then",
+      "topics": [
+        "p2-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-there",
+      "word": "there",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-48",
+      "sense": {
+        "vi": "ở đó; tại nơi đó",
+        "def_en": "in or at a place that is not here"
+      },
+      "phrase": {
+        "en": "over there",
+        "vi": "ở đằng kia"
+      },
+      "examples": [
+        {
+          "en": "Your bag is over there.",
+          "vi": "Túi của bạn ở đằng kia."
+        },
+        {
+          "en": "I went there by bus.",
+          "vi": "Tôi đến đó bằng xe buýt."
+        }
+      ],
+      "distractors": [
+        "here",
+        "inside",
+        "away"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "there",
+      "topics": [
+        "p2-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-they",
+      "word": "they",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-48",
+      "sense": {
+        "vi": "họ; chúng",
+        "def_en": "used to refer to two or more people or things"
+      },
+      "phrase": {
+        "en": "they are ready",
+        "vi": "họ đã sẵn sàng"
+      },
+      "examples": [
+        {
+          "en": "They live near the school.",
+          "vi": "Họ sống gần trường học."
+        },
+        {
+          "en": "They are waiting for us outside.",
+          "vi": "Họ đang đợi chúng tôi ở bên ngoài."
+        }
+      ],
+      "distractors": [
+        "them",
+        "their",
+        "we"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "they",
+      "topics": [
+        "p2-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-third",
+      "word": "third",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-48",
+      "sense": {
+        "vi": "thứ ba; số thứ ba",
+        "def_en": "coming after the second in a series"
+      },
+      "phrase": {
+        "en": "the third floor",
+        "vi": "tầng thứ ba"
+      },
+      "examples": [
+        {
+          "en": "Her office is on the third floor.",
+          "vi": "Văn phòng của cô ấy ở tầng ba."
+        },
+        {
+          "en": "This is my third visit to London.",
+          "vi": "Đây là lần thứ ba tôi đến London."
+        }
+      ],
+      "distractors": [
+        "first",
+        "second",
+        "fourth"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "third",
+      "topics": [
+        "p2-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-this",
+      "word": "this",
+      "pos": "det.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-48",
+      "sense": {
+        "vi": "này; cái này",
+        "def_en": "used to refer to a person or thing that is near you"
+      },
+      "phrase": {
+        "en": "this morning",
+        "vi": "sáng nay"
+      },
+      "examples": [
+        {
+          "en": "This book is very useful.",
+          "vi": "Quyển sách này rất hữu ích."
+        },
+        {
+          "en": "I work from home this week.",
+          "vi": "Tuần này tôi làm việc ở nhà."
+        }
+      ],
+      "distractors": [
+        "that",
+        "these",
+        "those"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "this",
+      "topics": [
+        "p2-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-through",
+      "word": "through",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-48",
+      "sense": {
+        "vi": "qua; xuyên qua",
+        "def_en": "from one side or end of something to the other"
+      },
+      "phrase": {
+        "en": "walk through the park",
+        "vi": "đi bộ xuyên qua công viên"
+      },
+      "examples": [
+        {
+          "en": "We drove through the tunnel.",
+          "vi": "Chúng tôi lái xe qua đường hầm."
+        },
+        {
+          "en": "Sunlight came through the window.",
+          "vi": "Ánh nắng chiếu qua cửa sổ."
+        }
+      ],
+      "distractors": [
+        "across",
+        "around",
+        "behind"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "through",
+      "topics": [
+        "p2-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-to",
+      "word": "to",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-48",
+      "sense": {
+        "vi": "đến; tới",
+        "def_en": "used to show direction or movement towards a place or person"
+      },
+      "phrase": {
+        "en": "go to work",
+        "vi": "đi làm"
+      },
+      "examples": [
+        {
+          "en": "I go to school by bus.",
+          "vi": "Tôi đi học bằng xe buýt."
+        },
+        {
+          "en": "She walked to the door.",
+          "vi": "Cô ấy đi bộ đến cửa."
+        }
+      ],
+      "distractors": [
+        "from",
+        "under",
+        "between"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "to",
+      "topics": [
+        "p2-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-video",
+      "word": "video",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-48",
+      "sense": {
+        "vi": "video; đoạn phim",
+        "def_en": "a recording of moving pictures, with or without sound"
+      },
+      "phrase": {
+        "en": "watch a video",
+        "vi": "xem video"
+      },
+      "examples": [
+        {
+          "en": "I watched a short video in English.",
+          "vi": "Tôi đã xem một video ngắn bằng tiếng Anh."
+        },
+        {
+          "en": "Can you send me the video?",
+          "vi": "Bạn có thể gửi video cho tôi không?"
+        }
+      ],
+      "distractors": [
+        "photo",
+        "letter",
+        "poster"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "video",
+      "topics": [
+        "p2-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-we",
+      "word": "we",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-48",
+      "sense": {
+        "vi": "chúng tôi; chúng ta",
+        "def_en": "used by a speaker to refer to himself or herself and one or more other people"
+      },
+      "phrase": {
+        "en": "we are ready",
+        "vi": "chúng tôi đã sẵn sàng"
+      },
+      "examples": [
+        {
+          "en": "We usually have lunch at noon.",
+          "vi": "Chúng tôi thường ăn trưa vào buổi trưa."
+        },
+        {
+          "en": "We can meet after work.",
+          "vi": "Chúng ta có thể gặp nhau sau giờ làm."
+        }
+      ],
+      "distractors": [
+        "they",
+        "them",
+        "us"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "we",
+      "topics": [
+        "p2-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-what",
+      "word": "what",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-48",
+      "sense": {
+        "vi": "cái gì; điều gì",
+        "def_en": "used to ask for information about something"
+      },
+      "phrase": {
+        "en": "what happened?",
+        "vi": "chuyện gì đã xảy ra?"
+      },
+      "examples": [
+        {
+          "en": "What do you want to drink?",
+          "vi": "Bạn muốn uống gì?"
+        },
+        {
+          "en": "What is your favourite subject?",
+          "vi": "Môn học yêu thích của bạn là gì?"
+        }
+      ],
+      "distractors": [
+        "who",
+        "where",
+        "when"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "what",
+      "topics": [
+        "p2-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
