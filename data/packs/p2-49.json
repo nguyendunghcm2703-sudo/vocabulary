@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-49",
+    "dot": 2,
+    "title_vi": "Thời gian, kết nối và diễn đạt",
+    "title_en": "Time, Connections & Expression",
+    "words": [
+      "w-when",
+      "w-where",
+      "w-which",
+      "w-will",
+      "w-wine",
+      "w-winter",
+      "w-with",
+      "w-without",
+      "w-wonderful",
+      "w-word",
+      "w-worker",
+      "w-would",
+      "w-write",
+      "w-writer",
+      "w-writing",
+      "w-wrong",
+      "w-yeah",
+      "w-yes",
+      "w-yesterday",
+      "w-you"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-when",
+      "word": "when",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-49",
+      "sense": {
+        "vi": "何时；什么时候",
+        "def_en": "used to ask or talk about the time at which something happens"
+      },
+      "phrase": {
+        "en": "when do you start?",
+        "vi": "你什么时候开始？"
+      },
+      "examples": [
+        {
+          "en": "When does the next bus arrive?",
+          "vi": "下一班公交车什么时候到？"
+        },
+        {
+          "en": "I remember when we first met.",
+          "vi": "我记得我们第一次见面的时候。"
+        }
+      ],
+      "distractors": [
+        "where",
+        "why",
+        "who"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "when",
+      "topics": [
+        "p2-49"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-where",
+      "word": "where",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-49",
+      "sense": {
+        "vi": "哪里；在什么地方",
+        "def_en": "used to ask or talk about the place in which something happens"
+      },
+      "phrase": {
+        "en": "where are you from?",
+        "vi": "你来自哪里？"
+      },
+      "examples": [
+        {
+          "en": "Where did you put my keys?",
+          "vi": "你把我的钥匙放在哪里了？"
+        },
+        {
+          "en": "This is the café where we met.",
+          "vi": "这就是我们见面的那家咖啡馆。"
+        }
+      ],
+      "distractors": [
+        "when",
+        "why",
+        "how"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "where",
+      "topics": [
+        "p2-49"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-which",
+      "word": "which",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-49",
+      "sense": {
+        "vi": "哪一个；哪个",
+        "def_en": "used to ask or refer to one or more people or things from a group"
+      },
+      "phrase": {
+        "en": "which one do you prefer?",
+        "vi": "你更喜欢哪一个？"
+      },
+      "examples": [
+        {
+          "en": "Which bus goes to the airport?",
+          "vi": "哪路公交车去机场？"
+        },
+        {
+          "en": "I don't know which answer is correct.",
+          "vi": "我不知道哪个答案是正确的。"
+        }
+      ],
+      "distractors": [
+        "who",
+        "where",
+        "whose"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "which",
+      "topics": [
+        "p2-49"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-will",
+      "word": "will",
+      "pos": "modal v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-49",
+      "sense": {
+        "vi": "将；会（表示将来）",
+        "def_en": "used to talk about the future or say that someone is willing to do something"
+      },
+      "phrase": {
+        "en": "will be ready",
+        "vi": "将会准备好"
+      },
+      "examples": [
+        {
+          "en": "I'll call you when I get home.",
+          "vi": "我到家后会给你打电话。"
+        },
+        {
+          "en": "Don't worry; everything will be fine.",
+          "vi": "别担心，一切都会好起来的。"
+        }
+      ],
+      "distractors": [
+        "did",
+        "was",
+        "has"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "will",
+      "topics": [
+        "p2-49"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wine",
+      "word": "wine",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-49",
+      "sense": {
+        "vi": "葡萄酒",
+        "def_en": "an alcoholic drink made from grapes"
+      },
+      "phrase": {
+        "en": "red wine",
+        "vi": "红葡萄酒"
+      },
+      "examples": [
+        {
+          "en": "The shop sells wine from different countries.",
+          "vi": "这家商店出售来自不同国家的葡萄酒。"
+        },
+        {
+          "en": "The bottle of wine was on the table.",
+          "vi": "那瓶葡萄酒在桌子上。"
+        }
+      ],
+      "distractors": [
+        "juice",
+        "water",
+        "coffee"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "wine",
+      "topics": [
+        "p2-49"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-winter",
+      "word": "winter",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-49",
+      "sense": {
+        "vi": "冬天；冬季",
+        "def_en": "the coldest season of the year, after autumn and before spring"
+      },
+      "phrase": {
+        "en": "in winter",
+        "vi": "在冬天"
+      },
+      "examples": [
+        {
+          "en": "It often rains here in winter.",
+          "vi": "这里冬天经常下雨。"
+        },
+        {
+          "en": "We usually visit our family during the winter.",
+          "vi": "我们通常在冬季探望家人。"
+        }
+      ],
+      "distractors": [
+        "summer",
+        "spring",
+        "autumn"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "winter",
+      "topics": [
+        "p2-49"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-with",
+      "word": "with",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-49",
+      "sense": {
+        "vi": "和；与；带有",
+        "def_en": "in the company of someone or something; having or using something"
+      },
+      "phrase": {
+        "en": "with my family",
+        "vi": "和我的家人在一起"
+      },
+      "examples": [
+        {
+          "en": "Would you like to come with us?",
+          "vi": "你愿意和我们一起去吗？"
+        },
+        {
+          "en": "She opened the door with a key.",
+          "vi": "她用钥匙打开了门。"
+        }
+      ],
+      "distractors": [
+        "without",
+        "from",
+        "between"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "with",
+      "topics": [
+        "p2-49"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-without",
+      "word": "without",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-49",
+      "sense": {
+        "vi": "没有；不带",
+        "def_en": "not having or not using something"
+      },
+      "phrase": {
+        "en": "without a doubt",
+        "vi": "毫无疑问"
+      },
+      "examples": [
+        {
+          "en": "I can't work without my glasses.",
+          "vi": "没有眼镜我无法工作。"
+        },
+        {
+          "en": "He left without saying goodbye.",
+          "vi": "他没有道别就离开了。"
+        }
+      ],
+      "distractors": [
+        "with",
+        "inside",
+        "during"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "without",
+      "topics": [
+        "p2-49"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wonderful",
+      "word": "wonderful",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-49",
+      "sense": {
+        "vi": "精彩的；极好的",
+        "def_en": "very good, enjoyable or pleasant"
+      },
+      "phrase": {
+        "en": "a wonderful idea",
+        "vi": "一个绝妙的主意"
+      },
+      "examples": [
+        {
+          "en": "We had a wonderful time together.",
+          "vi": "我们一起度过了愉快的时光。"
+        },
+        {
+          "en": "What a wonderful view!",
+          "vi": "景色真美！"
+        }
+      ],
+      "distractors": [
+        "terrible",
+        "awful",
+        "boring"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "wonderful",
+      "topics": [
+        "p2-49"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-word",
+      "word": "word",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-49",
+      "sense": {
+        "vi": "单词；词语",
+        "def_en": "a single unit of language that has meaning"
+      },
+      "phrase": {
+        "en": "learn a new word",
+        "vi": "学习一个新单词"
+      },
+      "examples": [
+        {
+          "en": "I learned five new English words today.",
+          "vi": "我今天学了五个英语新单词。"
+        },
+        {
+          "en": "Could you explain this word?",
+          "vi": "你能解释一下这个词吗？"
+        }
+      ],
+      "distractors": [
+        "sentence",
+        "letter",
+        "number"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "word",
+      "topics": [
+        "p2-49"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-worker",
+      "word": "worker",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-49",
+      "sense": {
+        "vi": "工人；工作人员",
+        "def_en": "a person who does a job, especially one that involves physical work"
+      },
+      "phrase": {
+        "en": "office worker",
+        "vi": "办公室职员"
+      },
+      "examples": [
+        {
+          "en": "The workers start at eight in the morning.",
+          "vi": "工人们早上八点开始工作。"
+        },
+        {
+          "en": "Every worker needs a safe place to work.",
+          "vi": "每位工作人员都需要安全的工作环境。"
+        }
+      ],
+      "distractors": [
+        "customer",
+        "visitor",
+        "manager"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "worker",
+      "topics": [
+        "p2-49"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-would",
+      "word": "would",
+      "pos": "modal v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-49",
+      "sense": {
+        "vi": "会；愿意（用于假设、礼貌表达等）",
+        "def_en": "used to talk about an imagined situation or to make a polite request"
+      },
+      "phrase": {
+        "en": "would like to",
+        "vi": "想要；愿意"
+      },
+      "examples": [
+        {
+          "en": "I would like a glass of water, please.",
+          "vi": "请给我一杯水。"
+        },
+        {
+          "en": "What would you do in this situation?",
+          "vi": "在这种情况下你会怎么做？"
+        }
+      ],
+      "distractors": [
+        "must",
+        "can",
+        "did"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "would",
+      "topics": [
+        "p2-49"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-write",
+      "word": "write",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-49",
+      "sense": {
+        "vi": "写；书写",
+        "def_en": "to produce words or letters with a pen, keyboard or other tool"
+      },
+      "phrase": {
+        "en": "write a message",
+        "vi": "写一条消息"
+      },
+      "examples": [
+        {
+          "en": "Please write your name here.",
+          "vi": "请在这里写下你的名字。"
+        },
+        {
+          "en": "I write in my diary every evening.",
+          "vi": "我每天晚上写日记。"
+        }
+      ],
+      "distractors": [
+        "read",
+        "draw",
+        "listen"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "write",
+      "topics": [
+        "p2-49"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-writer",
+      "word": "writer",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-49",
+      "sense": {
+        "vi": "作家；作者",
+        "def_en": "a person who writes books, stories or other texts"
+      },
+      "phrase": {
+        "en": "a famous writer",
+        "vi": "一位著名作家"
+      },
+      "examples": [
+        {
+          "en": "The writer is working on a new book.",
+          "vi": "这位作家正在写一本新书。"
+        },
+        {
+          "en": "Her dream is to become a writer.",
+          "vi": "她的梦想是成为一名作家。"
+        }
+      ],
+      "distractors": [
+        "reader",
+        "artist",
+        "singer"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "writer",
+      "topics": [
+        "p2-49"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-writing",
+      "word": "writing",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-49",
+      "sense": {
+        "vi": "写作；书写",
+        "def_en": "the activity or skill of forming words and sentences"
+      },
+      "phrase": {
+        "en": "English writing",
+        "vi": "英语写作"
+      },
+      "examples": [
+        {
+          "en": "Writing helps me remember new words.",
+          "vi": "写作帮助我记住新单词。"
+        },
+        {
+          "en": "His writing is clear and easy to read.",
+          "vi": "他的字迹清晰易读。"
+        }
+      ],
+      "distractors": [
+        "reading",
+        "speaking",
+        "listening"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "writing",
+      "topics": [
+        "p2-49"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wrong",
+      "word": "wrong",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-49",
+      "sense": {
+        "vi": "错误的；不正确的",
+        "def_en": "not correct or not true"
+      },
+      "phrase": {
+        "en": "the wrong answer",
+        "vi": "错误的答案"
+      },
+      "examples": [
+        {
+          "en": "I think this address is wrong.",
+          "vi": "我觉得这个地址不对。"
+        },
+        {
+          "en": "If something goes wrong, please tell me.",
+          "vi": "如果出了什么问题，请告诉我。"
+        }
+      ],
+      "distractors": [
+        "correct",
+        "true",
+        "right"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "wrong",
+      "topics": [
+        "p2-49"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-yeah",
+      "word": "yeah",
+      "pos": "exclam.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-49",
+      "sense": {
+        "vi": "是的；对（非正式）",
+        "def_en": "an informal way of saying yes"
+      },
+      "phrase": {
+        "en": "yeah, sure",
+        "vi": "嗯，当然"
+      },
+      "examples": [
+        {
+          "en": "“Are you ready?” “Yeah!”",
+          "vi": "“你准备好了吗？”“好了！”"
+        },
+        {
+          "en": "Yeah, I understand what you mean.",
+          "vi": "嗯，我明白你的意思。"
+        }
+      ],
+      "distractors": [
+        "no",
+        "never",
+        "maybe"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "yeah",
+      "topics": [
+        "p2-49"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-yes",
+      "word": "yes",
+      "pos": "exclam.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-49",
+      "sense": {
+        "vi": "是；好的",
+        "def_en": "used to give a positive answer or show agreement"
+      },
+      "phrase": {
+        "en": "yes, please",
+        "vi": "好的，请给我"
+      },
+      "examples": [
+        {
+          "en": "“Would you like some tea?” “Yes, please.”",
+          "vi": "“你想喝点茶吗？”“好的，谢谢。”"
+        },
+        {
+          "en": "Yes, that's exactly what I wanted.",
+          "vi": "是的，那正是我想要的。"
+        }
+      ],
+      "distractors": [
+        "no",
+        "never",
+        "not"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "yes",
+      "topics": [
+        "p2-49"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-yesterday",
+      "word": "yesterday",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-49",
+      "sense": {
+        "vi": "昨天",
+        "def_en": "on the day before today"
+      },
+      "phrase": {
+        "en": "yesterday morning",
+        "vi": "昨天早上"
+      },
+      "examples": [
+        {
+          "en": "I spoke to her yesterday.",
+          "vi": "我昨天和她谈过。"
+        },
+        {
+          "en": "It was colder yesterday than today.",
+          "vi": "昨天比今天冷。"
+        }
+      ],
+      "distractors": [
+        "today",
+        "tomorrow",
+        "tonight"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "yesterday",
+      "topics": [
+        "p2-49"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-you",
+      "word": "you",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-49",
+      "sense": {
+        "vi": "你；你们",
+        "def_en": "used to refer to the person or people being spoken or written to"
+      },
+      "phrase": {
+        "en": "you and me",
+        "vi": "你和我"
+      },
+      "examples": [
+        {
+          "en": "You can sit here if you like.",
+          "vi": "如果你愿意，可以坐在这里。"
+        },
+        {
+          "en": "I hope you have a good day.",
+          "vi": "希望你今天过得愉快。"
+        }
+      ],
+      "distractors": [
+        "we",
+        "they",
+        "them"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "you",
+      "topics": [
+        "p2-49"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
