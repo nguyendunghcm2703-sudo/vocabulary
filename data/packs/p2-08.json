@@ -1,0 +1,262 @@
+{
+  "pack": {
+    "id": "p2-08",
+    "dot": 2,
+    "title_vi": "Cơ thể",
+    "words": [
+      "w-hand",
+      "w-arm",
+      "w-leg",
+      "w-foot",
+      "w-body",
+      "w-doctor"
+    ],
+    "title_en": "The body",
+    "theme": {
+      "h": 5,
+      "e": "🖐️"
+    }
+  },
+  "words": [
+    {
+      "id": "w-hand",
+      "word": "hand",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-08",
+      "sense": {
+        "vi": "bàn tay",
+        "def_en": "the part at the end of your arm"
+      },
+      "phrase": {
+        "en": "my hands",
+        "vi": "đôi bàn tay tôi"
+      },
+      "examples": [
+        {
+          "en": "I wash my hands before lunch.",
+          "vi": "Tôi rửa tay trước bữa trưa."
+        },
+        {
+          "en": "She has a pen in her hand.",
+          "vi": "Cô ấy cầm một cây bút trong tay."
+        }
+      ],
+      "distractors": [
+        "arm",
+        "leg",
+        "kitchen"
+      ],
+      "status": "draft",
+      "icon": "✋",
+      "normalized_word": "hand",
+      "topics": [
+        "p2-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-arm",
+      "word": "arm",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-08",
+      "sense": {
+        "vi": "cánh tay",
+        "def_en": "the long part of the body between your shoulder and your hand"
+      },
+      "phrase": {
+        "en": "my arm",
+        "vi": "cánh tay tôi"
+      },
+      "examples": [
+        {
+          "en": "He has a bag on his arm.",
+          "vi": "Anh ấy khoác cái túi trên tay."
+        },
+        {
+          "en": "The baby is in her arms.",
+          "vi": "Em bé ở trong vòng tay cô ấy."
+        }
+      ],
+      "distractors": [
+        "hand",
+        "leg",
+        "clock"
+      ],
+      "status": "draft",
+      "icon": "💪",
+      "normalized_word": "arm",
+      "topics": [
+        "p2-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-leg",
+      "word": "leg",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-08",
+      "sense": {
+        "vi": "cái chân",
+        "def_en": "the part of the body you walk with"
+      },
+      "phrase": {
+        "en": "my legs",
+        "vi": "đôi chân tôi"
+      },
+      "examples": [
+        {
+          "en": "The table has four legs.",
+          "vi": "Cái bàn có bốn chân."
+        },
+        {
+          "en": "He has long legs.",
+          "vi": "Anh ấy có đôi chân dài."
+        }
+      ],
+      "distractors": [
+        "hand",
+        "arm",
+        "husband"
+      ],
+      "status": "draft",
+      "icon": "🦵",
+      "normalized_word": "leg",
+      "topics": [
+        "p2-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-foot",
+      "word": "foot",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-08",
+      "sense": {
+        "vi": "bàn chân",
+        "def_en": "the part at the end of your leg"
+      },
+      "phrase": {
+        "en": "my foot",
+        "vi": "bàn chân tôi"
+      },
+      "examples": [
+        {
+          "en": "My foot is cold.",
+          "vi": "Chân tôi lạnh."
+        },
+        {
+          "en": "I have a shoe on each foot.",
+          "vi": "Tôi mang một chiếc giày ở mỗi bàn chân."
+        }
+      ],
+      "distractors": [
+        "hand",
+        "arm",
+        "egg"
+      ],
+      "status": "draft",
+      "icon": "🦶",
+      "normalized_word": "foot",
+      "topics": [
+        "p2-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-body",
+      "word": "body",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-08",
+      "sense": {
+        "vi": "cơ thể",
+        "def_en": "all the parts of a person"
+      },
+      "phrase": {
+        "en": "my body",
+        "vi": "cơ thể tôi"
+      },
+      "examples": [
+        {
+          "en": "The body has two arms and two legs.",
+          "vi": "Cơ thể có hai tay và hai chân."
+        },
+        {
+          "en": "Water is good for the body.",
+          "vi": "Nước tốt cho cơ thể."
+        }
+      ],
+      "distractors": [
+        "hand",
+        "arm",
+        "birthday"
+      ],
+      "status": "draft",
+      "icon": "🧍",
+      "normalized_word": "body",
+      "topics": [
+        "p2-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-doctor",
+      "word": "doctor",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-08",
+      "sense": {
+        "vi": "bác sĩ",
+        "def_en": "a person who helps sick people"
+      },
+      "phrase": {
+        "en": "see a doctor",
+        "vi": "đi khám bác sĩ"
+      },
+      "examples": [
+        {
+          "en": "My mother is a doctor.",
+          "vi": "Mẹ tôi là bác sĩ."
+        },
+        {
+          "en": "The doctor is in the hospital.",
+          "vi": "Bác sĩ ở trong bệnh viện."
+        }
+      ],
+      "distractors": [
+        "hand",
+        "arm",
+        "room"
+      ],
+      "status": "draft",
+      "icon": "🧑‍⚕️",
+      "normalized_word": "doctor",
+      "topics": [
+        "p2-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
