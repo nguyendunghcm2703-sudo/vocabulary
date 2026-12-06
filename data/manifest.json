@@ -741,6 +741,40 @@
       },
       "file": "packs/p2-20.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-21",
+      "dot": 2,
+      "title_vi": "Giao tiếp và cảm xúc",
+      "title_en": "Communication and feelings",
+      "words": [
+        "w-email",
+        "w-end",
+        "w-enjoy",
+        "w-enough",
+        "w-especially",
+        "w-even",
+        "w-ever",
+        "w-every",
+        "w-everybody",
+        "w-everyone",
+        "w-everything",
+        "w-example",
+        "w-excited",
+        "w-exciting",
+        "w-exercise",
+        "w-explain",
+        "w-fact",
+        "w-fall",
+        "w-far",
+        "w-fast"
+      ],
+      "theme": {
+        "h": 275,
+        "e": "💡"
+      },
+      "file": "packs/p2-21.json",
+      "word_count": 20
     }
   ]
 }
