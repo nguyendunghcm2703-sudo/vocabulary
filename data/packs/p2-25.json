@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-25",
+    "dot": 2,
+    "title_vi": "Kỳ thi, cảm xúc và thời gian",
+    "title_en": "Exams, Feelings & Time",
+    "words": [
+      "w-exam",
+      "w-extra",
+      "w-false",
+      "w-fantastic",
+      "w-farmer",
+      "w-fat",
+      "w-february",
+      "w-feeling",
+      "w-festival",
+      "w-flat",
+      "w-flight",
+      "w-flower",
+      "w-forty",
+      "w-fourteen",
+      "w-fourth",
+      "w-friday",
+      "w-friendly",
+      "w-fun",
+      "w-funny",
+      "w-future"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-exam",
+      "word": "exam",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-25",
+      "sense": {
+        "vi": "kỳ thi; bài kiểm tra",
+        "def_en": "a test of what someone knows or can do"
+      },
+      "phrase": {
+        "en": "take an exam",
+        "vi": "tham gia kỳ thi"
+      },
+      "examples": [
+        {
+          "en": "I have an English exam tomorrow.",
+          "vi": "Ngày mai tôi có bài thi tiếng Anh."
+        },
+        {
+          "en": "She studied hard for the final exam.",
+          "vi": "Cô ấy đã học chăm chỉ cho kỳ thi cuối kỳ."
+        }
+      ],
+      "distractors": [
+        "lesson",
+        "holiday",
+        "meeting"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "exam",
+      "topics": [
+        "p2-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-extra",
+      "word": "extra",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-25",
+      "sense": {
+        "vi": "thêm; phụ trội",
+        "def_en": "more than the usual amount or number"
+      },
+      "phrase": {
+        "en": "extra time",
+        "vi": "thời gian thêm"
+      },
+      "examples": [
+        {
+          "en": "Would you like some extra time?",
+          "vi": "Bạn có muốn thêm thời gian không?"
+        },
+        {
+          "en": "I put an extra chair by the table.",
+          "vi": "Tôi đặt thêm một chiếc ghế cạnh bàn."
+        }
+      ],
+      "distractors": [
+        "usual",
+        "empty",
+        "final"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "extra",
+      "topics": [
+        "p2-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-false",
+      "word": "false",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-25",
+      "sense": {
+        "vi": "sai; không đúng",
+        "def_en": "not true or correct"
+      },
+      "phrase": {
+        "en": "a false answer",
+        "vi": "một câu trả lời sai"
+      },
+      "examples": [
+        {
+          "en": "The information in that message is false.",
+          "vi": "Thông tin trong tin nhắn đó là sai."
+        },
+        {
+          "en": "The answer is false, not true.",
+          "vi": "Câu trả lời là sai, không đúng."
+        }
+      ],
+      "distractors": [
+        "true",
+        "certain",
+        "real"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "false",
+      "topics": [
+        "p2-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fantastic",
+      "word": "fantastic",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-25",
+      "sense": {
+        "vi": "tuyệt vời",
+        "def_en": "extremely good or enjoyable"
+      },
+      "phrase": {
+        "en": "a fantastic idea",
+        "vi": "một ý tưởng tuyệt vời"
+      },
+      "examples": [
+        {
+          "en": "We had a fantastic holiday.",
+          "vi": "Chúng tôi đã có một kỳ nghỉ tuyệt vời."
+        },
+        {
+          "en": "That sounds like a fantastic plan.",
+          "vi": "Nghe có vẻ là một kế hoạch tuyệt vời."
+        }
+      ],
+      "distractors": [
+        "awful",
+        "ordinary",
+        "boring"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fantastic",
+      "topics": [
+        "p2-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-farmer",
+      "word": "farmer",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-25",
+      "sense": {
+        "vi": "nông dân",
+        "def_en": "a person who owns or works on a farm"
+      },
+      "phrase": {
+        "en": "a local farmer",
+        "vi": "một nông dân địa phương"
+      },
+      "examples": [
+        {
+          "en": "The farmer grows vegetables on his land.",
+          "vi": "Người nông dân trồng rau trên mảnh đất của mình."
+        },
+        {
+          "en": "We bought fresh eggs from a farmer.",
+          "vi": "Chúng tôi mua trứng tươi từ một nông dân."
+        }
+      ],
+      "distractors": [
+        "customer",
+        "driver",
+        "dancer"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "farmer",
+      "topics": [
+        "p2-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fat",
+      "word": "fat",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-25",
+      "sense": {
+        "vi": "béo; có nhiều mỡ",
+        "def_en": "having a lot of body fat; containing a lot of fat"
+      },
+      "phrase": {
+        "en": "low-fat milk",
+        "vi": "sữa ít béo"
+      },
+      "examples": [
+        {
+          "en": "This food has too much fat.",
+          "vi": "Món ăn này có quá nhiều chất béo."
+        },
+        {
+          "en": "Would you like low-fat yoghurt?",
+          "vi": "Bạn có muốn sữa chua ít béo không?"
+        }
+      ],
+      "distractors": [
+        "thin",
+        "dry",
+        "light"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fat",
+      "topics": [
+        "p2-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-february",
+      "word": "February",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-25",
+      "sense": {
+        "vi": "tháng Hai",
+        "def_en": "the second month of the year"
+      },
+      "phrase": {
+        "en": "in February",
+        "vi": "vào tháng Hai"
+      },
+      "examples": [
+        {
+          "en": "The course starts in February.",
+          "vi": "Khóa học bắt đầu vào tháng Hai."
+        },
+        {
+          "en": "February is usually a short month.",
+          "vi": "Tháng Hai thường là một tháng ngắn."
+        }
+      ],
+      "distractors": [
+        "January",
+        "March",
+        "April"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "february",
+      "topics": [
+        "p2-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-feeling",
+      "word": "feeling",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-25",
+      "sense": {
+        "vi": "cảm giác; cảm xúc",
+        "def_en": "an emotion or a physical sense"
+      },
+      "phrase": {
+        "en": "a strange feeling",
+        "vi": "một cảm giác lạ"
+      },
+      "examples": [
+        {
+          "en": "I have a good feeling about this.",
+          "vi": "Tôi có linh cảm tốt về việc này."
+        },
+        {
+          "en": "It's a nice feeling to help someone.",
+          "vi": "Giúp đỡ ai đó là một cảm giác thật dễ chịu."
+        }
+      ],
+      "distractors": [
+        "fact",
+        "decision",
+        "plan"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "feeling",
+      "topics": [
+        "p2-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-festival",
+      "word": "festival",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-25",
+      "sense": {
+        "vi": "lễ hội",
+        "def_en": "a special event with music, food or other activities"
+      },
+      "phrase": {
+        "en": "a music festival",
+        "vi": "lễ hội âm nhạc"
+      },
+      "examples": [
+        {
+          "en": "We went to a food festival last weekend.",
+          "vi": "Cuối tuần trước chúng tôi đã đi lễ hội ẩm thực."
+        },
+        {
+          "en": "The festival attracts visitors from many countries.",
+          "vi": "Lễ hội thu hút du khách từ nhiều quốc gia."
+        }
+      ],
+      "distractors": [
+        "meeting",
+        "lesson",
+        "journey"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "festival",
+      "topics": [
+        "p2-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-flat",
+      "word": "flat",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-25",
+      "sense": {
+        "vi": "căn hộ",
+        "def_en": "a set of rooms for living in, usually on one floor"
+      },
+      "phrase": {
+        "en": "rent a flat",
+        "vi": "thuê căn hộ"
+      },
+      "examples": [
+        {
+          "en": "They live in a small flat near the park.",
+          "vi": "Họ sống trong một căn hộ nhỏ gần công viên."
+        },
+        {
+          "en": "I'm looking for a flat to rent.",
+          "vi": "Tôi đang tìm một căn hộ để thuê."
+        }
+      ],
+      "distractors": [
+        "house",
+        "hotel",
+        "office"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "flat",
+      "topics": [
+        "p2-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-flight",
+      "word": "flight",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-25",
+      "sense": {
+        "vi": "chuyến bay",
+        "def_en": "a journey through the air in an aircraft"
+      },
+      "phrase": {
+        "en": "catch a flight",
+        "vi": "kịp chuyến bay"
+      },
+      "examples": [
+        {
+          "en": "Our flight leaves at six in the morning.",
+          "vi": "Chuyến bay của chúng tôi khởi hành lúc sáu giờ sáng."
+        },
+        {
+          "en": "I booked a direct flight to Hanoi.",
+          "vi": "Tôi đã đặt chuyến bay thẳng đến Hà Nội."
+        }
+      ],
+      "distractors": [
+        "train journey",
+        "bus ride",
+        "boat trip"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "flight",
+      "topics": [
+        "p2-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-flower",
+      "word": "flower",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-25",
+      "sense": {
+        "vi": "hoa",
+        "def_en": "the colourful part of a plant that produces seeds"
+      },
+      "phrase": {
+        "en": "a bunch of flowers",
+        "vi": "một bó hoa"
+      },
+      "examples": [
+        {
+          "en": "There is a yellow flower in the garden.",
+          "vi": "Có một bông hoa màu vàng trong vườn."
+        },
+        {
+          "en": "She gave her teacher a flower.",
+          "vi": "Cô ấy tặng giáo viên một bông hoa."
+        }
+      ],
+      "distractors": [
+        "leaf",
+        "root",
+        "branch"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "flower",
+      "topics": [
+        "p2-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-forty",
+      "word": "forty",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-25",
+      "sense": {
+        "vi": "số bốn mươi",
+        "def_en": "the number 40"
+      },
+      "phrase": {
+        "en": "forty years old",
+        "vi": "bốn mươi tuổi"
+      },
+      "examples": [
+        {
+          "en": "My uncle is forty this year.",
+          "vi": "Chú tôi năm nay bốn mươi tuổi."
+        },
+        {
+          "en": "The journey takes about forty minutes.",
+          "vi": "Chuyến đi mất khoảng bốn mươi phút."
+        }
+      ],
+      "distractors": [
+        "fourteen",
+        "fourth",
+        "fifty"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "forty",
+      "topics": [
+        "p2-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fourteen",
+      "word": "fourteen",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-25",
+      "sense": {
+        "vi": "số mười bốn",
+        "def_en": "the number 14"
+      },
+      "phrase": {
+        "en": "fourteen days",
+        "vi": "mười bốn ngày"
+      },
+      "examples": [
+        {
+          "en": "There are fourteen students in the room.",
+          "vi": "Có mười bốn học sinh trong phòng."
+        },
+        {
+          "en": "The shop opens at fourteen hundred hours.",
+          "vi": "Cửa hàng mở cửa lúc 14 giờ."
+        }
+      ],
+      "distractors": [
+        "forty",
+        "fourth",
+        "fifteen"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fourteen",
+      "topics": [
+        "p2-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fourth",
+      "word": "fourth",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-25",
+      "sense": {
+        "vi": "thứ tư; số thứ tự bốn",
+        "def_en": "coming after the third"
+      },
+      "phrase": {
+        "en": "on the fourth floor",
+        "vi": "ở tầng thứ tư"
+      },
+      "examples": [
+        {
+          "en": "Her office is on the fourth floor.",
+          "vi": "Văn phòng của cô ấy ở tầng thứ tư."
+        },
+        {
+          "en": "This is the fourth time I've called.",
+          "vi": "Đây là lần thứ tư tôi gọi."
+        }
+      ],
+      "distractors": [
+        "fourteen",
+        "forty",
+        "third"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fourth",
+      "topics": [
+        "p2-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-friday",
+      "word": "Friday",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-25",
+      "sense": {
+        "vi": "thứ Sáu",
+        "def_en": "the day after Thursday and before Saturday"
+      },
+      "phrase": {
+        "en": "on Friday",
+        "vi": "vào thứ Sáu"
+      },
+      "examples": [
+        {
+          "en": "We usually finish work early on Friday.",
+          "vi": "Chúng tôi thường kết thúc công việc sớm vào thứ Sáu."
+        },
+        {
+          "en": "Are you free this Friday evening?",
+          "vi": "Tối thứ Sáu này bạn có rảnh không?"
+        }
+      ],
+      "distractors": [
+        "Thursday",
+        "Tuesday",
+        "Sunday"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "friday",
+      "topics": [
+        "p2-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-friendly",
+      "word": "friendly",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-25",
+      "sense": {
+        "vi": "thân thiện",
+        "def_en": "kind and pleasant towards other people"
+      },
+      "phrase": {
+        "en": "a friendly smile",
+        "vi": "nụ cười thân thiện"
+      },
+      "examples": [
+        {
+          "en": "Our new neighbour is very friendly.",
+          "vi": "Người hàng xóm mới của chúng tôi rất thân thiện."
+        },
+        {
+          "en": "The staff gave us a friendly welcome.",
+          "vi": "Nhân viên chào đón chúng tôi rất thân thiện."
+        }
+      ],
+      "distractors": [
+        "rude",
+        "angry",
+        "unfriendly"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "friendly",
+      "topics": [
+        "p2-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fun",
+      "word": "fun",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-25",
+      "sense": {
+        "vi": "niềm vui; sự vui vẻ",
+        "def_en": "enjoyment or pleasure"
+      },
+      "phrase": {
+        "en": "have fun",
+        "vi": "vui chơi"
+      },
+      "examples": [
+        {
+          "en": "The children had fun at the park.",
+          "vi": "Bọn trẻ đã vui chơi ở công viên."
+        },
+        {
+          "en": "Learning English can be fun.",
+          "vi": "Học tiếng Anh có thể rất vui."
+        }
+      ],
+      "distractors": [
+        "work",
+        "trouble",
+        "fear"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fun",
+      "topics": [
+        "p2-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-funny",
+      "word": "funny",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-25",
+      "sense": {
+        "vi": "buồn cười; hài hước",
+        "def_en": "making you laugh"
+      },
+      "phrase": {
+        "en": "a funny story",
+        "vi": "một câu chuyện hài hước"
+      },
+      "examples": [
+        {
+          "en": "He told us a funny story.",
+          "vi": "Anh ấy kể cho chúng tôi một câu chuyện hài hước."
+        },
+        {
+          "en": "That film was really funny.",
+          "vi": "Bộ phim đó thực sự buồn cười."
+        }
+      ],
+      "distractors": [
+        "serious",
+        "sad",
+        "quiet"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "funny",
+      "topics": [
+        "p2-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-future",
+      "word": "future",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-25",
+      "sense": {
+        "vi": "tương lai",
+        "def_en": "the time that will come after the present"
+      },
+      "phrase": {
+        "en": "in the future",
+        "vi": "trong tương lai"
+      },
+      "examples": [
+        {
+          "en": "I want to speak English better in the future.",
+          "vi": "Tôi muốn nói tiếng Anh tốt hơn trong tương lai."
+        },
+        {
+          "en": "Nobody knows exactly what the future will bring.",
+          "vi": "Không ai biết chính xác tương lai sẽ mang lại điều gì."
+        }
+      ],
+      "distractors": [
+        "past",
+        "present",
+        "history"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "future",
+      "topics": [
+        "p2-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
