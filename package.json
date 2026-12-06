@@ -7,7 +7,8 @@
     "audit": "node tools/data-audit.js",
     "build": "node gen-data.js && node build.js",
     "serve": "python3 -m http.server 8080 --directory dist",
-    "data": "node gen-data.js"
+    "data": "node gen-data.js",
+    "audit:oxford": "node tools/oxford-index-audit.js"
   },
   "devDependencies": {
     "javascript-obfuscator": "^4.1.1",
