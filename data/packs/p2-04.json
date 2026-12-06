@@ -1,0 +1,262 @@
+{
+  "pack": {
+    "id": "p2-04",
+    "dot": 2,
+    "title_vi": "Tuần, tháng, năm",
+    "words": [
+      "w-week",
+      "w-weekend",
+      "w-month",
+      "w-year",
+      "w-birthday",
+      "w-holiday"
+    ],
+    "title_en": "Weeks, months, years",
+    "theme": {
+      "h": 280,
+      "e": "📅"
+    }
+  },
+  "words": [
+    {
+      "id": "w-week",
+      "word": "week",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-04",
+      "sense": {
+        "vi": "tuần",
+        "def_en": "seven days"
+      },
+      "phrase": {
+        "en": "this week",
+        "vi": "tuần này"
+      },
+      "examples": [
+        {
+          "en": "I work five days a week.",
+          "vi": "Tôi làm việc năm ngày một tuần."
+        },
+        {
+          "en": "See you next week.",
+          "vi": "Hẹn gặp lại tuần sau."
+        }
+      ],
+      "distractors": [
+        "weekend",
+        "month",
+        "year"
+      ],
+      "status": "draft",
+      "icon": "🗓️",
+      "normalized_word": "week",
+      "topics": [
+        "p2-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-weekend",
+      "word": "weekend",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-04",
+      "sense": {
+        "vi": "cuối tuần",
+        "def_en": "Saturday and Sunday"
+      },
+      "phrase": {
+        "en": "at the weekend",
+        "vi": "vào cuối tuần"
+      },
+      "examples": [
+        {
+          "en": "I sleep late at the weekend.",
+          "vi": "Cuối tuần tôi ngủ muộn."
+        },
+        {
+          "en": "What do you do at the weekend?",
+          "vi": "Cuối tuần bạn làm gì?"
+        }
+      ],
+      "distractors": [
+        "week",
+        "month",
+        "people"
+      ],
+      "status": "draft",
+      "icon": "🎉",
+      "normalized_word": "weekend",
+      "topics": [
+        "p2-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-month",
+      "word": "month",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-04",
+      "sense": {
+        "vi": "tháng",
+        "def_en": "one of the twelve parts of a year"
+      },
+      "phrase": {
+        "en": "next month",
+        "vi": "tháng sau"
+      },
+      "examples": [
+        {
+          "en": "My birthday is this month.",
+          "vi": "Sinh nhật tôi trong tháng này."
+        },
+        {
+          "en": "I work every month.",
+          "vi": "Tháng nào tôi cũng làm việc."
+        }
+      ],
+      "distractors": [
+        "week",
+        "weekend",
+        "mother"
+      ],
+      "status": "draft",
+      "icon": "📆",
+      "normalized_word": "month",
+      "topics": [
+        "p2-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-year",
+      "word": "year",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-04",
+      "sense": {
+        "vi": "năm",
+        "def_en": "twelve months"
+      },
+      "phrase": {
+        "en": "this year",
+        "vi": "năm nay"
+      },
+      "examples": [
+        {
+          "en": "This year I want to learn English.",
+          "vi": "Năm nay tôi muốn học tiếng Anh."
+        },
+        {
+          "en": "My son is six years old.",
+          "vi": "Con trai tôi sáu tuổi."
+        }
+      ],
+      "distractors": [
+        "week",
+        "weekend",
+        "room"
+      ],
+      "status": "draft",
+      "icon": "🎆",
+      "normalized_word": "year",
+      "topics": [
+        "p2-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-birthday",
+      "word": "birthday",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-04",
+      "sense": {
+        "vi": "sinh nhật",
+        "def_en": "the day you were born each year"
+      },
+      "phrase": {
+        "en": "happy birthday",
+        "vi": "chúc mừng sinh nhật"
+      },
+      "examples": [
+        {
+          "en": "My birthday is today.",
+          "vi": "Hôm nay là sinh nhật tôi."
+        },
+        {
+          "en": "We have a party for her birthday.",
+          "vi": "Chúng tôi tổ chức tiệc sinh nhật cho cô ấy."
+        }
+      ],
+      "distractors": [
+        "week",
+        "weekend",
+        "meal"
+      ],
+      "status": "draft",
+      "icon": "🎂",
+      "normalized_word": "birthday",
+      "topics": [
+        "p2-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-holiday",
+      "word": "holiday",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-04",
+      "sense": {
+        "vi": "kỳ nghỉ; ngày nghỉ",
+        "def_en": "a time away from work or school"
+      },
+      "phrase": {
+        "en": "on holiday",
+        "vi": "đang đi nghỉ"
+      },
+      "examples": [
+        {
+          "en": "We are on holiday this week.",
+          "vi": "Tuần này chúng tôi đang nghỉ."
+        },
+        {
+          "en": "I want a long holiday.",
+          "vi": "Tôi muốn một kỳ nghỉ dài."
+        }
+      ],
+      "distractors": [
+        "week",
+        "weekend",
+        "minute"
+      ],
+      "status": "draft",
+      "icon": "🏖️",
+      "normalized_word": "holiday",
+      "topics": [
+        "p2-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
