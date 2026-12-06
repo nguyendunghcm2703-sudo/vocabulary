@@ -1,0 +1,180 @@
+{
+  "pack": {
+    "id": "p2-50",
+    "dot": 2,
+    "title_vi": "Bản thân và thế giới xung quanh",
+    "title_en": "People & The World Around Us",
+    "words": [
+      "w-nuclear",
+      "w-young",
+      "w-your",
+      "w-yourself"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-nuclear",
+      "word": "nuclear",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-50",
+      "sense": {
+        "vi": "năng lượng hạt nhân; hạt nhân",
+        "def_en": "relating to the energy that is produced by changing the structure of atoms"
+      },
+      "phrase": {
+        "en": "nuclear energy",
+        "vi": "năng lượng hạt nhân"
+      },
+      "examples": [
+        {
+          "en": "Some countries use nuclear energy to produce electricity.",
+          "vi": "Một số quốc gia sử dụng năng lượng hạt nhân để sản xuất điện."
+        },
+        {
+          "en": "The debate about nuclear power continues.",
+          "vi": "Cuộc tranh luận về năng lượng hạt nhân vẫn tiếp diễn."
+        }
+      ],
+      "distractors": [
+        "solar",
+        "wind",
+        "natural"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "nuclear",
+      "topics": [
+        "p2-50"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-young",
+      "word": "young",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-50",
+      "sense": {
+        "vi": "trẻ; còn trẻ",
+        "def_en": "having lived or existed for only a short time"
+      },
+      "phrase": {
+        "en": "young people",
+        "vi": "người trẻ"
+      },
+      "examples": [
+        {
+          "en": "Young children learn quickly through play.",
+          "vi": "Trẻ nhỏ học nhanh thông qua vui chơi."
+        },
+        {
+          "en": "She is still young, but she has a lot of experience.",
+          "vi": "Cô ấy vẫn còn trẻ nhưng có nhiều kinh nghiệm."
+        }
+      ],
+      "distractors": [
+        "old",
+        "elderly",
+        "ancient"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "young",
+      "topics": [
+        "p2-50"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-your",
+      "word": "your",
+      "pos": "det.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-50",
+      "sense": {
+        "vi": "của bạn; của các bạn",
+        "def_en": "belonging to or connected with the person or people being spoken to"
+      },
+      "phrase": {
+        "en": "your own choice",
+        "vi": "lựa chọn của bạn"
+      },
+      "examples": [
+        {
+          "en": "Please write your name at the top.",
+          "vi": "Vui lòng viết tên bạn ở phía trên."
+        },
+        {
+          "en": "Is this your first visit here?",
+          "vi": "Đây có phải lần đầu bạn đến đây không?"
+        }
+      ],
+      "distractors": [
+        "my",
+        "his",
+        "their"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "your",
+      "topics": [
+        "p2-50"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-yourself",
+      "word": "yourself",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-50",
+      "sense": {
+        "vi": "bản thân bạn; tự bạn",
+        "def_en": "used when the person doing an action is also affected by it"
+      },
+      "phrase": {
+        "en": "enjoy yourself",
+        "vi": "tận hưởng niềm vui"
+      },
+      "examples": [
+        {
+          "en": "You should be proud of yourself.",
+          "vi": "Bạn nên tự hào về bản thân mình."
+        },
+        {
+          "en": "Did you make this cake yourself?",
+          "vi": "Bạn tự làm chiếc bánh này à?"
+        }
+      ],
+      "distractors": [
+        "myself",
+        "ourselves",
+        "themselves"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "yourself",
+      "topics": [
+        "p2-50"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
