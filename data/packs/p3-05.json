@@ -1,0 +1,303 @@
+{
+  "pack": {
+    "id": "p3-05",
+    "dot": 3,
+    "title_vi": "Mũ, áo khoác và màu sắc",
+    "words": [
+      "w-hat",
+      "w-coat",
+      "w-blue",
+      "w-black",
+      "w-green",
+      "w-yellow",
+      "w-colour"
+    ],
+    "title_en": "Hats, coats and colours",
+    "theme": {
+      "h": 300,
+      "e": "🎨"
+    }
+  },
+  "words": [
+    {
+      "id": "w-hat",
+      "word": "hat",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-05",
+      "sense": {
+        "vi": "cái mũ",
+        "def_en": "something you wear on your head"
+      },
+      "phrase": {
+        "en": "a red hat",
+        "vi": "một cái mũ đỏ"
+      },
+      "examples": [
+        {
+          "en": "She has a red hat.",
+          "vi": "Cô ấy có một cái mũ đỏ."
+        },
+        {
+          "en": "Put on your hat.",
+          "vi": "Hãy đội mũ vào."
+        }
+      ],
+      "distractors": [
+        "colour",
+        "day",
+        "weekend"
+      ],
+      "status": "draft",
+      "icon": "🎩",
+      "normalized_word": "hat",
+      "topics": [
+        "p3-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-coat",
+      "word": "coat",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-05",
+      "sense": {
+        "vi": "áo khoác",
+        "def_en": "a warm piece of clothing you wear outside"
+      },
+      "phrase": {
+        "en": "a black coat",
+        "vi": "áo khoác đen"
+      },
+      "examples": [
+        {
+          "en": "He has a black coat.",
+          "vi": "Anh ấy có một cái áo khoác đen."
+        },
+        {
+          "en": "Where is my coat?",
+          "vi": "Áo khoác của tôi đâu?"
+        }
+      ],
+      "distractors": [
+        "colour",
+        "day",
+        "village"
+      ],
+      "status": "draft",
+      "icon": "🧥",
+      "normalized_word": "coat",
+      "topics": [
+        "p3-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-blue",
+      "word": "blue",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-05",
+      "sense": {
+        "vi": "màu xanh dương",
+        "def_en": "the colour of the sea"
+      },
+      "phrase": {
+        "en": "a blue pen",
+        "vi": "cây bút màu xanh dương"
+      },
+      "examples": [
+        {
+          "en": "I have a blue bag.",
+          "vi": "Tôi có một cái túi màu xanh dương."
+        },
+        {
+          "en": "She has blue eyes.",
+          "vi": "Cô ấy có đôi mắt xanh dương."
+        }
+      ],
+      "distractors": [
+        "black",
+        "green",
+        "hungry"
+      ],
+      "status": "draft",
+      "icon": "🔵",
+      "normalized_word": "blue",
+      "topics": [
+        "p3-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-black",
+      "word": "black",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-05",
+      "sense": {
+        "vi": "màu đen",
+        "def_en": "the colour of night"
+      },
+      "phrase": {
+        "en": "a black coat",
+        "vi": "áo khoác màu đen"
+      },
+      "examples": [
+        {
+          "en": "Her hair is black.",
+          "vi": "Tóc cô ấy màu đen."
+        },
+        {
+          "en": "He has a black bag.",
+          "vi": "Anh ấy có cái túi màu đen."
+        }
+      ],
+      "distractors": [
+        "blue",
+        "green",
+        "white"
+      ],
+      "status": "draft",
+      "icon": "⚫",
+      "normalized_word": "black",
+      "topics": [
+        "p3-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-green",
+      "word": "green",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-05",
+      "sense": {
+        "vi": "màu xanh lá",
+        "def_en": "the colour of grass"
+      },
+      "phrase": {
+        "en": "a green door",
+        "vi": "cánh cửa màu xanh lá"
+      },
+      "examples": [
+        {
+          "en": "The door is green.",
+          "vi": "Cánh cửa màu xanh lá."
+        },
+        {
+          "en": "I like green apples.",
+          "vi": "Tôi thích táo xanh."
+        }
+      ],
+      "distractors": [
+        "blue",
+        "black",
+        "yellow"
+      ],
+      "status": "draft",
+      "icon": "🟢",
+      "normalized_word": "green",
+      "topics": [
+        "p3-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-yellow",
+      "word": "yellow",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-05",
+      "sense": {
+        "vi": "màu vàng",
+        "def_en": "the colour of a banana"
+      },
+      "phrase": {
+        "en": "a yellow hat",
+        "vi": "một cái mũ màu vàng"
+      },
+      "examples": [
+        {
+          "en": "The sun is yellow.",
+          "vi": "Mặt trời màu vàng."
+        },
+        {
+          "en": "She has a yellow hat.",
+          "vi": "Cô ấy có một cái mũ màu vàng."
+        }
+      ],
+      "distractors": [
+        "blue",
+        "black",
+        "hungry"
+      ],
+      "status": "draft",
+      "icon": "🟡",
+      "normalized_word": "yellow",
+      "topics": [
+        "p3-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-colour",
+      "word": "colour",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-05",
+      "sense": {
+        "vi": "màu sắc",
+        "def_en": "red, blue and green are colours"
+      },
+      "phrase": {
+        "en": "what colour",
+        "vi": "màu gì"
+      },
+      "examples": [
+        {
+          "en": "What colour is your bag?",
+          "vi": "Cái túi của bạn màu gì?"
+        },
+        {
+          "en": "Red is my favourite colour.",
+          "vi": "Màu đỏ là màu tôi thích nhất."
+        }
+      ],
+      "distractors": [
+        "hat",
+        "coat",
+        "minute"
+      ],
+      "status": "draft",
+      "icon": "🎨",
+      "normalized_word": "colour",
+      "topics": [
+        "p3-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
