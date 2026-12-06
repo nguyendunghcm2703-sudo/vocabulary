@@ -240,8 +240,8 @@
           "vi": "Nhà tôi ở trên con phố này."
         },
         {
-          "en": "There are many shops in the street.",
-          "vi": "Có nhiều cửa hàng trên phố."
+          "en": "There are many shops along this street.",
+          "vi": "Có nhiều cửa hàng dọc theo con phố này."
         }
       ],
       "distractors": [
