@@ -1557,6 +1557,40 @@
       },
       "file": "packs/p2-44.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-45",
+      "dot": 2,
+      "title_vi": "Thời gian, du lịch và đời sống",
+      "title_en": "Time, Travel & Everyday Life",
+      "words": [
+        "w-today",
+        "w-together",
+        "w-toilet",
+        "w-tomato",
+        "w-tomorrow",
+        "w-tonight",
+        "w-too",
+        "w-tooth",
+        "w-topic",
+        "w-tourist",
+        "w-traffic",
+        "w-train",
+        "w-travel",
+        "w-tree",
+        "w-trip",
+        "w-trousers",
+        "w-true",
+        "w-try",
+        "w-tuesday",
+        "w-turn"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "📘"
+      },
+      "file": "packs/p2-45.json",
+      "word_count": 20
     }
   ]
 }
