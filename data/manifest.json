@@ -2117,7 +2117,41 @@
       },
       "file": "packs/p3-19.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-20",
+      "dot": 3,
+      "title_vi": "Công việc, công nghệ và đời sống",
+      "title_en": "Work, Technology & Everyday Life",
+      "words": [
+        "w-dream",
+        "w-driving",
+        "w-drop",
+        "w-drug",
+        "w-dry",
+        "w-earn",
+        "w-earth",
+        "w-easily",
+        "w-education",
+        "w-effect",
+        "w-either",
+        "w-electric",
+        "w-electrical",
+        "w-electricity",
+        "w-electronic",
+        "w-employ",
+        "w-employee",
+        "w-employer",
+        "w-empty",
+        "w-ending"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-20.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1119
+  "total_words": 1139
 }
