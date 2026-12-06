@@ -27,5 +27,8 @@ jobs:
       - name: Audit vocabulary data
         run: npm run audit
 
+      - name: Audit Oxford source index
+        run: npm run audit:oxford
+
       - name: Build application
         run: npm run build
