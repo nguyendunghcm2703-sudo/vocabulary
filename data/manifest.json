@@ -1455,6 +1455,40 @@
       },
       "file": "packs/p2-41.json",
       "word_count": 20
+    },
+    {
+      "id": "p2-42",
+      "dot": 2,
+      "title_vi": "Học tập, hoạt động và giao tiếp",
+      "title_en": "Learning, Activities & Communication",
+      "words": [
+        "w-ride",
+        "w-spell",
+        "w-spelling",
+        "w-spend",
+        "w-sport",
+        "w-spring",
+        "w-stand",
+        "w-star",
+        "w-start",
+        "w-statement",
+        "w-station",
+        "w-stay",
+        "w-still",
+        "w-stop",
+        "w-story",
+        "w-strong",
+        "w-student",
+        "w-study",
+        "w-style",
+        "w-subject"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "📘"
+      },
+      "file": "packs/p2-42.json",
+      "word_count": 20
     }
   ]
 }
