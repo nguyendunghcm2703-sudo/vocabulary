@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-33",
+    "dot": 2,
+    "title_vi": "Giới từ, ý tưởng và thời gian",
+    "title_en": "Prepositions, Ideas & Time",
+    "words": [
+      "w-about",
+      "w-after",
+      "w-any",
+      "w-as",
+      "w-at",
+      "w-but",
+      "w-by",
+      "w-eleven",
+      "w-for",
+      "w-from",
+      "w-idea",
+      "w-if",
+      "w-in",
+      "w-interest",
+      "w-into",
+      "w-its",
+      "w-january",
+      "w-july",
+      "w-june",
+      "w-just"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-about",
+      "word": "about",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-33",
+      "sense": {
+        "vi": "về; khoảng; quanh",
+        "def_en": "connected with a particular subject, or concerning someone or something"
+      },
+      "phrase": {
+        "en": "talk about work",
+        "vi": "nói về công việc"
+      },
+      "examples": [
+        {
+          "en": "We talked about our plans for the weekend.",
+          "vi": "Chúng tôi nói về kế hoạch cuối tuần."
+        },
+        {
+          "en": "The film is about a family in London.",
+          "vi": "Bộ phim kể về một gia đình ở London."
+        }
+      ],
+      "distractors": [
+        "because of",
+        "instead of",
+        "away from"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "about",
+      "topics": [
+        "p2-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-after",
+      "word": "after",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-33",
+      "sense": {
+        "vi": "sau; sau khi",
+        "def_en": "later than a time or event"
+      },
+      "phrase": {
+        "en": "after lunch",
+        "vi": "sau bữa trưa"
+      },
+      "examples": [
+        {
+          "en": "Let's meet after work.",
+          "vi": "Chúng ta gặp nhau sau giờ làm nhé."
+        },
+        {
+          "en": "I usually read after dinner.",
+          "vi": "Tôi thường đọc sách sau bữa tối."
+        }
+      ],
+      "distractors": [
+        "before",
+        "during",
+        "until"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "after",
+      "topics": [
+        "p2-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-any",
+      "word": "any",
+      "pos": "det.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-33",
+      "sense": {
+        "vi": "bất kỳ; chút nào; nào",
+        "def_en": "one, some or all of a number of things or people, without choosing a particular one"
+      },
+      "phrase": {
+        "en": "any questions",
+        "vi": "bất kỳ câu hỏi nào"
+      },
+      "examples": [
+        {
+          "en": "Do you have any questions?",
+          "vi": "Bạn có câu hỏi nào không?"
+        },
+        {
+          "en": "You can choose any seat.",
+          "vi": "Bạn có thể chọn bất kỳ chỗ ngồi nào."
+        }
+      ],
+      "distractors": [
+        "every",
+        "each",
+        "another"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "any",
+      "topics": [
+        "p2-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-as",
+      "word": "as",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-33",
+      "sense": {
+        "vi": "với vai trò là; như",
+        "def_en": "in the role or form of someone or something"
+      },
+      "phrase": {
+        "en": "work as a teacher",
+        "vi": "làm giáo viên"
+      },
+      "examples": [
+        {
+          "en": "She works as a nurse.",
+          "vi": "Cô ấy làm điều dưỡng."
+        },
+        {
+          "en": "I used a box as a table.",
+          "vi": "Tôi dùng một chiếc hộp làm bàn."
+        }
+      ],
+      "distractors": [
+        "without",
+        "instead",
+        "despite"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "as",
+      "topics": [
+        "p2-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-at",
+      "word": "at",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-33",
+      "sense": {
+        "vi": "tại; ở; vào lúc",
+        "def_en": "used to show a particular place, time or point"
+      },
+      "phrase": {
+        "en": "at the station",
+        "vi": "ở nhà ga"
+      },
+      "examples": [
+        {
+          "en": "I'll meet you at the station.",
+          "vi": "Tôi sẽ gặp bạn ở nhà ga."
+        },
+        {
+          "en": "The class starts at nine.",
+          "vi": "Lớp học bắt đầu lúc chín giờ."
+        }
+      ],
+      "distractors": [
+        "from",
+        "between",
+        "through"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "at",
+      "topics": [
+        "p2-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-but",
+      "word": "but",
+      "pos": "conj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-33",
+      "sense": {
+        "vi": "nhưng; tuy nhiên",
+        "def_en": "used to introduce a statement that is different from or opposite to what came before"
+      },
+      "phrase": {
+        "en": "small but comfortable",
+        "vi": "nhỏ nhưng thoải mái"
+      },
+      "examples": [
+        {
+          "en": "The room is small but bright.",
+          "vi": "Căn phòng nhỏ nhưng sáng sủa."
+        },
+        {
+          "en": "I'd like to go, but I'm busy.",
+          "vi": "Tôi muốn đi nhưng tôi đang bận."
+        }
+      ],
+      "distractors": [
+        "because",
+        "although",
+        "therefore"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "but",
+      "topics": [
+        "p2-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-by",
+      "word": "by",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-33",
+      "sense": {
+        "vi": "bằng; bởi; cạnh",
+        "def_en": "using a particular method, or showing who does an action"
+      },
+      "phrase": {
+        "en": "by bus",
+        "vi": "bằng xe buýt"
+      },
+      "examples": [
+        {
+          "en": "I go to work by bus.",
+          "vi": "Tôi đi làm bằng xe buýt."
+        },
+        {
+          "en": "This book was written by a local teacher.",
+          "vi": "Cuốn sách này được viết bởi một giáo viên địa phương."
+        }
+      ],
+      "distractors": [
+        "with",
+        "from",
+        "under"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "by",
+      "topics": [
+        "p2-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-eleven",
+      "word": "eleven",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-33",
+      "sense": {
+        "vi": "mười một",
+        "def_en": "the number 11"
+      },
+      "phrase": {
+        "en": "eleven people",
+        "vi": "mười một người"
+      },
+      "examples": [
+        {
+          "en": "There are eleven players on the team.",
+          "vi": "Có mười một cầu thủ trong đội."
+        },
+        {
+          "en": "The meeting begins at eleven.",
+          "vi": "Cuộc họp bắt đầu lúc mười một giờ."
+        }
+      ],
+      "distractors": [
+        "seven",
+        "twelve",
+        "thirteen"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "eleven",
+      "topics": [
+        "p2-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-for",
+      "word": "for",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-33",
+      "sense": {
+        "vi": "cho; dành cho; trong khoảng",
+        "def_en": "intended to go to someone or something, or showing a period of time"
+      },
+      "phrase": {
+        "en": "a gift for you",
+        "vi": "một món quà dành cho bạn"
+      },
+      "examples": [
+        {
+          "en": "This message is for you.",
+          "vi": "Tin nhắn này dành cho bạn."
+        },
+        {
+          "en": "We waited for an hour.",
+          "vi": "Chúng tôi đã đợi một tiếng."
+        }
+      ],
+      "distractors": [
+        "against",
+        "without",
+        "under"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "for",
+      "topics": [
+        "p2-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-from",
+      "word": "from",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-33",
+      "sense": {
+        "vi": "từ; đến từ",
+        "def_en": "showing where someone or something starts or originates"
+      },
+      "phrase": {
+        "en": "from Vietnam",
+        "vi": "đến từ Việt Nam"
+      },
+      "examples": [
+        {
+          "en": "I'm from Ho Chi Minh City.",
+          "vi": "Tôi đến từ Thành phố Hồ Chí Minh."
+        },
+        {
+          "en": "The train from Hanoi is late.",
+          "vi": "Chuyến tàu từ Hà Nội bị trễ."
+        }
+      ],
+      "distractors": [
+        "towards",
+        "inside",
+        "across"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "from",
+      "topics": [
+        "p2-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-idea",
+      "word": "idea",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-33",
+      "sense": {
+        "vi": "ý tưởng; ý kiến",
+        "def_en": "a thought or suggestion about what to do or how to do something"
+      },
+      "phrase": {
+        "en": "have an idea",
+        "vi": "có một ý tưởng"
+      },
+      "examples": [
+        {
+          "en": "That's a great idea.",
+          "vi": "Đó là một ý tưởng tuyệt vời."
+        },
+        {
+          "en": "I have an idea for our next lesson.",
+          "vi": "Tôi có một ý tưởng cho bài học tiếp theo."
+        }
+      ],
+      "distractors": [
+        "object",
+        "habit",
+        "address"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "idea",
+      "topics": [
+        "p2-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-if",
+      "word": "if",
+      "pos": "conj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-33",
+      "sense": {
+        "vi": "nếu; liệu rằng",
+        "def_en": "used to talk about a condition that must be true for something else to happen"
+      },
+      "phrase": {
+        "en": "if you need help",
+        "vi": "nếu bạn cần giúp đỡ"
+      },
+      "examples": [
+        {
+          "en": "Call me if you need anything.",
+          "vi": "Hãy gọi cho tôi nếu bạn cần bất cứ điều gì."
+        },
+        {
+          "en": "If it rains, we'll stay inside.",
+          "vi": "Nếu trời mưa, chúng tôi sẽ ở trong nhà."
+        }
+      ],
+      "distractors": [
+        "unless",
+        "because",
+        "although"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "if",
+      "topics": [
+        "p2-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-in",
+      "word": "in",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-33",
+      "sense": {
+        "vi": "trong; ở; vào",
+        "def_en": "inside a place, area or period of time"
+      },
+      "phrase": {
+        "en": "in the morning",
+        "vi": "vào buổi sáng"
+      },
+      "examples": [
+        {
+          "en": "The keys are in my bag.",
+          "vi": "Chìa khóa ở trong túi tôi."
+        },
+        {
+          "en": "I was born in June.",
+          "vi": "Tôi sinh vào tháng Sáu."
+        }
+      ],
+      "distractors": [
+        "outside",
+        "across",
+        "between"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "in",
+      "topics": [
+        "p2-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-interest",
+      "word": "interest",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-33",
+      "sense": {
+        "vi": "sự quan tâm; sở thích",
+        "def_en": "the feeling of wanting to know or learn about something"
+      },
+      "phrase": {
+        "en": "show an interest in music",
+        "vi": "thể hiện sự quan tâm đến âm nhạc"
+      },
+      "examples": [
+        {
+          "en": "She has a strong interest in history.",
+          "vi": "Cô ấy rất quan tâm đến lịch sử."
+        },
+        {
+          "en": "The course is of interest to new learners.",
+          "vi": "Khóa học này hữu ích với những người mới học."
+        }
+      ],
+      "distractors": [
+        "boredom",
+        "fear",
+        "anger"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "interest",
+      "topics": [
+        "p2-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-into",
+      "word": "into",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-33",
+      "sense": {
+        "vi": "vào trong; thành",
+        "def_en": "to the inside of a place or towards a new state or condition"
+      },
+      "phrase": {
+        "en": "go into the room",
+        "vi": "đi vào phòng"
+      },
+      "examples": [
+        {
+          "en": "She walked into the kitchen.",
+          "vi": "Cô ấy bước vào bếp."
+        },
+        {
+          "en": "The rain turned into snow.",
+          "vi": "Mưa chuyển thành tuyết."
+        }
+      ],
+      "distractors": [
+        "out of",
+        "away from",
+        "along"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "into",
+      "topics": [
+        "p2-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-its",
+      "word": "its",
+      "pos": "det.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-33",
+      "sense": {
+        "vi": "của nó",
+        "def_en": "belonging to or connected with a thing, animal or organization already mentioned"
+      },
+      "phrase": {
+        "en": "its name",
+        "vi": "tên của nó"
+      },
+      "examples": [
+        {
+          "en": "The company changed its name.",
+          "vi": "Công ty đã đổi tên."
+        },
+        {
+          "en": "The dog wagged its tail.",
+          "vi": "Con chó vẫy đuôi."
+        }
+      ],
+      "distractors": [
+        "their",
+        "his",
+        "our"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "its",
+      "topics": [
+        "p2-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-january",
+      "word": "January",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-33",
+      "sense": {
+        "vi": "tháng Một",
+        "def_en": "the first month of the year"
+      },
+      "phrase": {
+        "en": "in January",
+        "vi": "vào tháng Một"
+      },
+      "examples": [
+        {
+          "en": "The course starts in January.",
+          "vi": "Khóa học bắt đầu vào tháng Một."
+        },
+        {
+          "en": "January is often a cool month here.",
+          "vi": "Tháng Một thường là tháng mát mẻ ở đây."
+        }
+      ],
+      "distractors": [
+        "February",
+        "June",
+        "October"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "january",
+      "topics": [
+        "p2-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-july",
+      "word": "July",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-33",
+      "sense": {
+        "vi": "tháng Bảy",
+        "def_en": "the seventh month of the year"
+      },
+      "phrase": {
+        "en": "in July",
+        "vi": "vào tháng Bảy"
+      },
+      "examples": [
+        {
+          "en": "We're going on holiday in July.",
+          "vi": "Chúng tôi sẽ đi nghỉ vào tháng Bảy."
+        },
+        {
+          "en": "Her birthday is in July.",
+          "vi": "Sinh nhật cô ấy vào tháng Bảy."
+        }
+      ],
+      "distractors": [
+        "June",
+        "August",
+        "January"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "july",
+      "topics": [
+        "p2-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-june",
+      "word": "June",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-33",
+      "sense": {
+        "vi": "tháng Sáu",
+        "def_en": "the sixth month of the year"
+      },
+      "phrase": {
+        "en": "in June",
+        "vi": "vào tháng Sáu"
+      },
+      "examples": [
+        {
+          "en": "The school year ends in June.",
+          "vi": "Năm học kết thúc vào tháng Sáu."
+        },
+        {
+          "en": "It gets very warm in June.",
+          "vi": "Trời trở nên rất ấm vào tháng Sáu."
+        }
+      ],
+      "distractors": [
+        "May",
+        "July",
+        "September"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "june",
+      "topics": [
+        "p2-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-just",
+      "word": "just",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-33",
+      "sense": {
+        "vi": "vừa mới; chỉ; đúng",
+        "def_en": "a short time ago, or only and no more than a particular amount"
+      },
+      "phrase": {
+        "en": "just a minute",
+        "vi": "chỉ một phút thôi"
+      },
+      "examples": [
+        {
+          "en": "I've just finished my homework.",
+          "vi": "Tôi vừa mới làm xong bài tập."
+        },
+        {
+          "en": "It's just a small problem.",
+          "vi": "Đó chỉ là một vấn đề nhỏ."
+        }
+      ],
+      "distractors": [
+        "already",
+        "never",
+        "quite"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "just",
+      "topics": [
+        "p2-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
