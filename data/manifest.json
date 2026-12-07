@@ -2933,8 +2933,42 @@
       },
       "file": "packs/p3-43.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-44",
+      "dot": 3,
+      "title_vi": "Hỗ trợ, công nghệ và mục tiêu",
+      "title_en": "Support, Technology & Goals",
+      "words": [
+        "w-support",
+        "w-suppose",
+        "w-surprise",
+        "w-surprised",
+        "w-surprising",
+        "w-survey",
+        "w-sweet",
+        "w-symbol",
+        "w-system",
+        "w-tablet",
+        "w-target",
+        "w-task",
+        "w-taste",
+        "w-teaching",
+        "w-technology",
+        "w-teenage",
+        "w-temperature",
+        "w-term",
+        "w-themselves",
+        "w-thick"
+      ],
+      "theme": {
+        "h": 185,
+        "e": "📗"
+      },
+      "file": "packs/p3-44.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1599,
-  "pack_count": 93
+  "total_words": 1619,
+  "pack_count": 94
 }
