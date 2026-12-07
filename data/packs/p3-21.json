@@ -258,9 +258,9 @@
         }
       ],
       "distractors": [
-        "pollution",
-        "weather",
-        "industry"
+        "surroundings",
+        "habitat",
+        "ecosystem"
       ],
       "status": "draft",
       "icon": "📗",
