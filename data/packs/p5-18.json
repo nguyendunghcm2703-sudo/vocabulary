@@ -453,8 +453,8 @@
           "vi": "Ứng dụng nên bảo vệ quyền riêng tư của người dùng."
         },
         {
-          "en": "I prefer to keep my personal life private for privacy reasons.",
-          "vi": "Tôi thích giữ đời sống cá nhân kín đáo vì lý do riêng tư."
+          "en": "Please respect other people's privacy when sharing photos online.",
+          "vi": "Hãy tôn trọng quyền riêng tư của người khác khi chia sẻ ảnh trên mạng."
         }
       ],
       "distractors": [
@@ -601,7 +601,7 @@
       "pack": "p5-18",
       "sense": {
         "vi": "đề xuất; kiến nghị; cầu hôn",
-        "def_en": "to suggest a plan or idea for people to consider"
+        "def_en": "to suggest a plan or idea for people to consider, or to ask someone to marry you"
       },
       "phrase": {
         "en": "propose a solution",
@@ -693,8 +693,8 @@
           "vi": "Thư viện vừa nhận được một ấn phẩm mới về học ngôn ngữ."
         },
         {
-          "en": "The journal plans to publish its next publication in June.",
-          "vi": "Tạp chí dự định phát hành số tiếp theo vào tháng Sáu."
+          "en": "The publication contains several useful articles.",
+          "vi": "Ấn phẩm này có một số bài viết hữu ích."
         }
       ],
       "distractors": [
