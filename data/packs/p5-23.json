@@ -235,7 +235,7 @@
     {
       "id": "w-split",
       "word": "split",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-23",
@@ -255,6 +255,10 @@
         {
           "en": "The road splits into two smaller streets.",
           "vi": "Con đường tách thành hai phố nhỏ hơn."
+        },
+        {
+          "en": "There was a split in the group over the decision.",
+          "vi": "Nhóm đã xảy ra sự chia rẽ về quyết định đó."
         }
       ],
       "distractors": [
@@ -275,7 +279,7 @@
     {
       "id": "w-sponsor",
       "word": "sponsor",
-      "pos": "n.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-23",
@@ -295,6 +299,10 @@
         {
           "en": "The team thanked its sponsors after the match.",
           "vi": "Đội bóng cảm ơn các nhà tài trợ sau trận đấu."
+        },
+        {
+          "en": "A local company sponsored the event.",
+          "vi": "Một công ty địa phương tài trợ cho sự kiện."
         }
       ],
       "distractors": [
@@ -395,7 +403,7 @@
     {
       "id": "w-struggle",
       "word": "struggle",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-23",
@@ -415,6 +423,10 @@
         {
           "en": "They struggled to find a solution.",
           "vi": "Họ đã cố gắng rất nhiều để tìm ra giải pháp."
+        },
+        {
+          "en": "The country faces a struggle to reduce pollution.",
+          "vi": "Quốc gia đang đối mặt với cuộc đấu tranh nhằm giảm ô nhiễm."
         }
       ],
       "distractors": [
@@ -515,7 +527,7 @@
     {
       "id": "w-suspect",
       "word": "suspect",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-23",
@@ -535,6 +547,10 @@
         {
           "en": "Police suspect that the fire started accidentally.",
           "vi": "Cảnh sát nghi ngờ đám cháy bắt đầu do tai nạn."
+        },
+        {
+          "en": "Police questioned a suspect yesterday.",
+          "vi": "Cảnh sát đã thẩm vấn một nghi phạm hôm qua."
         }
       ],
       "distractors": [
