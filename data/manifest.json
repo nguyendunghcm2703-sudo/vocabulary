@@ -2763,7 +2763,41 @@
       },
       "file": "packs/p3-38.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-39",
+      "dot": 3,
+      "title_vi": "Hoạt động, cảm xúc và đời sống",
+      "title_en": "Activities, Feelings & Daily Life",
+      "words": [
+        "w-runner",
+        "w-running",
+        "w-sadly",
+        "w-safe",
+        "w-sail",
+        "w-sailing",
+        "w-salary",
+        "w-sale",
+        "w-sauce",
+        "w-save",
+        "w-scared",
+        "w-scary",
+        "w-scene",
+        "w-schedule",
+        "w-score",
+        "w-screen",
+        "w-search",
+        "w-season",
+        "w-seat",
+        "w-secondly"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-39.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1499
+  "total_words": 1519
 }
