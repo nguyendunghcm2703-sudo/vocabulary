@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-45",
+    "dot": 3,
+    "title_vi": "Đồ vật, hoạt động và truyền thống",
+    "title_en": "Objects, Activities & Traditions",
+    "words": [
+      "w-thief",
+      "w-thin",
+      "w-thinking",
+      "w-thought",
+      "w-throw",
+      "w-tidy",
+      "w-tie",
+      "w-tip",
+      "w-tool",
+      "w-top",
+      "w-touch",
+      "w-tour",
+      "w-tourism",
+      "w-towards",
+      "w-towel",
+      "w-tower",
+      "w-toy",
+      "w-track",
+      "w-tradition",
+      "w-traditional"
+    ],
+    "theme": {
+      "h": 195,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-thief",
+      "word": "thief",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "kẻ trộm",
+        "def_en": "a person who takes something that belongs to another person without permission"
+      },
+      "phrase": {
+        "en": "catch a thief",
+        "vi": "bắt kẻ trộm"
+      },
+      "examples": [
+        {
+          "en": "The thief was caught by the police.",
+          "vi": "Kẻ trộm đã bị cảnh sát bắt."
+        },
+        {
+          "en": "A thief took my bag while I was shopping.",
+          "vi": "Một kẻ trộm đã lấy túi của tôi khi tôi đang mua sắm."
+        }
+      ],
+      "distractors": [
+        "visitor",
+        "customer",
+        "driver"
+      ],
+      "dot": 3,
+      "pack": "p3-45",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "thief",
+      "topics": [
+        "p3-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-thin",
+      "word": "thin",
+      "pos": "adj.",
+      "level": "A2",
+      "sense": {
+        "vi": "mỏng; gầy",
+        "def_en": "having a small distance between opposite sides or surfaces"
+      },
+      "phrase": {
+        "en": "a thin piece of paper",
+        "vi": "một mảnh giấy mỏng"
+      },
+      "examples": [
+        {
+          "en": "The walls are too thin to keep the room warm.",
+          "vi": "Những bức tường quá mỏng nên không giữ ấm được căn phòng."
+        },
+        {
+          "en": "Cut the bread into thin slices.",
+          "vi": "Hãy cắt bánh mì thành những lát mỏng."
+        }
+      ],
+      "distractors": [
+        "thick",
+        "wide",
+        "deep"
+      ],
+      "dot": 3,
+      "pack": "p3-45",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "thin",
+      "topics": [
+        "p3-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-thinking",
+      "word": "thinking",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "suy nghĩ; tư duy",
+        "def_en": "the process of using your mind to consider something"
+      },
+      "phrase": {
+        "en": "clear thinking",
+        "vi": "suy nghĩ rõ ràng"
+      },
+      "examples": [
+        {
+          "en": "Good thinking helped us solve the problem.",
+          "vi": "Suy nghĩ hợp lý đã giúp chúng tôi giải quyết vấn đề."
+        },
+        {
+          "en": "I need some quiet time for thinking.",
+          "vi": "Tôi cần chút thời gian yên tĩnh để suy nghĩ."
+        }
+      ],
+      "distractors": [
+        "sleeping",
+        "running",
+        "cooking"
+      ],
+      "dot": 3,
+      "pack": "p3-45",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "thinking",
+      "topics": [
+        "p3-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-thought",
+      "word": "thought",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "ý nghĩ; suy nghĩ",
+        "def_en": "an idea or opinion that you have in your mind"
+      },
+      "phrase": {
+        "en": "a happy thought",
+        "vi": "một ý nghĩ vui vẻ"
+      },
+      "examples": [
+        {
+          "en": "That thought made me smile.",
+          "vi": "Ý nghĩ đó khiến tôi mỉm cười."
+        },
+        {
+          "en": "I had a strange thought on the way home.",
+          "vi": "Tôi có một ý nghĩ kỳ lạ trên đường về nhà."
+        }
+      ],
+      "distractors": [
+        "noise",
+        "habit",
+        "decision"
+      ],
+      "dot": 3,
+      "pack": "p3-45",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "thought",
+      "topics": [
+        "p3-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-throw",
+      "word": "throw",
+      "pos": "v.",
+      "level": "A2",
+      "sense": {
+        "vi": "ném; quăng",
+        "def_en": "to send something through the air using your hand"
+      },
+      "phrase": {
+        "en": "throw a ball",
+        "vi": "ném một quả bóng"
+      },
+      "examples": [
+        {
+          "en": "Can you throw the ball to me?",
+          "vi": "Bạn có thể ném quả bóng cho tôi không?"
+        },
+        {
+          "en": "Please do not throw rubbish on the ground.",
+          "vi": "Xin đừng vứt rác xuống đất."
+        }
+      ],
+      "distractors": [
+        "catch",
+        "hold",
+        "carry"
+      ],
+      "dot": 3,
+      "pack": "p3-45",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "throw",
+      "topics": [
+        "p3-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tidy",
+      "word": "tidy",
+      "pos": "adj.",
+      "level": "A2",
+      "sense": {
+        "vi": "gọn gàng; ngăn nắp",
+        "def_en": "neat and arranged in the correct place"
+      },
+      "phrase": {
+        "en": "a tidy room",
+        "vi": "một căn phòng gọn gàng"
+      },
+      "examples": [
+        {
+          "en": "Please keep your desk tidy.",
+          "vi": "Hãy giữ bàn học của bạn gọn gàng."
+        },
+        {
+          "en": "Her room is always clean and tidy.",
+          "vi": "Phòng của cô ấy luôn sạch sẽ và ngăn nắp."
+        }
+      ],
+      "distractors": [
+        "messy",
+        "dirty",
+        "crowded"
+      ],
+      "dot": 3,
+      "pack": "p3-45",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "tidy",
+      "topics": [
+        "p3-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tie",
+      "word": "tie",
+      "pos": "v.",
+      "level": "A2",
+      "sense": {
+        "vi": "buộc; thắt",
+        "def_en": "to fasten something with a piece of string, rope or similar material"
+      },
+      "phrase": {
+        "en": "tie your shoes",
+        "vi": "buộc dây giày"
+      },
+      "examples": [
+        {
+          "en": "He helped the child tie her shoes.",
+          "vi": "Anh ấy giúp đứa trẻ buộc dây giày."
+        },
+        {
+          "en": "Tie the two boxes together carefully.",
+          "vi": "Hãy buộc hai chiếc hộp lại với nhau cẩn thận."
+        }
+      ],
+      "distractors": [
+        "untie",
+        "open",
+        "drop"
+      ],
+      "dot": 3,
+      "pack": "p3-45",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "tie",
+      "topics": [
+        "p3-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tip",
+      "word": "tip",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "lời khuyên; mẹo",
+        "def_en": "a useful piece of advice about how to do something"
+      },
+      "phrase": {
+        "en": "a useful tip",
+        "vi": "một mẹo hữu ích"
+      },
+      "examples": [
+        {
+          "en": "Here is a tip for learning new words.",
+          "vi": "Đây là một mẹo để học từ mới."
+        },
+        {
+          "en": "She gave me a useful tip about cooking rice.",
+          "vi": "Cô ấy cho tôi một mẹo hữu ích để nấu cơm."
+        }
+      ],
+      "distractors": [
+        "problem",
+        "warning",
+        "mistake"
+      ],
+      "dot": 3,
+      "pack": "p3-45",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "tip",
+      "topics": [
+        "p3-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tool",
+      "word": "tool",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "dụng cụ; công cụ",
+        "def_en": "an object that you use to do a particular kind of work"
+      },
+      "phrase": {
+        "en": "a useful tool",
+        "vi": "một dụng cụ hữu ích"
+      },
+      "examples": [
+        {
+          "en": "You need the right tool to repair the chair.",
+          "vi": "Bạn cần đúng dụng cụ để sửa chiếc ghế."
+        },
+        {
+          "en": "A computer is an important tool for my work.",
+          "vi": "Máy tính là công cụ quan trọng trong công việc của tôi."
+        }
+      ],
+      "distractors": [
+        "toy",
+        "gift",
+        "uniform"
+      ],
+      "dot": 3,
+      "pack": "p3-45",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "tool",
+      "topics": [
+        "p3-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-top",
+      "word": "top",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "phần trên; đỉnh",
+        "def_en": "the highest part or position of something"
+      },
+      "phrase": {
+        "en": "at the top of the page",
+        "vi": "ở đầu trang"
+      },
+      "examples": [
+        {
+          "en": "Write your name at the top of the page.",
+          "vi": "Hãy viết tên bạn ở đầu trang."
+        },
+        {
+          "en": "We reached the top of the hill before sunset.",
+          "vi": "Chúng tôi lên đến đỉnh đồi trước khi mặt trời lặn."
+        }
+      ],
+      "distractors": [
+        "bottom",
+        "middle",
+        "side"
+      ],
+      "dot": 3,
+      "pack": "p3-45",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "top",
+      "topics": [
+        "p3-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-touch",
+      "word": "touch",
+      "pos": "v.",
+      "level": "A2",
+      "sense": {
+        "vi": "chạm; sờ",
+        "def_en": "to put your hand or another part of your body on something"
+      },
+      "phrase": {
+        "en": "touch the screen",
+        "vi": "chạm vào màn hình"
+      },
+      "examples": [
+        {
+          "en": "Please do not touch the paintings.",
+          "vi": "Xin đừng chạm vào những bức tranh."
+        },
+        {
+          "en": "You can touch the screen to choose an answer.",
+          "vi": "Bạn có thể chạm vào màn hình để chọn câu trả lời."
+        }
+      ],
+      "distractors": [
+        "avoid",
+        "watch",
+        "hear"
+      ],
+      "dot": 3,
+      "pack": "p3-45",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "touch",
+      "topics": [
+        "p3-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tour",
+      "word": "tour",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "chuyến tham quan",
+        "def_en": "a journey in which you visit several places, often for pleasure"
+      },
+      "phrase": {
+        "en": "a city tour",
+        "vi": "chuyến tham quan thành phố"
+      },
+      "examples": [
+        {
+          "en": "We went on a tour of the old town.",
+          "vi": "Chúng tôi tham gia chuyến tham quan khu phố cổ."
+        },
+        {
+          "en": "The guide showed us around during the tour.",
+          "vi": "Hướng dẫn viên đưa chúng tôi đi tham quan trong chuyến đi."
+        }
+      ],
+      "distractors": [
+        "lesson",
+        "meeting",
+        "race"
+      ],
+      "dot": 3,
+      "pack": "p3-45",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "tour",
+      "topics": [
+        "p3-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tourism",
+      "word": "tourism",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "ngành du lịch; hoạt động du lịch",
+        "def_en": "the business of providing services for people who are travelling for pleasure"
+      },
+      "phrase": {
+        "en": "the tourism industry",
+        "vi": "ngành du lịch"
+      },
+      "examples": [
+        {
+          "en": "Tourism creates jobs in this region.",
+          "vi": "Du lịch tạo ra việc làm trong khu vực này."
+        },
+        {
+          "en": "The town depends on tourism during the summer.",
+          "vi": "Thị trấn phụ thuộc vào du lịch trong mùa hè."
+        }
+      ],
+      "distractors": [
+        "farming",
+        "banking",
+        "teaching"
+      ],
+      "dot": 3,
+      "pack": "p3-45",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "tourism",
+      "topics": [
+        "p3-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-towards",
+      "word": "towards",
+      "pos": "prep.",
+      "level": "A2",
+      "sense": {
+        "vi": "về phía; hướng tới",
+        "def_en": "in the direction of someone or something"
+      },
+      "phrase": {
+        "en": "walk towards the door",
+        "vi": "đi về phía cửa"
+      },
+      "examples": [
+        {
+          "en": "She walked towards the station.",
+          "vi": "Cô ấy đi về phía nhà ga."
+        },
+        {
+          "en": "The children ran towards their parents.",
+          "vi": "Bọn trẻ chạy về phía cha mẹ."
+        }
+      ],
+      "distractors": [
+        "away from",
+        "behind",
+        "under"
+      ],
+      "dot": 3,
+      "pack": "p3-45",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "towards",
+      "topics": [
+        "p3-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-towel",
+      "word": "towel",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "khăn tắm; khăn lau",
+        "def_en": "a piece of soft cloth used for drying yourself or something"
+      },
+      "phrase": {
+        "en": "a clean towel",
+        "vi": "một chiếc khăn sạch"
+      },
+      "examples": [
+        {
+          "en": "Please bring a towel to the swimming pool.",
+          "vi": "Hãy mang theo khăn đến hồ bơi."
+        },
+        {
+          "en": "He dried his hands with a paper towel.",
+          "vi": "Anh ấy lau khô tay bằng khăn giấy."
+        }
+      ],
+      "distractors": [
+        "blanket",
+        "pillow",
+        "curtain"
+      ],
+      "dot": 3,
+      "pack": "p3-45",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "towel",
+      "topics": [
+        "p3-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tower",
+      "word": "tower",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "tòa tháp",
+        "def_en": "a tall narrow building or structure"
+      },
+      "phrase": {
+        "en": "a clock tower",
+        "vi": "tháp đồng hồ"
+      },
+      "examples": [
+        {
+          "en": "The clock tower stands in the town centre.",
+          "vi": "Tháp đồng hồ nằm ở trung tâm thị trấn."
+        },
+        {
+          "en": "We could see the tower from our hotel.",
+          "vi": "Chúng tôi có thể nhìn thấy tòa tháp từ khách sạn."
+        }
+      ],
+      "distractors": [
+        "bridge",
+        "tunnel",
+        "garden"
+      ],
+      "dot": 3,
+      "pack": "p3-45",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "tower",
+      "topics": [
+        "p3-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-toy",
+      "word": "toy",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "đồ chơi",
+        "def_en": "an object that children play with"
+      },
+      "phrase": {
+        "en": "a soft toy",
+        "vi": "một món đồ chơi mềm"
+      },
+      "examples": [
+        {
+          "en": "The child took her favourite toy to bed.",
+          "vi": "Đứa trẻ mang món đồ chơi yêu thích lên giường."
+        },
+        {
+          "en": "This shop sells wooden toys.",
+          "vi": "Cửa hàng này bán đồ chơi bằng gỗ."
+        }
+      ],
+      "distractors": [
+        "tool",
+        "machine",
+        "uniform"
+      ],
+      "dot": 3,
+      "pack": "p3-45",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "toy",
+      "topics": [
+        "p3-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-track",
+      "word": "track",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "đường ray; đường chạy; lối mòn",
+        "def_en": "a path or marked area used for walking, running or racing"
+      },
+      "phrase": {
+        "en": "a running track",
+        "vi": "đường chạy"
+      },
+      "examples": [
+        {
+          "en": "They walked along a narrow mountain track.",
+          "vi": "Họ đi dọc theo một lối mòn hẹp trên núi."
+        },
+        {
+          "en": "The athletes are training on the running track.",
+          "vi": "Các vận động viên đang tập luyện trên đường chạy."
+        }
+      ],
+      "distractors": [
+        "roof",
+        "wall",
+        "ceiling"
+      ],
+      "dot": 3,
+      "pack": "p3-45",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "track",
+      "topics": [
+        "p3-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tradition",
+      "word": "tradition",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "truyền thống",
+        "def_en": "a belief or activity that has continued in a group or family for a long time"
+      },
+      "phrase": {
+        "en": "family tradition",
+        "vi": "truyền thống gia đình"
+      },
+      "examples": [
+        {
+          "en": "Making special food is a family tradition.",
+          "vi": "Nấu những món ăn đặc biệt là truyền thống gia đình."
+        },
+        {
+          "en": "The festival is an important local tradition.",
+          "vi": "Lễ hội là một truyền thống quan trọng của địa phương."
+        }
+      ],
+      "distractors": [
+        "invention",
+        "accident",
+        "experiment"
+      ],
+      "dot": 3,
+      "pack": "p3-45",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "tradition",
+      "topics": [
+        "p3-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-traditional",
+      "word": "traditional",
+      "pos": "adj.",
+      "level": "A2",
+      "sense": {
+        "vi": "mang tính truyền thống",
+        "def_en": "following the customs or beliefs of a particular group or place"
+      },
+      "phrase": {
+        "en": "traditional music",
+        "vi": "âm nhạc truyền thống"
+      },
+      "examples": [
+        {
+          "en": "We listened to traditional music at the festival.",
+          "vi": "Chúng tôi nghe nhạc truyền thống tại lễ hội."
+        },
+        {
+          "en": "The restaurant serves traditional Vietnamese food.",
+          "vi": "Nhà hàng phục vụ các món ăn Việt Nam truyền thống."
+        }
+      ],
+      "distractors": [
+        "modern",
+        "recent",
+        "unusual"
+      ],
+      "dot": 3,
+      "pack": "p3-45",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "traditional",
+      "topics": [
+        "p3-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
