@@ -3335,8 +3335,42 @@
       },
       "file": "packs/p4-07.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-08",
+      "dot": 4,
+      "title_vi": "Nhà cửa, xã hội và khái niệm",
+      "title_en": "Homes, Society & Concepts",
+      "words": [
+        "w-cottage",
+        "w-cotton",
+        "w-countryside",
+        "w-court",
+        "w-covered",
+        "w-cruel",
+        "w-cultural",
+        "w-currency",
+        "w-current",
+        "w-currently",
+        "w-curtain",
+        "w-custom",
+        "w-damage",
+        "w-decade",
+        "w-decorate",
+        "w-define",
+        "w-definite",
+        "w-definition",
+        "w-deliver",
+        "w-departure"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p4-08.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1833,
+  "total_words": 1853,
   "pack_count": 100
 }
