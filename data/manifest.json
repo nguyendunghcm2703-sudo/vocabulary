@@ -4559,6 +4559,40 @@
       },
       "file": "packs/p5-10.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-11",
+      "dot": 5,
+      "title_vi": "Phản hồi, xã hội và kỹ năng làm việc",
+      "title_en": "Feedback, society & working skills",
+      "words": [
+        "w-feedback",
+        "w-flexible",
+        "w-forgive",
+        "w-former",
+        "w-freedom",
+        "w-frequency",
+        "w-fully",
+        "w-furthermore",
+        "w-gain",
+        "w-generate",
+        "w-genre",
+        "w-govern",
+        "w-gradually",
+        "w-grant",
+        "w-guarantee",
+        "w-handle",
+        "w-household",
+        "w-housing",
+        "w-humorous",
+        "w-humour"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "💡"
+      },
+      "file": "packs/p5-11.json",
+      "word_count": 20
     }
   ],
   "total_words": 2533,
