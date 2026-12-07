@@ -134,9 +134,9 @@
         }
       ],
       "distractors": [
-        "overseas",
         "nearby",
-        "indoors"
+        "indoors",
+        "at home"
       ],
       "status": "draft",
       "icon": "📗",
