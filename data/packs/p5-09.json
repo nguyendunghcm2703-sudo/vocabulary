@@ -35,7 +35,7 @@
     {
       "id": "w-dozen",
       "word": "dozen",
-      "pos": "n.",
+      "pos": "n./det.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-09",
@@ -55,6 +55,10 @@
         {
           "en": "The shop sells these notebooks by the dozen.",
           "vi": "Cửa hàng bán những quyển sổ này theo tá."
+        },
+        {
+          "en": "We bought two dozen eggs.",
+          "vi": "Chúng tôi mua hai tá trứng."
         }
       ],
       "distractors": [
@@ -75,7 +79,7 @@
     {
       "id": "w-draft",
       "word": "draft",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-09",
@@ -95,6 +99,10 @@
         {
           "en": "Please read the draft and suggest any changes.",
           "vi": "Vui lòng đọc bản nháp và đề xuất những thay đổi nếu có."
+        },
+        {
+          "en": "She drafted a letter to the manager.",
+          "vi": "Cô ấy soạn một lá thư gửi người quản lý."
         }
       ],
       "distractors": [
@@ -555,7 +563,7 @@
     {
       "id": "w-encounter",
       "word": "encounter",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-09",
@@ -575,6 +583,10 @@
         {
           "en": "You may encounter unfamiliar words when reading.",
           "vi": "Bạn có thể bắt gặp những từ chưa quen thuộc khi đọc sách."
+        },
+        {
+          "en": "The team encountered several problems.",
+          "vi": "Nhóm đã gặp phải một số vấn đề."
         }
       ],
       "distractors": [
