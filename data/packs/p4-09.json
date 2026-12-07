@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p4-09",
+    "dot": 4,
+    "title_vi": "Khó khăn, thay đổi và hành động",
+    "title_en": "Challenges, Change & Actions",
+    "words": [
+      "w-despite",
+      "w-destination",
+      "w-determine",
+      "w-determined",
+      "w-development",
+      "w-diagram",
+      "w-diamond",
+      "w-difficulty",
+      "w-directly",
+      "w-dirt",
+      "w-disadvantage",
+      "w-disappointed",
+      "w-disappointing",
+      "w-discount",
+      "w-dislike",
+      "w-divide",
+      "w-documentary",
+      "w-donate",
+      "w-doubt",
+      "w-dressed"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-despite",
+      "word": "despite",
+      "pos": "prep.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-09",
+      "sense": {
+        "vi": "mặc dù; bất chấp",
+        "def_en": "used to say that something happens even though something else might have prevented it"
+      },
+      "phrase": {
+        "en": "despite the rain",
+        "vi": "mặc dù trời mưa"
+      },
+      "examples": [
+        {
+          "en": "Despite the rain, the match continued.",
+          "vi": "Mặc dù trời mưa, trận đấu vẫn tiếp tục."
+        },
+        {
+          "en": "She stayed calm despite the difficult situation.",
+          "vi": "Cô ấy vẫn bình tĩnh dù tình huống khó khăn."
+        }
+      ],
+      "distractors": [
+        "because of",
+        "instead of",
+        "according to"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "despite",
+      "topics": [
+        "p4-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-destination",
+      "word": "destination",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-09",
+      "sense": {
+        "vi": "điểm đến",
+        "def_en": "the place where someone or something is going"
+      },
+      "phrase": {
+        "en": "reach your destination",
+        "vi": "đến đích"
+      },
+      "examples": [
+        {
+          "en": "We arrived at our destination just before sunset.",
+          "vi": "Chúng tôi đến nơi ngay trước hoàng hôn."
+        },
+        {
+          "en": "Please check the destination on your ticket.",
+          "vi": "Vui lòng kiểm tra điểm đến trên vé."
+        }
+      ],
+      "distractors": [
+        "departure",
+        "entrance",
+        "direction"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "destination",
+      "topics": [
+        "p4-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-determine",
+      "word": "determine",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-09",
+      "sense": {
+        "vi": "xác định; quyết định",
+        "def_en": "to find out something or make an official decision about it"
+      },
+      "phrase": {
+        "en": "determine the cause",
+        "vi": "xác định nguyên nhân"
+      },
+      "examples": [
+        {
+          "en": "The test will help determine the cause of the problem.",
+          "vi": "Bài kiểm tra sẽ giúp xác định nguyên nhân của vấn đề."
+        },
+        {
+          "en": "We need to determine the best time for the meeting.",
+          "vi": "Chúng ta cần quyết định thời điểm tốt nhất cho cuộc họp."
+        }
+      ],
+      "distractors": [
+        "forget",
+        "hide",
+        "repeat"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "determine",
+      "topics": [
+        "p4-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-determined",
+      "word": "determined",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-09",
+      "sense": {
+        "vi": "quyết tâm",
+        "def_en": "having made a firm decision to do something"
+      },
+      "phrase": {
+        "en": "be determined to succeed",
+        "vi": "quyết tâm thành công"
+      },
+      "examples": [
+        {
+          "en": "She is determined to improve her English.",
+          "vi": "Cô ấy quyết tâm cải thiện tiếng Anh."
+        },
+        {
+          "en": "They remained determined despite the difficulties.",
+          "vi": "Họ vẫn quyết tâm bất chấp những khó khăn."
+        }
+      ],
+      "distractors": [
+        "uncertain",
+        "careless",
+        "bored"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "determined",
+      "topics": [
+        "p4-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-development",
+      "word": "development",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-09",
+      "sense": {
+        "vi": "sự phát triển",
+        "def_en": "the process of growing, changing or becoming more advanced"
+      },
+      "phrase": {
+        "en": "economic development",
+        "vi": "sự phát triển kinh tế"
+      },
+      "examples": [
+        {
+          "en": "The town has seen rapid development in recent years.",
+          "vi": "Thị trấn đã chứng kiến sự phát triển nhanh chóng trong những năm gần đây."
+        },
+        {
+          "en": "Child development is influenced by many factors.",
+          "vi": "Sự phát triển của trẻ em chịu ảnh hưởng của nhiều yếu tố."
+        }
+      ],
+      "distractors": [
+        "accident",
+        "argument",
+        "departure"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "development",
+      "topics": [
+        "p4-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-diagram",
+      "word": "diagram",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-09",
+      "sense": {
+        "vi": "sơ đồ; biểu đồ",
+        "def_en": "a simple drawing that explains how something works or is arranged"
+      },
+      "phrase": {
+        "en": "a labelled diagram",
+        "vi": "một sơ đồ có chú thích"
+      },
+      "examples": [
+        {
+          "en": "The diagram shows how the machine works.",
+          "vi": "Sơ đồ cho thấy chiếc máy hoạt động như thế nào."
+        },
+        {
+          "en": "Draw a diagram to explain your idea.",
+          "vi": "Hãy vẽ sơ đồ để giải thích ý tưởng của bạn."
+        }
+      ],
+      "distractors": [
+        "paragraph",
+        "conversation",
+        "photograph"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "diagram",
+      "topics": [
+        "p4-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-diamond",
+      "word": "diamond",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-09",
+      "sense": {
+        "vi": "kim cương",
+        "def_en": "a very hard, valuable clear stone used in jewellery"
+      },
+      "phrase": {
+        "en": "a diamond ring",
+        "vi": "nhẫn kim cương"
+      },
+      "examples": [
+        {
+          "en": "He gave her a small diamond ring.",
+          "vi": "Anh ấy tặng cô một chiếc nhẫn kim cương nhỏ."
+        },
+        {
+          "en": "Diamonds are often used in jewellery.",
+          "vi": "Kim cương thường được dùng làm đồ trang sức."
+        }
+      ],
+      "distractors": [
+        "cotton",
+        "wood",
+        "rubber"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "diamond",
+      "topics": [
+        "p4-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-difficulty",
+      "word": "difficulty",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-09",
+      "sense": {
+        "vi": "khó khăn",
+        "def_en": "a problem or a situation that is not easy to deal with"
+      },
+      "phrase": {
+        "en": "have difficulty doing something",
+        "vi": "gặp khó khăn khi làm việc gì"
+      },
+      "examples": [
+        {
+          "en": "I had difficulty understanding the instructions.",
+          "vi": "Tôi gặp khó khăn khi hiểu hướng dẫn."
+        },
+        {
+          "en": "Please tell me if you have any difficulty.",
+          "vi": "Hãy cho tôi biết nếu bạn gặp khó khăn."
+        }
+      ],
+      "distractors": [
+        "success",
+        "comfort",
+        "advantage"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "difficulty",
+      "topics": [
+        "p4-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-directly",
+      "word": "directly",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-09",
+      "sense": {
+        "vi": "trực tiếp; ngay lập tức",
+        "def_en": "without anyone or anything between, or in a straight way"
+      },
+      "phrase": {
+        "en": "speak directly to someone",
+        "vi": "nói chuyện trực tiếp với ai"
+      },
+      "examples": [
+        {
+          "en": "You can contact the manager directly.",
+          "vi": "Bạn có thể liên hệ trực tiếp với người quản lý."
+        },
+        {
+          "en": "The train goes directly to the city centre.",
+          "vi": "Tàu chạy thẳng đến trung tâm thành phố."
+        }
+      ],
+      "distractors": [
+        "rarely",
+        "carefully",
+        "separately"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "directly",
+      "topics": [
+        "p4-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dirt",
+      "word": "dirt",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-09",
+      "sense": {
+        "vi": "bụi bẩn; đất",
+        "def_en": "loose earth or an unwanted substance that makes something unclean"
+      },
+      "phrase": {
+        "en": "covered in dirt",
+        "vi": "bám đầy bụi bẩn"
+      },
+      "examples": [
+        {
+          "en": "There was dirt on the floor after the work.",
+          "vi": "Có bụi bẩn trên sàn sau khi làm việc."
+        },
+        {
+          "en": "Wash your hands to remove the dirt.",
+          "vi": "Hãy rửa tay để loại bỏ bụi bẩn."
+        }
+      ],
+      "distractors": [
+        "water",
+        "light",
+        "noise"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "dirt",
+      "topics": [
+        "p4-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-disadvantage",
+      "word": "disadvantage",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-09",
+      "sense": {
+        "vi": "điểm bất lợi",
+        "def_en": "something that makes a situation less useful or successful"
+      },
+      "phrase": {
+        "en": "a major disadvantage",
+        "vi": "một bất lợi lớn"
+      },
+      "examples": [
+        {
+          "en": "One disadvantage of the job is the long journey.",
+          "vi": "Một bất lợi của công việc là quãng đường đi lại dài."
+        },
+        {
+          "en": "The main disadvantage is the high cost.",
+          "vi": "Bất lợi chính là chi phí cao."
+        }
+      ],
+      "distractors": [
+        "benefit",
+        "solution",
+        "achievement"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "disadvantage",
+      "topics": [
+        "p4-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-disappointed",
+      "word": "disappointed",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-09",
+      "sense": {
+        "vi": "thất vọng",
+        "def_en": "unhappy because something was not as good as you expected"
+      },
+      "phrase": {
+        "en": "feel disappointed",
+        "vi": "cảm thấy thất vọng"
+      },
+      "examples": [
+        {
+          "en": "I was disappointed with the result.",
+          "vi": "Tôi thất vọng với kết quả."
+        },
+        {
+          "en": "She felt disappointed when the event was cancelled.",
+          "vi": "Cô ấy cảm thấy thất vọng khi sự kiện bị hủy."
+        }
+      ],
+      "distractors": [
+        "delighted",
+        "surprised",
+        "relaxed"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "disappointed",
+      "topics": [
+        "p4-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-disappointing",
+      "word": "disappointing",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-09",
+      "sense": {
+        "vi": "đáng thất vọng",
+        "def_en": "not as good as you hoped or expected"
+      },
+      "phrase": {
+        "en": "a disappointing result",
+        "vi": "một kết quả đáng thất vọng"
+      },
+      "examples": [
+        {
+          "en": "The team's performance was disappointing.",
+          "vi": "Màn trình diễn của đội thật đáng thất vọng."
+        },
+        {
+          "en": "It was disappointing to miss the last bus.",
+          "vi": "Thật đáng tiếc khi lỡ chuyến xe buýt cuối cùng."
+        }
+      ],
+      "distractors": [
+        "excellent",
+        "encouraging",
+        "exciting"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "disappointing",
+      "topics": [
+        "p4-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-discount",
+      "word": "discount",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-09",
+      "sense": {
+        "vi": "sự giảm giá; khoản chiết khấu",
+        "def_en": "a reduction in the usual price of something"
+      },
+      "phrase": {
+        "en": "get a discount",
+        "vi": "được giảm giá"
+      },
+      "examples": [
+        {
+          "en": "Students can get a discount on these tickets.",
+          "vi": "Học sinh có thể được giảm giá vé."
+        },
+        {
+          "en": "The shop offers a ten per cent discount.",
+          "vi": "Cửa hàng giảm giá mười phần trăm."
+        }
+      ],
+      "distractors": [
+        "payment",
+        "profit",
+        "receipt"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "discount",
+      "topics": [
+        "p4-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dislike",
+      "word": "dislike",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-09",
+      "sense": {
+        "vi": "không thích",
+        "def_en": "to think that someone or something is unpleasant"
+      },
+      "phrase": {
+        "en": "dislike doing something",
+        "vi": "không thích làm việc gì"
+      },
+      "examples": [
+        {
+          "en": "I dislike getting up very early.",
+          "vi": "Tôi không thích thức dậy quá sớm."
+        },
+        {
+          "en": "He dislikes noisy places.",
+          "vi": "Anh ấy không thích những nơi ồn ào."
+        }
+      ],
+      "distractors": [
+        "enjoy",
+        "prefer",
+        "admire"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "dislike",
+      "topics": [
+        "p4-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-divide",
+      "word": "divide",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-09",
+      "sense": {
+        "vi": "chia; phân chia",
+        "def_en": "to separate something into parts or groups"
+      },
+      "phrase": {
+        "en": "divide into groups",
+        "vi": "chia thành các nhóm"
+      },
+      "examples": [
+        {
+          "en": "Please divide the class into four groups.",
+          "vi": "Hãy chia lớp thành bốn nhóm."
+        },
+        {
+          "en": "We divided the work equally.",
+          "vi": "Chúng tôi chia công việc đồng đều."
+        }
+      ],
+      "distractors": [
+        "combine",
+        "connect",
+        "collect"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "divide",
+      "topics": [
+        "p4-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-documentary",
+      "word": "documentary",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-09",
+      "sense": {
+        "vi": "phim tài liệu",
+        "def_en": "a film or television programme that gives facts about a subject"
+      },
+      "phrase": {
+        "en": "watch a documentary",
+        "vi": "xem phim tài liệu"
+      },
+      "examples": [
+        {
+          "en": "We watched a documentary about wildlife.",
+          "vi": "Chúng tôi xem một bộ phim tài liệu về động vật hoang dã."
+        },
+        {
+          "en": "The documentary explains the history of the city.",
+          "vi": "Bộ phim tài liệu giải thích lịch sử của thành phố."
+        }
+      ],
+      "distractors": [
+        "comedy",
+        "cartoon",
+        "advertisement"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "documentary",
+      "topics": [
+        "p4-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-donate",
+      "word": "donate",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-09",
+      "sense": {
+        "vi": "quyên góp; hiến tặng",
+        "def_en": "to give money, goods or blood to help a person or organization"
+      },
+      "phrase": {
+        "en": "donate money to charity",
+        "vi": "quyên góp tiền cho tổ chức từ thiện"
+      },
+      "examples": [
+        {
+          "en": "Many people donate clothes to the local centre.",
+          "vi": "Nhiều người quyên góp quần áo cho trung tâm địa phương."
+        },
+        {
+          "en": "She decided to donate some books to the school.",
+          "vi": "Cô ấy quyết định tặng một số sách cho trường."
+        }
+      ],
+      "distractors": [
+        "borrow",
+        "waste",
+        "charge"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "donate",
+      "topics": [
+        "p4-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-doubt",
+      "word": "doubt",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-09",
+      "sense": {
+        "vi": "sự nghi ngờ",
+        "def_en": "a feeling of being unsure about something"
+      },
+      "phrase": {
+        "en": "have doubts about",
+        "vi": "có nghi ngờ về"
+      },
+      "examples": [
+        {
+          "en": "I have some doubts about this plan.",
+          "vi": "Tôi có vài nghi ngờ về kế hoạch này."
+        },
+        {
+          "en": "There is no doubt that practice helps you improve.",
+          "vi": "Không còn nghi ngờ gì rằng luyện tập giúp bạn tiến bộ."
+        }
+      ],
+      "distractors": [
+        "trust",
+        "confidence",
+        "agreement"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "doubt",
+      "topics": [
+        "p4-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dressed",
+      "word": "dressed",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-09",
+      "sense": {
+        "vi": "đã mặc quần áo; ăn mặc",
+        "def_en": "wearing clothes, especially in a particular way"
+      },
+      "phrase": {
+        "en": "be dressed in blue",
+        "vi": "mặc đồ màu xanh"
+      },
+      "examples": [
+        {
+          "en": "Everyone was dressed in formal clothes.",
+          "vi": "Mọi người đều mặc trang phục trang trọng."
+        },
+        {
+          "en": "He was dressed warmly for the cold weather.",
+          "vi": "Anh ấy mặc ấm để phù hợp với thời tiết lạnh."
+        }
+      ],
+      "distractors": [
+        "undressed",
+        "empty",
+        "asleep"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "dressed",
+      "topics": [
+        "p4-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
