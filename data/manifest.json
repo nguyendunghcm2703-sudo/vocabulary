@@ -2661,7 +2661,41 @@
       },
       "file": "packs/p3-35.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-36",
+      "dot": 3,
+      "title_vi": "Giao tiếp, xã hội và đời sống",
+      "title_en": "Communication, Society & Everyday Life",
+      "words": [
+        "w-progress",
+        "w-promise",
+        "w-pronounce",
+        "w-protect",
+        "w-provide",
+        "w-pub",
+        "w-public",
+        "w-publish",
+        "w-pull",
+        "w-purpose",
+        "w-push",
+        "w-quality",
+        "w-quantity",
+        "w-queen",
+        "w-quietly",
+        "w-race",
+        "w-railway",
+        "w-raise",
+        "w-rate",
+        "w-rather"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-36.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1439
+  "total_words": 1459
 }
