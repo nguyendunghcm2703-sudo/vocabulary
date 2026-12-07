@@ -36,7 +36,7 @@
     {
       "id": "w-risk",
       "word": "risk",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-27",
@@ -56,6 +56,10 @@
         {
           "en": "There is a risk of rain this afternoon.",
           "vi": "Chiều nay có khả năng trời mưa."
+        },
+        {
+          "en": "Some people risk losing their savings.",
+          "vi": "Một số người có nguy cơ mất khoản tiền tiết kiệm."
         }
       ],
       "distractors": [
@@ -116,7 +120,7 @@
     {
       "id": "w-roll",
       "word": "roll",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-27",
@@ -136,6 +140,10 @@
         {
           "en": "Roll the paper into a tube.",
           "vi": "Cuộn tờ giấy thành hình ống."
+        },
+        {
+          "en": "He ordered a cheese roll for lunch.",
+          "vi": "Anh ấy gọi một chiếc bánh mì cuộn phô mai cho bữa trưa."
         }
       ],
       "distractors": [
@@ -396,7 +404,7 @@
     {
       "id": "w-sample",
       "word": "sample",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-27",
@@ -416,6 +424,10 @@
         {
           "en": "The scientist tested a sample of the water.",
           "vi": "Nhà khoa học kiểm tra một mẫu nước."
+        },
+        {
+          "en": "The teacher sampled the students' work.",
+          "vi": "Giáo viên xem thử một số bài làm của học sinh."
         }
       ],
       "distractors": [
