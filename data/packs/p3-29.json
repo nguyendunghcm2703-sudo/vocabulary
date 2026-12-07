@@ -58,9 +58,9 @@
         }
       ],
       "distractors": [
-        "teaching",
-        "forgetting",
-        "sleeping"
+        "study",
+        "education",
+        "teaching"
       ],
       "status": "draft",
       "icon": "📗",
@@ -298,9 +298,9 @@
         }
       ],
       "distractors": [
-        "reason",
-        "method",
-        "direction"
+        "stage",
+        "standard",
+        "degree"
       ],
       "status": "draft",
       "icon": "📗",
@@ -338,9 +338,9 @@
         }
       ],
       "distractors": [
-        "deadline",
-        "address",
-        "decision"
+        "routine",
+        "way of life",
+        "habit"
       ],
       "status": "draft",
       "icon": "📗",
@@ -458,9 +458,9 @@
         }
       ],
       "distractors": [
-        "gap",
-        "difference",
-        "ending"
+        "connection",
+        "relationship",
+        "tie"
       ],
       "status": "draft",
       "icon": "📗",
