@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p5-08",
+    "dot": 5,
+    "title_vi": "Hành động, tổ chức và đời sống",
+    "title_en": "Actions, organisation & everyday life",
+    "words": [
+      "w-bush",
+      "w-collapse",
+      "w-command",
+      "w-crash",
+      "w-cure",
+      "w-desire",
+      "w-detailed",
+      "w-detect",
+      "w-dig",
+      "w-discipline",
+      "w-dishonest",
+      "w-dismiss",
+      "w-display",
+      "w-distribute",
+      "w-distribution",
+      "w-district",
+      "w-division",
+      "w-domestic",
+      "w-dominate",
+      "w-downwards"
+    ],
+    "theme": {
+      "h": 250,
+      "e": "🧭"
+    }
+  },
+  "words": [
+    {
+      "id": "w-bush",
+      "word": "bush",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-08",
+      "sense": {
+        "vi": "bụi cây",
+        "def_en": "a plant with many branches growing close to the ground"
+      },
+      "phrase": {
+        "en": "a rose bush",
+        "vi": "bụi hoa hồng"
+      },
+      "examples": [
+        {
+          "en": "There is a small bush beside the garden gate.",
+          "vi": ""
+        },
+        {
+          "en": "A bird has built a nest in that bush.",
+          "vi": ""
+        }
+      ],
+      "distractors": [
+        "forest",
+        "field",
+        "root"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "bush",
+      "topics": [
+        "p5-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-collapse",
+      "word": "collapse",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-08",
+      "sense": {
+        "vi": "sụp đổ; suy sụp",
+        "def_en": "to fall down or fail suddenly"
+      },
+      "phrase": {
+        "en": "the building collapsed",
+        "vi": "tòa nhà sụp đổ"
+      },
+      "examples": [
+        {
+          "en": "The old bridge could collapse if it is not repaired.",
+          "vi": ""
+        },
+        {
+          "en": "Several small businesses collapsed during the difficult period.",
+          "vi": ""
+        }
+      ],
+      "distractors": [
+        "expand",
+        "recover",
+        "continue"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "collapse",
+      "topics": [
+        "p5-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-command",
+      "word": "command",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-08",
+      "sense": {
+        "vi": "lệnh; câu lệnh",
+        "def_en": "an instruction that tells someone or a computer what to do"
+      },
+      "phrase": {
+        "en": "give a command",
+        "vi": "đưa ra một lệnh"
+      },
+      "examples": [
+        {
+          "en": "Type this command to save the file.",
+          "vi": ""
+        },
+        {
+          "en": "The teacher gave a clear command to the class.",
+          "vi": ""
+        }
+      ],
+      "distractors": [
+        "question",
+        "suggestion",
+        "reply"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "command",
+      "topics": [
+        "p5-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-crash",
+      "word": "crash",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-08",
+      "sense": {
+        "vi": "sự cố; vụ va chạm",
+        "def_en": "a sudden failure of a computer system or a vehicle hitting something"
+      },
+      "phrase": {
+        "en": "a computer crash",
+        "vi": "sự cố máy tính"
+      },
+      "examples": [
+        {
+          "en": "I lost my work when the computer crashed.",
+          "vi": ""
+        },
+        {
+          "en": "The app sometimes crashes when I open a large file.",
+          "vi": ""
+        }
+      ],
+      "distractors": [
+        "update",
+        "backup",
+        "download"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "crash",
+      "topics": [
+        "p5-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cure",
+      "word": "cure",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-08",
+      "sense": {
+        "vi": "cách chữa; phương pháp chữa khỏi",
+        "def_en": "a treatment that makes an illness or problem go away"
+      },
+      "phrase": {
+        "en": "a cure for the disease",
+        "vi": "phương pháp chữa khỏi căn bệnh"
+      },
+      "examples": [
+        {
+          "en": "Scientists are still looking for a cure.",
+          "vi": ""
+        },
+        {
+          "en": "There is no simple cure for this problem.",
+          "vi": ""
+        }
+      ],
+      "distractors": [
+        "symptom",
+        "risk",
+        "cause"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "cure",
+      "topics": [
+        "p5-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-desire",
+      "word": "desire",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-08",
+      "sense": {
+        "vi": "mong muốn; khao khát",
+        "def_en": "a strong wish to have or do something"
+      },
+      "phrase": {
+        "en": "a strong desire to learn",
+        "vi": "mong muốn mạnh mẽ được học"
+      },
+      "examples": [
+        {
+          "en": "She has a strong desire to improve her English.",
+          "vi": ""
+        },
+        {
+          "en": "His desire for knowledge keeps him reading every day.",
+          "vi": ""
+        }
+      ],
+      "distractors": [
+        "doubt",
+        "fear",
+        "habit"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "desire",
+      "topics": [
+        "p5-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-detailed",
+      "word": "detailed",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-08",
+      "sense": {
+        "vi": "chi tiết",
+        "def_en": "including many facts or pieces of information"
+      },
+      "phrase": {
+        "en": "a detailed report",
+        "vi": "bản báo cáo chi tiết"
+      },
+      "examples": [
+        {
+          "en": "Please send me a detailed description of the project.",
+          "vi": ""
+        },
+        {
+          "en": "The guide gives detailed information about each location.",
+          "vi": ""
+        }
+      ],
+      "distractors": [
+        "brief",
+        "general",
+        "unclear"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "detailed",
+      "topics": [
+        "p5-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-detect",
+      "word": "detect",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-08",
+      "sense": {
+        "vi": "phát hiện; nhận ra",
+        "def_en": "to discover or notice something that is not easy to see"
+      },
+      "phrase": {
+        "en": "detect a problem",
+        "vi": "phát hiện vấn đề"
+      },
+      "examples": [
+        {
+          "en": "The software can detect errors in the document.",
+          "vi": ""
+        },
+        {
+          "en": "It is difficult to detect a small change in the sound.",
+          "vi": ""
+        }
+      ],
+      "distractors": [
+        "ignore",
+        "forget",
+        "hide"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "detect",
+      "topics": [
+        "p5-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dig",
+      "word": "dig",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-08",
+      "sense": {
+        "vi": "đào",
+        "def_en": "to make a hole in the ground using a tool or your hands"
+      },
+      "phrase": {
+        "en": "dig a hole",
+        "vi": "đào một cái hố"
+      },
+      "examples": [
+        {
+          "en": "We need to dig a small hole for the new tree.",
+          "vi": ""
+        },
+        {
+          "en": "The children helped their grandfather dig in the garden.",
+          "vi": ""
+        }
+      ],
+      "distractors": [
+        "plant",
+        "water",
+        "sweep"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "dig",
+      "topics": [
+        "p5-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-discipline",
+      "word": "discipline",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-08",
+      "sense": {
+        "vi": "tính kỷ luật",
+        "def_en": "the ability to control your behaviour and keep doing what is necessary"
+      },
+      "phrase": {
+        "en": "self-discipline",
+        "vi": "tính tự giác"
+      },
+      "examples": [
+        {
+          "en": "Learning a language takes patience and discipline.",
+          "vi": ""
+        },
+        {
+          "en": "Good discipline helps the team practise regularly.",
+          "vi": ""
+        }
+      ],
+      "distractors": [
+        "confusion",
+        "freedom",
+        "carelessness"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "discipline",
+      "topics": [
+        "p5-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dishonest",
+      "word": "dishonest",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-08",
+      "sense": {
+        "vi": "không trung thực",
+        "def_en": "not telling the truth or not behaving fairly"
+      },
+      "phrase": {
+        "en": "a dishonest answer",
+        "vi": "câu trả lời không trung thực"
+      },
+      "examples": [
+        {
+          "en": "It is dishonest to take credit for someone else's work.",
+          "vi": ""
+        },
+        {
+          "en": "The company dismissed an employee for dishonest behaviour.",
+          "vi": ""
+        }
+      ],
+      "distractors": [
+        "honest",
+        "polite",
+        "patient"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "dishonest",
+      "topics": [
+        "p5-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dismiss",
+      "word": "dismiss",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-08",
+      "sense": {
+        "vi": "sa thải; bác bỏ",
+        "def_en": "to officially remove someone from a job or decide that an idea is not worth considering"
+      },
+      "phrase": {
+        "en": "dismiss an employee",
+        "vi": "sa thải nhân viên"
+      },
+      "examples": [
+        {
+          "en": "The manager had to dismiss the worker after repeated warnings.",
+          "vi": ""
+        },
+        {
+          "en": "We should not dismiss an idea before hearing the full explanation.",
+          "vi": ""
+        }
+      ],
+      "distractors": [
+        "hire",
+        "invite",
+        "promote"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "dismiss",
+      "topics": [
+        "p5-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-display",
+      "word": "display",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-08",
+      "sense": {
+        "vi": "trưng bày; hiển thị",
+        "def_en": "to show something so that people can see it"
+      },
+      "phrase": {
+        "en": "display the results",
+        "vi": "hiển thị kết quả"
+      },
+      "examples": [
+        {
+          "en": "The screen displays the latest information.",
+          "vi": ""
+        },
+        {
+          "en": "The museum will display local artists' work this month.",
+          "vi": ""
+        }
+      ],
+      "distractors": [
+        "conceal",
+        "remove",
+        "delete"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "display",
+      "topics": [
+        "p5-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-distribute",
+      "word": "distribute",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-08",
+      "sense": {
+        "vi": "phân phát; phân phối",
+        "def_en": "to give or deliver things to a number of people or places"
+      },
+      "phrase": {
+        "en": "distribute leaflets",
+        "vi": "phân phát tờ rơi"
+      },
+      "examples": [
+        {
+          "en": "Volunteers will distribute food to families in the area.",
+          "vi": ""
+        },
+        {
+          "en": "The teacher distributed the worksheets before the lesson.",
+          "vi": ""
+        }
+      ],
+      "distractors": [
+        "collect",
+        "keep",
+        "store"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "distribute",
+      "topics": [
+        "p5-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-distribution",
+      "word": "distribution",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-08",
+      "sense": {
+        "vi": "sự phân phối; phân bố",
+        "def_en": "the process of delivering or sharing something among people or places"
+      },
+      "phrase": {
+        "en": "the distribution of goods",
+        "vi": "sự phân phối hàng hóa"
+      },
+      "examples": [
+        {
+          "en": "The company manages the distribution of products across the country.",
+          "vi": ""
+        },
+        {
+          "en": "The map shows the distribution of rainfall during the year.",
+          "vi": ""
+        }
+      ],
+      "distractors": [
+        "production",
+        "collection",
+        "storage"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "distribution",
+      "topics": [
+        "p5-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-district",
+      "word": "district",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-08",
+      "sense": {
+        "vi": "quận; huyện; khu vực",
+        "def_en": "an area of a town or country that has official boundaries"
+      },
+      "phrase": {
+        "en": "the business district",
+        "vi": "khu thương mại"
+      },
+      "examples": [
+        {
+          "en": "She works in the central business district.",
+          "vi": ""
+        },
+        {
+          "en": "This district is known for its traditional markets.",
+          "vi": ""
+        }
+      ],
+      "distractors": [
+        "village",
+        "continent",
+        "island"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "district",
+      "topics": [
+        "p5-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-division",
+      "word": "division",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-08",
+      "sense": {
+        "vi": "bộ phận; sự phân chia",
+        "def_en": "one of the parts into which something is separated"
+      },
+      "phrase": {
+        "en": "the sales division",
+        "vi": "bộ phận kinh doanh"
+      },
+      "examples": [
+        {
+          "en": "Please contact the sales division for more information.",
+          "vi": ""
+        },
+        {
+          "en": "The division of tasks made the project easier to manage.",
+          "vi": ""
+        }
+      ],
+      "distractors": [
+        "whole",
+        "union",
+        "mixture"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "division",
+      "topics": [
+        "p5-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-domestic",
+      "word": "domestic",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-08",
+      "sense": {
+        "vi": "trong nước; thuộc gia đình",
+        "def_en": "relating to a country rather than other countries, or to the home"
+      },
+      "phrase": {
+        "en": "domestic travel",
+        "vi": "du lịch trong nước"
+      },
+      "examples": [
+        {
+          "en": "Domestic flights are usually shorter than international ones.",
+          "vi": ""
+        },
+        {
+          "en": "The report focuses on domestic demand.",
+          "vi": ""
+        }
+      ],
+      "distractors": [
+        "foreign",
+        "global",
+        "overseas"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "domestic",
+      "topics": [
+        "p5-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dominate",
+      "word": "dominate",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-08",
+      "sense": {
+        "vi": "chi phối; thống trị",
+        "def_en": "to be the most important or powerful part of something"
+      },
+      "phrase": {
+        "en": "dominate the market",
+        "vi": "chi phối thị trường"
+      },
+      "examples": [
+        {
+          "en": "One large company does not dominate this market.",
+          "vi": ""
+        },
+        {
+          "en": "Our team controlled the game but did not dominate every minute.",
+          "vi": ""
+        }
+      ],
+      "distractors": [
+        "follow",
+        "assist",
+        "depend"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "dominate",
+      "topics": [
+        "p5-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-downwards",
+      "word": "downwards",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-08",
+      "sense": {
+        "vi": "hướng xuống dưới",
+        "def_en": "towards a lower place or position"
+      },
+      "phrase": {
+        "en": "move downwards",
+        "vi": "di chuyển xuống dưới"
+      },
+      "examples": [
+        {
+          "en": "The path slopes gently downwards towards the river.",
+          "vi": ""
+        },
+        {
+          "en": "Press the button and move the handle downwards.",
+          "vi": ""
+        }
+      ],
+      "distractors": [
+        "upwards",
+        "sideways",
+        "forwards"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "downwards",
+      "topics": [
+        "p5-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
