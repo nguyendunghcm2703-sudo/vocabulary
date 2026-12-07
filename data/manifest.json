@@ -3369,8 +3369,42 @@
       },
       "file": "packs/p4-08.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-09",
+      "dot": 4,
+      "title_vi": "Khó khăn, thay đổi và hành động",
+      "title_en": "Challenges, Change & Actions",
+      "words": [
+        "w-despite",
+        "w-destination",
+        "w-determine",
+        "w-determined",
+        "w-development",
+        "w-diagram",
+        "w-diamond",
+        "w-difficulty",
+        "w-directly",
+        "w-dirt",
+        "w-disadvantage",
+        "w-disappointed",
+        "w-disappointing",
+        "w-discount",
+        "w-dislike",
+        "w-divide",
+        "w-documentary",
+        "w-donate",
+        "w-doubt",
+        "w-dressed"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p4-09.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1853,
+  "total_words": 1873,
   "pack_count": 100
 }
