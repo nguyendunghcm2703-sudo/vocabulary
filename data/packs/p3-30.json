@@ -98,9 +98,9 @@
         }
       ],
       "distractors": [
-        "news",
-        "message",
-        "call"
+        "post",
+        "parcel",
+        "package"
       ],
       "status": "draft",
       "icon": "📗",
@@ -258,8 +258,8 @@
         }
       ],
       "distractors": [
-        "customer",
-        "visitor",
+        "supervisor",
+        "director",
         "employee"
       ],
       "status": "draft",
@@ -298,9 +298,9 @@
         }
       ],
       "distractors": [
-        "reason",
-        "result",
-        "place"
+        "way",
+        "style",
+        "method"
       ],
       "status": "draft",
       "icon": "📗",
@@ -418,9 +418,9 @@
         }
       ],
       "distractors": [
-        "shape",
-        "size",
-        "colour"
+        "substance",
+        "fabric",
+        "matter"
       ],
       "status": "draft",
       "icon": "📗",
@@ -538,9 +538,9 @@
         }
       ],
       "distractors": [
-        "solution",
-        "answer",
-        "object"
+        "issue",
+        "subject",
+        "problem"
       ],
       "status": "draft",
       "icon": "📗",
@@ -578,9 +578,9 @@
         }
       ],
       "distractors": [
-        "audience",
-        "public",
-        "message"
+        "press",
+        "television",
+        "internet"
       ],
       "status": "draft",
       "icon": "📗",
@@ -698,9 +698,9 @@
         }
       ],
       "distractors": [
-        "attention",
-        "knowledge",
-        "imagination"
+        "recall",
+        "remembrance",
+        "forgetfulness"
       ],
       "status": "draft",
       "icon": "📗",
@@ -818,9 +818,9 @@
         }
       ],
       "distractors": [
-        "result",
-        "reason",
-        "mistake"
+        "approach",
+        "technique",
+        "procedure"
       ],
       "status": "draft",
       "icon": "📗",
