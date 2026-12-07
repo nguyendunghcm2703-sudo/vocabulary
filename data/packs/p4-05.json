@@ -817,7 +817,11 @@
           "vi": "Bác sĩ nghe tim phổi của cô ấy."
         }
       ],
-      "distractors": [],
+      "distractors": [
+        "shoulder",
+        "stomach",
+        "back"
+      ],
       "status": "draft",
       "icon": "📘",
       "normalized_word": "chest",
