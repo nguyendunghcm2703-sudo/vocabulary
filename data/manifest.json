@@ -3811,8 +3811,42 @@
       },
       "file": "packs/p4-21.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-22",
+      "dot": 4,
+      "title_vi": "Nghệ thuật, ý tưởng và xã hội",
+      "title_en": "Arts, Ideas & Society",
+      "words": [
+        "w-persuade",
+        "w-photographer",
+        "w-photography",
+        "w-pin",
+        "w-pipe",
+        "w-planning",
+        "w-pleasant",
+        "w-pleasure",
+        "w-plenty",
+        "w-plot",
+        "w-plus",
+        "w-podcast",
+        "w-poem",
+        "w-poet",
+        "w-poetry",
+        "w-policy",
+        "w-political",
+        "w-politician",
+        "w-politics",
+        "w-port"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p4-22.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2113,
+  "total_words": 2133,
   "pack_count": 100
 }
