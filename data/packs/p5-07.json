@@ -75,7 +75,7 @@
     {
       "id": "w-contest",
       "word": "contest",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-07",
@@ -95,6 +95,10 @@
         {
           "en": "The contest attracted students from several schools.",
           "vi": "Cuộc thi thu hút học sinh từ một số trường."
+        },
+        {
+          "en": "Several teams will contest the title.",
+          "vi": "Một số đội sẽ tranh tài để giành danh hiệu."
         }
       ],
       "distractors": [
@@ -115,7 +119,7 @@
     {
       "id": "w-contract",
       "word": "contract",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-07",
@@ -135,6 +139,10 @@
         {
           "en": "The contract lasts for two years.",
           "vi": "Hợp đồng có thời hạn hai năm."
+        },
+        {
+          "en": "The company contracted a local firm to do the work.",
+          "vi": "Công ty thuê một doanh nghiệp địa phương thực hiện công việc."
         }
       ],
       "distractors": [
@@ -155,7 +163,7 @@
     {
       "id": "w-core",
       "word": "core",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-07",
@@ -175,6 +183,10 @@
         {
           "en": "We need to understand the core idea before discussing details.",
           "vi": "Chúng ta cần hiểu ý tưởng cốt lõi trước khi thảo luận chi tiết."
+        },
+        {
+          "en": "Trust is a core value of the organization.",
+          "vi": "Niềm tin là một giá trị cốt lõi của tổ chức."
         }
       ],
       "distractors": [
@@ -235,7 +247,7 @@
     {
       "id": "w-decline",
       "word": "decline",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-07",
@@ -255,6 +267,10 @@
         {
           "en": "The number of visitors declined slightly last month.",
           "vi": "Số lượng khách tham quan giảm nhẹ vào tháng trước."
+        },
+        {
+          "en": "There was a decline in the number of visitors.",
+          "vi": "Số lượng khách tham quan đã giảm."
         }
       ],
       "distractors": [
@@ -315,7 +331,7 @@
     {
       "id": "w-decrease",
       "word": "decrease",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-07",
@@ -335,6 +351,10 @@
         {
           "en": "The temperature will decrease overnight.",
           "vi": "Nhiệt độ sẽ giảm trong đêm."
+        },
+        {
+          "en": "The new system decreased waiting times.",
+          "vi": "Hệ thống mới làm giảm thời gian chờ."
         }
       ],
       "distractors": [
@@ -395,7 +415,7 @@
     {
       "id": "w-delay",
       "word": "delay",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-07",
@@ -415,6 +435,10 @@
         {
           "en": "We decided to delay the launch until Monday.",
           "vi": "Chúng tôi quyết định hoãn buổi ra mắt đến thứ Hai."
+        },
+        {
+          "en": "The heavy rain caused a delay.",
+          "vi": "Mưa lớn gây ra sự chậm trễ."
         }
       ],
       "distractors": [
@@ -515,7 +539,7 @@
     {
       "id": "w-delight",
       "word": "delight",
-      "pos": "n.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-07",
@@ -535,6 +559,10 @@
         {
           "en": "The children shouted with delight when they saw the animals.",
           "vi": "Bọn trẻ reo lên thích thú khi nhìn thấy các con vật."
+        },
+        {
+          "en": "The news delighted her parents.",
+          "vi": "Tin tức khiến bố mẹ cô ấy rất vui."
         }
       ],
       "distractors": [
@@ -635,7 +663,7 @@
     {
       "id": "w-demand",
       "word": "demand",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-07",
@@ -655,6 +683,10 @@
         {
           "en": "The course is popular because demand for these skills is growing.",
           "vi": "Khóa học phổ biến vì nhu cầu về những kỹ năng này đang tăng."
+        },
+        {
+          "en": "Customers demand better service.",
+          "vi": "Khách hàng yêu cầu dịch vụ tốt hơn."
         }
       ],
       "distractors": [
