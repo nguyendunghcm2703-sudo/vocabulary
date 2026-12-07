@@ -2831,7 +2831,41 @@
       },
       "file": "packs/p3-40.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-41",
+      "dot": 3,
+      "title_vi": "Đời sống, thể thao và cảm giác",
+      "title_en": "Daily Life, Sport & Senses",
+      "words": [
+        "w-silver",
+        "w-simple",
+        "w-since",
+        "w-singing",
+        "w-single",
+        "w-sir",
+        "w-site",
+        "w-size",
+        "w-ski",
+        "w-skiing",
+        "w-skin",
+        "w-sky",
+        "w-slowly",
+        "w-smartphone",
+        "w-smell",
+        "w-smile",
+        "w-smoke",
+        "w-smoking",
+        "w-soap",
+        "w-soccer"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-41.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1539
+  "total_words": 1559
 }
