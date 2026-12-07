@@ -35,7 +35,7 @@
     {
       "id": "w-progress",
       "word": "progress",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-36",
@@ -53,8 +53,8 @@
           "vi": "Bạn đang tiến bộ tốt trong việc học tiếng Anh."
         },
         {
-          "en": "We discussed the progress of the project.",
-          "vi": "Chúng tôi đã thảo luận về tiến độ dự án."
+          "en": "Work on the new bridge is progressing well.",
+          "vi": "Công việc xây dựng cây cầu mới đang tiến triển tốt."
         }
       ],
       "distractors": [
@@ -75,7 +75,7 @@
     {
       "id": "w-promise",
       "word": "promise",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-36",
@@ -93,8 +93,8 @@
           "vi": "Tôi hứa sẽ gọi cho bạn sau cuộc họp."
         },
         {
-          "en": "She promised that she would be on time.",
-          "vi": "Cô ấy hứa sẽ đến đúng giờ."
+          "en": "He made a promise to help us.",
+          "vi": "Anh ấy đã hứa sẽ giúp chúng tôi."
         }
       ],
       "distractors": [
@@ -275,7 +275,7 @@
     {
       "id": "w-public",
       "word": "public",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-36",
@@ -293,8 +293,8 @@
           "vi": "Thành phố có hệ thống giao thông công cộng tốt."
         },
         {
-          "en": "The park is open to the public.",
-          "vi": "Công viên mở cửa cho công chúng."
+          "en": "The public wants better transport services.",
+          "vi": "Công chúng mong muốn các dịch vụ giao thông tốt hơn."
         }
       ],
       "distractors": [
@@ -355,7 +355,7 @@
     {
       "id": "w-pull",
       "word": "pull",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-36",
@@ -373,8 +373,8 @@
           "vi": "Hãy nhẹ nhàng kéo cửa để mở."
         },
         {
-          "en": "He pulled his suitcase along the platform.",
-          "vi": "Anh ấy kéo va-li dọc sân ga."
+          "en": "Give the handle a gentle pull.",
+          "vi": "Hãy kéo nhẹ tay cầm."
         }
       ],
       "distractors": [
@@ -435,7 +435,7 @@
     {
       "id": "w-push",
       "word": "push",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-36",
@@ -453,8 +453,8 @@
           "vi": "Nhấn nút để khởi động máy."
         },
         {
-          "en": "She pushed the chair under the table.",
-          "vi": "Cô ấy đẩy chiếc ghế vào dưới bàn."
+          "en": "The door opened with a single push.",
+          "vi": "Cánh cửa mở ra chỉ với một lần đẩy."
         }
       ],
       "distractors": [
@@ -635,7 +635,7 @@
     {
       "id": "w-race",
       "word": "race (competition)",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-36",
@@ -653,8 +653,8 @@
           "vi": "Trường chúng tôi tổ chức một cuộc đua chạy bộ."
         },
         {
-          "en": "She finished the race in first place.",
-          "vi": "Cô ấy hoàn thành cuộc đua ở vị trí đầu tiên."
+          "en": "The two runners raced towards the finish line.",
+          "vi": "Hai vận động viên chạy đua về phía vạch đích."
         }
       ],
       "distractors": [
@@ -755,7 +755,7 @@
     {
       "id": "w-rate",
       "word": "rate",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-36",
@@ -773,8 +773,8 @@
           "vi": "Số lượng khách tham quan đang tăng đều."
         },
         {
-          "en": "What is the hourly rate for this job?",
-          "vi": "Mức lương theo giờ của công việc này là bao nhiêu?"
+          "en": "Customers rate the service highly.",
+          "vi": "Khách hàng đánh giá dịch vụ này rất cao."
         }
       ],
       "distractors": [
