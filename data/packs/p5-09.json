@@ -50,11 +50,11 @@
       "examples": [
         {
           "en": "We need a dozen eggs for the cake.",
-          "vi": ""
+          "vi": "Chúng ta cần mười hai quả trứng để làm bánh."
         },
         {
           "en": "The shop sells these notebooks by the dozen.",
-          "vi": ""
+          "vi": "Cửa hàng bán những quyển sổ này theo tá."
         }
       ],
       "distractors": [
@@ -90,11 +90,11 @@
       "examples": [
         {
           "en": "I finished the first draft of my report last night.",
-          "vi": ""
+          "vi": "Tối qua tôi đã hoàn thành bản nháp đầu tiên của báo cáo."
         },
         {
           "en": "Please read the draft and suggest any changes.",
-          "vi": ""
+          "vi": "Vui lòng đọc bản nháp và đề xuất những thay đổi nếu có."
         }
       ],
       "distractors": [
@@ -130,11 +130,11 @@
       "examples": [
         {
           "en": "There has been a dramatic improvement in her speaking.",
-          "vi": ""
+          "vi": "Khả năng nói của cô ấy đã cải thiện đáng kể."
         },
         {
           "en": "The final minutes of the match were very dramatic.",
-          "vi": ""
+          "vi": "Những phút cuối của trận đấu rất kịch tính."
         }
       ],
       "distractors": [
@@ -170,11 +170,11 @@
       "examples": [
         {
           "en": "I need to edit this document before sending it.",
-          "vi": ""
+          "vi": "Tôi cần chỉnh sửa tài liệu này trước khi gửi đi."
         },
         {
           "en": "She edited the video to make it shorter.",
-          "vi": ""
+          "vi": "Cô ấy biên tập video để làm cho nó ngắn hơn."
         }
       ],
       "distractors": [
@@ -210,11 +210,11 @@
       "examples": [
         {
           "en": "I bought the latest edition of the dictionary.",
-          "vi": ""
+          "vi": "Tôi đã mua ấn bản mới nhất của cuốn từ điển."
         },
         {
           "en": "This edition includes several useful exercises.",
-          "vi": ""
+          "vi": "Ấn bản này có thêm một số bài tập hữu ích."
         }
       ],
       "distractors": [
@@ -250,11 +250,11 @@
       "examples": [
         {
           "en": "We need a more efficient way to organise our files.",
-          "vi": ""
+          "vi": "Chúng ta cần một cách tổ chức tệp hiệu quả hơn."
         },
         {
           "en": "The new machine is faster and more efficient.",
-          "vi": ""
+          "vi": "Máy mới nhanh hơn và hoạt động hiệu quả hơn."
         }
       ],
       "distractors": [
@@ -290,11 +290,11 @@
       "examples": [
         {
           "en": "The centre offers free activities for elderly people.",
-          "vi": ""
+          "vi": "Trung tâm tổ chức các hoạt động miễn phí cho người cao tuổi."
         },
         {
           "en": "An elderly neighbour helped us find the address.",
-          "vi": ""
+          "vi": "Một người hàng xóm lớn tuổi đã giúp chúng tôi tìm địa chỉ."
         }
       ],
       "distractors": [
@@ -330,11 +330,11 @@
       "examples": [
         {
           "en": "If the item is not available here, we can look elsewhere.",
-          "vi": ""
+          "vi": "Nếu món hàng không có ở đây, chúng ta có thể tìm ở nơi khác."
         },
         {
           "en": "She decided to study elsewhere after graduation.",
-          "vi": ""
+          "vi": "Sau khi tốt nghiệp, cô ấy quyết định học ở một nơi khác."
         }
       ],
       "distractors": [
@@ -370,11 +370,11 @@
       "examples": [
         {
           "en": "A small path emerged from behind the trees.",
-          "vi": ""
+          "vi": "Một con đường nhỏ xuất hiện phía sau những hàng cây."
         },
         {
           "en": "New details emerged during the meeting.",
-          "vi": ""
+          "vi": "Những chi tiết mới được hé lộ trong cuộc họp."
         }
       ],
       "distractors": [
@@ -410,11 +410,11 @@
       "examples": [
         {
           "en": "It was an emotional moment when the team said goodbye.",
-          "vi": ""
+          "vi": "Đó là một khoảnh khắc đầy xúc động khi cả đội nói lời tạm biệt."
         },
         {
           "en": "Music can have a powerful emotional effect.",
-          "vi": ""
+          "vi": "Âm nhạc có thể tạo ra tác động cảm xúc mạnh mẽ."
         }
       ],
       "distractors": [
@@ -450,11 +450,11 @@
       "examples": [
         {
           "en": "The course places great emphasis on speaking practice.",
-          "vi": ""
+          "vi": "Khóa học đặc biệt chú trọng việc luyện nói."
         },
         {
           "en": "There is too much emphasis on speed and not enough on accuracy.",
-          "vi": ""
+          "vi": "Có quá nhiều sự chú trọng vào tốc độ mà chưa đủ vào độ chính xác."
         }
       ],
       "distractors": [
@@ -490,11 +490,11 @@
       "examples": [
         {
           "en": "The teacher emphasized the importance of regular practice.",
-          "vi": ""
+          "vi": "Giáo viên nhấn mạnh tầm quan trọng của việc luyện tập thường xuyên."
         },
         {
           "en": "I want to emphasize that everyone can make progress.",
-          "vi": ""
+          "vi": "Tôi muốn nhấn mạnh rằng ai cũng có thể tiến bộ."
         }
       ],
       "distractors": [
@@ -530,11 +530,11 @@
       "examples": [
         {
           "en": "The new feature enables users to save their progress.",
-          "vi": ""
+          "vi": "Tính năng mới cho phép người dùng lưu lại tiến độ."
         },
         {
           "en": "Good planning can enable a small team to work effectively.",
-          "vi": ""
+          "vi": "Việc lập kế hoạch tốt có thể giúp một nhóm nhỏ làm việc hiệu quả."
         }
       ],
       "distractors": [
@@ -570,11 +570,11 @@
       "examples": [
         {
           "en": "We encountered a few problems during the journey.",
-          "vi": ""
+          "vi": "Chúng tôi gặp một vài vấn đề trong chuyến đi."
         },
         {
           "en": "You may encounter unfamiliar words when reading.",
-          "vi": ""
+          "vi": "Bạn có thể bắt gặp những từ chưa quen thuộc khi đọc sách."
         }
       ],
       "distractors": [
@@ -610,11 +610,11 @@
       "examples": [
         {
           "en": "The teacher encouraged students to engage in discussion.",
-          "vi": ""
+          "vi": "Giáo viên khuyến khích học sinh tham gia thảo luận."
         },
         {
           "en": "The story engages readers from the first page.",
-          "vi": ""
+          "vi": "Câu chuyện thu hút độc giả ngay từ trang đầu tiên."
         }
       ],
       "distractors": [
@@ -650,11 +650,11 @@
       "examples": [
         {
           "en": "Daily practice can enhance your listening skills.",
-          "vi": ""
+          "vi": "Luyện tập hằng ngày có thể nâng cao kỹ năng nghe của bạn."
         },
         {
           "en": "The photos enhance the presentation.",
-          "vi": ""
+          "vi": "Những bức ảnh làm cho bài thuyết trình hấp dẫn hơn."
         }
       ],
       "distractors": [
@@ -690,11 +690,11 @@
       "examples": [
         {
           "en": "I sent an enquiry about the course fees.",
-          "vi": ""
+          "vi": "Tôi đã gửi yêu cầu hỏi thông tin về học phí khóa học."
         },
         {
           "en": "The hotel received an enquiry about room availability.",
-          "vi": ""
+          "vi": "Khách sạn nhận được yêu cầu hỏi về tình trạng phòng trống."
         }
       ],
       "distractors": [
@@ -730,11 +730,11 @@
       "examples": [
         {
           "en": "Please check the figures to ensure that they are correct.",
-          "vi": ""
+          "vi": "Vui lòng kiểm tra các con số để đảm bảo chúng chính xác."
         },
         {
           "en": "Regular backups help ensure that your files are safe.",
-          "vi": ""
+          "vi": "Sao lưu thường xuyên giúp đảm bảo các tệp của bạn được an toàn."
         }
       ],
       "distractors": [
@@ -770,11 +770,11 @@
       "examples": [
         {
           "en": "Her enthusiasm for learning encourages the whole group.",
-          "vi": ""
+          "vi": "Sự nhiệt tình học tập của cô ấy truyền cảm hứng cho cả nhóm."
         },
         {
           "en": "He spoke about the project with great enthusiasm.",
-          "vi": ""
+          "vi": "Anh ấy nói về dự án với sự nhiệt tình lớn."
         }
       ],
       "distractors": [
@@ -810,11 +810,11 @@
       "examples": [
         {
           "en": "The students were enthusiastic about the new activity.",
-          "vi": ""
+          "vi": "Các học sinh rất hào hứng với hoạt động mới."
         },
         {
           "en": "She is enthusiastic about improving her English.",
-          "vi": ""
+          "vi": "Cô ấy rất nhiệt tình với việc cải thiện tiếng Anh."
         }
       ],
       "distractors": [
