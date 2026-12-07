@@ -75,7 +75,7 @@
     {
       "id": "w-slide",
       "word": "slide",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-22",
@@ -95,6 +95,10 @@
         {
           "en": "Please slide the next page onto the screen.",
           "vi": "Vui lòng chuyển trang tiếp theo lên màn hình."
+        },
+        {
+          "en": "The children went down the slide one by one.",
+          "vi": "Bọn trẻ lần lượt trượt xuống cầu trượt."
         }
       ],
       "distractors": [
@@ -195,7 +199,7 @@
     {
       "id": "w-slope",
       "word": "slope",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-22",
@@ -215,6 +219,10 @@
         {
           "en": "The house is built on a gentle slope.",
           "vi": "Ngôi nhà được xây trên một sườn dốc thoai thoải."
+        },
+        {
+          "en": "The path slopes gently towards the river.",
+          "vi": "Con đường dốc thoai thoải về phía dòng sông."
         }
       ],
       "distractors": [
@@ -315,7 +323,7 @@
     {
       "id": "w-specialist",
       "word": "specialist",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-22",
@@ -335,6 +343,10 @@
         {
           "en": "The company hired a specialist in digital learning.",
           "vi": "Công ty tuyển một chuyên gia về học tập số."
+        },
+        {
+          "en": "She is a specialist doctor in children's health.",
+          "vi": "Cô ấy là bác sĩ chuyên khoa sức khỏe trẻ em."
         }
       ],
       "distractors": [
@@ -675,7 +687,7 @@
     {
       "id": "w-stretch",
       "word": "stretch",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-22",
@@ -695,6 +707,10 @@
         {
           "en": "The road stretches along the coast for several kilometres.",
           "vi": "Con đường kéo dài dọc bờ biển vài cây số."
+        },
+        {
+          "en": "The road stretches along the coast.",
+          "vi": "Con đường kéo dài dọc theo bờ biển."
         }
       ],
       "distractors": [
@@ -795,7 +811,7 @@
     {
       "id": "w-sum",
       "word": "sum",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-22",
@@ -815,6 +831,10 @@
         {
           "en": "They raised a large sum for the community project.",
           "vi": "Họ quyên góp được một khoản tiền lớn cho dự án cộng đồng."
+        },
+        {
+          "en": "The figures sum to one hundred.",
+          "vi": "Các con số cộng lại thành một trăm."
         }
       ],
       "distractors": [
