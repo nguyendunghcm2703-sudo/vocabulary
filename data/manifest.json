@@ -4423,8 +4423,42 @@
       },
       "file": "packs/p5-06.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-07",
+      "dot": 5,
+      "title_vi": "Lựa chọn, thay đổi và cảm xúc",
+      "title_en": "Choices, change & feelings",
+      "words": [
+        "w-complicated",
+        "w-contest",
+        "w-contract",
+        "w-core",
+        "w-debt",
+        "w-decline",
+        "w-decoration",
+        "w-decrease",
+        "w-deeply",
+        "w-delay",
+        "w-deliberate",
+        "w-deliberately",
+        "w-delight",
+        "w-delighted",
+        "w-delivery",
+        "w-demand",
+        "w-demonstrate",
+        "w-deny",
+        "w-depth",
+        "w-deserve"
+      ],
+      "theme": {
+        "h": 250,
+        "e": "🧭"
+      },
+      "file": "packs/p5-07.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2473,
-  "pack_count": 137
+  "total_words": 2493,
+  "pack_count": 138
 }
