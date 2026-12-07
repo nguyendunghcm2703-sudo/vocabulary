@@ -800,21 +800,21 @@
       "dot": 3,
       "pack": "p3-35",
       "sense": {
-        "vi": "chương trình",
-        "def_en": "a planned series of activities, or a set of instructions for a computer"
+        "vi": "chương trình máy tính; phần mềm",
+        "def_en": "a set of instructions that a computer follows to perform a particular task"
       },
       "phrase": {
-        "en": "a training program",
-        "vi": "chương trình đào tạo"
+        "en": "a computer program",
+        "vi": "một chương trình máy tính"
       },
       "examples": [
         {
-          "en": "I joined a short English learning program.",
-          "vi": "Tôi tham gia một chương trình học tiếng Anh ngắn hạn."
+          "en": "I installed a new program on my laptop.",
+          "vi": "Tôi đã cài một chương trình mới trên máy tính xách tay."
         },
         {
-          "en": "The television program starts at eight.",
-          "vi": "Chương trình truyền hình bắt đầu lúc tám giờ."
+          "en": "This program helps students practise English.",
+          "vi": "Chương trình này giúp học sinh luyện tiếng Anh."
         }
       ],
       "distractors": [
