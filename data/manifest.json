@@ -3069,8 +3069,36 @@
       },
       "file": "packs/p3-47.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-48",
+      "dot": 3,
+      "title_vi": "Tự nhiên, cảm xúc và những từ cuối A2",
+      "title_en": "Nature, Feelings & Final A2 Words",
+      "words": [
+        "w-wind",
+        "w-winner",
+        "w-wish",
+        "w-wood",
+        "w-wooden",
+        "w-working",
+        "w-worried",
+        "w-worry",
+        "w-worse",
+        "w-worst",
+        "w-wow",
+        "w-yet",
+        "w-yours",
+        "w-zero"
+      ],
+      "theme": {
+        "h": 225,
+        "e": "📗"
+      },
+      "file": "packs/p3-48.json",
+      "word_count": 14
     }
   ],
-  "total_words": 1679,
-  "pack_count": 97
+  "total_words": 1693,
+  "pack_count": 98
 }
