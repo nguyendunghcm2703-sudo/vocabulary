@@ -35,7 +35,7 @@
     {
       "id": "w-lack",
       "word": "lack",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-18",
@@ -55,6 +55,10 @@
         {
           "en": "The project failed because of a lack of planning.",
           "vi": "Dự án thất bại vì thiếu sự chuẩn bị."
+        },
+        {
+          "en": "The project lacks clear goals.",
+          "vi": "Dự án thiếu các mục tiêu rõ ràng."
         }
       ],
       "distractors": [
@@ -75,7 +79,7 @@
     {
       "id": "w-latest",
       "word": "latest",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-18",
@@ -95,6 +99,10 @@
         {
           "en": "This is the latest version of the app.",
           "vi": "Đây là phiên bản mới nhất của ứng dụng."
+        },
+        {
+          "en": "Have you read the latest?",
+          "vi": "Bạn đã đọc số mới nhất chưa?"
         }
       ],
       "distractors": [
@@ -435,7 +443,7 @@
     {
       "id": "w-limit",
       "word": "limit",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-18",
@@ -455,6 +463,10 @@
         {
           "en": "The teacher set a time limit for the activity.",
           "vi": "Giáo viên đặt giới hạn thời gian cho hoạt động."
+        },
+        {
+          "en": "We need to limit the amount of waste.",
+          "vi": "Chúng ta cần hạn chế lượng rác thải."
         }
       ],
       "distractors": [
@@ -515,7 +527,7 @@
     {
       "id": "w-liquid",
       "word": "liquid",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-18",
@@ -535,6 +547,10 @@
         {
           "en": "Pour the liquid into a clean glass.",
           "vi": "Rót chất lỏng vào một chiếc cốc sạch."
+        },
+        {
+          "en": "Water is a clear liquid.",
+          "vi": "Nước là một chất lỏng trong suốt."
         }
       ],
       "distractors": [
@@ -595,7 +611,7 @@
     {
       "id": "w-living",
       "word": "living",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-18",
@@ -615,6 +631,10 @@
         {
           "en": "The museum tells the stories of people who are still living.",
           "vi": "Bảo tàng kể những câu chuyện về những người vẫn còn sống."
+        },
+        {
+          "en": "The cost of living is rising.",
+          "vi": "Chi phí sinh hoạt đang tăng."
         }
       ],
       "distractors": [
