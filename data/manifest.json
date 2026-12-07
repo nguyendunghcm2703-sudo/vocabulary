@@ -4729,6 +4729,40 @@
       },
       "file": "packs/p5-15.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-16",
+      "dot": 5,
+      "title_vi": "Tư duy, thay đổi và đánh giá",
+      "title_en": "Thinking, change & evaluation",
+      "words": [
+        "w-master",
+        "w-mineral",
+        "w-minimum",
+        "w-minor",
+        "w-minority",
+        "w-mission",
+        "w-mixed",
+        "w-modify",
+        "w-monitor",
+        "w-moral",
+        "w-motor",
+        "w-mount",
+        "w-multiple",
+        "w-multiply",
+        "w-mysterious",
+        "w-neat",
+        "w-nevertheless",
+        "w-notion",
+        "w-numerous",
+        "w-objective"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "🧭"
+      },
+      "file": "packs/p5-16.json",
+      "word_count": 20
     }
   ],
   "total_words": 2533,
