@@ -4151,8 +4151,42 @@
       },
       "file": "packs/p4-31.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-32",
+      "dot": 4,
+      "title_vi": "Giao tiếp và những tình huống thường gặp",
+      "title_en": "Communication and everyday situations",
+      "words": [
+        "w-rope",
+        "w-translate",
+        "w-translation",
+        "w-treat",
+        "w-treatment",
+        "w-trend",
+        "w-trick",
+        "w-truth",
+        "w-tube",
+        "w-typically",
+        "w-tyre",
+        "w-unable",
+        "w-uncomfortable",
+        "w-unemployed",
+        "w-unemployment",
+        "w-unfair",
+        "w-unless",
+        "w-unlike",
+        "w-unlikely",
+        "w-unnecessary"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "🗣️"
+      },
+      "file": "packs/p4-32.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2314,
+  "total_words": 2334,
   "pack_count": 100
 }
