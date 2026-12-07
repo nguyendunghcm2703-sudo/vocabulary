@@ -23,7 +23,8 @@
       "w-toe",
       "w-tongue",
       "w-total",
-      "w-totally"
+      "w-totally",
+      "w-trade"
     ],
     "theme": {
       "h": 210,
@@ -784,6 +785,46 @@
       "status": "draft",
       "icon": "💯",
       "normalized_word": "totally",
+      "topics": [
+        "p4-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-trade",
+      "word": "trade",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-31",
+      "sense": {
+        "vi": "thương mại; hoạt động mua bán hàng hóa và dịch vụ",
+        "def_en": "the activity of buying, selling, or exchanging goods and services"
+      },
+      "phrase": {
+        "en": "international trade",
+        "vi": "thương mại quốc tế"
+      },
+      "examples": [
+        {
+          "en": "International trade connects businesses in different countries.",
+          "vi": "Thương mại quốc tế kết nối các doanh nghiệp ở những quốc gia khác nhau."
+        },
+        {
+          "en": "The city has a long history of trade with its neighbours.",
+          "vi": "Thành phố có lịch sử lâu đời về giao thương với các khu vực lân cận."
+        }
+      ],
+      "distractors": [
+        "tourism",
+        "transport",
+        "education"
+      ],
+      "status": "draft",
+      "icon": "🌐",
+      "normalized_word": "trade",
       "topics": [
         "p4-31"
       ],
