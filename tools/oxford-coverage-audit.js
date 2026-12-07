@@ -47,7 +47,7 @@ for (const k of all) {
     const appPos = posTokens(word.pos);
     const i = remaining.findIndex(record => {
       const sourcePos = (Array.isArray(record.pos) ? record.pos : []).flatMap(posTokens);
-      const samePos = appPos.length === sourcePos.length &&
+      const samePos = appPos.length > 0 &&
         appPos.every(pos => sourcePos.includes(pos));
       return samePos && Array.isArray(record.levels) && record.levels.includes(word.level);
     });
