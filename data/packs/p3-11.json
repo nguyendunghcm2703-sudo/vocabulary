@@ -515,7 +515,7 @@
     {
       "id": "w-assistant",
       "word": "assistant",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-11",
@@ -535,6 +535,10 @@
         {
           "en": "She works as a teaching assistant.",
           "vi": "Cô ấy làm trợ giảng."
+        },
+        {
+          "en": "The assistant manager will lead the meeting.",
+          "vi": "Trợ lý quản lý sẽ chủ trì cuộc họp."
         }
       ],
       "distractors": [
@@ -595,7 +599,7 @@
     {
       "id": "w-attack",
       "word": "attack",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-11",
@@ -615,6 +619,10 @@
         {
           "en": "The company came under attack for its decision.",
           "vi": "Công ty bị chỉ trích gay gắt vì quyết định của mình."
+        },
+        {
+          "en": "The disease can attack the body's immune system.",
+          "vi": "Căn bệnh có thể tấn công hệ miễn dịch của cơ thể."
         }
       ],
       "distractors": [
@@ -675,7 +683,7 @@
     {
       "id": "w-attention",
       "word": "attention",
-      "pos": "n.",
+      "pos": "n./exclam.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-11",
@@ -695,6 +703,10 @@
         {
           "en": "The teacher's story caught everyone's attention.",
           "vi": "Câu chuyện của giáo viên thu hút sự chú ý của mọi người."
+        },
+        {
+          "en": "Attention, please! The train is arriving.",
+          "vi": "Xin chú ý! Tàu đang đi vào ga."
         }
       ],
       "distractors": [
@@ -795,7 +807,7 @@
     {
       "id": "w-audio",
       "word": "audio",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-11",
@@ -815,6 +827,10 @@
         {
           "en": "Please check the audio before you start.",
           "vi": "Vui lòng kiểm tra âm thanh trước khi bắt đầu."
+        },
+        {
+          "en": "The app supports audio files in several formats.",
+          "vi": "Ứng dụng hỗ trợ các tệp âm thanh ở nhiều định dạng."
         }
       ],
       "distractors": [
