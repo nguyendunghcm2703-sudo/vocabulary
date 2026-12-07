@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p4-30",
+    "dot": 4,
+    "title_vi": "Công việc, kỹ năng và môi trường",
+    "title_en": "Work, skills & the environment",
+    "words": [
+      "w-studio",
+      "w-stuff",
+      "w-substance",
+      "w-successfully",
+      "w-sudden",
+      "w-suffer",
+      "w-suitable",
+      "w-summarize",
+      "w-summary",
+      "w-supply",
+      "w-supporter",
+      "w-surely",
+      "w-surface",
+      "w-survive",
+      "w-switch",
+      "w-symptom",
+      "w-tail",
+      "w-talent",
+      "w-talented",
+      "w-tax"
+    ],
+    "theme": {
+      "h": 190,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-studio",
+      "word": "studio",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-30",
+      "sense": {
+        "vi": "phòng thu; xưởng hoặc không gian làm việc sáng tạo",
+        "def_en": "a room or building where music, films, or other creative work is made"
+      },
+      "phrase": {
+        "en": "a recording studio",
+        "vi": "phòng thu âm"
+      },
+      "examples": [
+        {
+          "en": "The band recorded its new song in a small studio.",
+          "vi": "Ban nhạc thu âm bài hát mới trong một phòng thu nhỏ."
+        },
+        {
+          "en": "She works in a design studio near the river.",
+          "vi": "Cô ấy làm việc trong một xưởng thiết kế gần bờ sông."
+        }
+      ],
+      "distractors": [
+        "stadium",
+        "warehouse",
+        "classroom"
+      ],
+      "status": "draft",
+      "icon": "🎙️",
+      "normalized_word": "studio",
+      "topics": [
+        "p4-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-stuff",
+      "word": "stuff",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-30",
+      "sense": {
+        "vi": "đồ đạc; những thứ nói chung",
+        "def_en": "things that belong to someone or are used for a purpose"
+      },
+      "phrase": {
+        "en": "pack your stuff",
+        "vi": "đóng gói đồ đạc"
+      },
+      "examples": [
+        {
+          "en": "I need to pack my stuff before we leave.",
+          "vi": "Tôi cần đóng gói đồ đạc trước khi chúng ta đi."
+        },
+        {
+          "en": "There is too much stuff on my desk.",
+          "vi": "Có quá nhiều đồ trên bàn làm việc của tôi."
+        }
+      ],
+      "distractors": [
+        "person",
+        "weather",
+        "advice"
+      ],
+      "status": "draft",
+      "icon": "📦",
+      "normalized_word": "stuff",
+      "topics": [
+        "p4-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-substance",
+      "word": "substance",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-30",
+      "sense": {
+        "vi": "chất; vật chất có thành phần xác định",
+        "def_en": "a particular type of material or matter"
+      },
+      "phrase": {
+        "en": "a natural substance",
+        "vi": "một chất tự nhiên"
+      },
+      "examples": [
+        {
+          "en": "The label tells you what substances are in the product.",
+          "vi": "Nhãn cho bạn biết sản phẩm có những chất nào."
+        },
+        {
+          "en": "Scientists studied a substance found in the soil.",
+          "vi": "Các nhà khoa học nghiên cứu một chất được tìm thấy trong đất."
+        }
+      ],
+      "distractors": [
+        "occasion",
+        "direction",
+        "relationship"
+      ],
+      "status": "draft",
+      "icon": "🧪",
+      "normalized_word": "substance",
+      "topics": [
+        "p4-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-successfully",
+      "word": "successfully",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-30",
+      "sense": {
+        "vi": "một cách thành công",
+        "def_en": "in a way that achieves the result you wanted"
+      },
+      "phrase": {
+        "en": "complete something successfully",
+        "vi": "hoàn thành việc gì thành công"
+      },
+      "examples": [
+        {
+          "en": "She successfully completed the training course.",
+          "vi": "Cô ấy đã hoàn thành khóa đào tạo một cách thành công."
+        },
+        {
+          "en": "The team successfully solved the problem together.",
+          "vi": "Cả nhóm đã cùng nhau giải quyết vấn đề thành công."
+        }
+      ],
+      "distractors": [
+        "carelessly",
+        "recently",
+        "quietly"
+      ],
+      "status": "draft",
+      "icon": "🏆",
+      "normalized_word": "successfully",
+      "topics": [
+        "p4-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sudden",
+      "word": "sudden",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-30",
+      "sense": {
+        "vi": "đột ngột; bất ngờ",
+        "def_en": "happening quickly and without warning"
+      },
+      "phrase": {
+        "en": "a sudden change",
+        "vi": "một sự thay đổi đột ngột"
+      },
+      "examples": [
+        {
+          "en": "A sudden change in the weather surprised everyone.",
+          "vi": "Sự thay đổi thời tiết đột ngột khiến mọi người bất ngờ."
+        },
+        {
+          "en": "We heard a sudden noise outside the room.",
+          "vi": "Chúng tôi nghe thấy một tiếng động bất ngờ bên ngoài phòng."
+        }
+      ],
+      "distractors": [
+        "gradual",
+        "usual",
+        "careful"
+      ],
+      "status": "draft",
+      "icon": "⚡",
+      "normalized_word": "sudden",
+      "topics": [
+        "p4-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-suffer",
+      "word": "suffer",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-30",
+      "sense": {
+        "vi": "chịu đựng; gặp phải điều không dễ chịu",
+        "def_en": "to experience something unpleasant or difficult"
+      },
+      "phrase": {
+        "en": "suffer from stress",
+        "vi": "chịu căng thẳng"
+      },
+      "examples": [
+        {
+          "en": "Many students suffer from stress before important exams.",
+          "vi": "Nhiều học sinh chịu căng thẳng trước các kỳ thi quan trọng."
+        },
+        {
+          "en": "The village can suffer from water shortages in summer.",
+          "vi": "Ngôi làng có thể gặp tình trạng thiếu nước vào mùa hè."
+        }
+      ],
+      "distractors": [
+        "enjoy",
+        "avoid",
+        "improve"
+      ],
+      "status": "draft",
+      "icon": "🌧️",
+      "normalized_word": "suffer",
+      "topics": [
+        "p4-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-suitable",
+      "word": "suitable",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-30",
+      "sense": {
+        "vi": "phù hợp; thích hợp với mục đích hoặc hoàn cảnh",
+        "def_en": "right for a particular person, purpose, or situation"
+      },
+      "phrase": {
+        "en": "suitable for beginners",
+        "vi": "phù hợp cho người mới bắt đầu"
+      },
+      "examples": [
+        {
+          "en": "This book is suitable for learners at B1 level.",
+          "vi": "Cuốn sách này phù hợp với người học ở trình độ B1."
+        },
+        {
+          "en": "We need a suitable place for the meeting.",
+          "vi": "Chúng ta cần một địa điểm phù hợp cho cuộc họp."
+        }
+      ],
+      "distractors": [
+        "unusual",
+        "distant",
+        "expensive"
+      ],
+      "status": "draft",
+      "icon": "🧩",
+      "normalized_word": "suitable",
+      "topics": [
+        "p4-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-summarize",
+      "word": "summarize",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-30",
+      "sense": {
+        "vi": "tóm tắt; trình bày những ý chính",
+        "def_en": "to give the main points of something in a short form"
+      },
+      "phrase": {
+        "en": "summarize the main points",
+        "vi": "tóm tắt những ý chính"
+      },
+      "examples": [
+        {
+          "en": "Can you summarize the article in three sentences?",
+          "vi": "Bạn có thể tóm tắt bài báo trong ba câu không?"
+        },
+        {
+          "en": "At the end, she summarized what the group had decided.",
+          "vi": "Cuối buổi, cô ấy tóm tắt những gì cả nhóm đã quyết định."
+        }
+      ],
+      "distractors": [
+        "translate",
+        "decorate",
+        "compare"
+      ],
+      "status": "draft",
+      "icon": "📝",
+      "normalized_word": "summarize",
+      "topics": [
+        "p4-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-summary",
+      "word": "summary",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-30",
+      "sense": {
+        "vi": "bản tóm tắt; phần trình bày ngắn gọn",
+        "def_en": "a short statement of the main information or ideas"
+      },
+      "phrase": {
+        "en": "a brief summary",
+        "vi": "một bản tóm tắt ngắn"
+      },
+      "examples": [
+        {
+          "en": "Please write a brief summary of the meeting.",
+          "vi": "Vui lòng viết một bản tóm tắt ngắn về cuộc họp."
+        },
+        {
+          "en": "The summary gives readers the key points of the report.",
+          "vi": "Bản tóm tắt cung cấp cho người đọc những ý chính của báo cáo."
+        }
+      ],
+      "distractors": [
+        "chapter",
+        "argument",
+        "invitation"
+      ],
+      "status": "draft",
+      "icon": "📄",
+      "normalized_word": "summary",
+      "topics": [
+        "p4-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-supply",
+      "word": "supply",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-30",
+      "sense": {
+        "vi": "nguồn cung; lượng hàng hoặc vật liệu có sẵn",
+        "def_en": "an amount of something that is available to be used"
+      },
+      "phrase": {
+        "en": "a water supply",
+        "vi": "nguồn cung cấp nước"
+      },
+      "examples": [
+        {
+          "en": "The town has a reliable supply of clean water.",
+          "vi": "Thị trấn có nguồn cung cấp nước sạch đáng tin cậy."
+        },
+        {
+          "en": "The shop received a fresh supply of books.",
+          "vi": "Cửa hàng nhận được một đợt sách mới."
+        }
+      ],
+      "distractors": [
+        "demand",
+        "choice",
+        "payment"
+      ],
+      "status": "draft",
+      "icon": "🚰",
+      "normalized_word": "supply",
+      "topics": [
+        "p4-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-supporter",
+      "word": "supporter",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-30",
+      "sense": {
+        "vi": "người ủng hộ; người hâm mộ một đội hoặc ý tưởng",
+        "def_en": "someone who agrees with a person, idea, or team and wants to help them"
+      },
+      "phrase": {
+        "en": "a loyal supporter",
+        "vi": "một người ủng hộ trung thành"
+      },
+      "examples": [
+        {
+          "en": "She has been a supporter of the local team for years.",
+          "vi": "Cô ấy đã ủng hộ đội bóng địa phương nhiều năm."
+        },
+        {
+          "en": "Every supporter hopes to see the team play well.",
+          "vi": "Mỗi người hâm mộ đều hy vọng đội bóng thi đấu tốt."
+        }
+      ],
+      "distractors": [
+        "opponent",
+        "stranger",
+        "manager"
+      ],
+      "status": "draft",
+      "icon": "🙌",
+      "normalized_word": "supporter",
+      "topics": [
+        "p4-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-surely",
+      "word": "surely",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-30",
+      "sense": {
+        "vi": "chắc chắn; hẳn là",
+        "def_en": "used to show that you believe something is true or likely"
+      },
+      "phrase": {
+        "en": "surely you remember",
+        "vi": "chắc hẳn bạn còn nhớ"
+      },
+      "examples": [
+        {
+          "en": "Surely there is a better way to solve this problem.",
+          "vi": "Chắc chắn có cách tốt hơn để giải quyết vấn đề này."
+        },
+        {
+          "en": "You surely don't expect us to finish everything today.",
+          "vi": "Chắc hẳn bạn không mong chúng tôi hoàn thành mọi thứ hôm nay."
+        }
+      ],
+      "distractors": [
+        "hardly",
+        "perhaps",
+        "seldom"
+      ],
+      "status": "draft",
+      "icon": "❗",
+      "normalized_word": "surely",
+      "topics": [
+        "p4-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-surface",
+      "word": "surface",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-30",
+      "sense": {
+        "vi": "bề mặt; mặt ngoài của vật thể",
+        "def_en": "the outside or top layer of something"
+      },
+      "phrase": {
+        "en": "the surface of the water",
+        "vi": "mặt nước"
+      },
+      "examples": [
+        {
+          "en": "The surface of the lake was completely still.",
+          "vi": "Mặt hồ hoàn toàn tĩnh lặng."
+        },
+        {
+          "en": "Clean the surface before you put the new cover on it.",
+          "vi": "Hãy làm sạch bề mặt trước khi đặt tấm phủ mới lên đó."
+        }
+      ],
+      "distractors": [
+        "depth",
+        "centre",
+        "corner"
+      ],
+      "status": "draft",
+      "icon": "🌊",
+      "normalized_word": "surface",
+      "topics": [
+        "p4-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-survive",
+      "word": "survive",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-30",
+      "sense": {
+        "vi": "sống sót; tồn tại qua hoàn cảnh khó khăn",
+        "def_en": "to stay alive or continue to exist after danger or difficulty"
+      },
+      "phrase": {
+        "en": "survive a difficult time",
+        "vi": "vượt qua giai đoạn khó khăn"
+      },
+      "examples": [
+        {
+          "en": "The small business survived its first difficult year.",
+          "vi": "Doanh nghiệp nhỏ đã vượt qua năm đầu tiên đầy khó khăn."
+        },
+        {
+          "en": "Some plants can survive with very little water.",
+          "vi": "Một số loài cây có thể tồn tại với rất ít nước."
+        }
+      ],
+      "distractors": [
+        "disappear",
+        "collapse",
+        "refuse"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "survive",
+      "topics": [
+        "p4-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-switch",
+      "word": "switch",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-30",
+      "sense": {
+        "vi": "chuyển đổi; thay đổi từ thứ này sang thứ khác",
+        "def_en": "to change from one thing or way of doing something to another"
+      },
+      "phrase": {
+        "en": "switch off the lights",
+        "vi": "tắt đèn"
+      },
+      "examples": [
+        {
+          "en": "Please switch off the lights when you leave.",
+          "vi": "Vui lòng tắt đèn khi bạn rời đi."
+        },
+        {
+          "en": "I switched to a different bus at the city centre.",
+          "vi": "Tôi chuyển sang một chuyến xe buýt khác ở trung tâm thành phố."
+        }
+      ],
+      "distractors": [
+        "continue",
+        "repair",
+        "deliver"
+      ],
+      "status": "draft",
+      "icon": "🔀",
+      "normalized_word": "switch",
+      "topics": [
+        "p4-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-symptom",
+      "word": "symptom",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-30",
+      "sense": {
+        "vi": "triệu chứng; dấu hiệu của một vấn đề hoặc bệnh",
+        "def_en": "a change in the body or mind that can show that someone is ill"
+      },
+      "phrase": {
+        "en": "a common symptom",
+        "vi": "một triệu chứng phổ biến"
+      },
+      "examples": [
+        {
+          "en": "A headache can be a symptom of several different problems.",
+          "vi": "Đau đầu có thể là triệu chứng của nhiều vấn đề khác nhau."
+        },
+        {
+          "en": "The doctor asked when the first symptom appeared.",
+          "vi": "Bác sĩ hỏi triệu chứng đầu tiên xuất hiện khi nào."
+        }
+      ],
+      "distractors": [
+        "treatment",
+        "habit",
+        "exercise"
+      ],
+      "status": "draft",
+      "icon": "🩺",
+      "normalized_word": "symptom",
+      "topics": [
+        "p4-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tail",
+      "word": "tail",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-30",
+      "sense": {
+        "vi": "đuôi của động vật",
+        "def_en": "the part that sticks out at the back of an animal's body"
+      },
+      "phrase": {
+        "en": "a long tail",
+        "vi": "một chiếc đuôi dài"
+      },
+      "examples": [
+        {
+          "en": "The cat moved its tail slowly.",
+          "vi": "Con mèo khẽ ve vẩy đuôi."
+        },
+        {
+          "en": "The dog wagged its tail when its owner came home.",
+          "vi": "Con chó vẫy đuôi khi chủ về nhà."
+        }
+      ],
+      "distractors": [
+        "wing",
+        "paw",
+        "feather"
+      ],
+      "status": "draft",
+      "icon": "🐈",
+      "normalized_word": "tail",
+      "topics": [
+        "p4-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-talent",
+      "word": "talent",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-30",
+      "sense": {
+        "vi": "tài năng; năng khiếu tự nhiên",
+        "def_en": "a natural ability to do something well"
+      },
+      "phrase": {
+        "en": "a talent for music",
+        "vi": "năng khiếu âm nhạc"
+      },
+      "examples": [
+        {
+          "en": "He has a real talent for learning languages.",
+          "vi": "Cậu ấy có năng khiếu thực sự trong việc học ngôn ngữ."
+        },
+        {
+          "en": "The competition gives young people a chance to show their talent.",
+          "vi": "Cuộc thi tạo cơ hội cho người trẻ thể hiện tài năng."
+        }
+      ],
+      "distractors": [
+        "effort",
+        "routine",
+        "subject"
+      ],
+      "status": "draft",
+      "icon": "🌟",
+      "normalized_word": "talent",
+      "topics": [
+        "p4-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-talented",
+      "word": "talented",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-30",
+      "sense": {
+        "vi": "có tài; có năng khiếu",
+        "def_en": "having a natural ability to do something well"
+      },
+      "phrase": {
+        "en": "a talented musician",
+        "vi": "một nhạc sĩ tài năng"
+      },
+      "examples": [
+        {
+          "en": "The school invited several talented young artists.",
+          "vi": "Nhà trường mời một số nghệ sĩ trẻ tài năng."
+        },
+        {
+          "en": "She is a talented player who works hard every day.",
+          "vi": "Cô ấy là một cầu thủ có tài và chăm chỉ mỗi ngày."
+        }
+      ],
+      "distractors": [
+        "ordinary",
+        "careless",
+        "unlucky"
+      ],
+      "status": "draft",
+      "icon": "🎨",
+      "normalized_word": "talented",
+      "topics": [
+        "p4-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tax",
+      "word": "tax",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-30",
+      "sense": {
+        "vi": "thuế; khoản tiền phải nộp cho chính phủ",
+        "def_en": "money that people or businesses must pay to the government"
+      },
+      "phrase": {
+        "en": "pay tax",
+        "vi": "nộp thuế"
+      },
+      "examples": [
+        {
+          "en": "People pay tax to help fund public services.",
+          "vi": "Mọi người nộp thuế để góp phần tài trợ các dịch vụ công."
+        },
+        {
+          "en": "The price includes tax, so you do not need to pay extra.",
+          "vi": "Giá đã bao gồm thuế nên bạn không cần trả thêm."
+        }
+      ],
+      "distractors": [
+        "salary",
+        "profit",
+        "rent"
+      ],
+      "status": "draft",
+      "icon": "🧾",
+      "normalized_word": "tax",
+      "topics": [
+        "p4-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
