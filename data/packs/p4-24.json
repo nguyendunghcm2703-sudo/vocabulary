@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p4-24",
+    "dot": 4,
+    "title_vi": "Công việc, mục tiêu và thành tựu",
+    "title_en": "Work, Goals & Achievement",
+    "words": [
+      "w-prince",
+      "w-princess",
+      "w-printing",
+      "w-private",
+      "w-producer",
+      "w-production",
+      "w-profession",
+      "w-profit",
+      "w-promote",
+      "w-proper",
+      "w-properly",
+      "w-property",
+      "w-protest",
+      "w-proud",
+      "w-prove",
+      "w-qualification",
+      "w-qualified",
+      "w-qualify",
+      "w-queue",
+      "w-quit"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-prince",
+      "word": "prince",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-24",
+      "sense": {
+        "vi": "hoàng tử",
+        "def_en": "the son of a king or queen, or a male member of a royal family"
+      },
+      "phrase": {
+        "en": "the young prince",
+        "vi": "vị hoàng tử trẻ"
+      },
+      "examples": [
+        {
+          "en": "The prince visited the new school in the city.",
+          "vi": "Hoàng tử đến thăm ngôi trường mới trong thành phố."
+        },
+        {
+          "en": "In the story, the prince travels to a distant island.",
+          "vi": "Trong câu chuyện, hoàng tử đi đến một hòn đảo xa."
+        }
+      ],
+      "distractors": [
+        "emperor",
+        "mayor",
+        "captain"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "prince",
+      "topics": [
+        "p4-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-princess",
+      "word": "princess",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-24",
+      "sense": {
+        "vi": "công chúa",
+        "def_en": "the daughter of a king or queen, or a female member of a royal family"
+      },
+      "phrase": {
+        "en": "the princess's palace",
+        "vi": "cung điện của công chúa"
+      },
+      "examples": [
+        {
+          "en": "The princess welcomed guests to the palace.",
+          "vi": "Công chúa chào đón khách đến cung điện."
+        },
+        {
+          "en": "The little girl dressed as a princess for the school play.",
+          "vi": "Cô bé hóa trang thành công chúa trong vở kịch ở trường."
+        }
+      ],
+      "distractors": [
+        "queen",
+        "actress",
+        "servant"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "princess",
+      "topics": [
+        "p4-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-printing",
+      "word": "printing",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-24",
+      "sense": {
+        "vi": "việc in ấn",
+        "def_en": "the process of producing books, newspapers or other materials using a machine"
+      },
+      "phrase": {
+        "en": "printing industry",
+        "vi": "ngành công nghiệp in ấn"
+      },
+      "examples": [
+        {
+          "en": "Printing has changed a lot in the last hundred years.",
+          "vi": "Ngành in ấn đã thay đổi rất nhiều trong một trăm năm qua."
+        },
+        {
+          "en": "The printing of the school magazine starts tomorrow.",
+          "vi": "Việc in tạp chí của trường bắt đầu vào ngày mai."
+        }
+      ],
+      "distractors": [
+        "drawing",
+        "painting",
+        "photography"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "printing",
+      "topics": [
+        "p4-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-private",
+      "word": "private",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-24",
+      "sense": {
+        "vi": "riêng tư; cá nhân",
+        "def_en": "belonging to or intended for one person or a small group, not the public"
+      },
+      "phrase": {
+        "en": "private information",
+        "vi": "thông tin riêng tư"
+      },
+      "examples": [
+        {
+          "en": "Please keep your password private.",
+          "vi": "Vui lòng giữ mật khẩu của bạn riêng tư."
+        },
+        {
+          "en": "They had a private meeting after class.",
+          "vi": "Họ có một cuộc họp riêng sau giờ học."
+        }
+      ],
+      "distractors": [
+        "public",
+        "common",
+        "official"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "private",
+      "topics": [
+        "p4-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-producer",
+      "word": "producer",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-24",
+      "sense": {
+        "vi": "nhà sản xuất",
+        "def_en": "a person or company that makes goods, films, music or other products"
+      },
+      "phrase": {
+        "en": "film producer",
+        "vi": "nhà sản xuất phim"
+      },
+      "examples": [
+        {
+          "en": "The producer is planning a new documentary.",
+          "vi": "Nhà sản xuất đang lên kế hoạch cho một bộ phim tài liệu mới."
+        },
+        {
+          "en": "A local producer supplies vegetables to the market.",
+          "vi": "Một nhà sản xuất địa phương cung cấp rau cho chợ."
+        }
+      ],
+      "distractors": [
+        "consumer",
+        "customer",
+        "performer"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "producer",
+      "topics": [
+        "p4-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-production",
+      "word": "production",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-24",
+      "sense": {
+        "vi": "sự sản xuất; quá trình sản xuất",
+        "def_en": "the process of making goods, films, music or other things"
+      },
+      "phrase": {
+        "en": "food production",
+        "vi": "sản xuất thực phẩm"
+      },
+      "examples": [
+        {
+          "en": "The factory increased production this year.",
+          "vi": "Nhà máy đã tăng sản lượng trong năm nay."
+        },
+        {
+          "en": "The production of the school play took several weeks.",
+          "vi": "Quá trình dàn dựng vở kịch của trường mất vài tuần."
+        }
+      ],
+      "distractors": [
+        "consumption",
+        "delivery",
+        "reduction"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "production",
+      "topics": [
+        "p4-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-profession",
+      "word": "profession",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-24",
+      "sense": {
+        "vi": "nghề nghiệp; chuyên môn",
+        "def_en": "a type of job that needs special education or training"
+      },
+      "phrase": {
+        "en": "choose a profession",
+        "vi": "chọn nghề nghiệp"
+      },
+      "examples": [
+        {
+          "en": "Teaching is a profession that requires patience.",
+          "vi": "Dạy học là một nghề đòi hỏi sự kiên nhẫn."
+        },
+        {
+          "en": "She hopes to enter the medical profession.",
+          "vi": "Cô ấy hy vọng theo đuổi ngành y."
+        }
+      ],
+      "distractors": [
+        "hobby",
+        "holiday",
+        "task"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "profession",
+      "topics": [
+        "p4-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-profit",
+      "word": "profit",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-24",
+      "sense": {
+        "vi": "lợi nhuận",
+        "def_en": "money that a business has left after paying its costs"
+      },
+      "phrase": {
+        "en": "make a profit",
+        "vi": "kiếm được lợi nhuận"
+      },
+      "examples": [
+        {
+          "en": "The small shop made a profit last month.",
+          "vi": "Cửa hàng nhỏ đã có lãi vào tháng trước."
+        },
+        {
+          "en": "The company uses some of its profit to improve its service.",
+          "vi": "Công ty dùng một phần lợi nhuận để cải thiện dịch vụ."
+        }
+      ],
+      "distractors": [
+        "debt",
+        "expense",
+        "salary"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "profit",
+      "topics": [
+        "p4-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-promote",
+      "word": "promote",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-24",
+      "sense": {
+        "vi": "thúc đẩy; quảng bá; thăng chức",
+        "def_en": "to encourage or support something, or to help someone move to a higher position"
+      },
+      "phrase": {
+        "en": "promote a new product",
+        "vi": "quảng bá một sản phẩm mới"
+      },
+      "examples": [
+        {
+          "en": "The school wants to promote reading among children.",
+          "vi": "Nhà trường muốn thúc đẩy thói quen đọc sách ở trẻ em."
+        },
+        {
+          "en": "She was promoted to team leader last year.",
+          "vi": "Cô ấy được thăng chức trưởng nhóm vào năm ngoái."
+        }
+      ],
+      "distractors": [
+        "prevent",
+        "ignore",
+        "remove"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "promote",
+      "topics": [
+        "p4-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-proper",
+      "word": "proper",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-24",
+      "sense": {
+        "vi": "đúng; phù hợp",
+        "def_en": "correct or suitable for a particular situation"
+      },
+      "phrase": {
+        "en": "proper clothes",
+        "vi": "quần áo phù hợp"
+      },
+      "examples": [
+        {
+          "en": "Please use the proper equipment for the activity.",
+          "vi": "Vui lòng sử dụng thiết bị phù hợp cho hoạt động."
+        },
+        {
+          "en": "He gave us a proper explanation of the rules.",
+          "vi": "Anh ấy giải thích đầy đủ và đúng đắn về các quy tắc."
+        }
+      ],
+      "distractors": [
+        "incorrect",
+        "unusual",
+        "temporary"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "proper",
+      "topics": [
+        "p4-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-properly",
+      "word": "properly",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-24",
+      "sense": {
+        "vi": "đúng cách; phù hợp",
+        "def_en": "in a correct or suitable way"
+      },
+      "phrase": {
+        "en": "work properly",
+        "vi": "hoạt động bình thường"
+      },
+      "examples": [
+        {
+          "en": "Make sure the door is properly closed.",
+          "vi": "Hãy chắc chắn rằng cửa đã được đóng đúng cách."
+        },
+        {
+          "en": "The computer is not working properly today.",
+          "vi": "Hôm nay máy tính hoạt động không bình thường."
+        }
+      ],
+      "distractors": [
+        "badly",
+        "rarely",
+        "suddenly"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "properly",
+      "topics": [
+        "p4-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-property",
+      "word": "property",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-24",
+      "sense": {
+        "vi": "tài sản; bất động sản",
+        "def_en": "something that belongs to a person or a building or land that someone owns"
+      },
+      "phrase": {
+        "en": "personal property",
+        "vi": "tài sản cá nhân"
+      },
+      "examples": [
+        {
+          "en": "Please write your name on your personal property.",
+          "vi": "Vui lòng ghi tên bạn lên tài sản cá nhân của mình."
+        },
+        {
+          "en": "The family owns a small property near the coast.",
+          "vi": "Gia đình sở hữu một bất động sản nhỏ gần bờ biển."
+        }
+      ],
+      "distractors": [
+        "service",
+        "permission",
+        "opinion"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "property",
+      "topics": [
+        "p4-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-protest",
+      "word": "protest",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-24",
+      "sense": {
+        "vi": "cuộc phản đối; sự phản đối",
+        "def_en": "an expression of strong disagreement with something"
+      },
+      "phrase": {
+        "en": "peaceful protest",
+        "vi": "cuộc phản đối ôn hòa"
+      },
+      "examples": [
+        {
+          "en": "The students held a peaceful protest about the new rule.",
+          "vi": "Các học sinh tổ chức một cuộc phản đối ôn hòa về quy định mới."
+        },
+        {
+          "en": "The decision led to a public protest.",
+          "vi": "Quyết định đó dẫn đến một cuộc phản đối công khai."
+        }
+      ],
+      "distractors": [
+        "celebration",
+        "agreement",
+        "invitation"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "protest",
+      "topics": [
+        "p4-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-proud",
+      "word": "proud",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-24",
+      "sense": {
+        "vi": "tự hào",
+        "def_en": "feeling pleased because of something you or someone close to you has done"
+      },
+      "phrase": {
+        "en": "be proud of",
+        "vi": "tự hào về"
+      },
+      "examples": [
+        {
+          "en": "Her parents are proud of her progress at school.",
+          "vi": "Bố mẹ cô ấy tự hào về sự tiến bộ của cô ấy ở trường."
+        },
+        {
+          "en": "I felt proud when our team finished the project.",
+          "vi": "Tôi cảm thấy tự hào khi nhóm hoàn thành dự án."
+        }
+      ],
+      "distractors": [
+        "ashamed",
+        "bored",
+        "uncertain"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "proud",
+      "topics": [
+        "p4-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-prove",
+      "word": "prove",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-24",
+      "sense": {
+        "vi": "chứng minh",
+        "def_en": "to show that something is true by giving facts or evidence"
+      },
+      "phrase": {
+        "en": "prove a point",
+        "vi": "chứng minh một luận điểm"
+      },
+      "examples": [
+        {
+          "en": "Can you prove that the information is correct?",
+          "vi": "Bạn có thể chứng minh thông tin đó là chính xác không?"
+        },
+        {
+          "en": "The experiment helped prove their idea.",
+          "vi": "Thí nghiệm giúp chứng minh ý tưởng của họ."
+        }
+      ],
+      "distractors": [
+        "hide",
+        "guess",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "prove",
+      "topics": [
+        "p4-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-qualification",
+      "word": "qualification",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-24",
+      "sense": {
+        "vi": "bằng cấp; trình độ chuyên môn",
+        "def_en": "an examination or experience that shows you have the skills for a particular job"
+      },
+      "phrase": {
+        "en": "professional qualification",
+        "vi": "bằng cấp chuyên môn"
+      },
+      "examples": [
+        {
+          "en": "This job requires a teaching qualification.",
+          "vi": "Công việc này yêu cầu bằng cấp sư phạm."
+        },
+        {
+          "en": "She gained a qualification in computer science.",
+          "vi": "Cô ấy đạt được bằng cấp về khoa học máy tính."
+        }
+      ],
+      "distractors": [
+        "holiday",
+        "appointment",
+        "application"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "qualification",
+      "topics": [
+        "p4-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-qualified",
+      "word": "qualified",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-24",
+      "sense": {
+        "vi": "đủ trình độ; có chuyên môn",
+        "def_en": "having the training, knowledge or experience needed for a job"
+      },
+      "phrase": {
+        "en": "qualified teacher",
+        "vi": "giáo viên đủ trình độ"
+      },
+      "examples": [
+        {
+          "en": "Only qualified staff can use this equipment.",
+          "vi": "Chỉ nhân viên có chuyên môn mới được sử dụng thiết bị này."
+        },
+        {
+          "en": "He is qualified to teach English.",
+          "vi": "Anh ấy đủ trình độ để dạy tiếng Anh."
+        }
+      ],
+      "distractors": [
+        "untrained",
+        "unusual",
+        "available"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "qualified",
+      "topics": [
+        "p4-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-qualify",
+      "word": "qualify",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-24",
+      "sense": {
+        "vi": "đủ điều kiện; đạt tiêu chuẩn",
+        "def_en": "to have or achieve the necessary skills or conditions for something"
+      },
+      "phrase": {
+        "en": "qualify for the final",
+        "vi": "đủ điều kiện vào chung kết"
+      },
+      "examples": [
+        {
+          "en": "Our team needs one more win to qualify for the final.",
+          "vi": "Đội chúng tôi cần thêm một trận thắng để đủ điều kiện vào chung kết."
+        },
+        {
+          "en": "You may qualify for a discount with this card.",
+          "vi": "Bạn có thể đủ điều kiện nhận giảm giá với thẻ này."
+        }
+      ],
+      "distractors": [
+        "fail",
+        "refuse",
+        "delay"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "qualify",
+      "topics": [
+        "p4-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-queue",
+      "word": "queue",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-24",
+      "sense": {
+        "vi": "hàng người xếp hàng",
+        "def_en": "a line of people waiting for something"
+      },
+      "phrase": {
+        "en": "wait in a queue",
+        "vi": "xếp hàng chờ"
+      },
+      "examples": [
+        {
+          "en": "We joined the queue outside the museum.",
+          "vi": "Chúng tôi xếp hàng bên ngoài bảo tàng."
+        },
+        {
+          "en": "There was a long queue at the ticket office.",
+          "vi": "Có một hàng dài ở quầy bán vé."
+        }
+      ],
+      "distractors": [
+        "crowd",
+        "group",
+        "audience"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "queue",
+      "topics": [
+        "p4-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-quit",
+      "word": "quit",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-24",
+      "sense": {
+        "vi": "bỏ; nghỉ; từ bỏ",
+        "def_en": "to stop doing something or leave a job or activity"
+      },
+      "phrase": {
+        "en": "quit a job",
+        "vi": "nghỉ việc"
+      },
+      "examples": [
+        {
+          "en": "He decided to quit his job and study again.",
+          "vi": "Anh ấy quyết định nghỉ việc và đi học lại."
+        },
+        {
+          "en": "She did not quit when the work became difficult.",
+          "vi": "Cô ấy không bỏ cuộc khi công việc trở nên khó khăn."
+        }
+      ],
+      "distractors": [
+        "continue",
+        "begin",
+        "accept"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "quit",
+      "topics": [
+        "p4-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
