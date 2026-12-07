@@ -435,7 +435,7 @@
     {
       "id": "w-shake",
       "word": "shake",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-40",
@@ -455,6 +455,10 @@
         {
           "en": "She shook her head and said no.",
           "vi": "Cô ấy lắc đầu và nói không."
+        },
+        {
+          "en": "Give the bottle a good shake before opening it.",
+          "vi": "Lắc kỹ chai trước khi mở."
         }
       ],
       "distractors": [
