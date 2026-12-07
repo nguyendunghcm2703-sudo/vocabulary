@@ -5265,15 +5265,15 @@
         "w-yard",
         "w-youth",
         "w-ugly",
-        "w-set",
-        "w-set"
+        "w-set-group",
+        "w-set-put"
       ],
       "theme": {
         "h": 290,
         "e": "📘"
       },
       "file": "packs/p5-31.json",
-      "word_count": 20
+      "word_count": 21
     }
   ],
   "total_words": 2533,
