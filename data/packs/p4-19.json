@@ -115,7 +115,7 @@
     {
       "id": "w-magic",
       "word": "magic",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-19",
@@ -135,6 +135,10 @@
         {
           "en": "The children believed the old story was full of magic.",
           "vi": "Bọn trẻ tin rằng câu chuyện cổ đầy phép màu."
+        },
+        {
+          "en": "It was a magic moment for the team.",
+          "vi": "Đó là một khoảnh khắc kỳ diệu đối với đội."
         }
       ],
       "distractors": [
@@ -395,7 +399,7 @@
     {
       "id": "w-measure",
       "word": "measure",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-19",
@@ -415,6 +419,10 @@
         {
           "en": "The teacher asked us to measure the temperature.",
           "vi": "Giáo viên yêu cầu chúng tôi đo nhiệt độ."
+        },
+        {
+          "en": "Take a measure of the room before buying furniture.",
+          "vi": "Hãy đo căn phòng trước khi mua đồ nội thất."
         }
       ],
       "distractors": [
@@ -435,7 +443,7 @@
     {
       "id": "w-medium",
       "word": "medium",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-19",
@@ -455,6 +463,10 @@
         {
           "en": "The shop sells small, medium and large bags.",
           "vi": "Cửa hàng bán túi cỡ nhỏ, vừa và lớn."
+        },
+        {
+          "en": "The message was sent through a digital medium.",
+          "vi": "Thông điệp được gửi qua một phương tiện kỹ thuật số."
         }
       ],
       "distractors": [
@@ -515,7 +527,7 @@
     {
       "id": "w-mess",
       "word": "mess",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-19",
@@ -535,6 +547,10 @@
         {
           "en": "My desk is a mess because I have too many papers.",
           "vi": "Bàn làm việc của tôi rất lộn xộn vì có quá nhiều giấy tờ."
+        },
+        {
+          "en": "The children messed up the room.",
+          "vi": "Bọn trẻ làm căn phòng trở nên bừa bộn."
         }
       ],
       "distractors": [
@@ -595,7 +611,7 @@
     {
       "id": "w-mix",
       "word": "mix",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-19",
@@ -615,6 +631,10 @@
         {
           "en": "You can mix these colours to make green.",
           "vi": "Bạn có thể trộn những màu này để tạo ra màu xanh lá."
+        },
+        {
+          "en": "Add the eggs and give the mixture a good mix.",
+          "vi": "Thêm trứng và trộn đều hỗn hợp."
         }
       ],
       "distractors": [
