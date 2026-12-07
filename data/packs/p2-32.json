@@ -121,7 +121,7 @@
       "pack": "p2-32",
       "sense": {
         "vi": "mảnh; miếng; phần",
-        "def_en": "a part of something, or an individual item"
+        "def_en": "a part of something, or one of several separate items of the same kind"
       },
       "phrase": {
         "en": "a piece of cake",
@@ -201,7 +201,7 @@
       "pack": "p2-32",
       "sense": {
         "vi": "màu hồng",
-        "def_en": "having a pale red colour"
+        "def_en": "having a colour between red and white"
       },
       "phrase": {
         "en": "a pink shirt",
@@ -801,7 +801,7 @@
       "pack": "p2-32",
       "sense": {
         "vi": "khoai tây",
-        "def_en": "a round underground vegetable that is used as food"
+        "def_en": "a vegetable that grows underground and is often used as food"
       },
       "phrase": {
         "en": "mashed potatoes",
