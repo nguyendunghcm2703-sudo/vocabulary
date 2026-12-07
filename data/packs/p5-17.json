@@ -75,7 +75,7 @@
     {
       "id": "w-outline",
       "word": "outline",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-17",
@@ -95,6 +95,10 @@
         {
           "en": "The teacher gave us an outline of the course.",
           "vi": "Giáo viên đưa cho chúng tôi đề cương khóa học."
+        },
+        {
+          "en": "The report outlines three possible solutions.",
+          "vi": "Báo cáo phác thảo ba giải pháp khả thi."
         }
       ],
       "distractors": [
@@ -115,7 +119,7 @@
     {
       "id": "w-overall",
       "word": "overall",
-      "pos": "adj.",
+      "pos": "adj./adv.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-17",
@@ -135,6 +139,10 @@
         {
           "en": "We are happy with the overall quality of the service.",
           "vi": "Chúng tôi hài lòng với chất lượng chung của dịch vụ."
+        },
+        {
+          "en": "Overall, the event was a success.",
+          "vi": "Nhìn chung, sự kiện đã thành công."
         }
       ],
       "distractors": [
@@ -195,7 +203,7 @@
     {
       "id": "w-pace",
       "word": "pace",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-17",
@@ -215,6 +223,10 @@
         {
           "en": "We walked at a comfortable pace through the park.",
           "vi": "Chúng tôi đi bộ với nhịp độ thoải mái qua công viên."
+        },
+        {
+          "en": "The team paced itself during the long journey.",
+          "vi": "Đội điều chỉnh nhịp độ trong suốt hành trình dài."
         }
       ],
       "distractors": [
@@ -435,7 +447,7 @@
     {
       "id": "w-permit",
       "word": "permit",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-17",
@@ -455,6 +467,10 @@
         {
           "en": "The rules permit visitors to take photographs.",
           "vi": "Nội quy cho phép khách tham quan chụp ảnh."
+        },
+        {
+          "en": "You need a permit to park here.",
+          "vi": "Bạn cần giấy phép để đỗ xe ở đây."
         }
       ],
       "distractors": [
@@ -635,7 +651,7 @@
     {
       "id": "w-pile",
       "word": "pile",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-17",
@@ -655,6 +671,10 @@
         {
           "en": "He put the documents in a neat pile.",
           "vi": "Anh ấy xếp các tài liệu thành một chồng gọn gàng."
+        },
+        {
+          "en": "Please pile the books on the table.",
+          "vi": "Vui lòng xếp chồng sách lên bàn."
         }
       ],
       "distractors": [
