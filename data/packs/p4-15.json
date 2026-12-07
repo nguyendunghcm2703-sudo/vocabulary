@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p4-15",
+    "dot": 4,
+    "title_vi": "Cảm xúc, tin tức và xã hội",
+    "title_en": "Feelings, News & Society",
+    "words": [
+      "w-growth",
+      "w-guard",
+      "w-guilty",
+      "w-hang",
+      "w-happiness",
+      "w-hardly",
+      "w-headline",
+      "w-heating",
+      "w-heavily",
+      "w-helicopter",
+      "w-highlight",
+      "w-highly",
+      "w-hire",
+      "w-historic",
+      "w-historical",
+      "w-honest",
+      "w-horrible",
+      "w-horror",
+      "w-host",
+      "w-hunt"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-growth",
+      "word": "growth",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-15",
+      "sense": {
+        "vi": "sự phát triển; mức tăng trưởng",
+        "def_en": "the process of growing or increasing in size, amount, or importance"
+      },
+      "phrase": {
+        "en": "economic growth",
+        "vi": "tăng trưởng kinh tế"
+      },
+      "examples": [
+        {
+          "en": "The town has seen rapid growth in recent years.",
+          "vi": "Thị trấn đã chứng kiến sự phát triển nhanh chóng trong những năm gần đây."
+        },
+        {
+          "en": "Regular reading can support the growth of a child's vocabulary.",
+          "vi": "Đọc sách thường xuyên có thể hỗ trợ sự phát triển vốn từ của trẻ."
+        }
+      ],
+      "distractors": [
+        "decline",
+        "pause",
+        "failure"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "growth",
+      "topics": [
+        "p4-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-guard",
+      "word": "guard",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-15",
+      "sense": {
+        "vi": "người bảo vệ; nhân viên bảo vệ",
+        "def_en": "a person whose job is to protect a place or people"
+      },
+      "phrase": {
+        "en": "a security guard",
+        "vi": "nhân viên bảo vệ"
+      },
+      "examples": [
+        {
+          "en": "The guard checked our tickets at the entrance.",
+          "vi": "Nhân viên bảo vệ kiểm tra vé của chúng tôi ở lối vào."
+        },
+        {
+          "en": "A guard was standing outside the building.",
+          "vi": "Một nhân viên bảo vệ đang đứng bên ngoài tòa nhà."
+        }
+      ],
+      "distractors": [
+        "customer",
+        "passenger",
+        "visitor"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "guard",
+      "topics": [
+        "p4-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-guilty",
+      "word": "guilty",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-15",
+      "sense": {
+        "vi": "có lỗi; cảm thấy có tội",
+        "def_en": "responsible for doing something wrong, or feeling bad about it"
+      },
+      "phrase": {
+        "en": "feel guilty",
+        "vi": "cảm thấy có lỗi"
+      },
+      "examples": [
+        {
+          "en": "I felt guilty for forgetting my friend's birthday.",
+          "vi": "Tôi cảm thấy có lỗi vì quên sinh nhật bạn mình."
+        },
+        {
+          "en": "The court found him guilty of the offence.",
+          "vi": "Tòa án kết luận anh ta có tội trong vụ vi phạm đó."
+        }
+      ],
+      "distractors": [
+        "innocent",
+        "proud",
+        "relaxed"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "guilty",
+      "topics": [
+        "p4-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hang",
+      "word": "hang",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-15",
+      "sense": {
+        "vi": "treo; mắc",
+        "def_en": "to put something in a position where its top part is attached and the rest is free"
+      },
+      "phrase": {
+        "en": "hang a picture",
+        "vi": "treo một bức tranh"
+      },
+      "examples": [
+        {
+          "en": "We decided to hang the picture above the sofa.",
+          "vi": "Chúng tôi quyết định treo bức tranh phía trên ghế sofa."
+        },
+        {
+          "en": "Please hang your coat on the hook by the door.",
+          "vi": "Vui lòng treo áo khoác lên móc cạnh cửa."
+        }
+      ],
+      "distractors": [
+        "fold",
+        "hide",
+        "carry"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "hang",
+      "topics": [
+        "p4-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-happiness",
+      "word": "happiness",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-15",
+      "sense": {
+        "vi": "niềm hạnh phúc",
+        "def_en": "the feeling of being happy"
+      },
+      "phrase": {
+        "en": "a sense of happiness",
+        "vi": "cảm giác hạnh phúc"
+      },
+      "examples": [
+        {
+          "en": "For her, happiness comes from spending time with family.",
+          "vi": "Đối với cô ấy, hạnh phúc đến từ việc dành thời gian bên gia đình."
+        },
+        {
+          "en": "The simple gift brought him great happiness.",
+          "vi": "Món quà giản dị mang lại cho anh ấy niềm vui lớn."
+        }
+      ],
+      "distractors": [
+        "anger",
+        "fear",
+        "confusion"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "happiness",
+      "topics": [
+        "p4-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hardly",
+      "word": "hardly",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-15",
+      "sense": {
+        "vi": "hầu như không",
+        "def_en": "almost not or only just"
+      },
+      "phrase": {
+        "en": "hardly ever",
+        "vi": "hầu như không bao giờ"
+      },
+      "examples": [
+        {
+          "en": "I hardly ever watch television during the week.",
+          "vi": "Tôi hầu như không xem truyền hình vào các ngày trong tuần."
+        },
+        {
+          "en": "There was hardly any traffic early this morning.",
+          "vi": "Sáng sớm nay hầu như không có xe cộ."
+        }
+      ],
+      "distractors": [
+        "usually",
+        "easily",
+        "completely"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "hardly",
+      "topics": [
+        "p4-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-headline",
+      "word": "headline",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-15",
+      "sense": {
+        "vi": "tiêu đề chính; dòng tít",
+        "def_en": "the title of a newspaper or online news story, printed in large letters"
+      },
+      "phrase": {
+        "en": "a news headline",
+        "vi": "một dòng tít thời sự"
+      },
+      "examples": [
+        {
+          "en": "The headline caught my attention while I was reading the news.",
+          "vi": "Dòng tít thu hút sự chú ý của tôi khi đang đọc tin tức."
+        },
+        {
+          "en": "The newspaper used a short headline for the story.",
+          "vi": "Tờ báo dùng một tiêu đề ngắn cho bài viết."
+        }
+      ],
+      "distractors": [
+        "paragraph",
+        "caption",
+        "chapter"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "headline",
+      "topics": [
+        "p4-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-heating",
+      "word": "heating",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-15",
+      "sense": {
+        "vi": "hệ thống sưởi; việc sưởi ấm",
+        "def_en": "a system or process used to make a room or building warm"
+      },
+      "phrase": {
+        "en": "central heating",
+        "vi": "hệ thống sưởi trung tâm"
+      },
+      "examples": [
+        {
+          "en": "The heating is on, so the room feels comfortable.",
+          "vi": "Hệ thống sưởi đang bật nên căn phòng rất dễ chịu."
+        },
+        {
+          "en": "They installed new heating in the school last year.",
+          "vi": "Họ đã lắp hệ thống sưởi mới trong trường vào năm ngoái."
+        }
+      ],
+      "distractors": [
+        "lighting",
+        "plumbing",
+        "cooling"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "heating",
+      "topics": [
+        "p4-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-heavily",
+      "word": "heavily",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-15",
+      "sense": {
+        "vi": "nặng; nhiều; dữ dội",
+        "def_en": "in a large amount or to a great degree"
+      },
+      "phrase": {
+        "en": "rain heavily",
+        "vi": "mưa lớn"
+      },
+      "examples": [
+        {
+          "en": "It rained heavily throughout the night.",
+          "vi": "Trời mưa rất to suốt đêm."
+        },
+        {
+          "en": "The road was heavily damaged by the storm.",
+          "vi": "Con đường bị hư hại nghiêm trọng do bão."
+        }
+      ],
+      "distractors": [
+        "slightly",
+        "quietly",
+        "rarely"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "heavily",
+      "topics": [
+        "p4-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-helicopter",
+      "word": "helicopter",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-15",
+      "sense": {
+        "vi": "máy bay trực thăng",
+        "def_en": "an aircraft with large blades on top that allow it to rise vertically"
+      },
+      "phrase": {
+        "en": "a rescue helicopter",
+        "vi": "máy bay trực thăng cứu hộ"
+      },
+      "examples": [
+        {
+          "en": "A helicopter flew over the coast this morning.",
+          "vi": "Một chiếc trực thăng bay qua bờ biển sáng nay."
+        },
+        {
+          "en": "The rescue team arrived by helicopter.",
+          "vi": "Đội cứu hộ đến bằng trực thăng."
+        }
+      ],
+      "distractors": [
+        "sailboat",
+        "submarine",
+        "train"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "helicopter",
+      "topics": [
+        "p4-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-highlight",
+      "word": "highlight",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-15",
+      "sense": {
+        "vi": "nhấn mạnh; làm nổi bật",
+        "def_en": "to draw attention to the most important part of something"
+      },
+      "phrase": {
+        "en": "highlight a point",
+        "vi": "nhấn mạnh một điểm"
+      },
+      "examples": [
+        {
+          "en": "The speaker highlighted the need for better public transport.",
+          "vi": "Diễn giả nhấn mạnh nhu cầu cải thiện giao thông công cộng."
+        },
+        {
+          "en": "This report highlights several problems with the plan.",
+          "vi": "Báo cáo này làm nổi bật một số vấn đề của kế hoạch."
+        }
+      ],
+      "distractors": [
+        "hide",
+        "weaken",
+        "remove"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "highlight",
+      "topics": [
+        "p4-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-highly",
+      "word": "highly",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-15",
+      "sense": {
+        "vi": "rất; ở mức độ cao",
+        "def_en": "to a great degree or at a high level"
+      },
+      "phrase": {
+        "en": "highly recommended",
+        "vi": "được đánh giá rất cao"
+      },
+      "examples": [
+        {
+          "en": "The restaurant is highly recommended by local people.",
+          "vi": "Nhà hàng được người dân địa phương đánh giá rất cao."
+        },
+        {
+          "en": "She is highly skilled at solving technical problems.",
+          "vi": "Cô ấy có kỹ năng rất tốt trong việc giải quyết các vấn đề kỹ thuật."
+        }
+      ],
+      "distractors": [
+        "barely",
+        "slightly",
+        "rarely"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "highly",
+      "topics": [
+        "p4-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hire",
+      "word": "hire",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-15",
+      "sense": {
+        "vi": "thuê; tuyển dụng",
+        "def_en": "to pay someone to work for you, or to pay to use something for a time"
+      },
+      "phrase": {
+        "en": "hire a car",
+        "vi": "thuê một chiếc ô tô"
+      },
+      "examples": [
+        {
+          "en": "We decided to hire a car for the weekend.",
+          "vi": "Chúng tôi quyết định thuê ô tô vào cuối tuần."
+        },
+        {
+          "en": "The company plans to hire more staff this year.",
+          "vi": "Công ty dự định tuyển thêm nhân viên trong năm nay."
+        }
+      ],
+      "distractors": [
+        "sell",
+        "dismiss",
+        "lend"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "hire",
+      "topics": [
+        "p4-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-historic",
+      "word": "historic",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-15",
+      "sense": {
+        "vi": "mang tính lịch sử; có ý nghĩa lịch sử",
+        "def_en": "important or likely to be remembered as part of history"
+      },
+      "phrase": {
+        "en": "a historic event",
+        "vi": "một sự kiện lịch sử quan trọng"
+      },
+      "examples": [
+        {
+          "en": "The signing of the agreement was a historic moment.",
+          "vi": "Việc ký kết thỏa thuận là một thời khắc lịch sử."
+        },
+        {
+          "en": "We visited the site of a historic meeting.",
+          "vi": "Chúng tôi đã đến thăm địa điểm diễn ra một cuộc họp lịch sử."
+        }
+      ],
+      "distractors": [
+        "ordinary",
+        "modern",
+        "temporary"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "historic",
+      "topics": [
+        "p4-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-historical",
+      "word": "historical",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-15",
+      "sense": {
+        "vi": "thuộc về lịch sử",
+        "def_en": "connected with the past or the study of history"
+      },
+      "phrase": {
+        "en": "historical records",
+        "vi": "tư liệu lịch sử"
+      },
+      "examples": [
+        {
+          "en": "The museum contains many historical documents.",
+          "vi": "Bảo tàng lưu giữ nhiều tài liệu lịch sử."
+        },
+        {
+          "en": "She enjoys reading historical novels.",
+          "vi": "Cô ấy thích đọc tiểu thuyết lịch sử."
+        }
+      ],
+      "distractors": [
+        "future",
+        "scientific",
+        "personal"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "historical",
+      "topics": [
+        "p4-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-honest",
+      "word": "honest",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-15",
+      "sense": {
+        "vi": "trung thực; thật thà",
+        "def_en": "always telling the truth and not trying to deceive people"
+      },
+      "phrase": {
+        "en": "an honest answer",
+        "vi": "một câu trả lời thành thật"
+      },
+      "examples": [
+        {
+          "en": "Please give me your honest opinion about the idea.",
+          "vi": "Hãy cho tôi biết ý kiến chân thật của bạn về ý tưởng đó."
+        },
+        {
+          "en": "He is honest about what he does not know.",
+          "vi": "Anh ấy thành thật về những điều mình không biết."
+        }
+      ],
+      "distractors": [
+        "dishonest",
+        "polite",
+        "careful"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "honest",
+      "topics": [
+        "p4-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-horrible",
+      "word": "horrible",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-15",
+      "sense": {
+        "vi": "kinh khủng; rất tệ",
+        "def_en": "very unpleasant or bad"
+      },
+      "phrase": {
+        "en": "a horrible experience",
+        "vi": "một trải nghiệm kinh khủng"
+      },
+      "examples": [
+        {
+          "en": "We had horrible weather during the camping trip.",
+          "vi": "Thời tiết trong chuyến cắm trại của chúng tôi thật tệ."
+        },
+        {
+          "en": "That was a horrible thing to say to a friend.",
+          "vi": "Đó là một điều rất tệ khi nói với bạn bè."
+        }
+      ],
+      "distractors": [
+        "wonderful",
+        "pleasant",
+        "excellent"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "horrible",
+      "topics": [
+        "p4-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-horror",
+      "word": "horror",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-15",
+      "sense": {
+        "vi": "nỗi kinh hoàng; thể loại kinh dị",
+        "def_en": "a strong feeling of fear, or a type of story or film designed to frighten people"
+      },
+      "phrase": {
+        "en": "a horror film",
+        "vi": "một bộ phim kinh dị"
+      },
+      "examples": [
+        {
+          "en": "My brother enjoys watching horror films, but I prefer comedies.",
+          "vi": "Em trai tôi thích xem phim kinh dị, còn tôi thích phim hài hơn."
+        },
+        {
+          "en": "She looked at the damaged room in horror.",
+          "vi": "Cô ấy kinh hoàng nhìn căn phòng bị hư hại."
+        }
+      ],
+      "distractors": [
+        "comedy",
+        "romance",
+        "documentary"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "horror",
+      "topics": [
+        "p4-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-host",
+      "word": "host",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-15",
+      "sense": {
+        "vi": "chủ nhà; người dẫn chương trình",
+        "def_en": "a person who welcomes guests or introduces a television or radio programme"
+      },
+      "phrase": {
+        "en": "the host of a show",
+        "vi": "người dẫn chương trình"
+      },
+      "examples": [
+        {
+          "en": "The host welcomed everyone before the discussion began.",
+          "vi": "Người dẫn chương trình chào đón mọi người trước khi cuộc thảo luận bắt đầu."
+        },
+        {
+          "en": "Our host prepared a lovely meal for the visitors.",
+          "vi": "Chủ nhà đã chuẩn bị một bữa ăn ngon cho khách."
+        }
+      ],
+      "distractors": [
+        "guest",
+        "audience",
+        "judge"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "host",
+      "topics": [
+        "p4-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hunt",
+      "word": "hunt",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-15",
+      "sense": {
+        "vi": "săn; tìm kiếm",
+        "def_en": "to chase animals in order to catch or kill them, or to search for something"
+      },
+      "phrase": {
+        "en": "hunt for information",
+        "vi": "tìm kiếm thông tin"
+      },
+      "examples": [
+        {
+          "en": "The researchers are hunting for clues about the missing object.",
+          "vi": "Các nhà nghiên cứu đang tìm kiếm manh mối về vật bị thất lạc."
+        },
+        {
+          "en": "Some animals hunt at night.",
+          "vi": "Một số loài động vật săn mồi vào ban đêm."
+        }
+      ],
+      "distractors": [
+        "protect",
+        "feed",
+        "hide"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "hunt",
+      "topics": [
+        "p4-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
