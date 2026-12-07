@@ -4457,8 +4457,42 @@
       },
       "file": "packs/p5-07.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-08",
+      "dot": 5,
+      "title_vi": "Hành động, tổ chức và đời sống",
+      "title_en": "Actions, organisation & everyday life",
+      "words": [
+        "w-bush",
+        "w-collapse",
+        "w-command",
+        "w-crash",
+        "w-cure",
+        "w-desire",
+        "w-detailed",
+        "w-detect",
+        "w-dig",
+        "w-discipline",
+        "w-dishonest",
+        "w-dismiss",
+        "w-display",
+        "w-distribute",
+        "w-distribution",
+        "w-district",
+        "w-division",
+        "w-domestic",
+        "w-dominate",
+        "w-downwards"
+      ],
+      "theme": {
+        "h": 250,
+        "e": "🧭"
+      },
+      "file": "packs/p5-08.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2493,
+  "total_words": 2513,
   "pack_count": 138
 }
