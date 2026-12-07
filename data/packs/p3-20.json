@@ -572,7 +572,10 @@
           "en": "We should turn off lights to save electricity.",
           "vi": "Chúng ta nên tắt đèn để tiết kiệm điện."
         },
-        "The storm caused a power cut in the area."
+        {
+          "en": "The storm caused a power cut in the area.",
+          "vi": "Cơn bão gây ra tình trạng mất điện trong khu vực."
+        }
       ],
       "distractors": [
         "water",
