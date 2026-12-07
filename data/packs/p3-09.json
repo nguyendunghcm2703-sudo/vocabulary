@@ -311,7 +311,7 @@
     {
       "id": "w-act",
       "word": "act",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-09",
@@ -331,6 +331,10 @@
         {
           "en": "He acted calmly in a difficult situation.",
           "vi": "Anh ấy đã cư xử bình tĩnh trong tình huống khó khăn."
+        },
+        {
+          "en": "The first act of the play was very funny.",
+          "vi": "Màn đầu tiên của vở kịch rất hài hước."
         }
       ],
       "distractors": [
