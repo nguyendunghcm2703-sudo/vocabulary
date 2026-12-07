@@ -20,7 +20,7 @@
     {
       "id": "w-park",
       "word": "park",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A1",
       "dot": 3,
       "pack": "p3-07",
@@ -40,6 +40,10 @@
         {
           "en": "The children are in the park.",
           "vi": "Bọn trẻ ở trong công viên."
+        },
+        {
+          "en": "You can park your bicycle beside the entrance.",
+          "vi": "Bạn có thể đỗ xe đạp bên cạnh lối vào."
         }
       ],
       "distractors": [
