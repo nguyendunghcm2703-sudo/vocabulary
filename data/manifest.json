@@ -2,7 +2,7 @@
   "schema": 1,
   "version": 1,
   "level": "A1",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "meta": {
     "schema": 2,
     "updated": "2026-12-05",
@@ -2593,7 +2593,41 @@
       },
       "file": "packs/p3-33.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-34",
+      "dot": 3,
+      "title_vi": "Giao tiếp, khoa học và đời sống",
+      "title_en": "Communication, Science & Everyday Life",
+      "words": [
+        "w-per",
+        "w-percent",
+        "w-perform",
+        "w-perhaps",
+        "w-permission",
+        "w-personality",
+        "w-pet",
+        "w-petrol",
+        "w-physical",
+        "w-physics",
+        "w-pick",
+        "w-pilot",
+        "w-planet",
+        "w-plastic",
+        "w-plate",
+        "w-platform",
+        "w-pleased",
+        "w-pocket",
+        "w-polite",
+        "w-pollution"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-34.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1159
+  "total_words": 1419
 }
