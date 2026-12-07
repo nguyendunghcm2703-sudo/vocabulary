@@ -315,7 +315,7 @@
     {
       "id": "w-alone",
       "word": "alone",
-      "pos": "adj.",
+      "pos": "adj./adv.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-10",
@@ -355,7 +355,7 @@
     {
       "id": "w-along",
       "word": "along",
-      "pos": "prep.",
+      "pos": "prep./adv.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-10",
@@ -444,8 +444,8 @@
         "def_en": "something that you can choose instead of something else"
       },
       "phrase": {
-        "en": "an alternative plan",
-        "vi": "một kế hoạch thay thế"
+        "en": "an alternative",
+        "vi": "một lựa chọn thay thế"
       },
       "examples": [
         {
