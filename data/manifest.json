@@ -4627,6 +4627,40 @@
       },
       "file": "packs/p5-12.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-13",
+      "dot": 5,
+      "title_vi": "Thông tin, tư duy và tổ chức",
+      "title_en": "Information, thinking & institutions",
+      "words": [
+        "w-increasingly",
+        "w-industrial",
+        "w-inform",
+        "w-initial",
+        "w-initially",
+        "w-initiative",
+        "w-inner",
+        "w-inquiry",
+        "w-insight",
+        "w-insist",
+        "w-inspire",
+        "w-install",
+        "w-instance",
+        "w-institute",
+        "w-institution",
+        "w-insurance",
+        "w-intended",
+        "w-intense",
+        "w-internal",
+        "w-interpret"
+      ],
+      "theme": {
+        "h": 220,
+        "e": "🧠"
+      },
+      "file": "packs/p5-13.json",
+      "word_count": 20
     }
   ],
   "total_words": 2533,
