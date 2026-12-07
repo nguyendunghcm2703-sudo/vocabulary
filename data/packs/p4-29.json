@@ -634,7 +634,7 @@
     },
     {
       "id": "w-stick",
-      "word": "stick",
+      "word": "stick (piece of wood)",
       "pos": "n.",
       "level": "B1",
       "dot": 4,
@@ -664,7 +664,7 @@
       ],
       "status": "draft",
       "icon": "🪵",
-      "normalized_word": "stick",
+      "normalized_word": "stick-piece-of-wood",
       "topics": [
         "p4-29"
       ],
