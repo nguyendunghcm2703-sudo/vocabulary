@@ -36,7 +36,11 @@ const errors = [];
 for (const k of all) {
   const want = expected.get(k) || 0;
   const got = actual.get(k) || 0;
-  if (want !== got) {\n    const srcNames = (source.records || []).filter(x => key(x.word) === k).map(x => x.word);\n    const appNames = appWords.filter(x => key(x.word) === k).map(x => x.word);\n    errors.push(k + ': Oxford=' + want + ' [' + srcNames.join(' | ') + '], app=' + got + ' [' + appNames.join(' | ') + ']');\n  }
+  if (want !== got) {
+    const srcNames = (source.records || []).filter(x => key(x.word) === k).map(x => x.word);
+    const appNames = appWords.filter(x => key(x.word) === k).map(x => x.word);
+    errors.push(k + ': Oxford=' + want + ' [' + srcNames.join(' | ') + '], app=' + got + ' [' + appNames.join(' | ') + ']');
+  }
 }
 console.log('Oxford headwords:', (source.records || []).length);
 console.log('App vocabulary entries:', appWords.length);
