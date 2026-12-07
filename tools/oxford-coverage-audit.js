@@ -16,8 +16,8 @@ for (const pack of manifest.packs || []) {
 function key(value) {
   let s = String(value || '').toLowerCase().replace(/™/g, '');
   // The extracted source has one malformed label: "per cent noun.,".
-  s = s.replace(/\s+(?:noun|verb|adj|adv)\\.,?$/i, '');
-  s = s.replace(/\s*\\([^)]*\\)/g, '');
+  s = s.replace(/\s+(?:noun|verb|adj|adv)\.,?$/i, '');
+  s = s.replace(/\s*\([^)]*\)/g, '');
   s = s.replace(/[0-9]+$/g, '');
   return s.replace(/[^a-z0-9]/g, '');
 }
