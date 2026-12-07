@@ -355,7 +355,7 @@
     {
       "id": "w-though",
       "word": "though",
-      "pos": "conj.",
+      "pos": "conj./adv.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-31",
@@ -375,6 +375,10 @@
         {
           "en": "The task was difficult, though everyone tried their best.",
           "vi": "Nhiệm vụ rất khó, mặc dù mọi người đều cố gắng hết sức."
+        },
+        {
+          "en": "I enjoyed the film. It was rather long, though.",
+          "vi": "Tôi thích bộ phim. Tuy nhiên, phim hơi dài."
         }
       ],
       "distractors": [
@@ -435,7 +439,7 @@
     {
       "id": "w-throughout",
       "word": "throughout",
-      "pos": "prep.",
+      "pos": "prep./adv.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-31",
@@ -455,6 +459,10 @@
         {
           "en": "There are small parks throughout the city.",
           "vi": "Có những công viên nhỏ khắp thành phố."
+        },
+        {
+          "en": "The exhibition is open throughout.",
+          "vi": "Triển lãm mở cửa ở tất cả các khu vực."
         }
       ],
       "distractors": [
@@ -515,7 +523,7 @@
     {
       "id": "w-till",
       "word": "till",
-      "pos": "prep.",
+      "pos": "conj./prep.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-31",
@@ -535,6 +543,10 @@
         {
           "en": "We waited till the rain stopped.",
           "vi": "Chúng tôi đợi cho đến khi mưa tạnh."
+        },
+        {
+          "en": "Wait here till I come back.",
+          "vi": "Hãy đợi ở đây cho đến khi tôi quay lại."
         }
       ],
       "distractors": [
@@ -715,7 +727,7 @@
     {
       "id": "w-total",
       "word": "total",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-31",
@@ -735,6 +747,10 @@
         {
           "en": "We spent a total of three hours on the project.",
           "vi": "Chúng tôi đã dành tổng cộng ba giờ cho dự án."
+        },
+        {
+          "en": "The total came to fifty dollars.",
+          "vi": "Tổng cộng là năm mươi đô la."
         }
       ],
       "distractors": [
@@ -795,7 +811,7 @@
     {
       "id": "w-trade",
       "word": "trade",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-31",
@@ -815,6 +831,10 @@
         {
           "en": "The city has a long history of trade with its neighbours.",
           "vi": "Thành phố có lịch sử lâu đời về giao thương với các khu vực lân cận."
+        },
+        {
+          "en": "The two countries trade with each other.",
+          "vi": "Hai quốc gia buôn bán với nhau."
         }
       ],
       "distractors": [
