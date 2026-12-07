@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p5-15",
+    "dot": 5,
+    "title_vi": "Lãnh đạo, công việc và phương pháp",
+    "title_en": "Leadership, work & methods",
+    "words": [
+      "w-leadership",
+      "w-league",
+      "w-lean",
+      "w-licence",
+      "w-limited",
+      "w-lively",
+      "w-load",
+      "w-loan",
+      "w-logical",
+      "w-long-term",
+      "w-loose",
+      "w-lower",
+      "w-maintain",
+      "w-majority",
+      "w-massive",
+      "w-matching",
+      "w-maximum",
+      "w-means",
+      "w-measurement",
+      "w-melt"
+    ],
+    "theme": {
+      "h": 185,
+      "e": "🧩"
+    }
+  },
+  "words": [
+    {
+      "id": "w-leadership",
+      "word": "leadership",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-15",
+      "sense": {
+        "vi": "khả năng lãnh đạo; sự lãnh đạo",
+        "def_en": "the ability to lead or guide a group or organization"
+      },
+      "phrase": {
+        "en": "strong leadership",
+        "vi": "khả năng lãnh đạo tốt"
+      },
+      "examples": [
+        {
+          "en": "Good leadership helps a team work towards a shared goal.",
+          "vi": "Khả năng lãnh đạo tốt giúp một nhóm cùng hướng tới mục tiêu chung."
+        },
+        {
+          "en": "The company needs experienced leadership during this period of change.",
+          "vi": "Công ty cần sự lãnh đạo giàu kinh nghiệm trong giai đoạn thay đổi này."
+        }
+      ],
+      "distractors": [
+        "membership",
+        "competition",
+        "permission"
+      ],
+      "status": "draft",
+      "icon": "🧩",
+      "normalized_word": "leadership",
+      "topics": [
+        "p5-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-league",
+      "word": "league",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-15",
+      "sense": {
+        "vi": "giải đấu; liên đoàn; nhóm các đội",
+        "def_en": "a group of sports teams or organizations that compete with each other"
+      },
+      "phrase": {
+        "en": "a football league",
+        "vi": "một giải bóng đá"
+      },
+      "examples": [
+        {
+          "en": "The club hopes to finish near the top of the league.",
+          "vi": "Câu lạc bộ hy vọng kết thúc mùa giải ở nhóm đầu bảng."
+        },
+        {
+          "en": "Several local teams have joined the new league.",
+          "vi": "Một số đội địa phương đã tham gia giải đấu mới."
+        }
+      ],
+      "distractors": [
+        "audience",
+        "schedule",
+        "stadium"
+      ],
+      "status": "draft",
+      "icon": "🧩",
+      "normalized_word": "league",
+      "topics": [
+        "p5-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lean",
+      "word": "lean",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-15",
+      "sense": {
+        "vi": "nghiêng; dựa vào",
+        "def_en": "to move or bend your body in a particular direction, or rest against something"
+      },
+      "phrase": {
+        "en": "lean against the wall",
+        "vi": "dựa vào tường"
+      },
+      "examples": [
+        {
+          "en": "You can lean against the back of the chair.",
+          "vi": "Bạn có thể tựa vào lưng ghế."
+        },
+        {
+          "en": "He leaned forward to hear the speaker more clearly.",
+          "vi": "Anh ấy nghiêng người về phía trước để nghe diễn giả rõ hơn."
+        }
+      ],
+      "distractors": [
+        "stand",
+        "stretch",
+        "kneel"
+      ],
+      "status": "draft",
+      "icon": "🧩",
+      "normalized_word": "lean",
+      "topics": [
+        "p5-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-licence",
+      "word": "licence",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-15",
+      "sense": {
+        "vi": "giấy phép; chứng chỉ cho phép",
+        "def_en": "an official document that gives permission to do or use something"
+      },
+      "phrase": {
+        "en": "a driving licence",
+        "vi": "bằng lái xe"
+      },
+      "examples": [
+        {
+          "en": "You need a valid licence to drive a car.",
+          "vi": "Bạn cần giấy phép hợp lệ để lái ô tô."
+        },
+        {
+          "en": "The shop applied for a licence to serve food.",
+          "vi": "Cửa hàng đã nộp đơn xin giấy phép phục vụ đồ ăn."
+        }
+      ],
+      "distractors": [
+        "receipt",
+        "contract",
+        "invitation"
+      ],
+      "status": "draft",
+      "icon": "🧩",
+      "normalized_word": "licence",
+      "topics": [
+        "p5-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-limited",
+      "word": "limited",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-15",
+      "sense": {
+        "vi": "hạn chế; có giới hạn",
+        "def_en": "not great in amount, size, or number"
+      },
+      "phrase": {
+        "en": "limited time",
+        "vi": "thời gian có hạn"
+      },
+      "examples": [
+        {
+          "en": "We have limited time, so let's focus on the main points.",
+          "vi": "Chúng ta có ít thời gian, vì vậy hãy tập trung vào những ý chính."
+        },
+        {
+          "en": "The course offers a limited number of places.",
+          "vi": "Khóa học chỉ có số lượng chỗ giới hạn."
+        }
+      ],
+      "distractors": [
+        "unlimited",
+        "regular",
+        "typical"
+      ],
+      "status": "draft",
+      "icon": "🧩",
+      "normalized_word": "limited",
+      "topics": [
+        "p5-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lively",
+      "word": "lively",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-15",
+      "sense": {
+        "vi": "sôi nổi; đầy sức sống",
+        "def_en": "full of energy and enthusiasm"
+      },
+      "phrase": {
+        "en": "a lively discussion",
+        "vi": "một cuộc thảo luận sôi nổi"
+      },
+      "examples": [
+        {
+          "en": "The meeting turned into a lively discussion.",
+          "vi": "Cuộc họp trở thành một buổi thảo luận sôi nổi."
+        },
+        {
+          "en": "The town has a lively cultural scene.",
+          "vi": "Thị trấn có đời sống văn hóa sôi động."
+        }
+      ],
+      "distractors": [
+        "silent",
+        "formal",
+        "dull"
+      ],
+      "status": "draft",
+      "icon": "🧩",
+      "normalized_word": "lively",
+      "topics": [
+        "p5-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-load",
+      "word": "load",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-15",
+      "sense": {
+        "vi": "khối lượng hàng hóa; tải; lượng công việc",
+        "def_en": "something that is being carried, or the amount of work to be done"
+      },
+      "phrase": {
+        "en": "a heavy load",
+        "vi": "một tải trọng nặng"
+      },
+      "examples": [
+        {
+          "en": "The delivery van was carrying a large load of furniture.",
+          "vi": "Chiếc xe giao hàng đang chở một lượng lớn đồ nội thất."
+        },
+        {
+          "en": "I have a heavy workload this week.",
+          "vi": "Tuần này tôi có khối lượng công việc lớn."
+        }
+      ],
+      "distractors": [
+        "passenger",
+        "reward",
+        "break"
+      ],
+      "status": "draft",
+      "icon": "🧩",
+      "normalized_word": "load",
+      "topics": [
+        "p5-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-loan",
+      "word": "loan",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-15",
+      "sense": {
+        "vi": "khoản vay; tiền cho vay",
+        "def_en": "money that someone borrows and must pay back"
+      },
+      "phrase": {
+        "en": "a bank loan",
+        "vi": "khoản vay ngân hàng"
+      },
+      "examples": [
+        {
+          "en": "They took out a loan to buy their first home.",
+          "vi": "Họ vay tiền ngân hàng để mua căn nhà đầu tiên."
+        },
+        {
+          "en": "You should understand the terms before accepting a loan.",
+          "vi": "Bạn nên hiểu các điều khoản trước khi chấp nhận khoản vay."
+        }
+      ],
+      "distractors": [
+        "salary",
+        "grant",
+        "fee"
+      ],
+      "status": "draft",
+      "icon": "🧩",
+      "normalized_word": "loan",
+      "topics": [
+        "p5-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-logical",
+      "word": "logical",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-15",
+      "sense": {
+        "vi": "hợp lý; có logic",
+        "def_en": "using clear reasoning and following a sensible order"
+      },
+      "phrase": {
+        "en": "a logical explanation",
+        "vi": "một lời giải thích hợp lý"
+      },
+      "examples": [
+        {
+          "en": "Let's take a logical approach to solving the problem.",
+          "vi": "Hãy tiếp cận việc giải quyết vấn đề một cách logic."
+        },
+        {
+          "en": "Her conclusion was logical and easy to understand.",
+          "vi": "Kết luận của cô ấy hợp lý và dễ hiểu."
+        }
+      ],
+      "distractors": [
+        "emotional",
+        "random",
+        "unclear"
+      ],
+      "status": "draft",
+      "icon": "🧩",
+      "normalized_word": "logical",
+      "topics": [
+        "p5-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-long-term",
+      "word": "long-term",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-15",
+      "sense": {
+        "vi": "dài hạn; trong thời gian dài",
+        "def_en": "continuing or having an effect over a long period"
+      },
+      "phrase": {
+        "en": "a long-term plan",
+        "vi": "một kế hoạch dài hạn"
+      },
+      "examples": [
+        {
+          "en": "Learning a language is a long-term process.",
+          "vi": "Học một ngôn ngữ là một quá trình dài hạn."
+        },
+        {
+          "en": "The company is making a long-term investment in training.",
+          "vi": "Công ty đang đầu tư dài hạn vào việc đào tạo."
+        }
+      ],
+      "distractors": [
+        "short-term",
+        "temporary",
+        "instant"
+      ],
+      "status": "draft",
+      "icon": "🧩",
+      "normalized_word": "longterm",
+      "topics": [
+        "p5-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-loose",
+      "word": "loose",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-15",
+      "sense": {
+        "vi": "lỏng; rộng; không chặt",
+        "def_en": "not firmly fixed or held; not tight"
+      },
+      "phrase": {
+        "en": "a loose connection",
+        "vi": "một kết nối lỏng"
+      },
+      "examples": [
+        {
+          "en": "One of the buttons on my jacket is loose.",
+          "vi": "Một chiếc cúc áo khoác của tôi bị lỏng."
+        },
+        {
+          "en": "The instructions were written in a loose, informal style.",
+          "vi": "Hướng dẫn được viết theo phong cách thoải mái, không quá trang trọng."
+        }
+      ],
+      "distractors": [
+        "tight",
+        "secure",
+        "fixed"
+      ],
+      "status": "draft",
+      "icon": "🧩",
+      "normalized_word": "loose",
+      "topics": [
+        "p5-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lower",
+      "word": "lower",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-15",
+      "sense": {
+        "vi": "hạ thấp; giảm xuống",
+        "def_en": "to move something to a lower position or reduce its level"
+      },
+      "phrase": {
+        "en": "lower the price",
+        "vi": "hạ giá"
+      },
+      "examples": [
+        {
+          "en": "The store decided to lower the price of the old model.",
+          "vi": "Cửa hàng quyết định giảm giá mẫu cũ."
+        },
+        {
+          "en": "Please lower your voice while the presentation is taking place.",
+          "vi": "Vui lòng nói nhỏ hơn trong khi buổi thuyết trình đang diễn ra."
+        }
+      ],
+      "distractors": [
+        "raise",
+        "increase",
+        "expand"
+      ],
+      "status": "draft",
+      "icon": "🧩",
+      "normalized_word": "lower",
+      "topics": [
+        "p5-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-maintain",
+      "word": "maintain",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-15",
+      "sense": {
+        "vi": "duy trì; bảo dưỡng; khẳng định",
+        "def_en": "to keep something at the same level or in good condition"
+      },
+      "phrase": {
+        "en": "maintain a high standard",
+        "vi": "duy trì tiêu chuẩn cao"
+      },
+      "examples": [
+        {
+          "en": "It takes effort to maintain a healthy work-life balance.",
+          "vi": "Cần nỗ lực để duy trì sự cân bằng giữa công việc và cuộc sống."
+        },
+        {
+          "en": "The building is expensive to maintain.",
+          "vi": "Tòa nhà này tốn kém chi phí bảo dưỡng."
+        }
+      ],
+      "distractors": [
+        "abandon",
+        "damage",
+        "replace"
+      ],
+      "status": "draft",
+      "icon": "🧩",
+      "normalized_word": "maintain",
+      "topics": [
+        "p5-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-majority",
+      "word": "majority",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-15",
+      "sense": {
+        "vi": "đa số; phần lớn",
+        "def_en": "the largest part of a group or number"
+      },
+      "phrase": {
+        "en": "the majority of people",
+        "vi": "đa số mọi người"
+      },
+      "examples": [
+        {
+          "en": "The majority of students preferred the practical lesson.",
+          "vi": "Đa số học sinh thích buổi học thực hành hơn."
+        },
+        {
+          "en": "A large majority supported the proposal.",
+          "vi": "Phần lớn mọi người ủng hộ đề xuất."
+        }
+      ],
+      "distractors": [
+        "minority",
+        "individual",
+        "audience"
+      ],
+      "status": "draft",
+      "icon": "🧩",
+      "normalized_word": "majority",
+      "topics": [
+        "p5-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-massive",
+      "word": "massive",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-15",
+      "sense": {
+        "vi": "rất lớn; đồ sộ; khổng lồ",
+        "def_en": "very large or heavy"
+      },
+      "phrase": {
+        "en": "a massive improvement",
+        "vi": "một sự cải thiện rất lớn"
+      },
+      "examples": [
+        {
+          "en": "The new system has made a massive difference to our work.",
+          "vi": "Hệ thống mới đã tạo ra thay đổi rất lớn trong công việc của chúng tôi."
+        },
+        {
+          "en": "They live in a massive house near the park.",
+          "vi": "Họ sống trong một ngôi nhà rất lớn gần công viên."
+        }
+      ],
+      "distractors": [
+        "tiny",
+        "narrow",
+        "slight"
+      ],
+      "status": "draft",
+      "icon": "🧩",
+      "normalized_word": "massive",
+      "topics": [
+        "p5-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-matching",
+      "word": "matching",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-15",
+      "sense": {
+        "vi": "tương xứng; phù hợp; ăn khớp",
+        "def_en": "similar or suitable in some way"
+      },
+      "phrase": {
+        "en": "matching colours",
+        "vi": "những màu sắc hài hòa"
+      },
+      "examples": [
+        {
+          "en": "She wore a jacket with matching shoes.",
+          "vi": "Cô ấy mặc áo khoác cùng đôi giày có màu phù hợp."
+        },
+        {
+          "en": "The website uses matching colours throughout its pages.",
+          "vi": "Trang web sử dụng các màu sắc đồng bộ trên tất cả các trang."
+        }
+      ],
+      "distractors": [
+        "opposite",
+        "separate",
+        "random"
+      ],
+      "status": "draft",
+      "icon": "🧩",
+      "normalized_word": "matching",
+      "topics": [
+        "p5-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-maximum",
+      "word": "maximum",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-15",
+      "sense": {
+        "vi": "tối đa; mức cao nhất",
+        "def_en": "the largest amount or number that is possible or allowed"
+      },
+      "phrase": {
+        "en": "maximum speed",
+        "vi": "tốc độ tối đa"
+      },
+      "examples": [
+        {
+          "en": "The maximum number of participants is twenty.",
+          "vi": "Số người tham gia tối đa là hai mươi."
+        },
+        {
+          "en": "Please keep the volume below the maximum level.",
+          "vi": "Vui lòng giữ âm lượng dưới mức tối đa."
+        }
+      ],
+      "distractors": [
+        "minimum",
+        "average",
+        "usual"
+      ],
+      "status": "draft",
+      "icon": "🧩",
+      "normalized_word": "maximum",
+      "topics": [
+        "p5-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-means",
+      "word": "means",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-15",
+      "sense": {
+        "vi": "phương tiện; cách thức; nguồn lực",
+        "def_en": "a method or way of doing something; resources needed to achieve a purpose"
+      },
+      "phrase": {
+        "en": "by means of",
+        "vi": "bằng cách; thông qua"
+      },
+      "examples": [
+        {
+          "en": "The team shared information by means of a secure website.",
+          "vi": "Nhóm chia sẻ thông tin thông qua một trang web bảo mật."
+        },
+        {
+          "en": "Education is an important means of improving opportunities.",
+          "vi": "Giáo dục là một phương tiện quan trọng để cải thiện cơ hội."
+        }
+      ],
+      "distractors": [
+        "obstacle",
+        "result",
+        "purpose"
+      ],
+      "status": "draft",
+      "icon": "🧩",
+      "normalized_word": "means",
+      "topics": [
+        "p5-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-measurement",
+      "word": "measurement",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-15",
+      "sense": {
+        "vi": "sự đo lường; phép đo",
+        "def_en": "the act or process of finding the size, amount, or degree of something"
+      },
+      "phrase": {
+        "en": "accurate measurement",
+        "vi": "phép đo chính xác"
+      },
+      "examples": [
+        {
+          "en": "Accurate measurement is important in this experiment.",
+          "vi": "Việc đo lường chính xác rất quan trọng trong thí nghiệm này."
+        },
+        {
+          "en": "The room's measurements are shown on the plan.",
+          "vi": "Kích thước căn phòng được thể hiện trên bản vẽ."
+        }
+      ],
+      "distractors": [
+        "estimate",
+        "prediction",
+        "comparison"
+      ],
+      "status": "draft",
+      "icon": "🧩",
+      "normalized_word": "measurement",
+      "topics": [
+        "p5-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-melt",
+      "word": "melt",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-15",
+      "sense": {
+        "vi": "tan chảy; làm tan",
+        "def_en": "to change from a solid into a liquid because of heat"
+      },
+      "phrase": {
+        "en": "ice begins to melt",
+        "vi": "đá bắt đầu tan"
+      },
+      "examples": [
+        {
+          "en": "The ice will melt if you leave it in the sun.",
+          "vi": "Đá sẽ tan nếu bạn để dưới ánh nắng."
+        },
+        {
+          "en": "Chocolate melts quickly in a warm kitchen.",
+          "vi": "Sô-cô-la tan nhanh trong căn bếp ấm."
+        }
+      ],
+      "distractors": [
+        "freeze",
+        "boil",
+        "dry"
+      ],
+      "status": "draft",
+      "icon": "🧩",
+      "normalized_word": "melt",
+      "topics": [
+        "p5-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
