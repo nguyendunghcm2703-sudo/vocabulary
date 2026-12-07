@@ -4015,8 +4015,42 @@
       },
       "file": "packs/p4-27.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-28",
+      "dot": 4,
+      "title_vi": "Đặc điểm, tín hiệu và công nghệ",
+      "title_en": "Features, signals & technology",
+      "words": [
+        "w-sharp",
+        "w-shelf",
+        "w-shell",
+        "w-shift",
+        "w-shine",
+        "w-shiny",
+        "w-shy",
+        "w-sight",
+        "w-signal",
+        "w-silent",
+        "w-silly",
+        "w-similarity",
+        "w-similarly",
+        "w-simply",
+        "w-sink",
+        "w-slice",
+        "w-slightly",
+        "w-smart",
+        "w-smooth",
+        "w-software"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p4-28.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2233,
+  "total_words": 2253,
   "pack_count": 100
 }
