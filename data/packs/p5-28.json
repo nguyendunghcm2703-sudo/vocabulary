@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p5-28",
+    "dot": 5,
+    "title_vi": "Quan điểm, sức khỏe và giao tiếp",
+    "title_en": "Views, health & communication",
+    "words": [
+      "w-bet",
+      "w-via",
+      "w-whom",
+      "w-upon",
+      "w-truly",
+      "w-vaccine",
+      "w-vitamin",
+      "w-therapy",
+      "w-surgery",
+      "w-opponent",
+      "w-oppose",
+      "w-opposed",
+      "w-opposition",
+      "w-offence",
+      "w-offend",
+      "w-offensive",
+      "w-rescue",
+      "w-shock",
+      "w-shocked",
+      "w-unconscious"
+    ],
+    "theme": {
+      "h": 290,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-bet",
+      "word": "bet",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-28",
+      "sense": {
+        "vi": "đặt cược; đánh cược",
+        "def_en": "to risk money on the result of a race, game or event"
+      },
+      "phrase": {
+        "en": "bet on a match",
+        "vi": "đặt cược vào một trận đấu"
+      },
+      "examples": [
+        {
+          "en": "He used to bet on horse races, but he stopped.",
+          "vi": "Trước đây anh ấy thường cá cược đua ngựa, nhưng giờ đã dừng."
+        },
+        {
+          "en": "I would not bet on the weather staying sunny.",
+          "vi": "Tôi không dám chắc thời tiết sẽ tiếp tục nắng."
+        }
+      ],
+      "distractors": [
+        "save",
+        "borrow",
+        "donate"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "bet",
+      "topics": [
+        "p5-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-via",
+      "word": "via",
+      "pos": "prep.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-28",
+      "sense": {
+        "vi": "thông qua; bằng đường",
+        "def_en": "using a particular person, system or route"
+      },
+      "phrase": {
+        "en": "contact via email",
+        "vi": "liên hệ qua email"
+      },
+      "examples": [
+        {
+          "en": "Please send the document via email.",
+          "vi": "Vui lòng gửi tài liệu qua email."
+        },
+        {
+          "en": "We travelled to the island via the mainland.",
+          "vi": "Chúng tôi đi đến hòn đảo thông qua đất liền."
+        }
+      ],
+      "distractors": [
+        "despite",
+        "unless",
+        "beneath"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "via",
+      "topics": [
+        "p5-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-whom",
+      "word": "whom",
+      "pos": "pron.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-28",
+      "sense": {
+        "vi": "ai; người mà (tân ngữ)",
+        "def_en": "used instead of 'who' as the object of a verb or preposition"
+      },
+      "phrase": {
+        "en": "to whom it may concern",
+        "vi": "kính gửi người có liên quan"
+      },
+      "examples": [
+        {
+          "en": "Whom did you invite to the meeting?",
+          "vi": "Bạn đã mời ai đến cuộc họp?"
+        },
+        {
+          "en": "The student whom I spoke to was very helpful.",
+          "vi": "Học sinh mà tôi đã nói chuyện cùng rất nhiệt tình giúp đỡ."
+        }
+      ],
+      "distractors": [
+        "whose",
+        "which",
+        "where"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "whom",
+      "topics": [
+        "p5-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-upon",
+      "word": "upon",
+      "pos": "prep.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-28",
+      "sense": {
+        "vi": "trên; ngay khi",
+        "def_en": "a formal word meaning on, or immediately after something happens"
+      },
+      "phrase": {
+        "en": "once upon a time",
+        "vi": "ngày xửa ngày xưa"
+      },
+      "examples": [
+        {
+          "en": "The decision depends upon the final results.",
+          "vi": "Quyết định phụ thuộc vào kết quả cuối cùng."
+        },
+        {
+          "en": "Upon arrival, please check in at reception.",
+          "vi": "Ngay khi đến nơi, vui lòng làm thủ tục tại quầy lễ tân."
+        }
+      ],
+      "distractors": [
+        "underneath",
+        "between",
+        "towards"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "upon",
+      "topics": [
+        "p5-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-truly",
+      "word": "truly",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-28",
+      "sense": {
+        "vi": "thực sự; chân thành",
+        "def_en": "used to emphasize that something is genuine or completely true"
+      },
+      "phrase": {
+        "en": "truly remarkable",
+        "vi": "thực sự đáng chú ý"
+      },
+      "examples": [
+        {
+          "en": "It was a truly memorable experience.",
+          "vi": "Đó thực sự là một trải nghiệm đáng nhớ."
+        },
+        {
+          "en": "I am truly grateful for your help.",
+          "vi": "Tôi thực sự biết ơn sự giúp đỡ của bạn."
+        }
+      ],
+      "distractors": [
+        "barely",
+        "possibly",
+        "rarely"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "truly",
+      "topics": [
+        "p5-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-vaccine",
+      "word": "vaccine",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-28",
+      "sense": {
+        "vi": "vắc-xin",
+        "def_en": "a substance that helps the body develop protection against a disease"
+      },
+      "phrase": {
+        "en": "vaccine programme",
+        "vi": "chương trình tiêm chủng"
+      },
+      "examples": [
+        {
+          "en": "The school shared information about the vaccine programme.",
+          "vi": "Nhà trường chia sẻ thông tin về chương trình tiêm chủng."
+        },
+        {
+          "en": "Researchers continue to study how the vaccine works.",
+          "vi": "Các nhà nghiên cứu tiếp tục tìm hiểu cách vắc-xin hoạt động."
+        }
+      ],
+      "distractors": [
+        "vitamin",
+        "antibiotic",
+        "protein"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "vaccine",
+      "topics": [
+        "p5-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-vitamin",
+      "word": "vitamin",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-28",
+      "sense": {
+        "vi": "vitamin",
+        "def_en": "a natural substance needed in small amounts to keep the body healthy"
+      },
+      "phrase": {
+        "en": "vitamin C",
+        "vi": "vitamin C"
+      },
+      "examples": [
+        {
+          "en": "Oranges are a source of vitamin C.",
+          "vi": "Cam là một nguồn cung cấp vitamin C."
+        },
+        {
+          "en": "The label lists the vitamins in the product.",
+          "vi": "Nhãn sản phẩm liệt kê các loại vitamin có trong đó."
+        }
+      ],
+      "distractors": [
+        "mineral",
+        "fibre",
+        "protein"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "vitamin",
+      "topics": [
+        "p5-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-therapy",
+      "word": "therapy",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-28",
+      "sense": {
+        "vi": "liệu pháp; phương pháp điều trị",
+        "def_en": "a treatment that helps improve a physical or mental health condition"
+      },
+      "phrase": {
+        "en": "physical therapy",
+        "vi": "vật lý trị liệu"
+      },
+      "examples": [
+        {
+          "en": "The doctor recommended physical therapy for his shoulder.",
+          "vi": "Bác sĩ đề nghị vật lý trị liệu cho vai của anh ấy."
+        },
+        {
+          "en": "Music therapy is used in some care settings.",
+          "vi": "Liệu pháp âm nhạc được sử dụng tại một số cơ sở chăm sóc."
+        }
+      ],
+      "distractors": [
+        "surgery",
+        "diagnosis",
+        "symptom"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "therapy",
+      "topics": [
+        "p5-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-surgery",
+      "word": "surgery",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-28",
+      "sense": {
+        "vi": "phẫu thuật; khoa phẫu thuật",
+        "def_en": "medical treatment in which a doctor operates on someone's body"
+      },
+      "phrase": {
+        "en": "have surgery",
+        "vi": "được phẫu thuật"
+      },
+      "examples": [
+        {
+          "en": "She needed surgery after the accident.",
+          "vi": "Cô ấy cần phẫu thuật sau tai nạn."
+        },
+        {
+          "en": "The hospital has recently opened a new surgery unit.",
+          "vi": "Bệnh viện gần đây đã mở một khoa phẫu thuật mới."
+        }
+      ],
+      "distractors": [
+        "therapy",
+        "recovery",
+        "medicine"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "surgery",
+      "topics": [
+        "p5-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-opponent",
+      "word": "opponent",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-28",
+      "sense": {
+        "vi": "đối thủ",
+        "def_en": "someone who competes against you or disagrees with you"
+      },
+      "phrase": {
+        "en": "a strong opponent",
+        "vi": "một đối thủ mạnh"
+      },
+      "examples": [
+        {
+          "en": "Her opponent played extremely well in the final.",
+          "vi": "Đối thủ của cô ấy đã chơi rất tốt trong trận chung kết."
+        },
+        {
+          "en": "He listened carefully to his opponent's argument.",
+          "vi": "Anh ấy chăm chú lắng nghe lập luận của người phản biện."
+        }
+      ],
+      "distractors": [
+        "teammate",
+        "supporter",
+        "spectator"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "opponent",
+      "topics": [
+        "p5-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-oppose",
+      "word": "oppose",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-28",
+      "sense": {
+        "vi": "phản đối; chống lại",
+        "def_en": "to disagree strongly with a plan, idea or action"
+      },
+      "phrase": {
+        "en": "oppose a proposal",
+        "vi": "phản đối một đề xuất"
+      },
+      "examples": [
+        {
+          "en": "Several residents oppose the plan to close the library.",
+          "vi": "Một số cư dân phản đối kế hoạch đóng cửa thư viện."
+        },
+        {
+          "en": "The group opposed the changes because they were too expensive.",
+          "vi": "Nhóm phản đối những thay đổi vì chúng quá tốn kém."
+        }
+      ],
+      "distractors": [
+        "approve",
+        "encourage",
+        "accept"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "oppose",
+      "topics": [
+        "p5-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-opposed",
+      "word": "opposed",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-28",
+      "sense": {
+        "vi": "phản đối; đối lập",
+        "def_en": "disagreeing with or against something"
+      },
+      "phrase": {
+        "en": "be opposed to change",
+        "vi": "phản đối sự thay đổi"
+      },
+      "examples": [
+        {
+          "en": "Many employees are opposed to the new schedule.",
+          "vi": "Nhiều nhân viên phản đối lịch trình mới."
+        },
+        {
+          "en": "The two proposals are based on opposed views.",
+          "vi": "Hai đề xuất dựa trên những quan điểm đối lập."
+        }
+      ],
+      "distractors": [
+        "pleased",
+        "similar",
+        "unaware"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "opposed",
+      "topics": [
+        "p5-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-opposition",
+      "word": "opposition",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-28",
+      "sense": {
+        "vi": "sự phản đối; phe đối lập",
+        "def_en": "strong disagreement with something, or a group that competes against another"
+      },
+      "phrase": {
+        "en": "face opposition",
+        "vi": "đối mặt với sự phản đối"
+      },
+      "examples": [
+        {
+          "en": "The plan met opposition from local businesses.",
+          "vi": "Kế hoạch vấp phải sự phản đối từ các doanh nghiệp địa phương."
+        },
+        {
+          "en": "The opposition asked the government to explain its decision.",
+          "vi": "Phe đối lập yêu cầu chính phủ giải thích quyết định."
+        }
+      ],
+      "distractors": [
+        "approval",
+        "support",
+        "agreement"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "opposition",
+      "topics": [
+        "p5-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-offence",
+      "word": "offence",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-28",
+      "sense": {
+        "vi": "sự xúc phạm; hành vi vi phạm",
+        "def_en": "an act that breaks a law or causes someone to feel insulted"
+      },
+      "phrase": {
+        "en": "commit an offence",
+        "vi": "phạm một hành vi vi phạm"
+      },
+      "examples": [
+        {
+          "en": "Parking here is a minor traffic offence.",
+          "vi": "Đỗ xe ở đây là một lỗi vi phạm giao thông nhỏ."
+        },
+        {
+          "en": "He apologized in case his comment caused offence.",
+          "vi": "Anh ấy xin lỗi phòng khi lời nhận xét của mình gây xúc phạm."
+        }
+      ],
+      "distractors": [
+        "permission",
+        "courtesy",
+        "reward"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "offence",
+      "topics": [
+        "p5-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-offend",
+      "word": "offend",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-28",
+      "sense": {
+        "vi": "làm phật lòng; xúc phạm",
+        "def_en": "to make someone feel upset or insulted"
+      },
+      "phrase": {
+        "en": "offend someone",
+        "vi": "làm ai đó phật lòng"
+      },
+      "examples": [
+        {
+          "en": "I hope my question did not offend you.",
+          "vi": "Tôi hy vọng câu hỏi của mình không làm bạn phật lòng."
+        },
+        {
+          "en": "Try not to offend people when giving feedback.",
+          "vi": "Hãy cố gắng đừng làm người khác phật lòng khi đưa ra phản hồi."
+        }
+      ],
+      "distractors": [
+        "please",
+        "comfort",
+        "praise"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "offend",
+      "topics": [
+        "p5-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-offensive",
+      "word": "offensive",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-28",
+      "sense": {
+        "vi": "gây xúc phạm; khó chịu",
+        "def_en": "rude or insulting, especially in a way that upsets people"
+      },
+      "phrase": {
+        "en": "offensive language",
+        "vi": "ngôn từ xúc phạm"
+      },
+      "examples": [
+        {
+          "en": "The website removed the offensive comments.",
+          "vi": "Trang web đã xóa những bình luận mang tính xúc phạm."
+        },
+        {
+          "en": "Some people found the joke offensive.",
+          "vi": "Một số người thấy câu chuyện đùa đó gây xúc phạm."
+        }
+      ],
+      "distractors": [
+        "polite",
+        "helpful",
+        "harmless"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "offensive",
+      "topics": [
+        "p5-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rescue",
+      "word": "rescue",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-28",
+      "sense": {
+        "vi": "cứu; giải cứu",
+        "def_en": "to save someone or something from a dangerous or difficult situation"
+      },
+      "phrase": {
+        "en": "rescue a lost hiker",
+        "vi": "cứu một người đi bộ đường dài bị lạc"
+      },
+      "examples": [
+        {
+          "en": "Local volunteers helped rescue the lost hikers.",
+          "vi": "Các tình nguyện viên địa phương đã giúp cứu những người đi bộ đường dài bị lạc."
+        },
+        {
+          "en": "The team worked together to rescue the stranded passengers.",
+          "vi": "Cả đội phối hợp để giải cứu những hành khách bị mắc kẹt."
+        }
+      ],
+      "distractors": [
+        "abandon",
+        "delay",
+        "ignore"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "rescue",
+      "topics": [
+        "p5-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shock",
+      "word": "shock",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-28",
+      "sense": {
+        "vi": "cú sốc; sự bất ngờ",
+        "def_en": "a strong feeling of surprise or upset caused by something unexpected"
+      },
+      "phrase": {
+        "en": "a great shock",
+        "vi": "một cú sốc lớn"
+      },
+      "examples": [
+        {
+          "en": "The news came as a shock to everyone.",
+          "vi": "Tin tức đó là một cú sốc đối với tất cả mọi người."
+        },
+        {
+          "en": "To my shock, the small shop had closed.",
+          "vi": "Tôi rất bất ngờ khi cửa hàng nhỏ đã đóng cửa."
+        }
+      ],
+      "distractors": [
+        "comfort",
+        "routine",
+        "expectation"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "shock",
+      "topics": [
+        "p5-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shocked",
+      "word": "shocked",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-28",
+      "sense": {
+        "vi": "bàng hoàng; rất bất ngờ",
+        "def_en": "very surprised or upset by something unexpected"
+      },
+      "phrase": {
+        "en": "be shocked by",
+        "vi": "bị sốc bởi"
+      },
+      "examples": [
+        {
+          "en": "We were shocked by the sudden change of plans.",
+          "vi": "Chúng tôi rất bất ngờ trước sự thay đổi kế hoạch đột ngột."
+        },
+        {
+          "en": "She looked shocked when she heard the announcement.",
+          "vi": "Cô ấy trông rất bàng hoàng khi nghe thông báo."
+        }
+      ],
+      "distractors": [
+        "relaxed",
+        "pleased",
+        "prepared"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "shocked",
+      "topics": [
+        "p5-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-unconscious",
+      "word": "unconscious",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-28",
+      "sense": {
+        "vi": "bất tỉnh; không có ý thức",
+        "def_en": "in a state of not being awake and aware of what is happening"
+      },
+      "phrase": {
+        "en": "be unconscious",
+        "vi": "bất tỉnh"
+      },
+      "examples": [
+        {
+          "en": "The patient was unconscious when the ambulance arrived.",
+          "vi": "Bệnh nhân đang bất tỉnh khi xe cứu thương đến."
+        },
+        {
+          "en": "He remained unconscious for a short time after fainting.",
+          "vi": "Anh ấy vẫn bất tỉnh trong một thời gian ngắn sau khi ngất."
+        }
+      ],
+      "distractors": [
+        "alert",
+        "awake",
+        "aware"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "unconscious",
+      "topics": [
+        "p5-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
