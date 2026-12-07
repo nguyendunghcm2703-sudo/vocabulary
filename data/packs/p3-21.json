@@ -164,8 +164,8 @@
         "def_en": "extremely large in size or amount"
       },
       "phrase": {
-        "en": "enormous building",
-        "vi": "tòa nhà khổng lồ"
+        "en": "an enormous building",
+        "vi": "một tòa nhà khổng lồ"
       },
       "examples": [
         {
@@ -401,7 +401,7 @@
       "pack": "p3-21",
       "sense": {
         "vi": "thường ngày; hằng ngày",
-        "def_en": "ordinary and used or happening every day"
+        "def_en": "ordinary or usual, especially as part of daily life"
       },
       "phrase": {
         "en": "everyday life",
@@ -635,7 +635,7 @@
     {
       "id": "w-except",
       "word": "except",
-      "pos": "prep.",
+      "pos": "prep./conj.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-21",
@@ -698,9 +698,9 @@
         }
       ],
       "distractors": [
-        "disappear",
-        "vanish",
-        "destroy"
+        "invent",
+        "imagine",
+        "create"
       ],
       "status": "draft",
       "icon": "📗",
@@ -755,7 +755,7 @@
     {
       "id": "w-experience",
       "word": "experience",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-21",
@@ -795,7 +795,7 @@
     {
       "id": "w-experiment",
       "word": "experiment",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-21",
