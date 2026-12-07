@@ -115,7 +115,7 @@
     {
       "id": "w-potential",
       "word": "potential",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-18",
@@ -135,6 +135,10 @@
         {
           "en": "We are looking for people with potential to grow.",
           "vi": "Chúng tôi đang tìm những người có tiềm năng phát triển."
+        },
+        {
+          "en": "She has the potential to become a great leader.",
+          "vi": "Cô ấy có tiềm năng trở thành một nhà lãnh đạo giỏi."
         }
       ],
       "distractors": [
@@ -155,7 +159,7 @@
     {
       "id": "w-praise",
       "word": "praise",
-      "pos": "v.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-18",
@@ -175,6 +179,10 @@
         {
           "en": "It is important to praise children for their effort.",
           "vi": "Điều quan trọng là khen ngợi nỗ lực của trẻ."
+        },
+        {
+          "en": "The teacher gave praise for the excellent work.",
+          "vi": "Giáo viên dành lời khen cho bài làm xuất sắc."
         }
       ],
       "distractors": [
@@ -755,7 +763,7 @@
     {
       "id": "w-purchase",
       "word": "purchase",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-18",
@@ -775,6 +783,10 @@
         {
           "en": "The website makes online purchases simple and secure.",
           "vi": "Trang web giúp việc mua hàng trực tuyến trở nên đơn giản và an toàn."
+        },
+        {
+          "en": "The company purchases materials from local suppliers.",
+          "vi": "Công ty mua nguyên vật liệu từ các nhà cung cấp địa phương."
         }
       ],
       "distractors": [
