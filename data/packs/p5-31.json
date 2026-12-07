@@ -36,7 +36,7 @@
     {
       "id": "w-kiss",
       "word": "kiss",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 5,
       "pack": "p5-31",
@@ -56,6 +56,10 @@
         {
           "en": "In some countries, people kiss on the cheek when they meet.",
           "vi": "Ở một số quốc gia, mọi người hôn má nhau khi gặp mặt."
+        },
+        {
+          "en": "She gave her child a kiss goodnight.",
+          "vi": "Cô ấy hôn chúc con ngủ ngon."
         }
       ],
       "distractors": [
@@ -516,7 +520,7 @@
     {
       "id": "w-wonder",
       "word": "wonder",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 5,
       "pack": "p5-31",
@@ -536,6 +540,10 @@
         {
           "en": "She wondered why nobody had answered her email.",
           "vi": "Cô ấy tự hỏi tại sao không ai trả lời email của mình."
+        },
+        {
+          "en": "It is no wonder that the place is popular.",
+          "vi": "Không có gì lạ khi nơi này được yêu thích."
         }
       ],
       "distractors": [
@@ -596,7 +604,7 @@
     {
       "id": "w-worldwide",
       "word": "worldwide",
-      "pos": "adj.",
+      "pos": "adj./adv.",
       "level": "B1",
       "dot": 5,
       "pack": "p5-31",
@@ -616,6 +624,10 @@
         {
           "en": "The company has customers worldwide.",
           "vi": "Công ty có khách hàng trên khắp thế giới."
+        },
+        {
+          "en": "The company operates worldwide.",
+          "vi": "Công ty hoạt động trên toàn thế giới."
         }
       ],
       "distractors": [
