@@ -801,7 +801,7 @@
       "pack": "p4-02",
       "sense": {
         "vi": "bắt giữ",
-        "def_en": "if the police arrest someone, they take that person away because they may have broken the law"
+        "def_en": "the act of taking someone away because the police believe they may have broken the law; to take someone away for this reason"
       },
       "phrase": {
         "en": "arrest a suspect",
@@ -813,16 +813,16 @@
           "vi": "Cảnh sát đã bắt giữ một người đàn ông sau cuộc điều tra."
         },
         {
-          "en": "Officers can arrest someone when there is legal reason.",
-          "vi": "Các sĩ quan có thể bắt giữ một người khi có căn cứ pháp lý."
+          "en": "Officers can arrest someone when there are legal grounds to do so.",
+          "vi": "Các sĩ quan có thể bắt giữ một người khi có căn cứ pháp lý để làm vậy."
         },
         {
           "en": "The police made an arrest yesterday.",
           "vi": "Cảnh sát đã bắt giữ một người vào hôm qua."
         },
         {
-          "en": "The police made an arrest yesterday.",
-          "vi": "Cảnh sát đã bắt giữ một người vào hôm qua."
+          "en": "The police arrested two people in connection with the incident.",
+          "vi": "Cảnh sát đã bắt giữ hai người liên quan đến vụ việc."
         }
       ],
       "distractors": [
