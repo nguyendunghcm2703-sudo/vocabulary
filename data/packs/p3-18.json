@@ -200,27 +200,27 @@
       "dot": 3,
       "pack": "p3-18",
       "sense": {
-        "vi": "giải quyết; xử lý; n.",
-        "def_en": "thỏa thuận; giao dịch"
+        "vi": "giải quyết; xử lý; đối phó với",
+        "def_en": "to take action to manage a situation, problem or person"
       },
       "phrase": {
-        "en": "to take action to manage a situation or problem; an agreement",
-        "vi": "deal with a problem"
+        "en": "deal with a problem",
+        "vi": "giải quyết một vấn đề"
       },
       "examples": [
         {
-          "en": "giải quyết một vấn đề",
-          "vi": "We need to deal with this problem today."
+          "en": "We need to deal with this problem today.",
+          "vi": "Chúng ta cần xử lý vấn đề này hôm nay."
         },
         {
-          "en": "Chúng ta cần xử lý vấn đề này hôm nay.",
-          "vi": "The two companies made a business deal."
+          "en": "She knows how to deal with difficult customers.",
+          "vi": "Cô ấy biết cách xử lý những khách hàng khó tính."
         }
       ],
       "distractors": [
-        "Hai công ty đã đạt được một thỏa thuận kinh doanh.",
         "avoid",
-        "ignore"
+        "ignore",
+        "postpone"
       ],
       "status": "draft",
       "icon": "📗",
