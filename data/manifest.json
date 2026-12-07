@@ -3607,8 +3607,42 @@
       },
       "file": "packs/p4-15.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-16",
+      "dot": 4,
+      "title_vi": "Xã hội, tác động và quan điểm",
+      "title_en": "Society, Impact & Perspectives",
+      "words": [
+        "w-hurricane",
+        "w-hurry",
+        "w-identity",
+        "w-ignore",
+        "w-illegal",
+        "w-imaginary",
+        "w-immediate",
+        "w-immigrant",
+        "w-impact",
+        "w-import",
+        "w-importance",
+        "w-impression",
+        "w-impressive",
+        "w-improvement",
+        "w-incredibly",
+        "w-indeed",
+        "w-indicate",
+        "w-indirect",
+        "w-indoor",
+        "w-indoors"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p4-16.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1993,
+  "total_words": 2013,
   "pack_count": 100
 }
