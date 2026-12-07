@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p4-17",
+    "dot": 4,
+    "title_vi": "Ý định, con người và công việc",
+    "title_en": "Intentions, People & Work",
+    "words": [
+      "w-influence",
+      "w-ingredient",
+      "w-injure",
+      "w-injured",
+      "w-innocent",
+      "w-intelligence",
+      "w-intend",
+      "w-intention",
+      "w-invest",
+      "w-investigate",
+      "w-involved",
+      "w-iron",
+      "w-issue",
+      "w-journal",
+      "w-judge",
+      "w-keen",
+      "w-keyboard",
+      "w-kick",
+      "w-label",
+      "w-laboratory"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-influence",
+      "word": "influence",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-17",
+      "sense": {
+        "vi": "ảnh hưởng; tác động",
+        "def_en": "the power to affect how someone thinks or behaves"
+      },
+      "phrase": {
+        "en": "have an influence on someone",
+        "vi": "có ảnh hưởng đến ai đó"
+      },
+      "examples": [
+        {
+          "en": "Her teacher had a strong influence on her choice of subjects.",
+          "vi": "Giáo viên có ảnh hưởng lớn đến việc cô chọn môn học."
+        },
+        {
+          "en": "Social media can influence the way people communicate.",
+          "vi": "Mạng xã hội có thể ảnh hưởng đến cách mọi người giao tiếp."
+        }
+      ],
+      "distractors": [
+        "schedule",
+        "shelter",
+        "equipment"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "influence",
+      "topics": [
+        "p4-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ingredient",
+      "word": "ingredient",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-17",
+      "sense": {
+        "vi": "thành phần; nguyên liệu",
+        "def_en": "one of the foods or substances used to make a dish or product"
+      },
+      "phrase": {
+        "en": "fresh ingredients",
+        "vi": "nguyên liệu tươi"
+      },
+      "examples": [
+        {
+          "en": "We need a few more ingredients to make the soup.",
+          "vi": "Chúng ta cần thêm vài nguyên liệu để nấu món súp."
+        },
+        {
+          "en": "Read the list of ingredients before you start cooking.",
+          "vi": "Hãy đọc danh sách nguyên liệu trước khi bắt đầu nấu."
+        }
+      ],
+      "distractors": [
+        "appointment",
+        "direction",
+        "permission"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "ingredient",
+      "topics": [
+        "p4-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-injure",
+      "word": "injure",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-17",
+      "sense": {
+        "vi": "làm bị thương; gây chấn thương",
+        "def_en": "to hurt a person or part of the body"
+      },
+      "phrase": {
+        "en": "injure your ankle",
+        "vi": "làm chấn thương mắt cá chân"
+      },
+      "examples": [
+        {
+          "en": "He injured his ankle while playing football.",
+          "vi": "Cậu ấy bị chấn thương mắt cá chân khi chơi bóng đá."
+        },
+        {
+          "en": "Be careful not to injure yourself when you exercise.",
+          "vi": "Hãy cẩn thận để không tự làm mình bị thương khi tập thể dục."
+        }
+      ],
+      "distractors": [
+        "repair",
+        "deliver",
+        "recognize"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "injure",
+      "topics": [
+        "p4-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-injured",
+      "word": "injured",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-17",
+      "sense": {
+        "vi": "bị thương; bị chấn thương",
+        "def_en": "hurt in an accident or while doing an activity"
+      },
+      "phrase": {
+        "en": "an injured player",
+        "vi": "một cầu thủ bị thương"
+      },
+      "examples": [
+        {
+          "en": "The injured player left the field with help.",
+          "vi": "Cầu thủ bị thương rời sân với sự trợ giúp."
+        },
+        {
+          "en": "The school called an ambulance for the injured cyclist.",
+          "vi": "Nhà trường gọi xe cứu thương cho người đi xe đạp bị thương."
+        }
+      ],
+      "distractors": [
+        "available",
+        "ordinary",
+        "crowded"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "injured",
+      "topics": [
+        "p4-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-innocent",
+      "word": "innocent",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-17",
+      "sense": {
+        "vi": "vô tội; không có lỗi",
+        "def_en": "not responsible for something bad or illegal"
+      },
+      "phrase": {
+        "en": "an innocent person",
+        "vi": "một người vô tội"
+      },
+      "examples": [
+        {
+          "en": "The evidence showed that the man was innocent.",
+          "vi": "Bằng chứng cho thấy người đàn ông vô tội."
+        },
+        {
+          "en": "I was innocent; I had not touched the broken window.",
+          "vi": "Tôi không có lỗi; tôi chưa hề chạm vào cửa sổ bị vỡ."
+        }
+      ],
+      "distractors": [
+        "careless",
+        "ancient",
+        "jealous"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "innocent",
+      "topics": [
+        "p4-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-intelligence",
+      "word": "intelligence",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-17",
+      "sense": {
+        "vi": "trí thông minh; khả năng hiểu biết",
+        "def_en": "the ability to learn, understand, and think about things"
+      },
+      "phrase": {
+        "en": "artificial intelligence",
+        "vi": "trí tuệ nhân tạo"
+      },
+      "examples": [
+        {
+          "en": "Intelligence is not the only thing that helps people succeed.",
+          "vi": "Trí thông minh không phải là điều duy nhất giúp mọi người thành công."
+        },
+        {
+          "en": "The course introduces students to artificial intelligence.",
+          "vi": "Khóa học giới thiệu cho học sinh về trí tuệ nhân tạo."
+        }
+      ],
+      "distractors": [
+        "temperature",
+        "advertisement",
+        "neighbourhood"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "intelligence",
+      "topics": [
+        "p4-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-intend",
+      "word": "intend",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-17",
+      "sense": {
+        "vi": "dự định; có ý định",
+        "def_en": "to plan or mean to do something"
+      },
+      "phrase": {
+        "en": "intend to do something",
+        "vi": "dự định làm điều gì"
+      },
+      "examples": [
+        {
+          "en": "I intend to finish the project this week.",
+          "vi": "Tôi dự định hoàn thành dự án trong tuần này."
+        },
+        {
+          "en": "They intend to travel by train instead of flying.",
+          "vi": "Họ dự định đi du lịch bằng tàu hỏa thay vì máy bay."
+        }
+      ],
+      "distractors": [
+        "borrow",
+        "contain",
+        "complain"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "intend",
+      "topics": [
+        "p4-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-intention",
+      "word": "intention",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-17",
+      "sense": {
+        "vi": "ý định; mục đích",
+        "def_en": "a plan or purpose that you have in mind"
+      },
+      "phrase": {
+        "en": "with the intention of doing something",
+        "vi": "với ý định làm điều gì"
+      },
+      "examples": [
+        {
+          "en": "She came with the intention of asking for advice.",
+          "vi": "Cô ấy đến với ý định xin lời khuyên."
+        },
+        {
+          "en": "I had no intention of making anyone feel uncomfortable.",
+          "vi": "Tôi không hề có ý định khiến ai cảm thấy không thoải mái."
+        }
+      ],
+      "distractors": [
+        "advantage",
+        "departure",
+        "celebration"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "intention",
+      "topics": [
+        "p4-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-invest",
+      "word": "invest",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-17",
+      "sense": {
+        "vi": "đầu tư",
+        "def_en": "to put money, time, or effort into something to get a useful result"
+      },
+      "phrase": {
+        "en": "invest in something",
+        "vi": "đầu tư vào điều gì"
+      },
+      "examples": [
+        {
+          "en": "The company plans to invest in new technology.",
+          "vi": "Công ty dự định đầu tư vào công nghệ mới."
+        },
+        {
+          "en": "You can invest time in learning a useful skill.",
+          "vi": "Bạn có thể đầu tư thời gian để học một kỹ năng hữu ích."
+        }
+      ],
+      "distractors": [
+        "escape",
+        "compare",
+        "whisper"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "invest",
+      "topics": [
+        "p4-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-investigate",
+      "word": "investigate",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-17",
+      "sense": {
+        "vi": "điều tra; tìm hiểu kỹ",
+        "def_en": "to try to discover the facts about something"
+      },
+      "phrase": {
+        "en": "investigate a problem",
+        "vi": "điều tra một vấn đề"
+      },
+      "examples": [
+        {
+          "en": "The school will investigate the cause of the problem.",
+          "vi": "Nhà trường sẽ tìm hiểu nguyên nhân của vấn đề."
+        },
+        {
+          "en": "Scientists are investigating why the river is changing.",
+          "vi": "Các nhà khoa học đang tìm hiểu vì sao dòng sông thay đổi."
+        }
+      ],
+      "distractors": [
+        "decorate",
+        "entertain",
+        "recommend"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "investigate",
+      "topics": [
+        "p4-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-involved",
+      "word": "involved",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-17",
+      "sense": {
+        "vi": "có tham gia; liên quan",
+        "def_en": "taking part in an activity or connected with a situation"
+      },
+      "phrase": {
+        "en": "be involved in something",
+        "vi": "tham gia vào việc gì"
+      },
+      "examples": [
+        {
+          "en": "Several students were involved in organizing the event.",
+          "vi": "Một số học sinh đã tham gia tổ chức sự kiện."
+        },
+        {
+          "en": "Everyone involved in the project shared ideas.",
+          "vi": "Tất cả những người tham gia dự án đều chia sẻ ý tưởng."
+        }
+      ],
+      "distractors": [
+        "distant",
+        "empty",
+        "nervous"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "involved",
+      "topics": [
+        "p4-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-iron",
+      "word": "iron",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-17",
+      "sense": {
+        "vi": "sắt",
+        "def_en": "a strong, hard metal used to make many objects"
+      },
+      "phrase": {
+        "en": "made of iron",
+        "vi": "được làm bằng sắt"
+      },
+      "examples": [
+        {
+          "en": "The old gate is made of iron.",
+          "vi": "Cánh cổng cũ được làm bằng sắt."
+        },
+        {
+          "en": "Iron is used in buildings, tools, and machines.",
+          "vi": "Sắt được sử dụng trong các tòa nhà, dụng cụ và máy móc."
+        }
+      ],
+      "distractors": [
+        "cotton",
+        "rubber",
+        "wooden"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "iron",
+      "topics": [
+        "p4-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-issue",
+      "word": "issue",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-17",
+      "sense": {
+        "vi": "vấn đề; chủ đề cần thảo luận",
+        "def_en": "an important subject or problem that people discuss"
+      },
+      "phrase": {
+        "en": "discuss an issue",
+        "vi": "thảo luận một vấn đề"
+      },
+      "examples": [
+        {
+          "en": "The meeting focused on an important issue.",
+          "vi": "Cuộc họp tập trung vào một vấn đề quan trọng."
+        },
+        {
+          "en": "Students discussed the issue of plastic waste.",
+          "vi": "Học sinh thảo luận về vấn đề rác thải nhựa."
+        }
+      ],
+      "distractors": [
+        "journey",
+        "ingredient",
+        "method"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "issue",
+      "topics": [
+        "p4-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-journal",
+      "word": "journal",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-17",
+      "sense": {
+        "vi": "nhật ký; tạp chí chuyên ngành",
+        "def_en": "a magazine or a record of events and thoughts"
+      },
+      "phrase": {
+        "en": "keep a journal",
+        "vi": "viết nhật ký"
+      },
+      "examples": [
+        {
+          "en": "She writes in her journal every evening.",
+          "vi": "Cô ấy viết nhật ký mỗi tối."
+        },
+        {
+          "en": "The research was published in a science journal.",
+          "vi": "Nghiên cứu được đăng trên một tạp chí khoa học."
+        }
+      ],
+      "distractors": [
+        "ladder",
+        "wallet",
+        "engine"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "journal",
+      "topics": [
+        "p4-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-judge",
+      "word": "judge",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-17",
+      "sense": {
+        "vi": "thẩm phán; người xét xử",
+        "def_en": "a person in a court who makes decisions about legal cases"
+      },
+      "phrase": {
+        "en": "a court judge",
+        "vi": "một thẩm phán"
+      },
+      "examples": [
+        {
+          "en": "The judge listened carefully to both sides.",
+          "vi": "Thẩm phán lắng nghe cẩn thận cả hai phía."
+        },
+        {
+          "en": "A judge must consider the evidence before making a decision.",
+          "vi": "Thẩm phán phải xem xét bằng chứng trước khi đưa ra quyết định."
+        }
+      ],
+      "distractors": [
+        "passenger",
+        "scientist",
+        "cashier"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "judge",
+      "topics": [
+        "p4-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-keen",
+      "word": "keen",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-17",
+      "sense": {
+        "vi": "rất thích; nhiệt tình",
+        "def_en": "very interested in or enthusiastic about something"
+      },
+      "phrase": {
+        "en": "keen on something",
+        "vi": "rất thích điều gì"
+      },
+      "examples": [
+        {
+          "en": "My brother is keen on learning new languages.",
+          "vi": "Anh trai tôi rất thích học ngôn ngữ mới."
+        },
+        {
+          "en": "She is keen to join the school photography club.",
+          "vi": "Cô ấy rất muốn tham gia câu lạc bộ nhiếp ảnh của trường."
+        }
+      ],
+      "distractors": [
+        "silent",
+        "narrow",
+        "usual"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "keen",
+      "topics": [
+        "p4-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-keyboard",
+      "word": "keyboard",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-17",
+      "sense": {
+        "vi": "bàn phím",
+        "def_en": "the set of keys used to type on a computer"
+      },
+      "phrase": {
+        "en": "computer keyboard",
+        "vi": "bàn phím máy tính"
+      },
+      "examples": [
+        {
+          "en": "My keyboard is easy to use.",
+          "vi": "Bàn phím máy tính của tôi rất dễ sử dụng."
+        },
+        {
+          "en": "He cleaned the keyboard before starting work.",
+          "vi": "Anh ấy lau bàn phím trước khi bắt đầu làm việc."
+        }
+      ],
+      "distractors": [
+        "screen",
+        "printer",
+        "speaker"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "keyboard",
+      "topics": [
+        "p4-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-kick",
+      "word": "kick",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-17",
+      "sense": {
+        "vi": "đá; sút",
+        "def_en": "to hit something with your foot"
+      },
+      "phrase": {
+        "en": "kick a ball",
+        "vi": "đá một quả bóng"
+      },
+      "examples": [
+        {
+          "en": "She kicked the ball towards her teammate.",
+          "vi": "Cô ấy đá quả bóng về phía đồng đội."
+        },
+        {
+          "en": "Please do not kick the door when it is stuck.",
+          "vi": "Đừng đá vào cửa khi nó bị kẹt."
+        }
+      ],
+      "distractors": [
+        "throw",
+        "lift",
+        "fold"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "kick",
+      "topics": [
+        "p4-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-label",
+      "word": "label",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-17",
+      "sense": {
+        "vi": "nhãn; nhãn dán",
+        "def_en": "a small piece of information attached to an object"
+      },
+      "phrase": {
+        "en": "read the label",
+        "vi": "đọc nhãn"
+      },
+      "examples": [
+        {
+          "en": "Always read the label before using the product.",
+          "vi": "Luôn đọc nhãn trước khi sử dụng sản phẩm."
+        },
+        {
+          "en": "The label shows the product's name and ingredients.",
+          "vi": "Nhãn ghi tên và thành phần của sản phẩm."
+        }
+      ],
+      "distractors": [
+        "handle",
+        "button",
+        "border"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "label",
+      "topics": [
+        "p4-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-laboratory",
+      "word": "laboratory",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-17",
+      "sense": {
+        "vi": "phòng thí nghiệm",
+        "def_en": "a room or building where scientific tests and research are done"
+      },
+      "phrase": {
+        "en": "in a laboratory",
+        "vi": "đọc nhãn"
+      },
+      "examples": [
+        {
+          "en": "The students carried out the experiment in a laboratory.",
+          "vi": "Các học sinh tiến hành thí nghiệm trong phòng thí nghiệm."
+        },
+        {
+          "en": "The laboratory has special equipment for testing water.",
+          "vi": "Phòng thí nghiệm có thiết bị chuyên dụng để kiểm tra nước."
+        }
+      ],
+      "distractors": [
+        "library",
+        "stadium",
+        "warehouse"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "laboratory",
+      "topics": [
+        "p4-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
