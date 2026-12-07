@@ -59,8 +59,8 @@
       ],
       "distractors": [
         "private",
-        "public",
-        "usual"
+        "confidential",
+        "hidden"
       ],
       "status": "draft",
       "icon": "📗",
@@ -98,9 +98,9 @@
         }
       ],
       "distractors": [
-        "manager",
-        "customer",
-        "visitor"
+        "administrator",
+        "clerk",
+        "assistant"
       ],
       "status": "draft",
       "icon": "📗",
@@ -178,9 +178,9 @@
         }
       ],
       "distractors": [
-        "reason",
-        "sound",
-        "choice"
+        "feeling",
+        "awareness",
+        "meaning"
       ],
       "status": "draft",
       "icon": "📗",
@@ -258,9 +258,9 @@
         }
       ],
       "distractors": [
-        "single",
-        "piece",
-        "group"
+        "sequence",
+        "collection",
+        "set"
       ],
       "status": "draft",
       "icon": "📗",
@@ -378,9 +378,9 @@
         }
       ],
       "distractors": [
-        "product",
-        "price",
-        "building"
+        "assistance",
+        "support",
+        "maintenance"
       ],
       "status": "draft",
       "icon": "📗",
@@ -582,9 +582,9 @@
         }
       ],
       "distractors": [
-        "bowl",
-        "box",
-        "shelf"
+        "page",
+        "layer",
+        "leaf"
       ],
       "status": "draft",
       "icon": "📗",
@@ -622,9 +622,9 @@
         }
       ],
       "distractors": [
-        "train",
-        "truck",
-        "plane"
+        "vessel",
+        "boat",
+        "ferry"
       ],
       "status": "draft",
       "icon": "📗",
@@ -782,9 +782,9 @@
         }
       ],
       "distractors": [
-        "middle",
-        "centre",
-        "top"
+        "edge",
+        "part",
+        "end"
       ],
       "status": "draft",
       "icon": "📗",
@@ -822,9 +822,9 @@
         }
       ],
       "distractors": [
-        "letter",
-        "ticket",
-        "map"
+        "symbol",
+        "signal",
+        "notice"
       ],
       "status": "draft",
       "icon": "📗",
