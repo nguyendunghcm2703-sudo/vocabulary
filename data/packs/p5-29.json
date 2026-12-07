@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p5-29",
+    "dot": 5,
+    "title_vi": "Cảm xúc, xã hội và những khái niệm",
+    "title_en": "Feelings, society & concepts",
+    "words": [
+      "w-accuse",
+      "w-aggressive",
+      "w-beg",
+      "w-blind",
+      "w-defence",
+      "w-depressed",
+      "w-depressing",
+      "w-desperate",
+      "w-heaven",
+      "w-holy",
+      "w-hunting",
+      "w-infection",
+      "w-lord",
+      "w-nightmare",
+      "w-pension1",
+      "w-pregnant",
+      "w-scream",
+      "w-swear",
+      "w-threat",
+      "w-threaten"
+    ],
+    "theme": {
+      "h": 290,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-accuse",
+      "word": "accuse",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-29",
+      "sense": {
+        "vi": "buộc tội; cáo buộc",
+        "def_en": "to say that someone has done something wrong or illegal"
+      },
+      "phrase": {
+        "en": "accuse someone of something",
+        "vi": "buộc tội ai về việc gì"
+      },
+      "examples": [
+        {
+          "en": "They accused the company of hiding important information.",
+          "vi": "Họ cáo buộc công ty che giấu thông tin quan trọng."
+        },
+        {
+          "en": "It is unfair to accuse someone without checking the facts.",
+          "vi": "Thật không công bằng khi buộc tội ai đó mà chưa kiểm tra sự thật."
+        }
+      ],
+      "distractors": [
+        "praise",
+        "forgive",
+        "recommend"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "accuse",
+      "topics": [
+        "p5-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-aggressive",
+      "word": "aggressive",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-29",
+      "sense": {
+        "vi": "hung hăng; quyết liệt",
+        "def_en": "behaving in an angry or forceful way; strongly competitive"
+      },
+      "phrase": {
+        "en": "an aggressive approach",
+        "vi": "cách tiếp cận quyết liệt"
+      },
+      "examples": [
+        {
+          "en": "The team used an aggressive strategy in the second half.",
+          "vi": "Đội đã sử dụng chiến thuật quyết liệt trong hiệp hai."
+        },
+        {
+          "en": "Some plants are aggressive and spread very quickly.",
+          "vi": "Một số loài cây phát triển lấn át và lan rất nhanh."
+        }
+      ],
+      "distractors": [
+        "gentle",
+        "passive",
+        "cautious"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "aggressive",
+      "topics": [
+        "p5-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-beg",
+      "word": "beg",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-29",
+      "sense": {
+        "vi": "van nài; cầu xin",
+        "def_en": "to ask for something very strongly, especially when you cannot make someone agree"
+      },
+      "phrase": {
+        "en": "beg for help",
+        "vi": "cầu xin sự giúp đỡ"
+      },
+      "examples": [
+        {
+          "en": "The child began to beg for another story.",
+          "vi": "Đứa trẻ bắt đầu nài nỉ được nghe thêm một câu chuyện."
+        },
+        {
+          "en": "I had to beg them to give me one more day.",
+          "vi": "Tôi đã phải năn nỉ họ cho tôi thêm một ngày."
+        }
+      ],
+      "distractors": [
+        "offer",
+        "refuse",
+        "demand"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "beg",
+      "topics": [
+        "p5-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-blind",
+      "word": "blind",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-29",
+      "sense": {
+        "vi": "mù; không nhìn thấy",
+        "def_en": "unable to see; unable to notice or understand something clearly"
+      },
+      "phrase": {
+        "en": "blind to the facts",
+        "vi": "không nhận ra sự thật"
+      },
+      "examples": [
+        {
+          "en": "He has been blind since birth.",
+          "vi": "Anh ấy bị mù bẩm sinh."
+        },
+        {
+          "en": "We should not be blind to the needs of others.",
+          "vi": "Chúng ta không nên làm ngơ trước nhu cầu của người khác."
+        }
+      ],
+      "distractors": [
+        "deaf",
+        "aware",
+        "careful"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "blind",
+      "topics": [
+        "p5-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-defence",
+      "word": "defence",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-29",
+      "sense": {
+        "vi": "sự bảo vệ; phòng thủ",
+        "def_en": "the act of protecting someone or something from attack or harm"
+      },
+      "phrase": {
+        "en": "in defence of",
+        "vi": "để bảo vệ; bênh vực"
+      },
+      "examples": [
+        {
+          "en": "She spoke in defence of her colleague.",
+          "vi": "Cô ấy lên tiếng bênh vực đồng nghiệp."
+        },
+        {
+          "en": "The town invested in flood defence systems.",
+          "vi": "Thị trấn đầu tư vào các hệ thống phòng chống lũ."
+        }
+      ],
+      "distractors": [
+        "attack",
+        "offence",
+        "criticism"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "defence",
+      "topics": [
+        "p5-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-depressed",
+      "word": "depressed",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-29",
+      "sense": {
+        "vi": "buồn chán; chán nản",
+        "def_en": "unhappy and without hope for a period of time"
+      },
+      "phrase": {
+        "en": "feel depressed",
+        "vi": "cảm thấy chán nản"
+      },
+      "examples": [
+        {
+          "en": "He felt depressed after moving away from his friends.",
+          "vi": "Anh ấy cảm thấy buồn chán sau khi chuyển đi xa bạn bè."
+        },
+        {
+          "en": "The long period of rain left many people feeling depressed.",
+          "vi": "Đợt mưa kéo dài khiến nhiều người cảm thấy uể oải, buồn bã."
+        }
+      ],
+      "distractors": [
+        "cheerful",
+        "excited",
+        "confident"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "depressed",
+      "topics": [
+        "p5-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-depressing",
+      "word": "depressing",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-29",
+      "sense": {
+        "vi": "gây buồn chán; ảm đạm",
+        "def_en": "making you feel unhappy or without hope"
+      },
+      "phrase": {
+        "en": "depressing news",
+        "vi": "tin tức ảm đạm"
+      },
+      "examples": [
+        {
+          "en": "The weather has been rather depressing this week.",
+          "vi": "Thời tiết tuần này khá ảm đạm."
+        },
+        {
+          "en": "It was a depressing report about the decline of local services.",
+          "vi": "Đó là một bản báo cáo ảm đạm về sự suy giảm của các dịch vụ địa phương."
+        }
+      ],
+      "distractors": [
+        "encouraging",
+        "amusing",
+        "delightful"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "depressing",
+      "topics": [
+        "p5-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-desperate",
+      "word": "desperate",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-29",
+      "sense": {
+        "vi": "tuyệt vọng; rất cần",
+        "def_en": "feeling that you have no hope and are ready to do anything to change a situation"
+      },
+      "phrase": {
+        "en": "a desperate need",
+        "vi": "nhu cầu cấp thiết"
+      },
+      "examples": [
+        {
+          "en": "The team was desperate to find a solution before Friday.",
+          "vi": "Nhóm rất cần tìm ra giải pháp trước thứ Sáu."
+        },
+        {
+          "en": "They made one last, desperate attempt to contact the office.",
+          "vi": "Họ thực hiện nỗ lực cuối cùng trong tình thế cấp bách để liên hệ văn phòng."
+        }
+      ],
+      "distractors": [
+        "relaxed",
+        "satisfied",
+        "unconcerned"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "desperate",
+      "topics": [
+        "p5-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-heaven",
+      "word": "heaven",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-29",
+      "sense": {
+        "vi": "thiên đường; cõi trời",
+        "def_en": "a place believed to be perfect and where some people believe God lives"
+      },
+      "phrase": {
+        "en": "a taste of heaven",
+        "vi": "cảm giác tuyệt vời như thiên đường"
+      },
+      "examples": [
+        {
+          "en": "The view from the mountain felt like heaven.",
+          "vi": "Khung cảnh từ trên núi đẹp tựa thiên đường."
+        },
+        {
+          "en": "In the story, the characters hope to reach heaven.",
+          "vi": "Trong câu chuyện, các nhân vật hy vọng được lên thiên đường."
+        }
+      ],
+      "distractors": [
+        "earth",
+        "desert",
+        "basement"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "heaven",
+      "topics": [
+        "p5-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-holy",
+      "word": "holy",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-29",
+      "sense": {
+        "vi": "thiêng liêng; thánh",
+        "def_en": "connected with God or a religion and treated with great respect"
+      },
+      "phrase": {
+        "en": "a holy place",
+        "vi": "nơi linh thiêng"
+      },
+      "examples": [
+        {
+          "en": "Many visitors regard the temple as a holy place.",
+          "vi": "Nhiều du khách xem ngôi đền là một nơi linh thiêng."
+        },
+        {
+          "en": "The book is considered holy by members of the community.",
+          "vi": "Cuốn sách được các thành viên cộng đồng xem là sách thánh."
+        }
+      ],
+      "distractors": [
+        "ordinary",
+        "secular",
+        "everyday"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "holy",
+      "topics": [
+        "p5-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hunting",
+      "word": "hunting",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-29",
+      "sense": {
+        "vi": "việc săn bắn",
+        "def_en": "the activity of chasing and killing wild animals, often for food or sport"
+      },
+      "phrase": {
+        "en": "fox hunting",
+        "vi": "việc săn cáo"
+      },
+      "examples": [
+        {
+          "en": "The area has strict rules about hunting.",
+          "vi": "Khu vực này có những quy định nghiêm ngặt về săn bắn."
+        },
+        {
+          "en": "The documentary examines the history of whale hunting.",
+          "vi": "Bộ phim tài liệu tìm hiểu lịch sử săn bắt cá voi."
+        }
+      ],
+      "distractors": [
+        "farming",
+        "gardening",
+        "fishing"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "hunting",
+      "topics": [
+        "p5-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-infection",
+      "word": "infection",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-29",
+      "sense": {
+        "vi": "sự nhiễm trùng; sự lây nhiễm",
+        "def_en": "a condition in which harmful microorganisms enter the body and cause illness"
+      },
+      "phrase": {
+        "en": "ear infection",
+        "vi": "nhiễm trùng tai"
+      },
+      "examples": [
+        {
+          "en": "The doctor checked whether the cut had caused an infection.",
+          "vi": "Bác sĩ kiểm tra xem vết cắt có gây nhiễm trùng hay không."
+        },
+        {
+          "en": "Good hygiene can help prevent the spread of infection.",
+          "vi": "Vệ sinh tốt có thể giúp ngăn ngừa sự lây lan của bệnh nhiễm trùng."
+        }
+      ],
+      "distractors": [
+        "recovery",
+        "immunity",
+        "nutrition"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "infection",
+      "topics": [
+        "p5-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lord",
+      "word": "lord",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-29",
+      "sense": {
+        "vi": "lãnh chúa; quý ngài",
+        "def_en": "a man who has a high rank in the British nobility; a title used for some men"
+      },
+      "phrase": {
+        "en": "Lord Byron",
+        "vi": "Ngài Byron"
+      },
+      "examples": [
+        {
+          "en": "The old house once belonged to a local lord.",
+          "vi": "Ngôi nhà cổ từng thuộc về một lãnh chúa địa phương."
+        },
+        {
+          "en": "In the novel, the lord owns most of the surrounding land.",
+          "vi": "Trong tiểu thuyết, vị lãnh chúa sở hữu phần lớn đất đai xung quanh."
+        }
+      ],
+      "distractors": [
+        "servant",
+        "tenant",
+        "visitor"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "lord",
+      "topics": [
+        "p5-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-nightmare",
+      "word": "nightmare",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-29",
+      "sense": {
+        "vi": "ác mộng; trải nghiệm rất tồi tệ",
+        "def_en": "a frightening dream; an extremely unpleasant experience"
+      },
+      "phrase": {
+        "en": "have a nightmare",
+        "vi": "gặp ác mộng"
+      },
+      "examples": [
+        {
+          "en": "I had a nightmare about missing my train.",
+          "vi": "Tôi gặp ác mộng về việc lỡ chuyến tàu."
+        },
+        {
+          "en": "Finding a parking space in the city can be a nightmare.",
+          "vi": "Tìm chỗ đỗ xe trong thành phố có thể là một trải nghiệm cực kỳ khó chịu."
+        }
+      ],
+      "distractors": [
+        "daydream",
+        "pleasure",
+        "celebration"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "nightmare",
+      "topics": [
+        "p5-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pension1",
+      "word": "pension1",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-29",
+      "sense": {
+        "vi": "lương hưu; tiền hưu trí",
+        "def_en": "a regular payment made to someone after they have stopped working"
+      },
+      "phrase": {
+        "en": "receive a pension",
+        "vi": "nhận lương hưu"
+      },
+      "examples": [
+        {
+          "en": "Her father receives a pension after forty years of work.",
+          "vi": "Cha cô ấy nhận lương hưu sau bốn mươi năm làm việc."
+        },
+        {
+          "en": "The company offers a pension scheme to its employees.",
+          "vi": "Công ty cung cấp chương trình hưu trí cho nhân viên."
+        }
+      ],
+      "distractors": [
+        "salary",
+        "bonus",
+        "allowance"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pension",
+      "topics": [
+        "p5-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pregnant",
+      "word": "pregnant",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-29",
+      "sense": {
+        "vi": "mang thai; có thai",
+        "def_en": "having a baby developing inside the body"
+      },
+      "phrase": {
+        "en": "be pregnant",
+        "vi": "đang mang thai"
+      },
+      "examples": [
+        {
+          "en": "Her sister is pregnant with her first child.",
+          "vi": "Chị gái cô ấy đang mang thai đứa con đầu lòng."
+        },
+        {
+          "en": "The clinic offers advice to pregnant women.",
+          "vi": "Phòng khám cung cấp tư vấn cho phụ nữ mang thai."
+        }
+      ],
+      "distractors": [
+        "single",
+        "retired",
+        "unwell"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pregnant",
+      "topics": [
+        "p5-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-scream",
+      "word": "scream",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-29",
+      "sense": {
+        "vi": "尖叫; hét lên",
+        "def_en": "to make a loud, high sound because you are frightened, excited or in pain"
+      },
+      "phrase": {
+        "en": "scream with excitement",
+        "vi": "尖叫 vì phấn khích"
+      },
+      "examples": [
+        {
+          "en": "The fans began to scream with excitement when the band appeared.",
+          "vi": "Người hâm mộ bắt đầu hét lên phấn khích khi ban nhạc xuất hiện."
+        },
+        {
+          "en": "She screamed when she saw the surprise party.",
+          "vi": "Cô ấy hét lên khi nhìn thấy bữa tiệc bất ngờ."
+        }
+      ],
+      "distractors": [
+        "whisper",
+        "murmur",
+        "hum"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "scream",
+      "topics": [
+        "p5-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-swear",
+      "word": "swear",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-29",
+      "sense": {
+        "vi": "thề; cam đoan; chửi thề",
+        "def_en": "to make a serious promise; to use rude or offensive language"
+      },
+      "phrase": {
+        "en": "swear an oath",
+        "vi": "tuyên thệ"
+      },
+      "examples": [
+        {
+          "en": "He had to swear an oath before taking office.",
+          "vi": "Ông ấy phải tuyên thệ trước khi nhậm chức."
+        },
+        {
+          "en": "I swear I put the keys on the table.",
+          "vi": "Tôi thề là đã đặt chìa khóa lên bàn."
+        }
+      ],
+      "distractors": [
+        "deny",
+        "guess",
+        "suggest"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "swear",
+      "topics": [
+        "p5-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-threat",
+      "word": "threat",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-29",
+      "sense": {
+        "vi": "mối đe dọa; nguy cơ",
+        "def_en": "a statement or situation suggesting that someone or something may cause harm or danger"
+      },
+      "phrase": {
+        "en": "pose a threat",
+        "vi": "gây ra mối đe dọa"
+      },
+      "examples": [
+        {
+          "en": "Rising sea levels pose a threat to coastal communities.",
+          "vi": "Mực nước biển dâng cao gây ra mối đe dọa cho các cộng đồng ven biển."
+        },
+        {
+          "en": "The company said the change was not a threat to jobs.",
+          "vi": "Công ty cho biết sự thay đổi đó không đe dọa việc làm."
+        }
+      ],
+      "distractors": [
+        "benefit",
+        "promise",
+        "solution"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "threat",
+      "topics": [
+        "p5-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-threaten",
+      "word": "threaten",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-29",
+      "sense": {
+        "vi": "đe dọa; có nguy cơ",
+        "def_en": "to say that you may hurt someone or cause trouble; to be likely to cause damage"
+      },
+      "phrase": {
+        "en": "threaten to leave",
+        "vi": "đe dọa sẽ rời đi"
+      },
+      "examples": [
+        {
+          "en": "The storm threatens to disrupt flights this evening.",
+          "vi": "Cơn bão có nguy cơ làm gián đoạn các chuyến bay tối nay."
+        },
+        {
+          "en": "He threatened to cancel the agreement if the terms changed.",
+          "vi": "Anh ấy đe dọa hủy thỏa thuận nếu các điều khoản thay đổi."
+        }
+      ],
+      "distractors": [
+        "protect",
+        "reassure",
+        "support"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "threaten",
+      "topics": [
+        "p5-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
