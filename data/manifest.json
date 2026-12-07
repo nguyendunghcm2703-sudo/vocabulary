@@ -2729,7 +2729,41 @@
       },
       "file": "packs/p3-37.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-38",
+      "dot": 3,
+      "title_vi": "Công việc, giao tiếp và cuộc sống",
+      "title_en": "Work, Communication & Daily Life",
+      "words": [
+        "w-repair",
+        "w-replace",
+        "w-reply",
+        "w-reporter",
+        "w-request",
+        "w-research",
+        "w-researcher",
+        "w-respond",
+        "w-response",
+        "w-rest",
+        "w-review",
+        "w-ring",
+        "w-rise",
+        "w-rock",
+        "w-role",
+        "w-roof",
+        "w-round",
+        "w-route",
+        "w-rubbish",
+        "w-rude"
+      ],
+      "theme": {
+        "h": 160,
+        "e": "📗"
+      },
+      "file": "packs/p3-38.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1479
+  "total_words": 1499
 }
