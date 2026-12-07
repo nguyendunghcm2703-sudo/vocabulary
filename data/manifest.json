@@ -2525,6 +2525,40 @@
       },
       "file": "packs/p3-31.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-32",
+      "dot": 3,
+      "title_vi": "Giao tiếp và thế giới xung quanh",
+      "title_en": "Communication & The World Around Us",
+      "words": [
+        "w-neck",
+        "w-neither",
+        "w-nervous",
+        "w-network",
+        "w-noise",
+        "w-noisy",
+        "w-none",
+        "w-normal",
+        "w-normally",
+        "w-notice",
+        "w-novel",
+        "w-nowhere",
+        "w-nut",
+        "w-ocean",
+        "w-offer",
+        "w-officer",
+        "w-oil",
+        "w-onto",
+        "w-opportunity",
+        "w-option"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-32.json",
+      "word_count": 20
     }
   ],
   "total_words": 1159
