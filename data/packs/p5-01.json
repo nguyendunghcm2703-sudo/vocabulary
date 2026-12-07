@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p5-01",
+    "dot": 5,
+    "title_vi": "Thay đổi, tiến bộ và tổ chức",
+    "title_en": "Change, progress & organization",
+    "words": [
+      "w-abandon",
+      "w-absolute",
+      "w-acceptable",
+      "w-accompany",
+      "w-accurate",
+      "w-acknowledge",
+      "w-acquire",
+      "w-actual",
+      "w-adapt",
+      "w-additional",
+      "w-administration",
+      "w-adopt",
+      "w-advance",
+      "w-affair",
+      "w-afterwards",
+      "w-agency",
+      "w-agenda",
+      "w-aid",
+      "w-aircraft",
+      "w-alter"
+    ],
+    "theme": {
+      "h": 265,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-abandon",
+      "word": "abandon",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-01",
+      "sense": {
+        "vi": "từ bỏ; bỏ lại",
+        "def_en": "To leave a person, place, or activity permanently or stop supporting it."
+      },
+      "phrase": {
+        "en": "abandon a plan",
+        "vi": "từ bỏ một kế hoạch"
+      },
+      "examples": [
+        {
+          "en": "They had to abandon the plan because it was too expensive.",
+          "vi": "Họ buộc phải từ bỏ kế hoạch vì nó quá tốn kém."
+        },
+        {
+          "en": "She decided not to abandon her studies.",
+          "vi": "Cô ấy quyết định không bỏ dở việc học."
+        }
+      ],
+      "distractors": [
+        "continue",
+        "develop",
+        "arrange"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "abandon",
+      "topics": [
+        "p5-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-absolute",
+      "word": "absolute",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-01",
+      "sense": {
+        "vi": "hoàn toàn; tuyệt đối",
+        "def_en": "Complete and not limited in any way."
+      },
+      "phrase": {
+        "en": "absolute confidence",
+        "vi": "sự tin tưởng tuyệt đối"
+      },
+      "examples": [
+        {
+          "en": "You need absolute confidence in the information before sharing it.",
+          "vi": "Bạn cần hoàn toàn tin tưởng thông tin trước khi chia sẻ."
+        },
+        {
+          "en": "The rules are not absolute and may change.",
+          "vi": "Các quy tắc không mang tính tuyệt đối và có thể thay đổi."
+        }
+      ],
+      "distractors": [
+        "partial",
+        "uncertain",
+        "ordinary"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "absolute",
+      "topics": [
+        "p5-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-acceptable",
+      "word": "acceptable",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-01",
+      "sense": {
+        "vi": "có thể chấp nhận được",
+        "def_en": "Good enough or suitable for a particular purpose."
+      },
+      "phrase": {
+        "en": "acceptable standard",
+        "vi": "tiêu chuẩn có thể chấp nhận"
+      },
+      "examples": [
+        {
+          "en": "The quality of the work is acceptable for a first attempt.",
+          "vi": "Chất lượng công việc có thể chấp nhận được đối với lần thử đầu tiên."
+        },
+        {
+          "en": "We need to find an acceptable solution for everyone.",
+          "vi": "Chúng ta cần tìm một giải pháp mà mọi người đều có thể chấp nhận."
+        }
+      ],
+      "distractors": [
+        "unusual",
+        "impossible",
+        "unfair"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "acceptable",
+      "topics": [
+        "p5-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-accompany",
+      "word": "accompany",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-01",
+      "sense": {
+        "vi": "đi cùng; đi kèm",
+        "def_en": "To go somewhere with someone, or to exist together with something."
+      },
+      "phrase": {
+        "en": "accompany someone to a place",
+        "vi": "đi cùng ai đến đâu"
+      },
+      "examples": [
+        {
+          "en": "My colleague accompanied me to the meeting.",
+          "vi": "Đồng nghiệp đi cùng tôi đến cuộc họp."
+        },
+        {
+          "en": "The meal is accompanied by a fresh salad.",
+          "vi": "Bữa ăn được dùng kèm với món salad tươi."
+        }
+      ],
+      "distractors": [
+        "avoid",
+        "replace",
+        "separate"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "accompany",
+      "topics": [
+        "p5-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-accurate",
+      "word": "accurate",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-01",
+      "sense": {
+        "vi": "chính xác",
+        "def_en": "Correct and without mistakes."
+      },
+      "phrase": {
+        "en": "accurate information",
+        "vi": "thông tin chính xác"
+      },
+      "examples": [
+        {
+          "en": "Please make sure the figures are accurate.",
+          "vi": "Vui lòng đảm bảo các số liệu chính xác."
+        },
+        {
+          "en": "The report gives an accurate picture of the situation.",
+          "vi": "Bản báo cáo phản ánh chính xác tình hình."
+        }
+      ],
+      "distractors": [
+        "approximate",
+        "confusing",
+        "ordinary"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "accurate",
+      "topics": [
+        "p5-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-acknowledge",
+      "word": "acknowledge",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-01",
+      "sense": {
+        "vi": "công nhận; thừa nhận",
+        "def_en": "To accept or admit that something is true or that someone has done something."
+      },
+      "phrase": {
+        "en": "acknowledge a mistake",
+        "vi": "thừa nhận lỗi"
+      },
+      "examples": [
+        {
+          "en": "He acknowledged his mistake and corrected it.",
+          "vi": "Anh ấy thừa nhận lỗi và sửa lại."
+        },
+        {
+          "en": "The school acknowledged the students' hard work.",
+          "vi": "Nhà trường ghi nhận sự nỗ lực của học sinh."
+        }
+      ],
+      "distractors": [
+        "ignore",
+        "prevent",
+        "refuse"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "acknowledge",
+      "topics": [
+        "p5-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-acquire",
+      "word": "acquire",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-01",
+      "sense": {
+        "vi": "đạt được; có được; tiếp thu",
+        "def_en": "To get or learn something through effort or experience."
+      },
+      "phrase": {
+        "en": "acquire a skill",
+        "vi": "tiếp thu một kỹ năng"
+      },
+      "examples": [
+        {
+          "en": "You can acquire useful skills through regular practice.",
+          "vi": "Bạn có thể tiếp thu những kỹ năng hữu ích thông qua luyện tập thường xuyên."
+        },
+        {
+          "en": "The company hopes to acquire new customers.",
+          "vi": "Công ty hy vọng có thêm khách hàng mới."
+        }
+      ],
+      "distractors": [
+        "lose",
+        "lend",
+        "remove"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "acquire",
+      "topics": [
+        "p5-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-actual",
+      "word": "actual",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-01",
+      "sense": {
+        "vi": "thực tế; thực sự",
+        "def_en": "Existing in fact, rather than being imagined or expected."
+      },
+      "phrase": {
+        "en": "actual cost",
+        "vi": "chi phí thực tế"
+      },
+      "examples": [
+        {
+          "en": "The actual cost was lower than our estimate.",
+          "vi": "Chi phí thực tế thấp hơn ước tính của chúng tôi."
+        },
+        {
+          "en": "I want to know what actually happened.",
+          "vi": "Tôi muốn biết điều gì thực sự đã xảy ra."
+        }
+      ],
+      "distractors": [
+        "possible",
+        "usual",
+        "future"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "actual",
+      "topics": [
+        "p5-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-adapt",
+      "word": "adapt",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-01",
+      "sense": {
+        "vi": "thích nghi; điều chỉnh",
+        "def_en": "To change something or yourself so that it suits a new situation."
+      },
+      "phrase": {
+        "en": "adapt to change",
+        "vi": "thích nghi với sự thay đổi"
+      },
+      "examples": [
+        {
+          "en": "It takes time to adapt to a new working environment.",
+          "vi": "Cần thời gian để thích nghi với môi trường làm việc mới."
+        },
+        {
+          "en": "We adapted the lesson for younger learners.",
+          "vi": "Chúng tôi điều chỉnh bài học cho những người học nhỏ tuổi hơn."
+        }
+      ],
+      "distractors": [
+        "repeat",
+        "refuse",
+        "remove"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "adapt",
+      "topics": [
+        "p5-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-additional",
+      "word": "additional",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-01",
+      "sense": {
+        "vi": "bổ sung; thêm",
+        "def_en": "Extra, or added to what is already present."
+      },
+      "phrase": {
+        "en": "additional information",
+        "vi": "thông tin bổ sung"
+      },
+      "examples": [
+        {
+          "en": "Please contact us if you need additional information.",
+          "vi": "Vui lòng liên hệ nếu bạn cần thêm thông tin."
+        },
+        {
+          "en": "The course includes additional reading materials.",
+          "vi": "Khóa học có thêm tài liệu đọc bổ sung."
+        }
+      ],
+      "distractors": [
+        "original",
+        "previous",
+        "basic"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "additional",
+      "topics": [
+        "p5-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-administration",
+      "word": "administration",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-01",
+      "sense": {
+        "vi": "sự quản lý; bộ phận hành chính",
+        "def_en": "The process of managing an organization, or the people who do this work."
+      },
+      "phrase": {
+        "en": "school administration",
+        "vi": "ban quản lý nhà trường"
+      },
+      "examples": [
+        {
+          "en": "The administration announced changes to the timetable.",
+          "vi": "Ban quản lý thông báo những thay đổi trong thời khóa biểu."
+        },
+        {
+          "en": "She works in the university administration.",
+          "vi": "Cô ấy làm việc trong bộ phận hành chính của trường đại học."
+        }
+      ],
+      "distractors": [
+        "celebration",
+        "competition",
+        "education"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "administration",
+      "topics": [
+        "p5-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-adopt",
+      "word": "adopt",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-01",
+      "sense": {
+        "vi": "chấp nhận và sử dụng; nhận nuôi",
+        "def_en": "To start using a particular idea or method, or to take a child into your family permanently."
+      },
+      "phrase": {
+        "en": "adopt a new approach",
+        "vi": "áp dụng một cách tiếp cận mới"
+      },
+      "examples": [
+        {
+          "en": "The team decided to adopt a different approach.",
+          "vi": "Nhóm quyết định áp dụng một cách tiếp cận khác."
+        },
+        {
+          "en": "The couple hope to adopt a child.",
+          "vi": "Cặp đôi hy vọng nhận nuôi một đứa trẻ."
+        }
+      ],
+      "distractors": [
+        "reject",
+        "remove",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "adopt",
+      "topics": [
+        "p5-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-advance",
+      "word": "advance",
+      "pos": "n./v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-01",
+      "sense": {
+        "vi": "sự tiến bộ; tiến lên; thúc đẩy",
+        "def_en": "Progress or movement forward, or to move something forward."
+      },
+      "phrase": {
+        "en": "make an advance",
+        "vi": "có bước tiến"
+      },
+      "examples": [
+        {
+          "en": "Recent advances in technology have changed education.",
+          "vi": "Những tiến bộ gần đây trong công nghệ đã thay đổi giáo dục."
+        },
+        {
+          "en": "Our project is advancing more quickly than expected.",
+          "vi": "Dự án của chúng tôi đang tiến triển nhanh hơn dự kiến."
+        }
+      ],
+      "distractors": [
+        "delay",
+        "failure",
+        "return"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "advance",
+      "topics": [
+        "p5-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-affair",
+      "word": "affair",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-01",
+      "sense": {
+        "vi": "việc; vấn đề; sự kiện",
+        "def_en": "An event or situation, especially one that involves several people or is important."
+      },
+      "phrase": {
+        "en": "a public affair",
+        "vi": "vấn đề công chúng"
+      },
+      "examples": [
+        {
+          "en": "The event became an important public affair.",
+          "vi": "Sự kiện trở thành một vấn đề công chúng quan trọng."
+        },
+        {
+          "en": "I prefer to keep personal affairs private.",
+          "vi": "Tôi muốn giữ những chuyện cá nhân riêng tư."
+        }
+      ],
+      "distractors": [
+        "object",
+        "method",
+        "journey"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "affair",
+      "topics": [
+        "p5-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-afterwards",
+      "word": "afterwards",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-01",
+      "sense": {
+        "vi": "sau đó",
+        "def_en": "After the time or event that has just been mentioned."
+      },
+      "phrase": {
+        "en": "soon afterwards",
+        "vi": "ngay sau đó"
+      },
+      "examples": [
+        {
+          "en": "We had dinner and went for a walk afterwards.",
+          "vi": "Chúng tôi ăn tối rồi đi dạo sau đó."
+        },
+        {
+          "en": "She called me afterwards to explain the decision.",
+          "vi": "Sau đó cô ấy gọi cho tôi để giải thích quyết định."
+        }
+      ],
+      "distractors": [
+        "previously",
+        "meanwhile",
+        "instead"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "afterwards",
+      "topics": [
+        "p5-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-agency",
+      "word": "agency",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-01",
+      "sense": {
+        "vi": "cơ quan; công ty dịch vụ",
+        "def_en": "An organization that provides a particular service or represents other people."
+      },
+      "phrase": {
+        "en": "travel agency",
+        "vi": "đại lý du lịch"
+      },
+      "examples": [
+        {
+          "en": "We booked the holiday through a travel agency.",
+          "vi": "Chúng tôi đặt kỳ nghỉ thông qua một đại lý du lịch."
+        },
+        {
+          "en": "The agency helps people find work.",
+          "vi": "Cơ quan này giúp mọi người tìm việc làm."
+        }
+      ],
+      "distractors": [
+        "audience",
+        "factory",
+        "neighbourhood"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "agency",
+      "topics": [
+        "p5-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-agenda",
+      "word": "agenda",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-01",
+      "sense": {
+        "vi": "chương trình nghị sự; danh sách việc cần bàn",
+        "def_en": "A list of subjects to be discussed or tasks to be completed."
+      },
+      "phrase": {
+        "en": "meeting agenda",
+        "vi": "chương trình cuộc họp"
+      },
+      "examples": [
+        {
+          "en": "The first item on the agenda is the budget.",
+          "vi": "Mục đầu tiên trong chương trình họp là ngân sách."
+        },
+        {
+          "en": "Let's prepare an agenda before the discussion.",
+          "vi": "Hãy chuẩn bị chương trình trước buổi thảo luận."
+        }
+      ],
+      "distractors": [
+        "invitation",
+        "instruction",
+        "advertisement"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "agenda",
+      "topics": [
+        "p5-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-aid",
+      "word": "aid",
+      "pos": "n./v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-01",
+      "sense": {
+        "vi": "sự trợ giúp; giúp đỡ",
+        "def_en": "Help or support given to someone, or to provide such help."
+      },
+      "phrase": {
+        "en": "financial aid",
+        "vi": "hỗ trợ tài chính"
+      },
+      "examples": [
+        {
+          "en": "The school provides financial aid to some students.",
+          "vi": "Trường cung cấp hỗ trợ tài chính cho một số học sinh."
+        },
+        {
+          "en": "A map can aid visitors in finding their way.",
+          "vi": "Bản đồ có thể giúp du khách tìm đường."
+        }
+      ],
+      "distractors": [
+        "harm",
+        "risk",
+        "delay"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "aid",
+      "topics": [
+        "p5-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-aircraft",
+      "word": "aircraft",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-01",
+      "sense": {
+        "vi": "máy bay; phi cơ",
+        "def_en": "A vehicle that can fly and carries people or goods."
+      },
+      "phrase": {
+        "en": "passenger aircraft",
+        "vi": "máy bay chở khách"
+      },
+      "examples": [
+        {
+          "en": "The aircraft landed safely despite the strong wind.",
+          "vi": "Máy bay đã hạ cánh an toàn dù có gió mạnh."
+        },
+        {
+          "en": "Modern aircraft can travel long distances.",
+          "vi": "Máy bay hiện đại có thể di chuyển những quãng đường dài."
+        }
+      ],
+      "distractors": [
+        "vehicle",
+        "vessel",
+        "building"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "aircraft",
+      "topics": [
+        "p5-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-alter",
+      "word": "alter",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-01",
+      "sense": {
+        "vi": "thay đổi; sửa đổi",
+        "def_en": "To change something, usually slightly, or make it different."
+      },
+      "phrase": {
+        "en": "alter a decision",
+        "vi": "thay đổi quyết định"
+      },
+      "examples": [
+        {
+          "en": "We may need to alter the schedule.",
+          "vi": "Chúng ta có thể cần thay đổi lịch trình."
+        },
+        {
+          "en": "The design was altered to make it easier to use.",
+          "vi": "Thiết kế được điều chỉnh để dễ sử dụng hơn."
+        }
+      ],
+      "distractors": [
+        "preserve",
+        "repeat",
+        "compare"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "alter",
+      "topics": [
+        "p5-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
