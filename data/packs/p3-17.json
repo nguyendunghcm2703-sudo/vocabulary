@@ -202,27 +202,27 @@
       "dot": 3,
       "pack": "p3-17",
       "sense": {
-        "vi": "bản sao; v.",
-        "def_en": "sao chép; chép lại"
+        "vi": "bản sao; bản chép",
+        "def_en": "something that is made to look exactly like or be the same as another thing"
       },
       "phrase": {
-        "en": "something made to look like or be the same as another thing",
-        "vi": "make a copy"
+        "en": "a copy of the document",
+        "vi": "một bản sao của tài liệu"
       },
       "examples": [
         {
-          "en": "tạo một bản sao",
-          "vi": "Could you make a copy of this document?"
+          "en": "Could you make a copy of this document?",
+          "vi": "Bạn có thể tạo một bản sao của tài liệu này không?"
         },
         {
-          "en": "Bạn có thể tạo một bản sao của tài liệu này không?",
-          "vi": "Please copy the address carefully."
+          "en": "Please send me a copy of the report.",
+          "vi": "Vui lòng gửi cho tôi một bản sao của báo cáo."
         }
       ],
       "distractors": [
-        "Vui lòng chép địa chỉ cẩn thận.",
         "original",
-        "destroy"
+        "draft",
+        "summary"
       ],
       "status": "draft",
       "icon": "📗",
@@ -322,27 +322,27 @@
       "dot": 3,
       "pack": "p3-17",
       "sense": {
-        "vi": "đếm; n.",
-        "def_en": "số lượng; lượt đếm"
+        "vi": "đếm; tính số lượng",
+        "def_en": "to say numbers in order or find the total number of people or things"
       },
       "phrase": {
-        "en": "to say numbers in order or find the total number of things",
-        "vi": "count to ten"
+        "en": "count to ten",
+        "vi": "đếm đến mười"
       },
       "examples": [
         {
-          "en": "đếm đến mười",
-          "vi": "Can you count from one to twenty?"
+          "en": "Can you count from one to twenty?",
+          "vi": "Bạn có thể đếm từ một đến hai mươi không?"
         },
         {
-          "en": "Bạn có thể đếm từ một đến hai mươi không?",
-          "vi": "Please count the chairs before the guests arrive."
+          "en": "Please count the chairs before the guests arrive.",
+          "vi": "Vui lòng đếm số ghế trước khi khách đến."
         }
       ],
       "distractors": [
-        "Vui lòng đếm số ghế trước khi khách đến.",
         "guess",
-        "measure"
+        "measure",
+        "weigh"
       ],
       "status": "draft",
       "icon": "📗",
@@ -402,26 +402,26 @@
       "dot": 3,
       "pack": "p3-17",
       "sense": {
-        "vi": "che phủ; bao phủ; n.",
-        "def_en": "vỏ bọc; lớp che"
+        "vi": "che; phủ; bao gồm",
+        "def_en": "to put something over something else, or to include or deal with a subject"
       },
       "phrase": {
-        "en": "to put something over something else, or to include or deal with a subject",
-        "vi": "cover the table"
+        "en": "cover the table",
+        "vi": "phủ khăn lên bàn"
       },
       "examples": [
         {
-          "en": "phủ khăn lên bàn",
-          "vi": "Cover the food before you put it in the fridge."
+          "en": "Cover the food before you put it in the fridge.",
+          "vi": "Hãy đậy thức ăn trước khi cho vào tủ lạnh."
         },
         {
-          "en": "Hãy đậy thức ăn trước khi cho vào tủ lạnh.",
-          "vi": "The course covers basic computer skills."
+          "en": "The course covers basic computer skills.",
+          "vi": "Khóa học bao gồm các kỹ năng máy tính cơ bản."
         }
       ],
       "distractors": [
-        "Khóa học bao gồm các kỹ năng máy tính cơ bản.",
         "uncover",
+        "expose",
         "remove"
       ],
       "status": "draft",
@@ -762,27 +762,27 @@
       "dot": 3,
       "pack": "p3-17",
       "sense": {
-        "vi": "khóc; n.",
-        "def_en": "tiếng khóc; tiếng kêu"
+        "vi": "khóc; kêu lớn",
+        "def_en": "to produce tears from your eyes, especially because you are sad or hurt, or to shout loudly"
       },
       "phrase": {
-        "en": "to produce tears because you are unhappy, hurt or strongly affected",
-        "vi": "cry with happiness"
+        "en": "cry with happiness",
+        "vi": "khóc vì hạnh phúc"
       },
       "examples": [
         {
-          "en": "khóc vì hạnh phúc",
-          "vi": "The film made some people cry."
+          "en": "The film made some people cry.",
+          "vi": "Bộ phim khiến một số người bật khóc."
         },
         {
-          "en": "Bộ phim khiến một số người bật khóc.",
-          "vi": "The baby began to cry when it was tired."
+          "en": "The baby began to cry when it was tired.",
+          "vi": "Em bé bắt đầu khóc khi mệt."
         }
       ],
       "distractors": [
-        "Em bé bắt đầu khóc khi mệt.",
         "laugh",
-        "smile"
+        "smile",
+        "whisper"
       ],
       "status": "draft",
       "icon": "📗",
@@ -882,27 +882,27 @@
       "dot": 3,
       "pack": "p3-17",
       "sense": {
-        "vi": "xe đạp; chu kỳ; v.",
-        "def_en": "đạp xe"
+        "vi": "xe đạp; chu kỳ",
+        "def_en": "a bicycle, or a series of events that happen again and again"
       },
       "phrase": {
-        "en": "a bicycle, or a series of events that happen again and again; to ride a bicycle",
-        "vi": "cycle to work"
+        "en": "the life cycle",
+        "vi": "vòng đời"
       },
       "examples": [
         {
-          "en": "đạp xe đi làm",
-          "vi": "I cycle to work when the weather is good."
+          "en": "The life cycle of a butterfly is fascinating.",
+          "vi": "Vòng đời của bướm thật thú vị."
         },
         {
-          "en": "Tôi đạp xe đi làm khi thời tiết đẹp.",
-          "vi": "The life cycle of a butterfly is fascinating."
+          "en": "The water cycle is important for life on Earth.",
+          "vi": "Vòng tuần hoàn nước rất quan trọng đối với sự sống trên Trái Đất."
         }
       ],
       "distractors": [
-        "Vòng đời của một con bướm thật thú vị.",
-        "drive",
-        "walk"
+        "car",
+        "bus",
+        "train"
       ],
       "status": "draft",
       "icon": "📗",
