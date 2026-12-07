@@ -268,9 +268,9 @@
         }
       ],
       "distractors": [
-        "lesson",
-        "journey",
-        "performance"
+        "poll",
+        "questionnaire",
+        "study"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -352,9 +352,9 @@
         }
       ],
       "distractors": [
-        "sound",
-        "number",
-        "message"
+        "sign",
+        "logo",
+        "emblem"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -392,9 +392,9 @@
         }
       ],
       "distractors": [
-        "detail",
-        "choice",
-        "surface"
+        "network",
+        "process",
+        "structure"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -432,9 +432,9 @@
         }
       ],
       "distractors": [
-        "keyboard",
-        "printer",
-        "camera"
+        "device",
+        "e-reader",
+        "laptop"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -476,9 +476,9 @@
         }
       ],
       "distractors": [
-        "mistake",
-        "excuse",
-        "memory"
+        "goal",
+        "aim",
+        "objective"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -516,9 +516,9 @@
         }
       ],
       "distractors": [
-        "reward",
-        "holiday",
-        "opinion"
+        "job",
+        "duty",
+        "activity"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -560,9 +560,9 @@
         }
       ],
       "distractors": [
-        "smell",
-        "shape",
-        "sound"
+        "flavour",
+        "sensation",
+        "aftertaste"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -764,9 +764,9 @@
         }
       ],
       "distractors": [
-        "sentence",
-        "holiday",
-        "subject"
+        "period",
+        "semester",
+        "expression"
       ],
       "dot": 3,
       "pack": "p3-44",
