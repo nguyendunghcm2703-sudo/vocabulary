@@ -63,7 +63,7 @@
     {
       "id": "w-murder",
       "word": "murder",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 5,
       "pack": "p5-32",
@@ -83,6 +83,10 @@
         {
           "en": "The novel is about a detective trying to solve a murder.",
           "vi": "Cuốn tiểu thuyết kể về một thám tử đang cố phá một vụ án mạng."
+        },
+        {
+          "en": "The novel is about a murder mystery.",
+          "vi": "Cuốn tiểu thuyết kể về một bí ẩn xoay quanh vụ án mạng."
         }
       ],
       "distractors": [
@@ -103,7 +107,7 @@
     {
       "id": "w-poison",
       "word": "poison",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 5,
       "pack": "p5-32",
@@ -123,6 +127,10 @@
         {
           "en": "The museum explains how people identified poison in the past.",
           "vi": "Bảo tàng giải thích cách con người nhận biết chất độc trong quá khứ."
+        },
+        {
+          "en": "The label says the substance is a poison.",
+          "vi": "Nhãn ghi rõ chất này là chất độc."
         }
       ],
       "distractors": [
