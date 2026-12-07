@@ -4831,6 +4831,40 @@
       },
       "file": "packs/p5-18.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-19",
+      "dot": 5,
+      "title_vi": "Tiến bộ, đánh giá và sự tin cậy",
+      "title_en": "Progress, evaluation & trust",
+      "words": [
+        "w-pursue",
+        "w-rank",
+        "w-rapid",
+        "w-rapidly",
+        "w-raw",
+        "w-realistic",
+        "w-reasonable",
+        "w-recall",
+        "w-recover",
+        "w-reduction",
+        "w-regard",
+        "w-regional",
+        "w-register",
+        "w-regret",
+        "w-regulation",
+        "w-relatively",
+        "w-relevant",
+        "w-relief",
+        "w-rely",
+        "w-remark"
+      ],
+      "theme": {
+        "h": 195,
+        "e": "📚"
+      },
+      "file": "packs/p5-19.json",
+      "word_count": 20
     }
   ],
   "total_words": 2533,
