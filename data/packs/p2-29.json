@@ -58,9 +58,9 @@
         }
       ],
       "distractors": [
-        "tool",
-        "device",
-        "furniture"
+        "recipe",
+        "journey",
+        "message"
       ],
       "status": "draft",
       "icon": "📘",
