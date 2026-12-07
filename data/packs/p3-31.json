@@ -404,8 +404,8 @@
         "def_en": "mainly or usually, but not completely"
       },
       "phrase": {
-        "en": "mostly people",
-        "vi": "hầu hết mọi người"
+        "en": "mostly students",
+        "vi": "chủ yếu là học sinh/sinh viên"
       },
       "examples": [
         {
@@ -601,7 +601,7 @@
       "pack": "p3-31",
       "sense": {
         "vi": "bản thân tôi; chính tôi",
-        "def_en": "used when the speaker is both the person doing and receiving an action"
+        "def_en": "used when the speaker is both doing and receiving an action, or to emphasize that the speaker did something personally"
       },
       "phrase": {
         "en": "by myself",
@@ -721,7 +721,7 @@
       "pack": "p3-31",
       "sense": {
         "vi": "thiên nhiên; bản chất",
-        "def_en": "all the plants, animals and natural features of the world"
+        "def_en": "all the plants, animals and natural features of the world, or the basic qualities of something"
       },
       "phrase": {
         "en": "protect nature",
