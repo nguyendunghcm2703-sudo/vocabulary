@@ -517,7 +517,7 @@
     {
       "id": "w-credit",
       "word": "credit",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-17",
@@ -537,6 +537,10 @@
         {
           "en": "She deserves credit for the team's success.",
           "vi": "Cô ấy xứng đáng được ghi nhận vì thành công của đội."
+        },
+        {
+          "en": "The report credits the team with improving the service.",
+          "vi": "Báo cáo ghi nhận công lao của nhóm trong việc cải thiện dịch vụ."
         }
       ],
       "distractors": [
