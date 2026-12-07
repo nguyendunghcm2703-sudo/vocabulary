@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p4-18",
+    "dot": 4,
+    "title_vi": "Giới hạn, địa điểm và đời sống",
+    "title_en": "Limits, Places & Everyday Life",
+    "words": [
+      "w-lack",
+      "w-latest",
+      "w-lay",
+      "w-layer",
+      "w-leading",
+      "w-leaf",
+      "w-leather",
+      "w-legal",
+      "w-leisure",
+      "w-length",
+      "w-limit",
+      "w-lip",
+      "w-liquid",
+      "w-literature",
+      "w-living",
+      "w-locate",
+      "w-located",
+      "w-location",
+      "w-lonely",
+      "w-loss"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-lack",
+      "word": "lack",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-18",
+      "sense": {
+        "vi": "sự thiếu; tình trạng thiếu",
+        "def_en": "a situation in which there is not enough of something"
+      },
+      "phrase": {
+        "en": "a lack of time",
+        "vi": "tình trạng thiếu thời gian"
+      },
+      "examples": [
+        {
+          "en": "There is a lack of space in the classroom.",
+          "vi": "Trong lớp học đang thiếu không gian."
+        },
+        {
+          "en": "The project failed because of a lack of planning.",
+          "vi": "Dự án thất bại vì thiếu sự chuẩn bị."
+        }
+      ],
+      "distractors": [
+        "shortage",
+        "success",
+        "variety"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "lack",
+      "topics": [
+        "p4-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-latest",
+      "word": "latest",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-18",
+      "sense": {
+        "vi": "mới nhất; gần đây nhất",
+        "def_en": "most recent or newest"
+      },
+      "phrase": {
+        "en": "the latest news",
+        "vi": "tin tức mới nhất"
+      },
+      "examples": [
+        {
+          "en": "Have you heard the latest news about the school festival?",
+          "vi": "Bạn đã nghe tin mới nhất về lễ hội trường chưa?"
+        },
+        {
+          "en": "This is the latest version of the app.",
+          "vi": "Đây là phiên bản mới nhất của ứng dụng."
+        }
+      ],
+      "distractors": [
+        "ancient",
+        "usual",
+        "previous"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "latest",
+      "topics": [
+        "p4-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lay",
+      "word": "lay",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-18",
+      "sense": {
+        "vi": "đặt; để vật gì xuống",
+        "def_en": "to put something down carefully or flat"
+      },
+      "phrase": {
+        "en": "lay the book on the table",
+        "vi": "đặt quyển sách lên bàn"
+      },
+      "examples": [
+        {
+          "en": "Please lay the map on the desk.",
+          "vi": "Làm ơn đặt bản đồ lên bàn."
+        },
+        {
+          "en": "She laid her jacket over the chair.",
+          "vi": "Cô ấy đặt áo khoác lên ghế."
+        }
+      ],
+      "distractors": [
+        "lift",
+        "borrow",
+        "hide"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "lay",
+      "topics": [
+        "p4-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-layer",
+      "word": "layer",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-18",
+      "sense": {
+        "vi": "lớp; tầng",
+        "def_en": "a level or amount of material covering a surface"
+      },
+      "phrase": {
+        "en": "a layer of paint",
+        "vi": "một lớp sơn"
+      },
+      "examples": [
+        {
+          "en": "Add another layer of paint to the wall.",
+          "vi": "Hãy sơn thêm một lớp nữa lên tường."
+        },
+        {
+          "en": "A thin layer of snow covered the grass.",
+          "vi": "Một lớp tuyết mỏng phủ trên bãi cỏ."
+        }
+      ],
+      "distractors": [
+        "corner",
+        "edge",
+        "piece"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "layer",
+      "topics": [
+        "p4-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-leading",
+      "word": "leading",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-18",
+      "sense": {
+        "vi": "hàng đầu; nổi bật",
+        "def_en": "more important or successful than others in a particular area"
+      },
+      "phrase": {
+        "en": "a leading expert",
+        "vi": "một chuyên gia hàng đầu"
+      },
+      "examples": [
+        {
+          "en": "She is a leading researcher in this field.",
+          "vi": "Cô ấy là một nhà nghiên cứu hàng đầu trong lĩnh vực này."
+        },
+        {
+          "en": "The company is a leading producer of electric cars.",
+          "vi": "Công ty là nhà sản xuất xe điện hàng đầu."
+        }
+      ],
+      "distractors": [
+        "minor",
+        "uncertain",
+        "hidden"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "leading",
+      "topics": [
+        "p4-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-leaf",
+      "word": "leaf",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-18",
+      "sense": {
+        "vi": "lá cây",
+        "def_en": "one of the flat green parts of a plant or tree"
+      },
+      "phrase": {
+        "en": "a fallen leaf",
+        "vi": "một chiếc lá rụng"
+      },
+      "examples": [
+        {
+          "en": "A yellow leaf landed on my notebook.",
+          "vi": "Một chiếc lá vàng rơi xuống quyển vở của tôi."
+        },
+        {
+          "en": "Each leaf has a different shape.",
+          "vi": "Mỗi chiếc lá có một hình dạng khác nhau."
+        }
+      ],
+      "distractors": [
+        "root",
+        "branch",
+        "seed"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "leaf",
+      "topics": [
+        "p4-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-leather",
+      "word": "leather",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-18",
+      "sense": {
+        "vi": "da thuộc; da",
+        "def_en": "material made from animal skin and used to make things"
+      },
+      "phrase": {
+        "en": "a leather jacket",
+        "vi": "áo khoác da"
+      },
+      "examples": [
+        {
+          "en": "He bought a leather wallet for his father.",
+          "vi": "Cậu ấy mua một chiếc ví da cho bố."
+        },
+        {
+          "en": "These shoes are made of soft leather.",
+          "vi": "Đôi giày này được làm từ da mềm."
+        }
+      ],
+      "distractors": [
+        "cotton",
+        "plastic",
+        "wool"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "leather",
+      "topics": [
+        "p4-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-legal",
+      "word": "legal",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-18",
+      "sense": {
+        "vi": "hợp pháp; thuộc pháp luật",
+        "def_en": "allowed by the law"
+      },
+      "phrase": {
+        "en": "legal advice",
+        "vi": "tư vấn pháp lý"
+      },
+      "examples": [
+        {
+          "en": "You should check whether the activity is legal.",
+          "vi": "Bạn nên kiểm tra xem hoạt động đó có hợp pháp không."
+        },
+        {
+          "en": "The agreement is legal in this country.",
+          "vi": "Thỏa thuận này hợp pháp tại quốc gia này."
+        }
+      ],
+      "distractors": [
+        "private",
+        "normal",
+        "typical"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "legal",
+      "topics": [
+        "p4-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-leisure",
+      "word": "leisure",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-18",
+      "sense": {
+        "vi": "thời gian rảnh; sự thư giãn",
+        "def_en": "time when you are free from work or study"
+      },
+      "phrase": {
+        "en": "leisure activities",
+        "vi": "các hoạt động lúc rảnh"
+      },
+      "examples": [
+        {
+          "en": "Reading is one of her favourite leisure activities.",
+          "vi": "Đọc sách là một trong những hoạt động lúc rảnh yêu thích của cô ấy."
+        },
+        {
+          "en": "The centre offers sports and leisure facilities.",
+          "vi": "Trung tâm có các cơ sở thể thao và giải trí."
+        }
+      ],
+      "distractors": [
+        "deadline",
+        "duty",
+        "journey"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "leisure",
+      "topics": [
+        "p4-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-length",
+      "word": "length",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-18",
+      "sense": {
+        "vi": "chiều dài; độ dài",
+        "def_en": "the measurement of how long something is from one end to the other"
+      },
+      "phrase": {
+        "en": "the length of the river",
+        "vi": "chiều dài của con sông"
+      },
+      "examples": [
+        {
+          "en": "Measure the length of the table before buying a cover.",
+          "vi": "Hãy đo chiều dài chiếc bàn trước khi mua khăn phủ."
+        },
+        {
+          "en": "The swimming pool is 25 metres in length.",
+          "vi": "Bể bơi dài 25 mét."
+        }
+      ],
+      "distractors": [
+        "weight",
+        "height",
+        "width"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "length",
+      "topics": [
+        "p4-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-limit",
+      "word": "limit",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-18",
+      "sense": {
+        "vi": "giới hạn; mức tối đa",
+        "def_en": "the greatest amount or level that is allowed"
+      },
+      "phrase": {
+        "en": "a speed limit",
+        "vi": "giới hạn tốc độ"
+      },
+      "examples": [
+        {
+          "en": "There is a limit to how many books you can borrow.",
+          "vi": "Có giới hạn về số sách bạn được mượn."
+        },
+        {
+          "en": "The teacher set a time limit for the activity.",
+          "vi": "Giáo viên đặt giới hạn thời gian cho hoạt động."
+        }
+      ],
+      "distractors": [
+        "choice",
+        "chance",
+        "result"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "limit",
+      "topics": [
+        "p4-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lip",
+      "word": "lip",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-18",
+      "sense": {
+        "vi": "môi",
+        "def_en": "one of the two soft parts around the opening of the mouth"
+      },
+      "phrase": {
+        "en": "dry lips",
+        "vi": "môi khô"
+      },
+      "examples": [
+        {
+          "en": "Her lips moved as she read the words quietly.",
+          "vi": "Môi cô ấy mấp máy khi đọc thầm các từ."
+        },
+        {
+          "en": "He put a little water on his lips.",
+          "vi": "Cậu ấy làm ướt môi bằng một chút nước."
+        }
+      ],
+      "distractors": [
+        "cheek",
+        "chin",
+        "forehead"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "lip",
+      "topics": [
+        "p4-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-liquid",
+      "word": "liquid",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-18",
+      "sense": {
+        "vi": "chất lỏng",
+        "def_en": "a substance that flows and is not solid or gas"
+      },
+      "phrase": {
+        "en": "a clear liquid",
+        "vi": "một chất lỏng trong suốt"
+      },
+      "examples": [
+        {
+          "en": "Water is a liquid at room temperature.",
+          "vi": "Nước ở thể lỏng khi ở nhiệt độ phòng."
+        },
+        {
+          "en": "Pour the liquid into a clean glass.",
+          "vi": "Rót chất lỏng vào một chiếc cốc sạch."
+        }
+      ],
+      "distractors": [
+        "solid",
+        "powder",
+        "gas"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "liquid",
+      "topics": [
+        "p4-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-literature",
+      "word": "literature",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-18",
+      "sense": {
+        "vi": "văn học; tác phẩm văn học",
+        "def_en": "written works such as novels, poems and plays, especially those valued as art"
+      },
+      "phrase": {
+        "en": "English literature",
+        "vi": "văn học Anh"
+      },
+      "examples": [
+        {
+          "en": "We are studying modern literature this term.",
+          "vi": "Học kỳ này chúng tôi học văn học hiện đại."
+        },
+        {
+          "en": "The library has a large collection of children's literature.",
+          "vi": "Thư viện có một bộ sưu tập lớn văn học thiếu nhi."
+        }
+      ],
+      "distractors": [
+        "equipment",
+        "geography",
+        "chemistry"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "literature",
+      "topics": [
+        "p4-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-living",
+      "word": "living",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-18",
+      "sense": {
+        "vi": "đang sống; còn sống",
+        "def_en": "alive now, rather than dead or no longer existing"
+      },
+      "phrase": {
+        "en": "living things",
+        "vi": "các sinh vật"
+      },
+      "examples": [
+        {
+          "en": "Plants and animals are living things.",
+          "vi": "Thực vật và động vật là những sinh vật."
+        },
+        {
+          "en": "The museum tells the stories of people who are still living.",
+          "vi": "Bảo tàng kể những câu chuyện về những người vẫn còn sống."
+        }
+      ],
+      "distractors": [
+        "empty",
+        "artificial",
+        "silent"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "living",
+      "topics": [
+        "p4-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-locate",
+      "word": "locate",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-18",
+      "sense": {
+        "vi": "xác định vị trí; tìm thấy",
+        "def_en": "to find the exact position of someone or something"
+      },
+      "phrase": {
+        "en": "locate a building",
+        "vi": "xác định vị trí một tòa nhà"
+      },
+      "examples": [
+        {
+          "en": "The map helps visitors locate the nearest bus stop.",
+          "vi": "Bản đồ giúp du khách xác định trạm xe buýt gần nhất."
+        },
+        {
+          "en": "We managed to locate the missing file.",
+          "vi": "Chúng tôi đã tìm được tệp bị thất lạc."
+        }
+      ],
+      "distractors": [
+        "remove",
+        "compare",
+        "prepare"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "locate",
+      "topics": [
+        "p4-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-located",
+      "word": "located",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-18",
+      "sense": {
+        "vi": "nằm ở; tọa lạc tại",
+        "def_en": "situated in a particular place"
+      },
+      "phrase": {
+        "en": "be located near the station",
+        "vi": "nằm gần nhà ga"
+      },
+      "examples": [
+        {
+          "en": "The new library is located near the town centre.",
+          "vi": "Thư viện mới nằm gần trung tâm thị trấn."
+        },
+        {
+          "en": "Their office is located on the third floor.",
+          "vi": "Văn phòng của họ nằm ở tầng ba."
+        }
+      ],
+      "distractors": [
+        "available",
+        "famous",
+        "similar"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "located",
+      "topics": [
+        "p4-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-location",
+      "word": "location",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-18",
+      "sense": {
+        "vi": "vị trí; địa điểm",
+        "def_en": "a particular place or position"
+      },
+      "phrase": {
+        "en": "a central location",
+        "vi": "một vị trí trung tâm"
+      },
+      "examples": [
+        {
+          "en": "We chose a quiet location for the meeting.",
+          "vi": "Chúng tôi chọn một địa điểm yên tĩnh để họp."
+        },
+        {
+          "en": "The app can show your current location.",
+          "vi": "Ứng dụng có thể hiển thị vị trí hiện tại của bạn."
+        }
+      ],
+      "distractors": [
+        "method",
+        "purpose",
+        "direction"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "location",
+      "topics": [
+        "p4-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lonely",
+      "word": "lonely",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-18",
+      "sense": {
+        "vi": "cô đơn; cảm thấy đơn độc",
+        "def_en": "unhappy because you are alone or feel that you have no friends"
+      },
+      "phrase": {
+        "en": "feel lonely",
+        "vi": "cảm thấy cô đơn"
+      },
+      "examples": [
+        {
+          "en": "He felt lonely when he moved to a new school.",
+          "vi": "Cậu ấy cảm thấy cô đơn khi chuyển đến trường mới."
+        },
+        {
+          "en": "A friendly conversation can help someone who feels lonely.",
+          "vi": "Một cuộc trò chuyện thân thiện có thể giúp người đang cảm thấy cô đơn."
+        }
+      ],
+      "distractors": [
+        "cheerful",
+        "crowded",
+        "confident"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "lonely",
+      "topics": [
+        "p4-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-loss",
+      "word": "loss",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-18",
+      "sense": {
+        "vi": "sự mất mát; tổn thất",
+        "def_en": "the fact of no longer having something or someone"
+      },
+      "phrase": {
+        "en": "a loss of confidence",
+        "vi": "sự mất tự tin"
+      },
+      "examples": [
+        {
+          "en": "The team learned from the loss and trained harder.",
+          "vi": "Đội đã rút kinh nghiệm từ thất bại và tập luyện chăm chỉ hơn."
+        },
+        {
+          "en": "The company reported a loss last year.",
+          "vi": "Công ty báo cáo khoản thua lỗ vào năm ngoái."
+        }
+      ],
+      "distractors": [
+        "benefit",
+        "gain",
+        "success"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "loss",
+      "topics": [
+        "p4-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
