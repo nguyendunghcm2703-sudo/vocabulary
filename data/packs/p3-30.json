@@ -161,7 +161,7 @@
       "pack": "p3-30",
       "sense": {
         "vi": "nam; giống đực",
-        "def_en": "belonging to the sex that does not give birth to babies"
+        "def_en": "relating to men or boys, or to the sex that produces sperm in animals"
       },
       "phrase": {
         "en": "a male student",
@@ -413,8 +413,8 @@
           "vi": "Chiếc áo khoác này được làm từ chất liệu nhẹ."
         },
         {
-          "en": "We need more material to finish the project.",
-          "vi": "Chúng tôi cần thêm vật liệu để hoàn thành dự án."
+          "en": "We need more building material to finish the project.",
+          "vi": "Chúng ta cần thêm vật liệu xây dựng để hoàn thành dự án."
         }
       ],
       "distractors": [
