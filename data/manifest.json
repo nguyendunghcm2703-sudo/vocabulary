@@ -5288,15 +5288,46 @@
         "w-sex",
         "w-sexual",
         "w-underwear",
-        "w-weapon",
-        "w-per-cent"
+        "w-weapon"
       ],
       "theme": {
         "h": 290,
         "e": "📘"
       },
       "file": "packs/p5-32.json",
-      "word_count": 9
+      "word_count": 8
+    },
+    {
+      "id": "p5-33",
+      "dot": 5,
+      "title_vi": "Từ đa nghĩa trong giao tiếp",
+      "title_en": "Words with multiple meanings",
+      "words": [
+        "w-bank-river",
+        "w-bear-deal-with",
+        "w-can2",
+        "w-close1",
+        "w-close2",
+        "w-do1",
+        "w-kind-caring",
+        "w-last1-final",
+        "w-last1-taking-time",
+        "w-lead1",
+        "w-lie1",
+        "w-lie2-tell-a-lie",
+        "w-light-not-heavy",
+        "w-like-similar",
+        "w-live2",
+        "w-mine-hole-in-the-ground",
+        "w-race-of-people",
+        "w-rest-sleep-relax"
+      ],
+      "theme": {
+        "h": 290,
+        "e": "📘"
+      },
+      "file": "packs/p5-33.json",
+      "word_count": 18
     }
   ],
   "total_words": 2533,
