@@ -155,7 +155,7 @@
     {
       "id": "w-view",
       "word": "view",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-47",
@@ -175,6 +175,10 @@
         {
           "en": "We stopped to enjoy the view from the hill.",
           "vi": "Chúng tôi dừng lại để ngắm cảnh từ ngọn đồi."
+        },
+        {
+          "en": "The committee will view the proposal next week.",
+          "vi": "Ủy ban sẽ xem xét đề xuất vào tuần tới."
         }
       ],
       "distractors": [
@@ -355,7 +359,7 @@
     {
       "id": "w-wave",
       "word": "wave",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-47",
@@ -375,6 +379,10 @@
         {
           "en": "We watched the waves from the shore.",
           "vi": "Chúng tôi ngắm những con sóng từ bờ biển."
+        },
+        {
+          "en": "She waved goodbye from the train.",
+          "vi": "Cô ấy vẫy tay chào tạm biệt từ trên tàu."
         }
       ],
       "distractors": [
@@ -635,7 +643,7 @@
     {
       "id": "w-while",
       "word": "while",
-      "pos": "conj.",
+      "pos": "conj./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-47",
@@ -655,6 +663,10 @@
         {
           "en": "Please wait here while I speak to the manager.",
           "vi": "Vui lòng đợi ở đây trong lúc tôi nói chuyện với quản lý."
+        },
+        {
+          "en": "We waited for a while outside.",
+          "vi": "Chúng tôi đã đợi một lúc ở bên ngoài."
         }
       ],
       "distractors": [
@@ -675,7 +687,7 @@
     {
       "id": "w-whole",
       "word": "whole",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-47",
@@ -695,6 +707,10 @@
         {
           "en": "She ate the whole sandwich.",
           "vi": "Cô ấy ăn hết cả chiếc bánh mì."
+        },
+        {
+          "en": "He ate the whole of the cake.",
+          "vi": "Anh ấy ăn hết cả chiếc bánh."
         }
       ],
       "distractors": [
@@ -715,7 +731,7 @@
     {
       "id": "w-whose",
       "word": "whose",
-      "pos": "det.",
+      "pos": "det./pron.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-47",
