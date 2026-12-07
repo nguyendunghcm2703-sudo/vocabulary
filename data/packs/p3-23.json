@@ -164,8 +164,8 @@
         "def_en": "used to introduce the first point in a list or explanation"
       },
       "phrase": {
-        "en": "firstly and secondly",
-        "vi": "thứ nhất và thứ hai"
+        "en": "firstly, secondly, finally",
+        "vi": "thứ nhất, thứ hai, cuối cùng"
       },
       "examples": [
         {
@@ -235,7 +235,7 @@
     {
       "id": "w-fit",
       "word": "fit",
-      "pos": "v.",
+      "pos": "v./adj.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-23",
@@ -275,7 +275,7 @@
     {
       "id": "w-fix",
       "word": "fix",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-23",
@@ -355,7 +355,7 @@
     {
       "id": "w-flying",
       "word": "flying",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-23",
@@ -395,7 +395,7 @@
     {
       "id": "w-focus",
       "word": "focus",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-23",
@@ -435,7 +435,7 @@
     {
       "id": "w-following",
       "word": "following",
-      "pos": "adj.",
+      "pos": "adj./n./prep.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-23",
@@ -675,7 +675,7 @@
     {
       "id": "w-forward",
       "word": "forward",
-      "pos": "adv.",
+      "pos": "adv./adj.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-23",
