@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p4-32",
+    "dot": 4,
+    "title_vi": "Giao tiếp và những tình huống thường gặp",
+    "title_en": "Communication and everyday situations",
+    "words": [
+      "w-rope",
+      "w-translate",
+      "w-translation",
+      "w-treat",
+      "w-treatment",
+      "w-trend",
+      "w-trick",
+      "w-truth",
+      "w-tube",
+      "w-typically",
+      "w-tyre",
+      "w-unable",
+      "w-uncomfortable",
+      "w-unemployed",
+      "w-unemployment",
+      "w-unfair",
+      "w-unless",
+      "w-unlike",
+      "w-unlikely",
+      "w-unnecessary"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "🗣️"
+    }
+  },
+  "words": [
+    {
+      "id": "w-rope",
+      "word": "rope",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-32",
+      "sense": {
+        "vi": "sợi dây",
+        "def_en": "A strong, thick cord used for tying or pulling things."
+      },
+      "phrase": {
+        "en": "a piece of rope",
+        "vi": "một đoạn dây thừng"
+      },
+      "examples": [
+        {
+          "en": "We used a rope to tie the boxes together.",
+          "vi": "Chúng tôi dùng một sợi dây để buộc các hộp lại với nhau."
+        },
+        {
+          "en": "The climbers checked the rope carefully.",
+          "vi": "Những người leo núi kiểm tra sợi dây cẩn thận."
+        }
+      ],
+      "distractors": [
+        "thread",
+        "wire",
+        "ribbon"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "rope",
+      "topics": [
+        "p4-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-translate",
+      "word": "translate",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-32",
+      "sense": {
+        "vi": "dịch",
+        "def_en": "To change spoken or written words into another language."
+      },
+      "phrase": {
+        "en": "translate a sentence",
+        "vi": "dịch một câu"
+      },
+      "examples": [
+        {
+          "en": "Can you translate this message into Vietnamese?",
+          "vi": "Bạn có thể dịch tin nhắn này sang tiếng Việt không?"
+        },
+        {
+          "en": "She translates short stories for children.",
+          "vi": "Cô ấy dịch những truyện ngắn cho trẻ em."
+        }
+      ],
+      "distractors": [
+        "explain",
+        "pronounce",
+        "describe"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "translate",
+      "topics": [
+        "p4-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-translation",
+      "word": "translation",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-32",
+      "sense": {
+        "vi": "bản dịch; sự dịch thuật",
+        "def_en": "Words or text changed from one language into another."
+      },
+      "phrase": {
+        "en": "an accurate translation",
+        "vi": "một bản dịch chính xác"
+      },
+      "examples": [
+        {
+          "en": "The translation helped me understand the article.",
+          "vi": "Bản dịch giúp tôi hiểu bài báo."
+        },
+        {
+          "en": "This book is available in a Vietnamese translation.",
+          "vi": "Cuốn sách này có bản dịch tiếng Việt."
+        }
+      ],
+      "distractors": [
+        "description",
+        "conversation",
+        "pronunciation"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "translation",
+      "topics": [
+        "p4-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-treat",
+      "word": "treat",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-32",
+      "sense": {
+        "vi": "đối xử; điều trị; chiêu đãi",
+        "def_en": "To behave towards someone in a particular way, or to give someone medical care."
+      },
+      "phrase": {
+        "en": "treat someone kindly",
+        "vi": "đối xử tử tế với ai"
+      },
+      "examples": [
+        {
+          "en": "We should treat everyone with respect.",
+          "vi": "Chúng ta nên đối xử với mọi người bằng sự tôn trọng."
+        },
+        {
+          "en": "The doctor treated his injured ankle.",
+          "vi": "Bác sĩ điều trị mắt cá chân bị thương của anh ấy."
+        }
+      ],
+      "distractors": [
+        "invite",
+        "follow",
+        "avoid"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "treat",
+      "topics": [
+        "p4-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-treatment",
+      "word": "treatment",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-32",
+      "sense": {
+        "vi": "sự điều trị; cách đối xử",
+        "def_en": "The process of giving medical care, or the way someone behaves towards another person."
+      },
+      "phrase": {
+        "en": "medical treatment",
+        "vi": "sự điều trị y tế"
+      },
+      "examples": [
+        {
+          "en": "The treatment helped her feel better.",
+          "vi": "Việc điều trị giúp cô ấy cảm thấy khá hơn."
+        },
+        {
+          "en": "Good treatment of customers matters to a business.",
+          "vi": "Cách đối xử tốt với khách hàng rất quan trọng đối với doanh nghiệp."
+        }
+      ],
+      "distractors": [
+        "training",
+        "medicine",
+        "payment"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "treatment",
+      "topics": [
+        "p4-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-trend",
+      "word": "trend",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-32",
+      "sense": {
+        "vi": "xu hướng",
+        "def_en": "A general direction in which something is changing or becoming popular."
+      },
+      "phrase": {
+        "en": "a new trend",
+        "vi": "một xu hướng mới"
+      },
+      "examples": [
+        {
+          "en": "Short videos are a popular trend among young people.",
+          "vi": "Video ngắn là một xu hướng phổ biến trong giới trẻ."
+        },
+        {
+          "en": "The report shows a trend towards online learning.",
+          "vi": "Báo cáo cho thấy xu hướng chuyển sang học trực tuyến."
+        }
+      ],
+      "distractors": [
+        "tradition",
+        "method",
+        "custom"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "trend",
+      "topics": [
+        "p4-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-trick",
+      "word": "trick",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-32",
+      "sense": {
+        "vi": "mẹo; trò đánh lừa",
+        "def_en": "A clever way of doing something, or an action intended to deceive someone."
+      },
+      "phrase": {
+        "en": "a useful trick",
+        "vi": "một mẹo hữu ích"
+      },
+      "examples": [
+        {
+          "en": "Here is a simple trick for remembering new words.",
+          "vi": "Đây là một mẹo đơn giản để ghi nhớ từ mới."
+        },
+        {
+          "en": "The children played a harmless trick on their teacher.",
+          "vi": "Bọn trẻ bày một trò đùa vô hại với giáo viên."
+        }
+      ],
+      "distractors": [
+        "rule",
+        "habit",
+        "mistake"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "trick",
+      "topics": [
+        "p4-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-truth",
+      "word": "truth",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-32",
+      "sense": {
+        "vi": "sự thật",
+        "def_en": "The real facts about a situation, rather than what is false."
+      },
+      "phrase": {
+        "en": "tell the truth",
+        "vi": "nói sự thật"
+      },
+      "examples": [
+        {
+          "en": "It is important to tell the truth.",
+          "vi": "Nói sự thật là điều quan trọng."
+        },
+        {
+          "en": "We finally learned the truth about the missing keys.",
+          "vi": "Cuối cùng chúng tôi cũng biết sự thật về chùm chìa khóa bị thất lạc."
+        }
+      ],
+      "distractors": [
+        "reason",
+        "story",
+        "promise"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "truth",
+      "topics": [
+        "p4-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tube",
+      "word": "tube",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-32",
+      "sense": {
+        "vi": "ống; tuýp",
+        "def_en": "A long hollow object, or a soft container used for products such as toothpaste."
+      },
+      "phrase": {
+        "en": "a tube of toothpaste",
+        "vi": "một tuýp kem đánh răng"
+      },
+      "examples": [
+        {
+          "en": "Please put the poster inside a cardboard tube.",
+          "vi": "Vui lòng cho tấm áp phích vào một ống bìa cứng."
+        },
+        {
+          "en": "I need a new tube of toothpaste.",
+          "vi": "Tôi cần một tuýp kem đánh răng mới."
+        }
+      ],
+      "distractors": [
+        "box",
+        "bottle",
+        "packet"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "tube",
+      "topics": [
+        "p4-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-typically",
+      "word": "typically",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-32",
+      "sense": {
+        "vi": "thông thường; điển hình là",
+        "def_en": "In the way that is usual or expected for a person, thing, or situation."
+      },
+      "phrase": {
+        "en": "typically found",
+        "vi": "thường được tìm thấy"
+      },
+      "examples": [
+        {
+          "en": "The shop typically closes at six.",
+          "vi": "Cửa hàng thường đóng cửa lúc sáu giờ."
+        },
+        {
+          "en": "This kind of plant typically grows in warm places.",
+          "vi": "Loại cây này thường mọc ở những nơi ấm áp."
+        }
+      ],
+      "distractors": [
+        "rarely",
+        "suddenly",
+        "personally"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "typically",
+      "topics": [
+        "p4-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tyre",
+      "word": "tyre",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-32",
+      "sense": {
+        "vi": "lốp xe",
+        "def_en": "A thick rubber covering around the wheel of a vehicle or bicycle."
+      },
+      "phrase": {
+        "en": "a flat tyre",
+        "vi": "lốp xe bị xẹp"
+      },
+      "examples": [
+        {
+          "en": "One of my bicycle tyres needs more air.",
+          "vi": "Một chiếc lốp xe đạp của tôi cần được bơm thêm hơi."
+        },
+        {
+          "en": "The driver checked each tyre before the journey.",
+          "vi": "Người lái xe kiểm tra từng chiếc lốp trước chuyến đi."
+        }
+      ],
+      "distractors": [
+        "engine",
+        "brake",
+        "wheelchair"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "tyre",
+      "topics": [
+        "p4-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-unable",
+      "word": "unable",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-32",
+      "sense": {
+        "vi": "không thể; không có khả năng",
+        "def_en": "Not having the ability or opportunity to do something."
+      },
+      "phrase": {
+        "en": "be unable to attend",
+        "vi": "không thể tham dự"
+      },
+      "examples": [
+        {
+          "en": "I was unable to answer the last question.",
+          "vi": "Tôi đã không thể trả lời câu hỏi cuối cùng."
+        },
+        {
+          "en": "She was unable to join the meeting yesterday.",
+          "vi": "Hôm qua cô ấy không thể tham gia cuộc họp."
+        }
+      ],
+      "distractors": [
+        "unwilling",
+        "unlikely",
+        "unusual"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "unable",
+      "topics": [
+        "p4-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-uncomfortable",
+      "word": "uncomfortable",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-32",
+      "sense": {
+        "vi": "không thoải mái; khó chịu",
+        "def_en": "Making you feel physically or mentally uneasy."
+      },
+      "phrase": {
+        "en": "feel uncomfortable",
+        "vi": "cảm thấy không thoải mái"
+      },
+      "examples": [
+        {
+          "en": "These shoes are uncomfortable to walk in.",
+          "vi": "Đôi giày này đi bộ không thoải mái."
+        },
+        {
+          "en": "He felt uncomfortable speaking in front of a large group.",
+          "vi": "Anh ấy cảm thấy không thoải mái khi nói trước một nhóm đông người."
+        }
+      ],
+      "distractors": [
+        "unfair",
+        "unusual",
+        "unpleasant"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "uncomfortable",
+      "topics": [
+        "p4-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-unemployed",
+      "word": "unemployed",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-32",
+      "sense": {
+        "vi": "thất nghiệp",
+        "def_en": "Without a job, especially when looking for work."
+      },
+      "phrase": {
+        "en": "remain unemployed",
+        "vi": "vẫn thất nghiệp"
+      },
+      "examples": [
+        {
+          "en": "He was unemployed for several months before finding a new job.",
+          "vi": "Anh ấy thất nghiệp vài tháng trước khi tìm được công việc mới."
+        },
+        {
+          "en": "The course offers support to unemployed adults.",
+          "vi": "Khóa học hỗ trợ những người trưởng thành đang thất nghiệp."
+        }
+      ],
+      "distractors": [
+        "retired",
+        "self-employed",
+        "experienced"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "unemployed",
+      "topics": [
+        "p4-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-unemployment",
+      "word": "unemployment",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-32",
+      "sense": {
+        "vi": "tình trạng thất nghiệp",
+        "def_en": "The state of not having a job when someone wants to work."
+      },
+      "phrase": {
+        "en": "unemployment rate",
+        "vi": "tỷ lệ thất nghiệp"
+      },
+      "examples": [
+        {
+          "en": "The government is trying to reduce unemployment.",
+          "vi": "Chính phủ đang cố gắng giảm tỷ lệ thất nghiệp."
+        },
+        {
+          "en": "Unemployment can affect families and local communities.",
+          "vi": "Tình trạng thất nghiệp có thể ảnh hưởng đến các gia đình và cộng đồng địa phương."
+        }
+      ],
+      "distractors": [
+        "employment",
+        "development",
+        "retirement"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "unemployment",
+      "topics": [
+        "p4-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-unfair",
+      "word": "unfair",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-32",
+      "sense": {
+        "vi": "không công bằng",
+        "def_en": "Not treating people equally or according to what is right."
+      },
+      "phrase": {
+        "en": "an unfair decision",
+        "vi": "một quyết định không công bằng"
+      },
+      "examples": [
+        {
+          "en": "It is unfair to blame one person for the whole problem.",
+          "vi": "Thật không công bằng khi đổ lỗi cho một người về toàn bộ vấn đề."
+        },
+        {
+          "en": "The students thought the rule was unfair.",
+          "vi": "Các học sinh cho rằng quy định đó không công bằng."
+        }
+      ],
+      "distractors": [
+        "unusual",
+        "uncertain",
+        "unfriendly"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "unfair",
+      "topics": [
+        "p4-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-unless",
+      "word": "unless",
+      "pos": "conj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-32",
+      "sense": {
+        "vi": "trừ khi; nếu không",
+        "def_en": "Used to say that something will happen only if another thing does not happen."
+      },
+      "phrase": {
+        "en": "unless you agree",
+        "vi": "trừ khi bạn đồng ý"
+      },
+      "examples": [
+        {
+          "en": "We will go for a walk unless it rains.",
+          "vi": "Chúng tôi sẽ đi dạo trừ khi trời mưa."
+        },
+        {
+          "en": "You cannot enter unless you have a ticket.",
+          "vi": "Bạn không thể vào nếu không có vé."
+        }
+      ],
+      "distractors": [
+        "although",
+        "because",
+        "while"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "unless",
+      "topics": [
+        "p4-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-unlike",
+      "word": "unlike",
+      "pos": "prep.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-32",
+      "sense": {
+        "vi": "khác với; không giống",
+        "def_en": "Different from someone or something."
+      },
+      "phrase": {
+        "en": "unlike his brother",
+        "vi": "khác với anh trai của anh ấy"
+      },
+      "examples": [
+        {
+          "en": "Unlike my old phone, this one has a large screen.",
+          "vi": "Khác với chiếc điện thoại cũ, chiếc này có màn hình lớn."
+        },
+        {
+          "en": "Unlike yesterday, the weather is cool today.",
+          "vi": "Khác với hôm qua, hôm nay thời tiết mát mẻ."
+        }
+      ],
+      "distractors": [
+        "among",
+        "beside",
+        "within"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "unlike",
+      "topics": [
+        "p4-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-unlikely",
+      "word": "unlikely",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-32",
+      "sense": {
+        "vi": "khó có khả năng; không chắc xảy ra",
+        "def_en": "Not expected to happen or be true."
+      },
+      "phrase": {
+        "en": "highly unlikely",
+        "vi": "rất khó có khả năng"
+      },
+      "examples": [
+        {
+          "en": "It is unlikely to snow in this part of the country.",
+          "vi": "Tuyết khó có khả năng rơi ở vùng này của đất nước."
+        },
+        {
+          "en": "She is unlikely to forget your birthday.",
+          "vi": "Cô ấy khó có thể quên sinh nhật của bạn."
+        }
+      ],
+      "distractors": [
+        "unable",
+        "unfair",
+        "uncertain"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "unlikely",
+      "topics": [
+        "p4-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-unnecessary",
+      "word": "unnecessary",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-32",
+      "sense": {
+        "vi": "không cần thiết",
+        "def_en": "Not needed or not useful in a particular situation."
+      },
+      "phrase": {
+        "en": "unnecessary delay",
+        "vi": "sự chậm trễ không cần thiết"
+      },
+      "examples": [
+        {
+          "en": "Please avoid unnecessary changes to the document.",
+          "vi": "Vui lòng tránh những thay đổi không cần thiết đối với tài liệu."
+        },
+        {
+          "en": "Buying another charger seems unnecessary.",
+          "vi": "Mua thêm một bộ sạc có vẻ không cần thiết."
+        }
+      ],
+      "distractors": [
+        "unusual",
+        "uncomfortable",
+        "unimportant"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "unnecessary",
+      "topics": [
+        "p4-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
