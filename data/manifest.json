@@ -4865,6 +4865,40 @@
       },
       "file": "packs/p5-19.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-20",
+      "dot": 5,
+      "title_vi": "Con người, cộng đồng và sự phát triển",
+      "title_en": "People, communities & development",
+      "words": [
+        "w-representative",
+        "w-reputation",
+        "w-requirement",
+        "w-reserve",
+        "w-resident",
+        "w-resist",
+        "w-resolve",
+        "w-retain",
+        "w-reveal",
+        "w-reward",
+        "w-rhythm",
+        "w-root",
+        "w-rub",
+        "w-rubber",
+        "w-rural",
+        "w-rush",
+        "w-satellite",
+        "w-satisfied",
+        "w-satisfy",
+        "w-saving"
+      ],
+      "theme": {
+        "h": 175,
+        "e": "🌿"
+      },
+      "file": "packs/p5-20.json",
+      "word_count": 20
     }
   ],
   "total_words": 2533,
