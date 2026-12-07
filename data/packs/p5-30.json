@@ -1,0 +1,795 @@
+{
+  "pack": {
+    "id": "p5-30",
+    "dot": 5,
+    "title_vi": "Cơ thể, sức khỏe và xã hội",
+    "title_en": "The body, health & society",
+    "words": [
+      "w-armed",
+      "w-arms",
+      "w-breast",
+      "w-bullet",
+      "w-cancer",
+      "w-evil",
+      "w-gang",
+      "w-harm",
+      "w-harmful",
+      "w-hell",
+      "w-lung",
+      "w-military",
+      "w-shooting",
+      "w-shot",
+      "w-tank",
+      "w-tear1",
+      "w-tear2",
+      "w-violence",
+      "w-wound"
+    ],
+    "theme": {
+      "h": 290,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-armed",
+      "word": "armed",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-30",
+      "sense": {
+        "vi": "được trang bị; có vũ trang",
+        "def_en": "carrying weapons; also prepared with something useful for a particular purpose"
+      },
+      "phrase": {
+        "en": "armed with knowledge",
+        "vi": "được trang bị kiến thức"
+      },
+      "examples": [
+        {
+          "en": "The students felt armed with the knowledge they needed for the exam.",
+          "vi": "Các học sinh cảm thấy mình đã được trang bị kiến thức cần thiết cho kỳ thi."
+        },
+        {
+          "en": "The guide was armed with a map and plenty of useful information.",
+          "vi": "Người hướng dẫn đã chuẩn bị bản đồ và nhiều thông tin hữu ích."
+        }
+      ],
+      "distractors": [
+        "unprepared",
+        "unarmed",
+        "uncertain"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "armed",
+      "topics": [
+        "p5-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-arms",
+      "word": "arms",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-30",
+      "sense": {
+        "vi": "cánh tay; vũ khí",
+        "def_en": "the two parts of the human body from the shoulders to the hands; weapons"
+      },
+      "phrase": {
+        "en": "fold your arms",
+        "vi": "khoanh tay"
+      },
+      "examples": [
+        {
+          "en": "He folded his arms and listened carefully.",
+          "vi": "Anh ấy khoanh tay và chăm chú lắng nghe."
+        },
+        {
+          "en": "The exercise helps strengthen your arms.",
+          "vi": "Bài tập giúp tăng cường sức mạnh cho cánh tay."
+        }
+      ],
+      "distractors": [
+        "legs",
+        "shoulders",
+        "knees"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "arms",
+      "topics": [
+        "p5-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-breast",
+      "word": "breast",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-30",
+      "sense": {
+        "vi": "ngực; phần ức",
+        "def_en": "the front part of the body between the neck and the stomach; the front part of a bird or animal"
+      },
+      "phrase": {
+        "en": "chicken breast",
+        "vi": "ức gà"
+      },
+      "examples": [
+        {
+          "en": "She ordered grilled chicken breast with rice.",
+          "vi": "Cô ấy gọi món ức gà nướng ăn kèm cơm."
+        },
+        {
+          "en": "The bird has a bright patch of colour on its breast.",
+          "vi": "Con chim có một mảng màu sáng ở phần ngực."
+        }
+      ],
+      "distractors": [
+        "wing",
+        "tail",
+        "feather"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "breast",
+      "topics": [
+        "p5-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bullet",
+      "word": "bullet",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-30",
+      "sense": {
+        "vi": "dấu đầu dòng; viên đạn",
+        "def_en": "a small symbol used to mark an item in a list; also a small piece of metal fired from a gun"
+      },
+      "phrase": {
+        "en": "bullet point",
+        "vi": "dấu đầu dòng"
+      },
+      "examples": [
+        {
+          "en": "Use a bullet point for each item in the summary.",
+          "vi": "Hãy dùng một dấu đầu dòng cho mỗi mục trong bản tóm tắt."
+        },
+        {
+          "en": "The report presents its key findings as bullet points.",
+          "vi": "Báo cáo trình bày những phát hiện chính dưới dạng các dấu đầu dòng."
+        }
+      ],
+      "distractors": [
+        "heading",
+        "paragraph",
+        "footnote"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "bullet",
+      "topics": [
+        "p5-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cancer",
+      "word": "cancer",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-30",
+      "sense": {
+        "vi": "bệnh ung thư",
+        "def_en": "a serious disease in which cells in the body grow in an uncontrolled way"
+      },
+      "phrase": {
+        "en": "cancer research",
+        "vi": "nghiên cứu ung thư"
+      },
+      "examples": [
+        {
+          "en": "The university supports cancer research.",
+          "vi": "Trường đại học hỗ trợ nghiên cứu ung thư."
+        },
+        {
+          "en": "The campaign aims to raise awareness of cancer prevention.",
+          "vi": "Chiến dịch nhằm nâng cao nhận thức về phòng ngừa ung thư."
+        }
+      ],
+      "distractors": [
+        "infection",
+        "allergy",
+        "fracture"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "cancer",
+      "topics": [
+        "p5-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-evil",
+      "word": "evil",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-30",
+      "sense": {
+        "vi": "xấu xa; độc ác",
+        "def_en": "morally very bad or causing harm"
+      },
+      "phrase": {
+        "en": "an evil character",
+        "vi": "một nhân vật độc ác"
+      },
+      "examples": [
+        {
+          "en": "The novel describes an evil ruler who misuses his power.",
+          "vi": "Cuốn tiểu thuyết mô tả một vị vua độc ác lạm dụng quyền lực."
+        },
+        {
+          "en": "The story explores the difference between good and evil.",
+          "vi": "Câu chuyện khám phá sự khác biệt giữa cái thiện và cái ác."
+        }
+      ],
+      "distractors": [
+        "kind",
+        "honest",
+        "generous"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "evil",
+      "topics": [
+        "p5-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-gang",
+      "word": "gang",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-30",
+      "sense": {
+        "vi": "nhóm; băng nhóm",
+        "def_en": "a group of people, especially one that spends time together or is involved in crime"
+      },
+      "phrase": {
+        "en": "a gang of friends",
+        "vi": "một nhóm bạn"
+      },
+      "examples": [
+        {
+          "en": "A gang of friends met at the café after class.",
+          "vi": "Một nhóm bạn gặp nhau tại quán cà phê sau giờ học."
+        },
+        {
+          "en": "The police worked with the community to prevent gang activity.",
+          "vi": "Cảnh sát phối hợp với cộng đồng để ngăn chặn hoạt động băng nhóm."
+        }
+      ],
+      "distractors": [
+        "audience",
+        "committee",
+        "crowd"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "gang",
+      "topics": [
+        "p5-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-harm",
+      "word": "harm",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-30",
+      "sense": {
+        "vi": "sự tổn hại; tác hại",
+        "def_en": "physical or other damage to someone or something"
+      },
+      "phrase": {
+        "en": "cause harm",
+        "vi": "gây tổn hại"
+      },
+      "examples": [
+        {
+          "en": "The new policy should do no harm to local businesses.",
+          "vi": "Chính sách mới không nên gây tổn hại cho các doanh nghiệp địa phương."
+        },
+        {
+          "en": "Too much noise can cause harm to wildlife.",
+          "vi": "Tiếng ồn quá mức có thể gây hại cho động vật hoang dã."
+        }
+      ],
+      "distractors": [
+        "benefit",
+        "support",
+        "comfort"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "harm",
+      "topics": [
+        "p5-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-harmful",
+      "word": "harmful",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-30",
+      "sense": {
+        "vi": "có hại; gây tổn hại",
+        "def_en": "causing damage to someone or something"
+      },
+      "phrase": {
+        "en": "harmful effects",
+        "vi": "những tác động có hại"
+      },
+      "examples": [
+        {
+          "en": "The report explains the harmful effects of air pollution.",
+          "vi": "Báo cáo giải thích những tác động có hại của ô nhiễm không khí."
+        },
+        {
+          "en": "Some online habits can be harmful to concentration.",
+          "vi": "Một số thói quen trực tuyến có thể gây hại cho khả năng tập trung."
+        }
+      ],
+      "distractors": [
+        "useful",
+        "harmless",
+        "beneficial"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "harmful",
+      "topics": [
+        "p5-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hell",
+      "word": "hell",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-30",
+      "sense": {
+        "vi": "địa ngục; nơi khổ sở",
+        "def_en": "in some religions, a place of punishment after death; an extremely unpleasant situation"
+      },
+      "phrase": {
+        "en": "a living hell",
+        "vi": "một hoàn cảnh khổ sở"
+      },
+      "examples": [
+        {
+          "en": "In the story, the characters fear being sent to hell.",
+          "vi": "Trong câu chuyện, các nhân vật sợ bị đưa xuống địa ngục."
+        },
+        {
+          "en": "The journey home in the storm was absolute hell.",
+          "vi": "Hành trình về nhà trong cơn bão thật sự vô cùng khổ sở."
+        }
+      ],
+      "distractors": [
+        "heaven",
+        "paradise",
+        "comfort"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "hell",
+      "topics": [
+        "p5-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lung",
+      "word": "lung",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-30",
+      "sense": {
+        "vi": "phổi",
+        "def_en": "one of the two organs in the chest that are used for breathing"
+      },
+      "phrase": {
+        "en": "lung capacity",
+        "vi": "dung tích phổi"
+      },
+      "examples": [
+        {
+          "en": "Swimming can help improve lung capacity.",
+          "vi": "Bơi lội có thể giúp cải thiện dung tích phổi."
+        },
+        {
+          "en": "The doctor explained how the lungs take in oxygen.",
+          "vi": "Bác sĩ giải thích cách phổi hấp thụ ô-xy."
+        }
+      ],
+      "distractors": [
+        "liver",
+        "kidney",
+        "stomach"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "lung",
+      "topics": [
+        "p5-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-military",
+      "word": "military",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-30",
+      "sense": {
+        "vi": "thuộc quân đội; quân sự",
+        "def_en": "connected with soldiers, the armed forces or war"
+      },
+      "phrase": {
+        "en": "military service",
+        "vi": "nghĩa vụ quân sự"
+      },
+      "examples": [
+        {
+          "en": "The museum has a section about the country's military history.",
+          "vi": "Bảo tàng có một khu vực về lịch sử quân sự của đất nước."
+        },
+        {
+          "en": "The government announced changes to military training.",
+          "vi": "Chính phủ công bố những thay đổi trong chương trình huấn luyện quân đội."
+        }
+      ],
+      "distractors": [
+        "civilian",
+        "commercial",
+        "academic"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "military",
+      "topics": [
+        "p5-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shooting",
+      "word": "shooting",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-30",
+      "sense": {
+        "vi": "việc quay phim; hoạt động bắn súng",
+        "def_en": "the activity of firing a gun; the process of making a film or taking photographs"
+      },
+      "phrase": {
+        "en": "film shooting",
+        "vi": "việc quay phim"
+      },
+      "examples": [
+        {
+          "en": "The shooting of the documentary took place in the mountains.",
+          "vi": "Việc quay bộ phim tài liệu diễn ra trên núi."
+        },
+        {
+          "en": "Road closures were arranged during the film shooting.",
+          "vi": "Các tuyến đường được đóng tạm thời trong quá trình quay phim."
+        }
+      ],
+      "distractors": [
+        "editing",
+        "broadcasting",
+        "rehearsal"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "shooting",
+      "topics": [
+        "p5-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shot",
+      "word": "shot",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-30",
+      "sense": {
+        "vi": "cảnh quay; cú chụp; một lượng nhỏ đồ uống",
+        "def_en": "a photograph or a short piece of film; a small amount of a drink"
+      },
+      "phrase": {
+        "en": "a close-up shot",
+        "vi": "cảnh quay cận"
+      },
+      "examples": [
+        {
+          "en": "The director asked for one more close-up shot.",
+          "vi": "Đạo diễn yêu cầu quay thêm một cảnh cận."
+        },
+        {
+          "en": "I took a shot of the old bridge at sunset.",
+          "vi": "Tôi chụp một bức ảnh cây cầu cổ lúc hoàng hôn."
+        }
+      ],
+      "distractors": [
+        "recording",
+        "portrait",
+        "interview"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "shot",
+      "topics": [
+        "p5-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tank",
+      "word": "tank",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-30",
+      "sense": {
+        "vi": "bể chứa; thùng chứa",
+        "def_en": "a large container for holding liquid or gas"
+      },
+      "phrase": {
+        "en": "a water tank",
+        "vi": "bể chứa nước"
+      },
+      "examples": [
+        {
+          "en": "The building has a large tank for storing rainwater.",
+          "vi": "Tòa nhà có một bể lớn để chứa nước mưa."
+        },
+        {
+          "en": "They checked the fuel tank before the journey.",
+          "vi": "Họ kiểm tra bình nhiên liệu trước chuyến đi."
+        }
+      ],
+      "distractors": [
+        "basket",
+        "shelf",
+        "pipe"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "tank",
+      "topics": [
+        "p5-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tear1",
+      "word": "tear1",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-30",
+      "sense": {
+        "vi": "xé; làm rách",
+        "def_en": "to pull something apart or make a hole in it by force"
+      },
+      "phrase": {
+        "en": "tear a page",
+        "vi": "xé một trang giấy"
+      },
+      "examples": [
+        {
+          "en": "Be careful not to tear the page when you turn it.",
+          "vi": "Hãy cẩn thận đừng làm rách trang giấy khi lật."
+        },
+        {
+          "en": "The label is easy to tear off.",
+          "vi": "Nhãn này rất dễ xé ra."
+        }
+      ],
+      "distractors": [
+        "fold",
+        "repair",
+        "attach"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "tear",
+      "topics": [
+        "p5-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tear2",
+      "word": "tear2",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-30",
+      "sense": {
+        "vi": "nước mắt",
+        "def_en": "a drop of salty liquid that comes from the eye"
+      },
+      "phrase": {
+        "en": "a tear of joy",
+        "vi": "giọt nước mắt hạnh phúc"
+      },
+      "examples": [
+        {
+          "en": "A tear of joy ran down her cheek.",
+          "vi": "Một giọt nước mắt hạnh phúc lăn trên má cô ấy."
+        },
+        {
+          "en": "There were tears in his eyes as he said goodbye.",
+          "vi": "Mắt anh ấy ngấn lệ khi nói lời tạm biệt."
+        }
+      ],
+      "distractors": [
+        "sweat",
+        "rain",
+        "saliva"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "tear",
+      "topics": [
+        "p5-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-violence",
+      "word": "violence",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-30",
+      "sense": {
+        "vi": "bạo lực",
+        "def_en": "behaviour that uses physical force to hurt or damage people or things"
+      },
+      "phrase": {
+        "en": "prevent violence",
+        "vi": "ngăn chặn bạo lực"
+      },
+      "examples": [
+        {
+          "en": "The school has a clear policy against violence.",
+          "vi": "Trường có chính sách rõ ràng nhằm ngăn chặn bạo lực."
+        },
+        {
+          "en": "The report examines ways to reduce violence in communities.",
+          "vi": "Báo cáo xem xét các cách giảm bạo lực trong cộng đồng."
+        }
+      ],
+      "distractors": [
+        "kindness",
+        "cooperation",
+        "patience"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "violence",
+      "topics": [
+        "p5-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wound",
+      "word": "wound",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-30",
+      "sense": {
+        "vi": "vết thương",
+        "def_en": "an injury to the body, especially one in which the skin is damaged"
+      },
+      "phrase": {
+        "en": "a minor wound",
+        "vi": "vết thương nhẹ"
+      },
+      "examples": [
+        {
+          "en": "The nurse cleaned the minor wound and covered it.",
+          "vi": "Y tá làm sạch vết thương nhẹ và băng lại."
+        },
+        {
+          "en": "The athlete took time off to recover from a leg wound.",
+          "vi": "Vận động viên nghỉ một thời gian để hồi phục vết thương ở chân."
+        }
+      ],
+      "distractors": [
+        "bruise",
+        "illness",
+        "rash"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "wound",
+      "topics": [
+        "p5-30"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
