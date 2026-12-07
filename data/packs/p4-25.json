@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p4-25",
+    "dot": 4,
+    "title_vi": "Ý kiến, phản hồi và mối liên hệ",
+    "title_en": "Views, responses & connections",
+    "words": [
+      "w-quotation",
+      "w-quote",
+      "w-racing",
+      "w-range",
+      "w-rare",
+      "w-rarely",
+      "w-reaction",
+      "w-reality",
+      "w-receipt",
+      "w-recommendation",
+      "w-reference",
+      "w-reflect",
+      "w-regularly",
+      "w-reject",
+      "w-relate",
+      "w-related",
+      "w-relation",
+      "w-relative",
+      "w-relaxed",
+      "w-relaxing"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-quotation",
+      "word": "quotation",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-25",
+      "sense": {
+        "vi": "lời trích dẫn",
+        "def_en": "a piece of writing or speech repeated from another source"
+      },
+      "phrase": {
+        "en": "a famous quotation",
+        "vi": "một câu trích dẫn nổi tiếng"
+      },
+      "examples": [
+        {
+          "en": "The teacher asked us to explain the quotation.",
+          "vi": "Giáo viên yêu cầu chúng tôi giải thích câu trích dẫn."
+        },
+        {
+          "en": "I wrote a short quotation on the first page of my notebook.",
+          "vi": "Tôi viết một câu trích dẫn ngắn ở trang đầu cuốn vở."
+        }
+      ],
+      "distractors": [
+        "translation",
+        "conversation",
+        "announcement"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "quotation",
+      "topics": [
+        "p4-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-quote",
+      "word": "quote",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-25",
+      "sense": {
+        "vi": "trích dẫn",
+        "def_en": "to repeat the exact words that someone has said or written"
+      },
+      "phrase": {
+        "en": "quote an author",
+        "vi": "trích dẫn một tác giả"
+      },
+      "examples": [
+        {
+          "en": "Please quote the sentence that supports your answer.",
+          "vi": "Hãy trích dẫn câu văn làm căn cứ cho câu trả lời của bạn."
+        },
+        {
+          "en": "The article quotes a local teacher.",
+          "vi": "Bài báo trích dẫn lời một giáo viên địa phương."
+        }
+      ],
+      "distractors": [
+        "describe",
+        "compare",
+        "introduce"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "quote",
+      "topics": [
+        "p4-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-racing",
+      "word": "racing",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-25",
+      "sense": {
+        "vi": "môn đua; hoạt động đua",
+        "def_en": "the sport or activity of competing to travel fastest"
+      },
+      "phrase": {
+        "en": "car racing",
+        "vi": "đua xe ô tô"
+      },
+      "examples": [
+        {
+          "en": "Racing attracts many fans around the world.",
+          "vi": "Đua xe thu hút nhiều người hâm mộ trên khắp thế giới."
+        },
+        {
+          "en": "She became interested in bicycle racing at school.",
+          "vi": "Cô ấy bắt đầu quan tâm đến đua xe đạp khi còn đi học."
+        }
+      ],
+      "distractors": [
+        "painting",
+        "fishing",
+        "gardening"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "racing",
+      "topics": [
+        "p4-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-range",
+      "word": "range",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-25",
+      "sense": {
+        "vi": "phạm vi; nhiều loại",
+        "def_en": "a variety of different things or the distance between two limits"
+      },
+      "phrase": {
+        "en": "a wide range of choices",
+        "vi": "nhiều lựa chọn đa dạng"
+      },
+      "examples": [
+        {
+          "en": "The shop offers a wide range of sports equipment.",
+          "vi": "Cửa hàng cung cấp nhiều loại dụng cụ thể thao."
+        },
+        {
+          "en": "Temperatures in this area range from 18 to 30 degrees.",
+          "vi": "Nhiệt độ ở khu vực này dao động từ 18 đến 30 độ."
+        }
+      ],
+      "distractors": [
+        "detail",
+        "schedule",
+        "direction"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "range",
+      "topics": [
+        "p4-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rare",
+      "word": "rare",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-25",
+      "sense": {
+        "vi": "hiếm; ít gặp",
+        "def_en": "not common or not happening often"
+      },
+      "phrase": {
+        "en": "a rare opportunity",
+        "vi": "một cơ hội hiếm có"
+      },
+      "examples": [
+        {
+          "en": "It is rare to see snow in this part of the country.",
+          "vi": "Rất hiếm khi thấy tuyết ở vùng này của đất nước."
+        },
+        {
+          "en": "The museum has a rare collection of old maps.",
+          "vi": "Bảo tàng có một bộ sưu tập bản đồ cổ hiếm có."
+        }
+      ],
+      "distractors": [
+        "usual",
+        "ordinary",
+        "frequent"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "rare",
+      "topics": [
+        "p4-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rarely",
+      "word": "rarely",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-25",
+      "sense": {
+        "vi": "hiếm khi",
+        "def_en": "not often"
+      },
+      "phrase": {
+        "en": "rarely happens",
+        "vi": "hiếm khi xảy ra"
+      },
+      "examples": [
+        {
+          "en": "We rarely eat out during the week.",
+          "vi": "Chúng tôi hiếm khi ăn ngoài vào các ngày trong tuần."
+        },
+        {
+          "en": "He rarely arrives late for class.",
+          "vi": "Cậu ấy hiếm khi đến lớp muộn."
+        }
+      ],
+      "distractors": [
+        "usually",
+        "often",
+        "regularly"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "rarely",
+      "topics": [
+        "p4-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-reaction",
+      "word": "reaction",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-25",
+      "sense": {
+        "vi": "phản ứng",
+        "def_en": "the way someone responds to something that happens or is said"
+      },
+      "phrase": {
+        "en": "a positive reaction",
+        "vi": "một phản ứng tích cực"
+      },
+      "examples": [
+        {
+          "en": "Her reaction to the news was very calm.",
+          "vi": "Phản ứng của cô ấy trước tin tức đó rất bình tĩnh."
+        },
+        {
+          "en": "The team listened carefully to the audience's reaction.",
+          "vi": "Đội đã lắng nghe cẩn thận phản hồi của khán giả."
+        }
+      ],
+      "distractors": [
+        "decision",
+        "instruction",
+        "solution"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "reaction",
+      "topics": [
+        "p4-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-reality",
+      "word": "reality",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-25",
+      "sense": {
+        "vi": "thực tế; hiện thực",
+        "def_en": "the true situation, rather than what someone imagines or expects"
+      },
+      "phrase": {
+        "en": "face reality",
+        "vi": "đối mặt với thực tế"
+      },
+      "examples": [
+        {
+          "en": "The reality is that learning a language takes time.",
+          "vi": "Thực tế là học một ngôn ngữ cần có thời gian."
+        },
+        {
+          "en": "The film is based on events from real life, not fantasy.",
+          "vi": "Bộ phim dựa trên những sự kiện có thật, không phải tưởng tượng."
+        }
+      ],
+      "distractors": [
+        "possibility",
+        "memory",
+        "opinion"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "reality",
+      "topics": [
+        "p4-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-receipt",
+      "word": "receipt",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-25",
+      "sense": {
+        "vi": "hóa đơn; biên lai",
+        "def_en": "a piece of paper or digital record showing that you have paid for something"
+      },
+      "phrase": {
+        "en": "keep the receipt",
+        "vi": "giữ lại hóa đơn"
+      },
+      "examples": [
+        {
+          "en": "Keep the receipt in case you need to return the item.",
+          "vi": "Hãy giữ hóa đơn phòng khi bạn cần trả lại món hàng."
+        },
+        {
+          "en": "I received an email receipt after paying online.",
+          "vi": "Tôi nhận được biên lai qua email sau khi thanh toán trực tuyến."
+        }
+      ],
+      "distractors": [
+        "invitation",
+        "ticket",
+        "label"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "receipt",
+      "topics": [
+        "p4-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-recommendation",
+      "word": "recommendation",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-25",
+      "sense": {
+        "vi": "lời khuyên; đề xuất",
+        "def_en": "advice that someone or something is suitable or worth choosing"
+      },
+      "phrase": {
+        "en": "a useful recommendation",
+        "vi": "một lời đề xuất hữu ích"
+      },
+      "examples": [
+        {
+          "en": "My friend gave me a recommendation for a good English podcast.",
+          "vi": "Bạn tôi giới thiệu cho tôi một podcast tiếng Anh hay."
+        },
+        {
+          "en": "The hotel received a recommendation from several visitors.",
+          "vi": "Khách sạn nhận được lời giới thiệu từ một số du khách."
+        }
+      ],
+      "distractors": [
+        "complaint",
+        "warning",
+        "prediction"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "recommendation",
+      "topics": [
+        "p4-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-reference",
+      "word": "reference",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-25",
+      "sense": {
+        "vi": "sự tham chiếu; tài liệu tham khảo",
+        "def_en": "a mention of something, or information used to check facts"
+      },
+      "phrase": {
+        "en": "a reference book",
+        "vi": "sách tham khảo"
+      },
+      "examples": [
+        {
+          "en": "Use the dictionary as a reference when you study.",
+          "vi": "Hãy dùng từ điển làm tài liệu tham khảo khi học."
+        },
+        {
+          "en": "The report makes a reference to last year's results.",
+          "vi": "Bản báo cáo có nhắc đến kết quả của năm ngoái."
+        }
+      ],
+      "distractors": [
+        "journey",
+        "experiment",
+        "performance"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "reference",
+      "topics": [
+        "p4-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-reflect",
+      "word": "reflect",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-25",
+      "sense": {
+        "vi": "suy ngẫm; cân nhắc",
+        "def_en": "to think carefully about something"
+      },
+      "phrase": {
+        "en": "reflect on an experience",
+        "vi": "suy ngẫm về một trải nghiệm"
+      },
+      "examples": [
+        {
+          "en": "Take a few minutes to reflect on what you learned.",
+          "vi": "Hãy dành vài phút suy ngẫm về những gì bạn đã học."
+        },
+        {
+          "en": "She likes to reflect on her day before going to bed.",
+          "vi": "Cô ấy thích nhìn lại một ngày của mình trước khi đi ngủ."
+        }
+      ],
+      "distractors": [
+        "announce",
+        "borrow",
+        "measure"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "reflect",
+      "topics": [
+        "p4-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-regularly",
+      "word": "regularly",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-25",
+      "sense": {
+        "vi": "thường xuyên; đều đặn",
+        "def_en": "often enough to form a habit or follow a pattern"
+      },
+      "phrase": {
+        "en": "exercise regularly",
+        "vi": "tập thể dục đều đặn"
+      },
+      "examples": [
+        {
+          "en": "He practises speaking English regularly.",
+          "vi": "Anh ấy luyện nói tiếng Anh đều đặn."
+        },
+        {
+          "en": "The library regularly holds events for children.",
+          "vi": "Thư viện thường xuyên tổ chức sự kiện cho trẻ em."
+        }
+      ],
+      "distractors": [
+        "suddenly",
+        "rarely",
+        "accidentally"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "regularly",
+      "topics": [
+        "p4-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-reject",
+      "word": "reject",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-25",
+      "sense": {
+        "vi": "từ chối; bác bỏ",
+        "def_en": "to refuse to accept, believe, or consider something"
+      },
+      "phrase": {
+        "en": "reject an offer",
+        "vi": "từ chối một lời đề nghị"
+      },
+      "examples": [
+        {
+          "en": "They decided to reject the offer because it was too expensive.",
+          "vi": "Họ quyết định từ chối lời đề nghị vì nó quá đắt."
+        },
+        {
+          "en": "The editor may reject an article that is unclear.",
+          "vi": "Biên tập viên có thể từ chối một bài viết thiếu rõ ràng."
+        }
+      ],
+      "distractors": [
+        "accept",
+        "collect",
+        "prepare"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "reject",
+      "topics": [
+        "p4-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-relate",
+      "word": "relate",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-25",
+      "sense": {
+        "vi": "liên hệ; có mối liên quan",
+        "def_en": "to show or explain how two things are connected"
+      },
+      "phrase": {
+        "en": "relate to a topic",
+        "vi": "liên hệ với một chủ đề"
+      },
+      "examples": [
+        {
+          "en": "Can you relate this example to the main idea?",
+          "vi": "Bạn có thể liên hệ ví dụ này với ý chính không?"
+        },
+        {
+          "en": "The two stories relate to the same historical event.",
+          "vi": "Hai câu chuyện có liên quan đến cùng một sự kiện lịch sử."
+        }
+      ],
+      "distractors": [
+        "separate",
+        "remove",
+        "decorate"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "relate",
+      "topics": [
+        "p4-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-related",
+      "word": "related",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-25",
+      "sense": {
+        "vi": "có liên quan",
+        "def_en": "connected with or belonging to the same subject or group"
+      },
+      "phrase": {
+        "en": "closely related topics",
+        "vi": "những chủ đề có liên quan mật thiết"
+      },
+      "examples": [
+        {
+          "en": "We discussed several related issues in the meeting.",
+          "vi": "Chúng tôi đã thảo luận một số vấn đề liên quan trong cuộc họp."
+        },
+        {
+          "en": "These words are related in meaning.",
+          "vi": "Những từ này có liên quan với nhau về nghĩa."
+        }
+      ],
+      "distractors": [
+        "unusual",
+        "distant",
+        "empty"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "related",
+      "topics": [
+        "p4-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-relation",
+      "word": "relation",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-25",
+      "sense": {
+        "vi": "mối quan hệ; sự liên hệ",
+        "def_en": "a connection between people, things, or ideas"
+      },
+      "phrase": {
+        "en": "the relation between two ideas",
+        "vi": "mối liên hệ giữa hai ý tưởng"
+      },
+      "examples": [
+        {
+          "en": "The study explores the relation between sleep and learning.",
+          "vi": "Nghiên cứu tìm hiểu mối liên hệ giữa giấc ngủ và việc học."
+        },
+        {
+          "en": "There is a close relation between the two subjects.",
+          "vi": "Có mối liên hệ chặt chẽ giữa hai môn học."
+        }
+      ],
+      "distractors": [
+        "distance",
+        "surface",
+        "quantity"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "relation",
+      "topics": [
+        "p4-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-relative",
+      "word": "relative",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-25",
+      "sense": {
+        "vi": "người thân; họ hàng",
+        "def_en": "a member of your family"
+      },
+      "phrase": {
+        "en": "visit a relative",
+        "vi": "thăm người thân"
+      },
+      "examples": [
+        {
+          "en": "A relative is staying with us this weekend.",
+          "vi": "Một người họ hàng sẽ ở cùng chúng tôi vào cuối tuần này."
+        },
+        {
+          "en": "She often visits her relatives during the holidays.",
+          "vi": "Cô ấy thường thăm họ hàng trong các kỳ nghỉ."
+        }
+      ],
+      "distractors": [
+        "colleague",
+        "customer",
+        "neighbour"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "relative",
+      "topics": [
+        "p4-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-relaxed",
+      "word": "relaxed",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-25",
+      "sense": {
+        "vi": "thư thái; thoải mái",
+        "def_en": "calm and comfortable, without worry or tension"
+      },
+      "phrase": {
+        "en": "feel relaxed",
+        "vi": "cảm thấy thư thái"
+      },
+      "examples": [
+        {
+          "en": "I feel relaxed after a walk in the park.",
+          "vi": "Tôi cảm thấy thư thái sau khi đi dạo trong công viên."
+        },
+        {
+          "en": "The students looked relaxed before the lesson began.",
+          "vi": "Các học sinh trông khá thoải mái trước khi buổi học bắt đầu."
+        }
+      ],
+      "distractors": [
+        "nervous",
+        "busy",
+        "careful"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "relaxed",
+      "topics": [
+        "p4-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-relaxing",
+      "word": "relaxing",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-25",
+      "sense": {
+        "vi": "thư giãn; giúp thư thái",
+        "def_en": "making you feel calm and comfortable"
+      },
+      "phrase": {
+        "en": "a relaxing evening",
+        "vi": "một buổi tối thư giãn"
+      },
+      "examples": [
+        {
+          "en": "Listening to soft music is relaxing for me.",
+          "vi": "Nghe nhạc nhẹ giúp tôi thư giãn."
+        },
+        {
+          "en": "We spent a relaxing afternoon by the lake.",
+          "vi": "Chúng tôi đã có một buổi chiều thư thái bên hồ."
+        }
+      ],
+      "distractors": [
+        "challenging",
+        "crowded",
+        "confusing"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "relaxing",
+      "topics": [
+        "p4-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
