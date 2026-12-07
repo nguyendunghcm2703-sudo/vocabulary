@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p5-03",
+    "dot": 5,
+    "title_vi": "Mối liên hệ, giao tiếp và đời sống",
+    "title_en": "Connections, communication & everyday life",
+    "words": [
+      "w-associated",
+      "w-association",
+      "w-assume",
+      "w-attempt",
+      "w-bacteria",
+      "w-barrier",
+      "w-basically",
+      "w-being",
+      "w-bent",
+      "w-beyond",
+      "w-bitter",
+      "w-blame",
+      "w-bond",
+      "w-breath",
+      "w-brief",
+      "w-broad",
+      "w-broadcast",
+      "w-budget",
+      "w-bunch",
+      "w-cable"
+    ],
+    "theme": {
+      "h": 250,
+      "e": "🧭"
+    }
+  },
+  "words": [
+    {
+      "id": "w-associated",
+      "word": "associated",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-03",
+      "sense": {
+        "vi": "có liên quan; gắn với",
+        "def_en": "connected with a particular person, thing, or situation"
+      },
+      "phrase": {
+        "en": "be associated with",
+        "vi": "có liên quan đến"
+      },
+      "examples": [
+        {
+          "en": "The colour blue is often associated with calmness.",
+          "vi": "Màu xanh thường gắn liền với sự bình yên."
+        },
+        {
+          "en": "This problem is associated with an older version of the software.",
+          "vi": "Vấn đề này có liên quan đến phiên bản phần mềm cũ hơn."
+        }
+      ],
+      "distractors": [
+        "unrelated",
+        "separate",
+        "independent"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "associated",
+      "topics": [
+        "p5-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-association",
+      "word": "association",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-03",
+      "sense": {
+        "vi": "mối liên hệ; hiệp hội",
+        "def_en": "a connection between people or things, or an organized group with a shared purpose"
+      },
+      "phrase": {
+        "en": "a close association",
+        "vi": "mối liên hệ chặt chẽ"
+      },
+      "examples": [
+        {
+          "en": "There is a strong association between regular practice and progress.",
+          "vi": "Có mối liên hệ chặt chẽ giữa việc luyện tập đều đặn và sự tiến bộ."
+        },
+        {
+          "en": "She joined a local teachers' association.",
+          "vi": "Cô ấy tham gia một hiệp hội giáo viên địa phương."
+        }
+      ],
+      "distractors": [
+        "distance",
+        "difference",
+        "division"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "association",
+      "topics": [
+        "p5-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-assume",
+      "word": "assume",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-03",
+      "sense": {
+        "vi": "cho rằng; giả định",
+        "def_en": "to think something is true without having proof"
+      },
+      "phrase": {
+        "en": "assume that",
+        "vi": "cho rằng"
+      },
+      "examples": [
+        {
+          "en": "I assumed that the shop was open because the lights were on.",
+          "vi": "Tôi cho rằng cửa hàng đang mở vì đèn vẫn sáng."
+        },
+        {
+          "en": "We should not assume everyone has the same experience.",
+          "vi": "Chúng ta không nên cho rằng ai cũng có cùng trải nghiệm."
+        }
+      ],
+      "distractors": [
+        "prove",
+        "discover",
+        "deny"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "assume",
+      "topics": [
+        "p5-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-attempt",
+      "word": "attempt",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-03",
+      "sense": {
+        "vi": "nỗ lực; lần thử",
+        "def_en": "an act of trying to do something, especially something difficult"
+      },
+      "phrase": {
+        "en": "make an attempt",
+        "vi": "thử cố gắng"
+      },
+      "examples": [
+        {
+          "en": "Her first attempt at the puzzle was unsuccessful.",
+          "vi": "Lần thử giải câu đố đầu tiên của cô ấy không thành công."
+        },
+        {
+          "en": "The team made a serious attempt to improve the service.",
+          "vi": "Nhóm đã nỗ lực nghiêm túc để cải thiện dịch vụ."
+        }
+      ],
+      "distractors": [
+        "success",
+        "reward",
+        "decision"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "attempt",
+      "topics": [
+        "p5-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bacteria",
+      "word": "bacteria",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-03",
+      "sense": {
+        "vi": "vi khuẩn",
+        "def_en": "very small living organisms, some of which can cause illness"
+      },
+      "phrase": {
+        "en": "types of bacteria",
+        "vi": "các loại vi khuẩn"
+      },
+      "examples": [
+        {
+          "en": "Some bacteria are useful in making certain foods.",
+          "vi": "Một số vi khuẩn có ích trong quá trình làm một số loại thực phẩm."
+        },
+        {
+          "en": "Scientists study how bacteria grow in different conditions.",
+          "vi": "Các nhà khoa học nghiên cứu cách vi khuẩn phát triển trong những điều kiện khác nhau."
+        }
+      ],
+      "distractors": [
+        "minerals",
+        "insects",
+        "chemicals"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "bacteria",
+      "topics": [
+        "p5-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-barrier",
+      "word": "barrier",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-03",
+      "sense": {
+        "vi": "rào cản; vật ngăn cách",
+        "def_en": "something that prevents movement, communication, or progress"
+      },
+      "phrase": {
+        "en": "overcome a barrier",
+        "vi": "vượt qua rào cản"
+      },
+      "examples": [
+        {
+          "en": "Language can be a barrier when people first work together.",
+          "vi": "Ngôn ngữ có thể là rào cản khi mọi người mới làm việc cùng nhau."
+        },
+        {
+          "en": "The new path removes a barrier for wheelchair users.",
+          "vi": "Lối đi mới loại bỏ một trở ngại đối với người sử dụng xe lăn."
+        }
+      ],
+      "distractors": [
+        "advantage",
+        "connection",
+        "invitation"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "barrier",
+      "topics": [
+        "p5-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-basically",
+      "word": "basically",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-03",
+      "sense": {
+        "vi": "về cơ bản; nói chung",
+        "def_en": "used to introduce the most important or simplest facts about something"
+      },
+      "phrase": {
+        "en": "basically the same",
+        "vi": "về cơ bản là giống nhau"
+      },
+      "examples": [
+        {
+          "en": "The two plans are basically the same.",
+          "vi": "Hai kế hoạch về cơ bản giống nhau."
+        },
+        {
+          "en": "Basically, we need more time and a clearer schedule.",
+          "vi": "Nói chung, chúng ta cần thêm thời gian và một lịch trình rõ ràng hơn."
+        }
+      ],
+      "distractors": [
+        "occasionally",
+        "exactly",
+        "formally"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "basically",
+      "topics": [
+        "p5-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-being",
+      "word": "being",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-03",
+      "sense": {
+        "vi": "sinh vật; con người",
+        "def_en": "a living creature or person"
+      },
+      "phrase": {
+        "en": "a human being",
+        "vi": "một con người"
+      },
+      "examples": [
+        {
+          "en": "Every human being needs food, water, and rest.",
+          "vi": "Mọi con người đều cần thức ăn, nước uống và nghỉ ngơi."
+        },
+        {
+          "en": "The story describes a mysterious being from another planet.",
+          "vi": "Câu chuyện miêu tả một sinh vật bí ẩn đến từ hành tinh khác."
+        }
+      ],
+      "distractors": [
+        "object",
+        "machine",
+        "building"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "being",
+      "topics": [
+        "p5-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bent",
+      "word": "bent",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-03",
+      "sense": {
+        "vi": "bị cong; uốn cong",
+        "def_en": "not straight; curved or turned away from a straight position"
+      },
+      "phrase": {
+        "en": "slightly bent",
+        "vi": "hơi cong"
+      },
+      "examples": [
+        {
+          "en": "One corner of the metal frame was slightly bent.",
+          "vi": "Một góc của khung kim loại bị cong nhẹ."
+        },
+        {
+          "en": "Keep your knees slightly bent when you lift the box.",
+          "vi": "Hãy hơi khuỵu đầu gối khi nâng chiếc hộp."
+        }
+      ],
+      "distractors": [
+        "straight",
+        "flat",
+        "level"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "bent",
+      "topics": [
+        "p5-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-beyond",
+      "word": "beyond",
+      "pos": "prep.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-03",
+      "sense": {
+        "vi": "vượt quá; ở phía bên kia",
+        "def_en": "at or to the farther side of something, or outside a particular limit"
+      },
+      "phrase": {
+        "en": "beyond the city centre",
+        "vi": "ở ngoài trung tâm thành phố"
+      },
+      "examples": [
+        {
+          "en": "The village is beyond the mountains.",
+          "vi": "Ngôi làng nằm phía bên kia dãy núi."
+        },
+        {
+          "en": "The cost was beyond our original budget.",
+          "vi": "Chi phí vượt quá ngân sách ban đầu của chúng tôi."
+        }
+      ],
+      "distractors": [
+        "inside",
+        "beneath",
+        "within"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "beyond",
+      "topics": [
+        "p5-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bitter",
+      "word": "bitter",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-03",
+      "sense": {
+        "vi": "đắng; cay đắng",
+        "def_en": "having a sharp unpleasant taste, or showing strong unhappy feelings"
+      },
+      "phrase": {
+        "en": "a bitter taste",
+        "vi": "vị đắng"
+      },
+      "examples": [
+        {
+          "en": "The medicine has a bitter taste, so drink some water afterwards.",
+          "vi": "Thuốc có vị đắng, vì vậy hãy uống chút nước sau đó."
+        },
+        {
+          "en": "He felt bitter about the unfair decision for a long time.",
+          "vi": "Anh ấy đã cảm thấy cay đắng về quyết định không công bằng trong một thời gian dài."
+        }
+      ],
+      "distractors": [
+        "sweet",
+        "mild",
+        "pleasant"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "bitter",
+      "topics": [
+        "p5-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-blame",
+      "word": "blame",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-03",
+      "sense": {
+        "vi": "đổ lỗi; quy trách nhiệm",
+        "def_en": "to say or think that someone is responsible for a mistake or problem"
+      },
+      "phrase": {
+        "en": "blame someone for",
+        "vi": "đổ lỗi cho ai về việc gì"
+      },
+      "examples": [
+        {
+          "en": "It is unfair to blame one person for the whole team's mistake.",
+          "vi": "Thật không công bằng khi đổ lỗi cho một người về sai lầm của cả nhóm."
+        },
+        {
+          "en": "She blamed the delay on a problem with the train service.",
+          "vi": "Cô ấy cho rằng sự chậm trễ là do vấn đề của dịch vụ tàu."
+        }
+      ],
+      "distractors": [
+        "praise",
+        "thank",
+        "forgive"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "blame",
+      "topics": [
+        "p5-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bond",
+      "word": "bond",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-03",
+      "sense": {
+        "vi": "mối gắn kết; sự ràng buộc",
+        "def_en": "a close connection between people, groups, or things"
+      },
+      "phrase": {
+        "en": "a strong bond",
+        "vi": "mối gắn kết bền chặt"
+      },
+      "examples": [
+        {
+          "en": "Sharing experiences can create a strong bond between friends.",
+          "vi": "Chia sẻ trải nghiệm có thể tạo nên sự gắn kết bền chặt giữa bạn bè."
+        },
+        {
+          "en": "The course helped build a bond among the students.",
+          "vi": "Khóa học giúp xây dựng sự gắn kết giữa các học viên."
+        }
+      ],
+      "distractors": [
+        "conflict",
+        "gap",
+        "barrier"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "bond",
+      "topics": [
+        "p5-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-breath",
+      "word": "breath",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-03",
+      "sense": {
+        "vi": "hơi thở; một lần thở",
+        "def_en": "the air that you take into and send out of your lungs"
+      },
+      "phrase": {
+        "en": "take a deep breath",
+        "vi": "hít một hơi thật sâu"
+      },
+      "examples": [
+        {
+          "en": "Take a deep breath before you begin speaking.",
+          "vi": "Hãy hít một hơi thật sâu trước khi bắt đầu nói."
+        },
+        {
+          "en": "The cold air made her breath visible.",
+          "vi": "Không khí lạnh khiến hơi thở của cô ấy hiện rõ."
+        }
+      ],
+      "distractors": [
+        "voice",
+        "sound",
+        "movement"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "breath",
+      "topics": [
+        "p5-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-brief",
+      "word": "brief",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-03",
+      "sense": {
+        "vi": "ngắn gọn; trong thời gian ngắn",
+        "def_en": "lasting only a short time or using few words"
+      },
+      "phrase": {
+        "en": "a brief explanation",
+        "vi": "lời giải thích ngắn gọn"
+      },
+      "examples": [
+        {
+          "en": "The teacher gave a brief explanation of the task.",
+          "vi": "Giáo viên đưa ra lời giải thích ngắn gọn về nhiệm vụ."
+        },
+        {
+          "en": "We had a brief meeting before the event began.",
+          "vi": "Chúng tôi có một cuộc họp ngắn trước khi sự kiện bắt đầu."
+        }
+      ],
+      "distractors": [
+        "lengthy",
+        "detailed",
+        "permanent"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "brief",
+      "topics": [
+        "p5-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-broad",
+      "word": "broad",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-03",
+      "sense": {
+        "vi": "rộng; bao quát",
+        "def_en": "wide in distance or covering many different subjects or ideas"
+      },
+      "phrase": {
+        "en": "a broad range",
+        "vi": "một phạm vi rộng"
+      },
+      "examples": [
+        {
+          "en": "The library has a broad range of books for learners.",
+          "vi": "Thư viện có nhiều loại sách dành cho người học."
+        },
+        {
+          "en": "We need a broad understanding of the issue before deciding.",
+          "vi": "Chúng ta cần hiểu vấn đề một cách bao quát trước khi quyết định."
+        }
+      ],
+      "distractors": [
+        "narrow",
+        "limited",
+        "specific"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "broad",
+      "topics": [
+        "p5-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-broadcast",
+      "word": "broadcast",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-03",
+      "sense": {
+        "vi": "phát sóng; truyền đi",
+        "def_en": "to send out programmes or information by radio, television, or the internet"
+      },
+      "phrase": {
+        "en": "broadcast live",
+        "vi": "phát sóng trực tiếp"
+      },
+      "examples": [
+        {
+          "en": "The station will broadcast the concert live tonight.",
+          "vi": "Đài sẽ phát sóng trực tiếp buổi hòa nhạc tối nay."
+        },
+        {
+          "en": "The interview was broadcast across the country.",
+          "vi": "Buổi phỏng vấn được phát sóng trên khắp cả nước."
+        }
+      ],
+      "distractors": [
+        "record",
+        "silence",
+        "interrupt"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "broadcast",
+      "topics": [
+        "p5-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-budget",
+      "word": "budget",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-03",
+      "sense": {
+        "vi": "ngân sách; khoản tiền dự trù",
+        "def_en": "a plan showing how much money is available and how it will be spent"
+      },
+      "phrase": {
+        "en": "stay within budget",
+        "vi": "không vượt ngân sách"
+      },
+      "examples": [
+        {
+          "en": "We need to stay within budget when planning the trip.",
+          "vi": "Chúng ta cần giữ chi phí trong ngân sách khi lên kế hoạch cho chuyến đi."
+        },
+        {
+          "en": "The school has a limited budget for new equipment.",
+          "vi": "Nhà trường có ngân sách hạn chế để mua thiết bị mới."
+        }
+      ],
+      "distractors": [
+        "income",
+        "profit",
+        "salary"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "budget",
+      "topics": [
+        "p5-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bunch",
+      "word": "bunch",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-03",
+      "sense": {
+        "vi": "một bó; một nhóm",
+        "def_en": "a number of things of the same type held or grouped together"
+      },
+      "phrase": {
+        "en": "a bunch of flowers",
+        "vi": "một bó hoa"
+      },
+      "examples": [
+        {
+          "en": "He brought a bunch of flowers to the celebration.",
+          "vi": "Anh ấy mang một bó hoa đến buổi lễ."
+        },
+        {
+          "en": "I found a bunch of old photographs in a drawer.",
+          "vi": "Tôi tìm thấy một xấp ảnh cũ trong ngăn kéo."
+        }
+      ],
+      "distractors": [
+        "piece",
+        "pair",
+        "single"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "bunch",
+      "topics": [
+        "p5-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cable",
+      "word": "cable",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-03",
+      "sense": {
+        "vi": "dây cáp; cáp truyền tín hiệu",
+        "def_en": "a thick wire or group of wires used to carry electricity or information"
+      },
+      "phrase": {
+        "en": "connect a cable",
+        "vi": "kết nối dây cáp"
+      },
+      "examples": [
+        {
+          "en": "This cable connects the computer to the screen.",
+          "vi": "Sợi cáp này kết nối máy tính với màn hình."
+        },
+        {
+          "en": "The technician replaced the damaged internet cable.",
+          "vi": "Kỹ thuật viên đã thay sợi cáp internet bị hỏng."
+        }
+      ],
+      "distractors": [
+        "battery",
+        "screen",
+        "button"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "cable",
+      "topics": [
+        "p5-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
