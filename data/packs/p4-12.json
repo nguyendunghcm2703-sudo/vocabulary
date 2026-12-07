@@ -35,7 +35,7 @@
     {
       "id": "w-exchange",
       "word": "exchange",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-12",
@@ -55,6 +55,10 @@
         {
           "en": "You can exchange this shirt for a larger size.",
           "vi": "Bạn có thể đổi chiếc áo này lấy cỡ lớn hơn."
+        },
+        {
+          "en": "We exchanged phone numbers after the meeting.",
+          "vi": "Chúng tôi trao đổi số điện thoại sau cuộc họp."
         }
       ],
       "distractors": [
@@ -355,7 +359,7 @@
     {
       "id": "w-export",
       "word": "export",
-      "pos": "v.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-12",
@@ -375,6 +379,10 @@
         {
           "en": "The company hopes to export its products next year.",
           "vi": "Công ty hy vọng sẽ xuất khẩu sản phẩm vào năm tới."
+        },
+        {
+          "en": "The country exports coffee to many markets.",
+          "vi": "Quốc gia này xuất khẩu cà phê sang nhiều thị trường."
         }
       ],
       "distractors": [
@@ -475,7 +483,7 @@
     {
       "id": "w-fancy",
       "word": "fancy",
-      "pos": "v.",
+      "pos": "v./adj.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-12",
@@ -495,6 +503,10 @@
         {
           "en": "I don't fancy eating out tonight.",
           "vi": "Tối nay tôi không muốn đi ăn ngoài."
+        },
+        {
+          "en": "They stayed in a fancy hotel near the beach.",
+          "vi": "Họ ở trong một khách sạn sang trọng gần bãi biển."
         }
       ],
       "distractors": [
@@ -635,7 +647,7 @@
     {
       "id": "w-favour",
       "word": "favour",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-12",
@@ -655,6 +667,10 @@
         {
           "en": "He asked his neighbour for a small favour.",
           "vi": "Anh ấy nhờ người hàng xóm giúp một việc nhỏ."
+        },
+        {
+          "en": "Could you favour me with an answer?",
+          "vi": "Bạn có thể vui lòng trả lời tôi không?"
         }
       ],
       "distractors": [
@@ -715,7 +731,7 @@
     {
       "id": "w-file",
       "word": "file",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-12",
@@ -735,6 +751,10 @@
         {
           "en": "I keep each student's work in a separate file.",
           "vi": "Tôi lưu bài làm của mỗi học sinh trong một hồ sơ riêng."
+        },
+        {
+          "en": "Please file these documents by date.",
+          "vi": "Vui lòng sắp xếp những tài liệu này theo ngày."
         }
       ],
       "distractors": [
