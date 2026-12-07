@@ -195,7 +195,7 @@
     {
       "id": "w-request",
       "word": "request",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-38",
@@ -215,6 +215,10 @@
         {
           "en": "Your request will be considered tomorrow.",
           "vi": "Yêu cầu của bạn sẽ được xem xét vào ngày mai."
+        },
+        {
+          "en": "I requested more information about the course.",
+          "vi": "Tôi yêu cầu thêm thông tin về khóa học."
         }
       ],
       "distractors": [
