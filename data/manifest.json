@@ -3675,8 +3675,42 @@
       },
       "file": "packs/p4-17.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-18",
+      "dot": 4,
+      "title_vi": "Giới hạn, địa điểm và đời sống",
+      "title_en": "Limits, Places & Everyday Life",
+      "words": [
+        "w-lack",
+        "w-latest",
+        "w-lay",
+        "w-layer",
+        "w-leading",
+        "w-leaf",
+        "w-leather",
+        "w-legal",
+        "w-leisure",
+        "w-length",
+        "w-limit",
+        "w-lip",
+        "w-liquid",
+        "w-literature",
+        "w-living",
+        "w-locate",
+        "w-located",
+        "w-location",
+        "w-lonely",
+        "w-loss"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p4-18.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2033,
+  "total_words": 2053,
   "pack_count": 100
 }
