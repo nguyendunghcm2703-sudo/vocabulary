@@ -22,7 +22,7 @@
     {
       "id": "w-place",
       "word": "place",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A1",
       "dot": 3,
       "pack": "p3-06",
@@ -42,6 +42,10 @@
         {
           "en": "I know a good place to eat.",
           "vi": "Tôi biết một nơi ăn ngon."
+        },
+        {
+          "en": "Place the cups on the table.",
+          "vi": "Hãy đặt những chiếc cốc lên bàn."
         }
       ],
       "distractors": [
@@ -262,7 +266,7 @@
     {
       "id": "w-shop",
       "word": "shop",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A1",
       "dot": 3,
       "pack": "p3-06",
@@ -282,6 +286,10 @@
         {
           "en": "I buy bread at the shop.",
           "vi": "Tôi mua bánh mì ở cửa hàng."
+        },
+        {
+          "en": "I usually shop for groceries on Saturdays.",
+          "vi": "Tôi thường mua thực phẩm vào thứ Bảy."
         }
       ],
       "distractors": [
