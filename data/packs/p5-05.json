@@ -155,7 +155,7 @@
     {
       "id": "w-concern",
       "word": "concern",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-05",
@@ -175,6 +175,10 @@
         {
           "en": "One concern is that the project may take longer than expected.",
           "vi": "Một điều đáng lo là dự án có thể kéo dài hơn dự kiến."
+        },
+        {
+          "en": "The news concerns everyone in the community.",
+          "vi": "Tin tức này liên quan đến mọi người trong cộng đồng."
         }
       ],
       "distractors": [
@@ -235,7 +239,7 @@
     {
       "id": "w-conduct",
       "word": "conduct",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-05",
@@ -255,6 +259,10 @@
         {
           "en": "They conducted a survey among 500 students.",
           "vi": "Họ đã thực hiện một cuộc khảo sát với 500 sinh viên."
+        },
+        {
+          "en": "The school conducted a survey among parents.",
+          "vi": "Nhà trường tiến hành một cuộc khảo sát phụ huynh."
         }
       ],
       "distractors": [
