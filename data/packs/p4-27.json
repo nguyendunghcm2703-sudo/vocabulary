@@ -24,7 +24,8 @@
       "w-seed",
       "w-sensible",
       "w-seriously",
-      "w-setting"
+      "w-setting",
+      "w-nuclear"
     ],
     "theme": {
       "h": 260,
@@ -825,6 +826,46 @@
       "status": "draft",
       "icon": "📘",
       "normalized_word": "setting",
+      "topics": [
+        "p4-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-nuclear",
+      "word": "nuclear",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-27",
+      "sense": {
+        "vi": "thuộc hạt nhân; liên quan đến năng lượng hạt nhân",
+        "def_en": "relating to the nucleus of an atom or to energy produced by nuclear reactions"
+      },
+      "phrase": {
+        "en": "nuclear power",
+        "vi": "năng lượng hạt nhân"
+      },
+      "examples": [
+        {
+          "en": "The country is debating whether to build a nuclear power station.",
+          "vi": "Quốc gia này đang tranh luận về việc có nên xây dựng nhà máy điện hạt nhân hay không."
+        },
+        {
+          "en": "Nuclear energy can produce large amounts of electricity.",
+          "vi": "Năng lượng hạt nhân có thể tạo ra lượng điện lớn."
+        }
+      ],
+      "distractors": [
+        "solar",
+        "wind",
+        "hydroelectric"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "nuclear",
       "topics": [
         "p4-27"
       ],
