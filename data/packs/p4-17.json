@@ -35,7 +35,7 @@
     {
       "id": "w-influence",
       "word": "influence",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-17",
@@ -55,6 +55,10 @@
         {
           "en": "Social media can influence the way people communicate.",
           "vi": "Mạng xã hội có thể ảnh hưởng đến cách mọi người giao tiếp."
+        },
+        {
+          "en": "Her experience influenced her decision.",
+          "vi": "Kinh nghiệm của cô ấy đã ảnh hưởng đến quyết định."
         }
       ],
       "distractors": [
@@ -475,7 +479,7 @@
     {
       "id": "w-iron",
       "word": "iron",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-17",
@@ -495,6 +499,10 @@
         {
           "en": "Iron is used in buildings, tools, and machines.",
           "vi": "Sắt được sử dụng trong các tòa nhà, dụng cụ và máy móc."
+        },
+        {
+          "en": "They iron their shirts every Sunday.",
+          "vi": "Họ là quần áo vào mỗi Chủ nhật."
         }
       ],
       "distractors": [
@@ -515,7 +523,7 @@
     {
       "id": "w-issue",
       "word": "issue",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-17",
@@ -535,6 +543,10 @@
         {
           "en": "Students discussed the issue of plastic waste.",
           "vi": "Học sinh thảo luận về vấn đề rác thải nhựa."
+        },
+        {
+          "en": "The magazine is issued every month.",
+          "vi": "Tạp chí được phát hành mỗi tháng."
         }
       ],
       "distractors": [
@@ -595,7 +607,7 @@
     {
       "id": "w-judge",
       "word": "judge",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-17",
@@ -615,6 +627,10 @@
         {
           "en": "A judge must consider the evidence before making a decision.",
           "vi": "Thẩm phán phải xem xét bằng chứng trước khi đưa ra quyết định."
+        },
+        {
+          "en": "Try not to judge people too quickly.",
+          "vi": "Cố gắng đừng đánh giá người khác quá nhanh."
         }
       ],
       "distractors": [
@@ -715,7 +731,7 @@
     {
       "id": "w-kick",
       "word": "kick",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-17",
@@ -735,6 +751,10 @@
         {
           "en": "Please do not kick the door when it is stuck.",
           "vi": "Đừng đá vào cửa khi nó bị kẹt."
+        },
+        {
+          "en": "He gave the ball a powerful kick.",
+          "vi": "Anh ấy đá quả bóng rất mạnh."
         }
       ],
       "distractors": [
@@ -755,7 +775,7 @@
     {
       "id": "w-label",
       "word": "label",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-17",
@@ -775,6 +795,10 @@
         {
           "en": "The label shows the product's name and ingredients.",
           "vi": "Nhãn ghi tên và thành phần của sản phẩm."
+        },
+        {
+          "en": "Please label each box clearly.",
+          "vi": "Vui lòng ghi nhãn rõ ràng cho từng chiếc hộp."
         }
       ],
       "distractors": [
