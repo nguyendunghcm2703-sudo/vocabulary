@@ -241,7 +241,7 @@
       "pack": "p2-30",
       "sense": {
         "vi": "nhớ; bỏ lỡ; không gặp",
-        "def_en": "to feel sad because someone or something is not with you, or to fail to see or catch something"
+        "def_en": "to feel sad because someone or something is not with you, or to fail to see, hear, catch or attend something"
       },
       "phrase": {
         "en": "miss the bus",
@@ -321,7 +321,7 @@
       "pack": "p2-30",
       "sense": {
         "vi": "mô hình; mẫu; người mẫu",
-        "def_en": "a representation of something, or a person who shows clothes"
+        "def_en": "a representation of something, or a person who is paid to show clothes"
       },
       "phrase": {
         "en": "a model of the city",
@@ -400,7 +400,7 @@
       "dot": 2,
       "pack": "p2-30",
       "sense": {
-        "vi": "khoảnh khắc; lát nữa",
+        "vi": "khoảnh khắc; chốc lát",
         "def_en": "a very short period of time"
       },
       "phrase": {
