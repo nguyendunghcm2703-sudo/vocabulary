@@ -61,7 +61,7 @@
     {
       "id": "w-chair",
       "word": "chair",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A1",
       "dot": 3,
       "pack": "p3-02",
@@ -81,6 +81,10 @@
         {
           "en": "There are four chairs at the table.",
           "vi": "Có bốn cái ghế quanh bàn."
+        },
+        {
+          "en": "She chaired the meeting yesterday.",
+          "vi": "Hôm qua cô ấy chủ trì cuộc họp."
         }
       ],
       "distractors": [
