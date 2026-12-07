@@ -280,7 +280,7 @@
       "dot": 2,
       "pack": "p2-32",
       "sense": {
-        "vi": "kế hoạch; lên kế hoạch",
+        "vi": "kế hoạch",
         "def_en": "an idea or set of actions for doing something"
       },
       "phrase": {
@@ -360,8 +360,8 @@
       "dot": 2,
       "pack": "p2-32",
       "sense": {
-        "vi": "cây; trồng cây",
-        "def_en": "a living thing that grows in the ground, or to put it in the ground"
+        "vi": "cây; thực vật",
+        "def_en": "a living thing that grows in the ground"
       },
       "phrase": {
         "en": "water the plants",
@@ -480,8 +480,8 @@
       "dot": 2,
       "pack": "p2-32",
       "sense": {
-        "vi": "điểm; ý; chỉ",
-        "def_en": "an idea, fact or detail, or to show something with your finger"
+        "vi": "điểm; ý; luận điểm",
+        "def_en": "an idea, fact or detail"
       },
       "phrase": {
         "en": "the main point",
@@ -760,8 +760,8 @@
       "dot": 2,
       "pack": "p2-32",
       "sense": {
-        "vi": "bưu điện; gửi thư; đăng bài",
-        "def_en": "the public system for sending letters and packages, or to send something"
+        "vi": "bưu phẩm; thư từ; dịch vụ bưu chính",
+        "def_en": "the public system for sending letters and packages"
       },
       "phrase": {
         "en": "send it by post",
