@@ -195,7 +195,7 @@
     {
       "id": "w-cast",
       "word": "cast",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-04",
@@ -215,6 +215,10 @@
         {
           "en": "Everyone in the cast worked hard during rehearsals.",
           "vi": "Tất cả diễn viên đều làm việc chăm chỉ trong các buổi tập."
+        },
+        {
+          "en": "The director cast a young actor in the main role.",
+          "vi": "Đạo diễn chọn một diễn viên trẻ vào vai chính."
         }
       ],
       "distractors": [
@@ -275,7 +279,7 @@
     {
       "id": "w-characteristic",
       "word": "characteristic",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-04",
@@ -295,6 +299,10 @@
         {
           "en": "One characteristic of this design is its simplicity.",
           "vi": "Một đặc điểm của thiết kế này là sự đơn giản."
+        },
+        {
+          "en": "Patience is characteristic of a good teacher.",
+          "vi": "Sự kiên nhẫn là đặc điểm của một giáo viên giỏi."
         }
       ],
       "distractors": [
@@ -315,7 +323,7 @@
     {
       "id": "w-chief",
       "word": "chief",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-04",
@@ -335,6 +343,10 @@
         {
           "en": "Her chief responsibility is managing the project.",
           "vi": "Trách nhiệm chính của cô ấy là quản lý dự án."
+        },
+        {
+          "en": "The chief spoke to the whole team.",
+          "vi": "Người đứng đầu đã nói chuyện với cả đội."
         }
       ],
       "distractors": [
@@ -515,7 +527,7 @@
     {
       "id": "w-classic",
       "word": "classic",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-04",
@@ -535,6 +547,10 @@
         {
           "en": "It is a classic design that never seems old-fashioned.",
           "vi": "Đó là một thiết kế kinh điển dường như không bao giờ lỗi thời."
+        },
+        {
+          "en": "The novel has become a classic.",
+          "vi": "Cuốn tiểu thuyết đã trở thành một tác phẩm kinh điển."
         }
       ],
       "distractors": [
@@ -635,7 +651,7 @@
     {
       "id": "w-comfort",
       "word": "comfort",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-04",
@@ -655,6 +671,10 @@
         {
           "en": "The quiet room provided a sense of comfort.",
           "vi": "Căn phòng yên tĩnh mang lại cảm giác dễ chịu."
+        },
+        {
+          "en": "Her kind words comforted him.",
+          "vi": "Những lời tử tế của cô ấy an ủi anh."
         }
       ],
       "distractors": [
@@ -675,7 +695,7 @@
     {
       "id": "w-commission",
       "word": "commission",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-04",
@@ -695,6 +715,10 @@
         {
           "en": "The commission published its findings last month.",
           "vi": "Ủy ban đã công bố những phát hiện của mình vào tháng trước."
+        },
+        {
+          "en": "The company commissioned a new report.",
+          "vi": "Công ty đặt làm một báo cáo mới."
         }
       ],
       "distractors": [
