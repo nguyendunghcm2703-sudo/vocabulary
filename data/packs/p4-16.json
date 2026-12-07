@@ -75,7 +75,7 @@
     {
       "id": "w-hurry",
       "word": "hurry",
-      "pos": "v.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-16",
@@ -95,6 +95,10 @@
         {
           "en": "She hurried home to prepare dinner.",
           "vi": "Cô ấy vội vã về nhà để chuẩn bị bữa tối."
+        },
+        {
+          "en": "There is no hurry; we have plenty of time.",
+          "vi": "Không cần vội; chúng ta còn nhiều thời gian."
         }
       ],
       "distractors": [
@@ -355,7 +359,7 @@
     {
       "id": "w-impact",
       "word": "impact",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-16",
@@ -375,6 +379,10 @@
         {
           "en": "We discussed the impact of technology on everyday life.",
           "vi": "Chúng tôi thảo luận về ảnh hưởng của công nghệ đối với cuộc sống hằng ngày."
+        },
+        {
+          "en": "The new law will impact small businesses.",
+          "vi": "Luật mới sẽ ảnh hưởng đến các doanh nghiệp nhỏ."
         }
       ],
       "distractors": [
@@ -395,7 +403,7 @@
     {
       "id": "w-import",
       "word": "import",
-      "pos": "v.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-16",
@@ -415,6 +423,10 @@
         {
           "en": "This company imports machines from Germany.",
           "vi": "Công ty này nhập khẩu máy móc từ Đức."
+        },
+        {
+          "en": "The country imports most of its oil.",
+          "vi": "Quốc gia này nhập khẩu phần lớn dầu mỏ."
         }
       ],
       "distractors": [
