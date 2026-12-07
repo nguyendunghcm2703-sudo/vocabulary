@@ -235,7 +235,7 @@
     {
       "id": "w-tidy",
       "word": "tidy",
-      "pos": "adj.",
+      "pos": "adj./v.",
       "level": "A2",
       "sense": {
         "vi": "gọn gàng; ngăn nắp",
@@ -253,6 +253,10 @@
         {
           "en": "Her room is always clean and tidy.",
           "vi": "Phòng của cô ấy luôn sạch sẽ và ngăn nắp."
+        },
+        {
+          "en": "Please tidy your desk before you leave.",
+          "vi": "Hãy dọn gọn bàn làm việc trước khi rời đi."
         }
       ],
       "distractors": [
@@ -275,7 +279,7 @@
     {
       "id": "w-tie",
       "word": "tie",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "sense": {
         "vi": "buộc; thắt",
@@ -293,6 +297,10 @@
         {
           "en": "Tie the two boxes together carefully.",
           "vi": "Hãy buộc hai chiếc hộp lại với nhau cẩn thận."
+        },
+        {
+          "en": "He wore a blue tie to the interview.",
+          "vi": "Anh ấy đeo cà vạt xanh đến buổi phỏng vấn."
         }
       ],
       "distractors": [
@@ -315,7 +323,7 @@
     {
       "id": "w-tip",
       "word": "tip",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "sense": {
         "vi": "lời khuyên; mẹo",
@@ -333,6 +341,10 @@
         {
           "en": "She gave me a useful tip about cooking rice.",
           "vi": "Cô ấy cho tôi một mẹo hữu ích để nấu cơm."
+        },
+        {
+          "en": "Could you tip the waiter, please?",
+          "vi": "Bạn có thể boa cho người phục vụ không?"
         }
       ],
       "distractors": [
@@ -395,7 +407,7 @@
     {
       "id": "w-top",
       "word": "top",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "A2",
       "sense": {
         "vi": "phần trên; đỉnh",
@@ -413,6 +425,10 @@
         {
           "en": "We reached the top of the hill before sunset.",
           "vi": "Chúng tôi lên đến đỉnh đồi trước khi mặt trời lặn."
+        },
+        {
+          "en": "She is one of the top students in her class.",
+          "vi": "Cô ấy là một trong những học sinh đứng đầu lớp."
         }
       ],
       "distractors": [
@@ -435,7 +451,7 @@
     {
       "id": "w-touch",
       "word": "touch",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "sense": {
         "vi": "chạm; sờ",
@@ -453,6 +469,10 @@
         {
           "en": "You can touch the screen to choose an answer.",
           "vi": "Bạn có thể chạm vào màn hình để chọn câu trả lời."
+        },
+        {
+          "en": "The film had a personal touch that made it special.",
+          "vi": "Bộ phim có nét riêng khiến nó trở nên đặc biệt."
         }
       ],
       "distractors": [
@@ -475,7 +495,7 @@
     {
       "id": "w-tour",
       "word": "tour",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "sense": {
         "vi": "chuyến tham quan",
@@ -493,6 +513,10 @@
         {
           "en": "The guide showed us around during the tour.",
           "vi": "Hướng dẫn viên đưa chúng tôi đi tham quan trong chuyến đi."
+        },
+        {
+          "en": "The band will tour Europe next year.",
+          "vi": "Ban nhạc sẽ lưu diễn ở châu Âu vào năm tới."
         }
       ],
       "distractors": [
@@ -675,7 +699,7 @@
     {
       "id": "w-toy",
       "word": "toy",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "A2",
       "sense": {
         "vi": "đồ chơi",
@@ -693,6 +717,10 @@
         {
           "en": "This shop sells wooden toys.",
           "vi": "Cửa hàng này bán đồ chơi bằng gỗ."
+        },
+        {
+          "en": "The children played with a toy train.",
+          "vi": "Bọn trẻ chơi với một đoàn tàu đồ chơi."
         }
       ],
       "distractors": [
@@ -715,7 +743,7 @@
     {
       "id": "w-track",
       "word": "track",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "sense": {
         "vi": "đường ray; đường chạy; lối mòn",
@@ -733,6 +761,10 @@
         {
           "en": "The athletes are training on the running track.",
           "vi": "Các vận động viên đang tập luyện trên đường chạy."
+        },
+        {
+          "en": "The app can track your daily steps.",
+          "vi": "Ứng dụng có thể theo dõi số bước chân hằng ngày của bạn."
         }
       ],
       "distractors": [
