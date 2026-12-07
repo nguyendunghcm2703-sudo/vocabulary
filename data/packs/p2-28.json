@@ -321,20 +321,20 @@
       "pack": "p2-28",
       "sense": {
         "vi": "bên trái; trái",
-        "def_en": "the side of your body or a direction opposite to right"
+        "def_en": "on the side of your body that is opposite to your right"
       },
       "phrase": {
-        "en": "turn left",
-        "vi": "rẽ trái"
+        "en": "the left side",
+        "vi": "phía bên trái"
       },
       "examples": [
         {
-          "en": "Turn left at the next street.",
-          "vi": "Rẽ trái ở con phố tiếp theo."
+          "en": "The left side of the road is closed.",
+          "vi": "Phía bên trái con đường đang bị đóng."
         },
         {
-          "en": "There is a small shop on the left.",
-          "vi": "Có một cửa hàng nhỏ ở bên trái."
+          "en": "The shop is on the left side of the street.",
+          "vi": "Cửa hàng nằm ở phía bên trái con phố."
         }
       ],
       "distractors": [
