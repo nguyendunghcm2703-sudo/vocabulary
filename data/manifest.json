@@ -3001,8 +3001,42 @@
       },
       "file": "packs/p3-45.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-46",
+      "dot": 3,
+      "title_vi": "Di chuyển, con người và cuộc sống",
+      "title_en": "Travel, People & Everyday Life",
+      "words": [
+        "w-trainer",
+        "w-training",
+        "w-transport",
+        "w-traveller",
+        "w-trouble",
+        "w-truck",
+        "w-twin",
+        "w-typical",
+        "w-underground",
+        "w-understanding",
+        "w-unfortunately",
+        "w-unhappy",
+        "w-uniform",
+        "w-unit",
+        "w-united",
+        "w-unusual",
+        "w-used-to",
+        "w-user",
+        "w-usual",
+        "w-valley"
+      ],
+      "theme": {
+        "h": 205,
+        "e": "📗"
+      },
+      "file": "packs/p3-46.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1639,
-  "pack_count": 95
+  "total_words": 1659,
+  "pack_count": 96
 }
