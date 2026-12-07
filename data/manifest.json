@@ -5138,6 +5138,40 @@
       },
       "file": "packs/p5-27.json",
       "word_count": 21
+    },
+    {
+      "id": "p5-28",
+      "dot": 5,
+      "title_vi": "Quan điểm, sức khỏe và giao tiếp",
+      "title_en": "Views, health & communication",
+      "words": [
+        "w-bet",
+        "w-via",
+        "w-whom",
+        "w-upon",
+        "w-truly",
+        "w-vaccine",
+        "w-vitamin",
+        "w-therapy",
+        "w-surgery",
+        "w-opponent",
+        "w-oppose",
+        "w-opposed",
+        "w-opposition",
+        "w-offence",
+        "w-offend",
+        "w-offensive",
+        "w-rescue",
+        "w-shock",
+        "w-shocked",
+        "w-unconscious"
+      ],
+      "theme": {
+        "h": 290,
+        "e": "📘"
+      },
+      "file": "packs/p5-28.json",
+      "word_count": 20
     }
   ],
   "total_words": 2533,
