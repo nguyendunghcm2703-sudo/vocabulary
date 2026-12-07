@@ -41,7 +41,7 @@
       "pack": "p2-41",
       "sense": {
         "vi": "việc đọc; bài đọc",
-        "def_en": "the activity of looking at and understanding written words"
+        "def_en": "the activity of reading, or a piece of text that people read"
       },
       "phrase": {
         "en": "reading practice",
@@ -733,8 +733,8 @@
           "vi": "Họ sống ở miền nam đất nước."
         },
         {
-          "en": "The birds fly south in winter.",
-          "vi": "Những con chim bay về phía nam vào mùa đông."
+          "en": "The south of the country is usually warmer.",
+          "vi": "Miền nam của đất nước thường ấm hơn."
         }
       ],
       "distractors": [
