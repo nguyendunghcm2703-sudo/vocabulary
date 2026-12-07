@@ -715,7 +715,7 @@
     {
       "id": "w-witness",
       "word": "witness",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-24",
@@ -735,6 +735,10 @@
         {
           "en": "Several witnesses were present at the meeting.",
           "vi": "Một số người chứng kiến đã có mặt tại cuộc họp."
+        },
+        {
+          "en": "She witnessed the accident from her window.",
+          "vi": "Cô ấy chứng kiến vụ tai nạn từ cửa sổ."
         }
       ],
       "distractors": [
@@ -755,7 +759,7 @@
     {
       "id": "w-worth",
       "word": "worth",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-24",
@@ -775,6 +779,10 @@
         {
           "en": "It's worth taking a short break before you continue.",
           "vi": "Bạn nên nghỉ ngắn một chút trước khi tiếp tục."
+        },
+        {
+          "en": "The book is worth a careful read.",
+          "vi": "Cuốn sách đáng để đọc kỹ."
         }
       ],
       "distractors": [
