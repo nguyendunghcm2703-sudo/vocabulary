@@ -4899,6 +4899,40 @@
       },
       "file": "packs/p5-20.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-21",
+      "dot": 5,
+      "title_vi": "Lựa chọn, tổ chức và môi trường",
+      "title_en": "Choices, organization & surroundings",
+      "words": [
+        "w-scale",
+        "w-scheme",
+        "w-sector",
+        "w-secure",
+        "w-seek",
+        "w-select",
+        "w-selection",
+        "w-senior",
+        "w-sensitive",
+        "w-sequence",
+        "w-session",
+        "w-settle",
+        "w-shade",
+        "w-shadow",
+        "w-shallow",
+        "w-shelter",
+        "w-significant",
+        "w-significantly",
+        "w-silence",
+        "w-silk"
+      ],
+      "theme": {
+        "h": 215,
+        "e": "📘"
+      },
+      "file": "packs/p5-21.json",
+      "word_count": 20
     }
   ],
   "total_words": 2533,
