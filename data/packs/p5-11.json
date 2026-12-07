@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p5-11",
+    "dot": 5,
+    "title_vi": "Phản hồi, xã hội và kỹ năng làm việc",
+    "title_en": "Feedback, society & working skills",
+    "words": [
+      "w-feedback",
+      "w-flexible",
+      "w-forgive",
+      "w-former",
+      "w-freedom",
+      "w-frequency",
+      "w-fully",
+      "w-furthermore",
+      "w-gain",
+      "w-generate",
+      "w-genre",
+      "w-govern",
+      "w-gradually",
+      "w-grant",
+      "w-guarantee",
+      "w-handle",
+      "w-household",
+      "w-housing",
+      "w-humorous",
+      "w-humour"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "💡"
+    }
+  },
+  "words": [
+    {
+      "id": "w-feedback",
+      "word": "feedback",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-11",
+      "sense": {
+        "vi": "ý kiến phản hồi; thông tin góp ý",
+        "def_en": "comments or information about how well something is working"
+      },
+      "phrase": {
+        "en": "give feedback",
+        "vi": "đưa ra phản hồi"
+      },
+      "examples": [
+        {
+          "en": "The teacher gave us helpful feedback on our presentations.",
+          "vi": "Giáo viên đưa ra những góp ý hữu ích về bài thuyết trình của chúng tôi."
+        },
+        {
+          "en": "We welcome feedback from everyone who uses the service.",
+          "vi": "Chúng tôi hoan nghênh phản hồi từ mọi người sử dụng dịch vụ."
+        }
+      ],
+      "distractors": [
+        "permission",
+        "equipment",
+        "progress"
+      ],
+      "status": "draft",
+      "icon": "💡",
+      "normalized_word": "feedback",
+      "topics": [
+        "p5-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-flexible",
+      "word": "flexible",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-11",
+      "sense": {
+        "vi": "linh hoạt; dễ thay đổi",
+        "def_en": "able to change or adapt easily to new situations"
+      },
+      "phrase": {
+        "en": "a flexible schedule",
+        "vi": "lịch trình linh hoạt"
+      },
+      "examples": [
+        {
+          "en": "My working hours are flexible, so I can study in the evening.",
+          "vi": "Giờ làm việc của tôi khá linh hoạt nên tôi có thể học vào buổi tối."
+        },
+        {
+          "en": "We need a flexible plan in case the weather changes.",
+          "vi": "Chúng ta cần một kế hoạch linh hoạt phòng khi thời tiết thay đổi."
+        }
+      ],
+      "distractors": [
+        "permanent",
+        "accurate",
+        "ordinary"
+      ],
+      "status": "draft",
+      "icon": "💡",
+      "normalized_word": "flexible",
+      "topics": [
+        "p5-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-forgive",
+      "word": "forgive",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-11",
+      "sense": {
+        "vi": "tha thứ; bỏ qua lỗi lầm",
+        "def_en": "to stop feeling angry with someone for something they have done"
+      },
+      "phrase": {
+        "en": "forgive someone",
+        "vi": "tha thứ cho ai đó"
+      },
+      "examples": [
+        {
+          "en": "It took him some time to forgive his friend.",
+          "vi": "Anh ấy cần một khoảng thời gian để tha thứ cho bạn mình."
+        },
+        {
+          "en": "I hope you can forgive me for forgetting the meeting.",
+          "vi": "Tôi hy vọng bạn có thể tha thứ cho tôi vì đã quên cuộc họp."
+        }
+      ],
+      "distractors": [
+        "blame",
+        "remind",
+        "criticize"
+      ],
+      "status": "draft",
+      "icon": "💡",
+      "normalized_word": "forgive",
+      "topics": [
+        "p5-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-former",
+      "word": "former",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-11",
+      "sense": {
+        "vi": "trước đây; cũ; người tiền nhiệm",
+        "def_en": "having been something or someone in the past"
+      },
+      "phrase": {
+        "en": "a former teacher",
+        "vi": "một giáo viên trước đây"
+      },
+      "examples": [
+        {
+          "en": "The former manager still works with the company as an adviser.",
+          "vi": "Người quản lý trước đây vẫn làm việc với công ty với vai trò cố vấn."
+        },
+        {
+          "en": "She met a former colleague at the conference.",
+          "vi": "Cô ấy gặp một đồng nghiệp cũ tại hội nghị."
+        }
+      ],
+      "distractors": [
+        "future",
+        "current",
+        "usual"
+      ],
+      "status": "draft",
+      "icon": "💡",
+      "normalized_word": "former",
+      "topics": [
+        "p5-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-freedom",
+      "word": "freedom",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-11",
+      "sense": {
+        "vi": "sự tự do; quyền tự do",
+        "def_en": "the state of being free to make choices or act without unfair control"
+      },
+      "phrase": {
+        "en": "freedom of choice",
+        "vi": "quyền tự do lựa chọn"
+      },
+      "examples": [
+        {
+          "en": "Everyone should have the freedom to express an opinion respectfully.",
+          "vi": "Mọi người nên có quyền tự do bày tỏ ý kiến một cách tôn trọng."
+        },
+        {
+          "en": "The students enjoyed the freedom to choose their own projects.",
+          "vi": "Các học sinh thích thú với việc được tự do chọn dự án của mình."
+        }
+      ],
+      "distractors": [
+        "routine",
+        "pressure",
+        "limit"
+      ],
+      "status": "draft",
+      "icon": "💡",
+      "normalized_word": "freedom",
+      "topics": [
+        "p5-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-frequency",
+      "word": "frequency",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-11",
+      "sense": {
+        "vi": "tần suất; mức độ thường xuyên",
+        "def_en": "the number of times something happens during a particular period"
+      },
+      "phrase": {
+        "en": "frequency of visits",
+        "vi": "tần suất các chuyến thăm"
+      },
+      "examples": [
+        {
+          "en": "The frequency of the meetings will depend on the project.",
+          "vi": "Tần suất các cuộc họp sẽ phụ thuộc vào dự án."
+        },
+        {
+          "en": "You can change the frequency of these reminders in the settings.",
+          "vi": "Bạn có thể thay đổi tần suất của các lời nhắc này trong phần cài đặt."
+        }
+      ],
+      "distractors": [
+        "distance",
+        "direction",
+        "quantity"
+      ],
+      "status": "draft",
+      "icon": "💡",
+      "normalized_word": "frequency",
+      "topics": [
+        "p5-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fully",
+      "word": "fully",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-11",
+      "sense": {
+        "vi": "hoàn toàn; đầy đủ",
+        "def_en": "completely or as much as possible"
+      },
+      "phrase": {
+        "en": "fully understand",
+        "vi": "hiểu đầy đủ"
+      },
+      "examples": [
+        {
+          "en": "I fully understand why you made that decision.",
+          "vi": "Tôi hoàn toàn hiểu vì sao bạn đưa ra quyết định đó."
+        },
+        {
+          "en": "The new system is not fully ready yet.",
+          "vi": "Hệ thống mới vẫn chưa hoàn toàn sẵn sàng."
+        }
+      ],
+      "distractors": [
+        "partly",
+        "hardly",
+        "seldom"
+      ],
+      "status": "draft",
+      "icon": "💡",
+      "normalized_word": "fully",
+      "topics": [
+        "p5-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-furthermore",
+      "word": "furthermore",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-11",
+      "sense": {
+        "vi": "hơn nữa; ngoài ra",
+        "def_en": "used to add another point or reason"
+      },
+      "phrase": {
+        "en": "furthermore, it is important to note",
+        "vi": "hơn nữa, điều quan trọng cần lưu ý"
+      },
+      "examples": [
+        {
+          "en": "The hotel is close to the station; furthermore, it offers free breakfast.",
+          "vi": "Khách sạn gần nhà ga; hơn nữa, nơi đây còn phục vụ bữa sáng miễn phí."
+        },
+        {
+          "en": "The plan is affordable. Furthermore, it is easy to put into practice.",
+          "vi": "Kế hoạch này có chi phí hợp lý. Hơn nữa, nó dễ áp dụng."
+        }
+      ],
+      "distractors": [
+        "however",
+        "instead",
+        "otherwise"
+      ],
+      "status": "draft",
+      "icon": "💡",
+      "normalized_word": "furthermore",
+      "topics": [
+        "p5-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-gain",
+      "word": "gain",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-11",
+      "sense": {
+        "vi": "đạt được; thu được; lợi ích",
+        "def_en": "to get or achieve something, especially through effort"
+      },
+      "phrase": {
+        "en": "gain experience",
+        "vi": "tích lũy kinh nghiệm"
+      },
+      "examples": [
+        {
+          "en": "You can gain valuable experience by working on different projects.",
+          "vi": "Bạn có thể tích lũy kinh nghiệm quý báu khi làm nhiều dự án khác nhau."
+        },
+        {
+          "en": "She gained confidence after practising her presentation.",
+          "vi": "Cô ấy trở nên tự tin hơn sau khi luyện tập bài thuyết trình."
+        }
+      ],
+      "distractors": [
+        "lose",
+        "avoid",
+        "refuse"
+      ],
+      "status": "draft",
+      "icon": "💡",
+      "normalized_word": "gain",
+      "topics": [
+        "p5-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-generate",
+      "word": "generate",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-11",
+      "sense": {
+        "vi": "tạo ra; phát sinh",
+        "def_en": "to produce or create something"
+      },
+      "phrase": {
+        "en": "generate ideas",
+        "vi": "tạo ra ý tưởng"
+      },
+      "examples": [
+        {
+          "en": "The discussion helped us generate several new ideas.",
+          "vi": "Buổi thảo luận giúp chúng tôi nảy ra một số ý tưởng mới."
+        },
+        {
+          "en": "Solar panels generate electricity from sunlight.",
+          "vi": "Các tấm pin mặt trời tạo ra điện từ ánh sáng mặt trời."
+        }
+      ],
+      "distractors": [
+        "remove",
+        "prevent",
+        "divide"
+      ],
+      "status": "draft",
+      "icon": "💡",
+      "normalized_word": "generate",
+      "topics": [
+        "p5-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-genre",
+      "word": "genre",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-11",
+      "sense": {
+        "vi": "thể loại; dòng (âm nhạc, phim, sách)",
+        "def_en": "a particular type or style of art, music, film, or writing"
+      },
+      "phrase": {
+        "en": "a music genre",
+        "vi": "một thể loại âm nhạc"
+      },
+      "examples": [
+        {
+          "en": "Comedy is my favourite film genre.",
+          "vi": "Hài kịch là thể loại phim yêu thích của tôi."
+        },
+        {
+          "en": "The festival features music from many different genres.",
+          "vi": "Lễ hội giới thiệu âm nhạc thuộc nhiều thể loại khác nhau."
+        }
+      ],
+      "distractors": [
+        "audience",
+        "instrument",
+        "performance"
+      ],
+      "status": "draft",
+      "icon": "💡",
+      "normalized_word": "genre",
+      "topics": [
+        "p5-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-govern",
+      "word": "govern",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-11",
+      "sense": {
+        "vi": "cai quản; điều hành đất nước",
+        "def_en": "to control or manage a country or organization"
+      },
+      "phrase": {
+        "en": "govern a country",
+        "vi": "điều hành một đất nước"
+      },
+      "examples": [
+        {
+          "en": "The country is governed by an elected parliament.",
+          "vi": "Đất nước được điều hành bởi một quốc hội do dân bầu."
+        },
+        {
+          "en": "Good rules help govern how the organization operates.",
+          "vi": "Những quy định tốt giúp điều chỉnh cách tổ chức hoạt động."
+        }
+      ],
+      "distractors": [
+        "participate",
+        "negotiate",
+        "recommend"
+      ],
+      "status": "draft",
+      "icon": "💡",
+      "normalized_word": "govern",
+      "topics": [
+        "p5-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-gradually",
+      "word": "gradually",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-11",
+      "sense": {
+        "vi": "dần dần; từ từ",
+        "def_en": "slowly over a period of time"
+      },
+      "phrase": {
+        "en": "change gradually",
+        "vi": "thay đổi dần dần"
+      },
+      "examples": [
+        {
+          "en": "The weather gradually became warmer during the afternoon.",
+          "vi": "Thời tiết dần ấm lên trong buổi chiều."
+        },
+        {
+          "en": "She gradually became more confident when speaking English.",
+          "vi": "Cô ấy dần trở nên tự tin hơn khi nói tiếng Anh."
+        }
+      ],
+      "distractors": [
+        "suddenly",
+        "immediately",
+        "rarely"
+      ],
+      "status": "draft",
+      "icon": "💡",
+      "normalized_word": "gradually",
+      "topics": [
+        "p5-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-grant",
+      "word": "grant",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-11",
+      "sense": {
+        "vi": "cấp; trao; khoản trợ cấp",
+        "def_en": "to officially give something, such as permission, money, or a prize"
+      },
+      "phrase": {
+        "en": "grant permission",
+        "vi": "cấp phép"
+      },
+      "examples": [
+        {
+          "en": "The university granted her permission to use the research room.",
+          "vi": "Trường đại học cấp phép cho cô ấy sử dụng phòng nghiên cứu."
+        },
+        {
+          "en": "The council may grant funding to local projects.",
+          "vi": "Hội đồng có thể cấp kinh phí cho các dự án địa phương."
+        }
+      ],
+      "distractors": [
+        "withdraw",
+        "borrow",
+        "refuse"
+      ],
+      "status": "draft",
+      "icon": "💡",
+      "normalized_word": "grant",
+      "topics": [
+        "p5-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-guarantee",
+      "word": "guarantee",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-11",
+      "sense": {
+        "vi": "đảm bảo; cam kết",
+        "def_en": "to promise that something will happen or be true"
+      },
+      "phrase": {
+        "en": "guarantee success",
+        "vi": "đảm bảo thành công"
+      },
+      "examples": [
+        {
+          "en": "No one can guarantee that the project will finish early.",
+          "vi": "Không ai có thể đảm bảo dự án sẽ hoàn thành sớm."
+        },
+        {
+          "en": "The shop guarantees its products for two years.",
+          "vi": "Cửa hàng bảo hành sản phẩm trong hai năm."
+        }
+      ],
+      "distractors": [
+        "doubt",
+        "risk",
+        "question"
+      ],
+      "status": "draft",
+      "icon": "💡",
+      "normalized_word": "guarantee",
+      "topics": [
+        "p5-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-handle",
+      "word": "handle",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-11",
+      "sense": {
+        "vi": "xử lý; giải quyết; điều khiển",
+        "def_en": "to deal with a situation, task, or person"
+      },
+      "phrase": {
+        "en": "handle a problem",
+        "vi": "xử lý một vấn đề"
+      },
+      "examples": [
+        {
+          "en": "She knows how to handle difficult questions calmly.",
+          "vi": "Cô ấy biết cách xử lý những câu hỏi khó một cách bình tĩnh."
+        },
+        {
+          "en": "Can you handle the booking while I prepare the documents?",
+          "vi": "Bạn có thể lo việc đặt chỗ trong khi tôi chuẩn bị tài liệu không?"
+        }
+      ],
+      "distractors": [
+        "ignore",
+        "postpone",
+        "discover"
+      ],
+      "status": "draft",
+      "icon": "💡",
+      "normalized_word": "handle",
+      "topics": [
+        "p5-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-household",
+      "word": "household",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-11",
+      "sense": {
+        "vi": "hộ gia đình; gia đình cùng nhà",
+        "def_en": "all the people who live together in one home"
+      },
+      "phrase": {
+        "en": "household income",
+        "vi": "thu nhập hộ gia đình"
+      },
+      "examples": [
+        {
+          "en": "The survey asks about the size of each household.",
+          "vi": "Cuộc khảo sát hỏi về số người trong mỗi hộ gia đình."
+        },
+        {
+          "en": "Household expenses have increased this year.",
+          "vi": "Chi phí sinh hoạt của hộ gia đình đã tăng trong năm nay."
+        }
+      ],
+      "distractors": [
+        "neighbourhood",
+        "workplace",
+        "community"
+      ],
+      "status": "draft",
+      "icon": "💡",
+      "normalized_word": "household",
+      "topics": [
+        "p5-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-housing",
+      "word": "housing",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-11",
+      "sense": {
+        "vi": "nhà ở; việc cung cấp chỗ ở",
+        "def_en": "houses and other places where people live"
+      },
+      "phrase": {
+        "en": "housing costs",
+        "vi": "chi phí nhà ở"
+      },
+      "examples": [
+        {
+          "en": "Affordable housing is an important issue in many cities.",
+          "vi": "Nhà ở có giá phải chăng là vấn đề quan trọng ở nhiều thành phố."
+        },
+        {
+          "en": "The city plans to build more housing near public transport.",
+          "vi": "Thành phố dự định xây thêm nhà ở gần phương tiện giao thông công cộng."
+        }
+      ],
+      "distractors": [
+        "transport",
+        "education",
+        "employment"
+      ],
+      "status": "draft",
+      "icon": "💡",
+      "normalized_word": "housing",
+      "topics": [
+        "p5-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-humorous",
+      "word": "humorous",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-11",
+      "sense": {
+        "vi": "hài hước; khôi hài",
+        "def_en": "funny in a way that makes people smile or laugh"
+      },
+      "phrase": {
+        "en": "a humorous story",
+        "vi": "một câu chuyện hài hước"
+      },
+      "examples": [
+        {
+          "en": "He wrote a humorous article about everyday office life.",
+          "vi": "Anh ấy viết một bài báo hài hước về cuộc sống văn phòng hằng ngày."
+        },
+        {
+          "en": "Her humorous comments made the meeting more enjoyable.",
+          "vi": "Những lời nhận xét hài hước của cô ấy khiến cuộc họp thú vị hơn."
+        }
+      ],
+      "distractors": [
+        "serious",
+        "formal",
+        "dull"
+      ],
+      "status": "draft",
+      "icon": "💡",
+      "normalized_word": "humorous",
+      "topics": [
+        "p5-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-humour",
+      "word": "humour",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-11",
+      "sense": {
+        "vi": "sự hài hước; óc khôi hài",
+        "def_en": "the ability to recognize or express things that are funny"
+      },
+      "phrase": {
+        "en": "a sense of humour",
+        "vi": "khiếu hài hước"
+      },
+      "examples": [
+        {
+          "en": "A good sense of humour can make teamwork more enjoyable.",
+          "vi": "Khiếu hài hước tốt có thể khiến việc làm nhóm thú vị hơn."
+        },
+        {
+          "en": "He uses humour to make difficult topics easier to discuss.",
+          "vi": "Anh ấy dùng sự hài hước để khiến những chủ đề khó trở nên dễ thảo luận hơn."
+        }
+      ],
+      "distractors": [
+        "patience",
+        "honesty",
+        "courage"
+      ],
+      "status": "draft",
+      "icon": "💡",
+      "normalized_word": "humour",
+      "topics": [
+        "p5-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
