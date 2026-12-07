@@ -275,7 +275,7 @@
     {
       "id": "w-load",
       "word": "load",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-15",
@@ -295,6 +295,10 @@
         {
           "en": "I have a heavy workload this week.",
           "vi": "Tuần này tôi có khối lượng công việc lớn."
+        },
+        {
+          "en": "Please load the boxes onto the truck.",
+          "vi": "Vui lòng chất các thùng hàng lên xe tải."
         }
       ],
       "distractors": [
@@ -395,7 +399,7 @@
     {
       "id": "w-long-term",
       "word": "long-term",
-      "pos": "adj.",
+      "pos": "adj./adv.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-15",
@@ -415,6 +419,10 @@
         {
           "en": "The company is making a long-term investment in training.",
           "vi": "Công ty đang đầu tư dài hạn vào việc đào tạo."
+        },
+        {
+          "en": "In the long term, the changes should save money.",
+          "vi": "Về lâu dài, những thay đổi này sẽ giúp tiết kiệm tiền."
         }
       ],
       "distractors": [
@@ -675,7 +683,7 @@
     {
       "id": "w-maximum",
       "word": "maximum",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-15",
@@ -695,6 +703,10 @@
         {
           "en": "Please keep the volume below the maximum level.",
           "vi": "Vui lòng giữ âm lượng dưới mức tối đa."
+        },
+        {
+          "en": "The maximum is twenty people per group.",
+          "vi": "Số lượng tối đa là hai mươi người mỗi nhóm."
         }
       ],
       "distractors": [
