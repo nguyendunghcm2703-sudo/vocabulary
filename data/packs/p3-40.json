@@ -35,7 +35,7 @@
     {
       "id": "w-secret",
       "word": "secret",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-40",
@@ -53,8 +53,8 @@
           "vi": "Vui lòng giữ kín thông tin này."
         },
         {
-          "en": "They have a secret meeting tonight.",
-          "vi": "Tối nay họ có một cuộc họp bí mật."
+          "en": "The secret of good bread is fresh ingredients.",
+          "vi": "Bí quyết để làm bánh mì ngon là dùng nguyên liệu tươi."
         }
       ],
       "distractors": [
@@ -155,7 +155,7 @@
     {
       "id": "w-sense",
       "word": "sense",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-40",
@@ -173,8 +173,8 @@
           "vi": "Câu này không có ý nghĩa với tôi."
         },
         {
-          "en": "She has a good sense of direction.",
-          "vi": "Cô ấy có khả năng định hướng tốt."
+          "en": "I sensed that something was wrong.",
+          "vi": "Tôi cảm nhận được có điều gì đó không ổn."
         }
       ],
       "distractors": [
@@ -195,7 +195,7 @@
     {
       "id": "w-separate",
       "word": "separate",
-      "pos": "adj.",
+      "pos": "adj./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-40",
@@ -213,8 +213,8 @@
           "vi": "Bọn trẻ có phòng ngủ riêng."
         },
         {
-          "en": "Please put the clean and dirty clothes in separate bags.",
-          "vi": "Hãy để quần áo sạch và bẩn vào những túi riêng."
+          "en": "Please separate the white clothes from the dark ones.",
+          "vi": "Hãy tách quần áo trắng ra khỏi quần áo tối màu."
         }
       ],
       "distractors": [
@@ -395,7 +395,7 @@
     {
       "id": "w-several",
       "word": "several",
-      "pos": "det.",
+      "pos": "det./pron.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-40",
@@ -515,7 +515,7 @@
     {
       "id": "w-shape",
       "word": "shape",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-40",
@@ -533,8 +533,8 @@
           "vi": "Chiếc bàn có hình dáng khác thường."
         },
         {
-          "en": "Cut the paper into a heart shape.",
-          "vi": "Cắt tờ giấy thành hình trái tim."
+          "en": "You can shape the dough into small balls.",
+          "vi": "Bạn có thể nặn bột thành những viên nhỏ."
         }
       ],
       "distractors": [
@@ -595,7 +595,7 @@
     {
       "id": "w-ship",
       "word": "ship",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-40",
@@ -613,8 +613,8 @@
           "vi": "Con tàu đến cảng sáng nay."
         },
         {
-          "en": "They travelled to the island by ship.",
-          "vi": "Họ đi đến hòn đảo bằng tàu thủy."
+          "en": "The company ships orders within two days.",
+          "vi": "Công ty vận chuyển đơn hàng trong vòng hai ngày."
         }
       ],
       "distractors": [
@@ -675,7 +675,7 @@
     {
       "id": "w-shout",
       "word": "shout",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-40",
@@ -693,8 +693,8 @@
           "vi": "Làm ơn đừng hét trong thư viện."
         },
         {
-          "en": "I had to shout because the music was loud.",
-          "vi": "Tôi phải nói lớn vì nhạc quá to."
+          "en": "We heard a shout from the next room.",
+          "vi": "Chúng tôi nghe thấy một tiếng hét từ phòng bên cạnh."
         }
       ],
       "distractors": [
@@ -715,7 +715,7 @@
     {
       "id": "w-shut",
       "word": "shut",
-      "pos": "v.",
+      "pos": "v./adj.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-40",
@@ -733,8 +733,8 @@
           "vi": "Vui lòng đóng cửa sổ trước khi rời đi."
         },
         {
-          "en": "He shut his book and stood up.",
-          "vi": "Anh ấy đóng sách lại và đứng lên."
+          "en": "The shop is shut on Sundays.",
+          "vi": "Cửa hàng đóng cửa vào Chủ nhật."
         }
       ],
       "distractors": [
@@ -795,7 +795,7 @@
     {
       "id": "w-sign",
       "word": "sign",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-40",
@@ -813,8 +813,8 @@
           "vi": "Có một biển báo bên ngoài nhà ga."
         },
         {
-          "en": "The dark clouds are a sign of rain.",
-          "vi": "Những đám mây đen là dấu hiệu trời sắp mưa."
+          "en": "Please sign your name at the bottom of the form.",
+          "vi": "Vui lòng ký tên ở cuối biểu mẫu."
         }
       ],
       "distractors": [
