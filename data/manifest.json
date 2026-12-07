@@ -3913,8 +3913,42 @@
       },
       "file": "packs/p4-24.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-25",
+      "dot": 4,
+      "title_vi": "Ý kiến, phản hồi và mối liên hệ",
+      "title_en": "Views, responses & connections",
+      "words": [
+        "w-quotation",
+        "w-quote",
+        "w-racing",
+        "w-range",
+        "w-rare",
+        "w-rarely",
+        "w-reaction",
+        "w-reality",
+        "w-receipt",
+        "w-recommendation",
+        "w-reference",
+        "w-reflect",
+        "w-regularly",
+        "w-reject",
+        "w-relate",
+        "w-related",
+        "w-relation",
+        "w-relative",
+        "w-relaxed",
+        "w-relaxing"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p4-25.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2173,
+  "total_words": 2193,
   "pack_count": 100
 }
