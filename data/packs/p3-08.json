@@ -45,9 +45,9 @@
         }
       ],
       "distractors": [
-        "mountain",
-        "village",
-        "leg"
+        "shore",
+        "coast",
+        "seaside"
       ],
       "status": "draft",
       "icon": "🏖️",
@@ -85,9 +85,9 @@
         }
       ],
       "distractors": [
-        "mountain",
-        "village",
-        "afternoon"
+        "ocean",
+        "lake",
+        "river"
       ],
       "status": "draft",
       "icon": "🌊",
@@ -125,9 +125,9 @@
         }
       ],
       "distractors": [
-        "mountain",
-        "village",
-        "meat"
+        "stream",
+        "canal",
+        "lake"
       ],
       "status": "draft",
       "icon": "🏞️",
@@ -165,9 +165,9 @@
         }
       ],
       "distractors": [
-        "beach",
-        "sea",
-        "foot"
+        "hill",
+        "volcano",
+        "valley"
       ],
       "status": "draft",
       "icon": "⛰️",
@@ -205,9 +205,9 @@
         }
       ],
       "distractors": [
-        "beach",
-        "sea",
-        "son"
+        "town",
+        "hamlet",
+        "city"
       ],
       "status": "draft",
       "icon": "🛖",
@@ -245,9 +245,9 @@
         }
       ],
       "distractors": [
-        "mountain",
-        "village",
-        "window"
+        "peninsula",
+        "continent",
+        "coast"
       ],
       "status": "draft",
       "icon": "🏝️",
@@ -289,9 +289,9 @@
         }
       ],
       "distractors": [
-        "beach",
-        "sea",
-        "mother"
+        "field",
+        "ranch",
+        "plantation"
       ],
       "status": "draft",
       "icon": "🚜",
