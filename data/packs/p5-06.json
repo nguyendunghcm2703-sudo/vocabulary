@@ -635,7 +635,7 @@
     {
       "id": "w-curve",
       "word": "curve",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-06",
@@ -655,6 +655,10 @@
         {
           "en": "The graph shows a curve rather than a straight line.",
           "vi": "Biểu đồ thể hiện một đường cong thay vì đường thẳng."
+        },
+        {
+          "en": "The road curves around the lake.",
+          "vi": "Con đường uốn quanh hồ."
         }
       ],
       "distractors": [
@@ -715,7 +719,7 @@
     {
       "id": "w-debate",
       "word": "debate",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-06",
@@ -735,6 +739,10 @@
         {
           "en": "There is still debate about the best way to teach languages.",
           "vi": "Vẫn còn tranh luận về cách tốt nhất để dạy ngôn ngữ."
+        },
+        {
+          "en": "The students debated the question in class.",
+          "vi": "Các học sinh tranh luận về câu hỏi trong lớp."
         }
       ],
       "distractors": [
