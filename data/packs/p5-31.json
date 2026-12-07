@@ -24,8 +24,8 @@
       "w-yard",
       "w-youth",
       "w-ugly",
-      "w-set",
-      "w-set"
+      "w-set-group",
+      "w-set-put"
     ],
     "theme": {
       "h": 290,
@@ -794,7 +794,7 @@
       "frequency": null
     },
     {
-      "id": "w-set",
+      "id": "w-set-group",
       "word": "set (group)",
       "pos": "n.",
       "level": "B1",
@@ -825,7 +825,7 @@
       ],
       "status": "draft",
       "icon": "📘",
-      "normalized_word": "set",
+      "normalized_word": "set-group",
       "topics": [
         "p5-31"
       ],
@@ -834,7 +834,7 @@
       "frequency": null
     },
     {
-      "id": "w-set",
+      "id": "w-set-put",
       "word": "set (put)",
       "pos": "v.",
       "level": "B1",
@@ -865,7 +865,7 @@
       ],
       "status": "draft",
       "icon": "📘",
-      "normalized_word": "set",
+      "normalized_word": "set-put",
       "topics": [
         "p5-31"
       ],
