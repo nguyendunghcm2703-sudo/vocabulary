@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p5-17",
+    "dot": 5,
+    "title_vi": "Quan điểm, giai đoạn và sự tham gia",
+    "title_en": "Perspectives, phases & participation",
+    "words": [
+      "w-outer",
+      "w-outline",
+      "w-overall",
+      "w-owe",
+      "w-pace",
+      "w-panel",
+      "w-participant",
+      "w-partly",
+      "w-passage",
+      "w-permanent",
+      "w-permit",
+      "w-perspective",
+      "w-phase",
+      "w-phenomenon",
+      "w-philosophy",
+      "w-pile",
+      "w-pitch",
+      "w-plain",
+      "w-pointed",
+      "w-popularity"
+    ],
+    "theme": {
+      "h": 225,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-outer",
+      "word": "outer",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-17",
+      "sense": {
+        "vi": "bên ngoài; phía ngoài",
+        "def_en": "on or relating to the outside of something"
+      },
+      "phrase": {
+        "en": "the outer wall",
+        "vi": "bức tường bên ngoài"
+      },
+      "examples": [
+        {
+          "en": "The outer door should remain closed during the meeting.",
+          "vi": "Cánh cửa bên ngoài nên được đóng trong suốt cuộc họp."
+        },
+        {
+          "en": "The jacket has two outer pockets.",
+          "vi": "Chiếc áo khoác có hai túi bên ngoài."
+        }
+      ],
+      "distractors": [
+        "inner",
+        "central",
+        "internal"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "outer",
+      "topics": [
+        "p5-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-outline",
+      "word": "outline",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-17",
+      "sense": {
+        "vi": "dàn ý; bản phác thảo",
+        "def_en": "a general description or plan that shows the main points"
+      },
+      "phrase": {
+        "en": "an outline of the report",
+        "vi": "dàn ý của báo cáo"
+      },
+      "examples": [
+        {
+          "en": "Please prepare a short outline before writing the full report.",
+          "vi": "Hãy chuẩn bị một dàn ý ngắn trước khi viết toàn bộ báo cáo."
+        },
+        {
+          "en": "The teacher gave us an outline of the course.",
+          "vi": "Giáo viên đưa cho chúng tôi đề cương khóa học."
+        }
+      ],
+      "distractors": [
+        "detail",
+        "appendix",
+        "summary"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "outline",
+      "topics": [
+        "p5-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-overall",
+      "word": "overall",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-17",
+      "sense": {
+        "vi": "tổng thể; nhìn chung",
+        "def_en": "considering everything or everyone"
+      },
+      "phrase": {
+        "en": "the overall result",
+        "vi": "kết quả tổng thể"
+      },
+      "examples": [
+        {
+          "en": "The overall result was better than we expected.",
+          "vi": "Kết quả tổng thể tốt hơn chúng tôi mong đợi."
+        },
+        {
+          "en": "We are happy with the overall quality of the service.",
+          "vi": "Chúng tôi hài lòng với chất lượng chung của dịch vụ."
+        }
+      ],
+      "distractors": [
+        "individual",
+        "partial",
+        "specific"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "overall",
+      "topics": [
+        "p5-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-owe",
+      "word": "owe",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-17",
+      "sense": {
+        "vi": "nợ; mắc nợ",
+        "def_en": "to need to pay someone money or feel that you should thank them"
+      },
+      "phrase": {
+        "en": "owe money",
+        "vi": "nợ tiền"
+      },
+      "examples": [
+        {
+          "en": "I still owe the bank some money.",
+          "vi": "Tôi vẫn còn nợ ngân hàng một khoản tiền."
+        },
+        {
+          "en": "We owe our success to the whole team.",
+          "vi": "Chúng tôi có được thành công là nhờ cả đội."
+        }
+      ],
+      "distractors": [
+        "lend",
+        "earn",
+        "spend"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "owe",
+      "topics": [
+        "p5-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pace",
+      "word": "pace",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-17",
+      "sense": {
+        "vi": "nhịp độ; tốc độ di chuyển",
+        "def_en": "the speed at which something happens or someone moves"
+      },
+      "phrase": {
+        "en": "at a steady pace",
+        "vi": "với nhịp độ ổn định"
+      },
+      "examples": [
+        {
+          "en": "The speaker talked at a pace that everyone could follow.",
+          "vi": "Diễn giả nói với tốc độ mà mọi người đều có thể theo kịp."
+        },
+        {
+          "en": "We walked at a comfortable pace through the park.",
+          "vi": "Chúng tôi đi bộ với nhịp độ thoải mái qua công viên."
+        }
+      ],
+      "distractors": [
+        "direction",
+        "distance",
+        "position"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pace",
+      "topics": [
+        "p5-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-panel",
+      "word": "panel",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-17",
+      "sense": {
+        "vi": "bảng điều khiển; nhóm chuyên gia; tấm bảng",
+        "def_en": "a flat section of a surface, or a group of people chosen to discuss or decide something"
+      },
+      "phrase": {
+        "en": "a discussion panel",
+        "vi": "nhóm thảo luận"
+      },
+      "examples": [
+        {
+          "en": "A panel of experts will answer questions after the talk.",
+          "vi": "Một nhóm chuyên gia sẽ trả lời câu hỏi sau buổi nói chuyện."
+        },
+        {
+          "en": "The control panel is beside the entrance.",
+          "vi": "Bảng điều khiển nằm cạnh lối vào."
+        }
+      ],
+      "distractors": [
+        "audience",
+        "speaker",
+        "crowd"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "panel",
+      "topics": [
+        "p5-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-participant",
+      "word": "participant",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-17",
+      "sense": {
+        "vi": "người tham gia",
+        "def_en": "a person who takes part in an activity or event"
+      },
+      "phrase": {
+        "en": "an active participant",
+        "vi": "người tham gia tích cực"
+      },
+      "examples": [
+        {
+          "en": "Each participant will receive a certificate.",
+          "vi": "Mỗi người tham gia sẽ nhận được một chứng nhận."
+        },
+        {
+          "en": "The organizers thanked all participants for their ideas.",
+          "vi": "Ban tổ chức cảm ơn tất cả người tham gia vì những ý kiến của họ."
+        }
+      ],
+      "distractors": [
+        "organizer",
+        "spectator",
+        "visitor"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "participant",
+      "topics": [
+        "p5-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-partly",
+      "word": "partly",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-17",
+      "sense": {
+        "vi": "một phần; không hoàn toàn",
+        "def_en": "to some degree, but not completely"
+      },
+      "phrase": {
+        "en": "partly responsible",
+        "vi": "chịu trách nhiệm một phần"
+      },
+      "examples": [
+        {
+          "en": "The delay was partly caused by heavy traffic.",
+          "vi": "Sự chậm trễ một phần là do giao thông đông đúc."
+        },
+        {
+          "en": "I partly agree with your suggestion.",
+          "vi": "Tôi đồng ý một phần với đề xuất của bạn."
+        }
+      ],
+      "distractors": [
+        "fully",
+        "completely",
+        "entirely"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "partly",
+      "topics": [
+        "p5-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-passage",
+      "word": "passage",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-17",
+      "sense": {
+        "vi": "đoạn văn; lối đi; hành lang",
+        "def_en": "a section of a piece of writing, or a narrow path through or between places"
+      },
+      "phrase": {
+        "en": "a passage from a book",
+        "vi": "một đoạn trích từ sách"
+      },
+      "examples": [
+        {
+          "en": "Please read the final passage aloud.",
+          "vi": "Hãy đọc to đoạn cuối cùng."
+        },
+        {
+          "en": "The passage connects the two parts of the building.",
+          "vi": "Lối đi nối hai khu vực của tòa nhà."
+        }
+      ],
+      "distractors": [
+        "chapter",
+        "cover",
+        "entrance"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "passage",
+      "topics": [
+        "p5-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-permanent",
+      "word": "permanent",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-17",
+      "sense": {
+        "vi": "vĩnh viễn; lâu dài",
+        "def_en": "lasting for a long time or for all time"
+      },
+      "phrase": {
+        "en": "a permanent position",
+        "vi": "một vị trí lâu dài"
+      },
+      "examples": [
+        {
+          "en": "She has found a permanent job in the city.",
+          "vi": "Cô ấy đã tìm được một công việc ổn định lâu dài trong thành phố."
+        },
+        {
+          "en": "The change will have a permanent effect on the system.",
+          "vi": "Sự thay đổi sẽ có ảnh hưởng lâu dài đến hệ thống."
+        }
+      ],
+      "distractors": [
+        "temporary",
+        "brief",
+        "occasional"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "permanent",
+      "topics": [
+        "p5-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-permit",
+      "word": "permit",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-17",
+      "sense": {
+        "vi": "cho phép; cấp phép",
+        "def_en": "to allow something to happen or someone to do something"
+      },
+      "phrase": {
+        "en": "permit entry",
+        "vi": "cho phép vào"
+      },
+      "examples": [
+        {
+          "en": "The school does not permit students to use phones during the exam.",
+          "vi": "Trường không cho phép học sinh sử dụng điện thoại trong giờ thi."
+        },
+        {
+          "en": "The rules permit visitors to take photographs.",
+          "vi": "Nội quy cho phép khách tham quan chụp ảnh."
+        }
+      ],
+      "distractors": [
+        "prevent",
+        "refuse",
+        "forbid"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "permit",
+      "topics": [
+        "p5-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-perspective",
+      "word": "perspective",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-17",
+      "sense": {
+        "vi": "góc nhìn; quan điểm; triển vọng",
+        "def_en": "a particular way of considering or understanding something"
+      },
+      "phrase": {
+        "en": "from my perspective",
+        "vi": "theo góc nhìn của tôi"
+      },
+      "examples": [
+        {
+          "en": "Try to see the problem from the customer's perspective.",
+          "vi": "Hãy thử nhìn vấn đề từ góc độ của khách hàng."
+        },
+        {
+          "en": "Travel can give you a different perspective on life.",
+          "vi": "Du lịch có thể mang lại cho bạn một góc nhìn khác về cuộc sống."
+        }
+      ],
+      "distractors": [
+        "evidence",
+        "method",
+        "conclusion"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "perspective",
+      "topics": [
+        "p5-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-phase",
+      "word": "phase",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-17",
+      "sense": {
+        "vi": "giai đoạn; thời kỳ",
+        "def_en": "a particular period or step in a process of development"
+      },
+      "phrase": {
+        "en": "the next phase",
+        "vi": "giai đoạn tiếp theo"
+      },
+      "examples": [
+        {
+          "en": "The project has entered its final phase.",
+          "vi": "Dự án đã bước vào giai đoạn cuối."
+        },
+        {
+          "en": "Each phase of the course focuses on a different skill.",
+          "vi": "Mỗi giai đoạn của khóa học tập trung vào một kỹ năng khác nhau."
+        }
+      ],
+      "distractors": [
+        "result",
+        "purpose",
+        "routine"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "phase",
+      "topics": [
+        "p5-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-phenomenon",
+      "word": "phenomenon",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-17",
+      "sense": {
+        "vi": "hiện tượng",
+        "def_en": "something that happens or exists, especially something unusual or worth studying"
+      },
+      "phrase": {
+        "en": "a natural phenomenon",
+        "vi": "một hiện tượng tự nhiên"
+      },
+      "examples": [
+        {
+          "en": "The northern lights are a beautiful natural phenomenon.",
+          "vi": "Cực quang là một hiện tượng tự nhiên tuyệt đẹp."
+        },
+        {
+          "en": "Scientists are studying this unusual phenomenon.",
+          "vi": "Các nhà khoa học đang nghiên cứu hiện tượng bất thường này."
+        }
+      ],
+      "distractors": [
+        "instrument",
+        "substance",
+        "location"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "phenomenon",
+      "topics": [
+        "p5-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-philosophy",
+      "word": "philosophy",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-17",
+      "sense": {
+        "vi": "triết học; hệ tư tưởng",
+        "def_en": "the study of the nature of knowledge, reality, and existence"
+      },
+      "phrase": {
+        "en": "study philosophy",
+        "vi": "nghiên cứu triết học"
+      },
+      "examples": [
+        {
+          "en": "She studied philosophy at university.",
+          "vi": "Cô ấy học triết học ở trường đại học."
+        },
+        {
+          "en": "His personal philosophy is to keep learning throughout life.",
+          "vi": "Triết lý sống của anh ấy là không ngừng học hỏi suốt đời."
+        }
+      ],
+      "distractors": [
+        "chemistry",
+        "geography",
+        "literature"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "philosophy",
+      "topics": [
+        "p5-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pile",
+      "word": "pile",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-17",
+      "sense": {
+        "vi": "đống; chồng",
+        "def_en": "a group of things placed on top of each other"
+      },
+      "phrase": {
+        "en": "a pile of books",
+        "vi": "một chồng sách"
+      },
+      "examples": [
+        {
+          "en": "There was a pile of letters on the desk.",
+          "vi": "Có một chồng thư trên bàn."
+        },
+        {
+          "en": "He put the documents in a neat pile.",
+          "vi": "Anh ấy xếp các tài liệu thành một chồng gọn gàng."
+        }
+      ],
+      "distractors": [
+        "row",
+        "line",
+        "pair"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pile",
+      "topics": [
+        "p5-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pitch",
+      "word": "pitch",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-17",
+      "sense": {
+        "vi": "bài thuyết trình; lời chào hàng; cao độ",
+        "def_en": "a speech or presentation intended to persuade people, or the highness or lowness of a sound"
+      },
+      "phrase": {
+        "en": "a sales pitch",
+        "vi": "lời chào hàng"
+      },
+      "examples": [
+        {
+          "en": "The team prepared a short pitch for potential customers.",
+          "vi": "Nhóm chuẩn bị một bài giới thiệu ngắn dành cho khách hàng tiềm năng."
+        },
+        {
+          "en": "Her pitch was clear and easy to remember.",
+          "vi": "Bài thuyết trình của cô ấy rõ ràng và dễ nhớ."
+        }
+      ],
+      "distractors": [
+        "lecture",
+        "question",
+        "reply"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pitch",
+      "topics": [
+        "p5-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-plain",
+      "word": "plain",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-17",
+      "sense": {
+        "vi": "rõ ràng; đơn giản; không trang trí",
+        "def_en": "simple and not decorated, or easy to understand"
+      },
+      "phrase": {
+        "en": "plain language",
+        "vi": "ngôn ngữ đơn giản, dễ hiểu"
+      },
+      "examples": [
+        {
+          "en": "The instructions are written in plain English.",
+          "vi": "Hướng dẫn được viết bằng tiếng Anh đơn giản."
+        },
+        {
+          "en": "He prefers plain clothes without bright patterns.",
+          "vi": "Anh ấy thích quần áo đơn giản, không có họa tiết nổi bật."
+        }
+      ],
+      "distractors": [
+        "fancy",
+        "complex",
+        "decorated"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "plain",
+      "topics": [
+        "p5-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pointed",
+      "word": "pointed",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-17",
+      "sense": {
+        "vi": "nhọn; rõ rệt; thẳng thắn",
+        "def_en": "having a sharp end or expressing something in a direct and clear way"
+      },
+      "phrase": {
+        "en": "a pointed question",
+        "vi": "một câu hỏi thẳng thắn"
+      },
+      "examples": [
+        {
+          "en": "She asked a pointed question about the project budget.",
+          "vi": "Cô ấy đặt một câu hỏi thẳng thắn về ngân sách dự án."
+        },
+        {
+          "en": "The discussion included some pointed criticism.",
+          "vi": "Cuộc thảo luận có một số lời phê bình trực diện."
+        }
+      ],
+      "distractors": [
+        "vague",
+        "gentle",
+        "indirect"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pointed",
+      "topics": [
+        "p5-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-popularity",
+      "word": "popularity",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-17",
+      "sense": {
+        "vi": "sự phổ biến; mức độ được yêu thích",
+        "def_en": "the state of being liked, supported, or enjoyed by many people"
+      },
+      "phrase": {
+        "en": "gain popularity",
+        "vi": "trở nên phổ biến"
+      },
+      "examples": [
+        {
+          "en": "The app has gained popularity among language learners.",
+          "vi": "Ứng dụng ngày càng phổ biến trong cộng đồng người học ngôn ngữ."
+        },
+        {
+          "en": "The singer's popularity grew after the concert.",
+          "vi": "Sự nổi tiếng của ca sĩ tăng lên sau buổi hòa nhạc."
+        }
+      ],
+      "distractors": [
+        "privacy",
+        "difficulty",
+        "availability"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "popularity",
+      "topics": [
+        "p5-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
