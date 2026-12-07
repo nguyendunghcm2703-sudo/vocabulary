@@ -3301,8 +3301,42 @@
       },
       "file": "packs/p4-06.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-07",
+      "dot": 4,
+      "title_vi": "Tư duy, giao tiếp và quyết định",
+      "title_en": "Thinking, Communication & Decisions",
+      "words": [
+        "w-concentrate",
+        "w-conclude",
+        "w-conclusion",
+        "w-confident",
+        "w-confirm",
+        "w-confuse",
+        "w-confused",
+        "w-connection",
+        "w-consequence",
+        "w-consist",
+        "w-consume",
+        "w-consumer",
+        "w-contact",
+        "w-container",
+        "w-content",
+        "w-continuous",
+        "w-contrast",
+        "w-convenient",
+        "w-convince",
+        "w-costume"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p4-07.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1813,
+  "total_words": 1833,
   "pack_count": 100
 }
