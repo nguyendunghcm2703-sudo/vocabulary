@@ -698,9 +698,9 @@
         }
       ],
       "distractors": [
-        "direction",
-        "border",
-        "village"
+        "area",
+        "district",
+        "zone"
       ],
       "status": "draft",
       "icon": "📗",
@@ -778,9 +778,9 @@
         }
       ],
       "distractors": [
-        "distance",
-        "argument",
-        "difference"
+        "connection",
+        "bond",
+        "association"
       ],
       "status": "draft",
       "icon": "📗",
