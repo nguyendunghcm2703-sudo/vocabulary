@@ -75,7 +75,7 @@
     {
       "id": "w-claim",
       "word": "claim",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-06",
@@ -95,6 +95,10 @@
         {
           "en": "The company claims its new service is faster.",
           "vi": "Công ty tuyên bố dịch vụ mới của họ nhanh hơn."
+        },
+        {
+          "en": "She made a claim for the damaged luggage.",
+          "vi": "Cô ấy gửi yêu cầu bồi thường cho hành lý bị hư hỏng."
         }
       ],
       "distractors": [
@@ -155,7 +159,7 @@
     {
       "id": "w-click",
       "word": "click",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-06",
@@ -175,6 +179,10 @@
         {
           "en": "You can click here to see the full list.",
           "vi": "Bạn có thể nhấp vào đây để xem danh sách đầy đủ."
+        },
+        {
+          "en": "Give the link a click to open it.",
+          "vi": "Nhấp vào đường liên kết để mở."
         }
       ],
       "distractors": [
@@ -515,7 +523,7 @@
     {
       "id": "w-commercial",
       "word": "commercial",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-06",
@@ -535,6 +543,10 @@
         {
           "en": "This area has many commercial buildings.",
           "vi": "Khu vực này có nhiều tòa nhà thương mại."
+        },
+        {
+          "en": "The channel showed a short commercial.",
+          "vi": "Kênh truyền hình phát một đoạn quảng cáo ngắn."
         }
       ],
       "distractors": [
@@ -795,7 +807,7 @@
     {
       "id": "w-complex",
       "word": "complex",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-06",
@@ -815,6 +827,10 @@
         {
           "en": "The instructions look complex, but the process is simple.",
           "vi": "Hướng dẫn trông phức tạp, nhưng quy trình lại đơn giản."
+        },
+        {
+          "en": "The problem has several complex parts.",
+          "vi": "Vấn đề có một số phần phức tạp."
         }
       ],
       "distractors": [
