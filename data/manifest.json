@@ -4049,8 +4049,42 @@
       },
       "file": "packs/p4-28.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-29",
+      "dot": 4,
+      "title_vi": "Xã hội, đặc điểm và đời sống",
+      "title_en": "Society, qualities & everyday life",
+      "words": [
+        "w-soil",
+        "w-solid",
+        "w-southern",
+        "w-specifically",
+        "w-spending",
+        "w-spicy",
+        "w-spirit",
+        "w-spoken",
+        "w-spot",
+        "w-spread",
+        "w-stadium",
+        "w-staff",
+        "w-standard",
+        "w-statistic",
+        "w-statue",
+        "w-stick",
+        "w-stranger",
+        "w-strength",
+        "w-string",
+        "w-strongly"
+      ],
+      "theme": {
+        "h": 275,
+        "e": "📗"
+      },
+      "file": "packs/p4-29.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2253,
+  "total_words": 2273,
   "pack_count": 100
 }
