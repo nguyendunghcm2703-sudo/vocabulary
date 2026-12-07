@@ -480,21 +480,21 @@
       "dot": 3,
       "pack": "p3-33",
       "sense": {
-        "vi": "quần dài",
-        "def_en": "a piece of clothing that covers the body from the waist to the feet"
+        "vi": "quần lót (Anh-Anh); quần dài (Anh-Mỹ)",
+        "def_en": "underwear worn on the lower part of the body in British English; trousers in North American English"
       },
       "phrase": {
         "en": "a pair of pants",
-        "vi": "một chiếc quần dài"
+        "vi": "một chiếc quần lót (Anh-Anh); một chiếc quần dài (Anh-Mỹ)"
       },
       "examples": [
         {
-          "en": "He bought a new pair of black pants.",
-          "vi": "Anh ấy mua một chiếc quần dài màu đen mới."
+          "en": "He packed two pairs of pants for the trip.",
+          "vi": "Anh ấy đã mang theo hai chiếc quần lót cho chuyến đi."
         },
         {
-          "en": "These pants are comfortable for walking.",
-          "vi": "Chiếc quần này thoải mái khi đi bộ."
+          "en": "I bought a new pair of pants yesterday.",
+          "vi": "Hôm qua tôi đã mua một chiếc quần lót mới."
         }
       ],
       "distractors": [
