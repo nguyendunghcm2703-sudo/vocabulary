@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p4-14",
+    "dot": 4,
+    "title_vi": "Đời sống, con người và xã hội",
+    "title_en": "Daily Life, People & Society",
+    "words": [
+      "w-fry",
+      "w-fuel",
+      "w-function",
+      "w-fur",
+      "w-garage",
+      "w-gather",
+      "w-generally",
+      "w-generation",
+      "w-generous",
+      "w-gentle",
+      "w-ghost",
+      "w-giant",
+      "w-glad",
+      "w-global",
+      "w-glove",
+      "w-goods",
+      "w-grade",
+      "w-graduate",
+      "w-grain",
+      "w-grateful"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-fry",
+      "word": "fry",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-14",
+      "sense": {
+        "vi": "chiên; rán",
+        "def_en": "to cook food in hot oil or fat"
+      },
+      "phrase": {
+        "en": "fry an egg",
+        "vi": "chiên một quả trứng"
+      },
+      "examples": [
+        {
+          "en": "I usually fry an egg for breakfast.",
+          "vi": "Tôi thường chiên một quả trứng cho bữa sáng."
+        },
+        {
+          "en": "You can fry the vegetables in a little oil.",
+          "vi": "Bạn có thể xào rau với một chút dầu."
+        }
+      ],
+      "distractors": [
+        "boil",
+        "freeze",
+        "steam"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fry",
+      "topics": [
+        "p4-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fuel",
+      "word": "fuel",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-14",
+      "sense": {
+        "vi": "nhiên liệu",
+        "def_en": "a substance such as petrol, gas, or coal that is used to produce energy"
+      },
+      "phrase": {
+        "en": "save fuel",
+        "vi": "tiết kiệm nhiên liệu"
+      },
+      "examples": [
+        {
+          "en": "Taking the bus can help us save fuel.",
+          "vi": "Đi xe buýt có thể giúp chúng ta tiết kiệm nhiên liệu."
+        },
+        {
+          "en": "The car needs more fuel before the journey.",
+          "vi": "Chiếc xe cần thêm nhiên liệu trước chuyến đi."
+        }
+      ],
+      "distractors": [
+        "water",
+        "food",
+        "cloth"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fuel",
+      "topics": [
+        "p4-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-function",
+      "word": "function",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-14",
+      "sense": {
+        "vi": "chức năng; nhiệm vụ",
+        "def_en": "the purpose or job that something is designed to perform"
+      },
+      "phrase": {
+        "en": "the main function",
+        "vi": "chức năng chính"
+      },
+      "examples": [
+        {
+          "en": "The main function of this button is to save your work.",
+          "vi": "Chức năng chính của nút này là lưu bài làm của bạn."
+        },
+        {
+          "en": "This room serves the function of a small meeting space.",
+          "vi": "Căn phòng này có chức năng như một không gian họp nhỏ."
+        }
+      ],
+      "distractors": [
+        "decoration",
+        "colour",
+        "price"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "function",
+      "topics": [
+        "p4-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fur",
+      "word": "fur",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-14",
+      "sense": {
+        "vi": "lông thú",
+        "def_en": "the thick, soft hair that covers the bodies of some animals"
+      },
+      "phrase": {
+        "en": "thick fur",
+        "vi": "lớp lông dày"
+      },
+      "examples": [
+        {
+          "en": "The fox has thick fur to keep it warm in winter.",
+          "vi": "Con cáo có bộ lông dày để giữ ấm vào mùa đông."
+        },
+        {
+          "en": "Some animals change the colour of their fur in winter.",
+          "vi": "Một số loài động vật thay đổi màu lông vào mùa đông."
+        }
+      ],
+      "distractors": [
+        "feather",
+        "scale",
+        "shell"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fur",
+      "topics": [
+        "p4-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-garage",
+      "word": "garage",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-14",
+      "sense": {
+        "vi": "nhà để xe; ga-ra",
+        "def_en": "a building or part of a building where a car is kept or repaired"
+      },
+      "phrase": {
+        "en": "park in the garage",
+        "vi": "đỗ xe trong ga-ra"
+      },
+      "examples": [
+        {
+          "en": "We keep our bicycles in the garage.",
+          "vi": "Chúng tôi để xe đạp trong nhà để xe."
+        },
+        {
+          "en": "My uncle takes his car to the garage for regular checks.",
+          "vi": "Chú tôi đưa xe đến ga-ra để kiểm tra định kỳ."
+        }
+      ],
+      "distractors": [
+        "kitchen",
+        "balcony",
+        "library"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "garage",
+      "topics": [
+        "p4-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-gather",
+      "word": "gather",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-14",
+      "sense": {
+        "vi": "tụ tập; thu thập",
+        "def_en": "to come together in one place or bring things together"
+      },
+      "phrase": {
+        "en": "gather information",
+        "vi": "thu thập thông tin"
+      },
+      "examples": [
+        {
+          "en": "The students gathered in the hall before the show.",
+          "vi": "Các học sinh tập trung ở hội trường trước buổi biểu diễn."
+        },
+        {
+          "en": "We need to gather more information before making a decision.",
+          "vi": "Chúng ta cần thu thập thêm thông tin trước khi đưa ra quyết định."
+        }
+      ],
+      "distractors": [
+        "scatter",
+        "separate",
+        "remove"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "gather",
+      "topics": [
+        "p4-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-generally",
+      "word": "generally",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-14",
+      "sense": {
+        "vi": "nói chung; nhìn chung",
+        "def_en": "in most situations or in most cases"
+      },
+      "phrase": {
+        "en": "generally speaking",
+        "vi": "nói chung"
+      },
+      "examples": [
+        {
+          "en": "Generally speaking, the trains are reliable here.",
+          "vi": "Nói chung, tàu ở đây khá đáng tin cậy."
+        },
+        {
+          "en": "People generally feel more relaxed after a short walk.",
+          "vi": "Mọi người thường cảm thấy thư giãn hơn sau một chuyến đi bộ ngắn."
+        }
+      ],
+      "distractors": [
+        "rarely",
+        "exactly",
+        "immediately"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "generally",
+      "topics": [
+        "p4-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-generation",
+      "word": "generation",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-14",
+      "sense": {
+        "vi": "thế hệ",
+        "def_en": "all the people of a similar age in a society or family"
+      },
+      "phrase": {
+        "en": "the younger generation",
+        "vi": "thế hệ trẻ"
+      },
+      "examples": [
+        {
+          "en": "The younger generation uses technology in many different ways.",
+          "vi": "Thế hệ trẻ sử dụng công nghệ theo nhiều cách khác nhau."
+        },
+        {
+          "en": "This tradition has been passed down for generations.",
+          "vi": "Truyền thống này đã được truyền lại qua nhiều thế hệ."
+        }
+      ],
+      "distractors": [
+        "neighbourhood",
+        "department",
+        "century"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "generation",
+      "topics": [
+        "p4-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-generous",
+      "word": "generous",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-14",
+      "sense": {
+        "vi": "hào phóng; rộng lượng",
+        "def_en": "willing to give or share more than is expected"
+      },
+      "phrase": {
+        "en": "a generous offer",
+        "vi": "một lời đề nghị hào phóng"
+      },
+      "examples": [
+        {
+          "en": "It was generous of her to share her lunch with us.",
+          "vi": "Cô ấy thật hào phóng khi chia sẻ bữa trưa với chúng tôi."
+        },
+        {
+          "en": "The organisation received a generous donation.",
+          "vi": "Tổ chức nhận được một khoản quyên góp hào phóng."
+        }
+      ],
+      "distractors": [
+        "selfish",
+        "careless",
+        "unfriendly"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "generous",
+      "topics": [
+        "p4-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-gentle",
+      "word": "gentle",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-14",
+      "sense": {
+        "vi": "nhẹ nhàng; dịu dàng",
+        "def_en": "kind, calm, and careful not to hurt anyone or anything"
+      },
+      "phrase": {
+        "en": "a gentle voice",
+        "vi": "giọng nói nhẹ nhàng"
+      },
+      "examples": [
+        {
+          "en": "He spoke in a gentle voice to calm the child.",
+          "vi": "Anh ấy nói bằng giọng nhẹ nhàng để trấn an đứa trẻ."
+        },
+        {
+          "en": "Use a gentle movement when cleaning the screen.",
+          "vi": "Hãy thao tác nhẹ nhàng khi lau màn hình."
+        }
+      ],
+      "distractors": [
+        "rough",
+        "loud",
+        "violent"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "gentle",
+      "topics": [
+        "p4-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ghost",
+      "word": "ghost",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-14",
+      "sense": {
+        "vi": "ma; hồn ma",
+        "def_en": "the spirit of a dead person that some people believe they can see"
+      },
+      "phrase": {
+        "en": "a ghost story",
+        "vi": "một câu chuyện ma"
+      },
+      "examples": [
+        {
+          "en": "My cousin told us a ghost story around the campfire.",
+          "vi": "Anh họ kể cho chúng tôi một câu chuyện ma bên lửa trại."
+        },
+        {
+          "en": "The old house is said to have a ghost in it.",
+          "vi": "Người ta nói ngôi nhà cũ đó có ma."
+        }
+      ],
+      "distractors": [
+        "visitor",
+        "neighbour",
+        "stranger"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "ghost",
+      "topics": [
+        "p4-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-giant",
+      "word": "giant",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-14",
+      "sense": {
+        "vi": "khổng lồ; rất lớn",
+        "def_en": "extremely large"
+      },
+      "phrase": {
+        "en": "a giant screen",
+        "vi": "một màn hình khổng lồ"
+      },
+      "examples": [
+        {
+          "en": "A giant screen showed the match in the town square.",
+          "vi": "Một màn hình khổng lồ chiếu trận đấu ở quảng trường thị trấn."
+        },
+        {
+          "en": "They planted a giant tree in the centre of the garden.",
+          "vi": "Họ trồng một cây rất lớn ở giữa khu vườn."
+        }
+      ],
+      "distractors": [
+        "tiny",
+        "narrow",
+        "shallow"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "giant",
+      "topics": [
+        "p4-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-glad",
+      "word": "glad",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-14",
+      "sense": {
+        "vi": "vui; mừng",
+        "def_en": "pleased and happy about something"
+      },
+      "phrase": {
+        "en": "glad to hear",
+        "vi": "vui khi nghe tin"
+      },
+      "examples": [
+        {
+          "en": "I'm glad to hear that your exam went well.",
+          "vi": "Tôi vui khi biết bài thi của bạn diễn ra tốt đẹp."
+        },
+        {
+          "en": "We were glad that everyone arrived safely.",
+          "vi": "Chúng tôi mừng vì mọi người đã đến nơi an toàn."
+        }
+      ],
+      "distractors": [
+        "upset",
+        "angry",
+        "bored"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "glad",
+      "topics": [
+        "p4-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-global",
+      "word": "global",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-14",
+      "sense": {
+        "vi": "toàn cầu; trên toàn thế giới",
+        "def_en": "involving the whole world"
+      },
+      "phrase": {
+        "en": "a global issue",
+        "vi": "một vấn đề toàn cầu"
+      },
+      "examples": [
+        {
+          "en": "Climate change is a global issue.",
+          "vi": "Biến đổi khí hậu là một vấn đề toàn cầu."
+        },
+        {
+          "en": "The internet allows people to share ideas on a global scale.",
+          "vi": "Internet cho phép mọi người chia sẻ ý tưởng trên phạm vi toàn cầu."
+        }
+      ],
+      "distractors": [
+        "local",
+        "private",
+        "personal"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "global",
+      "topics": [
+        "p4-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-glove",
+      "word": "glove",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-14",
+      "sense": {
+        "vi": "găng tay",
+        "def_en": "a piece of clothing that covers your hand"
+      },
+      "phrase": {
+        "en": "a pair of gloves",
+        "vi": "một đôi găng tay"
+      },
+      "examples": [
+        {
+          "en": "Wear gloves when you clean with strong products.",
+          "vi": "Hãy đeo găng tay khi bạn lau dọn bằng các sản phẩm tẩy rửa mạnh."
+        },
+        {
+          "en": "I found one glove under the seat.",
+          "vi": "Tôi tìm thấy một chiếc găng tay dưới ghế."
+        }
+      ],
+      "distractors": [
+        "scarf",
+        "belt",
+        "sock"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "glove",
+      "topics": [
+        "p4-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-goods",
+      "word": "goods",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-14",
+      "sense": {
+        "vi": "hàng hóa; sản phẩm",
+        "def_en": "things that are made to be sold"
+      },
+      "phrase": {
+        "en": "household goods",
+        "vi": "đồ gia dụng"
+      },
+      "examples": [
+        {
+          "en": "The shop sells household goods at reasonable prices.",
+          "vi": "Cửa hàng bán đồ gia dụng với giá hợp lý."
+        },
+        {
+          "en": "Goods are transported by road and by rail.",
+          "vi": "Hàng hóa được vận chuyển bằng đường bộ và đường sắt."
+        }
+      ],
+      "distractors": [
+        "services",
+        "advice",
+        "news"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "goods",
+      "topics": [
+        "p4-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-grade",
+      "word": "grade",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-14",
+      "sense": {
+        "vi": "điểm số; lớp; cấp độ",
+        "def_en": "a mark or level that shows the quality of someone's work"
+      },
+      "phrase": {
+        "en": "get a good grade",
+        "vi": "đạt điểm tốt"
+      },
+      "examples": [
+        {
+          "en": "She worked hard and got a good grade in science.",
+          "vi": "Cô ấy học chăm chỉ và đạt điểm tốt môn khoa học."
+        },
+        {
+          "en": "The teacher explained how each project would be given a grade.",
+          "vi": "Giáo viên giải thích cách chấm điểm từng dự án."
+        }
+      ],
+      "distractors": [
+        "holiday",
+        "salary",
+        "subject"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "grade",
+      "topics": [
+        "p4-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-graduate",
+      "word": "graduate",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-14",
+      "sense": {
+        "vi": "tốt nghiệp",
+        "def_en": "to complete a course of study at a school, college, or university"
+      },
+      "phrase": {
+        "en": "graduate from university",
+        "vi": "tốt nghiệp đại học"
+      },
+      "examples": [
+        {
+          "en": "He hopes to graduate from university next year.",
+          "vi": "Anh ấy hy vọng tốt nghiệp đại học vào năm tới."
+        },
+        {
+          "en": "After she graduates, she plans to look for a job.",
+          "vi": "Sau khi tốt nghiệp, cô ấy dự định tìm việc làm."
+        }
+      ],
+      "distractors": [
+        "enrol",
+        "attend",
+        "teach"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "graduate",
+      "topics": [
+        "p4-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-grain",
+      "word": "grain",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-14",
+      "sense": {
+        "vi": "hạt ngũ cốc; thóc",
+        "def_en": "the small hard seeds of crops such as wheat, rice, or corn"
+      },
+      "phrase": {
+        "en": "a grain of rice",
+        "vi": "một hạt gạo"
+      },
+      "examples": [
+        {
+          "en": "Each grain of rice was carefully selected.",
+          "vi": "Từng hạt gạo được lựa chọn cẩn thận."
+        },
+        {
+          "en": "Wheat is a common grain used to make bread.",
+          "vi": "Lúa mì là loại ngũ cốc phổ biến dùng để làm bánh mì."
+        }
+      ],
+      "distractors": [
+        "leaf",
+        "root",
+        "branch"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "grain",
+      "topics": [
+        "p4-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-grateful",
+      "word": "grateful",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-14",
+      "sense": {
+        "vi": "biết ơn",
+        "def_en": "feeling or showing that you are thankful for something"
+      },
+      "phrase": {
+        "en": "grateful for your help",
+        "vi": "biết ơn sự giúp đỡ của bạn"
+      },
+      "examples": [
+        {
+          "en": "I'm grateful for all the advice you gave me.",
+          "vi": "Tôi biết ơn tất cả những lời khuyên bạn đã dành cho tôi."
+        },
+        {
+          "en": "She was grateful to her friends for their support.",
+          "vi": "Cô ấy biết ơn bạn bè vì sự ủng hộ của họ."
+        }
+      ],
+      "distractors": [
+        "jealous",
+        "careless",
+        "unaware"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "grateful",
+      "topics": [
+        "p4-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
