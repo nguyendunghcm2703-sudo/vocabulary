@@ -201,7 +201,7 @@
       "pack": "p3-24",
       "sense": {
         "vi": "khí; nhiên liệu khí",
-        "def_en": "a substance like air that is neither a solid nor a liquid"
+        "def_en": "a substance like air that is neither a solid nor a liquid; gas is also used as a fuel"
       },
       "phrase": {
         "en": "gas supply",
@@ -764,8 +764,8 @@
         "def_en": "a weapon that fires bullets"
       },
       "phrase": {
-        "en": "a gun licence",
-        "vi": "giấy phép sử dụng súng"
+        "en": "an old gun in a museum",
+        "vi": "một khẩu súng cổ trong bảo tàng"
       },
       "examples": [
         {
