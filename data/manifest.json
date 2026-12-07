@@ -2797,7 +2797,41 @@
       },
       "file": "packs/p3-39.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-40",
+      "dot": 3,
+      "title_vi": "Giao tiếp, công việc và cuộc sống",
+      "title_en": "Communication, Work & Everyday Life",
+      "words": [
+        "w-secret",
+        "w-secretary",
+        "w-seem",
+        "w-sense",
+        "w-separate",
+        "w-series",
+        "w-serious",
+        "w-serve",
+        "w-service",
+        "w-several",
+        "w-shake",
+        "w-shall",
+        "w-shape",
+        "w-sheet",
+        "w-ship",
+        "w-shoulder",
+        "w-shout",
+        "w-shut",
+        "w-side",
+        "w-sign"
+      ],
+      "theme": {
+        "h": 155,
+        "e": "📗"
+      },
+      "file": "packs/p3-40.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1519
+  "total_words": 1539
 }
