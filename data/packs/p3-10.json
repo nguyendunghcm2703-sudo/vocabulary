@@ -195,7 +195,7 @@
     {
       "id": "w-all-right",
       "word": "all right",
-      "pos": "exclam.",
+      "pos": "adj./adv./exclam.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-10",
@@ -215,6 +215,10 @@
         {
           "en": "All right, I'll meet you at six.",
           "vi": "Được, tôi sẽ gặp bạn lúc sáu giờ."
+        },
+        {
+          "en": "Are you all right after the journey?",
+          "vi": "Bạn vẫn ổn sau chuyến đi chứ?"
         }
       ],
       "distractors": [
@@ -435,7 +439,7 @@
     {
       "id": "w-alternative",
       "word": "alternative",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-10",
@@ -455,6 +459,10 @@
         {
           "en": "Is there a cheaper alternative?",
           "vi": "Có lựa chọn nào rẻ hơn không?"
+        },
+        {
+          "en": "We took an alternative route to avoid traffic.",
+          "vi": "Chúng tôi đi một tuyến đường khác để tránh tắc đường."
         }
       ],
       "distractors": [
@@ -555,7 +563,7 @@
     {
       "id": "w-amount",
       "word": "amount",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-10",
@@ -575,6 +583,10 @@
         {
           "en": "The amount of work surprised me.",
           "vi": "Khối lượng công việc khiến tôi ngạc nhiên."
+        },
+        {
+          "en": "The final bill amounts to fifty dollars.",
+          "vi": "Hóa đơn cuối cùng lên tới năm mươi đô la."
         }
       ],
       "distractors": [
@@ -795,7 +807,7 @@
     {
       "id": "w-anywhere",
       "word": "anywhere",
-      "pos": "adv.",
+      "pos": "adv./pron.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-10",
@@ -815,6 +827,10 @@
         {
           "en": "I can't find my keys anywhere.",
           "vi": "Tôi không thể tìm thấy chìa khóa của mình ở đâu cả."
+        },
+        {
+          "en": "Anywhere will be fine for our meeting.",
+          "vi": "Địa điểm nào cũng được cho buổi gặp của chúng ta."
         }
       ],
       "distractors": [
