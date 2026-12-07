@@ -5069,6 +5069,40 @@
       },
       "file": "packs/p5-25.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-26",
+      "dot": 5,
+      "title_vi": "Xã hội, tư duy và sự chuyển đổi",
+      "title_en": "Society, thinking & transformation",
+      "words": [
+        "w-conservative",
+        "w-elect",
+        "w-failure",
+        "w-feather",
+        "w-gender",
+        "w-impose",
+        "w-launch",
+        "w-minister",
+        "w-nerve",
+        "w-obey",
+        "w-obligation",
+        "w-parliament",
+        "w-psychologist",
+        "w-psychology",
+        "w-rid",
+        "w-transform",
+        "w-transition",
+        "w-tropical",
+        "w-trust",
+        "w-venue"
+      ],
+      "theme": {
+        "h": 290,
+        "e": "📘"
+      },
+      "file": "packs/p5-26.json",
+      "word_count": 20
     }
   ],
   "total_words": 2533,
