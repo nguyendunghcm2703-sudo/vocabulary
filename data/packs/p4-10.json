@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p4-10",
+    "dot": 4,
+    "title_vi": "Giáo dục, xã hội và đời sống",
+    "title_en": "Education, Society & Daily Life",
+    "words": [
+      "w-drum",
+      "w-drunk",
+      "w-due",
+      "w-dust",
+      "w-duty",
+      "w-earthquake",
+      "w-eastern",
+      "w-economic",
+      "w-economy",
+      "w-edge",
+      "w-editor",
+      "w-educate",
+      "w-educated",
+      "w-educational",
+      "w-effective",
+      "w-effectively",
+      "w-effort",
+      "w-election",
+      "w-element",
+      "w-embarrassed"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-drum",
+      "word": "drum",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-10",
+      "sense": {
+        "vi": "trống",
+        "def_en": "a musical instrument that you play by hitting it with your hands or sticks"
+      },
+      "phrase": {
+        "en": "play the drums",
+        "vi": "chơi trống"
+      },
+      "examples": [
+        {
+          "en": "He has been learning to play the drums.",
+          "vi": "Anh ấy đang học chơi trống."
+        },
+        {
+          "en": "The sound of the drum filled the hall.",
+          "vi": "Tiếng trống vang khắp hội trường."
+        }
+      ],
+      "distractors": [
+        "flute",
+        "piano",
+        "violin"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "drum",
+      "topics": [
+        "p4-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-drunk",
+      "word": "drunk",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-10",
+      "sense": {
+        "vi": "say xỉn; bị ảnh hưởng bởi rượu",
+        "def_en": "affected mentally and physically by drinking too much alcohol"
+      },
+      "phrase": {
+        "en": "a drunk driver",
+        "vi": "một tài xế say xỉn"
+      },
+      "examples": [
+        {
+          "en": "The driver was arrested for driving while drunk.",
+          "vi": "Người lái xe bị bắt vì lái xe trong tình trạng say xỉn."
+        },
+        {
+          "en": "He could tell that the man was drunk.",
+          "vi": "Anh ấy có thể nhận ra người đàn ông đang say."
+        }
+      ],
+      "distractors": [
+        "asleep",
+        "hungry",
+        "thirsty"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "drunk",
+      "topics": [
+        "p4-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-due",
+      "word": "due",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-10",
+      "sense": {
+        "vi": "đến hạn; dự kiến",
+        "def_en": "expected to happen, arrive or be paid at a particular time"
+      },
+      "phrase": {
+        "en": "be due tomorrow",
+        "vi": "đến hạn vào ngày mai"
+      },
+      "examples": [
+        {
+          "en": "The next payment is due at the end of the month.",
+          "vi": "Khoản thanh toán tiếp theo đến hạn vào cuối tháng."
+        },
+        {
+          "en": "The train is due to arrive in ten minutes.",
+          "vi": "Tàu dự kiến sẽ đến trong mười phút nữa."
+        }
+      ],
+      "distractors": [
+        "late",
+        "early",
+        "unlikely"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "due",
+      "topics": [
+        "p4-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dust",
+      "word": "dust",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-10",
+      "sense": {
+        "vi": "bụi",
+        "def_en": "small dry particles of dirt that cover surfaces"
+      },
+      "phrase": {
+        "en": "a layer of dust",
+        "vi": "một lớp bụi"
+      },
+      "examples": [
+        {
+          "en": "There was a layer of dust on the old books.",
+          "vi": "Có một lớp bụi trên những cuốn sách cũ."
+        },
+        {
+          "en": "Please clean the dust from the table.",
+          "vi": "Vui lòng lau bụi trên bàn."
+        }
+      ],
+      "distractors": [
+        "steam",
+        "smoke",
+        "mud"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "dust",
+      "topics": [
+        "p4-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-duty",
+      "word": "duty",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-10",
+      "sense": {
+        "vi": "nhiệm vụ; trách nhiệm",
+        "def_en": "something that you are expected or required to do"
+      },
+      "phrase": {
+        "en": "a sense of duty",
+        "vi": "ý thức trách nhiệm"
+      },
+      "examples": [
+        {
+          "en": "It is our duty to protect the environment.",
+          "vi": "Bảo vệ môi trường là trách nhiệm của chúng ta."
+        },
+        {
+          "en": "The nurse was on duty all night.",
+          "vi": "Y tá trực suốt đêm."
+        }
+      ],
+      "distractors": [
+        "holiday",
+        "hobby",
+        "reward"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "duty",
+      "topics": [
+        "p4-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-earthquake",
+      "word": "earthquake",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-10",
+      "sense": {
+        "vi": "động đất",
+        "def_en": "a sudden movement of the earth's surface"
+      },
+      "phrase": {
+        "en": "a powerful earthquake",
+        "vi": "một trận động đất mạnh"
+      },
+      "examples": [
+        {
+          "en": "The earthquake damaged several buildings.",
+          "vi": "Trận động đất làm hư hại một số tòa nhà."
+        },
+        {
+          "en": "People moved to a safe place after the earthquake.",
+          "vi": "Mọi người di chuyển đến nơi an toàn sau trận động đất."
+        }
+      ],
+      "distractors": [
+        "drought",
+        "storm",
+        "flood"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "earthquake",
+      "topics": [
+        "p4-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-eastern",
+      "word": "eastern",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-10",
+      "sense": {
+        "vi": "phía đông; thuộc miền đông",
+        "def_en": "in or from the east of a place"
+      },
+      "phrase": {
+        "en": "eastern Europe",
+        "vi": "Đông Âu"
+      },
+      "examples": [
+        {
+          "en": "The eastern part of the country is very mountainous.",
+          "vi": "Phần phía đông của đất nước có nhiều núi."
+        },
+        {
+          "en": "They travelled along the eastern coast.",
+          "vi": "Họ đi dọc bờ biển phía đông."
+        }
+      ],
+      "distractors": [
+        "western",
+        "northern",
+        "central"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "eastern",
+      "topics": [
+        "p4-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-economic",
+      "word": "economic",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-10",
+      "sense": {
+        "vi": "thuộc kinh tế",
+        "def_en": "connected with the economy or the way money and resources are managed"
+      },
+      "phrase": {
+        "en": "economic growth",
+        "vi": "tăng trưởng kinh tế"
+      },
+      "examples": [
+        {
+          "en": "The report discusses economic growth.",
+          "vi": "Báo cáo thảo luận về tăng trưởng kinh tế."
+        },
+        {
+          "en": "Education can bring economic benefits to a community.",
+          "vi": "Giáo dục có thể mang lại lợi ích kinh tế cho cộng đồng."
+        }
+      ],
+      "distractors": [
+        "musical",
+        "medical",
+        "historical"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "economic",
+      "topics": [
+        "p4-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-economy",
+      "word": "economy",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-10",
+      "sense": {
+        "vi": "nền kinh tế",
+        "def_en": "the system by which a country produces and uses goods and money"
+      },
+      "phrase": {
+        "en": "the national economy",
+        "vi": "nền kinh tế quốc gia"
+      },
+      "examples": [
+        {
+          "en": "Tourism is important to the local economy.",
+          "vi": "Du lịch rất quan trọng đối với nền kinh tế địa phương."
+        },
+        {
+          "en": "The economy has changed significantly in recent years.",
+          "vi": "Nền kinh tế đã thay đổi đáng kể trong những năm gần đây."
+        }
+      ],
+      "distractors": [
+        "environment",
+        "population",
+        "temperature"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "economy",
+      "topics": [
+        "p4-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-edge",
+      "word": "edge",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-10",
+      "sense": {
+        "vi": "mép; cạnh",
+        "def_en": "the outside limit of an object, area or surface"
+      },
+      "phrase": {
+        "en": "the edge of the table",
+        "vi": "mép bàn"
+      },
+      "examples": [
+        {
+          "en": "Put the glass near the centre, not the edge.",
+          "vi": "Đặt chiếc cốc gần giữa bàn, đừng để ở mép."
+        },
+        {
+          "en": "They sat at the edge of the swimming pool.",
+          "vi": "Họ ngồi ở mép hồ bơi."
+        }
+      ],
+      "distractors": [
+        "middle",
+        "bottom",
+        "centre"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "edge",
+      "topics": [
+        "p4-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-editor",
+      "word": "editor",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-10",
+      "sense": {
+        "vi": "biên tập viên",
+        "def_en": "a person who checks and prepares books, newspapers or other content for publication"
+      },
+      "phrase": {
+        "en": "a newspaper editor",
+        "vi": "biên tập viên báo"
+      },
+      "examples": [
+        {
+          "en": "The editor checked the article before publication.",
+          "vi": "Biên tập viên kiểm tra bài viết trước khi xuất bản."
+        },
+        {
+          "en": "She works as an editor for a travel magazine.",
+          "vi": "Cô ấy làm biên tập viên cho một tạp chí du lịch."
+        }
+      ],
+      "distractors": [
+        "reader",
+        "customer",
+        "artist"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "editor",
+      "topics": [
+        "p4-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-educate",
+      "word": "educate",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-10",
+      "sense": {
+        "vi": "giáo dục; dạy dỗ",
+        "def_en": "to teach someone, especially over a period of time"
+      },
+      "phrase": {
+        "en": "educate young people",
+        "vi": "giáo dục người trẻ"
+      },
+      "examples": [
+        {
+          "en": "Schools educate children in many different subjects.",
+          "vi": "Trường học dạy trẻ em nhiều môn học khác nhau."
+        },
+        {
+          "en": "The programme aims to educate people about health.",
+          "vi": "Chương trình nhằm nâng cao hiểu biết của mọi người về sức khỏe."
+        }
+      ],
+      "distractors": [
+        "entertain",
+        "confuse",
+        "punish"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "educate",
+      "topics": [
+        "p4-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-educated",
+      "word": "educated",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-10",
+      "sense": {
+        "vi": "có học thức; được giáo dục",
+        "def_en": "having received a good education"
+      },
+      "phrase": {
+        "en": "a well-educated person",
+        "vi": "một người có học thức"
+      },
+      "examples": [
+        {
+          "en": "She is highly educated and speaks several languages.",
+          "vi": "Cô ấy có học vấn cao và nói được nhiều ngôn ngữ."
+        },
+        {
+          "en": "An educated discussion should be based on facts.",
+          "vi": "Một cuộc thảo luận có hiểu biết nên dựa trên sự thật."
+        }
+      ],
+      "distractors": [
+        "untrained",
+        "careless",
+        "unaware"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "educated",
+      "topics": [
+        "p4-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-educational",
+      "word": "educational",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-10",
+      "sense": {
+        "vi": "mang tính giáo dục",
+        "def_en": "providing information or teaching people about something"
+      },
+      "phrase": {
+        "en": "educational programme",
+        "vi": "chương trình giáo dục"
+      },
+      "examples": [
+        {
+          "en": "The museum offers educational activities for children.",
+          "vi": "Bảo tàng tổ chức các hoạt động giáo dục cho trẻ em."
+        },
+        {
+          "en": "We watched an educational video about space.",
+          "vi": "Chúng tôi xem một video giáo dục về vũ trụ."
+        }
+      ],
+      "distractors": [
+        "financial",
+        "personal",
+        "physical"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "educational",
+      "topics": [
+        "p4-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-effective",
+      "word": "effective",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-10",
+      "sense": {
+        "vi": "có hiệu quả",
+        "def_en": "producing the result that you want"
+      },
+      "phrase": {
+        "en": "an effective method",
+        "vi": "một phương pháp hiệu quả"
+      },
+      "examples": [
+        {
+          "en": "This is an effective way to remember new words.",
+          "vi": "Đây là cách hiệu quả để ghi nhớ từ mới."
+        },
+        {
+          "en": "Regular communication is effective in solving small problems.",
+          "vi": "Giao tiếp thường xuyên có hiệu quả trong việc giải quyết những vấn đề nhỏ."
+        }
+      ],
+      "distractors": [
+        "useless",
+        "unclear",
+        "expensive"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "effective",
+      "topics": [
+        "p4-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-effectively",
+      "word": "effectively",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-10",
+      "sense": {
+        "vi": "một cách hiệu quả",
+        "def_en": "in a way that produces the result that is wanted"
+      },
+      "phrase": {
+        "en": "work effectively",
+        "vi": "làm việc hiệu quả"
+      },
+      "examples": [
+        {
+          "en": "The team worked effectively under pressure.",
+          "vi": "Nhóm đã làm việc hiệu quả dưới áp lực."
+        },
+        {
+          "en": "You can learn more effectively with regular practice.",
+          "vi": "Bạn có thể học hiệu quả hơn bằng cách luyện tập đều đặn."
+        }
+      ],
+      "distractors": [
+        "slowly",
+        "rarely",
+        "accidentally"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "effectively",
+      "topics": [
+        "p4-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-effort",
+      "word": "effort",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-10",
+      "sense": {
+        "vi": "nỗ lực; sự cố gắng",
+        "def_en": "the physical or mental energy that you use to do something"
+      },
+      "phrase": {
+        "en": "make an effort",
+        "vi": "nỗ lực"
+      },
+      "examples": [
+        {
+          "en": "Learning a language takes time and effort.",
+          "vi": "Học một ngôn ngữ cần thời gian và nỗ lực."
+        },
+        {
+          "en": "Thank you for making the effort to help us.",
+          "vi": "Cảm ơn bạn đã cố gắng giúp đỡ chúng tôi."
+        }
+      ],
+      "distractors": [
+        "luck",
+        "silence",
+        "permission"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "effort",
+      "topics": [
+        "p4-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-election",
+      "word": "election",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-10",
+      "sense": {
+        "vi": "cuộc bầu cử",
+        "def_en": "the process of choosing someone for a political position by voting"
+      },
+      "phrase": {
+        "en": "hold an election",
+        "vi": "tổ chức bầu cử"
+      },
+      "examples": [
+        {
+          "en": "The country will hold an election next year.",
+          "vi": "Đất nước sẽ tổ chức bầu cử vào năm tới."
+        },
+        {
+          "en": "She voted for the first time in the local election.",
+          "vi": "Cô ấy lần đầu bỏ phiếu trong cuộc bầu cử địa phương."
+        }
+      ],
+      "distractors": [
+        "celebration",
+        "competition",
+        "discussion"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "election",
+      "topics": [
+        "p4-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-element",
+      "word": "element",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-10",
+      "sense": {
+        "vi": "yếu tố; thành phần",
+        "def_en": "one part of something, especially one that is important"
+      },
+      "phrase": {
+        "en": "an important element",
+        "vi": "một yếu tố quan trọng"
+      },
+      "examples": [
+        {
+          "en": "Trust is an important element of a good friendship.",
+          "vi": "Niềm tin là yếu tố quan trọng của một tình bạn tốt."
+        },
+        {
+          "en": "The course includes an element of practical work.",
+          "vi": "Khóa học có một phần thực hành."
+        }
+      ],
+      "distractors": [
+        "result",
+        "reason",
+        "purpose"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "element",
+      "topics": [
+        "p4-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-embarrassed",
+      "word": "embarrassed",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-10",
+      "sense": {
+        "vi": "xấu hổ; ngượng ngùng",
+        "def_en": "feeling uncomfortable or shy because of something that has happened"
+      },
+      "phrase": {
+        "en": "feel embarrassed",
+        "vi": "cảm thấy ngượng"
+      },
+      "examples": [
+        {
+          "en": "I felt embarrassed when I forgot his name.",
+          "vi": "Tôi cảm thấy ngượng khi quên tên anh ấy."
+        },
+        {
+          "en": "She was embarrassed by the mistake but soon laughed about it.",
+          "vi": "Cô ấy ngượng vì lỗi đó nhưng sau đó nhanh chóng bật cười."
+        }
+      ],
+      "distractors": [
+        "confident",
+        "relaxed",
+        "proud"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "embarrassed",
+      "topics": [
+        "p4-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
