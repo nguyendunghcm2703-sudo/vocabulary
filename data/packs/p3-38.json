@@ -474,7 +474,7 @@
     },
     {
       "id": "w-ring",
-      "word": "ring",
+      "word": "ring1",
       "pos": "n.",
       "level": "A2",
       "dot": 3,
@@ -504,7 +504,7 @@
       ],
       "status": "draft",
       "icon": "📗",
-      "normalized_word": "ring",
+      "normalized_word": "ring1",
       "topics": [
         "p3-38"
       ],
@@ -554,7 +554,7 @@
     },
     {
       "id": "w-rock",
-      "word": "rock",
+      "word": "rock (music)",
       "pos": "n.",
       "level": "A2",
       "dot": 3,
@@ -584,7 +584,7 @@
       ],
       "status": "draft",
       "icon": "📗",
-      "normalized_word": "rock",
+      "normalized_word": "rock-music",
       "topics": [
         "p3-38"
       ],
