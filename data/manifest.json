@@ -4933,6 +4933,40 @@
       },
       "file": "packs/p5-21.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-22",
+      "dot": 5,
+      "title_vi": "Đặc điểm, trạng thái và chuyển động",
+      "title_en": "Qualities, states & movement",
+      "words": [
+        "w-sincere",
+        "w-slide",
+        "w-slight",
+        "w-slip",
+        "w-slope",
+        "w-solar",
+        "w-somewhat",
+        "w-specialist",
+        "w-species",
+        "w-stable",
+        "w-status",
+        "w-steady",
+        "w-steep",
+        "w-sticky",
+        "w-stock",
+        "w-stream",
+        "w-stretch",
+        "w-strict",
+        "w-submit",
+        "w-sum"
+      ],
+      "theme": {
+        "h": 230,
+        "e": "📘"
+      },
+      "file": "packs/p5-22.json",
+      "word_count": 20
     }
   ],
   "total_words": 2533,
