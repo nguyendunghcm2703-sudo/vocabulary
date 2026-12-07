@@ -155,7 +155,7 @@
     {
       "id": "w-direct",
       "word": "direct",
-      "pos": "adj.",
+      "pos": "adj./v./adv.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-19",
@@ -635,7 +635,7 @@
     {
       "id": "w-document",
       "word": "document",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-19",
@@ -675,7 +675,7 @@
     {
       "id": "w-double",
       "word": "double",
-      "pos": "adj.",
+      "pos": "adj./det./pron./v./adv.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-19",
@@ -715,7 +715,7 @@
     {
       "id": "w-download",
       "word": "download",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-19",
