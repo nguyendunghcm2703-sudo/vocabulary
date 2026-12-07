@@ -455,10 +455,9 @@
         }
       ],
       "distractors": [
-        "Our target is to finish the work by Friday.",
-        "Mục tiêu của chúng tôi là hoàn thành công việc trước thứ Sáu.",
-        "She reached her target after months of practice.",
-        "Cô ấy đã đạt mục tiêu sau nhiều tháng luyện tập."
+        "mistake",
+        "excuse",
+        "memory"
       ],
       "dot": 3,
       "pack": "p3-44",
