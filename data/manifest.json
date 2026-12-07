@@ -5103,6 +5103,41 @@
       },
       "file": "packs/p5-26.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-27",
+      "dot": 5,
+      "title_vi": "Hành động, cấu trúc và thay đổi",
+      "title_en": "Actions, structures & change",
+      "words": [
+        "w-capture",
+        "w-conflict",
+        "w-defeat",
+        "w-defend",
+        "w-drag",
+        "w-flame",
+        "w-grab",
+        "w-heel",
+        "w-hollow",
+        "w-mass",
+        "w-organ",
+        "w-revolution",
+        "w-strike",
+        "w-transfer",
+        "w-trial",
+        "w-tune",
+        "w-tunnel",
+        "w-unknown",
+        "w-vast",
+        "w-zone",
+        "w-victory"
+      ],
+      "theme": {
+        "h": 290,
+        "e": "📘"
+      },
+      "file": "packs/p5-27.json",
+      "word_count": 20
     }
   ],
   "total_words": 2533,
