@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p4-26",
+    "dot": 4,
+    "title_vi": "Trách nhiệm, nguồn lực và đời sống",
+    "title_en": "Responsibility, resources & everyday life",
+    "words": [
+      "w-release",
+      "w-reliable",
+      "w-religion",
+      "w-religious",
+      "w-remain",
+      "w-remind",
+      "w-remote",
+      "w-renewable",
+      "w-rent",
+      "w-repeated",
+      "w-represent",
+      "w-require",
+      "w-reservation",
+      "w-resource",
+      "w-respect",
+      "w-responsibility",
+      "w-responsible",
+      "w-retire",
+      "w-retired",
+      "w-revise"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-release",
+      "word": "release",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-26",
+      "sense": {
+        "vi": "phát hành; thả ra",
+        "def_en": "to make something available to the public or allow someone to leave"
+      },
+      "phrase": {
+        "en": "release a new version",
+        "vi": "phát hành phiên bản mới"
+      },
+      "examples": [
+        {
+          "en": "The company plans to release a new version of its app.",
+          "vi": "Công ty dự định phát hành phiên bản mới của ứng dụng."
+        },
+        {
+          "en": "The library will release the results next week.",
+          "vi": "Thư viện sẽ công bố kết quả vào tuần tới."
+        }
+      ],
+      "distractors": [
+        "repair",
+        "collect",
+        "remove"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "release",
+      "topics": [
+        "p4-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-reliable",
+      "word": "reliable",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-26",
+      "sense": {
+        "vi": "đáng tin cậy",
+        "def_en": "able to be trusted to work well or do what is expected"
+      },
+      "phrase": {
+        "en": "a reliable source",
+        "vi": "một nguồn đáng tin cậy"
+      },
+      "examples": [
+        {
+          "en": "Choose a reliable source when you research a topic.",
+          "vi": "Hãy chọn nguồn đáng tin cậy khi tìm hiểu một chủ đề."
+        },
+        {
+          "en": "Our bus service is usually reliable.",
+          "vi": "Dịch vụ xe buýt của chúng tôi thường khá đáng tin cậy."
+        }
+      ],
+      "distractors": [
+        "ordinary",
+        "temporary",
+        "uncertain"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "reliable",
+      "topics": [
+        "p4-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-religion",
+      "word": "religion",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-26",
+      "sense": {
+        "vi": "tôn giáo",
+        "def_en": "a system of beliefs and practices connected with a god or gods"
+      },
+      "phrase": {
+        "en": "study religion",
+        "vi": "nghiên cứu tôn giáo"
+      },
+      "examples": [
+        {
+          "en": "The course introduces students to the history of religion.",
+          "vi": "Khóa học giới thiệu cho sinh viên lịch sử tôn giáo."
+        },
+        {
+          "en": "Religion is an important part of culture in many societies.",
+          "vi": "Tôn giáo là một phần quan trọng của văn hóa ở nhiều xã hội."
+        }
+      ],
+      "distractors": [
+        "geography",
+        "technology",
+        "agriculture"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "religion",
+      "topics": [
+        "p4-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-religious",
+      "word": "religious",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-26",
+      "sense": {
+        "vi": "thuộc về tôn giáo",
+        "def_en": "connected with a religion or its beliefs and practices"
+      },
+      "phrase": {
+        "en": "a religious festival",
+        "vi": "một lễ hội tôn giáo"
+      },
+      "examples": [
+        {
+          "en": "The city is known for its religious buildings.",
+          "vi": "Thành phố nổi tiếng với các công trình tôn giáo."
+        },
+        {
+          "en": "They visited the area during a religious festival.",
+          "vi": "Họ đến thăm khu vực này trong một lễ hội tôn giáo."
+        }
+      ],
+      "distractors": [
+        "scientific",
+        "financial",
+        "musical"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "religious",
+      "topics": [
+        "p4-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-remain",
+      "word": "remain",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-26",
+      "sense": {
+        "vi": "vẫn; còn lại",
+        "def_en": "to continue to be in the same state or stay in the same place"
+      },
+      "phrase": {
+        "en": "remain calm",
+        "vi": "giữ bình tĩnh"
+      },
+      "examples": [
+        {
+          "en": "Please remain calm while we check the information.",
+          "vi": "Vui lòng giữ bình tĩnh trong khi chúng tôi kiểm tra thông tin."
+        },
+        {
+          "en": "Only a few tickets remain for the evening show.",
+          "vi": "Chỉ còn lại vài vé cho buổi diễn tối."
+        }
+      ],
+      "distractors": [
+        "become",
+        "disappear",
+        "arrive"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "remain",
+      "topics": [
+        "p4-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-remind",
+      "word": "remind",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-26",
+      "sense": {
+        "vi": "nhắc nhở",
+        "def_en": "to make someone remember something"
+      },
+      "phrase": {
+        "en": "remind someone to do something",
+        "vi": "nhắc ai làm việc gì"
+      },
+      "examples": [
+        {
+          "en": "Please remind me to call the dentist tomorrow.",
+          "vi": "Hãy nhắc tôi gọi cho nha sĩ vào ngày mai."
+        },
+        {
+          "en": "This photo reminds us of our trip to Hue.",
+          "vi": "Bức ảnh này nhắc chúng tôi nhớ về chuyến đi Huế."
+        }
+      ],
+      "distractors": [
+        "allow",
+        "promise",
+        "invite"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "remind",
+      "topics": [
+        "p4-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-remote",
+      "word": "remote",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-26",
+      "sense": {
+        "vi": "xa xôi; hẻo lánh",
+        "def_en": "far away from towns or other places where people live"
+      },
+      "phrase": {
+        "en": "a remote village",
+        "vi": "một ngôi làng hẻo lánh"
+      },
+      "examples": [
+        {
+          "en": "The team visited a remote village in the mountains.",
+          "vi": "Nhóm đã đến thăm một ngôi làng hẻo lánh trên núi."
+        },
+        {
+          "en": "Some remote areas have limited internet access.",
+          "vi": "Một số khu vực xa xôi có khả năng truy cập internet hạn chế."
+        }
+      ],
+      "distractors": [
+        "central",
+        "crowded",
+        "nearby"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "remote",
+      "topics": [
+        "p4-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-renewable",
+      "word": "renewable",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-26",
+      "sense": {
+        "vi": "có thể tái tạo",
+        "def_en": "able to be replaced naturally and used again"
+      },
+      "phrase": {
+        "en": "renewable energy",
+        "vi": "năng lượng tái tạo"
+      },
+      "examples": [
+        {
+          "en": "Solar power is a form of renewable energy.",
+          "vi": "Năng lượng mặt trời là một dạng năng lượng tái tạo."
+        },
+        {
+          "en": "The country is investing in renewable resources.",
+          "vi": "Quốc gia này đang đầu tư vào các nguồn tài nguyên tái tạo."
+        }
+      ],
+      "distractors": [
+        "artificial",
+        "limited",
+        "traditional"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "renewable",
+      "topics": [
+        "p4-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rent",
+      "word": "rent",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-26",
+      "sense": {
+        "vi": "tiền thuê nhà; tiền thuê",
+        "def_en": "money paid regularly to use a house, room, or other property"
+      },
+      "phrase": {
+        "en": "pay the rent",
+        "vi": "trả tiền thuê nhà"
+      },
+      "examples": [
+        {
+          "en": "The rent includes water but not electricity.",
+          "vi": "Tiền thuê nhà bao gồm nước nhưng không bao gồm điện."
+        },
+        {
+          "en": "They are looking for a flat with affordable rent.",
+          "vi": "Họ đang tìm một căn hộ có giá thuê phải chăng."
+        }
+      ],
+      "distractors": [
+        "salary",
+        "profit",
+        "fee"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "rent",
+      "topics": [
+        "p4-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-repeated",
+      "word": "repeated",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-26",
+      "sense": {
+        "vi": "lặp đi lặp lại",
+        "def_en": "happening or done more than once"
+      },
+      "phrase": {
+        "en": "repeated requests",
+        "vi": "những yêu cầu lặp lại"
+      },
+      "examples": [
+        {
+          "en": "Repeated practice can help you remember new words.",
+          "vi": "Việc luyện tập lặp lại có thể giúp bạn nhớ từ mới."
+        },
+        {
+          "en": "The machine stopped after repeated use.",
+          "vi": "Máy ngừng hoạt động sau nhiều lần sử dụng."
+        }
+      ],
+      "distractors": [
+        "occasional",
+        "initial",
+        "single"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "repeated",
+      "topics": [
+        "p4-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-represent",
+      "word": "represent",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-26",
+      "sense": {
+        "vi": "đại diện; tượng trưng",
+        "def_en": "to act or speak for someone, or to be a sign of something"
+      },
+      "phrase": {
+        "en": "represent a group",
+        "vi": "đại diện cho một nhóm"
+      },
+      "examples": [
+        {
+          "en": "Two students will represent our school at the event.",
+          "vi": "Hai học sinh sẽ đại diện cho trường chúng tôi tại sự kiện."
+        },
+        {
+          "en": "The blue colour can represent peace.",
+          "vi": "Màu xanh có thể tượng trưng cho hòa bình."
+        }
+      ],
+      "distractors": [
+        "replace",
+        "follow",
+        "divide"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "represent",
+      "topics": [
+        "p4-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-require",
+      "word": "require",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-26",
+      "sense": {
+        "vi": "đòi hỏi; yêu cầu",
+        "def_en": "to need something or make it necessary for someone to do something"
+      },
+      "phrase": {
+        "en": "require more time",
+        "vi": "cần thêm thời gian"
+      },
+      "examples": [
+        {
+          "en": "This task will require careful planning.",
+          "vi": "Nhiệm vụ này đòi hỏi sự lên kế hoạch cẩn thận."
+        },
+        {
+          "en": "The form requires your name and email address.",
+          "vi": "Mẫu đơn yêu cầu tên và địa chỉ email của bạn."
+        }
+      ],
+      "distractors": [
+        "avoid",
+        "offer",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "require",
+      "topics": [
+        "p4-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-reservation",
+      "word": "reservation",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-26",
+      "sense": {
+        "vi": "sự đặt chỗ; đặt trước",
+        "def_en": "an arrangement to keep a place, room, or seat for someone"
+      },
+      "phrase": {
+        "en": "make a reservation",
+        "vi": "đặt chỗ trước"
+      },
+      "examples": [
+        {
+          "en": "I'd like to make a reservation for two people.",
+          "vi": "Tôi muốn đặt chỗ cho hai người."
+        },
+        {
+          "en": "We made a hotel reservation online.",
+          "vi": "Chúng tôi đã đặt phòng khách sạn trực tuyến."
+        }
+      ],
+      "distractors": [
+        "direction",
+        "delivery",
+        "invitation"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "reservation",
+      "topics": [
+        "p4-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-resource",
+      "word": "resource",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-26",
+      "sense": {
+        "vi": "tài nguyên; nguồn lực",
+        "def_en": "something useful that a person or organization can use"
+      },
+      "phrase": {
+        "en": "learning resources",
+        "vi": "tài liệu học tập"
+      },
+      "examples": [
+        {
+          "en": "The website provides free learning resources.",
+          "vi": "Trang web cung cấp tài liệu học tập miễn phí."
+        },
+        {
+          "en": "Clean water is an important natural resource.",
+          "vi": "Nước sạch là một tài nguyên thiên nhiên quan trọng."
+        }
+      ],
+      "distractors": [
+        "custom",
+        "habit",
+        "occasion"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "resource",
+      "topics": [
+        "p4-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-respect",
+      "word": "respect",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-26",
+      "sense": {
+        "vi": "sự tôn trọng",
+        "def_en": "polite behaviour towards someone or something you consider important"
+      },
+      "phrase": {
+        "en": "show respect",
+        "vi": "thể hiện sự tôn trọng"
+      },
+      "examples": [
+        {
+          "en": "Students should show respect for different opinions.",
+          "vi": "Học sinh nên tôn trọng những ý kiến khác nhau."
+        },
+        {
+          "en": "Mutual respect helps people work well together.",
+          "vi": "Sự tôn trọng lẫn nhau giúp mọi người hợp tác tốt."
+        }
+      ],
+      "distractors": [
+        "anger",
+        "surprise",
+        "permission"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "respect",
+      "topics": [
+        "p4-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-responsibility",
+      "word": "responsibility",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-26",
+      "sense": {
+        "vi": "trách nhiệm",
+        "def_en": "a duty to deal with something or take care of someone"
+      },
+      "phrase": {
+        "en": "take responsibility",
+        "vi": "chịu trách nhiệm"
+      },
+      "examples": [
+        {
+          "en": "It is your responsibility to check the details before sending the form.",
+          "vi": "Bạn có trách nhiệm kiểm tra chi tiết trước khi gửi biểu mẫu."
+        },
+        {
+          "en": "Looking after the class library is a shared responsibility.",
+          "vi": "Chăm sóc thư viện lớp là trách nhiệm chung."
+        }
+      ],
+      "distractors": [
+        "opportunity",
+        "advantage",
+        "entertainment"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "responsibility",
+      "topics": [
+        "p4-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-responsible",
+      "word": "responsible",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-26",
+      "sense": {
+        "vi": "có trách nhiệm",
+        "def_en": "having a duty to take care of something or someone"
+      },
+      "phrase": {
+        "en": "be responsible for",
+        "vi": "chịu trách nhiệm về"
+      },
+      "examples": [
+        {
+          "en": "Who is responsible for organizing the meeting?",
+          "vi": "Ai chịu trách nhiệm tổ chức cuộc họp?"
+        },
+        {
+          "en": "She is responsible for checking the weekly report.",
+          "vi": "Cô ấy chịu trách nhiệm kiểm tra báo cáo hằng tuần."
+        }
+      ],
+      "distractors": [
+        "available",
+        "similar",
+        "curious"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "responsible",
+      "topics": [
+        "p4-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-retire",
+      "word": "retire",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-26",
+      "sense": {
+        "vi": "nghỉ hưu",
+        "def_en": "to stop working, usually because you have reached a particular age"
+      },
+      "phrase": {
+        "en": "retire from work",
+        "vi": "nghỉ hưu"
+      },
+      "examples": [
+        {
+          "en": "My uncle plans to retire next year.",
+          "vi": "Chú tôi dự định nghỉ hưu vào năm tới."
+        },
+        {
+          "en": "Some people choose to travel after they retire.",
+          "vi": "Một số người chọn đi du lịch sau khi nghỉ hưu."
+        }
+      ],
+      "distractors": [
+        "graduate",
+        "resign",
+        "volunteer"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "retire",
+      "topics": [
+        "p4-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-retired",
+      "word": "retired",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-26",
+      "sense": {
+        "vi": "đã nghỉ hưu",
+        "def_en": "having stopped working, usually because of age"
+      },
+      "phrase": {
+        "en": "a retired teacher",
+        "vi": "một giáo viên đã nghỉ hưu"
+      },
+      "examples": [
+        {
+          "en": "A retired teacher helped us with the school project.",
+          "vi": "Một giáo viên đã nghỉ hưu giúp chúng tôi thực hiện dự án của trường."
+        },
+        {
+          "en": "My neighbour is retired but stays active in the community.",
+          "vi": "Người hàng xóm của tôi đã nghỉ hưu nhưng vẫn tích cực tham gia các hoạt động cộng đồng."
+        }
+      ],
+      "distractors": [
+        "employed",
+        "trained",
+        "temporary"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "retired",
+      "topics": [
+        "p4-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-revise",
+      "word": "revise",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-26",
+      "sense": {
+        "vi": "ôn tập; chỉnh sửa",
+        "def_en": "to study or change something again in order to improve it"
+      },
+      "phrase": {
+        "en": "revise for an exam",
+        "vi": "ôn thi"
+      },
+      "examples": [
+        {
+          "en": "I revise my notes for twenty minutes every evening.",
+          "vi": "Tôi ôn lại ghi chú trong hai mươi phút mỗi tối."
+        },
+        {
+          "en": "The writer needs to revise the final paragraph.",
+          "vi": "Người viết cần chỉnh sửa đoạn văn cuối cùng."
+        }
+      ],
+      "distractors": [
+        "publish",
+        "borrow",
+        "translate"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "revise",
+      "topics": [
+        "p4-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
