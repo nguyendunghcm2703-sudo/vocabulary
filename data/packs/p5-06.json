@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p5-06",
+    "dot": 5,
+    "title_vi": "Tổ chức, sáng tạo và tư duy phản biện",
+    "title_en": "Organisations, creativity & critical thinking",
+    "words": [
+      "w-corporate",
+      "w-council",
+      "w-county",
+      "w-courage",
+      "w-creation",
+      "w-creature",
+      "w-crew",
+      "w-crisis",
+      "w-criterion",
+      "w-critic",
+      "w-critical",
+      "w-criticism",
+      "w-criticize",
+      "w-crop",
+      "w-crucial",
+      "w-curve",
+      "w-curved",
+      "w-debate",
+      "w-decent",
+      "w-declare"
+    ],
+    "theme": {
+      "h": 250,
+      "e": "🧭"
+    }
+  },
+  "words": [
+    {
+      "id": "w-corporate",
+      "word": "corporate",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-06",
+      "sense": {
+        "vi": "thuộc doanh nghiệp; của công ty",
+        "def_en": "connected with a large company or business"
+      },
+      "phrase": {
+        "en": "corporate culture",
+        "vi": "văn hóa doanh nghiệp"
+      },
+      "examples": [
+        {
+          "en": "The company is trying to create a more supportive corporate culture.",
+          "vi": "Công ty đang cố xây dựng văn hóa doanh nghiệp hỗ trợ nhân viên hơn."
+        },
+        {
+          "en": "She has worked in the corporate sector for ten years.",
+          "vi": "Cô ấy đã làm việc trong lĩnh vực doanh nghiệp được mười năm."
+        }
+      ],
+      "distractors": [
+        "personal",
+        "private",
+        "individual"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "corporate",
+      "topics": [
+        "p5-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-council",
+      "word": "council",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-06",
+      "sense": {
+        "vi": "hội đồng",
+        "def_en": "a group of people elected or chosen to make decisions for an organisation or area"
+      },
+      "phrase": {
+        "en": "local council",
+        "vi": "hội đồng địa phương"
+      },
+      "examples": [
+        {
+          "en": "The local council is responsible for maintaining the parks.",
+          "vi": "Hội đồng địa phương chịu trách nhiệm bảo trì các công viên."
+        },
+        {
+          "en": "The council will discuss the proposal next week.",
+          "vi": "Hội đồng sẽ thảo luận đề xuất vào tuần tới."
+        }
+      ],
+      "distractors": [
+        "citizen",
+        "customer",
+        "visitor"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "council",
+      "topics": [
+        "p5-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-county",
+      "word": "county",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-06",
+      "sense": {
+        "vi": "hạt; quận (đơn vị hành chính)",
+        "def_en": "an area of a country that has its own local government"
+      },
+      "phrase": {
+        "en": "county council",
+        "vi": "hạt ở miền bắc"
+      },
+      "examples": [
+        {
+          "en": "She grew up in a small county in the north of England.",
+          "vi": "Cô ấy lớn lên ở một hạt nhỏ phía bắc nước Anh."
+        },
+        {
+          "en": "The county is known for its beautiful countryside.",
+          "vi": "Vùng này nổi tiếng với miền quê xinh đẹp."
+        }
+      ],
+      "distractors": [
+        "village",
+        "street",
+        "building"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "county",
+      "topics": [
+        "p5-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-courage",
+      "word": "courage",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-06",
+      "sense": {
+        "vi": "lòng can đảm; dũng khí",
+        "def_en": "the ability to do something difficult or frightening"
+      },
+      "phrase": {
+        "en": "show courage",
+        "vi": "thể hiện lòng can đảm"
+      },
+      "examples": [
+        {
+          "en": "It takes courage to admit that you have made a mistake.",
+          "vi": "Cần có can đảm để thừa nhận mình đã mắc lỗi."
+        },
+        {
+          "en": "He showed great courage when he spoke in front of the audience.",
+          "vi": "Anh ấy đã thể hiện sự can đảm khi phát biểu trước khán giả."
+        }
+      ],
+      "distractors": [
+        "fear",
+        "doubt",
+        "weakness"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "courage",
+      "topics": [
+        "p5-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-creation",
+      "word": "creation",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-06",
+      "sense": {
+        "vi": "sự sáng tạo; sản phẩm được tạo ra",
+        "def_en": "the act of making something new or something that has been made"
+      },
+      "phrase": {
+        "en": "the creation of",
+        "vi": "việc tạo ra ứng dụng"
+      },
+      "examples": [
+        {
+          "en": "The creation of this app took several months.",
+          "vi": "Việc tạo ra ứng dụng này mất vài tháng."
+        },
+        {
+          "en": "The artist displayed her latest creation at the gallery.",
+          "vi": "Nghệ sĩ trưng bày tác phẩm mới nhất tại phòng tranh."
+        }
+      ],
+      "distractors": [
+        "destruction",
+        "copy",
+        "repetition"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "creation",
+      "topics": [
+        "p5-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-creature",
+      "word": "creature",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-06",
+      "sense": {
+        "vi": "sinh vật; loài vật",
+        "def_en": "a living thing, especially an animal"
+      },
+      "phrase": {
+        "en": "a sea creature",
+        "vi": "sinh vật biển"
+      },
+      "examples": [
+        {
+          "en": "The documentary explores unusual creatures that live deep in the ocean.",
+          "vi": "Bộ phim tài liệu khám phá những sinh vật khác thường sống sâu dưới đại dương."
+        },
+        {
+          "en": "Every creature plays a role in its environment.",
+          "vi": "Mỗi sinh vật đều có vai trò trong môi trường sống của nó."
+        }
+      ],
+      "distractors": [
+        "machine",
+        "object",
+        "plant"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "creature",
+      "topics": [
+        "p5-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-crew",
+      "word": "crew",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-06",
+      "sense": {
+        "vi": "đội ngũ; phi hành đoàn",
+        "def_en": "a group of people who work together on a ship, aircraft, or project"
+      },
+      "phrase": {
+        "en": "film crew",
+        "vi": "đoàn làm phim"
+      },
+      "examples": [
+        {
+          "en": "The film crew arrived early to prepare the location.",
+          "vi": "Đoàn làm phim đến sớm để chuẩn bị địa điểm."
+        },
+        {
+          "en": "The cabin crew welcomed passengers onto the plane.",
+          "vi": "Tiếp viên hàng không chào đón hành khách lên máy bay."
+        }
+      ],
+      "distractors": [
+        "passenger",
+        "audience",
+        "customer"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "crew",
+      "topics": [
+        "p5-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-crisis",
+      "word": "crisis",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-06",
+      "sense": {
+        "vi": "khủng hoảng",
+        "def_en": "a time of great difficulty or danger when important decisions must be made"
+      },
+      "phrase": {
+        "en": "economic crisis",
+        "vi": "ứng phó với khủng hoảng"
+      },
+      "examples": [
+        {
+          "en": "The organisation developed a plan to respond to the crisis.",
+          "vi": "Tổ chức đã xây dựng kế hoạch ứng phó với cuộc khủng hoảng."
+        },
+        {
+          "en": "Good communication is essential during a crisis.",
+          "vi": "Giao tiếp tốt là điều thiết yếu trong thời kỳ khủng hoảng."
+        }
+      ],
+      "distractors": [
+        "routine",
+        "success",
+        "comfort"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "crisis",
+      "topics": [
+        "p5-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-criterion",
+      "word": "criterion",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-06",
+      "sense": {
+        "vi": "tiêu chí",
+        "def_en": "a standard used for judging or deciding something"
+      },
+      "phrase": {
+        "en": "meet the criteria",
+        "vi": "tiêu chí đánh giá"
+      },
+      "examples": [
+        {
+          "en": "Price is not the only criterion we should consider.",
+          "vi": "Giá cả không phải là tiêu chí duy nhất chúng ta nên cân nhắc."
+        },
+        {
+          "en": "Each application is assessed using the same criterion.",
+          "vi": "Mỗi đơn đăng ký được đánh giá theo cùng một tiêu chí."
+        }
+      ],
+      "distractors": [
+        "example",
+        "opinion",
+        "result"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "criterion",
+      "topics": [
+        "p5-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-critic",
+      "word": "critic",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-06",
+      "sense": {
+        "vi": "nhà phê bình",
+        "def_en": "a person whose job is to give opinions about books, films, art, or performances"
+      },
+      "phrase": {
+        "en": "film critic",
+        "vi": "nhà phê bình phim"
+      },
+      "examples": [
+        {
+          "en": "The critic praised the film's thoughtful story.",
+          "vi": "Nhà phê bình khen ngợi câu chuyện sâu sắc của bộ phim."
+        },
+        {
+          "en": "Several critics gave the exhibition positive reviews.",
+          "vi": "Một số nhà phê bình đã đánh giá tích cực về triển lãm."
+        }
+      ],
+      "distractors": [
+        "author",
+        "performer",
+        "viewer"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "critic",
+      "topics": [
+        "p5-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-critical",
+      "word": "critical",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-06",
+      "sense": {
+        "vi": "mang tính quyết định; rất quan trọng",
+        "def_en": "extremely important because a situation may depend on it"
+      },
+      "phrase": {
+        "en": "a critical moment",
+        "vi": "giai đoạn then chốt"
+      },
+      "examples": [
+        {
+          "en": "Clear communication is critical to the success of the project.",
+          "vi": "Giao tiếp rõ ràng có ý nghĩa quyết định đối với thành công của dự án."
+        },
+        {
+          "en": "We are at a critical stage of development.",
+          "vi": "Chúng ta đang ở giai đoạn phát triển then chốt."
+        }
+      ],
+      "distractors": [
+        "minor",
+        "optional",
+        "unimportant"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "critical",
+      "topics": [
+        "p5-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-criticism",
+      "word": "criticism",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-06",
+      "sense": {
+        "vi": "sự chỉ trích; lời phê bình",
+        "def_en": "comments that express disapproval or point out problems"
+      },
+      "phrase": {
+        "en": "receive criticism",
+        "vi": "nhận được lời phê bình"
+      },
+      "examples": [
+        {
+          "en": "The new policy received criticism from some employees.",
+          "vi": "Chính sách mới nhận được sự chỉ trích từ một số nhân viên."
+        },
+        {
+          "en": "She accepted the criticism and improved her work.",
+          "vi": "Cô ấy tiếp nhận lời phê bình và cải thiện công việc."
+        }
+      ],
+      "distractors": [
+        "praise",
+        "approval",
+        "support"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "criticism",
+      "topics": [
+        "p5-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-criticize",
+      "word": "criticize",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-06",
+      "sense": {
+        "vi": "chỉ trích; phê bình",
+        "def_en": "to say what you think is wrong with someone or something"
+      },
+      "phrase": {
+        "en": "criticize a decision",
+        "vi": "chỉ trích một quyết định"
+      },
+      "examples": [
+        {
+          "en": "It is easy to criticize a decision without knowing all the facts.",
+          "vi": "Thật dễ chỉ trích một quyết định khi không biết hết sự việc."
+        },
+        {
+          "en": "The manager criticized the report for being unclear.",
+          "vi": "Người quản lý phê bình bản báo cáo vì thiếu rõ ràng."
+        }
+      ],
+      "distractors": [
+        "praise",
+        "approve",
+        "recommend"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "criticize",
+      "topics": [
+        "p5-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-crop",
+      "word": "crop",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-06",
+      "sense": {
+        "vi": "vụ mùa; cây trồng",
+        "def_en": "a plant grown for food or other use, or the amount produced"
+      },
+      "phrase": {
+        "en": "a good crop",
+        "vi": "vụ mùa bội thu"
+      },
+      "examples": [
+        {
+          "en": "The farmers expect a good crop this year.",
+          "vi": "Nông dân kỳ vọng một vụ mùa bội thu trong năm nay."
+        },
+        {
+          "en": "Rice is an important crop in many parts of Asia.",
+          "vi": "Lúa gạo là cây trồng quan trọng ở nhiều vùng châu Á."
+        }
+      ],
+      "distractors": [
+        "machine",
+        "tool",
+        "building"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "crop",
+      "topics": [
+        "p5-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-crucial",
+      "word": "crucial",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-06",
+      "sense": {
+        "vi": "then chốt; vô cùng quan trọng",
+        "def_en": "extremely important to the success of something"
+      },
+      "phrase": {
+        "en": "play a crucial role",
+        "vi": "đóng vai trò then chốt"
+      },
+      "examples": [
+        {
+          "en": "Regular feedback plays a crucial role in learning.",
+          "vi": "Phản hồi thường xuyên đóng vai trò then chốt trong việc học."
+        },
+        {
+          "en": "Timing is crucial when you are organising an event.",
+          "vi": "Thời điểm rất quan trọng khi bạn tổ chức một sự kiện."
+        }
+      ],
+      "distractors": [
+        "ordinary",
+        "minor",
+        "unnecessary"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "crucial",
+      "topics": [
+        "p5-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-curve",
+      "word": "curve",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-06",
+      "sense": {
+        "vi": "đường cong",
+        "def_en": "a line that bends smoothly rather than being straight"
+      },
+      "phrase": {
+        "en": "a sharp curve",
+        "vi": "đường cong thoai thoải"
+      },
+      "examples": [
+        {
+          "en": "The road follows a gentle curve around the hill.",
+          "vi": "Con đường uốn theo một đường cong thoai thoải quanh ngọn đồi."
+        },
+        {
+          "en": "The graph shows a curve rather than a straight line.",
+          "vi": "Biểu đồ thể hiện một đường cong thay vì đường thẳng."
+        }
+      ],
+      "distractors": [
+        "angle",
+        "corner",
+        "edge"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "curve",
+      "topics": [
+        "p5-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-curved",
+      "word": "curved",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-06",
+      "sense": {
+        "vi": "cong; uốn cong",
+        "def_en": "having a shape that is not straight"
+      },
+      "phrase": {
+        "en": "a curved line",
+        "vi": "đường cong"
+      },
+      "examples": [
+        {
+          "en": "Draw a curved line between the two points.",
+          "vi": "Hãy vẽ một đường cong nối hai điểm."
+        },
+        {
+          "en": "The building has a curved glass roof.",
+          "vi": "Tòa nhà có mái kính uốn cong."
+        }
+      ],
+      "distractors": [
+        "straight",
+        "flat",
+        "level"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "curved",
+      "topics": [
+        "p5-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-debate",
+      "word": "debate",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-06",
+      "sense": {
+        "vi": "cuộc tranh luận; buổi thảo luận",
+        "def_en": "a formal discussion in which people express different opinions"
+      },
+      "phrase": {
+        "en": "take part in a debate",
+        "vi": "tham gia tranh luận"
+      },
+      "examples": [
+        {
+          "en": "The students took part in a debate about public transport.",
+          "vi": "Các học sinh tham gia cuộc tranh luận về giao thông công cộng."
+        },
+        {
+          "en": "There is still debate about the best way to teach languages.",
+          "vi": "Vẫn còn tranh luận về cách tốt nhất để dạy ngôn ngữ."
+        }
+      ],
+      "distractors": [
+        "agreement",
+        "silence",
+        "announcement"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "debate",
+      "topics": [
+        "p5-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-decent",
+      "word": "decent",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-06",
+      "sense": {
+        "vi": "đàng hoàng; khá tốt; tử tế",
+        "def_en": "good enough or of an acceptable standard"
+      },
+      "phrase": {
+        "en": "a decent salary",
+        "vi": "mức lương khá tốt"
+      },
+      "examples": [
+        {
+          "en": "The position offers a decent salary and flexible hours.",
+          "vi": "Vị trí này có mức lương khá tốt và giờ làm linh hoạt."
+        },
+        {
+          "en": "We found a decent place to eat near the station.",
+          "vi": "Chúng tôi tìm được một quán ăn khá ổn gần nhà ga."
+        }
+      ],
+      "distractors": [
+        "terrible",
+        "unacceptable",
+        "dishonest"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "decent",
+      "topics": [
+        "p5-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-declare",
+      "word": "declare",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-06",
+      "sense": {
+        "vi": "tuyên bố; công bố",
+        "def_en": "to say something officially or publicly"
+      },
+      "phrase": {
+        "en": "declare an intention",
+        "vi": "tuyên bố ý định"
+      },
+      "examples": [
+        {
+          "en": "The organisation declared its intention to support the project.",
+          "vi": "Tổ chức tuyên bố ý định hỗ trợ dự án."
+        },
+        {
+          "en": "You must declare any items that need special permission.",
+          "vi": "Bạn phải khai báo những món đồ cần được cấp phép đặc biệt."
+        }
+      ],
+      "distractors": [
+        "hide",
+        "deny",
+        "withdraw"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "declare",
+      "topics": [
+        "p5-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
