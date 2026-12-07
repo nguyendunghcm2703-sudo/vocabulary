@@ -138,9 +138,9 @@
         }
       ],
       "distractors": [
-        "body",
-        "voice",
-        "face"
+        "thoughts",
+        "memory",
+        "opinion"
       ],
       "status": "draft",
       "icon": "📗",
@@ -578,9 +578,9 @@
         }
       ],
       "distractors": [
-        "artist",
-        "athlete",
-        "scientist"
+        "singer",
+        "composer",
+        "performer"
       ],
       "status": "draft",
       "icon": "📗",
