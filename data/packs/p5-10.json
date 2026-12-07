@@ -200,7 +200,7 @@
       "dot": 5,
       "pack": "p5-10",
       "sense": {
-        "vi": "ước tính; sự ước tính",
+        "vi": "ước tính; phỏng đoán",
         "def_en": "to calculate or judge an amount, value, or size roughly"
       },
       "phrase": {
@@ -213,8 +213,8 @@
           "vi": "Bạn có thể ước tính chuyến đi sẽ mất bao lâu không?"
         },
         {
-          "en": "The initial estimate was higher than the final cost.",
-          "vi": "Ước tính ban đầu cao hơn chi phí cuối cùng."
+          "en": "We estimated the cost before starting the project.",
+          "vi": "Chúng tôi đã ước tính chi phí trước khi bắt đầu dự án."
         }
       ],
       "distractors": [
@@ -360,8 +360,8 @@
       "dot": 5,
       "pack": "p5-10",
       "sense": {
-        "vi": "lời xin lỗi; tha thứ; viện cớ",
-        "def_en": "a reason given to explain why something cannot be done; or to say sorry"
+        "vi": "lý do biện minh; lời bào chữa",
+        "def_en": "a reason given to explain why something cannot be done or why someone did something"
       },
       "phrase": {
         "en": "make an excuse",
@@ -373,8 +373,8 @@
           "vi": "Anh ấy đến muộn, nhưng có lý do chính đáng."
         },
         {
-          "en": "Please excuse the noise while we repair the room.",
-          "vi": "Xin thứ lỗi vì tiếng ồn trong lúc chúng tôi sửa phòng."
+          "en": "She gave an excuse for missing the meeting.",
+          "vi": "Cô ấy đưa ra lý do để giải thích việc bỏ lỡ cuộc họp."
         }
       ],
       "distractors": [
@@ -401,7 +401,7 @@
       "pack": "p5-10",
       "sense": {
         "vi": "giám đốc điều hành; thuộc ban điều hành",
-        "def_en": "a person who manages an organization, or relating to senior management"
+        "def_en": "a person who has an important position in the management of a company or organization"
       },
       "phrase": {
         "en": "chief executive",
@@ -413,8 +413,8 @@
           "vi": "Giám đốc điều hành đã thảo luận các kế hoạch tương lai của công ty."
         },
         {
-          "en": "She works in an executive role at an international firm.",
-          "vi": "Cô ấy đảm nhiệm vị trí điều hành tại một công ty quốc tế."
+          "en": "She works as an executive for an international firm.",
+          "vi": "Cô ấy làm quản lý cấp cao cho một công ty quốc tế."
         }
       ],
       "distractors": [
@@ -489,8 +489,8 @@
       },
       "examples": [
         {
-          "en": "The service was better than our expectations.",
-          "vi": "Dịch vụ tốt hơn những gì chúng tôi mong đợi."
+          "en": "The service did not meet our expectations.",
+          "vi": "Dịch vụ không đáp ứng kỳ vọng của chúng tôi."
         },
         {
           "en": "Parents sometimes have high expectations of their children.",
