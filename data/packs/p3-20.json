@@ -40,7 +40,7 @@
       "dot": 3,
       "pack": "p3-20",
       "sense": {
-        "vi": "giấc mơ; v. mơ",
+        "vi": "giấc mơ; ước mơ",
         "def_en": "a series of thoughts or images during sleep, or something you hope to achieve"
       },
       "phrase": {
@@ -601,7 +601,7 @@
       "pack": "p3-20",
       "sense": {
         "vi": "điện tử",
-        "def_en": "using or relating to equipment that works with electricity and small electronic parts"
+        "def_en": "relating to devices such as computers, phones and televisions that use electronic circuits"
       },
       "phrase": {
         "en": "electronic device",
@@ -760,7 +760,7 @@
       "dot": 3,
       "pack": "p3-20",
       "sense": {
-        "vi": "trống; rỗng; v. làm trống",
+        "vi": "trống; rỗng",
         "def_en": "with nothing or nobody inside"
       },
       "phrase": {
@@ -773,8 +773,8 @@
           "vi": "Căn phòng trống khi chúng tôi đến."
         },
         {
-          "en": "Please empty the box before you move it.",
-          "vi": "Vui lòng lấy hết đồ trong hộp trước khi di chuyển nó."
+          "en": "The bottle was empty after the trip.",
+          "vi": "Chai nước đã rỗng sau chuyến đi."
         }
       ],
       "distractors": [
