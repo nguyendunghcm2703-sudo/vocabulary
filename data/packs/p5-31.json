@@ -1,0 +1,877 @@
+{
+  "pack": {
+    "id": "p5-31",
+    "dot": 5,
+    "title_vi": "Con người, cuộc sống và giao tiếp",
+    "title_en": "People, life & communication",
+    "words": [
+      "w-kiss",
+      "w-prisoner",
+      "w-punish",
+      "w-punishment",
+      "w-romantic",
+      "w-servant",
+      "w-shoot",
+      "w-victim",
+      "w-violent",
+      "w-wi-fi",
+      "w-wing",
+      "w-within",
+      "w-wonder",
+      "w-wool",
+      "w-worldwide",
+      "w-written",
+      "w-yard",
+      "w-youth",
+      "w-ugly",
+      "w-set",
+      "w-set"
+    ],
+    "theme": {
+      "h": 290,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-kiss",
+      "word": "kiss",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-31",
+      "sense": {
+        "vi": "hôn",
+        "def_en": "to touch someone with your lips as a sign of love or greeting"
+      },
+      "phrase": {
+        "en": "kiss someone goodbye",
+        "vi": "hôn tạm biệt ai đó"
+      },
+      "examples": [
+        {
+          "en": "She kissed her children goodbye before leaving for work.",
+          "vi": "Cô ấy hôn tạm biệt các con trước khi đi làm."
+        },
+        {
+          "en": "In some countries, people kiss on the cheek when they meet.",
+          "vi": "Ở một số quốc gia, mọi người hôn má nhau khi gặp mặt."
+        }
+      ],
+      "distractors": [
+        "wave",
+        "greet",
+        "bow"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "kiss",
+      "topics": [
+        "p5-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-prisoner",
+      "word": "prisoner",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-31",
+      "sense": {
+        "vi": "tù nhân; người bị giam giữ",
+        "def_en": "a person who is kept in prison or held by the authorities"
+      },
+      "phrase": {
+        "en": "a political prisoner",
+        "vi": "tù nhân chính trị"
+      },
+      "examples": [
+        {
+          "en": "The prisoner was allowed to write letters to his family.",
+          "vi": "Người tù được phép viết thư cho gia đình."
+        },
+        {
+          "en": "The organization works to improve education for prisoners.",
+          "vi": "Tổ chức này hoạt động nhằm cải thiện giáo dục cho các tù nhân."
+        }
+      ],
+      "distractors": [
+        "visitor",
+        "passenger",
+        "witness"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "prisoner",
+      "topics": [
+        "p5-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-punish",
+      "word": "punish",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-31",
+      "sense": {
+        "vi": "trừng phạt; phạt",
+        "def_en": "to make someone suffer because they have done something wrong"
+      },
+      "phrase": {
+        "en": "punish someone for a mistake",
+        "vi": "phạt ai vì một lỗi"
+      },
+      "examples": [
+        {
+          "en": "The school should teach students rather than simply punish them.",
+          "vi": "Nhà trường nên dạy bảo học sinh thay vì chỉ trừng phạt các em."
+        },
+        {
+          "en": "It is unfair to punish everyone for one person's mistake.",
+          "vi": "Thật không công bằng khi phạt tất cả mọi người vì lỗi của một người."
+        }
+      ],
+      "distractors": [
+        "reward",
+        "praise",
+        "forgive"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "punish",
+      "topics": [
+        "p5-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-punishment",
+      "word": "punishment",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-31",
+      "sense": {
+        "vi": "sự trừng phạt; hình phạt",
+        "def_en": "an action taken against someone because they have done something wrong"
+      },
+      "phrase": {
+        "en": "a fair punishment",
+        "vi": "một hình phạt công bằng"
+      },
+      "examples": [
+        {
+          "en": "The teacher explained the reason for the punishment.",
+          "vi": "Giáo viên giải thích lý do của hình phạt."
+        },
+        {
+          "en": "The law sets limits on the punishment for each offence.",
+          "vi": "Luật pháp quy định giới hạn hình phạt cho từng hành vi vi phạm."
+        }
+      ],
+      "distractors": [
+        "reward",
+        "permission",
+        "celebration"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "punishment",
+      "topics": [
+        "p5-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-romantic",
+      "word": "romantic",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-31",
+      "sense": {
+        "vi": "lãng mạn",
+        "def_en": "connected with love or a feeling of excitement about something"
+      },
+      "phrase": {
+        "en": "a romantic evening",
+        "vi": "một buổi tối lãng mạn"
+      },
+      "examples": [
+        {
+          "en": "They planned a romantic dinner by the river.",
+          "vi": "Họ lên kế hoạch cho một bữa tối lãng mạn bên sông."
+        },
+        {
+          "en": "The film tells a romantic story set in the countryside.",
+          "vi": "Bộ phim kể một câu chuyện tình lãng mạn ở vùng quê."
+        }
+      ],
+      "distractors": [
+        "practical",
+        "formal",
+        "ordinary"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "romantic",
+      "topics": [
+        "p5-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-servant",
+      "word": "servant",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-31",
+      "sense": {
+        "vi": "người hầu; người giúp việc",
+        "def_en": "a person who works in another person's house and does jobs such as cooking or cleaning"
+      },
+      "phrase": {
+        "en": "a household servant",
+        "vi": "người giúp việc trong gia đình"
+      },
+      "examples": [
+        {
+          "en": "The historical novel describes the life of a household servant.",
+          "vi": "Cuốn tiểu thuyết lịch sử mô tả cuộc sống của một người giúp việc trong gia đình."
+        },
+        {
+          "en": "The family treated their servant with respect.",
+          "vi": "Gia đình đối xử với người giúp việc của họ bằng sự tôn trọng."
+        }
+      ],
+      "distractors": [
+        "guest",
+        "customer",
+        "employer"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "servant",
+      "topics": [
+        "p5-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shoot",
+      "word": "shoot",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-31",
+      "sense": {
+        "vi": "chụp ảnh; quay phim",
+        "def_en": "to take photographs or make a film; also to fire a weapon"
+      },
+      "phrase": {
+        "en": "shoot a video",
+        "vi": "quay một video"
+      },
+      "examples": [
+        {
+          "en": "The students will shoot a short video for their project.",
+          "vi": "Các học sinh sẽ quay một video ngắn cho dự án của mình."
+        },
+        {
+          "en": "We plan to shoot the final scene outdoors.",
+          "vi": "Chúng tôi dự định quay cảnh cuối cùng ở ngoài trời."
+        }
+      ],
+      "distractors": [
+        "edit",
+        "print",
+        "publish"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "shoot",
+      "topics": [
+        "p5-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-victim",
+      "word": "victim",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-31",
+      "sense": {
+        "vi": "nạn nhân",
+        "def_en": "a person who has been hurt, damaged or affected by an event or action"
+      },
+      "phrase": {
+        "en": "a victim of fraud",
+        "vi": "nạn nhân của vụ lừa đảo"
+      },
+      "examples": [
+        {
+          "en": "The charity provides support for victims of fraud.",
+          "vi": "Tổ chức từ thiện hỗ trợ các nạn nhân của hành vi lừa đảo."
+        },
+        {
+          "en": "The report focuses on the needs of crime victims.",
+          "vi": "Báo cáo tập trung vào nhu cầu của các nạn nhân tội phạm."
+        }
+      ],
+      "distractors": [
+        "suspect",
+        "judge",
+        "witness"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "victim",
+      "topics": [
+        "p5-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-violent",
+      "word": "violent",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-31",
+      "sense": {
+        "vi": "bạo lực; dữ dội",
+        "def_en": "using physical force to hurt people or cause damage; involving strong force"
+      },
+      "phrase": {
+        "en": "violent behaviour",
+        "vi": "hành vi bạo lực"
+      },
+      "examples": [
+        {
+          "en": "The school teaches children how to resolve disagreements without violent behaviour.",
+          "vi": "Nhà trường dạy trẻ cách giải quyết bất đồng mà không dùng hành vi bạo lực."
+        },
+        {
+          "en": "The region experienced a period of violent storms.",
+          "vi": "Khu vực này trải qua một thời kỳ có những cơn bão dữ dội."
+        }
+      ],
+      "distractors": [
+        "peaceful",
+        "gentle",
+        "calm"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "violent",
+      "topics": [
+        "p5-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wi-fi",
+      "word": "Wi-Fi™",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-31",
+      "sense": {
+        "vi": "mạng Wi-Fi",
+        "def_en": "a system that allows electronic devices to connect to the internet without cables"
+      },
+      "phrase": {
+        "en": "a Wi-Fi connection",
+        "vi": "kết nối Wi-Fi"
+      },
+      "examples": [
+        {
+          "en": "The hotel offers free Wi-Fi in every room.",
+          "vi": "Khách sạn cung cấp Wi-Fi miễn phí trong mọi phòng."
+        },
+        {
+          "en": "I couldn't connect to the Wi-Fi at the station.",
+          "vi": "Tôi không thể kết nối Wi-Fi ở nhà ga."
+        }
+      ],
+      "distractors": [
+        "Bluetooth",
+        "satellite",
+        "keyboard"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "wi-fi",
+      "topics": [
+        "p5-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wing",
+      "word": "wing",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-31",
+      "sense": {
+        "vi": "cánh; cánh của tòa nhà",
+        "def_en": "one of the parts of a bird or insect used for flying; a section of a large building"
+      },
+      "phrase": {
+        "en": "the west wing",
+        "vi": "cánh phía tây của tòa nhà"
+      },
+      "examples": [
+        {
+          "en": "The new library is in the west wing of the school.",
+          "vi": "Thư viện mới nằm ở cánh phía tây của trường."
+        },
+        {
+          "en": "The bird injured one wing and could not fly.",
+          "vi": "Con chim bị thương một bên cánh nên không thể bay."
+        }
+      ],
+      "distractors": [
+        "tail",
+        "claw",
+        "beak"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "wing",
+      "topics": [
+        "p5-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-within",
+      "word": "within",
+      "pos": "prep.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-31",
+      "sense": {
+        "vi": "trong vòng; bên trong",
+        "def_en": "before a particular period of time has passed; inside a particular area or limit"
+      },
+      "phrase": {
+        "en": "within an hour",
+        "vi": "trong vòng một giờ"
+      },
+      "examples": [
+        {
+          "en": "Please reply within three working days.",
+          "vi": "Vui lòng trả lời trong vòng ba ngày làm việc."
+        },
+        {
+          "en": "The answer lies within the first chapter of the book.",
+          "vi": "Câu trả lời nằm trong chương đầu tiên của cuốn sách."
+        }
+      ],
+      "distractors": [
+        "beyond",
+        "outside",
+        "after"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "within",
+      "topics": [
+        "p5-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wonder",
+      "word": "wonder",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-31",
+      "sense": {
+        "vi": "tự hỏi; muốn biết",
+        "def_en": "to think about something because you want to know more about it"
+      },
+      "phrase": {
+        "en": "wonder whether",
+        "vi": "tự hỏi liệu có hay không"
+      },
+      "examples": [
+        {
+          "en": "I wonder whether the shop is still open.",
+          "vi": "Tôi tự hỏi liệu cửa hàng còn mở cửa không."
+        },
+        {
+          "en": "She wondered why nobody had answered her email.",
+          "vi": "Cô ấy tự hỏi tại sao không ai trả lời email của mình."
+        }
+      ],
+      "distractors": [
+        "know",
+        "decide",
+        "remember"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "wonder",
+      "topics": [
+        "p5-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wool",
+      "word": "wool",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-31",
+      "sense": {
+        "vi": "len",
+        "def_en": "the soft thick hair that grows on sheep and some other animals, used for making clothes"
+      },
+      "phrase": {
+        "en": "a wool sweater",
+        "vi": "áo len"
+      },
+      "examples": [
+        {
+          "en": "He wore a warm wool sweater in the cold weather.",
+          "vi": "Anh ấy mặc một chiếc áo len ấm trong thời tiết lạnh."
+        },
+        {
+          "en": "This scarf is made from natural wool.",
+          "vi": "Chiếc khăn quàng này được làm từ len tự nhiên."
+        }
+      ],
+      "distractors": [
+        "cotton",
+        "silk",
+        "leather"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "wool",
+      "topics": [
+        "p5-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-worldwide",
+      "word": "worldwide",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-31",
+      "sense": {
+        "vi": "trên toàn thế giới; toàn cầu",
+        "def_en": "happening or existing in every part of the world"
+      },
+      "phrase": {
+        "en": "worldwide attention",
+        "vi": "sự chú ý trên toàn thế giới"
+      },
+      "examples": [
+        {
+          "en": "The announcement received worldwide attention.",
+          "vi": "Thông báo nhận được sự chú ý trên toàn thế giới."
+        },
+        {
+          "en": "The company has customers worldwide.",
+          "vi": "Công ty có khách hàng trên khắp thế giới."
+        }
+      ],
+      "distractors": [
+        "local",
+        "regional",
+        "domestic"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "worldwide",
+      "topics": [
+        "p5-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-written",
+      "word": "written",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-31",
+      "sense": {
+        "vi": "bằng văn bản; được viết",
+        "def_en": "expressed in writing rather than spoken"
+      },
+      "phrase": {
+        "en": "written permission",
+        "vi": "sự cho phép bằng văn bản"
+      },
+      "examples": [
+        {
+          "en": "You need written permission to use the photographs.",
+          "vi": "Bạn cần có sự cho phép bằng văn bản để sử dụng những bức ảnh."
+        },
+        {
+          "en": "The agreement must be in written form.",
+          "vi": "Thỏa thuận phải được lập thành văn bản."
+        }
+      ],
+      "distractors": [
+        "spoken",
+        "verbal",
+        "oral"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "written",
+      "topics": [
+        "p5-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-yard",
+      "word": "yard",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-31",
+      "sense": {
+        "vi": "sân; thước Anh",
+        "def_en": "an area of land next to a building; a unit of length equal to 0.9144 metres"
+      },
+      "phrase": {
+        "en": "the school yard",
+        "vi": "sân trường"
+      },
+      "examples": [
+        {
+          "en": "The children played in the school yard after lunch.",
+          "vi": "Bọn trẻ chơi ở sân trường sau bữa trưa."
+        },
+        {
+          "en": "The garden is about twenty yards long.",
+          "vi": "Khu vườn dài khoảng hai mươi thước Anh."
+        }
+      ],
+      "distractors": [
+        "balcony",
+        "corridor",
+        "ceiling"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "yard",
+      "topics": [
+        "p5-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-youth",
+      "word": "youth",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-31",
+      "sense": {
+        "vi": "tuổi trẻ; thanh niên",
+        "def_en": "the period when someone is young; young people considered as a group"
+      },
+      "phrase": {
+        "en": "youth culture",
+        "vi": "văn hóa giới trẻ"
+      },
+      "examples": [
+        {
+          "en": "The book describes village life in his youth.",
+          "vi": "Cuốn sách mô tả cuộc sống làng quê thời trẻ của ông ấy."
+        },
+        {
+          "en": "The programme gives young people opportunities to develop new skills.",
+          "vi": "Chương trình mang đến cho thanh niên cơ hội phát triển những kỹ năng mới."
+        }
+      ],
+      "distractors": [
+        "childhood",
+        "retirement",
+        "old age"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "youth",
+      "topics": [
+        "p5-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ugly",
+      "word": "ugly",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-31",
+      "sense": {
+        "vi": "xấu xí; khó coi",
+        "def_en": "unpleasant to look at; unattractive"
+      },
+      "phrase": {
+        "en": "an ugly building",
+        "vi": "một tòa nhà khó coi"
+      },
+      "examples": [
+        {
+          "en": "The old factory was an ugly building beside the river.",
+          "vi": "Nhà máy cũ là một tòa nhà khó coi bên cạnh dòng sông."
+        },
+        {
+          "en": "The town plans to replace an ugly concrete wall with trees.",
+          "vi": "Thị trấn dự định thay bức tường bê tông thô kệch bằng cây xanh."
+        }
+      ],
+      "distractors": [
+        "beautiful",
+        "attractive",
+        "elegant"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "ugly",
+      "topics": [
+        "p5-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-set",
+      "word": "set (group)",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-31",
+      "sense": {
+        "vi": "bộ; tập hợp",
+        "def_en": "a group of things that belong together or are used together"
+      },
+      "phrase": {
+        "en": "a set of tools",
+        "vi": "một bộ dụng cụ"
+      },
+      "examples": [
+        {
+          "en": "The box contains a complete set of kitchen tools.",
+          "vi": "Chiếc hộp chứa một bộ dụng cụ nhà bếp đầy đủ."
+        },
+        {
+          "en": "Each student received a set of coloured pencils.",
+          "vi": "Mỗi học sinh nhận được một bộ bút chì màu."
+        }
+      ],
+      "distractors": [
+        "single item",
+        "mixture",
+        "piece"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "set",
+      "topics": [
+        "p5-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-set",
+      "word": "set (put)",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-31",
+      "sense": {
+        "vi": "đặt; để",
+        "def_en": "to put something in a particular place or position"
+      },
+      "phrase": {
+        "en": "set the table",
+        "vi": "bày bàn ăn"
+      },
+      "examples": [
+        {
+          "en": "Could you set the plates on the table?",
+          "vi": "Bạn có thể đặt những chiếc đĩa lên bàn không?"
+        },
+        {
+          "en": "She set her bag beside the door.",
+          "vi": "Cô ấy đặt túi bên cạnh cửa."
+        }
+      ],
+      "distractors": [
+        "remove",
+        "lift",
+        "carry"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "set",
+      "topics": [
+        "p5-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
