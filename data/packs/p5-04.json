@@ -1,0 +1,834 @@
+{
+  "id": "p5-04",
+  "dot": 5,
+  "title_vi": "Năng lực, xã hội và tổ chức",
+  "title_en": "Ability, society & organisations",
+  "words": [
+    "w-calculate",
+    "w-cancel",
+    "w-capable",
+    "w-capacity",
+    "w-cast",
+    "w-cell",
+    "w-characteristic",
+    "w-chief",
+    "w-circumstance",
+    "w-cite",
+    "w-citizen",
+    "w-civil",
+    "w-classic",
+    "w-closely",
+    "w-combination",
+    "w-comfort",
+    "w-commission",
+    "w-commitment",
+    "w-committee",
+    "w-commonly"
+  ],
+  "theme": {
+    "h": 250,
+    "e": "🧭"
+  },
+  "items": [
+    {
+      "id": "w-calculate",
+      "word": "calculate",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-04",
+      "sense": {
+        "vi": "tính toán; tính ra",
+        "def_en": "to find an amount or number using mathematics"
+      },
+      "phrase": {
+        "en": "calculate the cost",
+        "vi": "tính toán chi phí"
+      },
+      "examples": [
+        {
+          "en": "We need to calculate the total cost before we order.",
+          "vi": "Chúng ta cần tính tổng chi phí trước khi đặt hàng."
+        },
+        {
+          "en": "I calculated that the journey would take two hours.",
+          "vi": "Tôi tính ra rằng chuyến đi sẽ mất hai tiếng."
+        }
+      ],
+      "distractors": [
+        "estimate",
+        "compare",
+        "measure"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "calculate",
+      "topics": [
+        "p5-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cancel",
+      "word": "cancel",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-04",
+      "sense": {
+        "vi": "hủy;取消",
+        "def_en": "to decide that an event or arrangement will not happen"
+      },
+      "phrase": {
+        "en": "cancel a meeting",
+        "vi": "hủy cuộc họp"
+      },
+      "examples": [
+        {
+          "en": "They had to cancel the meeting because the manager was ill.",
+          "vi": "Họ phải hủy cuộc họp vì người quản lý bị ốm."
+        },
+        {
+          "en": "You can cancel your booking online.",
+          "vi": "Bạn có thể hủy đặt chỗ trực tuyến."
+        }
+      ],
+      "distractors": [
+        "confirm",
+        "arrange",
+        "continue"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "cancel",
+      "topics": [
+        "p5-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-capable",
+      "word": "capable",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-04",
+      "sense": {
+        "vi": "có khả năng; đủ năng lực",
+        "def_en": "having the ability or qualities needed to do something"
+      },
+      "phrase": {
+        "en": "be capable of doing something",
+        "vi": "có khả năng làm việc gì"
+      },
+      "examples": [
+        {
+          "en": "She is capable of solving this problem on her own.",
+          "vi": "Cô ấy có khả năng tự giải quyết vấn đề này."
+        },
+        {
+          "en": "The new system is capable of handling many requests.",
+          "vi": "Hệ thống mới có khả năng xử lý nhiều yêu cầu."
+        }
+      ],
+      "distractors": [
+        "unable",
+        "unwilling",
+        "unlikely"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "capable",
+      "topics": [
+        "p5-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-capacity",
+      "word": "capacity",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-04",
+      "sense": {
+        "vi": "sức chứa; khả năng",
+        "def_en": "the amount that something can contain or the ability to do something"
+      },
+      "phrase": {
+        "en": "maximum capacity",
+        "vi": "sức chứa tối đa"
+      },
+      "examples": [
+        {
+          "en": "The hall has a capacity of five hundred people.",
+          "vi": "Hội trường có sức chứa năm trăm người."
+        },
+        {
+          "en": "The team is working at full capacity this week.",
+          "vi": "Tuần này đội đang làm việc hết công suất."
+        }
+      ],
+      "distractors": [
+        "limit",
+        "weight",
+        "distance"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "capacity",
+      "topics": [
+        "p5-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cast",
+      "word": "cast",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-04",
+      "sense": {
+        "vi": "dàn diễn viên",
+        "def_en": "the actors in a film, play, or television programme"
+      },
+      "phrase": {
+        "en": "the main cast",
+        "vi": "dàn diễn viên chính"
+      },
+      "examples": [
+        {
+          "en": "The cast includes several well-known actors.",
+          "vi": "Dàn diễn viên có một số diễn viên nổi tiếng."
+        },
+        {
+          "en": "Everyone in the cast worked hard during rehearsals.",
+          "vi": "Tất cả diễn viên đều làm việc chăm chỉ trong các buổi tập."
+        }
+      ],
+      "distractors": [
+        "audience",
+        "crew",
+        "director"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "cast",
+      "topics": [
+        "p5-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cell",
+      "word": "cell",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-04",
+      "sense": {
+        "vi": "tế bào",
+        "def_en": "the smallest basic unit of a living thing"
+      },
+      "phrase": {
+        "en": "a human cell",
+        "vi": "tế bào người"
+      },
+      "examples": [
+        {
+          "en": "The human body contains many different types of cell.",
+          "vi": "Cơ thể người có nhiều loại tế bào khác nhau."
+        },
+        {
+          "en": "Scientists examined the cells under a microscope.",
+          "vi": "Các nhà khoa học kiểm tra tế bào dưới kính hiển vi."
+        }
+      ],
+      "distractors": [
+        "tissue",
+        "organ",
+        "muscle"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "cell",
+      "topics": [
+        "p5-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-characteristic",
+      "word": "characteristic",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-04",
+      "sense": {
+        "vi": "đặc điểm; đặc trưng",
+        "def_en": "a typical feature or quality of a person or thing"
+      },
+      "phrase": {
+        "en": "a key characteristic",
+        "vi": "đặc điểm then chốt"
+      },
+      "examples": [
+        {
+          "en": "Patience is an important characteristic of a good teacher.",
+          "vi": "Kiên nhẫn là một đặc điểm quan trọng của giáo viên giỏi."
+        },
+        {
+          "en": "One characteristic of this design is its simplicity.",
+          "vi": "Một đặc điểm của thiết kế này là sự đơn giản."
+        }
+      ],
+      "distractors": [
+        "exception",
+        "mistake",
+        "result"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "characteristic",
+      "topics": [
+        "p5-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-chief",
+      "word": "chief",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-04",
+      "sense": {
+        "vi": "chính; quan trọng nhất",
+        "def_en": "most important or most senior"
+      },
+      "phrase": {
+        "en": "the chief reason",
+        "vi": "lý do chính"
+      },
+      "examples": [
+        {
+          "en": "The chief reason for the change was to save time.",
+          "vi": "Lý do chính của sự thay đổi là tiết kiệm thời gian."
+        },
+        {
+          "en": "Her chief responsibility is managing the project.",
+          "vi": "Trách nhiệm chính của cô ấy là quản lý dự án."
+        }
+      ],
+      "distractors": [
+        "minor",
+        "usual",
+        "temporary"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "chief",
+      "topics": [
+        "p5-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-circumstance",
+      "word": "circumstance",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-04",
+      "sense": {
+        "vi": "hoàn cảnh; tình huống",
+        "def_en": "a fact or condition that affects a situation"
+      },
+      "phrase": {
+        "en": "under the circumstances",
+        "vi": "trong hoàn cảnh đó"
+      },
+      "examples": [
+        {
+          "en": "Under the circumstances, I think we made a good decision.",
+          "vi": "Trong hoàn cảnh đó, tôi nghĩ chúng ta đã quyết định đúng."
+        },
+        {
+          "en": "The details may change depending on the circumstances.",
+          "vi": "Các chi tiết có thể thay đổi tùy theo hoàn cảnh."
+        }
+      ],
+      "distractors": [
+        "decision",
+        "habit",
+        "opinion"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "circumstance",
+      "topics": [
+        "p5-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cite",
+      "word": "cite",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-04",
+      "sense": {
+        "vi": "trích dẫn; viện dẫn",
+        "def_en": "to mention something as an example or as support for an idea"
+      },
+      "phrase": {
+        "en": "cite an example",
+        "vi": "trích dẫn một ví dụ"
+      },
+      "examples": [
+        {
+          "en": "The report cites several examples of successful projects.",
+          "vi": "Báo cáo trích dẫn một số ví dụ về các dự án thành công."
+        },
+        {
+          "en": "Please cite your sources when you use this information.",
+          "vi": "Vui lòng trích dẫn nguồn khi sử dụng thông tin này."
+        }
+      ],
+      "distractors": [
+        "ignore",
+        "remove",
+        "replace"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "cite",
+      "topics": [
+        "p5-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-citizen",
+      "word": "citizen",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-04",
+      "sense": {
+        "vi": "công dân",
+        "def_en": "a person who legally belongs to a particular country"
+      },
+      "phrase": {
+        "en": "local citizen",
+        "vi": "công dân địa phương"
+      },
+      "examples": [
+        {
+          "en": "Every citizen has a role in protecting the environment.",
+          "vi": "Mỗi công dân đều có vai trò bảo vệ môi trường."
+        },
+        {
+          "en": "The programme offers free classes for local citizens.",
+          "vi": "Chương trình cung cấp các lớp học miễn phí cho người dân địa phương."
+        }
+      ],
+      "distractors": [
+        "visitor",
+        "tourist",
+        "foreigner"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "citizen",
+      "topics": [
+        "p5-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-civil",
+      "word": "civil",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-04",
+      "sense": {
+        "vi": "thuộc công dân; dân sự",
+        "def_en": "connected with ordinary people and their rights, rather than the military or the church"
+      },
+      "phrase": {
+        "en": "civil rights",
+        "vi": "quyền dân sự"
+      },
+      "examples": [
+        {
+          "en": "The organisation works to protect civil rights.",
+          "vi": "Tổ chức này hoạt động để bảo vệ các quyền dân sự."
+        },
+        {
+          "en": "The course introduces students to civil law.",
+          "vi": "Khóa học giới thiệu cho sinh viên về luật dân sự."
+        }
+      ],
+      "distractors": [
+        "military",
+        "private",
+        "personal"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "civil",
+      "topics": [
+        "p5-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-classic",
+      "word": "classic",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-04",
+      "sense": {
+        "vi": "kinh điển; tiêu biểu",
+        "def_en": "having a quality that makes something widely admired and lasting"
+      },
+      "phrase": {
+        "en": "a classic example",
+        "vi": "ví dụ kinh điển"
+      },
+      "examples": [
+        {
+          "en": "This film is a classic example of the director's style.",
+          "vi": "Bộ phim này là ví dụ tiêu biểu cho phong cách của đạo diễn."
+        },
+        {
+          "en": "It is a classic design that never seems old-fashioned.",
+          "vi": "Đó là một thiết kế kinh điển dường như không bao giờ lỗi thời."
+        }
+      ],
+      "distractors": [
+        "modern",
+        "temporary",
+        "ordinary"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "classic",
+      "topics": [
+        "p5-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-closely",
+      "word": "closely",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-04",
+      "sense": {
+        "vi": "một cách kỹ lưỡng; sát sao",
+        "def_en": "carefully and with attention to detail"
+      },
+      "phrase": {
+        "en": "look closely at",
+        "vi": "xem xét kỹ"
+      },
+      "examples": [
+        {
+          "en": "Look closely at the chart before answering the question.",
+          "vi": "Hãy xem kỹ biểu đồ trước khi trả lời câu hỏi."
+        },
+        {
+          "en": "The two companies work closely together.",
+          "vi": "Hai công ty hợp tác chặt chẽ với nhau."
+        }
+      ],
+      "distractors": [
+        "carelessly",
+        "briefly",
+        "rarely"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "closely",
+      "topics": [
+        "p5-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-combination",
+      "word": "combination",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-04",
+      "sense": {
+        "vi": "sự kết hợp",
+        "def_en": "two or more things joined or used together"
+      },
+      "phrase": {
+        "en": "a combination of",
+        "vi": "sự kết hợp của"
+      },
+      "examples": [
+        {
+          "en": "The meal is a combination of local and international dishes.",
+          "vi": "Bữa ăn là sự kết hợp giữa món địa phương và món quốc tế."
+        },
+        {
+          "en": "Success usually comes from a combination of skill and effort.",
+          "vi": "Thành công thường đến từ sự kết hợp giữa kỹ năng và nỗ lực."
+        }
+      ],
+      "distractors": [
+        "division",
+        "separation",
+        "reduction"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "combination",
+      "topics": [
+        "p5-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-comfort",
+      "word": "comfort",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-04",
+      "sense": {
+        "vi": "sự thoải mái; tiện nghi",
+        "def_en": "a pleasant feeling of being relaxed and free from pain or worry"
+      },
+      "phrase": {
+        "en": "for comfort",
+        "vi": "vì sự thoải mái"
+      },
+      "examples": [
+        {
+          "en": "These shoes are designed for comfort during long walks.",
+          "vi": "Đôi giày này được thiết kế để tạo sự thoải mái khi đi bộ lâu."
+        },
+        {
+          "en": "The quiet room provided a sense of comfort.",
+          "vi": "Căn phòng yên tĩnh mang lại cảm giác dễ chịu."
+        }
+      ],
+      "distractors": [
+        "discomfort",
+        "pressure",
+        "difficulty"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "comfort",
+      "topics": [
+        "p5-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-commission",
+      "word": "commission",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-04",
+      "sense": {
+        "vi": "ủy ban; hội đồng",
+        "def_en": "an official group of people appointed to study or deal with a particular matter"
+      },
+      "phrase": {
+        "en": "an independent commission",
+        "vi": "ủy ban độc lập"
+      },
+      "examples": [
+        {
+          "en": "An independent commission will review the proposals.",
+          "vi": "Một ủy ban độc lập sẽ xem xét các đề xuất."
+        },
+        {
+          "en": "The commission published its findings last month.",
+          "vi": "Ủy ban đã công bố những phát hiện của mình vào tháng trước."
+        }
+      ],
+      "distractors": [
+        "audience",
+        "department",
+        "customer"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "commission",
+      "topics": [
+        "p5-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-commitment",
+      "word": "commitment",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-04",
+      "sense": {
+        "vi": "sự cam kết; tận tâm",
+        "def_en": "a promise or strong willingness to do something"
+      },
+      "phrase": {
+        "en": "show commitment",
+        "vi": "thể hiện sự cam kết"
+      },
+      "examples": [
+        {
+          "en": "Learning a language requires time and commitment.",
+          "vi": "Học một ngôn ngữ đòi hỏi thời gian và sự cam kết."
+        },
+        {
+          "en": "Her commitment to the team is clear.",
+          "vi": "Sự tận tâm của cô ấy với đội rất rõ ràng."
+        }
+      ],
+      "distractors": [
+        "hesitation",
+        "refusal",
+        "doubt"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "commitment",
+      "topics": [
+        "p5-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-committee",
+      "word": "committee",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-04",
+      "sense": {
+        "vi": "ủy ban; ban phụ trách",
+        "def_en": "a group of people chosen to make decisions or do a particular job"
+      },
+      "phrase": {
+        "en": "a planning committee",
+        "vi": "ủy ban lập kế hoạch"
+      },
+      "examples": [
+        {
+          "en": "The planning committee meets every Friday.",
+          "vi": "Ban kế hoạch họp vào mỗi thứ Sáu."
+        },
+        {
+          "en": "The committee agreed to support the proposal.",
+          "vi": "Ủy ban đồng ý ủng hộ đề xuất."
+        }
+      ],
+      "distractors": [
+        "individual",
+        "customer",
+        "audience"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "committee",
+      "topics": [
+        "p5-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-commonly",
+      "word": "commonly",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-04",
+      "sense": {
+        "vi": "thường; phổ biến",
+        "def_en": "usually or by many people"
+      },
+      "phrase": {
+        "en": "commonly used",
+        "vi": "được sử dụng phổ biến"
+      },
+      "examples": [
+        {
+          "en": "This expression is commonly used in everyday conversation.",
+          "vi": "Cách diễn đạt này thường được dùng trong giao tiếp hằng ngày."
+        },
+        {
+          "en": "The two words are commonly confused.",
+          "vi": "Hai từ này thường bị nhầm lẫn."
+        }
+      ],
+      "distractors": [
+        "rarely",
+        "hardly",
+        "occasionally"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "commonly",
+      "topics": [
+        "p5-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
