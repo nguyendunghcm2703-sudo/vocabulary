@@ -195,7 +195,7 @@
     {
       "id": "w-sail",
       "word": "sail",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-39",
@@ -213,8 +213,8 @@
           "vi": "Họ dự định đi thuyền buồm quanh hòn đảo."
         },
         {
-          "en": "We sailed to a small island.",
-          "vi": "Chúng tôi đi thuyền đến một hòn đảo nhỏ."
+          "en": "The boat's sail caught the wind.",
+          "vi": "Cánh buồm của con thuyền đón gió."
         }
       ],
       "distractors": [
@@ -240,7 +240,7 @@
       "dot": 3,
       "pack": "p3-39",
       "sense": {
-        "vi": "môn chèo thuyền buồm",
+        "vi": "môn đi thuyền buồm",
         "def_en": "the sport or activity of travelling in a boat using sails"
       },
       "phrase": {
@@ -555,7 +555,7 @@
     {
       "id": "w-schedule",
       "word": "schedule",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-39",
@@ -573,8 +573,8 @@
           "vi": "Tôi kiểm tra lịch trình mỗi sáng."
         },
         {
-          "en": "The train is running on schedule.",
-          "vi": "Tàu đang chạy đúng lịch."
+          "en": "The meeting is scheduled for Monday.",
+          "vi": "Cuộc họp được lên lịch vào thứ Hai."
         }
       ],
       "distractors": [
@@ -595,7 +595,7 @@
     {
       "id": "w-score",
       "word": "score",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-39",
@@ -613,8 +613,8 @@
           "vi": "Cô ấy ghi hai bàn trong trận đấu."
         },
         {
-          "en": "I hope to score well in the test.",
-          "vi": "Tôi hy vọng đạt điểm tốt trong bài kiểm tra."
+          "en": "The final score was two–one.",
+          "vi": "Tỷ số cuối cùng là 2–1."
         }
       ],
       "distractors": [
@@ -635,7 +635,7 @@
     {
       "id": "w-screen",
       "word": "screen",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-39",
@@ -653,8 +653,8 @@
           "vi": "Màn hình quá sáng vào ban đêm."
         },
         {
-          "en": "He looked at the screen and smiled.",
-          "vi": "Anh ấy nhìn màn hình và mỉm cười."
+          "en": "The film will be screened at the festival.",
+          "vi": "Bộ phim sẽ được chiếu tại liên hoan."
         }
       ],
       "distractors": [
@@ -675,7 +675,7 @@
     {
       "id": "w-search",
       "word": "search",
-      "pos": "v.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-39",
@@ -693,8 +693,8 @@
           "vi": "Tôi tìm một cuốn từ điển tốt trên mạng."
         },
         {
-          "en": "They are searching for a new office.",
-          "vi": "Họ đang tìm một văn phòng mới."
+          "en": "The search for a new manager took several weeks.",
+          "vi": "Việc tìm kiếm một người quản lý mới mất vài tuần."
         }
       ],
       "distractors": [
@@ -755,7 +755,7 @@
     {
       "id": "w-seat",
       "word": "seat",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-39",
@@ -773,8 +773,8 @@
           "vi": "Chỗ ngồi này còn trống không?"
         },
         {
-          "en": "We booked seats near the window.",
-          "vi": "Chúng tôi đã đặt chỗ ngồi gần cửa sổ."
+          "en": "The hall can seat 500 people.",
+          "vi": "Hội trường có thể chứa 500 người."
         }
       ],
       "distractors": [
