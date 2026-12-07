@@ -675,7 +675,7 @@
     {
       "id": "w-scream",
       "word": "scream",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-29",
@@ -695,6 +695,10 @@
         {
           "en": "She screamed when she saw the surprise party.",
           "vi": "Cô ấy hét lên khi nhìn thấy bữa tiệc bất ngờ."
+        },
+        {
+          "en": "We heard a scream from the next room.",
+          "vi": "Chúng tôi nghe thấy một tiếng hét từ phòng bên cạnh."
         }
       ],
       "distractors": [
