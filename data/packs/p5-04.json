@@ -4,32 +4,6 @@
   "title_vi": "Năng lực, xã hội và tổ chức",
   "title_en": "Ability, society & organisations",
   "words": [
-    "w-calculate",
-    "w-cancel",
-    "w-capable",
-    "w-capacity",
-    "w-cast",
-    "w-cell",
-    "w-characteristic",
-    "w-chief",
-    "w-circumstance",
-    "w-cite",
-    "w-citizen",
-    "w-civil",
-    "w-classic",
-    "w-closely",
-    "w-combination",
-    "w-comfort",
-    "w-commission",
-    "w-commitment",
-    "w-committee",
-    "w-commonly"
-  ],
-  "theme": {
-    "h": 250,
-    "e": "🧭"
-  },
-  "items": [
     {
       "id": "w-calculate",
       "word": "calculate",
@@ -830,5 +804,9 @@
       "audio": null,
       "frequency": null
     }
-  ]
+  ],
+  "theme": {
+    "h": 250,
+    "e": "🧭"
+  }
 }
