@@ -2899,7 +2899,42 @@
       },
       "file": "packs/p3-42.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-43",
+      "dot": 3,
+      "title_vi": "Tình huống, kế hoạch và thành công",
+      "title_en": "Situations, Plans & Success",
+      "words": [
+        "w-state",
+        "w-steal",
+        "w-step",
+        "w-stomach",
+        "w-stone",
+        "w-store",
+        "w-storm",
+        "w-straight",
+        "w-strange",
+        "w-strategy",
+        "w-stress",
+        "w-structure",
+        "w-stupid",
+        "w-succeed",
+        "w-successful",
+        "w-such",
+        "w-suddenly",
+        "w-suggest",
+        "w-suggestion",
+        "w-suit"
+      ],
+      "theme": {
+        "h": 165,
+        "e": "📗"
+      },
+      "file": "packs/p3-43.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1579
+  "total_words": 1599,
+  "pack_count": 93
 }
