@@ -4219,8 +4219,42 @@
       },
       "file": "packs/p4-33.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-34",
+      "dot": 4,
+      "title_vi": "Học tập, mục tiêu và thành tựu",
+      "title_en": "Learning, goals & achievement",
+      "words": [
+        "w-absolutely",
+        "w-academic",
+        "w-access",
+        "w-accommodation",
+        "w-account",
+        "w-achievement",
+        "w-ad",
+        "w-addition",
+        "w-admire",
+        "w-admit",
+        "w-advanced",
+        "w-advise",
+        "w-afford",
+        "w-aged",
+        "w-agent",
+        "w-agreement",
+        "w-ahead",
+        "w-ai",
+        "w-aim",
+        "w-alarm"
+      ],
+      "theme": {
+        "h": 250,
+        "e": "📗"
+      },
+      "file": "packs/p4-34.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2354,
+  "total_words": 2373,
   "pack_count": 100
 }
