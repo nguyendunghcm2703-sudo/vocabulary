@@ -8,21 +8,21 @@
       "w-bank-river",
       "w-bear-deal-with",
       "w-can2",
-      "w-close1",
       "w-close2",
-      "w-do1",
       "w-kind-caring",
-      "w-last1-final",
       "w-last1-taking-time",
-      "w-lead1",
       "w-lie1",
-      "w-lie2-tell-a-lie",
       "w-light-not-heavy",
       "w-like-similar",
       "w-live2",
       "w-mine-hole-in-the-ground",
       "w-race-of-people",
-      "w-rest-sleep-relax"
+      "w-rest-sleep-relax",
+      "w-ring2",
+      "w-rock-stone",
+      "w-second1-unit-of-time",
+      "w-stick-push-into-attach",
+      "w-wind2"
     ],
     "theme": {
       "h": 290,
@@ -151,46 +151,6 @@
       "frequency": null
     },
     {
-      "id": "w-close1",
-      "word": "close1",
-      "pos": "v.",
-      "level": "A1",
-      "dot": 5,
-      "pack": "p5-33",
-      "sense": {
-        "vi": "đóng; khép",
-        "def_en": "to shut something so that it is not open"
-      },
-      "phrase": {
-        "en": "close the door",
-        "vi": "đóng cửa"
-      },
-      "examples": [
-        {
-          "en": "Please close the window before you leave.",
-          "vi": "Vui lòng đóng cửa sổ trước khi rời đi."
-        },
-        {
-          "en": "The shop closes at six in the evening.",
-          "vi": "Cửa hàng đóng cửa lúc sáu giờ tối."
-        }
-      ],
-      "distractors": [
-        "open",
-        "unlock",
-        "enter"
-      ],
-      "status": "draft",
-      "icon": "📘",
-      "normalized_word": "close1",
-      "topics": [
-        "p5-33"
-      ],
-      "phonetic": null,
-      "audio": null,
-      "frequency": null
-    },
-    {
       "id": "w-close2",
       "word": "close2",
       "pos": "adj.",
@@ -223,46 +183,6 @@
       "status": "draft",
       "icon": "📘",
       "normalized_word": "close2",
-      "topics": [
-        "p5-33"
-      ],
-      "phonetic": null,
-      "audio": null,
-      "frequency": null
-    },
-    {
-      "id": "w-do1",
-      "word": "do1",
-      "pos": "v.",
-      "level": "A1",
-      "dot": 5,
-      "pack": "p5-33",
-      "sense": {
-        "vi": "làm; thực hiện",
-        "def_en": "used to describe an action or activity; to perform or complete something"
-      },
-      "phrase": {
-        "en": "do your best",
-        "vi": "cố gắng hết sức"
-      },
-      "examples": [
-        {
-          "en": "Just do your best and don't worry about the result.",
-          "vi": "Cứ cố gắng hết sức và đừng lo về kết quả."
-        },
-        {
-          "en": "What do you usually do at weekends?",
-          "vi": "Bạn thường làm gì vào cuối tuần?"
-        }
-      ],
-      "distractors": [
-        "avoid",
-        "delay",
-        "refuse"
-      ],
-      "status": "draft",
-      "icon": "📘",
-      "normalized_word": "do1",
       "topics": [
         "p5-33"
       ],
@@ -311,46 +231,6 @@
       "frequency": null
     },
     {
-      "id": "w-last1-final",
-      "word": "last1 (final)",
-      "pos": "det.",
-      "level": "A1",
-      "dot": 5,
-      "pack": "p5-33",
-      "sense": {
-        "vi": "cuối cùng; sau cùng",
-        "def_en": "coming after all the others in a series"
-      },
-      "phrase": {
-        "en": "the last day",
-        "vi": "ngày cuối cùng"
-      },
-      "examples": [
-        {
-          "en": "Sunday is the last day of the week in this calendar.",
-          "vi": "Chủ nhật là ngày cuối cùng của tuần trong lịch này."
-        },
-        {
-          "en": "I was the last person to leave the meeting.",
-          "vi": "Tôi là người cuối cùng rời cuộc họp."
-        }
-      ],
-      "distractors": [
-        "first",
-        "next",
-        "previous"
-      ],
-      "status": "draft",
-      "icon": "📘",
-      "normalized_word": "last1-final",
-      "topics": [
-        "p5-33"
-      ],
-      "phonetic": null,
-      "audio": null,
-      "frequency": null
-    },
-    {
       "id": "w-last1-taking-time",
       "word": "last1 (taking time)",
       "pos": "v.",
@@ -391,46 +271,6 @@
       "frequency": null
     },
     {
-      "id": "w-lead1",
-      "word": "lead1",
-      "pos": "v.",
-      "level": "A2",
-      "dot": 5,
-      "pack": "p5-33",
-      "sense": {
-        "vi": "dẫn dắt; lãnh đạo",
-        "def_en": "to guide or be in charge of a group or activity"
-      },
-      "phrase": {
-        "en": "lead a team",
-        "vi": "dẫn dắt một đội"
-      },
-      "examples": [
-        {
-          "en": "She was chosen to lead the research team.",
-          "vi": "Cô ấy được chọn để dẫn dắt nhóm nghiên cứu."
-        },
-        {
-          "en": "Good communication helps a manager lead effectively.",
-          "vi": "Giao tiếp tốt giúp người quản lý lãnh đạo hiệu quả."
-        }
-      ],
-      "distractors": [
-        "follow",
-        "join",
-        "leave"
-      ],
-      "status": "draft",
-      "icon": "📘",
-      "normalized_word": "lead1",
-      "topics": [
-        "p5-33"
-      ],
-      "phonetic": null,
-      "audio": null,
-      "frequency": null
-    },
-    {
       "id": "w-lie1",
       "word": "lie1",
       "pos": "v.",
@@ -463,46 +303,6 @@
       "status": "draft",
       "icon": "📘",
       "normalized_word": "lie1",
-      "topics": [
-        "p5-33"
-      ],
-      "phonetic": null,
-      "audio": null,
-      "frequency": null
-    },
-    {
-      "id": "w-lie2-tell-a-lie",
-      "word": "lie2 (tell a lie)",
-      "pos": "v.",
-      "level": "B1",
-      "dot": 5,
-      "pack": "p5-33",
-      "sense": {
-        "vi": "nói dối",
-        "def_en": "to say something that you know is not true"
-      },
-      "phrase": {
-        "en": "lie about something",
-        "vi": "nói dối về điều gì"
-      },
-      "examples": [
-        {
-          "en": "It's better to tell the truth than to lie about a mistake.",
-          "vi": "Nói thật vẫn tốt hơn là nói dối về một lỗi lầm."
-        },
-        {
-          "en": "He admitted that he had lied to his parents.",
-          "vi": "Anh ấy thừa nhận đã nói dối bố mẹ."
-        }
-      ],
-      "distractors": [
-        "confess",
-        "explain",
-        "promise"
-      ],
-      "status": "draft",
-      "icon": "📘",
-      "normalized_word": "lie2-tell-a-lie",
       "topics": [
         "p5-33"
       ],
@@ -743,6 +543,206 @@
       "status": "draft",
       "icon": "📘",
       "normalized_word": "rest-sleep-relax",
+      "topics": [
+        "p5-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ring2",
+      "word": "ring2",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 5,
+      "pack": "p5-33",
+      "sense": {
+        "vi": "reo; rung chuông",
+        "def_en": "to make a clear sound, or to cause a bell or telephone to make this sound"
+      },
+      "phrase": {
+        "en": "ring the bell",
+        "vi": "rung chuông"
+      },
+      "examples": [
+        {
+          "en": "Please ring the bell when you arrive.",
+          "vi": "Vui lòng bấm chuông khi bạn đến."
+        },
+        {
+          "en": "My phone rang during the meeting.",
+          "vi": "Điện thoại của tôi reo trong cuộc họp."
+        }
+      ],
+      "distractors": [
+        "whistle",
+        "knock",
+        "shout"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "ring2",
+      "topics": [
+        "p5-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rock-stone",
+      "word": "rock (stone)",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 5,
+      "pack": "p5-33",
+      "sense": {
+        "vi": "đá; tảng đá",
+        "def_en": "a hard piece of stone"
+      },
+      "phrase": {
+        "en": "a large rock",
+        "vi": "một tảng đá lớn"
+      },
+      "examples": [
+        {
+          "en": "They sat on a rock beside the river.",
+          "vi": "Họ ngồi trên một tảng đá bên bờ sông."
+        },
+        {
+          "en": "The path was covered with small rocks.",
+          "vi": "Con đường phủ đầy những viên đá nhỏ."
+        }
+      ],
+      "distractors": [
+        "sand",
+        "soil",
+        "wood"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "rock-stone",
+      "topics": [
+        "p5-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-second1-unit-of-time",
+      "word": "second1 (unit of time)",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 5,
+      "pack": "p5-33",
+      "sense": {
+        "vi": "giây",
+        "def_en": "a unit of time equal to one sixtieth of a minute"
+      },
+      "phrase": {
+        "en": "wait a second",
+        "vi": "đợi một giây"
+      },
+      "examples": [
+        {
+          "en": "The light travels a long distance in one second.",
+          "vi": "Ánh sáng đi được một quãng đường dài trong một giây."
+        },
+        {
+          "en": "Please give me a second to check.",
+          "vi": "Vui lòng đợi tôi một giây để kiểm tra."
+        }
+      ],
+      "distractors": [
+        "minute",
+        "hour",
+        "moment"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "second1-unit-of-time",
+      "topics": [
+        "p5-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-stick-push-into-attach",
+      "word": "stick (push into/attach)",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-33",
+      "sense": {
+        "vi": "dán; gắn; cắm",
+        "def_en": "to push something into or attach something to a surface"
+      },
+      "phrase": {
+        "en": "stick a note on the fridge",
+        "vi": "dán một tờ ghi chú lên tủ lạnh"
+      },
+      "examples": [
+        {
+          "en": "I used tape to stick the photo on the wall.",
+          "vi": "Tôi dùng băng dính để dán bức ảnh lên tường."
+        },
+        {
+          "en": "Stick the label to the front of the box.",
+          "vi": "Dán nhãn vào mặt trước của chiếc hộp."
+        }
+      ],
+      "distractors": [
+        "remove",
+        "fold",
+        "shake"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "stick-push-into-attach",
+      "topics": [
+        "p5-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wind2",
+      "word": "wind2",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-33",
+      "sense": {
+        "vi": "quấn; cuộn; uốn quanh",
+        "def_en": "to wrap or twist something around itself or another object"
+      },
+      "phrase": {
+        "en": "wind the cable around the hook",
+        "vi": "quấn dây cáp quanh cái móc"
+      },
+      "examples": [
+        {
+          "en": "She carefully wound the thread around the spool.",
+          "vi": "Cô ấy cẩn thận cuộn sợi chỉ quanh ống."
+        },
+        {
+          "en": "Wind the scarf around your neck if it feels cold.",
+          "vi": "Quấn khăn quanh cổ nếu bạn cảm thấy lạnh."
+        }
+      ],
+      "distractors": [
+        "stretch",
+        "untie",
+        "drop"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "wind2",
       "topics": [
         "p5-33"
       ],
