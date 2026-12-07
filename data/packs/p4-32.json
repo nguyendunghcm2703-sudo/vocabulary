@@ -275,7 +275,7 @@
     {
       "id": "w-trick",
       "word": "trick",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-32",
@@ -295,6 +295,10 @@
         {
           "en": "The children played a harmless trick on their teacher.",
           "vi": "Bọn trẻ bày một trò đùa vô hại với giáo viên."
+        },
+        {
+          "en": "He tricked me into believing the story.",
+          "vi": "Anh ấy lừa tôi tin vào câu chuyện đó."
         }
       ],
       "distractors": [
