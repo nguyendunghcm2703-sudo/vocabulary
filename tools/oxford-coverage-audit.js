@@ -16,8 +16,8 @@ for (const pack of manifest.packs || []) {
 function key(value) {
   let s = String(value || '').toLowerCase().replace(/™/g, '');
   // The extracted source has one malformed label: "per cent noun.,".
-  s = s.replace(/\\s+(?:noun|verb|adj|adv)\\.,?$/i, '');
-  s = s.replace(/\\s*\\([^)]*\\)/g, '');
+  s = s.replace(/\s+(?:noun|verb|adj|adv)\\.,?$/i, '');
+  s = s.replace(/\s*\\([^)]*\\)/g, '');
   s = s.replace(/[0-9]+$/g, '');
   return s.replace(/[^a-z0-9]/g, '');
 }
@@ -42,7 +42,7 @@ console.log('Oxford headwords:', (source.records || []).length);
 console.log('App vocabulary entries:', appWords.length);
 console.log('Distinct normalized headwords:', all.size);
 if (errors.length) {
-  console.error('Coverage mismatches (' + errors.length + '):\\n' + errors.join('\\n'));
+  console.error('Coverage mismatches (' + errors.length + '):\n' + errors.join('\n'));
   process.exit(1);
 }
 if (appWords.length !== 3000 || (source.records || []).length !== 3000) {
