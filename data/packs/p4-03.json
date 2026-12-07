@@ -515,7 +515,7 @@
     {
       "id": "w-balance",
       "word": "balance",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-03",
@@ -535,6 +535,10 @@
         {
           "en": "The team needs a better balance of skills.",
           "vi": "Đội cần có sự cân bằng kỹ năng tốt hơn."
+        },
+        {
+          "en": "She balanced the book on her head.",
+          "vi": "Cô ấy giữ quyển sách thăng bằng trên đầu."
         }
       ],
       "distractors": [
@@ -555,7 +559,7 @@
     {
       "id": "w-ban",
       "word": "ban",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-03",
@@ -575,6 +579,10 @@
         {
           "en": "The city decided to ban parking on this street.",
           "vi": "Thành phố quyết định cấm đỗ xe trên con phố này."
+        },
+        {
+          "en": "The city introduced a ban on plastic bags.",
+          "vi": "Thành phố ban hành lệnh cấm túi nhựa."
         }
       ],
       "distractors": [
@@ -595,7 +603,7 @@
     {
       "id": "w-base",
       "word": "base",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-03",
@@ -615,6 +623,10 @@
         {
           "en": "The report is based on recent research.",
           "vi": "Báo cáo dựa trên nghiên cứu gần đây."
+        },
+        {
+          "en": "The film is based on a true story.",
+          "vi": "Bộ phim dựa trên một câu chuyện có thật."
         }
       ],
       "distractors": [
@@ -755,7 +767,7 @@
     {
       "id": "w-battle",
       "word": "battle",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-03",
@@ -775,6 +787,10 @@
         {
           "en": "Learning a new language can be a daily battle with old habits.",
           "vi": "Học một ngôn ngữ mới có thể là cuộc đấu tranh hằng ngày với thói quen cũ."
+        },
+        {
+          "en": "The two teams battled for first place.",
+          "vi": "Hai đội cạnh tranh quyết liệt để giành vị trí đầu tiên."
         }
       ],
       "distractors": [
@@ -795,7 +811,7 @@
     {
       "id": "w-beat",
       "word": "beat",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-03",
@@ -815,6 +831,10 @@
         {
           "en": "She beat her personal record in the race.",
           "vi": "Cô ấy vượt qua thành tích cá nhân của mình trong cuộc đua."
+        },
+        {
+          "en": "They won after a close-fought beat.",
+          "vi": "Họ giành chiến thắng sau một trận đấu sít sao."
         }
       ],
       "distractors": [
