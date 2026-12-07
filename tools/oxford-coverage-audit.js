@@ -25,6 +25,11 @@ function group(map, k, value) {
   if (!map.has(k)) map.set(k, []);
   map.get(k).push(value);
 }
+function posTokens(value) {
+  return String(value || '').split('/').map(x => x.trim()).filter(Boolean).map(x =>
+    x === 'definite article' || x === 'indefinite article' || x === 'det.' ? 'article' : x
+  );
+}
 for (const item of source.records || []) group(sourceGroups, key(item.word), item);
 for (const item of appWords) group(appGroups, key(item.word), item);
 const all = new Set([...sourceGroups.keys(), ...appGroups.keys()]);
@@ -39,10 +44,13 @@ for (const k of all) {
   }
   const remaining = [...expected];
   for (const word of actual) {
-    const i = remaining.findIndex(record =>
-      Array.isArray(record.pos) && record.pos.includes(word.pos) &&
-      Array.isArray(record.levels) && record.levels.includes(word.level)
-    );
+    const appPos = posTokens(word.pos);
+    const i = remaining.findIndex(record => {
+      const sourcePos = (Array.isArray(record.pos) ? record.pos : []).flatMap(posTokens);
+      const samePos = appPos.length === sourcePos.length &&
+        appPos.every(pos => sourcePos.includes(pos));
+      return samePos && Array.isArray(record.levels) && record.levels.includes(word.level);
+    });
     if (i < 0) {
       errors.push(k + ': no Oxford source match for ' + word.word + ' (' + word.pos + ', ' + word.level +
         '); candidates: ' + remaining.map(x => x.word + ' (' + x.pos.join('/') + ', ' + x.levels.join('/') + ')').join(' | '));
