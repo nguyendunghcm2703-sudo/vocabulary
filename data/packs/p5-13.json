@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p5-13",
+    "dot": 5,
+    "title_vi": "Thông tin, tư duy và tổ chức",
+    "title_en": "Information, thinking & institutions",
+    "words": [
+      "w-increasingly",
+      "w-industrial",
+      "w-inform",
+      "w-initial",
+      "w-initially",
+      "w-initiative",
+      "w-inner",
+      "w-inquiry",
+      "w-insight",
+      "w-insist",
+      "w-inspire",
+      "w-install",
+      "w-instance",
+      "w-institute",
+      "w-institution",
+      "w-insurance",
+      "w-intended",
+      "w-intense",
+      "w-internal",
+      "w-interpret"
+    ],
+    "theme": {
+      "h": 220,
+      "e": "🧠"
+    }
+  },
+  "words": [
+    {
+      "id": "w-increasingly",
+      "word": "increasingly",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-13",
+      "sense": {
+        "vi": "ngày càng; càng lúc càng",
+        "def_en": "more and more"
+      },
+      "phrase": {
+        "en": "increasingly popular",
+        "vi": "ngày càng phổ biến"
+      },
+      "examples": [
+        {
+          "en": "Online meetings have become increasingly popular.",
+          "vi": "Các cuộc họp trực tuyến ngày càng phổ biến."
+        },
+        {
+          "en": "It is increasingly important to communicate clearly at work.",
+          "vi": "Giao tiếp rõ ràng tại nơi làm việc ngày càng trở nên quan trọng."
+        }
+      ],
+      "distractors": [
+        "rarely",
+        "slightly",
+        "formerly"
+      ],
+      "status": "draft",
+      "icon": "🧠",
+      "normalized_word": "increasingly",
+      "topics": [
+        "p5-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-industrial",
+      "word": "industrial",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-13",
+      "sense": {
+        "vi": "thuộc công nghiệp; thuộc ngành công nghiệp",
+        "def_en": "connected with industry or the production of goods"
+      },
+      "phrase": {
+        "en": "industrial development",
+        "vi": "sự phát triển công nghiệp"
+      },
+      "examples": [
+        {
+          "en": "The region has a long history of industrial development.",
+          "vi": "Khu vực này có lịch sử phát triển công nghiệp lâu đời."
+        },
+        {
+          "en": "Industrial buildings are being converted into modern offices.",
+          "vi": "Các tòa nhà công nghiệp đang được chuyển đổi thành văn phòng hiện đại."
+        }
+      ],
+      "distractors": [
+        "rural",
+        "domestic",
+        "personal"
+      ],
+      "status": "draft",
+      "icon": "🧠",
+      "normalized_word": "industrial",
+      "topics": [
+        "p5-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-inform",
+      "word": "inform",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-13",
+      "sense": {
+        "vi": "thông báo; cung cấp thông tin",
+        "def_en": "to tell someone about something, especially officially"
+      },
+      "phrase": {
+        "en": "inform someone about",
+        "vi": "thông báo cho ai về điều gì"
+      },
+      "examples": [
+        {
+          "en": "Please inform the team about any changes to the schedule.",
+          "vi": "Vui lòng thông báo cho cả nhóm về mọi thay đổi trong lịch trình."
+        },
+        {
+          "en": "The website informs visitors about upcoming events.",
+          "vi": "Trang web cung cấp cho khách truy cập thông tin về các sự kiện sắp tới."
+        }
+      ],
+      "distractors": [
+        "persuade",
+        "entertain",
+        "prevent"
+      ],
+      "status": "draft",
+      "icon": "🧠",
+      "normalized_word": "inform",
+      "topics": [
+        "p5-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-initial",
+      "word": "initial",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-13",
+      "sense": {
+        "vi": "đầu tiên; ban đầu",
+        "def_en": "happening at the beginning of a process or period"
+      },
+      "phrase": {
+        "en": "the initial plan",
+        "vi": "kế hoạch ban đầu"
+      },
+      "examples": [
+        {
+          "en": "Our initial plan was to finish the work by Friday.",
+          "vi": "Kế hoạch ban đầu của chúng tôi là hoàn thành công việc trước thứ Sáu."
+        },
+        {
+          "en": "The initial cost was lower than we expected.",
+          "vi": "Chi phí ban đầu thấp hơn chúng tôi dự kiến."
+        }
+      ],
+      "distractors": [
+        "final",
+        "frequent",
+        "regular"
+      ],
+      "status": "draft",
+      "icon": "🧠",
+      "normalized_word": "initial",
+      "topics": [
+        "p5-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-initially",
+      "word": "initially",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-13",
+      "sense": {
+        "vi": "ban đầu; lúc đầu",
+        "def_en": "at the beginning of a process or period"
+      },
+      "phrase": {
+        "en": "initially planned",
+        "vi": "dự định ban đầu"
+      },
+      "examples": [
+        {
+          "en": "Initially, I found the new software difficult to use.",
+          "vi": "Ban đầu, tôi thấy phần mềm mới khó sử dụng."
+        },
+        {
+          "en": "The project was initially designed for a small group.",
+          "vi": "Dự án ban đầu được thiết kế cho một nhóm nhỏ."
+        }
+      ],
+      "distractors": [
+        "eventually",
+        "suddenly",
+        "currently"
+      ],
+      "status": "draft",
+      "icon": "🧠",
+      "normalized_word": "initially",
+      "topics": [
+        "p5-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-initiative",
+      "word": "initiative",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-13",
+      "sense": {
+        "vi": "sáng kiến; sự chủ động",
+        "def_en": "a new plan or process to achieve something, or the ability to act independently"
+      },
+      "phrase": {
+        "en": "take the initiative",
+        "vi": "chủ động bắt đầu hành động"
+      },
+      "examples": [
+        {
+          "en": "She took the initiative and organized the first meeting.",
+          "vi": "Cô ấy chủ động đứng ra tổ chức cuộc họp đầu tiên."
+        },
+        {
+          "en": "The school has launched an initiative to reduce waste.",
+          "vi": "Nhà trường đã khởi động một sáng kiến nhằm giảm rác thải."
+        }
+      ],
+      "distractors": [
+        "permission",
+        "tradition",
+        "condition"
+      ],
+      "status": "draft",
+      "icon": "🧠",
+      "normalized_word": "initiative",
+      "topics": [
+        "p5-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-inner",
+      "word": "inner",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-13",
+      "sense": {
+        "vi": "bên trong; nội tâm",
+        "def_en": "located inside something; relating to the private feelings or thoughts of a person"
+      },
+      "phrase": {
+        "en": "inner strength",
+        "vi": "sức mạnh nội tâm"
+      },
+      "examples": [
+        {
+          "en": "The building has an inner garden for staff.",
+          "vi": "Tòa nhà có một khu vườn bên trong dành cho nhân viên."
+        },
+        {
+          "en": "He found the inner strength to continue learning.",
+          "vi": "Anh ấy tìm thấy sức mạnh nội tâm để tiếp tục học tập."
+        }
+      ],
+      "distractors": [
+        "outer",
+        "distant",
+        "public"
+      ],
+      "status": "draft",
+      "icon": "🧠",
+      "normalized_word": "inner",
+      "topics": [
+        "p5-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-inquiry",
+      "word": "inquiry",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-13",
+      "sense": {
+        "vi": "sự hỏi han; cuộc điều tra; yêu cầu thông tin",
+        "def_en": "a question or a request for information about something"
+      },
+      "phrase": {
+        "en": "make an inquiry",
+        "vi": "đưa ra yêu cầu tìm hiểu thông tin"
+      },
+      "examples": [
+        {
+          "en": "I sent an inquiry about the course fees.",
+          "vi": "Tôi đã gửi yêu cầu hỏi về học phí khóa học."
+        },
+        {
+          "en": "The company is handling an inquiry from a customer.",
+          "vi": "Công ty đang xử lý yêu cầu tìm hiểu thông tin từ một khách hàng."
+        }
+      ],
+      "distractors": [
+        "announcement",
+        "invitation",
+        "instruction"
+      ],
+      "status": "draft",
+      "icon": "🧠",
+      "normalized_word": "inquiry",
+      "topics": [
+        "p5-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-insight",
+      "word": "insight",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-13",
+      "sense": {
+        "vi": "sự hiểu biết sâu sắc; nhận thức",
+        "def_en": "a clear and deep understanding of a complicated situation or subject"
+      },
+      "phrase": {
+        "en": "valuable insight",
+        "vi": "sự hiểu biết sâu sắc có giá trị"
+      },
+      "examples": [
+        {
+          "en": "The interview gave us valuable insight into customer needs.",
+          "vi": "Buổi phỏng vấn giúp chúng tôi hiểu sâu hơn về nhu cầu của khách hàng."
+        },
+        {
+          "en": "Reading widely can provide insight into different cultures.",
+          "vi": "Đọc nhiều có thể mang lại hiểu biết sâu sắc về các nền văn hóa khác nhau."
+        }
+      ],
+      "distractors": [
+        "confusion",
+        "routine",
+        "surface"
+      ],
+      "status": "draft",
+      "icon": "🧠",
+      "normalized_word": "insight",
+      "topics": [
+        "p5-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-insist",
+      "word": "insist",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-13",
+      "sense": {
+        "vi": "khăng khăng; nhất quyết",
+        "def_en": "to say firmly that something must happen or that something is true"
+      },
+      "phrase": {
+        "en": "insist on doing something",
+        "vi": "khăng khăng muốn làm điều gì"
+      },
+      "examples": [
+        {
+          "en": "She insisted on checking the figures herself.",
+          "vi": "Cô ấy nhất quyết tự mình kiểm tra các con số."
+        },
+        {
+          "en": "I insist that we discuss the problem openly.",
+          "vi": "Tôi nhất quyết rằng chúng ta phải thảo luận vấn đề một cách cởi mở."
+        }
+      ],
+      "distractors": [
+        "suggest",
+        "admit",
+        "avoid"
+      ],
+      "status": "draft",
+      "icon": "🧠",
+      "normalized_word": "insist",
+      "topics": [
+        "p5-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-inspire",
+      "word": "inspire",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-13",
+      "sense": {
+        "vi": "truyền cảm hứng; khơi gợi",
+        "def_en": "to make someone feel that they want to do something or create something"
+      },
+      "phrase": {
+        "en": "inspire someone to do something",
+        "vi": "truyền cảm hứng cho ai làm điều gì"
+      },
+      "examples": [
+        {
+          "en": "Her story inspired me to keep practising English.",
+          "vi": "Câu chuyện của cô ấy truyền cảm hứng để tôi tiếp tục luyện tiếng Anh."
+        },
+        {
+          "en": "Good teachers inspire students to ask questions.",
+          "vi": "Những giáo viên giỏi truyền cảm hứng cho học sinh đặt câu hỏi."
+        }
+      ],
+      "distractors": [
+        "discourage",
+        "confuse",
+        "interrupt"
+      ],
+      "status": "draft",
+      "icon": "🧠",
+      "normalized_word": "inspire",
+      "topics": [
+        "p5-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-install",
+      "word": "install",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-13",
+      "sense": {
+        "vi": "cài đặt; lắp đặt",
+        "def_en": "to put a piece of equipment or software in place so that it is ready to use"
+      },
+      "phrase": {
+        "en": "install an app",
+        "vi": "cài đặt một ứng dụng"
+      },
+      "examples": [
+        {
+          "en": "You need to install the latest version of the app.",
+          "vi": "Bạn cần cài đặt phiên bản mới nhất của ứng dụng."
+        },
+        {
+          "en": "A technician will install the new equipment tomorrow.",
+          "vi": "Một kỹ thuật viên sẽ lắp đặt thiết bị mới vào ngày mai."
+        }
+      ],
+      "distractors": [
+        "uninstall",
+        "delete",
+        "borrow"
+      ],
+      "status": "draft",
+      "icon": "🧠",
+      "normalized_word": "install",
+      "topics": [
+        "p5-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-instance",
+      "word": "instance",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-13",
+      "sense": {
+        "vi": "ví dụ; trường hợp cụ thể",
+        "def_en": "a particular example of something"
+      },
+      "phrase": {
+        "en": "for instance",
+        "vi": "ví dụ như"
+      },
+      "examples": [
+        {
+          "en": "Some languages, for instance English, use stress to distinguish words.",
+          "vi": "Một số ngôn ngữ, chẳng hạn tiếng Anh, dùng trọng âm để phân biệt từ."
+        },
+        {
+          "en": "In this instance, a short explanation is enough.",
+          "vi": "Trong trường hợp này, một lời giải thích ngắn là đủ."
+        }
+      ],
+      "distractors": [
+        "principle",
+        "theory",
+        "method"
+      ],
+      "status": "draft",
+      "icon": "🧠",
+      "normalized_word": "instance",
+      "topics": [
+        "p5-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-institute",
+      "word": "institute",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-13",
+      "sense": {
+        "vi": "viện; học viện; tổ chức nghiên cứu",
+        "def_en": "an organization created for education, training, or scientific research"
+      },
+      "phrase": {
+        "en": "a research institute",
+        "vi": "một viện nghiên cứu"
+      },
+      "examples": [
+        {
+          "en": "She works at an institute for language studies.",
+          "vi": "Cô ấy làm việc tại một viện nghiên cứu ngôn ngữ."
+        },
+        {
+          "en": "The institute offers courses for adult learners.",
+          "vi": "Viện này cung cấp các khóa học cho người học trưởng thành."
+        }
+      ],
+      "distractors": [
+        "department",
+        "audience",
+        "industry"
+      ],
+      "status": "draft",
+      "icon": "🧠",
+      "normalized_word": "institute",
+      "topics": [
+        "p5-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-institution",
+      "word": "institution",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-13",
+      "sense": {
+        "vi": "tổ chức; cơ quan; thể chế",
+        "def_en": "a large organization, especially one that has an important role in society"
+      },
+      "phrase": {
+        "en": "a public institution",
+        "vi": "một cơ quan công lập"
+      },
+      "examples": [
+        {
+          "en": "The university is an important educational institution.",
+          "vi": "Trường đại học là một cơ sở giáo dục quan trọng."
+        },
+        {
+          "en": "Public institutions need clear rules and responsible leadership.",
+          "vi": "Các cơ quan công lập cần quy định rõ ràng và sự lãnh đạo có trách nhiệm."
+        }
+      ],
+      "distractors": [
+        "individual",
+        "occasion",
+        "instrument"
+      ],
+      "status": "draft",
+      "icon": "🧠",
+      "normalized_word": "institution",
+      "topics": [
+        "p5-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-insurance",
+      "word": "insurance",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-13",
+      "sense": {
+        "vi": "bảo hiểm",
+        "def_en": "an arrangement in which a company provides financial protection against loss or damage"
+      },
+      "phrase": {
+        "en": "health insurance",
+        "vi": "bảo hiểm sức khỏe"
+      },
+      "examples": [
+        {
+          "en": "You should check whether travel insurance is included.",
+          "vi": "Bạn nên kiểm tra xem bảo hiểm du lịch có được bao gồm hay không."
+        },
+        {
+          "en": "The company provides insurance for its employees.",
+          "vi": "Công ty cung cấp bảo hiểm cho nhân viên."
+        }
+      ],
+      "distractors": [
+        "investment",
+        "income",
+        "tax"
+      ],
+      "status": "draft",
+      "icon": "🧠",
+      "normalized_word": "insurance",
+      "topics": [
+        "p5-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-intended",
+      "word": "intended",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-13",
+      "sense": {
+        "vi": "được dự định; có chủ đích",
+        "def_en": "planned or designed for a particular purpose"
+      },
+      "phrase": {
+        "en": "the intended result",
+        "vi": "kết quả mong muốn"
+      },
+      "examples": [
+        {
+          "en": "The intended audience is people who are learning English.",
+          "vi": "Đối tượng hướng đến là những người đang học tiếng Anh."
+        },
+        {
+          "en": "The changes did not have the intended effect.",
+          "vi": "Những thay đổi không tạo ra tác động như dự định."
+        }
+      ],
+      "distractors": [
+        "accidental",
+        "temporary",
+        "unrelated"
+      ],
+      "status": "draft",
+      "icon": "🧠",
+      "normalized_word": "intended",
+      "topics": [
+        "p5-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-intense",
+      "word": "intense",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-13",
+      "sense": {
+        "vi": "mãnh liệt; căng thẳng; mạnh mẽ",
+        "def_en": "very strong or serious"
+      },
+      "phrase": {
+        "en": "intense interest",
+        "vi": "sự quan tâm mãnh liệt"
+      },
+      "examples": [
+        {
+          "en": "She has an intense interest in learning languages.",
+          "vi": "Cô ấy có niềm yêu thích mãnh liệt với việc học ngôn ngữ."
+        },
+        {
+          "en": "The team had an intense discussion about the proposal.",
+          "vi": "Nhóm đã có một cuộc thảo luận căng thẳng về đề xuất."
+        }
+      ],
+      "distractors": [
+        "mild",
+        "casual",
+        "distant"
+      ],
+      "status": "draft",
+      "icon": "🧠",
+      "normalized_word": "intense",
+      "topics": [
+        "p5-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-internal",
+      "word": "internal",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-13",
+      "sense": {
+        "vi": "bên trong; nội bộ",
+        "def_en": "existing or happening inside a person, organization, or system"
+      },
+      "phrase": {
+        "en": "internal communication",
+        "vi": "giao tiếp nội bộ"
+      },
+      "examples": [
+        {
+          "en": "The company uses an internal website to share news.",
+          "vi": "Công ty sử dụng một trang web nội bộ để chia sẻ tin tức."
+        },
+        {
+          "en": "We need to solve this internal problem before launch.",
+          "vi": "Chúng ta cần giải quyết vấn đề nội bộ này trước khi ra mắt."
+        }
+      ],
+      "distractors": [
+        "external",
+        "public",
+        "international"
+      ],
+      "status": "draft",
+      "icon": "🧠",
+      "normalized_word": "internal",
+      "topics": [
+        "p5-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-interpret",
+      "word": "interpret",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-13",
+      "sense": {
+        "vi": "diễn giải; hiểu; phiên dịch",
+        "def_en": "to explain the meaning of something or understand it in a particular way"
+      },
+      "phrase": {
+        "en": "interpret the results",
+        "vi": "diễn giải kết quả"
+      },
+      "examples": [
+        {
+          "en": "Different people may interpret the same message differently.",
+          "vi": "Những người khác nhau có thể diễn giải cùng một thông điệp theo những cách khác nhau."
+        },
+        {
+          "en": "The guide helped visitors interpret the historical information.",
+          "vi": "Hướng dẫn viên giúp khách tham quan hiểu thông tin lịch sử."
+        }
+      ],
+      "distractors": [
+        "repeat",
+        "ignore",
+        "translate"
+      ],
+      "status": "draft",
+      "icon": "🧠",
+      "normalized_word": "interpret",
+      "topics": [
+        "p5-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
