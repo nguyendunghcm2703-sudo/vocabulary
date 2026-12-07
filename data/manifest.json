@@ -5035,6 +5035,40 @@
       },
       "file": "packs/p5-24.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-25",
+      "dot": 5,
+      "title_vi": "Quan sát, kết quả và sự thay đổi",
+      "title_en": "Observation, outcomes & change",
+      "words": [
+        "w-observation",
+        "w-observe",
+        "w-obtain",
+        "w-occasionally",
+        "w-opening",
+        "w-operate",
+        "w-origin",
+        "w-otherwise",
+        "w-outcome",
+        "w-protection",
+        "w-resort",
+        "w-ultimately",
+        "w-unexpected",
+        "w-unique",
+        "w-universe",
+        "w-upper",
+        "w-upwards",
+        "w-urban",
+        "w-urge",
+        "w-vary"
+      ],
+      "theme": {
+        "h": 275,
+        "e": "📘"
+      },
+      "file": "packs/p5-25.json",
+      "word_count": 20
     }
   ],
   "total_words": 2533,
