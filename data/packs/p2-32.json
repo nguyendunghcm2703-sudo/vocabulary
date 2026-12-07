@@ -293,8 +293,8 @@
           "vi": "Chúng ta cần một kế hoạch cho cuối tuần."
         },
         {
-          "en": "I plan to visit my family next month.",
-          "vi": "Tôi dự định thăm gia đình vào tháng tới."
+          "en": "Our plan is to visit my family next month.",
+          "vi": "Kế hoạch của chúng tôi là thăm gia đình tôi vào tháng tới."
         }
       ],
       "distractors": [
@@ -373,8 +373,8 @@
           "vi": "Cây này cần thêm ánh nắng."
         },
         {
-          "en": "We planted two trees in the garden.",
-          "vi": "Chúng tôi trồng hai cây trong vườn."
+          "en": "There are two plants in the garden.",
+          "vi": "Có hai cây trong vườn."
         }
       ],
       "distractors": [
@@ -769,8 +769,8 @@
       },
       "examples": [
         {
-          "en": "I need to post this letter today.",
-          "vi": "Hôm nay tôi cần gửi lá thư này."
+          "en": "I sent the parcel by post.",
+          "vi": "Tôi đã gửi bưu kiện qua đường bưu điện."
         },
         {
           "en": "The post arrives every morning.",
