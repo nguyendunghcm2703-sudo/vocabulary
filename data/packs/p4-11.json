@@ -595,7 +595,7 @@
     {
       "id": "w-equal",
       "word": "equal",
-      "pos": "adj.",
+      "pos": "adj./v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-11",
@@ -615,6 +615,10 @@
         {
           "en": "The two teams are equal in strength.",
           "vi": "Hai đội có sức mạnh ngang nhau."
+        },
+        {
+          "en": "Four times five equals twenty.",
+          "vi": "Bốn nhân năm bằng hai mươi."
         }
       ],
       "distractors": [
@@ -675,7 +679,7 @@
     {
       "id": "w-escape",
       "word": "escape",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-11",
@@ -695,6 +699,10 @@
         {
           "en": "We used the side door to escape the crowded room.",
           "vi": "Chúng tôi dùng cửa bên để ra khỏi căn phòng đông người."
+        },
+        {
+          "en": "The escape from the building took several minutes.",
+          "vi": "Việc thoát khỏi tòa nhà mất vài phút."
         }
       ],
       "distractors": [
