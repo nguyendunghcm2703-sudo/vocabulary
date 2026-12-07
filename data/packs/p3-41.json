@@ -35,7 +35,7 @@
     {
       "id": "w-silver",
       "word": "silver",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-41",
@@ -53,8 +53,8 @@
           "vi": "Cô ấy đang đeo một chiếc vòng cổ bằng bạc."
         },
         {
-          "en": "The table is made of silver.",
-          "vi": "Chiếc bàn được làm bằng bạc."
+          "en": "The medal is made of silver.",
+          "vi": "Chiếc huy chương được làm bằng bạc."
         }
       ],
       "distractors": [
@@ -115,7 +115,7 @@
     {
       "id": "w-since",
       "word": "since",
-      "pos": "prep.",
+      "pos": "prep./conj./adv.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-41",
@@ -133,8 +133,12 @@
           "vi": "Tôi chưa gặp anh ấy kể từ năm ngoái."
         },
         {
-          "en": "She has lived here since 2020.",
-          "vi": "Cô ấy đã sống ở đây từ năm 2020."
+          "en": "Since it was raining, we stayed at home.",
+          "vi": "Vì trời đang mưa nên chúng tôi ở nhà."
+        },
+        {
+          "en": "The house has since been sold.",
+          "vi": "Ngôi nhà đó kể từ đó đã được bán."
         }
       ],
       "distractors": [
@@ -195,7 +199,7 @@
     {
       "id": "w-single",
       "word": "single",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-41",
@@ -215,6 +219,10 @@
         {
           "en": "I didn't make a single mistake.",
           "vi": "Tôi không mắc một lỗi nào."
+        },
+        {
+          "en": "The band's new single is very popular.",
+          "vi": "Đĩa đơn mới của ban nhạc rất được yêu thích."
         }
       ],
       "distractors": [
@@ -355,7 +363,7 @@
     {
       "id": "w-ski",
       "word": "ski",
-      "pos": "v.",
+      "pos": "v./n./adj.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-41",
@@ -375,6 +383,10 @@
         {
           "en": "I learned to ski when I was young.",
           "vi": "Tôi học trượt tuyết khi còn nhỏ."
+        },
+        {
+          "en": "We rented skis at the ski resort.",
+          "vi": "Chúng tôi thuê ván trượt tại khu nghỉ dưỡng trượt tuyết."
         }
       ],
       "distractors": [
@@ -595,7 +607,7 @@
     {
       "id": "w-smell",
       "word": "smell",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-41",
@@ -615,6 +627,10 @@
         {
           "en": "These flowers smell wonderful.",
           "vi": "Những bông hoa này có mùi rất dễ chịu."
+        },
+        {
+          "en": "There was a strange smell in the kitchen.",
+          "vi": "Có một mùi lạ trong bếp."
         }
       ],
       "distractors": [
@@ -635,7 +651,7 @@
     {
       "id": "w-smile",
       "word": "smile",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-41",
@@ -655,6 +671,10 @@
         {
           "en": "He always smiles in photographs.",
           "vi": "Anh ấy luôn mỉm cười trong ảnh."
+        },
+        {
+          "en": "She gave me a warm smile.",
+          "vi": "Cô ấy dành cho tôi một nụ cười thân thiện."
         }
       ],
       "distractors": [
@@ -675,7 +695,7 @@
     {
       "id": "w-smoke",
       "word": "smoke",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-41",
@@ -695,6 +715,10 @@
         {
           "en": "The room was full of smoke after the cooking accident.",
           "vi": "Căn phòng đầy khói sau sự cố nấu ăn."
+        },
+        {
+          "en": "The workers were told not to smoke inside.",
+          "vi": "Các công nhân được yêu cầu không hút thuốc bên trong."
         }
       ],
       "distractors": [
