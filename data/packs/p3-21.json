@@ -800,8 +800,8 @@
       "dot": 3,
       "pack": "p3-21",
       "sense": {
-        "vi": "thí nghiệm; v. thử nghiệm",
-        "def_en": "a scientific test to discover something, or to try a new idea or method"
+        "vi": "thí nghiệm; cuộc thử nghiệm",
+        "def_en": "a scientific test done to discover something or to test an idea"
       },
       "phrase": {
         "en": "carry out an experiment",
@@ -813,8 +813,8 @@
           "vi": "Các học sinh tiến hành một thí nghiệm khoa học đơn giản."
         },
         {
-          "en": "We can experiment with different ways of learning.",
-          "vi": "Chúng ta có thể thử nghiệm những cách học khác nhau."
+          "en": "The experiment produced an unexpected result.",
+          "vi": "Thí nghiệm đã cho ra một kết quả bất ngờ."
         }
       ],
       "distractors": [
