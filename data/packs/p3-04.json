@@ -44,9 +44,9 @@
         }
       ],
       "distractors": [
-        "shoe",
-        "day",
-        "sea"
+        "shirt",
+        "coat",
+        "trousers"
       ],
       "status": "draft",
       "icon": "👚",
@@ -84,9 +84,9 @@
         }
       ],
       "distractors": [
-        "shoe",
-        "day",
-        "hair"
+        "blouse",
+        "jacket",
+        "sweater"
       ],
       "status": "draft",
       "icon": "👕",
@@ -124,9 +124,9 @@
         }
       ],
       "distractors": [
-        "clothes",
-        "shirt",
-        "arm"
+        "boot",
+        "sandal",
+        "sock"
       ],
       "status": "draft",
       "icon": "👟",
