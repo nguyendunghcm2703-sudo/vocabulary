@@ -56,9 +56,9 @@
         }
       ],
       "distractors": [
-        "student",
-        "visitor",
-        "passenger"
+        "coach",
+        "instructor",
+        "teacher"
       ],
       "dot": 3,
       "pack": "p3-46",
@@ -96,9 +96,9 @@
         }
       ],
       "distractors": [
-        "holiday",
-        "payment",
-        "argument"
+        "practice",
+        "instruction",
+        "education"
       ],
       "dot": 3,
       "pack": "p3-46",
@@ -140,9 +140,9 @@
         }
       ],
       "distractors": [
-        "education",
-        "weather",
-        "entertainment"
+        "transportation",
+        "travel",
+        "transit"
       ],
       "dot": 3,
       "pack": "p3-46",
@@ -180,9 +180,9 @@
         }
       ],
       "distractors": [
-        "host",
-        "manager",
-        "neighbour"
+        "tourist",
+        "passenger",
+        "visitor"
       ],
       "dot": 3,
       "pack": "p3-46",
@@ -432,9 +432,9 @@
         }
       ],
       "distractors": [
-        "confusion",
-        "silence",
-        "forgetfulness"
+        "comprehension",
+        "awareness",
+        "knowledge"
       ],
       "dot": 3,
       "pack": "p3-46",
@@ -592,9 +592,9 @@
         }
       ],
       "distractors": [
-        "total",
-        "mixture",
-        "example"
+        "section",
+        "module",
+        "part"
       ],
       "dot": 3,
       "pack": "p3-46",
@@ -756,9 +756,9 @@
         }
       ],
       "distractors": [
-        "owner",
-        "seller",
-        "maker"
+        "customer",
+        "member",
+        "visitor"
       ],
       "dot": 3,
       "pack": "p3-46",
@@ -836,9 +836,9 @@
         }
       ],
       "distractors": [
-        "peak",
-        "desert",
-        "island"
+        "basin",
+        "gorge",
+        "lowland"
       ],
       "dot": 3,
       "pack": "p3-46",
