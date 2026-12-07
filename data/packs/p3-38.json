@@ -262,9 +262,9 @@
         }
       ],
       "distractors": [
-        "holiday",
-        "performance",
-        "permission"
+        "study",
+        "investigation",
+        "inquiry"
       ],
       "status": "draft",
       "icon": "📗",
@@ -342,9 +342,9 @@
         }
       ],
       "distractors": [
-        "request",
-        "repeat",
-        "receive"
+        "answer",
+        "reply",
+        "react"
       ],
       "status": "draft",
       "icon": "📗",
@@ -382,9 +382,9 @@
         }
       ],
       "distractors": [
-        "question",
-        "request",
-        "reason"
+        "answer",
+        "reply",
+        "reaction"
       ],
       "status": "draft",
       "icon": "📗",
@@ -422,9 +422,9 @@
         }
       ],
       "distractors": [
-        "beginning",
-        "middle",
-        "whole"
+        "remainder",
+        "remaining part",
+        "others"
       ],
       "status": "draft",
       "icon": "📗",
@@ -622,9 +622,9 @@
         }
       ],
       "distractors": [
-        "reason",
-        "result",
-        "region"
+        "function",
+        "position",
+        "part"
       ],
       "status": "draft",
       "icon": "📗",
@@ -742,9 +742,9 @@
         }
       ],
       "distractors": [
-        "address",
-        "ticket",
-        "station"
+        "path",
+        "way",
+        "course"
       ],
       "status": "draft",
       "icon": "📗",
