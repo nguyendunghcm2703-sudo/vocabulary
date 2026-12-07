@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-36",
+    "dot": 3,
+    "title_vi": "Giao tiếp, xã hội và đời sống",
+    "title_en": "Communication, Society & Everyday Life",
+    "words": [
+      "w-progress",
+      "w-promise",
+      "w-pronounce",
+      "w-protect",
+      "w-provide",
+      "w-pub",
+      "w-public",
+      "w-publish",
+      "w-pull",
+      "w-purpose",
+      "w-push",
+      "w-quality",
+      "w-quantity",
+      "w-queen",
+      "w-quietly",
+      "w-race",
+      "w-railway",
+      "w-raise",
+      "w-rate",
+      "w-rather"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-progress",
+      "word": "progress",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-36",
+      "sense": {
+        "vi": "sự tiến bộ; tiến triển",
+        "def_en": "improvement or development over time"
+      },
+      "phrase": {
+        "en": "make progress",
+        "vi": "tiến bộ"
+      },
+      "examples": [
+        {
+          "en": "You are making good progress with your English.",
+          "vi": "Bạn đang tiến bộ tốt trong việc học tiếng Anh."
+        },
+        {
+          "en": "We discussed the progress of the project.",
+          "vi": "Chúng tôi đã thảo luận về tiến độ dự án."
+        }
+      ],
+      "distractors": [
+        "delay",
+        "failure",
+        "permission"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "progress",
+      "topics": [
+        "p3-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-promise",
+      "word": "promise",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-36",
+      "sense": {
+        "vi": "hứa",
+        "def_en": "to tell someone that you will certainly do something"
+      },
+      "phrase": {
+        "en": "promise to help",
+        "vi": "hứa giúp đỡ"
+      },
+      "examples": [
+        {
+          "en": "I promise to call you after the meeting.",
+          "vi": "Tôi hứa sẽ gọi cho bạn sau cuộc họp."
+        },
+        {
+          "en": "She promised that she would be on time.",
+          "vi": "Cô ấy hứa sẽ đến đúng giờ."
+        }
+      ],
+      "distractors": [
+        "refuse",
+        "forget",
+        "doubt"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "promise",
+      "topics": [
+        "p3-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pronounce",
+      "word": "pronounce",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-36",
+      "sense": {
+        "vi": "phát âm",
+        "def_en": "to make the sounds of a word or language"
+      },
+      "phrase": {
+        "en": "pronounce a word",
+        "vi": "phát âm một từ"
+      },
+      "examples": [
+        {
+          "en": "How do you pronounce this name?",
+          "vi": "Bạn phát âm tên này như thế nào?"
+        },
+        {
+          "en": "He pronounced the word clearly.",
+          "vi": "Anh ấy phát âm từ đó rõ ràng."
+        }
+      ],
+      "distractors": [
+        "spell",
+        "translate",
+        "whisper"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "pronounce",
+      "topics": [
+        "p3-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-protect",
+      "word": "protect",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-36",
+      "sense": {
+        "vi": "bảo vệ",
+        "def_en": "to keep someone or something safe from harm or danger"
+      },
+      "phrase": {
+        "en": "protect the environment",
+        "vi": "bảo vệ môi trường"
+      },
+      "examples": [
+        {
+          "en": "Trees help protect the soil.",
+          "vi": "Cây cối giúp bảo vệ đất."
+        },
+        {
+          "en": "Wear a hat to protect your head from the sun.",
+          "vi": "Hãy đội mũ để bảo vệ đầu khỏi ánh nắng."
+        }
+      ],
+      "distractors": [
+        "damage",
+        "attack",
+        "ignore"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "protect",
+      "topics": [
+        "p3-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-provide",
+      "word": "provide",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-36",
+      "sense": {
+        "vi": "cung cấp",
+        "def_en": "to give someone something that they need"
+      },
+      "phrase": {
+        "en": "provide information",
+        "vi": "cung cấp thông tin"
+      },
+      "examples": [
+        {
+          "en": "The website provides useful information.",
+          "vi": "Trang web cung cấp thông tin hữu ích."
+        },
+        {
+          "en": "The school provides lunch for students.",
+          "vi": "Trường cung cấp bữa trưa cho học sinh."
+        }
+      ],
+      "distractors": [
+        "remove",
+        "borrow",
+        "refuse"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "provide",
+      "topics": [
+        "p3-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pub",
+      "word": "pub",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-36",
+      "sense": {
+        "vi": "quán rượu; quán bia",
+        "def_en": "a place where people can buy and drink alcoholic drinks"
+      },
+      "phrase": {
+        "en": "a local pub",
+        "vi": "quán rượu ở địa phương"
+      },
+      "examples": [
+        {
+          "en": "There is an old pub near the station.",
+          "vi": "Có một quán rượu cũ gần nhà ga."
+        },
+        {
+          "en": "The village pub is a popular meeting place.",
+          "vi": "Quán rượu trong làng là nơi gặp gỡ phổ biến."
+        }
+      ],
+      "distractors": [
+        "library",
+        "bakery",
+        "clinic"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "pub",
+      "topics": [
+        "p3-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-public",
+      "word": "public",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-36",
+      "sense": {
+        "vi": "công cộng; thuộc về công chúng",
+        "def_en": "available for everyone to use or see"
+      },
+      "phrase": {
+        "en": "public transport",
+        "vi": "phương tiện giao thông công cộng"
+      },
+      "examples": [
+        {
+          "en": "The city has a good public transport system.",
+          "vi": "Thành phố có hệ thống giao thông công cộng tốt."
+        },
+        {
+          "en": "The park is open to the public.",
+          "vi": "Công viên mở cửa cho công chúng."
+        }
+      ],
+      "distractors": [
+        "private",
+        "personal",
+        "secret"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "public",
+      "topics": [
+        "p3-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-publish",
+      "word": "publish",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-36",
+      "sense": {
+        "vi": "xuất bản; đăng tải",
+        "def_en": "to prepare and make a book, article, or other work available to people"
+      },
+      "phrase": {
+        "en": "publish a book",
+        "vi": "xuất bản một cuốn sách"
+      },
+      "examples": [
+        {
+          "en": "The writer hopes to publish her first book.",
+          "vi": "Nhà văn hy vọng xuất bản cuốn sách đầu tiên."
+        },
+        {
+          "en": "The results will be published online.",
+          "vi": "Kết quả sẽ được đăng tải trên mạng."
+        }
+      ],
+      "distractors": [
+        "hide",
+        "borrow",
+        "cancel"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "publish",
+      "topics": [
+        "p3-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pull",
+      "word": "pull",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-36",
+      "sense": {
+        "vi": "kéo",
+        "def_en": "to move something towards yourself or in the direction you are facing"
+      },
+      "phrase": {
+        "en": "pull the door",
+        "vi": "kéo cửa"
+      },
+      "examples": [
+        {
+          "en": "Pull the door gently to open it.",
+          "vi": "Hãy nhẹ nhàng kéo cửa để mở."
+        },
+        {
+          "en": "He pulled his suitcase along the platform.",
+          "vi": "Anh ấy kéo va-li dọc sân ga."
+        }
+      ],
+      "distractors": [
+        "push",
+        "lift",
+        "drop"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "pull",
+      "topics": [
+        "p3-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-purpose",
+      "word": "purpose",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-36",
+      "sense": {
+        "vi": "mục đích",
+        "def_en": "the reason why something is done or why something exists"
+      },
+      "phrase": {
+        "en": "for a purpose",
+        "vi": "vì một mục đích"
+      },
+      "examples": [
+        {
+          "en": "The purpose of this meeting is to share ideas.",
+          "vi": "Mục đích của cuộc họp này là chia sẻ ý tưởng."
+        },
+        {
+          "en": "What is the purpose of this button?",
+          "vi": "Nút này có tác dụng gì?"
+        }
+      ],
+      "distractors": [
+        "result",
+        "method",
+        "accident"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "purpose",
+      "topics": [
+        "p3-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-push",
+      "word": "push",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-36",
+      "sense": {
+        "vi": "đẩy",
+        "def_en": "to use force to move someone or something away from you"
+      },
+      "phrase": {
+        "en": "push the button",
+        "vi": "nhấn nút"
+      },
+      "examples": [
+        {
+          "en": "Push the button to start the machine.",
+          "vi": "Nhấn nút để khởi động máy."
+        },
+        {
+          "en": "She pushed the chair under the table.",
+          "vi": "Cô ấy đẩy chiếc ghế vào dưới bàn."
+        }
+      ],
+      "distractors": [
+        "pull",
+        "carry",
+        "follow"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "push",
+      "topics": [
+        "p3-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-quality",
+      "word": "quality",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-36",
+      "sense": {
+        "vi": "chất lượng; phẩm chất",
+        "def_en": "how good or bad something is, or a feature of a person or thing"
+      },
+      "phrase": {
+        "en": "high quality",
+        "vi": "chất lượng cao"
+      },
+      "examples": [
+        {
+          "en": "The shop sells good-quality shoes.",
+          "vi": "Cửa hàng bán giày chất lượng tốt."
+        },
+        {
+          "en": "We check the quality of every product.",
+          "vi": "Chúng tôi kiểm tra chất lượng của từng sản phẩm."
+        }
+      ],
+      "distractors": [
+        "quantity",
+        "price",
+        "size"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "quality",
+      "topics": [
+        "p3-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-quantity",
+      "word": "quantity",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-36",
+      "sense": {
+        "vi": "số lượng",
+        "def_en": "the amount or number of something"
+      },
+      "phrase": {
+        "en": "a large quantity",
+        "vi": "một số lượng lớn"
+      },
+      "examples": [
+        {
+          "en": "We need a small quantity of sugar.",
+          "vi": "Chúng ta cần một lượng đường nhỏ."
+        },
+        {
+          "en": "The price depends on the quantity you buy.",
+          "vi": "Giá phụ thuộc vào số lượng bạn mua."
+        }
+      ],
+      "distractors": [
+        "quality",
+        "quality",
+        "kind"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "quantity",
+      "topics": [
+        "p3-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-queen",
+      "word": "queen",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-36",
+      "sense": {
+        "vi": "nữ hoàng",
+        "def_en": "a woman who rules a country or is married to a king"
+      },
+      "phrase": {
+        "en": "the queen of a country",
+        "vi": "nữ hoàng của một quốc gia"
+      },
+      "examples": [
+        {
+          "en": "The queen welcomed the visitors.",
+          "vi": "Nữ hoàng chào đón các vị khách."
+        },
+        {
+          "en": "A queen appears on the cover of the history book.",
+          "vi": "Hình ảnh một nữ hoàng xuất hiện trên bìa sách lịch sử."
+        }
+      ],
+      "distractors": [
+        "princess",
+        "president",
+        "visitor"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "queen",
+      "topics": [
+        "p3-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-quietly",
+      "word": "quietly",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-36",
+      "sense": {
+        "vi": "một cách yên lặng",
+        "def_en": "without making much noise"
+      },
+      "phrase": {
+        "en": "speak quietly",
+        "vi": "nói nhỏ nhẹ"
+      },
+      "examples": [
+        {
+          "en": "Please speak quietly in the library.",
+          "vi": "Vui lòng nói nhỏ trong thư viện."
+        },
+        {
+          "en": "The baby was sleeping, so everyone moved quietly.",
+          "vi": "Em bé đang ngủ nên mọi người di chuyển nhẹ nhàng."
+        }
+      ],
+      "distractors": [
+        "loudly",
+        "quickly",
+        "carefully"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "quietly",
+      "topics": [
+        "p3-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-race",
+      "word": "race (competition)",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-36",
+      "sense": {
+        "vi": "cuộc đua; cuộc thi tốc độ",
+        "def_en": "a competition to see who is the fastest"
+      },
+      "phrase": {
+        "en": "a running race",
+        "vi": "cuộc đua chạy bộ"
+      },
+      "examples": [
+        {
+          "en": "Our school held a running race.",
+          "vi": "Trường chúng tôi tổ chức một cuộc đua chạy bộ."
+        },
+        {
+          "en": "She finished the race in first place.",
+          "vi": "Cô ấy hoàn thành cuộc đua ở vị trí đầu tiên."
+        }
+      ],
+      "distractors": [
+        "journey",
+        "lesson",
+        "meeting"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "race",
+      "topics": [
+        "p3-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-railway",
+      "word": "railway",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-36",
+      "sense": {
+        "vi": "đường sắt; hệ thống đường sắt",
+        "def_en": "a system of trains and tracks used for carrying people and goods"
+      },
+      "phrase": {
+        "en": "railway station",
+        "vi": "ga đường sắt"
+      },
+      "examples": [
+        {
+          "en": "The railway connects the two towns.",
+          "vi": "Tuyến đường sắt kết nối hai thị trấn."
+        },
+        {
+          "en": "They travelled by railway across the country.",
+          "vi": "Họ đi xuyên đất nước bằng đường sắt."
+        }
+      ],
+      "distractors": [
+        "highway",
+        "airport",
+        "harbour"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "railway",
+      "topics": [
+        "p3-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-raise",
+      "word": "raise",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-36",
+      "sense": {
+        "vi": "nâng lên; tăng; quyên góp",
+        "def_en": "to lift something to a higher position or increase an amount"
+      },
+      "phrase": {
+        "en": "raise your hand",
+        "vi": "giơ tay"
+      },
+      "examples": [
+        {
+          "en": "Please raise your hand if you know the answer.",
+          "vi": "Hãy giơ tay nếu bạn biết câu trả lời."
+        },
+        {
+          "en": "The school raised money for a local charity.",
+          "vi": "Trường học quyên góp tiền cho một tổ chức từ thiện địa phương."
+        }
+      ],
+      "distractors": [
+        "lower",
+        "drop",
+        "hide"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "raise",
+      "topics": [
+        "p3-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rate",
+      "word": "rate",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-36",
+      "sense": {
+        "vi": "tỷ lệ; mức giá",
+        "def_en": "the amount or speed at which something happens, or a price for a service"
+      },
+      "phrase": {
+        "en": "at a high rate",
+        "vi": "với tỷ lệ cao"
+      },
+      "examples": [
+        {
+          "en": "The number of visitors is growing at a steady rate.",
+          "vi": "Số lượng khách tham quan đang tăng đều."
+        },
+        {
+          "en": "What is the hourly rate for this job?",
+          "vi": "Mức lương theo giờ của công việc này là bao nhiêu?"
+        }
+      ],
+      "distractors": [
+        "amount",
+        "reason",
+        "quality"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "rate",
+      "topics": [
+        "p3-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rather",
+      "word": "rather",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-36",
+      "sense": {
+        "vi": "khá; tương đối; hơn là",
+        "def_en": "used to mean quite, or to show preference for one thing over another"
+      },
+      "phrase": {
+        "en": "rather difficult",
+        "vi": "khá khó"
+      },
+      "examples": [
+        {
+          "en": "The test was rather difficult.",
+          "vi": "Bài kiểm tra khá khó."
+        },
+        {
+          "en": "I'd rather stay at home tonight.",
+          "vi": "Tối nay tôi muốn ở nhà hơn."
+        }
+      ],
+      "distractors": [
+        "almost",
+        "never",
+        "exactly"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "rather",
+      "topics": [
+        "p3-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
