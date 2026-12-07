@@ -328,8 +328,8 @@
       },
       "examples": [
         {
-          "en": "The bank is opposite the station.",
-          "vi": "Ngân hàng nằm đối diện nhà ga."
+          "en": "The bank is on the opposite side of the station.",
+          "vi": "Ngân hàng nằm ở phía đối diện nhà ga."
         },
         {
           "en": "We have opposite opinions.",
@@ -532,8 +532,8 @@
           "vi": "Tối nay chúng ta đi ăn bên ngoài nhé."
         },
         {
-          "en": "The children are playing out in the garden.",
-          "vi": "Bọn trẻ đang chơi ngoài vườn."
+          "en": "Dad is out at the moment.",
+          "vi": "Bố hiện không có nhà."
         }
       ],
       "distractors": [
