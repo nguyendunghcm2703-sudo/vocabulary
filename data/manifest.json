@@ -4491,8 +4491,42 @@
       },
       "file": "packs/p5-08.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-09",
+      "dot": 5,
+      "title_vi": "Học tập, giao tiếp và phát triển",
+      "title_en": "Learning, communication & development",
+      "words": [
+        "w-dozen",
+        "w-draft",
+        "w-dramatic",
+        "w-edit",
+        "w-edition",
+        "w-efficient",
+        "w-elderly",
+        "w-elsewhere",
+        "w-emerge",
+        "w-emotional",
+        "w-emphasis",
+        "w-emphasize",
+        "w-enable",
+        "w-encounter",
+        "w-engage",
+        "w-enhance",
+        "w-enquiry",
+        "w-ensure",
+        "w-enthusiasm",
+        "w-enthusiastic"
+      ],
+      "theme": {
+        "h": 250,
+        "e": "🧭"
+      },
+      "file": "packs/p5-09.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2513,
+  "total_words": 2533,
   "pack_count": 138
 }
