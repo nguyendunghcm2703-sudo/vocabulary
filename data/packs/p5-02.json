@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p5-02",
+    "dot": 5,
+    "title_vi": "Cảm xúc, góc nhìn và đánh giá",
+    "title_en": "Feelings, perspectives & evaluation",
+    "words": [
+      "w-anger",
+      "w-angle",
+      "w-anniversary",
+      "w-annual",
+      "w-anxious",
+      "w-apparent",
+      "w-apparently",
+      "w-appeal",
+      "w-approach",
+      "w-appropriate",
+      "w-approval",
+      "w-approve",
+      "w-arise",
+      "w-artificial",
+      "w-artistic",
+      "w-ashamed",
+      "w-aspect",
+      "w-assess",
+      "w-assessment",
+      "w-associate"
+    ],
+    "theme": {
+      "h": 250,
+      "e": "🧭"
+    }
+  },
+  "words": [
+    {
+      "id": "w-anger",
+      "word": "anger",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-02",
+      "sense": {
+        "vi": "sự tức giận",
+        "def_en": "a strong feeling of being annoyed or upset"
+      },
+      "phrase": {
+        "en": "control your anger",
+        "vi": "kiềm chế cơn tức giận"
+      },
+      "examples": [
+        {
+          "en": "He took a short walk to manage his anger.",
+          "vi": "Anh ấy đi bộ một lát để kiểm soát cơn tức giận."
+        },
+        {
+          "en": "Her anger disappeared after they talked calmly.",
+          "vi": "Cơn giận của cô ấy tan biến sau khi họ nói chuyện bình tĩnh."
+        }
+      ],
+      "distractors": [
+        "patience",
+        "delight",
+        "confidence"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "anger",
+      "topics": [
+        "p5-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-angle",
+      "word": "angle",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-02",
+      "sense": {
+        "vi": "góc; góc độ",
+        "def_en": "the space between two lines or the way a subject is considered"
+      },
+      "phrase": {
+        "en": "from a different angle",
+        "vi": "từ một góc độ khác"
+      },
+      "examples": [
+        {
+          "en": "The sunlight came into the room at a low angle.",
+          "vi": "Ánh nắng chiếu vào phòng theo một góc thấp."
+        },
+        {
+          "en": "Try looking at the problem from a different angle.",
+          "vi": "Hãy thử nhìn vấn đề từ một góc độ khác."
+        }
+      ],
+      "distractors": [
+        "distance",
+        "surface",
+        "direction"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "angle",
+      "topics": [
+        "p5-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-anniversary",
+      "word": "anniversary",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-02",
+      "sense": {
+        "vi": "ngày kỷ niệm",
+        "def_en": "a date when an important event happened in an earlier year"
+      },
+      "phrase": {
+        "en": "celebrate an anniversary",
+        "vi": "kỷ niệm ngày đặc biệt"
+      },
+      "examples": [
+        {
+          "en": "They are planning a small dinner for their wedding anniversary.",
+          "vi": "Họ đang lên kế hoạch cho một bữa tối nhỏ nhân ngày kỷ niệm cưới."
+        },
+        {
+          "en": "The school marked the anniversary of its opening.",
+          "vi": "Trường tổ chức kỷ niệm ngày thành lập."
+        }
+      ],
+      "distractors": [
+        "appointment",
+        "ceremony",
+        "schedule"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "anniversary",
+      "topics": [
+        "p5-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-annual",
+      "word": "annual",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-02",
+      "sense": {
+        "vi": "hằng năm; thường niên",
+        "def_en": "happening once every year"
+      },
+      "phrase": {
+        "en": "annual report",
+        "vi": "báo cáo thường niên"
+      },
+      "examples": [
+        {
+          "en": "The company publishes an annual report in March.",
+          "vi": "Công ty phát hành báo cáo thường niên vào tháng Ba."
+        },
+        {
+          "en": "Our town holds an annual book festival.",
+          "vi": "Thị trấn chúng tôi tổ chức lễ hội sách hằng năm."
+        }
+      ],
+      "distractors": [
+        "daily",
+        "weekly",
+        "temporary"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "annual",
+      "topics": [
+        "p5-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-anxious",
+      "word": "anxious",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-02",
+      "sense": {
+        "vi": "lo lắng; bồn chồn",
+        "def_en": "worried or nervous about something that may happen"
+      },
+      "phrase": {
+        "en": "feel anxious about",
+        "vi": "cảm thấy lo lắng về"
+      },
+      "examples": [
+        {
+          "en": "She felt anxious before her first presentation.",
+          "vi": "Cô ấy cảm thấy lo lắng trước buổi thuyết trình đầu tiên."
+        },
+        {
+          "en": "It is natural to feel anxious when plans change suddenly.",
+          "vi": "Cảm thấy lo lắng khi kế hoạch đột ngột thay đổi là điều bình thường."
+        }
+      ],
+      "distractors": [
+        "relaxed",
+        "certain",
+        "amused"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "anxious",
+      "topics": [
+        "p5-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-apparent",
+      "word": "apparent",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-02",
+      "sense": {
+        "vi": "rõ ràng; có vẻ hiển nhiên",
+        "def_en": "easy to notice or understand; seeming to be true"
+      },
+      "phrase": {
+        "en": "for no apparent reason",
+        "vi": "không vì lý do rõ ràng nào"
+      },
+      "examples": [
+        {
+          "en": "There was no apparent difference between the two versions.",
+          "vi": "Không có sự khác biệt rõ ràng nào giữa hai phiên bản."
+        },
+        {
+          "en": "The reason for the delay soon became apparent.",
+          "vi": "Lý do của sự chậm trễ nhanh chóng trở nên rõ ràng."
+        }
+      ],
+      "distractors": [
+        "hidden",
+        "unlikely",
+        "unclear"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "apparent",
+      "topics": [
+        "p5-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-apparently",
+      "word": "apparently",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-02",
+      "sense": {
+        "vi": "hình như; theo như được biết",
+        "def_en": "used to say that something seems to be true based on what is known"
+      },
+      "phrase": {
+        "en": "apparently simple",
+        "vi": "có vẻ đơn giản"
+      },
+      "examples": [
+        {
+          "en": "Apparently, the meeting has been moved to Friday.",
+          "vi": "Theo như được biết, cuộc họp đã được chuyển sang thứ Sáu."
+        },
+        {
+          "en": "The task was apparently simple, but it required careful planning.",
+          "vi": "Nhiệm vụ có vẻ đơn giản nhưng cần được lên kế hoạch cẩn thận."
+        }
+      ],
+      "distractors": [
+        "certainly",
+        "secretly",
+        "rarely"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "apparently",
+      "topics": [
+        "p5-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-appeal",
+      "word": "appeal",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-02",
+      "sense": {
+        "vi": "sức hấp dẫn; sự thu hút",
+        "def_en": "the quality that makes something interesting or attractive"
+      },
+      "phrase": {
+        "en": "have wide appeal",
+        "vi": "có sức hấp dẫn rộng rãi"
+      },
+      "examples": [
+        {
+          "en": "The design has strong appeal for younger readers.",
+          "vi": "Thiết kế này rất thu hút độc giả trẻ."
+        },
+        {
+          "en": "The quiet location is part of the hotel's appeal.",
+          "vi": "Vị trí yên tĩnh là một phần sức hấp dẫn của khách sạn."
+        }
+      ],
+      "distractors": [
+        "disadvantage",
+        "failure",
+        "difficulty"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "appeal",
+      "topics": [
+        "p5-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-approach",
+      "word": "approach",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-02",
+      "sense": {
+        "vi": "cách tiếp cận; phương pháp",
+        "def_en": "a way of dealing with a person, problem, or situation"
+      },
+      "phrase": {
+        "en": "a practical approach",
+        "vi": "một cách tiếp cận thực tế"
+      },
+      "examples": [
+        {
+          "en": "We need a more practical approach to the problem.",
+          "vi": "Chúng ta cần một cách tiếp cận thực tế hơn đối với vấn đề."
+        },
+        {
+          "en": "Her approach to learning languages is based on daily practice.",
+          "vi": "Phương pháp học ngôn ngữ của cô ấy dựa trên việc luyện tập hằng ngày."
+        }
+      ],
+      "distractors": [
+        "result",
+        "accident",
+        "permission"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "approach",
+      "topics": [
+        "p5-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-appropriate",
+      "word": "appropriate",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-02",
+      "sense": {
+        "vi": "phù hợp; thích hợp",
+        "def_en": "suitable or right for a particular situation or purpose"
+      },
+      "phrase": {
+        "en": "appropriate for the occasion",
+        "vi": "phù hợp với dịp đó"
+      },
+      "examples": [
+        {
+          "en": "Please wear clothes that are appropriate for the event.",
+          "vi": "Vui lòng mặc trang phục phù hợp với sự kiện."
+        },
+        {
+          "en": "This example is appropriate for a beginner lesson.",
+          "vi": "Ví dụ này phù hợp với một bài học dành cho người mới bắt đầu."
+        }
+      ],
+      "distractors": [
+        "ordinary",
+        "distant",
+        "unnecessary"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "appropriate",
+      "topics": [
+        "p5-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-approval",
+      "word": "approval",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-02",
+      "sense": {
+        "vi": "sự chấp thuận; sự đồng ý",
+        "def_en": "official permission or a positive opinion about something"
+      },
+      "phrase": {
+        "en": "get approval",
+        "vi": "được chấp thuận"
+      },
+      "examples": [
+        {
+          "en": "The plan needs approval from the school principal.",
+          "vi": "Kế hoạch cần được hiệu trưởng nhà trường chấp thuận."
+        },
+        {
+          "en": "We received approval to use the meeting room.",
+          "vi": "Chúng tôi đã được chấp thuận sử dụng phòng họp."
+        }
+      ],
+      "distractors": [
+        "refusal",
+        "request",
+        "warning"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "approval",
+      "topics": [
+        "p5-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-approve",
+      "word": "approve",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-02",
+      "sense": {
+        "vi": "chấp thuận; tán thành",
+        "def_en": "to officially accept a plan or to think that something is good"
+      },
+      "phrase": {
+        "en": "approve a proposal",
+        "vi": "chấp thuận một đề xuất"
+      },
+      "examples": [
+        {
+          "en": "The manager approved the new schedule.",
+          "vi": "Người quản lý đã chấp thuận lịch trình mới."
+        },
+        {
+          "en": "Most members approve of the changes.",
+          "vi": "Hầu hết thành viên đều tán thành những thay đổi."
+        }
+      ],
+      "distractors": [
+        "reject",
+        "delay",
+        "question"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "approve",
+      "topics": [
+        "p5-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-arise",
+      "word": "arise",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-02",
+      "sense": {
+        "vi": "nảy sinh; xuất hiện",
+        "def_en": "to happen or begin to exist, especially as a problem or situation"
+      },
+      "phrase": {
+        "en": "problems arise",
+        "vi": "các vấn đề nảy sinh"
+      },
+      "examples": [
+        {
+          "en": "If any questions arise, please contact the support team.",
+          "vi": "Nếu có câu hỏi nào phát sinh, vui lòng liên hệ nhóm hỗ trợ."
+        },
+        {
+          "en": "A new opportunity may arise next month.",
+          "vi": "Một cơ hội mới có thể xuất hiện vào tháng tới."
+        }
+      ],
+      "distractors": [
+        "disappear",
+        "finish",
+        "settle"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "arise",
+      "topics": [
+        "p5-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-artificial",
+      "word": "artificial",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-02",
+      "sense": {
+        "vi": "nhân tạo; không tự nhiên",
+        "def_en": "made by people rather than occurring naturally"
+      },
+      "phrase": {
+        "en": "artificial light",
+        "vi": "ánh sáng nhân tạo"
+      },
+      "examples": [
+        {
+          "en": "The room uses artificial light during the evening.",
+          "vi": "Căn phòng sử dụng ánh sáng nhân tạo vào buổi tối."
+        },
+        {
+          "en": "Some artificial materials are designed to last for years.",
+          "vi": "Một số vật liệu nhân tạo được thiết kế để sử dụng trong nhiều năm."
+        }
+      ],
+      "distractors": [
+        "natural",
+        "original",
+        "organic"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "artificial",
+      "topics": [
+        "p5-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-artistic",
+      "word": "artistic",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-02",
+      "sense": {
+        "vi": "thuộc nghệ thuật; có tính nghệ thuật",
+        "def_en": "connected with art or showing skill and imagination in creating things"
+      },
+      "phrase": {
+        "en": "artistic talent",
+        "vi": "tài năng nghệ thuật"
+      },
+      "examples": [
+        {
+          "en": "The project gave students a chance to show their artistic skills.",
+          "vi": "Dự án tạo cơ hội cho học sinh thể hiện kỹ năng nghệ thuật."
+        },
+        {
+          "en": "The building has an unusual artistic design.",
+          "vi": "Tòa nhà có thiết kế nghệ thuật khác thường."
+        }
+      ],
+      "distractors": [
+        "technical",
+        "financial",
+        "scientific"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "artistic",
+      "topics": [
+        "p5-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ashamed",
+      "word": "ashamed",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-02",
+      "sense": {
+        "vi": "xấu hổ; hổ thẹn",
+        "def_en": "feeling embarrassed or guilty because of something you have done or failed to do"
+      },
+      "phrase": {
+        "en": "feel ashamed of",
+        "vi": "cảm thấy xấu hổ về"
+      },
+      "examples": [
+        {
+          "en": "He felt ashamed of forgetting his friend's birthday.",
+          "vi": "Anh ấy cảm thấy có lỗi vì quên sinh nhật bạn."
+        },
+        {
+          "en": "You should not feel ashamed of asking for help.",
+          "vi": "Bạn không nên cảm thấy xấu hổ khi nhờ giúp đỡ."
+        }
+      ],
+      "distractors": [
+        "proud",
+        "pleased",
+        "confident"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "ashamed",
+      "topics": [
+        "p5-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-aspect",
+      "word": "aspect",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-02",
+      "sense": {
+        "vi": "khía cạnh; phương diện",
+        "def_en": "one part or feature of a situation, idea, or subject"
+      },
+      "phrase": {
+        "en": "an important aspect",
+        "vi": "một khía cạnh quan trọng"
+      },
+      "examples": [
+        {
+          "en": "Cost is only one aspect of choosing a new computer.",
+          "vi": "Chi phí chỉ là một khía cạnh khi chọn máy tính mới."
+        },
+        {
+          "en": "The course covers every aspect of the topic.",
+          "vi": "Khóa học đề cập đến mọi khía cạnh của chủ đề."
+        }
+      ],
+      "distractors": [
+        "entirety",
+        "absence",
+        "outcome"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "aspect",
+      "topics": [
+        "p5-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-assess",
+      "word": "assess",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-02",
+      "sense": {
+        "vi": "đánh giá; thẩm định",
+        "def_en": "to consider something carefully and make a judgment about it"
+      },
+      "phrase": {
+        "en": "assess the situation",
+        "vi": "đánh giá tình hình"
+      },
+      "examples": [
+        {
+          "en": "Teachers assess students through projects and short tests.",
+          "vi": "Giáo viên đánh giá học sinh thông qua dự án và bài kiểm tra ngắn."
+        },
+        {
+          "en": "We need to assess the costs before making a decision.",
+          "vi": "Chúng ta cần đánh giá chi phí trước khi đưa ra quyết định."
+        }
+      ],
+      "distractors": [
+        "ignore",
+        "create",
+        "announce"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "assess",
+      "topics": [
+        "p5-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-assessment",
+      "word": "assessment",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-02",
+      "sense": {
+        "vi": "sự đánh giá; bài đánh giá",
+        "def_en": "the process of judging the quality, value, or ability of something"
+      },
+      "phrase": {
+        "en": "a careful assessment",
+        "vi": "một sự đánh giá cẩn thận"
+      },
+      "examples": [
+        {
+          "en": "The assessment showed that the new system was effective.",
+          "vi": "Kết quả đánh giá cho thấy hệ thống mới có hiệu quả."
+        },
+        {
+          "en": "Each student receives an assessment at the end of the course.",
+          "vi": "Mỗi học sinh nhận được một bản đánh giá vào cuối khóa học."
+        }
+      ],
+      "distractors": [
+        "assumption",
+        "instruction",
+        "celebration"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "assessment",
+      "topics": [
+        "p5-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-associate",
+      "word": "associate",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-02",
+      "sense": {
+        "vi": "liên kết; liên tưởng",
+        "def_en": "to connect someone or something with another person, idea, or event"
+      },
+      "phrase": {
+        "en": "associate a word with an image",
+        "vi": "liên kết một từ với một hình ảnh"
+      },
+      "examples": [
+        {
+          "en": "Many people associate this song with their childhood.",
+          "vi": "Nhiều người liên tưởng bài hát này với thời thơ ấu."
+        },
+        {
+          "en": "Try to associate each new word with a familiar situation.",
+          "vi": "Hãy thử liên kết mỗi từ mới với một tình huống quen thuộc."
+        }
+      ],
+      "distractors": [
+        "separate",
+        "remove",
+        "compare"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "associate",
+      "topics": [
+        "p5-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
