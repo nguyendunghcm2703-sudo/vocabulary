@@ -275,7 +275,7 @@
     {
       "id": "w-package",
       "word": "package",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-21",
@@ -295,6 +295,10 @@
         {
           "en": "Please write your address clearly on the package.",
           "vi": "Vui lòng viết địa chỉ rõ ràng trên gói hàng."
+        },
+        {
+          "en": "The shop packages its products carefully.",
+          "vi": "Cửa hàng đóng gói sản phẩm cẩn thận."
         }
       ],
       "distractors": [
