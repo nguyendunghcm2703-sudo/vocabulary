@@ -2695,7 +2695,41 @@
       },
       "file": "packs/p3-36.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-37",
+      "dot": 3,
+      "title_vi": "Thông tin, học tập và môi trường",
+      "title_en": "Information, Learning & Environment",
+      "words": [
+        "w-reach",
+        "w-react",
+        "w-realize",
+        "w-receive",
+        "w-recent",
+        "w-recently",
+        "w-reception",
+        "w-recipe",
+        "w-recognize",
+        "w-recommend",
+        "w-record",
+        "w-recording",
+        "w-recycle",
+        "w-reduce",
+        "w-refer",
+        "w-refuse",
+        "w-region",
+        "w-regular",
+        "w-relationship",
+        "w-remove"
+      ],
+      "theme": {
+        "h": 155,
+        "e": "📗"
+      },
+      "file": "packs/p3-37.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1459
+  "total_words": 1479
 }
