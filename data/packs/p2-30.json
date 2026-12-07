@@ -93,8 +93,8 @@
           "vi": "Tôi lập danh sách những thứ cần mua."
         },
         {
-          "en": "Please list the names in order.",
-          "vi": "Vui lòng liệt kê tên theo thứ tự."
+          "en": "The shopping list is on the table.",
+          "vi": "Danh sách mua sắm ở trên bàn."
         }
       ],
       "distractors": [
@@ -733,8 +733,8 @@
           "vi": "Vui lòng viết họ tên đầy đủ vào đây."
         },
         {
-          "en": "They named their dog Max.",
-          "vi": "Họ đặt tên cho chú chó là Max."
+          "en": "What's the name of this street?",
+          "vi": "Tên con phố này là gì?"
         }
       ],
       "distractors": [
