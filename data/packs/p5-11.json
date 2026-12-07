@@ -355,7 +355,7 @@
     {
       "id": "w-gain",
       "word": "gain",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-11",
@@ -375,6 +375,10 @@
         {
           "en": "She gained confidence after practising her presentation.",
           "vi": "Cô ấy trở nên tự tin hơn sau khi luyện tập bài thuyết trình."
+        },
+        {
+          "en": "The plan has several gains for local businesses.",
+          "vi": "Kế hoạch mang lại một số lợi ích cho các doanh nghiệp địa phương."
         }
       ],
       "distractors": [
@@ -555,7 +559,7 @@
     {
       "id": "w-grant",
       "word": "grant",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-11",
@@ -575,6 +579,10 @@
         {
           "en": "The council may grant funding to local projects.",
           "vi": "Hội đồng có thể cấp kinh phí cho các dự án địa phương."
+        },
+        {
+          "en": "The university gave the project a research grant.",
+          "vi": "Trường đại học cấp cho dự án một khoản tài trợ nghiên cứu."
         }
       ],
       "distractors": [
@@ -595,7 +603,7 @@
     {
       "id": "w-guarantee",
       "word": "guarantee",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-11",
@@ -615,6 +623,10 @@
         {
           "en": "The shop guarantees its products for two years.",
           "vi": "Cửa hàng bảo hành sản phẩm trong hai năm."
+        },
+        {
+          "en": "The shop offers a two-year guarantee.",
+          "vi": "Cửa hàng cung cấp chế độ bảo hành hai năm."
         }
       ],
       "distractors": [
@@ -635,7 +647,7 @@
     {
       "id": "w-handle",
       "word": "handle",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-11",
@@ -655,6 +667,10 @@
         {
           "en": "Can you handle the booking while I prepare the documents?",
           "vi": "Bạn có thể lo việc đặt chỗ trong khi tôi chuẩn bị tài liệu không?"
+        },
+        {
+          "en": "The door has a metal handle.",
+          "vi": "Cánh cửa có tay nắm bằng kim loại."
         }
       ],
       "distractors": [
