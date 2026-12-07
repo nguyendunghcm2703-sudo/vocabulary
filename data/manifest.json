@@ -3505,8 +3505,42 @@
       },
       "file": "packs/p4-12.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-13",
+      "dot": 4,
+      "title_vi": "Thiên nhiên, cảm xúc và cuộc sống",
+      "title_en": "Nature, Feelings & Everyday Life",
+      "words": [
+        "w-explode",
+        "w-explosion",
+        "w-fighting",
+        "w-fixed",
+        "w-flag",
+        "w-flood",
+        "w-flour",
+        "w-flow",
+        "w-fold",
+        "w-folk",
+        "w-force",
+        "w-forever",
+        "w-frame",
+        "w-freeze",
+        "w-frequently",
+        "w-friendship",
+        "w-frighten",
+        "w-frightened",
+        "w-frightening",
+        "w-frozen"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p4-13.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1933,
+  "total_words": 1953,
   "pack_count": 100
 }
