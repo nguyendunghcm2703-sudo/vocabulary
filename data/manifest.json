@@ -3641,8 +3641,42 @@
       },
       "file": "packs/p4-16.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-17",
+      "dot": 4,
+      "title_vi": "Ý định, con người và công việc",
+      "title_en": "Intentions, People & Work",
+      "words": [
+        "w-influence",
+        "w-ingredient",
+        "w-injure",
+        "w-injured",
+        "w-innocent",
+        "w-intelligence",
+        "w-intend",
+        "w-intention",
+        "w-invest",
+        "w-investigate",
+        "w-involved",
+        "w-iron",
+        "w-issue",
+        "w-journal",
+        "w-judge",
+        "w-keen",
+        "w-keyboard",
+        "w-kick",
+        "w-label",
+        "w-laboratory"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p4-17.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2013,
+  "total_words": 2033,
   "pack_count": 100
 }
