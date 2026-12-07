@@ -3165,8 +3165,42 @@
       },
       "file": "packs/p4-02.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-03",
+      "dot": 4,
+      "title_vi": "Nhận biết và ứng dụng",
+      "title_en": "Awareness & action",
+      "words": [
+        "w-arrival",
+        "w-assignment",
+        "w-assist",
+        "w-atmosphere",
+        "w-attach",
+        "w-attitude",
+        "w-attract",
+        "w-attraction",
+        "w-authority",
+        "w-aware",
+        "w-backwards",
+        "w-bake",
+        "w-balance",
+        "w-ban",
+        "w-base",
+        "w-basic",
+        "w-basis",
+        "w-battery",
+        "w-battle",
+        "w-beat"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p4-03.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1733,
+  "total_words": 1753,
   "pack_count": 100
 }
