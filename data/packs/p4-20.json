@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p4-20",
+    "dot": 4,
+    "title_vi": "Con người, nơi chốn và sự kiện",
+    "title_en": "People, Places & Events",
+    "words": [
+      "w-nail",
+      "w-narrative",
+      "w-nation",
+      "w-native",
+      "w-naturally",
+      "w-necessarily",
+      "w-needle",
+      "w-neighbourhood",
+      "w-net",
+      "w-nor",
+      "w-northern",
+      "w-obvious",
+      "w-obviously",
+      "w-occasion",
+      "w-occur",
+      "w-odd",
+      "w-official",
+      "w-old-fashioned",
+      "w-operation",
+      "w-organized"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-nail",
+      "word": "nail",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-20",
+      "sense": {
+        "vi": "móng tay; đinh",
+        "def_en": "a small hard part at the end of a finger or a thin metal pin used to join things"
+      },
+      "phrase": {
+        "en": "cut your nails",
+        "vi": "cắt móng tay"
+      },
+      "examples": [
+        {
+          "en": "She painted her nails a light blue colour.",
+          "vi": "Cô ấy sơn móng tay màu xanh nhạt."
+        },
+        {
+          "en": "He used a nail to hang the picture on the wall.",
+          "vi": "Anh ấy dùng một chiếc đinh để treo bức tranh lên tường."
+        }
+      ],
+      "distractors": [
+        "button",
+        "thread",
+        "brush"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "nail",
+      "topics": [
+        "p4-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-narrative",
+      "word": "narrative",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-20",
+      "sense": {
+        "vi": "câu chuyện; lời kể",
+        "def_en": "a description of events, especially in a story or report"
+      },
+      "phrase": {
+        "en": "a personal narrative",
+        "vi": "câu chuyện cá nhân"
+      },
+      "examples": [
+        {
+          "en": "The book has a simple narrative about friendship.",
+          "vi": "Cuốn sách có câu chuyện đơn giản về tình bạn."
+        },
+        {
+          "en": "The documentary presents the events through one person's narrative.",
+          "vi": "Bộ phim tài liệu trình bày sự việc qua lời kể của một người."
+        }
+      ],
+      "distractors": [
+        "instruction",
+        "argument",
+        "schedule"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "narrative",
+      "topics": [
+        "p4-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-nation",
+      "word": "nation",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-20",
+      "sense": {
+        "vi": "quốc gia; dân tộc",
+        "def_en": "a country and the people who live there"
+      },
+      "phrase": {
+        "en": "a developed nation",
+        "vi": "một quốc gia phát triển"
+      },
+      "examples": [
+        {
+          "en": "The nation celebrated its independence day.",
+          "vi": "Cả nước kỷ niệm ngày quốc khánh."
+        },
+        {
+          "en": "The team represented the whole nation at the competition.",
+          "vi": "Đội tuyển đại diện cho cả quốc gia tại cuộc thi."
+        }
+      ],
+      "distractors": [
+        "village",
+        "company",
+        "community"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "nation",
+      "topics": [
+        "p4-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-native",
+      "word": "native",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-20",
+      "sense": {
+        "vi": "bản địa; thuộc nơi sinh ra",
+        "def_en": "belonging to the place where a person was born or where a thing first existed"
+      },
+      "phrase": {
+        "en": "a native speaker",
+        "vi": "người bản ngữ"
+      },
+      "examples": [
+        {
+          "en": "She is a native speaker of Vietnamese.",
+          "vi": "Cô ấy là người nói tiếng Việt bản ngữ."
+        },
+        {
+          "en": "These plants are native to the region.",
+          "vi": "Những loài cây này có nguồn gốc bản địa ở khu vực này."
+        }
+      ],
+      "distractors": [
+        "foreign",
+        "modern",
+        "artificial"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "native",
+      "topics": [
+        "p4-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-naturally",
+      "word": "naturally",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-20",
+      "sense": {
+        "vi": "một cách tự nhiên; tất nhiên",
+        "def_en": "in a way that happens without being forced, or as might be expected"
+      },
+      "phrase": {
+        "en": "occur naturally",
+        "vi": "xảy ra tự nhiên"
+      },
+      "examples": [
+        {
+          "en": "Some people naturally learn languages at different speeds.",
+          "vi": "Một số người học ngôn ngữ với tốc độ khác nhau một cách tự nhiên."
+        },
+        {
+          "en": "Naturally, everyone wanted to see the final result.",
+          "vi": "Tất nhiên, ai cũng muốn xem kết quả cuối cùng."
+        }
+      ],
+      "distractors": [
+        "carefully",
+        "rarely",
+        "formally"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "naturally",
+      "topics": [
+        "p4-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-necessarily",
+      "word": "necessarily",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-20",
+      "sense": {
+        "vi": "nhất thiết; nhất định",
+        "def_en": "used to say that something is not always true or required"
+      },
+      "phrase": {
+        "en": "not necessarily",
+        "vi": "không nhất thiết"
+      },
+      "examples": [
+        {
+          "en": "A higher price does not necessarily mean better quality.",
+          "vi": "Giá cao hơn không nhất thiết có nghĩa là chất lượng tốt hơn."
+        },
+        {
+          "en": "You do not necessarily need a computer to learn English.",
+          "vi": "Bạn không nhất thiết cần máy tính để học tiếng Anh."
+        }
+      ],
+      "distractors": [
+        "certainly",
+        "completely",
+        "usually"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "necessarily",
+      "topics": [
+        "p4-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-needle",
+      "word": "needle",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-20",
+      "sense": {
+        "vi": "kim; cây kim",
+        "def_en": "a thin, sharp metal tool used for sewing"
+      },
+      "phrase": {
+        "en": "a sewing needle",
+        "vi": "kim khâu"
+      },
+      "examples": [
+        {
+          "en": "She used a needle and thread to repair the button.",
+          "vi": "Cô ấy dùng kim và chỉ để khâu lại chiếc cúc."
+        },
+        {
+          "en": "Be careful when you handle a sewing needle.",
+          "vi": "Hãy cẩn thận khi cầm kim khâu."
+        }
+      ],
+      "distractors": [
+        "scissors",
+        "hammer",
+        "ruler"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "needle",
+      "topics": [
+        "p4-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-neighbourhood",
+      "word": "neighbourhood",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-20",
+      "sense": {
+        "vi": "khu phố; khu dân cư",
+        "def_en": "the area of a town or city where people live"
+      },
+      "phrase": {
+        "en": "a quiet neighbourhood",
+        "vi": "khu phố yên tĩnh"
+      },
+      "examples": [
+        {
+          "en": "There is a small park in our neighbourhood.",
+          "vi": "Có một công viên nhỏ trong khu phố của chúng tôi."
+        },
+        {
+          "en": "The neighbourhood has several cafés and shops.",
+          "vi": "Khu dân cư có vài quán cà phê và cửa hàng."
+        }
+      ],
+      "distractors": [
+        "countryside",
+        "continent",
+        "building"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "neighbourhood",
+      "topics": [
+        "p4-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-net",
+      "word": "net",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-20",
+      "sense": {
+        "vi": "lưới; mạng lưới",
+        "def_en": "material made from threads joined together with spaces between them"
+      },
+      "phrase": {
+        "en": "a fishing net",
+        "vi": "lưới đánh cá"
+      },
+      "examples": [
+        {
+          "en": "The ball hit the net during the match.",
+          "vi": "Quả bóng chạm vào lưới trong trận đấu."
+        },
+        {
+          "en": "They used a net to catch fish in the lake.",
+          "vi": "Họ dùng lưới để bắt cá trong hồ."
+        }
+      ],
+      "distractors": [
+        "rope",
+        "blanket",
+        "sheet"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "net",
+      "topics": [
+        "p4-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-nor",
+      "word": "nor",
+      "pos": "conj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-20",
+      "sense": {
+        "vi": "cũng không; và cũng không",
+        "def_en": "used after neither or a negative statement to introduce another negative idea"
+      },
+      "phrase": {
+        "en": "neither ... nor ...",
+        "vi": "không ... cũng không ..."
+      },
+      "examples": [
+        {
+          "en": "She speaks neither French nor German.",
+          "vi": "Cô ấy không nói tiếng Pháp cũng không nói tiếng Đức."
+        },
+        {
+          "en": "He did not call, nor did he send a message.",
+          "vi": "Anh ấy không gọi điện cũng không gửi tin nhắn."
+        }
+      ],
+      "distractors": [
+        "although",
+        "because",
+        "unless"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "nor",
+      "topics": [
+        "p4-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-northern",
+      "word": "northern",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-20",
+      "sense": {
+        "vi": "thuộc phía bắc; ở miền bắc",
+        "def_en": "in or related to the north part of a place"
+      },
+      "phrase": {
+        "en": "northern Europe",
+        "vi": "Bắc Âu"
+      },
+      "examples": [
+        {
+          "en": "They travelled through northern Italy by train.",
+          "vi": "Họ đi tàu xuyên qua miền bắc nước Ý."
+        },
+        {
+          "en": "Northern parts of the country are often colder.",
+          "vi": "Các vùng phía bắc đất nước thường lạnh hơn."
+        }
+      ],
+      "distractors": [
+        "southern",
+        "central",
+        "coastal"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "northern",
+      "topics": [
+        "p4-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-obvious",
+      "word": "obvious",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-20",
+      "sense": {
+        "vi": "rõ ràng; hiển nhiên",
+        "def_en": "easy to see, understand or recognize"
+      },
+      "phrase": {
+        "en": "an obvious reason",
+        "vi": "một lý do rõ ràng"
+      },
+      "examples": [
+        {
+          "en": "It was obvious that she had practised a lot.",
+          "vi": "Rõ ràng là cô ấy đã luyện tập rất nhiều."
+        },
+        {
+          "en": "The mistake is obvious once you check the figures.",
+          "vi": "Sai sót trở nên rõ ràng khi bạn kiểm tra các con số."
+        }
+      ],
+      "distractors": [
+        "hidden",
+        "uncertain",
+        "complicated"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "obvious",
+      "topics": [
+        "p4-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-obviously",
+      "word": "obviously",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-20",
+      "sense": {
+        "vi": "rõ ràng; hiển nhiên",
+        "def_en": "in a way that is easy to see or understand"
+      },
+      "phrase": {
+        "en": "obviously important",
+        "vi": "rõ ràng là quan trọng"
+      },
+      "examples": [
+        {
+          "en": "Obviously, we need more time to finish the task.",
+          "vi": "Rõ ràng chúng ta cần thêm thời gian để hoàn thành nhiệm vụ."
+        },
+        {
+          "en": "He was obviously pleased with the result.",
+          "vi": "Rõ ràng anh ấy hài lòng với kết quả."
+        }
+      ],
+      "distractors": [
+        "secretly",
+        "possibly",
+        "rarely"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "obviously",
+      "topics": [
+        "p4-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-occasion",
+      "word": "occasion",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-20",
+      "sense": {
+        "vi": "dịp; sự kiện đặc biệt",
+        "def_en": "a particular time when something happens, especially a special event"
+      },
+      "phrase": {
+        "en": "on a special occasion",
+        "vi": "vào một dịp đặc biệt"
+      },
+      "examples": [
+        {
+          "en": "We wear traditional clothes on this occasion.",
+          "vi": "Chúng tôi mặc trang phục truyền thống vào dịp này."
+        },
+        {
+          "en": "It was the first occasion that the whole family had met.",
+          "vi": "Đó là lần đầu cả gia đình gặp mặt."
+        }
+      ],
+      "distractors": [
+        "location",
+        "method",
+        "direction"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "occasion",
+      "topics": [
+        "p4-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-occur",
+      "word": "occur",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-20",
+      "sense": {
+        "vi": "xảy ra; xuất hiện",
+        "def_en": "to happen, especially without being planned"
+      },
+      "phrase": {
+        "en": "occur frequently",
+        "vi": "xảy ra thường xuyên"
+      },
+      "examples": [
+        {
+          "en": "The meeting will occur at the same time next week.",
+          "vi": "Cuộc họp sẽ diễn ra vào cùng thời điểm tuần tới."
+        },
+        {
+          "en": "Small changes can occur over time.",
+          "vi": "Những thay đổi nhỏ có thể xảy ra theo thời gian."
+        }
+      ],
+      "distractors": [
+        "prevent",
+        "avoid",
+        "belong"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "occur",
+      "topics": [
+        "p4-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-odd",
+      "word": "odd",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-20",
+      "sense": {
+        "vi": "lạ; kỳ quặc; không bình thường",
+        "def_en": "different from what is usual or expected"
+      },
+      "phrase": {
+        "en": "an odd noise",
+        "vi": "một âm thanh lạ"
+      },
+      "examples": [
+        {
+          "en": "I heard an odd noise outside the window.",
+          "vi": "Tôi nghe thấy một âm thanh lạ bên ngoài cửa sổ."
+        },
+        {
+          "en": "There was something odd about the way he answered.",
+          "vi": "Có điều gì đó kỳ lạ trong cách anh ấy trả lời."
+        }
+      ],
+      "distractors": [
+        "ordinary",
+        "familiar",
+        "regular"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "odd",
+      "topics": [
+        "p4-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-official",
+      "word": "official",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-20",
+      "sense": {
+        "vi": "chính thức; thuộc cơ quan có thẩm quyền",
+        "def_en": "approved by an organization or authority"
+      },
+      "phrase": {
+        "en": "an official announcement",
+        "vi": "thông báo chính thức"
+      },
+      "examples": [
+        {
+          "en": "The school made an official announcement yesterday.",
+          "vi": "Nhà trường đã đưa ra thông báo chính thức hôm qua."
+        },
+        {
+          "en": "You can find the official information on the website.",
+          "vi": "Bạn có thể tìm thông tin chính thức trên trang web."
+        }
+      ],
+      "distractors": [
+        "informal",
+        "personal",
+        "private"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "official",
+      "topics": [
+        "p4-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-old-fashioned",
+      "word": "old-fashioned",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-20",
+      "sense": {
+        "vi": "lỗi thời; kiểu cũ",
+        "def_en": "not modern; belonging to an earlier time"
+      },
+      "phrase": {
+        "en": "old-fashioned ideas",
+        "vi": "những ý tưởng lỗi thời"
+      },
+      "examples": [
+        {
+          "en": "My grandfather prefers old-fashioned phones.",
+          "vi": "Ông tôi thích những chiếc điện thoại kiểu cũ."
+        },
+        {
+          "en": "The café has old-fashioned furniture and decorations.",
+          "vi": "Quán cà phê có đồ nội thất và cách trang trí kiểu xưa."
+        }
+      ],
+      "distractors": [
+        "modern",
+        "recent",
+        "advanced"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "old-fashioned",
+      "topics": [
+        "p4-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-operation",
+      "word": "operation",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-20",
+      "sense": {
+        "vi": "hoạt động; ca phẫu thuật",
+        "def_en": "an organized activity or process; a medical procedure performed by doctors"
+      },
+      "phrase": {
+        "en": "a successful operation",
+        "vi": "một ca phẫu thuật thành công"
+      },
+      "examples": [
+        {
+          "en": "The operation of the new system is quite simple.",
+          "vi": "Việc vận hành hệ thống mới khá đơn giản."
+        },
+        {
+          "en": "The doctor explained the operation to the patient.",
+          "vi": "Bác sĩ giải thích về ca phẫu thuật cho bệnh nhân."
+        }
+      ],
+      "distractors": [
+        "holiday",
+        "invitation",
+        "conversation"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "operation",
+      "topics": [
+        "p4-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-organized",
+      "word": "organized",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-20",
+      "sense": {
+        "vi": "ngăn nắp; được tổ chức tốt",
+        "def_en": "arranged in a clear and effective way"
+      },
+      "phrase": {
+        "en": "a well-organized event",
+        "vi": "một sự kiện được tổ chức tốt"
+      },
+      "examples": [
+        {
+          "en": "The notes are organized by topic.",
+          "vi": "Các ghi chú được sắp xếp theo chủ đề."
+        },
+        {
+          "en": "She is very organized and always plans her week.",
+          "vi": "Cô ấy rất ngăn nắp và luôn lên kế hoạch cho tuần của mình."
+        }
+      ],
+      "distractors": [
+        "careless",
+        "confused",
+        "untidy"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "organized",
+      "topics": [
+        "p4-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
