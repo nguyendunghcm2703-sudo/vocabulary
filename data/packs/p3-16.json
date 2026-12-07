@@ -41,16 +41,16 @@
       "pack": "p3-16",
       "sense": {
         "vi": "mã; mật mã; bộ quy tắc",
-        "def_en": "a system of words, letters or numbers used to send messages or identify something"
+        "def_en": "a system of words, letters or numbers used to communicate or identify something, or instructions written for a computer"
       },
       "phrase": {
-        "en": "write a code",
-        "vi": "viết mã"
+        "en": "computer code",
+        "vi": "mã máy tính"
       },
       "examples": [
         {
-          "en": "The programmer wrote a short code for the website.",
-          "vi": "Lập trình viên viết một đoạn mã ngắn cho trang web."
+          "en": "The programmer wrote some code for the website.",
+          "vi": "Lập trình viên đã viết một đoạn mã cho trang web."
         },
         {
           "en": "You need a code to open the door.",
