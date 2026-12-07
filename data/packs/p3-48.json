@@ -109,7 +109,7 @@
     {
       "id": "w-wish",
       "word": "wish",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-48",
@@ -129,6 +129,10 @@
         {
           "en": "She wishes she had more time to read.",
           "vi": "Cô ấy ước mình có nhiều thời gian đọc sách hơn."
+        },
+        {
+          "en": "Best wishes for your new job!",
+          "vi": "Chúc bạn mọi điều tốt đẹp trong công việc mới!"
         }
       ],
       "distractors": [
@@ -309,7 +313,7 @@
     {
       "id": "w-worry",
       "word": "worry",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-48",
@@ -329,6 +333,10 @@
         {
           "en": "I worry when my bus is late.",
           "vi": "Tôi lo lắng khi xe buýt đến trễ."
+        },
+        {
+          "en": "Her main worry was the cost of the trip.",
+          "vi": "Điều cô ấy lo lắng nhất là chi phí chuyến đi."
         }
       ],
       "distractors": [
@@ -349,7 +357,7 @@
     {
       "id": "w-worse",
       "word": "worse",
-      "pos": "adj.",
+      "pos": "adj./adv./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-48",
@@ -369,6 +377,10 @@
         {
           "en": "This road is worse than the other one.",
           "vi": "Con đường này tệ hơn con đường kia."
+        },
+        {
+          "en": "The second option is worse than the first.",
+          "vi": "Lựa chọn thứ hai tệ hơn lựa chọn đầu tiên."
         }
       ],
       "distractors": [
@@ -389,7 +401,7 @@
     {
       "id": "w-worst",
       "word": "worst",
-      "pos": "adj.",
+      "pos": "adj./adv./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-48",
@@ -409,6 +421,10 @@
         {
           "en": "This is the worst traffic I have seen here.",
           "vi": "Đây là tình trạng giao thông tệ nhất tôi từng thấy ở đây."
+        },
+        {
+          "en": "Of the three routes, this one works worst in heavy traffic.",
+          "vi": "Trong ba tuyến đường, tuyến này hoạt động kém nhất khi giao thông đông đúc."
         }
       ],
       "distractors": [
@@ -469,7 +485,7 @@
     {
       "id": "w-yet",
       "word": "yet",
-      "pos": "adv.",
+      "pos": "adv./conj.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-48",
@@ -489,6 +505,10 @@
         {
           "en": "Have you decided where to go yet?",
           "vi": "Bạn đã quyết định đi đâu chưa?"
+        },
+        {
+          "en": "She is young, yet very experienced.",
+          "vi": "Cô ấy còn trẻ nhưng lại rất giàu kinh nghiệm."
         }
       ],
       "distractors": [
