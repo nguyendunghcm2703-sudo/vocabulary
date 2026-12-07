@@ -98,9 +98,9 @@
         }
       ],
       "distractors": [
-        "natural",
-        "wooden",
-        "digital"
+        "person",
+        "animal",
+        "machine"
       ],
       "status": "draft",
       "icon": "📗",
@@ -298,9 +298,9 @@
         }
       ],
       "distractors": [
-        "health",
-        "fitness",
-        "strength"
+        "disease",
+        "condition",
+        "health"
       ],
       "status": "draft",
       "icon": "📗",
@@ -338,9 +338,9 @@
         }
       ],
       "distractors": [
-        "sound",
-        "smell",
-        "voice"
+        "picture",
+        "photograph",
+        "photo"
       ],
       "status": "draft",
       "icon": "📗",
@@ -698,9 +698,9 @@
         }
       ],
       "distractors": [
-        "hobby",
-        "holiday",
-        "household"
+        "business",
+        "manufacturing",
+        "commerce"
       ],
       "status": "draft",
       "icon": "📗",
