@@ -178,9 +178,9 @@
         }
       ],
       "distractors": [
-        "island",
-        "single",
-        "separation"
+        "connection",
+        "system",
+        "web"
       ],
       "status": "draft",
       "icon": "📗",
@@ -538,9 +538,9 @@
         }
       ],
       "distractors": [
-        "berry",
-        "leaf",
-        "root"
+        "seed",
+        "kernel",
+        "bean"
       ],
       "status": "draft",
       "icon": "📗",
@@ -778,9 +778,9 @@
         }
       ],
       "distractors": [
-        "problem",
-        "obstacle",
-        "difficulty"
+        "chance",
+        "possibility",
+        "occasion"
       ],
       "status": "draft",
       "icon": "📗",
@@ -818,9 +818,9 @@
         }
       ],
       "distractors": [
-        "requirement",
-        "rule",
-        "certainty"
+        "choice",
+        "alternative",
+        "possibility"
       ],
       "status": "draft",
       "icon": "📗",
