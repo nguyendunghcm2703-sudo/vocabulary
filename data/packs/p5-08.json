@@ -75,7 +75,7 @@
     {
       "id": "w-collapse",
       "word": "collapse",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-08",
@@ -95,6 +95,10 @@
         {
           "en": "Several small businesses collapsed during the difficult period.",
           "vi": "Một số doanh nghiệp nhỏ đã sụp đổ trong giai đoạn khó khăn."
+        },
+        {
+          "en": "The building collapsed after the storm.",
+          "vi": "Tòa nhà sụp đổ sau cơn bão."
         }
       ],
       "distractors": [
@@ -115,7 +119,7 @@
     {
       "id": "w-command",
       "word": "command",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-08",
@@ -135,6 +139,10 @@
         {
           "en": "The teacher gave a clear command to the class.",
           "vi": "Giáo viên đưa ra một chỉ dẫn rõ ràng cho cả lớp."
+        },
+        {
+          "en": "The officer commanded the group to stop.",
+          "vi": "Viên sĩ quan ra lệnh cho nhóm dừng lại."
         }
       ],
       "distractors": [
@@ -155,7 +163,7 @@
     {
       "id": "w-crash",
       "word": "crash",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-08",
@@ -175,6 +183,10 @@
         {
           "en": "The app sometimes crashes when I open a large file.",
           "vi": "Ứng dụng đôi khi bị sập khi tôi mở một tệp lớn."
+        },
+        {
+          "en": "The computer crashed during the update.",
+          "vi": "Máy tính bị treo trong lúc cập nhật."
         }
       ],
       "distractors": [
@@ -195,7 +207,7 @@
     {
       "id": "w-cure",
       "word": "cure",
-      "pos": "n.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-08",
@@ -215,6 +227,10 @@
         {
           "en": "There is no simple cure for this problem.",
           "vi": "Không có cách khắc phục đơn giản cho vấn đề này."
+        },
+        {
+          "en": "The treatment cured the infection.",
+          "vi": "Phương pháp điều trị đã chữa khỏi bệnh nhiễm trùng."
         }
       ],
       "distractors": [
@@ -235,7 +251,7 @@
     {
       "id": "w-desire",
       "word": "desire",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-08",
@@ -255,6 +271,10 @@
         {
           "en": "His desire for knowledge keeps him reading every day.",
           "vi": "Mong muốn hiểu biết khiến anh ấy đọc sách mỗi ngày."
+        },
+        {
+          "en": "He desires a more peaceful life.",
+          "vi": "Anh ấy mong muốn một cuộc sống yên bình hơn."
         }
       ],
       "distractors": [
@@ -515,7 +535,7 @@
     {
       "id": "w-display",
       "word": "display",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-08",
@@ -535,6 +555,10 @@
         {
           "en": "The museum will display local artists' work this month.",
           "vi": "Bảo tàng sẽ trưng bày tác phẩm của các nghệ sĩ địa phương trong tháng này."
+        },
+        {
+          "en": "The museum has a display of local art.",
+          "vi": "Bảo tàng có một khu trưng bày nghệ thuật địa phương."
         }
       ],
       "distractors": [
