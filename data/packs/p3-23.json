@@ -262,9 +262,9 @@
         }
       ],
       "distractors": [
-        "belong",
-        "weigh",
-        "cost"
+        "suit",
+        "match",
+        "belong"
       ],
       "status": "draft",
       "icon": "📗",
