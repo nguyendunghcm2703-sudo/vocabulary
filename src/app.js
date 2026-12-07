@@ -22,7 +22,7 @@ const D={
 'Làm bài kiểm tra':'Take the test',
 'Hoặc tự chọn mức':'Or pick a level',
 'Bỏ qua, học từ đầu':'Skip, start from the beginning',
-'Bản tạm có 137 từ A1. Chọn mức chỉ để gợi ý nơi bắt đầu: không từ nào bị đánh dấu là đã biết, bạn vẫn học được mọi từ.':'This draft has 137 A1 words. Your level only suggests where to start: no word is marked as known, and you can study any word.',
+'Bạn có thể bắt đầu từ mức phù hợp. Mức này chỉ gợi ý nơi bắt đầu, không đánh dấu từ nào là đã biết.':'Choose a suitable starting level. It only suggests where to begin; it does not mark any word as known.',
 'Bắt đầu':'Start',
 'Đề xuất':'Suggested',
 'Hôm nay':'Today',
@@ -38,7 +38,7 @@ const D={
 'Học gói này':'Learn this pack',
 'Kiểm tra lại 10 từ':'Re-check 10 words',
 'Bản đồ từ vựng':'Vocabulary map',
-'Màu theo tốc độ trả lời của bạn, không chỉ đúng hay sai. Lô thử mới có 137 trong 3000 từ.':'Colour shows how fast you answer, not just right or wrong. This trial batch has only 137 of 3000 words.',
+'Màu thể hiện tốc độ phản xạ của bạn trên toàn bộ 3.000 mục từ.':'Colours show your recall speed across all 3,000 entries.',
 'Các gói':'Packs',
 'Tự phát âm khi luyện nghe':'Auto-play pronunciation in listening',
 'Thử lịch ôn: tua thời gian để thấy thẻ đến hạn.':'Test the schedule: skip ahead to make cards due.',
@@ -369,7 +369,7 @@ function onboarding(){
   <div class="lbl" style="margin:18px 0 0">Hoặc tự chọn mức</div>
   ${[['A1',t('Mới bắt đầu','Beginner'),'#e1f3ea','#1b6644'],['A2',t('Cơ bản','Basic'),'#e3effc','#1a4f8c'],['B1',t('Trung cấp','Intermediate'),'#fdebd9','#8f3a0b'],['B2',t('Khá','Upper-intermediate'),'#efe6fb','#5a3299']].map(l=>`<button class="lv" data-a="lvl" data-v="${l[0]}"><b style="background:${l[2]};color:${l[3]}">${l[0]}</b><span style="font-weight:700;font-size:16px">${l[1]}</span></button>`).join('')}
   <button class="btn g" data-a="lvl" data-v="skip" style="width:100%;margin-top:10px">Bỏ qua, học từ đầu</button>
-  <p class="note" style="margin-top:14px">Bản tạm có 137 từ A1. Chọn mức chỉ để gợi ý nơi bắt đầu: không từ nào bị đánh dấu là đã biết, bạn vẫn học được mọi từ.</p>`;
+  <p class="note" style="margin-top:14px">Bạn có thể bắt đầu từ mức phù hợp. Mức này chỉ gợi ý nơi bắt đầu, không đánh dấu từ nào là đã biết.</p>`;
 }
 function renderTab(tab){
   stopN();P=null;theme(null);fx(null);S.tab=tab;
@@ -385,7 +385,7 @@ function learnCard(np){
   <div class="ser" style="font-size:25px;font-weight:700;line-height:1.15;margin-top:3px">${esc(pt(np))}</div></div></div>
   <div style="font-size:14.5px;margin:8px 0 2px">${np.words.filter(i=>!S.learned[i]).length}${t(' từ mới: ',' new words: ')}${np.words.slice(0,6).map(i=>esc(W[i].word)).join(', ')}…</div>
   <button class="btn w" data-a="learn" data-v="${np.id}" style="width:100%;margin-top:10px">${t('Học gói này','Learn this pack')}</button></div>`;
-  return `<div class="card"><b>${t('Bạn đã học hết các gói hiện có.','You have learned every available pack.')}</b><div class="note">${t('Bản tạm mới có 137 từ.','This draft only has 137 words.')}</div></div>`;
+  return `<div class="card"><b>${t('Bạn đã học hết các gói hiện có.','You have learned every available pack.')}</b><div class="note">${t('Hãy tiếp tục ôn tập để củng cố những từ đã học.','Keep reviewing to strengthen the words you have learned.')}</div></div>`;
 }
 function homeBody(){
   const li=learnedIds(),due=dueCount(),np=nextPack(),tot=DATA.words.length;
@@ -409,7 +409,7 @@ function homeBody(){
   <div class="card" style="margin-top:12px"><div class="row"><div class="ser sp" style="font-size:19px;font-weight:700">${t('Bản đồ từ vựng','Vocabulary map')}</div><div class="note">${li.length}/${tot} ${t('từ','words')}</div></div>
   <div class="map">${DATA.packs.flatMap(p=>p.words).map(i=>`<i title="${esc(W[i].word)}" style="background:${COL[st(i)]}"></i>`).join('')}</div>
   <div class="leg">${['instant','ok','slow','learning','new'].map(k=>`<span><b style="background:${COL[k]}"></b>${nm(k)} ${counts[k]||0}</span>`).join('')}</div>
-  <p class="note" style="margin:8px 0 0">${t('Màu theo tốc độ trả lời của bạn, không chỉ đúng hay sai. Lô thử mới có 137 trong 3000 từ.','Colour shows how fast you answer, not just right or wrong. This trial batch has only 137 of 3000 words.')}</p></div>
+  <p class="note" style="margin:8px 0 0">${t('Màu thể hiện tốc độ phản xạ của bạn trên toàn bộ 3.000 mục từ.','Colours show your recall speed across all 3,000 entries.')}</p></div>
   <div class="card" style="margin-top:12px"><div class="lbl">${t('Ngôn ngữ học','Study language')}</div>
   <div class="seg" role="group">${['vi','bal','en'].map(k=>`<button data-a="lm" data-v="${k}" aria-pressed="${S.lm===k}" class="${S.lm===k?'on':''}">${lmn[k][EN()?1:0]}</button>`).join('')}</div>
   <p class="note" style="margin:6px 0 10px">${S.lm==='vi'?t('Nghĩa tiếng Việt, bản dịch luôn hiện.','Vietnamese meanings and translations always shown.'):S.lm==='bal'?t('Định nghĩa tiếng Anh trước, tiếng Việt hiện cùng ở phần học. Khi luyện, gợi ý tiếng Việt chỉ hiện khi bạn bấm.','English definitions first; Vietnamese shown alongside while learning. In practice, Vietnamese hints appear only on request.'):t('Toàn bộ bằng tiếng Anh, không có tiếng Việt.','Everything in English, no Vietnamese.')} ${t('Đổi chế độ không làm mất tiến độ.','Changing this never resets progress.')}</p>
@@ -442,7 +442,7 @@ function learnBody(){
   <div class="row" style="margin-top:10px;font-size:13.5px"><span>${t('Từ mới hôm nay','New today')}: ${dn}/${G}</span></div><div class="bar" style="margin-top:6px;background:rgba(255,255,255,.28)"><div style="width:${Math.min(100,dn/G*100)}%;background:#fff"></div></div>
   <button class="btn w" data-a="learn" data-v="${np.id}" style="width:100%;margin-top:12px">${t('Học bài này','Start this lesson')}</button>
   ${due?`<button class="btn g" data-a="tab" data-v="review" style="width:100%;margin-top:4px;color:#fff">${t('Có '+due+' thẻ cần ôn ›','You have '+due+' cards to review ›')}</button>`:''}</div>`
-  :`<div class="card"><b>${t('Bạn đã học hết các gói hiện có.','You have learned every available pack.')}</b><div class="note">${t('Bản tạm mới có 137 từ.','This draft only has 137 words.')}</div></div>`;
+  :`<div class="card"><b>${t('Bạn đã học hết các gói hiện có.','You have learned every available pack.')}</b><div class="note">${t('Hãy tiếp tục ôn tập để củng cố những từ đã học.','Keep reviewing to strengthen the words you have learned.')}</div></div>`;
   const prog=`<div class="card"><div class="ser" style="font-size:19px;font-weight:700">${t('Bạn đang học đến đâu','Where you are')}</div>
   <div class="row" style="margin-top:10px"><div class="bar sp"><div style="width:${li.length/tot*100}%"></div></div><b class="note">${li.length}/${tot}</b></div>
   <p class="note" style="margin:8px 0 10px">${t('Đã gặp '+li.length+' trong '+tot+' từ, '+ps.filter(p=>packInfo(p).state==='done').length+'/'+ps.length+' gói đã học xong.','Met '+li.length+' of '+tot+' words, '+ps.filter(p=>packInfo(p).state==='done').length+'/'+ps.length+' packs finished.')}</p>
