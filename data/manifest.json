@@ -4185,8 +4185,42 @@
       },
       "file": "packs/p4-32.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-33",
+      "dot": 4,
+      "title_vi": "Giá trị, lựa chọn và cộng đồng",
+      "title_en": "Value, choices & community",
+      "words": [
+        "w-union",
+        "w-unpleasant",
+        "w-update",
+        "w-upset",
+        "w-used",
+        "w-valuable",
+        "w-value",
+        "w-various",
+        "w-version",
+        "w-viewer",
+        "w-volunteer",
+        "w-vote",
+        "w-warn",
+        "w-warning",
+        "w-waste",
+        "w-weigh",
+        "w-western",
+        "w-whatever",
+        "w-whenever",
+        "w-whether"
+      ],
+      "theme": {
+        "h": 235,
+        "e": "📗"
+      },
+      "file": "packs/p4-33.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2334,
+  "total_words": 2354,
   "pack_count": 100
 }
