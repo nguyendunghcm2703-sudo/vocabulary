@@ -1,0 +1,590 @@
+{
+  "pack": {
+    "id": "p3-48",
+    "dot": 3,
+    "title_vi": "Tự nhiên, cảm xúc và những từ cuối A2",
+    "title_en": "Nature, Feelings & Final A2 Words",
+    "words": [
+      "w-wind",
+      "w-winner",
+      "w-wish",
+      "w-wood",
+      "w-wooden",
+      "w-working",
+      "w-worried",
+      "w-worry",
+      "w-worse",
+      "w-worst",
+      "w-wow",
+      "w-yet",
+      "w-yours",
+      "w-zero"
+    ],
+    "theme": {
+      "h": 225,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-wind",
+      "word": "wind",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-48",
+      "sense": {
+        "vi": "gió",
+        "def_en": "air that moves naturally across the earth"
+      },
+      "phrase": {
+        "en": "strong wind",
+        "vi": "gió mạnh"
+      },
+      "examples": [
+        {
+          "en": "The wind was very cold this morning.",
+          "vi": "Sáng nay gió rất lạnh."
+        },
+        {
+          "en": "The wind moved the leaves across the road.",
+          "vi": "Gió thổi lá bay qua đường."
+        }
+      ],
+      "distractors": [
+        "rain",
+        "fog",
+        "heat"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "wind",
+      "topics": [
+        "p3-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-winner",
+      "word": "winner",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-48",
+      "sense": {
+        "vi": "người chiến thắng",
+        "def_en": "a person or team that wins a competition"
+      },
+      "phrase": {
+        "en": "the winner of the match",
+        "vi": "người thắng trận đấu"
+      },
+      "examples": [
+        {
+          "en": "The winner received a small prize.",
+          "vi": "Người chiến thắng nhận được một phần thưởng nhỏ."
+        },
+        {
+          "en": "Everyone congratulated the winner.",
+          "vi": "Mọi người chúc mừng người chiến thắng."
+        }
+      ],
+      "distractors": [
+        "loser",
+        "referee",
+        "spectator"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "winner",
+      "topics": [
+        "p3-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wish",
+      "word": "wish",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-48",
+      "sense": {
+        "vi": "ước; mong muốn",
+        "def_en": "to want something to happen or to be true"
+      },
+      "phrase": {
+        "en": "wish someone luck",
+        "vi": "chúc ai may mắn"
+      },
+      "examples": [
+        {
+          "en": "I wish you good luck in your exam.",
+          "vi": "Tôi chúc bạn may mắn trong kỳ thi."
+        },
+        {
+          "en": "She wishes she had more time to read.",
+          "vi": "Cô ấy ước mình có nhiều thời gian đọc sách hơn."
+        }
+      ],
+      "distractors": [
+        "refuse",
+        "forget",
+        "avoid"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "wish",
+      "topics": [
+        "p3-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wood",
+      "word": "wood",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-48",
+      "sense": {
+        "vi": "gỗ",
+        "def_en": "the hard material that forms the main part of a tree"
+      },
+      "phrase": {
+        "en": "a piece of wood",
+        "vi": "một miếng gỗ"
+      },
+      "examples": [
+        {
+          "en": "The table is made of wood.",
+          "vi": "Chiếc bàn được làm bằng gỗ."
+        },
+        {
+          "en": "We collected some wood for the fire.",
+          "vi": "Chúng tôi gom một ít củi cho đống lửa."
+        }
+      ],
+      "distractors": [
+        "metal",
+        "glass",
+        "plastic"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "wood",
+      "topics": [
+        "p3-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wooden",
+      "word": "wooden",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-48",
+      "sense": {
+        "vi": "bằng gỗ",
+        "def_en": "made of wood"
+      },
+      "phrase": {
+        "en": "a wooden chair",
+        "vi": "ghế gỗ"
+      },
+      "examples": [
+        {
+          "en": "There is a wooden bridge over the stream.",
+          "vi": "Có một cây cầu gỗ bắc qua con suối."
+        },
+        {
+          "en": "He put the books on a wooden shelf.",
+          "vi": "Anh ấy đặt sách lên kệ gỗ."
+        }
+      ],
+      "distractors": [
+        "metal",
+        "silk",
+        "rubber"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "wooden",
+      "topics": [
+        "p3-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-working",
+      "word": "working",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-48",
+      "sense": {
+        "vi": "đang hoạt động; có việc làm",
+        "def_en": "doing a job, or functioning correctly"
+      },
+      "phrase": {
+        "en": "working conditions",
+        "vi": "điều kiện làm việc"
+      },
+      "examples": [
+        {
+          "en": "The lift is working again.",
+          "vi": "Thang máy đã hoạt động trở lại."
+        },
+        {
+          "en": "The company offers good working conditions.",
+          "vi": "Công ty có điều kiện làm việc tốt."
+        }
+      ],
+      "distractors": [
+        "broken",
+        "sleeping",
+        "missing"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "working",
+      "topics": [
+        "p3-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-worried",
+      "word": "worried",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-48",
+      "sense": {
+        "vi": "lo lắng",
+        "def_en": "feeling unhappy because you think something bad may happen"
+      },
+      "phrase": {
+        "en": "be worried about",
+        "vi": "lo lắng về"
+      },
+      "examples": [
+        {
+          "en": "My parents were worried about the weather.",
+          "vi": "Bố mẹ tôi lo lắng về thời tiết."
+        },
+        {
+          "en": "She looked worried before the interview.",
+          "vi": "Cô ấy trông có vẻ lo lắng trước buổi phỏng vấn."
+        }
+      ],
+      "distractors": [
+        "relaxed",
+        "confident",
+        "pleased"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "worried",
+      "topics": [
+        "p3-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-worry",
+      "word": "worry",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-48",
+      "sense": {
+        "vi": "lo lắng",
+        "def_en": "to think about problems or unpleasant things that might happen"
+      },
+      "phrase": {
+        "en": "worry about something",
+        "vi": "lo lắng về điều gì"
+      },
+      "examples": [
+        {
+          "en": "Try not to worry about small mistakes.",
+          "vi": "Cố gắng đừng lo lắng về những lỗi nhỏ."
+        },
+        {
+          "en": "I worry when my bus is late.",
+          "vi": "Tôi lo lắng khi xe buýt đến trễ."
+        }
+      ],
+      "distractors": [
+        "celebrate",
+        "relax",
+        "admire"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "worry",
+      "topics": [
+        "p3-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-worse",
+      "word": "worse",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-48",
+      "sense": {
+        "vi": "tệ hơn; xấu hơn",
+        "def_en": "less good or more unpleasant than something else"
+      },
+      "phrase": {
+        "en": "get worse",
+        "vi": "trở nên tệ hơn"
+      },
+      "examples": [
+        {
+          "en": "The weather became worse in the afternoon.",
+          "vi": "Thời tiết trở nên xấu hơn vào buổi chiều."
+        },
+        {
+          "en": "This road is worse than the other one.",
+          "vi": "Con đường này tệ hơn con đường kia."
+        }
+      ],
+      "distractors": [
+        "better",
+        "easier",
+        "kinder"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "worse",
+      "topics": [
+        "p3-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-worst",
+      "word": "worst",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-48",
+      "sense": {
+        "vi": "tệ nhất; xấu nhất",
+        "def_en": "the least good or most unpleasant"
+      },
+      "phrase": {
+        "en": "the worst day",
+        "vi": "ngày tồi tệ nhất"
+      },
+      "examples": [
+        {
+          "en": "That was the worst meal I had all week.",
+          "vi": "Đó là bữa ăn tệ nhất tôi có trong cả tuần."
+        },
+        {
+          "en": "This is the worst traffic I have seen here.",
+          "vi": "Đây là tình trạng giao thông tệ nhất tôi từng thấy ở đây."
+        }
+      ],
+      "distractors": [
+        "best",
+        "finest",
+        "easiest"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "worst",
+      "topics": [
+        "p3-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wow",
+      "word": "wow",
+      "pos": "exclam.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-48",
+      "sense": {
+        "vi": "ồ; chà (thể hiện ngạc nhiên hoặc thán phục)",
+        "def_en": "used to show that you are very surprised or impressed"
+      },
+      "phrase": {
+        "en": "Wow, that's amazing!",
+        "vi": "Chà, thật tuyệt!"
+      },
+      "examples": [
+        {
+          "en": "Wow, your garden looks beautiful!",
+          "vi": "Ồ, khu vườn của bạn trông thật đẹp!"
+        },
+        {
+          "en": "Wow, I didn't know you could play the piano.",
+          "vi": "Chà, tôi không biết bạn biết chơi đàn piano."
+        }
+      ],
+      "distractors": [
+        "hello",
+        "goodbye",
+        "please"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "wow",
+      "topics": [
+        "p3-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-yet",
+      "word": "yet",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-48",
+      "sense": {
+        "vi": "chưa; cho đến lúc này",
+        "def_en": "used in negative sentences and questions to talk about something expected to happen"
+      },
+      "phrase": {
+        "en": "not yet",
+        "vi": "vẫn chưa"
+      },
+      "examples": [
+        {
+          "en": "I haven't finished my homework yet.",
+          "vi": "Tôi vẫn chưa làm xong bài tập."
+        },
+        {
+          "en": "Have you decided where to go yet?",
+          "vi": "Bạn đã quyết định đi đâu chưa?"
+        }
+      ],
+      "distractors": [
+        "already",
+        "always",
+        "often"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "yet",
+      "topics": [
+        "p3-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-yours",
+      "word": "yours",
+      "pos": "pron.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-48",
+      "sense": {
+        "vi": "của bạn",
+        "def_en": "the thing or things that belong to you"
+      },
+      "phrase": {
+        "en": "Is this yours?",
+        "vi": "Cái này có phải của bạn không?"
+      },
+      "examples": [
+        {
+          "en": "My phone is here, but where is yours?",
+          "vi": "Điện thoại của tôi ở đây, còn của bạn đâu?"
+        },
+        {
+          "en": "This seat is yours if you want it.",
+          "vi": "Chỗ ngồi này là của bạn nếu bạn muốn."
+        }
+      ],
+      "distractors": [
+        "mine",
+        "theirs",
+        "ours"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "yours",
+      "topics": [
+        "p3-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-zero",
+      "word": "zero",
+      "pos": "number",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-48",
+      "sense": {
+        "vi": "số không",
+        "def_en": "the number 0"
+      },
+      "phrase": {
+        "en": "zero degrees",
+        "vi": "không độ"
+      },
+      "examples": [
+        {
+          "en": "The temperature fell to zero last night.",
+          "vi": "Nhiệt độ giảm xuống không độ vào đêm qua."
+        },
+        {
+          "en": "Our team scored zero goals in the first half.",
+          "vi": "Đội chúng tôi không ghi được bàn nào trong hiệp một."
+        }
+      ],
+      "distractors": [
+        "one",
+        "ten",
+        "hundred"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "zero",
+      "topics": [
+        "p3-48"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
