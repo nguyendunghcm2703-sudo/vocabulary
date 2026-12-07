@@ -3539,8 +3539,42 @@
       },
       "file": "packs/p4-13.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-14",
+      "dot": 4,
+      "title_vi": "Đời sống, con người và xã hội",
+      "title_en": "Daily Life, People & Society",
+      "words": [
+        "w-fry",
+        "w-fuel",
+        "w-function",
+        "w-fur",
+        "w-garage",
+        "w-gather",
+        "w-generally",
+        "w-generation",
+        "w-generous",
+        "w-gentle",
+        "w-ghost",
+        "w-giant",
+        "w-glad",
+        "w-global",
+        "w-glove",
+        "w-goods",
+        "w-grade",
+        "w-graduate",
+        "w-grain",
+        "w-grateful"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p4-14.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1953,
+  "total_words": 1973,
   "pack_count": 100
 }
