@@ -555,7 +555,7 @@
     {
       "id": "w-press",
       "word": "press",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-23",
@@ -575,6 +575,10 @@
         {
           "en": "He pressed the doorbell twice.",
           "vi": "Anh ấy nhấn chuông cửa hai lần."
+        },
+        {
+          "en": "The press asked questions after the match.",
+          "vi": "Báo chí đặt câu hỏi sau trận đấu."
         }
       ],
       "distractors": [
