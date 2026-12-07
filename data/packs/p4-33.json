@@ -115,7 +115,7 @@
     {
       "id": "w-update",
       "word": "update",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-33",
@@ -135,6 +135,10 @@
         {
           "en": "The team will update the website tomorrow.",
           "vi": "Nhóm sẽ cập nhật trang web vào ngày mai."
+        },
+        {
+          "en": "I read the latest update this morning.",
+          "vi": "Sáng nay tôi đã đọc bản cập nhật mới nhất."
         }
       ],
       "distractors": [
@@ -155,7 +159,7 @@
     {
       "id": "w-upset",
       "word": "upset",
-      "pos": "adj.",
+      "pos": "adj./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-33",
@@ -175,6 +179,10 @@
         {
           "en": "He was upset about missing the last bus.",
           "vi": "Anh ấy buồn vì lỡ chuyến xe buýt cuối cùng."
+        },
+        {
+          "en": "The news upset her.",
+          "vi": "Tin tức đó khiến cô ấy buồn."
         }
       ],
       "distractors": [
@@ -275,7 +283,7 @@
     {
       "id": "w-value",
       "word": "value",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-33",
@@ -295,6 +303,10 @@
         {
           "en": "The value of the old painting increased over time.",
           "vi": "Giá trị của bức tranh cũ tăng theo thời gian."
+        },
+        {
+          "en": "We value your feedback.",
+          "vi": "Chúng tôi trân trọng phản hồi của bạn."
         }
       ],
       "distractors": [
@@ -435,7 +447,7 @@
     {
       "id": "w-volunteer",
       "word": "volunteer",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-33",
@@ -455,6 +467,10 @@
         {
           "en": "She works as a volunteer at the local library.",
           "vi": "Cô ấy làm tình nguyện tại thư viện địa phương."
+        },
+        {
+          "en": "Many students volunteer at the animal shelter.",
+          "vi": "Nhiều học sinh làm tình nguyện tại trung tâm cứu hộ động vật."
         }
       ],
       "distractors": [
@@ -475,7 +491,7 @@
     {
       "id": "w-vote",
       "word": "vote",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-33",
@@ -495,6 +511,10 @@
         {
           "en": "The final vote will take place next week.",
           "vi": "Cuộc bỏ phiếu cuối cùng sẽ diễn ra vào tuần tới."
+        },
+        {
+          "en": "Members will vote on the proposal tomorrow.",
+          "vi": "Các thành viên sẽ bỏ phiếu về đề xuất vào ngày mai."
         }
       ],
       "distractors": [
@@ -595,7 +615,7 @@
     {
       "id": "w-waste",
       "word": "waste",
-      "pos": "n.",
+      "pos": "n./v./adj.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-33",
@@ -615,6 +635,10 @@
         {
           "en": "Leaving the lights on all day is a waste of electricity.",
           "vi": "Để đèn bật cả ngày là một sự lãng phí điện."
+        },
+        {
+          "en": "Don't waste your time on rumours.",
+          "vi": "Đừng lãng phí thời gian vào những tin đồn."
         }
       ],
       "distractors": [
@@ -715,7 +739,7 @@
     {
       "id": "w-whatever",
       "word": "whatever",
-      "pos": "det.",
+      "pos": "det./pron.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-33",
@@ -735,6 +759,10 @@
         {
           "en": "Whatever happens, we will keep in touch.",
           "vi": "Dù chuyện gì xảy ra, chúng ta vẫn giữ liên lạc."
+        },
+        {
+          "en": "Take whatever you need.",
+          "vi": "Hãy lấy bất cứ thứ gì bạn cần."
         }
       ],
       "distractors": [
