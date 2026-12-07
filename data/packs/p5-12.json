@@ -35,7 +35,7 @@
     {
       "id": "w-finance",
       "word": "finance",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-12",
@@ -55,6 +55,10 @@
         {
           "en": "The course covers finance and basic business planning.",
           "vi": "Khóa học đề cập đến tài chính và việc lập kế hoạch kinh doanh cơ bản."
+        },
+        {
+          "en": "The bank financed the building project.",
+          "vi": "Ngân hàng tài trợ cho dự án xây dựng."
         }
       ],
       "distractors": [
@@ -155,7 +159,7 @@
     {
       "id": "w-flash",
       "word": "flash",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-12",
@@ -175,6 +179,10 @@
         {
           "en": "I saw a flash from the camera.",
           "vi": "Tôi nhìn thấy ánh lóe từ máy ảnh."
+        },
+        {
+          "en": "A flash of lightning lit up the sky.",
+          "vi": "Một tia chớp làm sáng bầu trời."
         }
       ],
       "distractors": [
@@ -355,7 +363,7 @@
     {
       "id": "w-fund",
       "word": "fund",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-12",
@@ -375,6 +383,10 @@
         {
           "en": "The charity uses the fund to support community projects.",
           "vi": "Tổ chức từ thiện sử dụng quỹ để hỗ trợ các dự án cộng đồng."
+        },
+        {
+          "en": "The charity funds education projects.",
+          "vi": "Tổ chức từ thiện tài trợ các dự án giáo dục."
         }
       ],
       "distractors": [
