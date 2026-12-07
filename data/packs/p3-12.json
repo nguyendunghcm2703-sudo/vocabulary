@@ -115,7 +115,7 @@
     {
       "id": "w-average",
       "word": "average",
-      "pos": "adj.",
+      "pos": "adj./n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-12",
@@ -135,6 +135,10 @@
         {
           "en": "His results are above average.",
           "vi": "Kết quả của anh ấy cao hơn mức trung bình."
+        },
+        {
+          "en": "The numbers average twenty.",
+          "vi": "Các con số có mức trung bình là hai mươi."
         }
       ],
       "distractors": [
@@ -195,7 +199,7 @@
     {
       "id": "w-award",
       "word": "award",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-12",
@@ -215,6 +219,10 @@
         {
           "en": "The film won several awards.",
           "vi": "Bộ phim đã giành được một số giải thưởng."
+        },
+        {
+          "en": "The judges awarded her first prize.",
+          "vi": "Ban giám khảo trao cho cô ấy giải nhất."
         }
       ],
       "distractors": [
@@ -755,7 +763,7 @@
     {
       "id": "w-benefit",
       "word": "benefit",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-12",
@@ -775,6 +783,10 @@
         {
           "en": "The new system brings benefits to everyone.",
           "vi": "Hệ thống mới mang lại lợi ích cho mọi người."
+        },
+        {
+          "en": "Regular exercise benefits both body and mind.",
+          "vi": "Tập thể dục thường xuyên có lợi cho cả thể chất lẫn tinh thần."
         }
       ],
       "distractors": [
