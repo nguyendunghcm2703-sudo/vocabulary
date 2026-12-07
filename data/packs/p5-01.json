@@ -333,8 +333,8 @@
           "vi": "Chi phí thực tế thấp hơn ước tính của chúng tôi."
         },
         {
-          "en": "I want to know what actually happened.",
-          "vi": "Tôi muốn biết điều gì thực sự đã xảy ra."
+          "en": "The actual result was different from our estimate.",
+          "vi": "Kết quả thực tế khác với ước tính của chúng tôi."
         }
       ],
       "distractors": [
@@ -520,21 +520,21 @@
       "dot": 5,
       "pack": "p5-01",
       "sense": {
-        "vi": "sự tiến bộ; tiến lên; thúc đẩy",
-        "def_en": "Progress or movement forward, or to move something forward."
+        "vi": "sự tiến bộ; bước tiến",
+        "def_en": "progress or development, especially in a particular field"
       },
       "phrase": {
-        "en": "make an advance",
-        "vi": "có bước tiến"
+        "en": "a major advance",
+        "vi": "một bước tiến lớn"
       },
       "examples": [
         {
           "en": "Recent advances in technology have changed education.",
-          "vi": "Những tiến bộ gần đây trong công nghệ đã thay đổi giáo dục."
+          "vi": "Những tiến bộ gần đây trong công nghệ đã làm thay đổi giáo dục."
         },
         {
-          "en": "Our project is advancing more quickly than expected.",
-          "vi": "Dự án của chúng tôi đang tiến triển nhanh hơn dự kiến."
+          "en": "The discovery was a major advance in science.",
+          "vi": "Phát hiện này là một bước tiến lớn trong khoa học."
         }
       ],
       "distractors": [
@@ -720,8 +720,8 @@
       "dot": 5,
       "pack": "p5-01",
       "sense": {
-        "vi": "sự trợ giúp; giúp đỡ",
-        "def_en": "Help or support given to someone, or to provide such help."
+        "vi": "sự trợ giúp; viện trợ",
+        "def_en": "help or support given to a person, group, or cause"
       },
       "phrase": {
         "en": "financial aid",
@@ -730,11 +730,11 @@
       "examples": [
         {
           "en": "The school provides financial aid to some students.",
-          "vi": "Trường cung cấp hỗ trợ tài chính cho một số học sinh."
+          "vi": "Nhà trường cung cấp hỗ trợ tài chính cho một số học sinh."
         },
         {
-          "en": "A map can aid visitors in finding their way.",
-          "vi": "Bản đồ có thể giúp du khách tìm đường."
+          "en": "The charity sent aid to families affected by the storm.",
+          "vi": "Tổ chức từ thiện gửi viện trợ đến các gia đình bị ảnh hưởng bởi cơn bão."
         }
       ],
       "distractors": [
