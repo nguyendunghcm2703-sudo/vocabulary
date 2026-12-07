@@ -306,9 +306,9 @@
         }
       ],
       "distractors": [
-        "salary",
-        "seat",
-        "signal"
+        "location",
+        "place",
+        "building"
       ],
       "status": "draft",
       "icon": "📗",
@@ -723,8 +723,8 @@
       ],
       "distractors": [
         "steam",
-        "dust",
-        "rain"
+        "fumes",
+        "dust"
       ],
       "status": "draft",
       "icon": "📗",
@@ -803,8 +803,8 @@
       ],
       "distractors": [
         "shampoo",
-        "towel",
-        "toothpaste"
+        "detergent",
+        "cleanser"
       ],
       "status": "draft",
       "icon": "📗",
