@@ -4797,6 +4797,40 @@
       },
       "file": "packs/p5-17.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-18",
+      "dot": 5,
+      "title_vi": "Giá trị, chuẩn bị và kế hoạch",
+      "title_en": "Values, preparation & plans",
+      "words": [
+        "w-pose",
+        "w-possess",
+        "w-potential",
+        "w-praise",
+        "w-preparation",
+        "w-presence",
+        "w-preserve",
+        "w-prime",
+        "w-principle",
+        "w-priority",
+        "w-privacy",
+        "w-procedure",
+        "w-proof",
+        "w-proposal",
+        "w-propose",
+        "w-prospect",
+        "w-publication",
+        "w-pupil",
+        "w-purchase",
+        "w-pure"
+      ],
+      "theme": {
+        "h": 165,
+        "e": "🌱"
+      },
+      "file": "packs/p5-18.json",
+      "word_count": 20
     }
   ],
   "total_words": 2533,
