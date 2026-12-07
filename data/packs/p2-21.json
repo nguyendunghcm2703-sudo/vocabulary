@@ -809,12 +809,12 @@
       },
       "examples": [
         {
-          "en": "This train is faster than the bus.",
-          "vi": "Tàu này nhanh hơn xe buýt."
+          "en": "This is a fast train.",
+          "vi": "Đây là một chuyến tàu nhanh."
         },
         {
-          "en": "He can run very fast.",
-          "vi": "Anh ấy có thể chạy rất nhanh."
+          "en": "We need a faster way to get there.",
+          "vi": "Chúng ta cần một cách nhanh hơn để đến đó."
         }
       ],
       "distractors": [
