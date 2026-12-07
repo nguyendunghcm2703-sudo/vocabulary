@@ -4321,8 +4321,42 @@
       },
       "file": "packs/p5-03.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-04",
+      "dot": 5,
+      "title_vi": "Năng lực, xã hội và tổ chức",
+      "title_en": "Ability, society & organisations",
+      "words": [
+        "w-calculate",
+        "w-cancel",
+        "w-capable",
+        "w-capacity",
+        "w-cast",
+        "w-cell",
+        "w-characteristic",
+        "w-chief",
+        "w-circumstance",
+        "w-cite",
+        "w-citizen",
+        "w-civil",
+        "w-classic",
+        "w-closely",
+        "w-combination",
+        "w-comfort",
+        "w-commission",
+        "w-commitment",
+        "w-committee",
+        "w-commonly"
+      ],
+      "theme": {
+        "h": 250,
+        "e": "🧭"
+      },
+      "file": "packs/p5-04.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2413,
-  "pack_count": 100
+  "total_words": 2433,
+  "pack_count": 101
 }
