@@ -35,7 +35,7 @@
     {
       "id": "w-middle",
       "word": "middle",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-31",
@@ -115,7 +115,7 @@
     {
       "id": "w-mind",
       "word": "mind",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-31",
@@ -275,7 +275,7 @@
     {
       "id": "w-mobile",
       "word": "mobile",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-31",
@@ -515,7 +515,7 @@
     {
       "id": "w-musical",
       "word": "musical",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-31",
@@ -635,7 +635,7 @@
     {
       "id": "w-narrow",
       "word": "narrow",
-      "pos": "adj.",
+      "pos": "adj./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-31",
@@ -675,7 +675,7 @@
     {
       "id": "w-national",
       "word": "national",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-31",
