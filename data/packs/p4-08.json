@@ -355,7 +355,7 @@
     {
       "id": "w-current",
       "word": "current",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-08",
@@ -375,6 +375,10 @@
         {
           "en": "The current plan is working well.",
           "vi": "Kế hoạch hiện tại đang hoạt động tốt."
+        },
+        {
+          "en": "The river is too strong to swim against the current.",
+          "vi": "Dòng sông chảy quá mạnh để bơi ngược dòng."
         }
       ],
       "distractors": [
@@ -515,7 +519,7 @@
     {
       "id": "w-damage",
       "word": "damage",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-08",
@@ -535,6 +539,10 @@
         {
           "en": "The phone has some damage to its screen.",
           "vi": "Điện thoại bị hư hỏng một phần màn hình."
+        },
+        {
+          "en": "The storm damaged several buildings.",
+          "vi": "Cơn bão làm hư hại một số tòa nhà."
         }
       ],
       "distractors": [
