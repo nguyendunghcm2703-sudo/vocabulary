@@ -38,7 +38,7 @@ for (const k of all) {
   const got = actual.get(k) || 0;
   if (want !== got) {
     const srcNames = (source.records || []).filter(x => key(x.word) === k).map(x => x.word);
-    const appNames = appWords.filter(x => key(x.word) === k).map(x => x.word);
+    const appNames = appWords.filter(x => key(x.word) === k).map(x => x.word + ' [' + x.id + ', ' + x.pack + ', ' + x.pos + ']');
     errors.push(k + ': Oxford=' + want + ' [' + srcNames.join(' | ') + '], app=' + got + ' [' + appNames.join(' | ') + ']');
   }
 }
