@@ -515,7 +515,7 @@
     {
       "id": "w-protest",
       "word": "protest",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-24",
@@ -535,6 +535,10 @@
         {
           "en": "The decision led to a public protest.",
           "vi": "Quyết định đó dẫn đến một cuộc phản đối công khai."
+        },
+        {
+          "en": "Local people protested against the plan.",
+          "vi": "Người dân địa phương phản đối kế hoạch."
         }
       ],
       "distractors": [
@@ -755,7 +759,7 @@
     {
       "id": "w-queue",
       "word": "queue",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-24",
@@ -775,6 +779,10 @@
         {
           "en": "There was a long queue at the ticket office.",
           "vi": "Có một hàng dài ở quầy bán vé."
+        },
+        {
+          "en": "We queued for tickets outside the theatre.",
+          "vi": "Chúng tôi xếp hàng mua vé bên ngoài nhà hát."
         }
       ],
       "distractors": [
