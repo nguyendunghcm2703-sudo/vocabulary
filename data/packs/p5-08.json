@@ -50,11 +50,11 @@
       "examples": [
         {
           "en": "There is a small bush beside the garden gate.",
-          "vi": ""
+          "vi": "Có một bụi cây nhỏ bên cạnh cổng vườn."
         },
         {
           "en": "A bird has built a nest in that bush.",
-          "vi": ""
+          "vi": "Một con chim đã làm tổ trong bụi cây đó."
         }
       ],
       "distractors": [
@@ -90,11 +90,11 @@
       "examples": [
         {
           "en": "The old bridge could collapse if it is not repaired.",
-          "vi": ""
+          "vi": "Cây cầu cũ có thể sụp đổ nếu không được sửa chữa."
         },
         {
           "en": "Several small businesses collapsed during the difficult period.",
-          "vi": ""
+          "vi": "Một số doanh nghiệp nhỏ đã sụp đổ trong giai đoạn khó khăn."
         }
       ],
       "distractors": [
@@ -130,11 +130,11 @@
       "examples": [
         {
           "en": "Type this command to save the file.",
-          "vi": ""
+          "vi": "Hãy nhập lệnh này để lưu tệp."
         },
         {
           "en": "The teacher gave a clear command to the class.",
-          "vi": ""
+          "vi": "Giáo viên đưa ra một chỉ dẫn rõ ràng cho cả lớp."
         }
       ],
       "distractors": [
@@ -170,11 +170,11 @@
       "examples": [
         {
           "en": "I lost my work when the computer crashed.",
-          "vi": ""
+          "vi": "Tôi mất phần việc đang làm khi máy tính gặp sự cố."
         },
         {
           "en": "The app sometimes crashes when I open a large file.",
-          "vi": ""
+          "vi": "Ứng dụng đôi khi bị sập khi tôi mở một tệp lớn."
         }
       ],
       "distractors": [
@@ -210,11 +210,11 @@
       "examples": [
         {
           "en": "Scientists are still looking for a cure.",
-          "vi": ""
+          "vi": "Các nhà khoa học vẫn đang tìm cách chữa khỏi."
         },
         {
           "en": "There is no simple cure for this problem.",
-          "vi": ""
+          "vi": "Không có cách khắc phục đơn giản cho vấn đề này."
         }
       ],
       "distractors": [
@@ -250,11 +250,11 @@
       "examples": [
         {
           "en": "She has a strong desire to improve her English.",
-          "vi": ""
+          "vi": "Cô ấy có mong muốn mạnh mẽ được cải thiện tiếng Anh."
         },
         {
           "en": "His desire for knowledge keeps him reading every day.",
-          "vi": ""
+          "vi": "Mong muốn hiểu biết khiến anh ấy đọc sách mỗi ngày."
         }
       ],
       "distractors": [
@@ -290,11 +290,11 @@
       "examples": [
         {
           "en": "Please send me a detailed description of the project.",
-          "vi": ""
+          "vi": "Vui lòng gửi cho tôi bản mô tả chi tiết về dự án."
         },
         {
           "en": "The guide gives detailed information about each location.",
-          "vi": ""
+          "vi": "Hướng dẫn cung cấp thông tin chi tiết về từng địa điểm."
         }
       ],
       "distractors": [
@@ -330,11 +330,11 @@
       "examples": [
         {
           "en": "The software can detect errors in the document.",
-          "vi": ""
+          "vi": "Phần mềm có thể phát hiện lỗi trong tài liệu."
         },
         {
           "en": "It is difficult to detect a small change in the sound.",
-          "vi": ""
+          "vi": "Khó nhận ra một thay đổi nhỏ trong âm thanh."
         }
       ],
       "distractors": [
@@ -370,11 +370,11 @@
       "examples": [
         {
           "en": "We need to dig a small hole for the new tree.",
-          "vi": ""
+          "vi": "Chúng ta cần đào một cái hố nhỏ để trồng cây mới."
         },
         {
           "en": "The children helped their grandfather dig in the garden.",
-          "vi": ""
+          "vi": "Bọn trẻ giúp ông đào đất trong vườn."
         }
       ],
       "distractors": [
@@ -410,11 +410,11 @@
       "examples": [
         {
           "en": "Learning a language takes patience and discipline.",
-          "vi": ""
+          "vi": "Học một ngôn ngữ cần sự kiên nhẫn và tính kỷ luật."
         },
         {
           "en": "Good discipline helps the team practise regularly.",
-          "vi": ""
+          "vi": "Tính kỷ luật tốt giúp cả đội luyện tập đều đặn."
         }
       ],
       "distractors": [
@@ -450,11 +450,11 @@
       "examples": [
         {
           "en": "It is dishonest to take credit for someone else's work.",
-          "vi": ""
+          "vi": "Nhận công lao của người khác là hành vi không trung thực."
         },
         {
           "en": "The company dismissed an employee for dishonest behaviour.",
-          "vi": ""
+          "vi": "Công ty sa thải một nhân viên vì hành vi thiếu trung thực."
         }
       ],
       "distractors": [
@@ -490,11 +490,11 @@
       "examples": [
         {
           "en": "The manager had to dismiss the worker after repeated warnings.",
-          "vi": ""
+          "vi": "Người quản lý buộc phải sa thải nhân viên sau nhiều lần cảnh cáo."
         },
         {
           "en": "We should not dismiss an idea before hearing the full explanation.",
-          "vi": ""
+          "vi": "Chúng ta không nên bác bỏ một ý tưởng trước khi nghe giải thích đầy đủ."
         }
       ],
       "distractors": [
@@ -530,11 +530,11 @@
       "examples": [
         {
           "en": "The screen displays the latest information.",
-          "vi": ""
+          "vi": "Màn hình hiển thị thông tin mới nhất."
         },
         {
           "en": "The museum will display local artists' work this month.",
-          "vi": ""
+          "vi": "Bảo tàng sẽ trưng bày tác phẩm của các nghệ sĩ địa phương trong tháng này."
         }
       ],
       "distractors": [
@@ -570,11 +570,11 @@
       "examples": [
         {
           "en": "Volunteers will distribute food to families in the area.",
-          "vi": ""
+          "vi": "Các tình nguyện viên sẽ phân phát thực phẩm cho các gia đình trong khu vực."
         },
         {
           "en": "The teacher distributed the worksheets before the lesson.",
-          "vi": ""
+          "vi": "Giáo viên phát phiếu bài tập trước giờ học."
         }
       ],
       "distractors": [
@@ -610,11 +610,11 @@
       "examples": [
         {
           "en": "The company manages the distribution of products across the country.",
-          "vi": ""
+          "vi": "Công ty quản lý việc phân phối sản phẩm trên khắp cả nước."
         },
         {
           "en": "The map shows the distribution of rainfall during the year.",
-          "vi": ""
+          "vi": "Bản đồ cho thấy sự phân bố lượng mưa trong năm."
         }
       ],
       "distractors": [
@@ -650,11 +650,11 @@
       "examples": [
         {
           "en": "She works in the central business district.",
-          "vi": ""
+          "vi": "Cô ấy làm việc tại khu thương mại trung tâm."
         },
         {
           "en": "This district is known for its traditional markets.",
-          "vi": ""
+          "vi": "Quận này nổi tiếng với những khu chợ truyền thống."
         }
       ],
       "distractors": [
@@ -690,11 +690,11 @@
       "examples": [
         {
           "en": "Please contact the sales division for more information.",
-          "vi": ""
+          "vi": "Vui lòng liên hệ bộ phận kinh doanh để biết thêm thông tin."
         },
         {
           "en": "The division of tasks made the project easier to manage.",
-          "vi": ""
+          "vi": "Việc phân chia nhiệm vụ giúp dự án dễ thực hiện hơn."
         }
       ],
       "distractors": [
@@ -730,11 +730,11 @@
       "examples": [
         {
           "en": "Domestic flights are usually shorter than international ones.",
-          "vi": ""
+          "vi": "Các chuyến bay nội địa thường ngắn hơn các chuyến bay quốc tế."
         },
         {
           "en": "The report focuses on domestic demand.",
-          "vi": ""
+          "vi": "Báo cáo tập trung vào nhu cầu trong nước."
         }
       ],
       "distractors": [
@@ -770,11 +770,11 @@
       "examples": [
         {
           "en": "One large company does not dominate this market.",
-          "vi": ""
+          "vi": "Một công ty lớn không chi phối thị trường này."
         },
         {
           "en": "Our team controlled the game but did not dominate every minute.",
-          "vi": ""
+          "vi": "Đội chúng tôi kiểm soát trận đấu nhưng không áp đảo trong mọi phút."
         }
       ],
       "distractors": [
@@ -810,11 +810,11 @@
       "examples": [
         {
           "en": "The path slopes gently downwards towards the river.",
-          "vi": ""
+          "vi": "Con đường thoai thoải dốc xuống phía dòng sông."
         },
         {
           "en": "Press the button and move the handle downwards.",
-          "vi": ""
+          "vi": "Nhấn nút và di chuyển tay cầm xuống dưới."
         }
       ],
       "distractors": [
