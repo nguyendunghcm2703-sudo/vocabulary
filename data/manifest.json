@@ -4253,8 +4253,42 @@
       },
       "file": "packs/p5-01.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-02",
+      "dot": 5,
+      "title_vi": "Cảm xúc, góc nhìn và đánh giá",
+      "title_en": "Feelings, perspectives & evaluation",
+      "words": [
+        "w-anger",
+        "w-angle",
+        "w-anniversary",
+        "w-annual",
+        "w-anxious",
+        "w-apparent",
+        "w-apparently",
+        "w-appeal",
+        "w-approach",
+        "w-appropriate",
+        "w-approval",
+        "w-approve",
+        "w-arise",
+        "w-artificial",
+        "w-artistic",
+        "w-ashamed",
+        "w-aspect",
+        "w-assess",
+        "w-assessment",
+        "w-associate"
+      ],
+      "theme": {
+        "h": 250,
+        "e": "🧭"
+      },
+      "file": "packs/p5-02.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2373,
+  "total_words": 2393,
   "pack_count": 100
 }
