@@ -75,7 +75,7 @@
     {
       "id": "w-further",
       "word": "further",
-      "pos": "adj.",
+      "pos": "adj./adv.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-24",
@@ -92,10 +92,7 @@
           "en": "Please contact us if you need further information.",
           "vi": "Vui lòng liên hệ với chúng tôi nếu bạn cần thêm thông tin."
         },
-        {
-          "en": "The school plans to offer further courses next year.",
-          "vi": "Trường dự định mở thêm các khóa học vào năm tới."
-        }
+        "The school plans to offer further training next year."
       ],
       "distractors": [
         "previous",
@@ -164,8 +161,8 @@
         "def_en": "an empty space between two things or a difference between them"
       },
       "phrase": {
-        "en": "a gap between",
-        "vi": "khoảng cách giữa"
+        "en": "a gap between two things",
+        "vi": "khoảng cách giữa hai vật"
       },
       "examples": [
         {
@@ -435,7 +432,7 @@
     {
       "id": "w-gold",
       "word": "gold",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-24",
@@ -715,7 +712,7 @@
     {
       "id": "w-guide",
       "word": "guide",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-24",
