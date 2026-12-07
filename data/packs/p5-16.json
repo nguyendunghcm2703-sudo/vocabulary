@@ -35,7 +35,7 @@
     {
       "id": "w-master",
       "word": "master",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-16",
@@ -55,6 +55,10 @@
         {
           "en": "The course is taught by a master of the subject.",
           "vi": "Khóa học được giảng dạy bởi một chuyên gia trong lĩnh vực này."
+        },
+        {
+          "en": "It takes time to master a new skill.",
+          "vi": "Cần thời gian để thành thạo một kỹ năng mới."
         }
       ],
       "distractors": [
@@ -115,7 +119,7 @@
     {
       "id": "w-minimum",
       "word": "minimum",
-      "pos": "n.",
+      "pos": "adj./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-16",
@@ -135,6 +139,10 @@
         {
           "en": "We need a minimum of three people to run the activity.",
           "vi": "Chúng ta cần ít nhất ba người để tổ chức hoạt động."
+        },
+        {
+          "en": "The minimum age for the course is sixteen.",
+          "vi": "Độ tuổi tối thiểu để tham gia khóa học là mười sáu."
         }
       ],
       "distractors": [
@@ -355,7 +363,7 @@
     {
       "id": "w-monitor",
       "word": "monitor",
-      "pos": "v.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-16",
@@ -375,6 +383,10 @@
         {
           "en": "The team will monitor the results over the next few months.",
           "vi": "Nhóm sẽ theo dõi kết quả trong vài tháng tới."
+        },
+        {
+          "en": "The nurse checked the heart monitor.",
+          "vi": "Y tá kiểm tra màn hình theo dõi tim."
         }
       ],
       "distractors": [
@@ -395,7 +407,7 @@
     {
       "id": "w-moral",
       "word": "moral",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-16",
@@ -415,6 +427,10 @@
         {
           "en": "People may have different moral opinions about the issue.",
           "vi": "Mọi người có thể có những quan điểm đạo đức khác nhau về vấn đề này."
+        },
+        {
+          "en": "The story has a clear moral.",
+          "vi": "Câu chuyện có một bài học đạo đức rõ ràng."
         }
       ],
       "distractors": [
@@ -435,7 +451,7 @@
     {
       "id": "w-motor",
       "word": "motor",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-16",
@@ -455,6 +471,10 @@
         {
           "en": "An electric motor powers the small fan.",
           "vi": "Một động cơ điện vận hành chiếc quạt nhỏ."
+        },
+        {
+          "en": "The motor industry employs many people.",
+          "vi": "Ngành công nghiệp ô tô sử dụng nhiều lao động."
         }
       ],
       "distractors": [
@@ -795,7 +815,7 @@
     {
       "id": "w-objective",
       "word": "objective",
-      "pos": "adj.",
+      "pos": "n./adj.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-16",
@@ -815,6 +835,10 @@
         {
           "en": "The report provides an objective assessment of the results.",
           "vi": "Báo cáo đưa ra đánh giá khách quan về các kết quả."
+        },
+        {
+          "en": "Our main objective is to improve access to education.",
+          "vi": "Mục tiêu chính của chúng tôi là cải thiện khả năng tiếp cận giáo dục."
         }
       ],
       "distractors": [
