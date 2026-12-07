@@ -3403,8 +3403,42 @@
       },
       "file": "packs/p4-09.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-10",
+      "dot": 4,
+      "title_vi": "Giáo dục, xã hội và đời sống",
+      "title_en": "Education, Society & Daily Life",
+      "words": [
+        "w-drum",
+        "w-drunk",
+        "w-due",
+        "w-dust",
+        "w-duty",
+        "w-earthquake",
+        "w-eastern",
+        "w-economic",
+        "w-economy",
+        "w-edge",
+        "w-editor",
+        "w-educate",
+        "w-educated",
+        "w-educational",
+        "w-effective",
+        "w-effectively",
+        "w-effort",
+        "w-election",
+        "w-element",
+        "w-embarrassed"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p4-10.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1873,
+  "total_words": 1893,
   "pack_count": 100
 }
