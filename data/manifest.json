@@ -3437,8 +3437,42 @@
       },
       "file": "packs/p4-10.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-11",
+      "dot": 4,
+      "title_vi": "Cảm xúc, cơ hội và trải nghiệm",
+      "title_en": "Emotions, Opportunities & Experiences",
+      "words": [
+        "w-embarrassing",
+        "w-emergency",
+        "w-emotion",
+        "w-employment",
+        "w-encourage",
+        "w-enemy",
+        "w-engaged",
+        "w-engineering",
+        "w-entertain",
+        "w-entertainment",
+        "w-entrance",
+        "w-entry",
+        "w-environmental",
+        "w-episode",
+        "w-equal",
+        "w-equally",
+        "w-escape",
+        "w-essential",
+        "w-eventually",
+        "w-examine"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p4-11.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1893,
+  "total_words": 1913,
   "pack_count": 100
 }
