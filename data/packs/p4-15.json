@@ -75,7 +75,7 @@
     {
       "id": "w-guard",
       "word": "guard",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-15",
@@ -95,6 +95,10 @@
         {
           "en": "A guard was standing outside the building.",
           "vi": "Một nhân viên bảo vệ đang đứng bên ngoài tòa nhà."
+        },
+        {
+          "en": "The dog guarded the house all night.",
+          "vi": "Con chó canh giữ ngôi nhà suốt đêm."
         }
       ],
       "distractors": [
@@ -435,7 +439,7 @@
     {
       "id": "w-highlight",
       "word": "highlight",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-15",
@@ -455,6 +459,10 @@
         {
           "en": "This report highlights several problems with the plan.",
           "vi": "Báo cáo này làm nổi bật một số vấn đề của kế hoạch."
+        },
+        {
+          "en": "The report highlighted several important issues.",
+          "vi": "Báo cáo nhấn mạnh một số vấn đề quan trọng."
         }
       ],
       "distractors": [
@@ -515,7 +523,7 @@
     {
       "id": "w-hire",
       "word": "hire",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-15",
@@ -535,6 +543,10 @@
         {
           "en": "The company plans to hire more staff this year.",
           "vi": "Công ty dự định tuyển thêm nhân viên trong năm nay."
+        },
+        {
+          "en": "The company hired three new designers.",
+          "vi": "Công ty đã tuyển ba nhà thiết kế mới."
         }
       ],
       "distractors": [
@@ -755,7 +767,7 @@
     {
       "id": "w-host",
       "word": "host",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-15",
@@ -775,6 +787,10 @@
         {
           "en": "Our host prepared a lovely meal for the visitors.",
           "vi": "Chủ nhà đã chuẩn bị một bữa ăn ngon cho khách."
+        },
+        {
+          "en": "Our school will host the competition next year.",
+          "vi": "Trường chúng tôi sẽ tổ chức cuộc thi vào năm tới."
         }
       ],
       "distractors": [
@@ -795,7 +811,7 @@
     {
       "id": "w-hunt",
       "word": "hunt",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-15",
@@ -815,6 +831,10 @@
         {
           "en": "Some animals hunt at night.",
           "vi": "Một số loài động vật săn mồi vào ban đêm."
+        },
+        {
+          "en": "They went on a hunt for rare birds.",
+          "vi": "Họ tham gia chuyến tìm kiếm các loài chim quý hiếm."
         }
       ],
       "distractors": [
