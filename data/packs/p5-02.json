@@ -315,7 +315,7 @@
     {
       "id": "w-appeal",
       "word": "appeal",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-02",
@@ -335,6 +335,10 @@
         {
           "en": "The quiet location is part of the hotel's appeal.",
           "vi": "Vị trí yên tĩnh là một phần sức hấp dẫn của khách sạn."
+        },
+        {
+          "en": "The charity appealed for donations.",
+          "vi": "Tổ chức từ thiện kêu gọi quyên góp."
         }
       ],
       "distractors": [
@@ -355,7 +359,7 @@
     {
       "id": "w-approach",
       "word": "approach",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-02",
@@ -375,6 +379,10 @@
         {
           "en": "Her approach to learning languages is based on daily practice.",
           "vi": "Phương pháp học ngôn ngữ của cô ấy dựa trên việc luyện tập hằng ngày."
+        },
+        {
+          "en": "We approached the station on foot.",
+          "vi": "Chúng tôi đi bộ đến gần nhà ga."
         }
       ],
       "distractors": [
