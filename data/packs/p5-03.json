@@ -155,7 +155,7 @@
     {
       "id": "w-attempt",
       "word": "attempt",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-03",
@@ -175,6 +175,10 @@
         {
           "en": "The team made a serious attempt to improve the service.",
           "vi": "Nhóm đã nỗ lực nghiêm túc để cải thiện dịch vụ."
+        },
+        {
+          "en": "She attempted to answer every question.",
+          "vi": "Cô ấy cố gắng trả lời mọi câu hỏi."
         }
       ],
       "distractors": [
@@ -395,7 +399,7 @@
     {
       "id": "w-beyond",
       "word": "beyond",
-      "pos": "prep.",
+      "pos": "prep./adv.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-03",
@@ -415,6 +419,10 @@
         {
           "en": "The cost was beyond our original budget.",
           "vi": "Chi phí vượt quá ngân sách ban đầu của chúng tôi."
+        },
+        {
+          "en": "The village lies beyond the hills.",
+          "vi": "Ngôi làng nằm phía bên kia những ngọn đồi."
         }
       ],
       "distractors": [
@@ -475,7 +483,7 @@
     {
       "id": "w-blame",
       "word": "blame",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-03",
@@ -495,6 +503,10 @@
         {
           "en": "She blamed the delay on a problem with the train service.",
           "vi": "Cô ấy cho rằng sự chậm trễ là do vấn đề của dịch vụ tàu."
+        },
+        {
+          "en": "The report placed the blame on poor planning.",
+          "vi": "Báo cáo quy trách nhiệm cho việc lập kế hoạch kém."
         }
       ],
       "distractors": [
@@ -675,7 +687,7 @@
     {
       "id": "w-broadcast",
       "word": "broadcast",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-03",
@@ -695,6 +707,10 @@
         {
           "en": "The interview was broadcast across the country.",
           "vi": "Buổi phỏng vấn được phát sóng trên khắp cả nước."
+        },
+        {
+          "en": "The match was broadcast live on television.",
+          "vi": "Trận đấu được phát sóng trực tiếp trên truyền hình."
         }
       ],
       "distractors": [
