@@ -81,7 +81,7 @@
       "pack": "p3-11",
       "sense": {
         "vi": "xuất hiện; có vẻ",
-        "def_en": "to become visible or to start to be seen"
+        "def_en": "to become visible or start to be seen, or to seem to have a particular quality"
       },
       "phrase": {
         "en": "appear on the screen",
@@ -613,8 +613,8 @@
           "vi": "Bản báo cáo mô tả một cuộc tấn công vào thị trấn."
         },
         {
-          "en": "He faced an attack of criticism online.",
-          "vi": "Anh ấy phải đối mặt với sự chỉ trích dữ dội trên mạng."
+          "en": "The company came under attack for its decision.",
+          "vi": "Công ty bị chỉ trích gay gắt vì quyết định của mình."
         }
       ],
       "distractors": [
