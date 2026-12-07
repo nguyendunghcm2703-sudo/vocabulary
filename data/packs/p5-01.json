@@ -515,7 +515,7 @@
     {
       "id": "w-advance",
       "word": "advance",
-      "pos": "n.",
+      "pos": "n./v./adj.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-01",
@@ -535,6 +535,10 @@
         {
           "en": "The discovery was a major advance in science.",
           "vi": "Phát hiện này là một bước tiến lớn trong khoa học."
+        },
+        {
+          "en": "The team advanced to the final.",
+          "vi": "Đội đã tiến vào trận chung kết."
         }
       ],
       "distractors": [
@@ -715,7 +719,7 @@
     {
       "id": "w-aid",
       "word": "aid",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-01",
@@ -735,6 +739,10 @@
         {
           "en": "The charity sent aid to families affected by the storm.",
           "vi": "Tổ chức từ thiện gửi viện trợ đến các gia đình bị ảnh hưởng bởi cơn bão."
+        },
+        {
+          "en": "A first-aid kit can aid recovery from minor injuries.",
+          "vi": "Bộ sơ cứu có thể hỗ trợ quá trình hồi phục sau những chấn thương nhẹ."
         }
       ],
       "distractors": [
