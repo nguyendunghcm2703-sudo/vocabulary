@@ -35,7 +35,7 @@
     {
       "id": "w-state",
       "word": "state",
-      "pos": "n.",
+      "pos": "n./adj./v.",
       "level": "A2",
       "sense": {
         "vi": "tình trạng; trạng thái",
@@ -53,6 +53,10 @@
         {
           "en": "I was surprised by the state of the garden.",
           "vi": "Tôi ngạc nhiên về tình trạng của khu vườn."
+        },
+        {
+          "en": "The report clearly states the main problem.",
+          "vi": "Báo cáo nêu rõ vấn đề chính."
         }
       ],
       "distractors": [
@@ -115,7 +119,7 @@
     {
       "id": "w-step",
       "word": "step",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "sense": {
         "vi": "bước chân; bước",
@@ -133,6 +137,10 @@
         {
           "en": "Be careful on the last step.",
           "vi": "Hãy cẩn thận ở bậc cuối cùng."
+        },
+        {
+          "en": "Please step inside and take a seat.",
+          "vi": "Mời bước vào trong và ngồi xuống."
         }
       ],
       "distractors": [
@@ -235,7 +243,7 @@
     {
       "id": "w-store",
       "word": "store",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "sense": {
         "vi": "cửa hàng",
@@ -253,6 +261,10 @@
         {
           "en": "The store closes at nine.",
           "vi": "Cửa hàng đóng cửa lúc chín giờ."
+        },
+        {
+          "en": "You can store your files in the cloud.",
+          "vi": "Bạn có thể lưu trữ các tệp của mình trên đám mây."
         }
       ],
       "distractors": [
@@ -315,7 +327,7 @@
     {
       "id": "w-straight",
       "word": "straight",
-      "pos": "adj.",
+      "pos": "adv./adj.",
       "level": "A2",
       "sense": {
         "vi": "thẳng; không cong",
@@ -333,6 +345,10 @@
         {
           "en": "Keep your back straight when you sit.",
           "vi": "Hãy giữ lưng thẳng khi ngồi."
+        },
+        {
+          "en": "Go straight ahead for two blocks.",
+          "vi": "Đi thẳng về phía trước hai dãy phố."
         }
       ],
       "distractors": [
@@ -435,7 +451,7 @@
     {
       "id": "w-stress",
       "word": "stress",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "sense": {
         "vi": "sự căng thẳng; áp lực",
@@ -453,6 +469,10 @@
         {
           "en": "Walking helps me deal with stress.",
           "vi": "Đi bộ giúp tôi đối phó với căng thẳng."
+        },
+        {
+          "en": "The teacher stressed the importance of regular practice.",
+          "vi": "Giáo viên nhấn mạnh tầm quan trọng của việc luyện tập thường xuyên."
         }
       ],
       "distractors": [
@@ -475,7 +495,7 @@
     {
       "id": "w-structure",
       "word": "structure",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "sense": {
         "vi": "cấu trúc; kết cấu",
@@ -493,6 +513,10 @@
         {
           "en": "I understand the basic structure of the lesson.",
           "vi": "Tôi hiểu cấu trúc cơ bản của bài học."
+        },
+        {
+          "en": "The course is structured around practical tasks.",
+          "vi": "Khóa học được xây dựng xoay quanh các nhiệm vụ thực tế."
         }
       ],
       "distractors": [
@@ -635,7 +659,7 @@
     {
       "id": "w-such",
       "word": "such",
-      "pos": "det.",
+      "pos": "det./pron.",
       "level": "A2",
       "sense": {
         "vi": "như vậy; đến mức như thế",
@@ -653,6 +677,10 @@
         {
           "en": "I have never heard such a strange story.",
           "vi": "Tôi chưa bao giờ nghe một câu chuyện kỳ lạ đến thế."
+        },
+        {
+          "en": "Such was the excitement that nobody wanted to leave.",
+          "vi": "Sự hào hứng lớn đến mức không ai muốn rời đi."
         }
       ],
       "distractors": [
@@ -795,7 +823,7 @@
     {
       "id": "w-suit",
       "word": "suit",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "sense": {
         "vi": "bộ com-lê; bộ vest",
@@ -813,6 +841,10 @@
         {
           "en": "I need a suit for the wedding.",
           "vi": "Tôi cần một bộ vest cho đám cưới."
+        },
+        {
+          "en": "This time would suit me better.",
+          "vi": "Thời gian này sẽ phù hợp với tôi hơn."
         }
       ],
       "distractors": [
