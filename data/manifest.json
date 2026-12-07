@@ -3845,8 +3845,42 @@
       },
       "file": "packs/p4-22.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-23",
+      "dot": 4,
+      "title_vi": "Lựa chọn, chuẩn bị và đời sống",
+      "title_en": "Choices, Preparation & Life",
+      "words": [
+        "w-portrait",
+        "w-possibly",
+        "w-pot",
+        "w-pour",
+        "w-poverty",
+        "w-powder",
+        "w-powerful",
+        "w-practical",
+        "w-pray",
+        "w-prayer",
+        "w-prediction",
+        "w-prepared",
+        "w-presentation",
+        "w-press",
+        "w-pressure",
+        "w-pretend",
+        "w-previous",
+        "w-previously",
+        "w-priest",
+        "w-primary"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p4-23.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2133,
+  "total_words": 2153,
   "pack_count": 100
 }
