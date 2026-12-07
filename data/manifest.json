@@ -3267,8 +3267,42 @@
       },
       "file": "packs/p4-05.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-06",
+      "dot": 4,
+      "title_vi": "Giao tiếp và suy luận",
+      "title_en": "Communication & reasoning",
+      "words": [
+        "w-childhood",
+        "w-claim",
+        "w-clause",
+        "w-click",
+        "w-client",
+        "w-cloth",
+        "w-clue",
+        "w-coal",
+        "w-coin",
+        "w-collection",
+        "w-coloured",
+        "w-combine",
+        "w-commercial",
+        "w-commit",
+        "w-communication",
+        "w-comparison",
+        "w-competitive",
+        "w-competitor",
+        "w-complaint",
+        "w-complex"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p4-06.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1793,
+  "total_words": 1813,
   "pack_count": 100
 }
