@@ -35,7 +35,7 @@
     {
       "id": "w-inside",
       "word": "inside",
-      "pos": "prep.",
+      "pos": "prep./adv./n./adj.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-27",
@@ -795,7 +795,7 @@
     {
       "id": "w-joke",
       "word": "joke",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-27",
@@ -804,8 +804,8 @@
         "def_en": "something said or done to make people laugh"
       },
       "phrase": {
-        "en": "tell a joke",
-        "vi": "kể chuyện cười"
+        "en": "joke with a friend",
+        "vi": "đùa với một người bạn"
       },
       "examples": [
         {
@@ -813,8 +813,8 @@
           "vi": "Anh ấy kể một câu chuyện cười vui nhộn vào bữa trưa."
         },
         {
-          "en": "It was only a joke, so nobody was upset.",
-          "vi": "Đó chỉ là một trò đùa nên không ai buồn."
+          "en": "He likes to joke with his friends.",
+          "vi": "Anh ấy thích đùa với bạn bè."
         }
       ],
       "distractors": [
