@@ -35,7 +35,7 @@
     {
       "id": "w-when",
       "word": "when",
-      "pos": "adv.",
+      "pos": "adv./conj.",
       "level": "A1",
       "dot": 2,
       "pack": "p2-49",
@@ -75,7 +75,7 @@
     {
       "id": "w-where",
       "word": "where",
-      "pos": "adv.",
+      "pos": "adv./conj.",
       "level": "A1",
       "dot": 2,
       "pack": "p2-49",
@@ -115,7 +115,7 @@
     {
       "id": "w-which",
       "word": "which",
-      "pos": "pron.",
+      "pos": "pron./det.",
       "level": "A1",
       "dot": 2,
       "pack": "p2-49",
@@ -324,8 +324,8 @@
         "def_en": "not having or not using something"
       },
       "phrase": {
-        "en": "without a doubt",
-        "vi": "không chút nghi ngờ; chắc chắn"
+        "en": "without help",
+        "vi": "không có sự giúp đỡ"
       },
       "examples": [
         {
@@ -441,7 +441,7 @@
       "pack": "p2-49",
       "sense": {
         "vi": "người lao động; công nhân; nhân viên",
-        "def_en": "a person who does a job, especially one that involves physical work"
+        "def_en": "a person who works, especially for a company or organization"
       },
       "phrase": {
         "en": "office worker",
