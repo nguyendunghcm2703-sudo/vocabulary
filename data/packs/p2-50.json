@@ -5,7 +5,7 @@
     "title_vi": "Bản thân và thế giới xung quanh",
     "title_en": "People & The World Around Us",
     "words": [
-      "w-nuclear",
+      "w-number",
       "w-young",
       "w-your",
       "w-yourself"
@@ -17,38 +17,38 @@
   },
   "words": [
     {
-      "id": "w-nuclear",
-      "word": "nuclear",
+      "id": "w-number",
+      "word": "number",
       "pos": "n.",
       "level": "A1",
       "dot": 2,
       "pack": "p2-50",
       "sense": {
-        "vi": "năng lượng hạt nhân; hạt nhân",
-        "def_en": "relating to the energy that is produced by changing the structure of atoms"
+        "vi": "con số; số lượng; số điện thoại hoặc mã số",
+        "def_en": "a word or symbol that represents an amount or position in a series"
       },
       "phrase": {
-        "en": "nuclear energy",
-        "vi": "năng lượng hạt nhân"
+        "en": "phone number",
+        "vi": "số điện thoại"
       },
       "examples": [
         {
-          "en": "Some countries use nuclear energy to produce electricity.",
-          "vi": "Một số quốc gia sử dụng năng lượng hạt nhân để sản xuất điện."
+          "en": "What is your phone number?",
+          "vi": "Số điện thoại của bạn là gì?"
         },
         {
-          "en": "The debate about nuclear power continues.",
-          "vi": "Cuộc tranh luận về năng lượng hạt nhân vẫn tiếp diễn."
+          "en": "Write your name and number on the form.",
+          "vi": "Hãy ghi tên và số của bạn vào biểu mẫu."
         }
       ],
       "distractors": [
-        "solar",
-        "wind",
-        "natural"
+        "address",
+        "date",
+        "price"
       ],
       "status": "draft",
       "icon": "📘",
-      "normalized_word": "nuclear",
+      "normalized_word": "number",
       "topics": [
         "p2-50"
       ],
