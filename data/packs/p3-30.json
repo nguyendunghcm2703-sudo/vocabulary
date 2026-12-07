@@ -75,7 +75,7 @@
     {
       "id": "w-mail",
       "word": "mail",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-30",
@@ -84,8 +84,8 @@
         "def_en": "letters and parcels sent or received through a postal service"
       },
       "phrase": {
-        "en": "check the mail",
-        "vi": "kiểm tra thư"
+        "en": "mail a letter",
+        "vi": "gửi thư qua bưu điện"
       },
       "examples": [
         {
@@ -93,8 +93,8 @@
           "vi": "Có một lá thư gửi cho bạn trong hòm thư."
         },
         {
-          "en": "I received the package by mail yesterday.",
-          "vi": "Hôm qua tôi nhận được gói hàng qua đường bưu điện."
+          "en": "I'll mail the documents tomorrow.",
+          "vi": "Ngày mai tôi sẽ gửi các tài liệu qua bưu điện."
         }
       ],
       "distractors": [
@@ -155,7 +155,7 @@
     {
       "id": "w-male",
       "word": "male",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-30",
@@ -173,8 +173,8 @@
           "vi": "Chim trống và chim mái trông khác nhau."
         },
         {
-          "en": "The survey included both male and female participants.",
-          "vi": "Cuộc khảo sát có cả người tham gia nam và nữ."
+          "en": "The study included ten males and twelve females.",
+          "vi": "Nghiên cứu có mười nam và mười hai nữ tham gia."
         }
       ],
       "distractors": [
@@ -315,7 +315,7 @@
     {
       "id": "w-mark",
       "word": "mark",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-30",
@@ -324,8 +324,8 @@
         "def_en": "to write or make a sign on something, or to give a score to work"
       },
       "phrase": {
-        "en": "mark the answer",
-        "vi": "đánh dấu câu trả lời"
+        "en": "a question mark",
+        "vi": "dấu chấm hỏi"
       },
       "examples": [
         {
@@ -333,8 +333,8 @@
           "vi": "Vui lòng đánh dấu vào câu trả lời đúng."
         },
         {
-          "en": "The teacher will mark our tests tomorrow.",
-          "vi": "Ngày mai giáo viên sẽ chấm bài kiểm tra của chúng tôi."
+          "en": "There is a small mark on the wall.",
+          "vi": "Có một vết nhỏ trên tường."
         }
       ],
       "distractors": [
@@ -395,7 +395,7 @@
     {
       "id": "w-material",
       "word": "material",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-30",
@@ -515,7 +515,7 @@
     {
       "id": "w-matter",
       "word": "matter",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-30",
@@ -524,8 +524,8 @@
         "def_en": "a subject or situation that needs to be considered or dealt with"
       },
       "phrase": {
-        "en": "a personal matter",
-        "vi": "một vấn đề cá nhân"
+        "en": "what matters most",
+        "vi": "điều quan trọng nhất"
       },
       "examples": [
         {
@@ -533,8 +533,8 @@
           "vi": "Chúng ta cần thảo luận một vấn đề quan trọng."
         },
         {
-          "en": "It is a small matter, so don't worry.",
-          "vi": "Đó chỉ là chuyện nhỏ, vì vậy đừng lo lắng."
+          "en": "Your health matters more than your work.",
+          "vi": "Sức khỏe của bạn quan trọng hơn công việc."
         }
       ],
       "distractors": [
@@ -715,7 +715,7 @@
     {
       "id": "w-mention",
       "word": "mention",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-30",
@@ -724,8 +724,8 @@
         "def_en": "to speak or write about someone or something briefly"
       },
       "phrase": {
-        "en": "mention a name",
-        "vi": "nhắc đến một cái tên"
+        "en": "not to mention",
+        "vi": "chưa kể đến"
       },
       "examples": [
         {
@@ -733,8 +733,8 @@
           "vi": "Cô ấy không đề cập đến cuộc họp trong email."
         },
         {
-          "en": "Please mention any changes at the next meeting.",
-          "vi": "Vui lòng đề cập mọi thay đổi trong cuộc họp tiếp theo."
+          "en": "He made no mention of the cost.",
+          "vi": "Anh ấy không hề đề cập đến chi phí."
         }
       ],
       "distractors": [
