@@ -97,8 +97,8 @@
           "vi": "Một số doanh nghiệp nhỏ đã sụp đổ trong giai đoạn khó khăn."
         },
         {
-          "en": "The building collapsed after the storm.",
-          "vi": "Tòa nhà sụp đổ sau cơn bão."
+          "en": "The runner collapsed from exhaustion near the finish line.",
+          "vi": "Người chạy bộ kiệt sức và ngã quỵ gần vạch đích."
         }
       ],
       "distractors": [
@@ -125,7 +125,7 @@
       "pack": "p5-08",
       "sense": {
         "vi": "lệnh; câu lệnh",
-        "def_en": "an instruction that tells someone or a computer what to do"
+        "def_en": "an instruction that tells someone or a computer what to do; to give someone an order"
       },
       "phrase": {
         "en": "give a command",
@@ -138,7 +138,7 @@
         },
         {
           "en": "The teacher gave a clear command to the class.",
-          "vi": "Giáo viên đưa ra một chỉ dẫn rõ ràng cho cả lớp."
+          "vi": "Giáo viên đưa ra một chỉ thị rõ ràng cho cả lớp."
         },
         {
           "en": "The officer commanded the group to stop.",
@@ -185,8 +185,8 @@
           "vi": "Ứng dụng đôi khi bị sập khi tôi mở một tệp lớn."
         },
         {
-          "en": "The computer crashed during the update.",
-          "vi": "Máy tính bị treo trong lúc cập nhật."
+          "en": "The two cars crashed at the junction.",
+          "vi": "Hai chiếc ô tô va chạm tại ngã tư."
         }
       ],
       "distractors": [
@@ -541,7 +541,7 @@
       "pack": "p5-08",
       "sense": {
         "vi": "trưng bày; hiển thị",
-        "def_en": "to show something so that people can see it"
+        "def_en": "to show something so that people can see it, or an arrangement of things put out for people to look at"
       },
       "phrase": {
         "en": "display the results",
