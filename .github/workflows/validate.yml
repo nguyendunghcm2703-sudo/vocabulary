@@ -30,5 +30,8 @@ jobs:
       - name: Audit Oxford source index
         run: npm run audit:oxford
 
+      - name: Audit Oxford 3000 coverage
+        run: npm run audit:coverage
+
       - name: Build application
         run: npm run build
