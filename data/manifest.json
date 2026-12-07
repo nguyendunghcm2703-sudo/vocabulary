@@ -3777,8 +3777,42 @@
       },
       "file": "packs/p4-20.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-21",
+      "dot": 4,
+      "title_vi": "Tham gia, trải nghiệm và cuộc sống",
+      "title_en": "Participation, Experiences & Daily Life",
+      "words": [
+        "w-organizer",
+        "w-originally",
+        "w-ought",
+        "w-ours",
+        "w-outdoor",
+        "w-outdoors",
+        "w-package",
+        "w-painful",
+        "w-pale",
+        "w-pan",
+        "w-participate",
+        "w-particularly",
+        "w-passion",
+        "w-path",
+        "w-payment",
+        "w-peaceful",
+        "w-percentage",
+        "w-perfectly",
+        "w-performance",
+        "w-personally"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p4-21.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2093,
+  "total_words": 2113,
   "pack_count": 100
 }
