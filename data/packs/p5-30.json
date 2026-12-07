@@ -234,7 +234,7 @@
     {
       "id": "w-evil",
       "word": "evil",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-30",
@@ -254,6 +254,10 @@
         {
           "en": "The story explores the difference between good and evil.",
           "vi": "Câu chuyện khám phá sự khác biệt giữa cái thiện và cái ác."
+        },
+        {
+          "en": "The story describes the struggle between good and evil.",
+          "vi": "Câu chuyện mô tả cuộc đấu tranh giữa cái thiện và cái ác."
         }
       ],
       "distractors": [
@@ -314,7 +318,7 @@
     {
       "id": "w-harm",
       "word": "harm",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-30",
@@ -334,6 +338,10 @@
         {
           "en": "Too much noise can cause harm to wildlife.",
           "vi": "Tiếng ồn quá mức có thể gây hại cho động vật hoang dã."
+        },
+        {
+          "en": "Too much noise can harm your hearing.",
+          "vi": "Tiếng ồn quá lớn có thể gây hại cho thính giác."
         }
       ],
       "distractors": [
@@ -474,7 +482,7 @@
     {
       "id": "w-military",
       "word": "military",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-30",
@@ -494,6 +502,10 @@
         {
           "en": "The government announced changes to military training.",
           "vi": "Chính phủ công bố những thay đổi trong chương trình huấn luyện quân đội."
+        },
+        {
+          "en": "He joined the military after school.",
+          "vi": "Anh ấy gia nhập quân đội sau khi học xong."
         }
       ],
       "distractors": [
@@ -634,7 +646,7 @@
     {
       "id": "w-tear1",
       "word": "tear1",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-30",
@@ -654,6 +666,10 @@
         {
           "en": "The label is easy to tear off.",
           "vi": "Nhãn này rất dễ xé ra."
+        },
+        {
+          "en": "There was a tear in the page.",
+          "vi": "Có một vết rách trên trang giấy."
         }
       ],
       "distractors": [
@@ -754,7 +770,7 @@
     {
       "id": "w-wound",
       "word": "wound",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-30",
@@ -774,6 +790,10 @@
         {
           "en": "The athlete took time off to recover from a leg wound.",
           "vi": "Vận động viên nghỉ một thời gian để hồi phục vết thương ở chân."
+        },
+        {
+          "en": "The nurse cleaned the wound.",
+          "vi": "Y tá làm sạch vết thương."
         }
       ],
       "distractors": [
