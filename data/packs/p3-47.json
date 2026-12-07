@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-47",
+    "dot": 3,
+    "title_vi": "Phương tiện, thiên nhiên và cuộc sống",
+    "title_en": "Transport, Nature & Everyday Life",
+    "words": [
+      "w-van",
+      "w-variety",
+      "w-vehicle",
+      "w-view",
+      "w-virus",
+      "w-voice",
+      "w-war",
+      "w-washing",
+      "w-wave",
+      "w-weak",
+      "w-web",
+      "w-wedding",
+      "w-weight",
+      "w-wet",
+      "w-wheel",
+      "w-while",
+      "w-whole",
+      "w-whose",
+      "w-wide",
+      "w-wild"
+    ],
+    "theme": {
+      "h": 185,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-van",
+      "word": "van",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-47",
+      "sense": {
+        "vi": "xe tải nhỏ; xe van",
+        "def_en": "a road vehicle used for carrying goods or a small number of people"
+      },
+      "phrase": {
+        "en": "a delivery van",
+        "vi": "xe van giao hàng"
+      },
+      "examples": [
+        {
+          "en": "A white van stopped outside the house.",
+          "vi": "Một chiếc xe van màu trắng dừng bên ngoài ngôi nhà."
+        },
+        {
+          "en": "The shop uses a van to deliver orders.",
+          "vi": "Cửa hàng dùng xe van để giao đơn hàng."
+        }
+      ],
+      "distractors": [
+        "lorry",
+        "bicycle",
+        "tractor"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "van",
+      "topics": [
+        "p3-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-variety",
+      "word": "variety",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-47",
+      "sense": {
+        "vi": "sự đa dạng; nhiều loại",
+        "def_en": "a number of different things or people of the same general type"
+      },
+      "phrase": {
+        "en": "a wide variety of",
+        "vi": "nhiều loại"
+      },
+      "examples": [
+        {
+          "en": "The market sells a variety of fresh fruit.",
+          "vi": "Khu chợ bán nhiều loại trái cây tươi."
+        },
+        {
+          "en": "There is a wide variety of activities at the club.",
+          "vi": "Câu lạc bộ có nhiều hoạt động đa dạng."
+        }
+      ],
+      "distractors": [
+        "uniformity",
+        "shortage",
+        "absence"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "variety",
+      "topics": [
+        "p3-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-vehicle",
+      "word": "vehicle",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-47",
+      "sense": {
+        "vi": "phương tiện giao thông",
+        "def_en": "a machine used for carrying people or goods from one place to another"
+      },
+      "phrase": {
+        "en": "a motor vehicle",
+        "vi": "phương tiện cơ giới"
+      },
+      "examples": [
+        {
+          "en": "Every vehicle must stop at the red light.",
+          "vi": "Mọi phương tiện phải dừng khi đèn đỏ."
+        },
+        {
+          "en": "This vehicle can carry six people.",
+          "vi": "Phương tiện này có thể chở sáu người."
+        }
+      ],
+      "distractors": [
+        "building",
+        "journey",
+        "passenger"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "vehicle",
+      "topics": [
+        "p3-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-view",
+      "word": "view",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-47",
+      "sense": {
+        "vi": "quang cảnh; tầm nhìn",
+        "def_en": "what you can see from a particular place"
+      },
+      "phrase": {
+        "en": "a beautiful view",
+        "vi": "quang cảnh đẹp"
+      },
+      "examples": [
+        {
+          "en": "The hotel room has a view of the sea.",
+          "vi": "Phòng khách sạn nhìn ra biển."
+        },
+        {
+          "en": "We stopped to enjoy the view from the hill.",
+          "vi": "Chúng tôi dừng lại để ngắm cảnh từ ngọn đồi."
+        }
+      ],
+      "distractors": [
+        "noise",
+        "smell",
+        "temperature"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "view",
+      "topics": [
+        "p3-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-virus",
+      "word": "virus",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-47",
+      "sense": {
+        "vi": "vi-rút",
+        "def_en": "a very small organism that can cause illness"
+      },
+      "phrase": {
+        "en": "a computer virus",
+        "vi": "vi-rút máy tính"
+      },
+      "examples": [
+        {
+          "en": "The doctor explained how the virus spreads.",
+          "vi": "Bác sĩ giải thích vi-rút lây lan như thế nào."
+        },
+        {
+          "en": "A computer virus damaged several files.",
+          "vi": "Một vi-rút máy tính đã làm hỏng một số tệp."
+        }
+      ],
+      "distractors": [
+        "vitamin",
+        "mineral",
+        "bacteria"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "virus",
+      "topics": [
+        "p3-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-voice",
+      "word": "voice",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-47",
+      "sense": {
+        "vi": "giọng nói; tiếng nói",
+        "def_en": "the sound made when a person speaks or sings"
+      },
+      "phrase": {
+        "en": "a loud voice",
+        "vi": "giọng nói lớn"
+      },
+      "examples": [
+        {
+          "en": "I recognized her voice on the phone.",
+          "vi": "Tôi nhận ra giọng cô ấy qua điện thoại."
+        },
+        {
+          "en": "He spoke in a quiet voice.",
+          "vi": "Anh ấy nói bằng giọng nhỏ nhẹ."
+        }
+      ],
+      "distractors": [
+        "face",
+        "gesture",
+        "shadow"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "voice",
+      "topics": [
+        "p3-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-war",
+      "word": "war",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-47",
+      "sense": {
+        "vi": "chiến tranh",
+        "def_en": "fighting between countries or groups over a period of time"
+      },
+      "phrase": {
+        "en": "during the war",
+        "vi": "trong thời chiến"
+      },
+      "examples": [
+        {
+          "en": "The museum tells the story of the war.",
+          "vi": "Bảo tàng kể lại câu chuyện về cuộc chiến."
+        },
+        {
+          "en": "Many families had to leave their homes during the war.",
+          "vi": "Nhiều gia đình phải rời nhà trong thời chiến."
+        }
+      ],
+      "distractors": [
+        "peace",
+        "holiday",
+        "competition"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "war",
+      "topics": [
+        "p3-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-washing",
+      "word": "washing",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-47",
+      "sense": {
+        "vi": "đồ cần giặt; việc giặt giũ",
+        "def_en": "clothes or other things that need to be washed"
+      },
+      "phrase": {
+        "en": "do the washing",
+        "vi": "giặt quần áo"
+      },
+      "examples": [
+        {
+          "en": "I need to do the washing this evening.",
+          "vi": "Tối nay tôi cần giặt quần áo."
+        },
+        {
+          "en": "She hung the washing outside to dry.",
+          "vi": "Cô ấy phơi quần áo đã giặt ở bên ngoài."
+        }
+      ],
+      "distractors": [
+        "cooking",
+        "shopping",
+        "painting"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "washing",
+      "topics": [
+        "p3-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wave",
+      "word": "wave",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-47",
+      "sense": {
+        "vi": "con sóng",
+        "def_en": "a raised line of water that moves across the surface of the sea"
+      },
+      "phrase": {
+        "en": "a big wave",
+        "vi": "một con sóng lớn"
+      },
+      "examples": [
+        {
+          "en": "A large wave reached the beach.",
+          "vi": "Một con sóng lớn tràn vào bãi biển."
+        },
+        {
+          "en": "We watched the waves from the shore.",
+          "vi": "Chúng tôi ngắm những con sóng từ bờ biển."
+        }
+      ],
+      "distractors": [
+        "cloud",
+        "stone",
+        "forest"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "wave",
+      "topics": [
+        "p3-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-weak",
+      "word": "weak",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-47",
+      "sense": {
+        "vi": "yếu; không khỏe",
+        "def_en": "not physically strong or not having much power"
+      },
+      "phrase": {
+        "en": "feel weak",
+        "vi": "cảm thấy yếu"
+      },
+      "examples": [
+        {
+          "en": "I felt weak after the long walk.",
+          "vi": "Tôi cảm thấy yếu sau chuyến đi bộ dài."
+        },
+        {
+          "en": "The signal is too weak here.",
+          "vi": "Tín hiệu ở đây quá yếu."
+        }
+      ],
+      "distractors": [
+        "strong",
+        "healthy",
+        "powerful"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "weak",
+      "topics": [
+        "p3-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-web",
+      "word": "web",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-47",
+      "sense": {
+        "vi": "mạng nhện; mạng internet",
+        "def_en": "a net made by a spider, or the system of connected pages on the internet"
+      },
+      "phrase": {
+        "en": "the World Wide Web",
+        "vi": "mạng toàn cầu"
+      },
+      "examples": [
+        {
+          "en": "A spider made a web near the window.",
+          "vi": "Một con nhện giăng mạng gần cửa sổ."
+        },
+        {
+          "en": "I found the information on the web.",
+          "vi": "Tôi tìm thấy thông tin trên mạng."
+        }
+      ],
+      "distractors": [
+        "cable",
+        "screen",
+        "keyboard"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "web",
+      "topics": [
+        "p3-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wedding",
+      "word": "wedding",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-47",
+      "sense": {
+        "vi": "đám cưới; lễ cưới",
+        "def_en": "a ceremony in which two people get married"
+      },
+      "phrase": {
+        "en": "a wedding ceremony",
+        "vi": "lễ cưới"
+      },
+      "examples": [
+        {
+          "en": "Their wedding will take place in June.",
+          "vi": "Đám cưới của họ sẽ diễn ra vào tháng Sáu."
+        },
+        {
+          "en": "We bought a gift for the wedding.",
+          "vi": "Chúng tôi mua một món quà cho đám cưới."
+        }
+      ],
+      "distractors": [
+        "birthday",
+        "meeting",
+        "lesson"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "wedding",
+      "topics": [
+        "p3-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-weight",
+      "word": "weight",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-47",
+      "sense": {
+        "vi": "cân nặng; trọng lượng",
+        "def_en": "how heavy a person or thing is"
+      },
+      "phrase": {
+        "en": "body weight",
+        "vi": "trọng lượng cơ thể"
+      },
+      "examples": [
+        {
+          "en": "The weight of the bag is about five kilograms.",
+          "vi": "Chiếc túi nặng khoảng năm ki-lô-gam."
+        },
+        {
+          "en": "Please check the weight before you send the parcel.",
+          "vi": "Vui lòng kiểm tra trọng lượng trước khi gửi bưu kiện."
+        }
+      ],
+      "distractors": [
+        "height",
+        "length",
+        "speed"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "weight",
+      "topics": [
+        "p3-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wet",
+      "word": "wet",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-47",
+      "sense": {
+        "vi": "ướt",
+        "def_en": "covered with water or another liquid"
+      },
+      "phrase": {
+        "en": "get wet",
+        "vi": "bị ướt"
+      },
+      "examples": [
+        {
+          "en": "The grass is still wet after the rain.",
+          "vi": "Cỏ vẫn còn ướt sau cơn mưa."
+        },
+        {
+          "en": "My shoes got wet in the puddle.",
+          "vi": "Giày của tôi bị ướt trong vũng nước."
+        }
+      ],
+      "distractors": [
+        "dry",
+        "empty",
+        "warm"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "wet",
+      "topics": [
+        "p3-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wheel",
+      "word": "wheel",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-47",
+      "sense": {
+        "vi": "bánh xe",
+        "def_en": "a round object that turns around a central point and helps a vehicle move"
+      },
+      "phrase": {
+        "en": "a bicycle wheel",
+        "vi": "bánh xe đạp"
+      },
+      "examples": [
+        {
+          "en": "One wheel on my bicycle needs repairing.",
+          "vi": "Một bánh xe đạp của tôi cần được sửa."
+        },
+        {
+          "en": "The car has a spare wheel in the back.",
+          "vi": "Chiếc ô tô có một bánh xe dự phòng ở phía sau."
+        }
+      ],
+      "distractors": [
+        "engine",
+        "window",
+        "mirror"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "wheel",
+      "topics": [
+        "p3-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-while",
+      "word": "while",
+      "pos": "conj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-47",
+      "sense": {
+        "vi": "trong khi; trong lúc",
+        "def_en": "during the time that something else is happening"
+      },
+      "phrase": {
+        "en": "while I was waiting",
+        "vi": "trong lúc tôi đang đợi"
+      },
+      "examples": [
+        {
+          "en": "I listened to music while I was cooking.",
+          "vi": "Tôi nghe nhạc trong khi nấu ăn."
+        },
+        {
+          "en": "Please wait here while I speak to the manager.",
+          "vi": "Vui lòng đợi ở đây trong lúc tôi nói chuyện với quản lý."
+        }
+      ],
+      "distractors": [
+        "because",
+        "unless",
+        "although"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "while",
+      "topics": [
+        "p3-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-whole",
+      "word": "whole",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-47",
+      "sense": {
+        "vi": "toàn bộ; cả",
+        "def_en": "complete, with no part missing"
+      },
+      "phrase": {
+        "en": "the whole day",
+        "vi": "suốt cả ngày"
+      },
+      "examples": [
+        {
+          "en": "I spent the whole day at home.",
+          "vi": "Tôi ở nhà suốt cả ngày."
+        },
+        {
+          "en": "She ate the whole sandwich.",
+          "vi": "Cô ấy ăn hết cả chiếc bánh mì."
+        }
+      ],
+      "distractors": [
+        "half",
+        "single",
+        "broken"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "whole",
+      "topics": [
+        "p3-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-whose",
+      "word": "whose",
+      "pos": "det.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-47",
+      "sense": {
+        "vi": "của ai",
+        "def_en": "used to ask or say which person something belongs to"
+      },
+      "phrase": {
+        "en": "whose bag",
+        "vi": "túi của ai"
+      },
+      "examples": [
+        {
+          "en": "Whose keys are these?",
+          "vi": "Chìa khóa này là của ai?"
+        },
+        {
+          "en": "I met a student whose brother studies here.",
+          "vi": "Tôi gặp một học sinh có anh trai học ở đây."
+        }
+      ],
+      "distractors": [
+        "which",
+        "where",
+        "when"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "whose",
+      "topics": [
+        "p3-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wide",
+      "word": "wide",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-47",
+      "sense": {
+        "vi": "rộng",
+        "def_en": "measuring a large distance from one side to the other"
+      },
+      "phrase": {
+        "en": "a wide road",
+        "vi": "con đường rộng"
+      },
+      "examples": [
+        {
+          "en": "The river is very wide here.",
+          "vi": "Con sông ở đây rất rộng."
+        },
+        {
+          "en": "They live on a wide, quiet street.",
+          "vi": "Họ sống trên một con phố rộng và yên tĩnh."
+        }
+      ],
+      "distractors": [
+        "narrow",
+        "short",
+        "shallow"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "wide",
+      "topics": [
+        "p3-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wild",
+      "word": "wild",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-47",
+      "sense": {
+        "vi": "hoang dã; mọc tự nhiên",
+        "def_en": "living or growing in nature rather than being kept or controlled by people"
+      },
+      "phrase": {
+        "en": "wild animals",
+        "vi": "động vật hoang dã"
+      },
+      "examples": [
+        {
+          "en": "We saw wild birds near the lake.",
+          "vi": "Chúng tôi nhìn thấy chim hoang dã gần hồ."
+        },
+        {
+          "en": "These flowers grow wild in the hills.",
+          "vi": "Những bông hoa này mọc tự nhiên trên đồi."
+        }
+      ],
+      "distractors": [
+        "domestic",
+        "tame",
+        "artificial"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "wild",
+      "topics": [
+        "p3-47"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
