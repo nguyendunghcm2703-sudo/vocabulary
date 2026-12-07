@@ -61,7 +61,7 @@
     {
       "id": "w-key",
       "word": "key",
-      "pos": "n.",
+      "pos": "n./adj./v.",
       "level": "A1",
       "dot": 3,
       "pack": "p3-03",
@@ -81,6 +81,10 @@
         {
           "en": "Where is my key?",
           "vi": "Chìa khoá của tôi đâu?"
+        },
+        {
+          "en": "Please key your details into the form.",
+          "vi": "Vui lòng nhập thông tin của bạn vào biểu mẫu."
         }
       ],
       "distractors": [
