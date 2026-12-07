@@ -4219,8 +4219,42 @@
       },
       "file": "packs/p4-33.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-01",
+      "dot": 5,
+      "title_vi": "Thay đổi, tiến bộ và tổ chức",
+      "title_en": "Change, progress & organization",
+      "words": [
+        "w-abandon",
+        "w-absolute",
+        "w-acceptable",
+        "w-accompany",
+        "w-accurate",
+        "w-acknowledge",
+        "w-acquire",
+        "w-actual",
+        "w-adapt",
+        "w-additional",
+        "w-administration",
+        "w-adopt",
+        "w-advance",
+        "w-affair",
+        "w-afterwards",
+        "w-agency",
+        "w-agenda",
+        "w-aid",
+        "w-aircraft",
+        "w-alter"
+      ],
+      "theme": {
+        "h": 265,
+        "e": "📘"
+      },
+      "file": "packs/p5-01.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2353,
+  "total_words": 2373,
   "pack_count": 100
 }
