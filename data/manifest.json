@@ -4287,8 +4287,42 @@
       },
       "file": "packs/p5-02.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-03",
+      "dot": 5,
+      "title_vi": "Mối liên hệ, giao tiếp và đời sống",
+      "title_en": "Connections, communication & everyday life",
+      "words": [
+        "w-associated",
+        "w-association",
+        "w-assume",
+        "w-attempt",
+        "w-bacteria",
+        "w-barrier",
+        "w-basically",
+        "w-being",
+        "w-bent",
+        "w-beyond",
+        "w-bitter",
+        "w-blame",
+        "w-bond",
+        "w-breath",
+        "w-brief",
+        "w-broad",
+        "w-broadcast",
+        "w-budget",
+        "w-bunch",
+        "w-cable"
+      ],
+      "theme": {
+        "h": 250,
+        "e": "🧭"
+      },
+      "file": "packs/p5-03.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2393,
+  "total_words": 2413,
   "pack_count": 100
 }
