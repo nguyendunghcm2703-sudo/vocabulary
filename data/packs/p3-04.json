@@ -39,8 +39,8 @@
           "vi": "Tôi giặt quần áo vào Chủ nhật."
         },
         {
-          "en": "She has many clothes.",
-          "vi": "Cô ấy có nhiều quần áo."
+          "en": "She has a lot of clothes.",
+          "vi": "Cô ấy có rất nhiều quần áo."
         }
       ],
       "distractors": [
@@ -107,7 +107,7 @@
       "pack": "p3-04",
       "sense": {
         "vi": "chiếc giày",
-        "def_en": "something you wear on your foot"
+        "def_en": "one of a pair of items that you wear on your feet"
       },
       "phrase": {
         "en": "a pair of shoes",
@@ -147,7 +147,7 @@
       "pack": "p3-04",
       "sense": {
         "vi": "mặc; mang; đội",
-        "def_en": "to have clothes on your body"
+        "def_en": "to have clothes, shoes or other things on your body"
       },
       "phrase": {
         "en": "wear a hat",
@@ -187,7 +187,7 @@
       "pack": "p3-04",
       "sense": {
         "vi": "màu đỏ",
-        "def_en": "the colour of a tomato"
+        "def_en": "the colour of a ripe tomato"
       },
       "phrase": {
         "en": "a red shirt",
