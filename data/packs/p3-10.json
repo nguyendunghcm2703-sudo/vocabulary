@@ -320,7 +320,7 @@
       "dot": 3,
       "pack": "p3-10",
       "sense": {
-        "vi": "một mình; cô độc",
+        "vi": "một mình; không có ai bên cạnh",
         "def_en": "without other people"
       },
       "phrase": {
@@ -684,8 +684,8 @@
         "def_en": "used to mean any longer, especially in negative sentences"
       },
       "phrase": {
-        "en": "not work here any more",
-        "vi": "không còn làm việc ở đây nữa"
+        "en": "not ... any more",
+        "vi": "không ... nữa"
       },
       "examples": [
         {
@@ -800,7 +800,7 @@
       "dot": 3,
       "pack": "p3-10",
       "sense": {
-        "vi": "bất cứ đâu; nơi nào đó",
+        "vi": "bất cứ nơi nào; ở đâu cũng được",
         "def_en": "in, at or to any place"
       },
       "phrase": {
@@ -810,11 +810,11 @@
       "examples": [
         {
           "en": "You can sit anywhere you like.",
-          "vi": "Bạn có thể ngồi ở bất cứ chỗ nào bạn thích."
+          "vi": "Bạn có thể ngồi ở bất cứ đâu bạn thích."
         },
         {
           "en": "I can't find my keys anywhere.",
-          "vi": "Tôi không thể tìm thấy chìa khóa ở đâu cả."
+          "vi": "Tôi không thể tìm thấy chìa khóa của mình ở đâu cả."
         }
       ],
       "distractors": [
