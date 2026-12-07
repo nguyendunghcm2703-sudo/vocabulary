@@ -235,7 +235,7 @@
     {
       "id": "w-honour",
       "word": "honour",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-14",
@@ -255,6 +255,10 @@
         {
           "en": "It was an honour to meet the visiting professor.",
           "vi": "Được gặp vị giáo sư đến thăm là một vinh dự."
+        },
+        {
+          "en": "The school honoured its retired teachers.",
+          "vi": "Nhà trường vinh danh những giáo viên đã nghỉ hưu."
         }
       ],
       "distractors": [
