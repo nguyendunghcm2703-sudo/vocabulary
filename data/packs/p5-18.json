@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p5-18",
+    "dot": 5,
+    "title_vi": "Giá trị, chuẩn bị và kế hoạch",
+    "title_en": "Values, preparation & plans",
+    "words": [
+      "w-pose",
+      "w-possess",
+      "w-potential",
+      "w-praise",
+      "w-preparation",
+      "w-presence",
+      "w-preserve",
+      "w-prime",
+      "w-principle",
+      "w-priority",
+      "w-privacy",
+      "w-procedure",
+      "w-proof",
+      "w-proposal",
+      "w-propose",
+      "w-prospect",
+      "w-publication",
+      "w-pupil",
+      "w-purchase",
+      "w-pure"
+    ],
+    "theme": {
+      "h": 165,
+      "e": "🌱"
+    }
+  },
+  "words": [
+    {
+      "id": "w-pose",
+      "word": "pose",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-18",
+      "sense": {
+        "vi": "đặt ra; tạo dáng; gây ra",
+        "def_en": "to create a particular situation or problem, or put yourself in a particular position"
+      },
+      "phrase": {
+        "en": "pose a challenge",
+        "vi": "đặt ra một thách thức"
+      },
+      "examples": [
+        {
+          "en": "The new timetable may pose a challenge for some students.",
+          "vi": "Thời khóa biểu mới có thể đặt ra thách thức cho một số học sinh."
+        },
+        {
+          "en": "The artist asked the model to pose near the window.",
+          "vi": "Nghệ sĩ yêu cầu người mẫu tạo dáng gần cửa sổ."
+        }
+      ],
+      "distractors": [
+        "solve",
+        "avoid",
+        "remove"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "pose",
+      "topics": [
+        "p5-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-possess",
+      "word": "possess",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-18",
+      "sense": {
+        "vi": "sở hữu; có được",
+        "def_en": "to have or own something"
+      },
+      "phrase": {
+        "en": "possess useful skills",
+        "vi": "có những kỹ năng hữu ích"
+      },
+      "examples": [
+        {
+          "en": "She possesses excellent communication skills.",
+          "vi": "Cô ấy sở hữu kỹ năng giao tiếp xuất sắc."
+        },
+        {
+          "en": "Not everyone possesses the same knowledge or experience.",
+          "vi": "Không phải ai cũng có cùng kiến thức hoặc kinh nghiệm."
+        }
+      ],
+      "distractors": [
+        "borrow",
+        "rent",
+        "lose"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "possess",
+      "topics": [
+        "p5-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-potential",
+      "word": "potential",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-18",
+      "sense": {
+        "vi": "tiềm năng; có khả năng",
+        "def_en": "having the possibility to develop or become something"
+      },
+      "phrase": {
+        "en": "potential benefits",
+        "vi": "những lợi ích tiềm năng"
+      },
+      "examples": [
+        {
+          "en": "The idea has the potential to improve the service.",
+          "vi": "Ý tưởng này có tiềm năng cải thiện dịch vụ."
+        },
+        {
+          "en": "We are looking for people with potential to grow.",
+          "vi": "Chúng tôi đang tìm những người có tiềm năng phát triển."
+        }
+      ],
+      "distractors": [
+        "impossible",
+        "certain",
+        "limited"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "potential",
+      "topics": [
+        "p5-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-praise",
+      "word": "praise",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-18",
+      "sense": {
+        "vi": "khen ngợi; ca ngợi",
+        "def_en": "to express approval or admiration for someone or something"
+      },
+      "phrase": {
+        "en": "praise someone's effort",
+        "vi": "khen ngợi nỗ lực của ai đó"
+      },
+      "examples": [
+        {
+          "en": "The teacher praised the class for working together.",
+          "vi": "Giáo viên khen cả lớp vì đã phối hợp tốt."
+        },
+        {
+          "en": "It is important to praise children for their effort.",
+          "vi": "Điều quan trọng là khen ngợi nỗ lực của trẻ."
+        }
+      ],
+      "distractors": [
+        "criticize",
+        "blame",
+        "ignore"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "praise",
+      "topics": [
+        "p5-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-preparation",
+      "word": "preparation",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-18",
+      "sense": {
+        "vi": "sự chuẩn bị; công tác chuẩn bị",
+        "def_en": "the process of getting ready for something"
+      },
+      "phrase": {
+        "en": "in preparation for",
+        "vi": "để chuẩn bị cho"
+      },
+      "examples": [
+        {
+          "en": "Good preparation makes a presentation more effective.",
+          "vi": "Sự chuẩn bị tốt giúp bài thuyết trình hiệu quả hơn."
+        },
+        {
+          "en": "The team began preparations for the annual event.",
+          "vi": "Nhóm bắt đầu công tác chuẩn bị cho sự kiện thường niên."
+        }
+      ],
+      "distractors": [
+        "celebration",
+        "result",
+        "conclusion"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "preparation",
+      "topics": [
+        "p5-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-presence",
+      "word": "presence",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-18",
+      "sense": {
+        "vi": "sự hiện diện; có mặt",
+        "def_en": "the fact of being in a particular place"
+      },
+      "phrase": {
+        "en": "in someone's presence",
+        "vi": "trước sự hiện diện của ai đó"
+      },
+      "examples": [
+        {
+          "en": "The manager thanked everyone for their presence.",
+          "vi": "Người quản lý cảm ơn sự có mặt của mọi người."
+        },
+        {
+          "en": "Her presence made the meeting feel more welcoming.",
+          "vi": "Sự hiện diện của cô ấy khiến cuộc họp trở nên thân thiện hơn."
+        }
+      ],
+      "distractors": [
+        "absence",
+        "distance",
+        "departure"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "presence",
+      "topics": [
+        "p5-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-preserve",
+      "word": "preserve",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-18",
+      "sense": {
+        "vi": "bảo tồn; giữ gìn; duy trì",
+        "def_en": "to keep something in its original state or protect it from being damaged"
+      },
+      "phrase": {
+        "en": "preserve the environment",
+        "vi": "bảo vệ môi trường"
+      },
+      "examples": [
+        {
+          "en": "We should preserve old buildings whenever possible.",
+          "vi": "Chúng ta nên bảo tồn những tòa nhà cổ bất cứ khi nào có thể."
+        },
+        {
+          "en": "The museum works to preserve local history.",
+          "vi": "Bảo tàng nỗ lực gìn giữ lịch sử địa phương."
+        }
+      ],
+      "distractors": [
+        "destroy",
+        "waste",
+        "replace"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "preserve",
+      "topics": [
+        "p5-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-prime",
+      "word": "prime",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-18",
+      "sense": {
+        "vi": "chính; hàng đầu; ưu tú",
+        "def_en": "most important or main"
+      },
+      "phrase": {
+        "en": "the prime reason",
+        "vi": "lý do chính"
+      },
+      "examples": [
+        {
+          "en": "Safety is our prime concern.",
+          "vi": "An toàn là mối quan tâm hàng đầu của chúng tôi."
+        },
+        {
+          "en": "The prime purpose of the meeting is to share information.",
+          "vi": "Mục đích chính của cuộc họp là chia sẻ thông tin."
+        }
+      ],
+      "distractors": [
+        "minor",
+        "secondary",
+        "optional"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "prime",
+      "topics": [
+        "p5-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-principle",
+      "word": "principle",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-18",
+      "sense": {
+        "vi": "nguyên tắc; quy tắc cơ bản",
+        "def_en": "a basic belief or rule that guides behaviour or decisions"
+      },
+      "phrase": {
+        "en": "a guiding principle",
+        "vi": "nguyên tắc chỉ đạo"
+      },
+      "examples": [
+        {
+          "en": "Honesty is an important principle in any relationship.",
+          "vi": "Sự trung thực là nguyên tắc quan trọng trong mọi mối quan hệ."
+        },
+        {
+          "en": "The design follows the principle of keeping things simple.",
+          "vi": "Thiết kế tuân theo nguyên tắc giữ mọi thứ đơn giản."
+        }
+      ],
+      "distractors": [
+        "exception",
+        "detail",
+        "accident"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "principle",
+      "topics": [
+        "p5-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-priority",
+      "word": "priority",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-18",
+      "sense": {
+        "vi": "ưu tiên; điều được ưu tiên",
+        "def_en": "something that is more important than other things and should be dealt with first"
+      },
+      "phrase": {
+        "en": "set priorities",
+        "vi": "xác định thứ tự ưu tiên"
+      },
+      "examples": [
+        {
+          "en": "Finishing the report is my top priority today.",
+          "vi": "Hoàn thành báo cáo là ưu tiên hàng đầu của tôi hôm nay."
+        },
+        {
+          "en": "The school gives priority to student safety.",
+          "vi": "Nhà trường ưu tiên sự an toàn của học sinh."
+        }
+      ],
+      "distractors": [
+        "distraction",
+        "option",
+        "background"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "priority",
+      "topics": [
+        "p5-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-privacy",
+      "word": "privacy",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-18",
+      "sense": {
+        "vi": "quyền riêng tư; sự riêng tư",
+        "def_en": "the state of being free from public attention or unwanted observation"
+      },
+      "phrase": {
+        "en": "respect someone's privacy",
+        "vi": "tôn trọng quyền riêng tư của ai đó"
+      },
+      "examples": [
+        {
+          "en": "The app should protect users' privacy.",
+          "vi": "Ứng dụng nên bảo vệ quyền riêng tư của người dùng."
+        },
+        {
+          "en": "I prefer to keep my personal life private for privacy reasons.",
+          "vi": "Tôi thích giữ đời sống cá nhân kín đáo vì lý do riêng tư."
+        }
+      ],
+      "distractors": [
+        "publicity",
+        "attention",
+        "exposure"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "privacy",
+      "topics": [
+        "p5-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-procedure",
+      "word": "procedure",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-18",
+      "sense": {
+        "vi": "quy trình; thủ tục",
+        "def_en": "a set of actions that are followed to do something"
+      },
+      "phrase": {
+        "en": "a standard procedure",
+        "vi": "một quy trình tiêu chuẩn"
+      },
+      "examples": [
+        {
+          "en": "Please follow the procedure when submitting your application.",
+          "vi": "Vui lòng làm theo quy trình khi nộp đơn."
+        },
+        {
+          "en": "The company introduced a new procedure for handling requests.",
+          "vi": "Công ty đã đưa ra quy trình mới để xử lý các yêu cầu."
+        }
+      ],
+      "distractors": [
+        "accident",
+        "exception",
+        "shortcut"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "procedure",
+      "topics": [
+        "p5-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-proof",
+      "word": "proof",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-18",
+      "sense": {
+        "vi": "bằng chứng; chứng cứ",
+        "def_en": "information or facts that show something is true"
+      },
+      "phrase": {
+        "en": "clear proof",
+        "vi": "bằng chứng rõ ràng"
+      },
+      "examples": [
+        {
+          "en": "There is no proof that the story is true.",
+          "vi": "Không có bằng chứng cho thấy câu chuyện đó là thật."
+        },
+        {
+          "en": "The team collected proof of the payment.",
+          "vi": "Nhóm đã thu thập bằng chứng thanh toán."
+        }
+      ],
+      "distractors": [
+        "rumour",
+        "opinion",
+        "guess"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "proof",
+      "topics": [
+        "p5-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-proposal",
+      "word": "proposal",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-18",
+      "sense": {
+        "vi": "đề xuất; bản đề xuất",
+        "def_en": "a plan or suggestion that is put forward for people to consider"
+      },
+      "phrase": {
+        "en": "a business proposal",
+        "vi": "một đề xuất kinh doanh"
+      },
+      "examples": [
+        {
+          "en": "We discussed the proposal at yesterday's meeting.",
+          "vi": "Chúng tôi đã thảo luận đề xuất trong cuộc họp hôm qua."
+        },
+        {
+          "en": "Her proposal includes a clear budget and timetable.",
+          "vi": "Đề xuất của cô ấy bao gồm ngân sách và thời gian biểu rõ ràng."
+        }
+      ],
+      "distractors": [
+        "complaint",
+        "response",
+        "warning"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "proposal",
+      "topics": [
+        "p5-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-propose",
+      "word": "propose",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-18",
+      "sense": {
+        "vi": "đề xuất; kiến nghị; cầu hôn",
+        "def_en": "to suggest a plan or idea for people to consider"
+      },
+      "phrase": {
+        "en": "propose a solution",
+        "vi": "đề xuất một giải pháp"
+      },
+      "examples": [
+        {
+          "en": "I propose that we meet again next week.",
+          "vi": "Tôi đề xuất chúng ta gặp lại vào tuần tới."
+        },
+        {
+          "en": "The committee will propose changes to the current system.",
+          "vi": "Ủy ban sẽ đề xuất những thay đổi đối với hệ thống hiện tại."
+        }
+      ],
+      "distractors": [
+        "reject",
+        "withdraw",
+        "oppose"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "propose",
+      "topics": [
+        "p5-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-prospect",
+      "word": "prospect",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-18",
+      "sense": {
+        "vi": "triển vọng; khả năng trong tương lai",
+        "def_en": "the possibility that something will happen or succeed in the future"
+      },
+      "phrase": {
+        "en": "job prospects",
+        "vi": "triển vọng việc làm"
+      },
+      "examples": [
+        {
+          "en": "The course may improve your career prospects.",
+          "vi": "Khóa học có thể cải thiện triển vọng nghề nghiệp của bạn."
+        },
+        {
+          "en": "There is a good prospect of finding a solution soon.",
+          "vi": "Có triển vọng tốt là chúng ta sẽ sớm tìm được giải pháp."
+        }
+      ],
+      "distractors": [
+        "history",
+        "memory",
+        "failure"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "prospect",
+      "topics": [
+        "p5-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-publication",
+      "word": "publication",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-18",
+      "sense": {
+        "vi": "ấn phẩm; việc xuất bản",
+        "def_en": "a book, magazine, or other work that has been made available to the public"
+      },
+      "phrase": {
+        "en": "a recent publication",
+        "vi": "một ấn phẩm mới"
+      },
+      "examples": [
+        {
+          "en": "The library has received a recent publication on language learning.",
+          "vi": "Thư viện vừa nhận được một ấn phẩm mới về học ngôn ngữ."
+        },
+        {
+          "en": "The journal plans to publish its next publication in June.",
+          "vi": "Tạp chí dự định phát hành số tiếp theo vào tháng Sáu."
+        }
+      ],
+      "distractors": [
+        "manuscript",
+        "conversation",
+        "advertisement"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "publication",
+      "topics": [
+        "p5-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pupil",
+      "word": "pupil",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-18",
+      "sense": {
+        "vi": "học sinh; trẻ được dạy kèm",
+        "def_en": "a school student, especially one who is taught by a particular teacher"
+      },
+      "phrase": {
+        "en": "a primary-school pupil",
+        "vi": "học sinh tiểu học"
+      },
+      "examples": [
+        {
+          "en": "Each pupil has a chance to ask questions.",
+          "vi": "Mỗi học sinh đều có cơ hội đặt câu hỏi."
+        },
+        {
+          "en": "The teacher spoke to the pupils about their reading habits.",
+          "vi": "Giáo viên nói chuyện với các em học sinh về thói quen đọc sách."
+        }
+      ],
+      "distractors": [
+        "teacher",
+        "parent",
+        "graduate"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "pupil",
+      "topics": [
+        "p5-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-purchase",
+      "word": "purchase",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-18",
+      "sense": {
+        "vi": "việc mua hàng; món hàng đã mua",
+        "def_en": "the act of buying something"
+      },
+      "phrase": {
+        "en": "make a purchase",
+        "vi": "thực hiện việc mua hàng"
+      },
+      "examples": [
+        {
+          "en": "You will receive a receipt after your purchase.",
+          "vi": "Bạn sẽ nhận được hóa đơn sau khi mua hàng."
+        },
+        {
+          "en": "The website makes online purchases simple and secure.",
+          "vi": "Trang web giúp việc mua hàng trực tuyến trở nên đơn giản và an toàn."
+        }
+      ],
+      "distractors": [
+        "sale",
+        "refund",
+        "delivery"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "purchase",
+      "topics": [
+        "p5-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pure",
+      "word": "pure",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-18",
+      "sense": {
+        "vi": "tinh khiết; nguyên chất; hoàn toàn",
+        "def_en": "not mixed with anything else; complete or absolute"
+      },
+      "phrase": {
+        "en": "pure water",
+        "vi": "nước tinh khiết"
+      },
+      "examples": [
+        {
+          "en": "The bottle contains pure drinking water.",
+          "vi": "Chai này chứa nước uống tinh khiết."
+        },
+        {
+          "en": "For some people, learning is a source of pure enjoyment.",
+          "vi": "Đối với một số người, việc học là nguồn vui thuần túy."
+        }
+      ],
+      "distractors": [
+        "mixed",
+        "artificial",
+        "impure"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "pure",
+      "topics": [
+        "p5-18"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
