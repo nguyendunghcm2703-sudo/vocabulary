@@ -75,7 +75,7 @@
     {
       "id": "w-solid",
       "word": "solid",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-29",
@@ -95,6 +95,10 @@
         {
           "en": "The path is solid enough for bicycles.",
           "vi": "Con đường đủ chắc chắn để đi xe đạp."
+        },
+        {
+          "en": "The table is made of solid wood.",
+          "vi": "Chiếc bàn được làm từ gỗ nguyên khối."
         }
       ],
       "distractors": [
@@ -355,7 +359,7 @@
     {
       "id": "w-spot",
       "word": "spot",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-29",
@@ -375,6 +379,10 @@
         {
           "en": "There is a small spot of paint on your sleeve.",
           "vi": "Có một vết sơn nhỏ trên tay áo bạn."
+        },
+        {
+          "en": "I spotted a mistake in the report.",
+          "vi": "Tôi phát hiện một lỗi trong báo cáo."
         }
       ],
       "distractors": [
@@ -395,7 +403,7 @@
     {
       "id": "w-spread",
       "word": "spread",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-29",
@@ -415,6 +423,10 @@
         {
           "en": "The news spread quickly through the school.",
           "vi": "Tin tức lan nhanh khắp trường."
+        },
+        {
+          "en": "The spread of the news was very quick.",
+          "vi": "Tin tức lan truyền rất nhanh."
         }
       ],
       "distractors": [
@@ -515,7 +527,7 @@
     {
       "id": "w-standard",
       "word": "standard",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-29",
@@ -535,6 +547,10 @@
         {
           "en": "This product meets the required safety standard.",
           "vi": "Sản phẩm này đáp ứng tiêu chuẩn an toàn được yêu cầu."
+        },
+        {
+          "en": "The hotel offers rooms to a high standard.",
+          "vi": "Khách sạn cung cấp các phòng đạt tiêu chuẩn cao."
         }
       ],
       "distractors": [
