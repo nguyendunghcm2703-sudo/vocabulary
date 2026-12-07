@@ -3743,8 +3743,42 @@
       },
       "file": "packs/p4-19.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-20",
+      "dot": 4,
+      "title_vi": "Con người, nơi chốn và sự kiện",
+      "title_en": "People, Places & Events",
+      "words": [
+        "w-nail",
+        "w-narrative",
+        "w-nation",
+        "w-native",
+        "w-naturally",
+        "w-necessarily",
+        "w-needle",
+        "w-neighbourhood",
+        "w-net",
+        "w-nor",
+        "w-northern",
+        "w-obvious",
+        "w-obviously",
+        "w-occasion",
+        "w-occur",
+        "w-odd",
+        "w-official",
+        "w-old-fashioned",
+        "w-operation",
+        "w-organized"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p4-20.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2073,
+  "total_words": 2093,
   "pack_count": 100
 }
