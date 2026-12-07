@@ -75,7 +75,7 @@
     {
       "id": "w-jump",
       "word": "jump",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-28",
@@ -84,8 +84,8 @@
         "def_en": "to move quickly off the ground or away from a surface using your legs"
       },
       "phrase": {
-        "en": "jump over a fence",
-        "vi": "nhảy qua hàng rào"
+        "en": "a long jump",
+        "vi": "một cú nhảy xa"
       },
       "examples": [
         {
@@ -93,8 +93,8 @@
           "vi": "Bọn trẻ nhảy xuống hồ bơi."
         },
         {
-          "en": "I had to jump to reach the shelf.",
-          "vi": "Tôi phải nhảy lên mới với tới cái kệ."
+          "en": "His jump was long enough to win the competition.",
+          "vi": "Cú nhảy của anh ấy đủ xa để giành chiến thắng."
         }
       ],
       "distractors": [
@@ -315,7 +315,7 @@
     {
       "id": "w-knock",
       "word": "knock",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-28",
@@ -324,13 +324,13 @@
         "def_en": "to hit a door or surface with your hand to attract attention"
       },
       "phrase": {
-        "en": "knock on the door",
-        "vi": "gõ cửa"
+        "en": "a loud knock",
+        "vi": "tiếng gõ cửa lớn"
       },
       "examples": [
         {
-          "en": "Someone knocked on the door this morning.",
-          "vi": "Sáng nay có người gõ cửa."
+          "en": "There was a loud knock at the door.",
+          "vi": "Có tiếng gõ cửa lớn."
         },
         {
           "en": "Please knock before you enter the room.",
@@ -755,7 +755,7 @@
     {
       "id": "w-lead",
       "word": "lead1",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-28",
@@ -764,8 +764,8 @@
         "def_en": "to guide or be in charge of a person or group"
       },
       "phrase": {
-        "en": "lead a team",
-        "vi": "dẫn dắt một đội"
+        "en": "take the lead",
+        "vi": "dẫn đầu; nắm vai trò dẫn dắt"
       },
       "examples": [
         {
@@ -773,8 +773,8 @@
           "vi": "Ngày mai cô ấy sẽ chủ trì cuộc họp."
         },
         {
-          "en": "A narrow path leads to the beach.",
-          "vi": "Một con đường nhỏ dẫn ra bãi biển."
+          "en": "Our team took the lead in the second half.",
+          "vi": "Đội chúng tôi đã vươn lên dẫn trước trong hiệp hai."
         }
       ],
       "distractors": [
