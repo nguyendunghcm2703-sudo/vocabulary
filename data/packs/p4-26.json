@@ -35,7 +35,7 @@
     {
       "id": "w-release",
       "word": "release",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-26",
@@ -55,6 +55,10 @@
         {
           "en": "The library will release the results next week.",
           "vi": "Thư viện sẽ công bố kết quả vào tuần tới."
+        },
+        {
+          "en": "The new film had a cinema release in May.",
+          "vi": "Bộ phim mới được công chiếu tại rạp vào tháng Năm."
         }
       ],
       "distractors": [
@@ -355,7 +359,7 @@
     {
       "id": "w-rent",
       "word": "rent",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-26",
@@ -375,6 +379,10 @@
         {
           "en": "They are looking for a flat with affordable rent.",
           "vi": "Họ đang tìm một căn hộ có giá thuê phải chăng."
+        },
+        {
+          "en": "They rent a small flat near the station.",
+          "vi": "Họ thuê một căn hộ nhỏ gần nhà ga."
         }
       ],
       "distractors": [
@@ -595,7 +603,7 @@
     {
       "id": "w-respect",
       "word": "respect",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-26",
@@ -615,6 +623,10 @@
         {
           "en": "Mutual respect helps people work well together.",
           "vi": "Sự tôn trọng lẫn nhau giúp mọi người hợp tác tốt."
+        },
+        {
+          "en": "I respect her decision.",
+          "vi": "Tôi tôn trọng quyết định của cô ấy."
         }
       ],
       "distractors": [
