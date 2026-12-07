@@ -3131,8 +3131,42 @@
       },
       "file": "packs/p4-01.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-02",
+      "dot": 4,
+      "title_vi": "Cảm xúc, phân tích và giao tiếp",
+      "title_en": "Feelings, Analysis & Communication",
+      "words": [
+        "w-album",
+        "w-alcohol",
+        "w-alcoholic",
+        "w-amazed",
+        "w-ambition",
+        "w-ambitious",
+        "w-analyse",
+        "w-analysis",
+        "w-announce",
+        "w-announcement",
+        "w-annoy",
+        "w-annoyed",
+        "w-annoying",
+        "w-apart",
+        "w-apologize",
+        "w-application",
+        "w-appointment",
+        "w-appreciate",
+        "w-approximately",
+        "w-arrest"
+      ],
+      "theme": {
+        "h": 275,
+        "e": "📘"
+      },
+      "file": "packs/p4-02.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1713,
-  "pack_count": 99
+  "total_words": 1733,
+  "pack_count": 100
 }
