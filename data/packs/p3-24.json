@@ -258,9 +258,9 @@
         }
       ],
       "distractors": [
-        "roof",
-        "floor",
-        "wall"
+        "entrance",
+        "door",
+        "barrier"
       ],
       "status": "draft",
       "icon": "📗",
@@ -738,9 +738,9 @@
         }
       ],
       "distractors": [
-        "passenger",
-        "customer",
-        "visitor"
+        "instructor",
+        "leader",
+        "manual"
       ],
       "status": "draft",
       "icon": "📗",
