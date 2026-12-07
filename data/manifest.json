@@ -2967,8 +2967,42 @@
       },
       "file": "packs/p3-44.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-45",
+      "dot": 3,
+      "title_vi": "Đồ vật, hoạt động và truyền thống",
+      "title_en": "Objects, Activities & Traditions",
+      "words": [
+        "w-thief",
+        "w-thin",
+        "w-thinking",
+        "w-thought",
+        "w-throw",
+        "w-tidy",
+        "w-tie",
+        "w-tip",
+        "w-tool",
+        "w-top",
+        "w-touch",
+        "w-tour",
+        "w-tourism",
+        "w-towards",
+        "w-towel",
+        "w-tower",
+        "w-toy",
+        "w-track",
+        "w-tradition",
+        "w-traditional"
+      ],
+      "theme": {
+        "h": 195,
+        "e": "📗"
+      },
+      "file": "packs/p3-45.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1619,
-  "pack_count": 94
+  "total_words": 1639,
+  "pack_count": 95
 }
