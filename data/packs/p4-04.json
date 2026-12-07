@@ -195,7 +195,7 @@
     {
       "id": "w-bend",
       "word": "bend",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-04",
@@ -215,6 +215,10 @@
         {
           "en": "The road bends to the left after the bridge.",
           "vi": "Con đường uốn cong sang trái sau cây cầu."
+        },
+        {
+          "en": "There is a sharp bend in the road.",
+          "vi": "Có một khúc cua gấp trên con đường."
         }
       ],
       "distractors": [
@@ -235,7 +239,7 @@
     {
       "id": "w-bite",
       "word": "bite",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-04",
@@ -255,6 +259,10 @@
         {
           "en": "The puppy tried to bite my shoe.",
           "vi": "Chú chó con cố cắn chiếc giày của tôi."
+        },
+        {
+          "en": "The dog gave the toy a gentle bite.",
+          "vi": "Con chó cắn nhẹ món đồ chơi."
         }
       ],
       "distractors": [
@@ -275,7 +283,7 @@
     {
       "id": "w-block",
       "word": "block",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-04",
@@ -295,6 +303,10 @@
         {
           "en": "A large block of ice floated in the water.",
           "vi": "Một khối băng lớn nổi trên mặt nước."
+        },
+        {
+          "en": "A fallen tree blocked the road.",
+          "vi": "Một cái cây đổ chắn ngang con đường."
         }
       ],
       "distractors": [
@@ -315,7 +327,7 @@
     {
       "id": "w-bomb",
       "word": "bomb",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-04",
@@ -335,6 +347,10 @@
         {
           "en": "The history book describes how the city recovered after the bombing.",
           "vi": "Cuốn sách lịch sử mô tả thành phố phục hồi như thế nào sau vụ ném bom."
+        },
+        {
+          "en": "The film was a box-office bomb.",
+          "vi": "Bộ phim thất bại về doanh thu phòng vé."
         }
       ],
       "distractors": [
@@ -355,7 +371,7 @@
     {
       "id": "w-border",
       "word": "border",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-04",
@@ -375,6 +391,10 @@
         {
           "en": "A river forms the border between the two regions.",
           "vi": "Một con sông tạo thành ranh giới giữa hai vùng."
+        },
+        {
+          "en": "The two countries share a long border.",
+          "vi": "Hai quốc gia có chung đường biên giới dài."
         }
       ],
       "distractors": [
@@ -475,7 +495,7 @@
     {
       "id": "w-brand",
       "word": "brand",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-04",
@@ -495,6 +515,10 @@
         {
           "en": "I usually compare prices before choosing a brand.",
           "vi": "Tôi thường so sánh giá trước khi chọn một thương hiệu."
+        },
+        {
+          "en": "The company is trying to brand itself as environmentally friendly.",
+          "vi": "Công ty đang xây dựng hình ảnh thương hiệu thân thiện với môi trường."
         }
       ],
       "distractors": [
@@ -755,7 +779,7 @@
     {
       "id": "w-calm",
       "word": "calm",
-      "pos": "adj.",
+      "pos": "adj./v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-04",
@@ -775,6 +799,10 @@
         {
           "en": "The sea was calm early this morning.",
           "vi": "Biển yên ả vào sáng sớm nay."
+        },
+        {
+          "en": "She tried to calm the children.",
+          "vi": "Cô ấy cố trấn an bọn trẻ."
         }
       ],
       "distractors": [
@@ -795,7 +823,7 @@
     {
       "id": "w-campaign",
       "word": "campaign",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-04",
@@ -815,6 +843,10 @@
         {
           "en": "The company launched a campaign for its new service.",
           "vi": "Công ty phát động chiến dịch cho dịch vụ mới."
+        },
+        {
+          "en": "They campaigned for cleaner beaches.",
+          "vi": "Họ vận động để có những bãi biển sạch hơn."
         }
       ],
       "distractors": [
