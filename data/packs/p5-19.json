@@ -75,7 +75,7 @@
     {
       "id": "w-rank",
       "word": "rank",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-19",
@@ -95,6 +95,10 @@
         {
           "en": "He holds a senior rank in the organization.",
           "vi": "Anh ấy giữ cấp bậc cao trong tổ chức."
+        },
+        {
+          "en": "The university ranks among the best in the country.",
+          "vi": "Trường đại học này nằm trong nhóm tốt nhất cả nước."
         }
       ],
       "distractors": [
@@ -435,7 +439,7 @@
     {
       "id": "w-regard",
       "word": "regard",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-19",
@@ -455,6 +459,10 @@
         {
           "en": "The school is widely regarded as one of the best in the area.",
           "vi": "Ngôi trường được nhiều người đánh giá là một trong những trường tốt nhất khu vực."
+        },
+        {
+          "en": "Many people regard the book as a classic.",
+          "vi": "Nhiều người xem cuốn sách là một tác phẩm kinh điển."
         }
       ],
       "distractors": [
@@ -515,7 +523,7 @@
     {
       "id": "w-register",
       "word": "register",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-19",
@@ -535,6 +543,10 @@
         {
           "en": "All visitors must register at the front desk.",
           "vi": "Tất cả khách tham quan phải đăng ký tại quầy lễ tân."
+        },
+        {
+          "en": "You can register for the course online.",
+          "vi": "Bạn có thể đăng ký khóa học trực tuyến."
         }
       ],
       "distractors": [
@@ -555,7 +567,7 @@
     {
       "id": "w-regret",
       "word": "regret",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-19",
@@ -575,6 +587,10 @@
         {
           "en": "She later regretted turning down the opportunity.",
           "vi": "Sau đó cô ấy hối tiếc vì đã từ chối cơ hội đó."
+        },
+        {
+          "en": "I regret my decision to leave early.",
+          "vi": "Tôi hối tiếc về quyết định rời đi sớm."
         }
       ],
       "distractors": [
@@ -795,7 +811,7 @@
     {
       "id": "w-remark",
       "word": "remark",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-19",
@@ -815,6 +831,10 @@
         {
           "en": "Her brief remark started an interesting discussion.",
           "vi": "Nhận xét ngắn của cô ấy mở đầu một cuộc thảo luận thú vị."
+        },
+        {
+          "en": "She remarked that the room was unusually quiet.",
+          "vi": "Cô ấy nhận xét rằng căn phòng yên tĩnh một cách khác thường."
         }
       ],
       "distractors": [
