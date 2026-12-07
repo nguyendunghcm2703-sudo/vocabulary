@@ -2559,6 +2559,40 @@
       },
       "file": "packs/p3-32.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-33",
+      "dot": 3,
+      "title_vi": "Công việc, đời sống và xã hội",
+      "title_en": "Work, Daily Life & Society",
+      "words": [
+        "w-ordinary",
+        "w-organization",
+        "w-organize",
+        "w-original",
+        "w-ourselves",
+        "w-oven",
+        "w-owner",
+        "w-pack",
+        "w-pain",
+        "w-painter",
+        "w-palace",
+        "w-pants",
+        "w-parking",
+        "w-particular",
+        "w-pass",
+        "w-passenger",
+        "w-patient",
+        "w-pattern",
+        "w-peace",
+        "w-penny"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-33.json",
+      "word_count": 20
     }
   ],
   "total_words": 1159
