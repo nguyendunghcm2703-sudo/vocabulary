@@ -45,9 +45,9 @@
         }
       ],
       "distractors": [
-        "colour",
-        "day",
-        "weekend"
+        "cap",
+        "helmet",
+        "scarf"
       ],
       "status": "draft",
       "icon": "🎩",
@@ -85,9 +85,9 @@
         }
       ],
       "distractors": [
-        "colour",
-        "day",
-        "village"
+        "jacket",
+        "sweater",
+        "raincoat"
       ],
       "status": "draft",
       "icon": "🧥",
@@ -129,9 +129,9 @@
         }
       ],
       "distractors": [
-        "black",
         "green",
-        "hungry"
+        "purple",
+        "black"
       ],
       "status": "draft",
       "icon": "🔵",
@@ -173,9 +173,9 @@
         }
       ],
       "distractors": [
-        "blue",
-        "green",
-        "white"
+        "white",
+        "grey",
+        "blue"
       ],
       "status": "draft",
       "icon": "⚫",
@@ -217,9 +217,9 @@
         }
       ],
       "distractors": [
+        "yellow",
         "blue",
-        "black",
-        "yellow"
+        "brown"
       ],
       "status": "draft",
       "icon": "🟢",
@@ -261,9 +261,9 @@
         }
       ],
       "distractors": [
-        "blue",
-        "black",
-        "hungry"
+        "orange",
+        "gold",
+        "green"
       ],
       "status": "draft",
       "icon": "🟡",
@@ -301,9 +301,9 @@
         }
       ],
       "distractors": [
-        "hat",
-        "coat",
-        "minute"
+        "shade",
+        "pattern",
+        "shape"
       ],
       "status": "draft",
       "icon": "🎨",
