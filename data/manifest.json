@@ -4117,8 +4117,41 @@
       },
       "file": "packs/p4-30.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-31",
+      "dot": 4,
+      "title_vi": "Kỹ năng, ý tưởng và mô tả",
+      "title_en": "Skills, ideas & descriptions",
+      "words": [
+        "w-technical",
+        "w-technique",
+        "w-tend",
+        "w-tent",
+        "w-theirs",
+        "w-theme",
+        "w-theory",
+        "w-therefore",
+        "w-though",
+        "w-throat",
+        "w-throughout",
+        "w-tight",
+        "w-till",
+        "w-tin",
+        "w-tiny",
+        "w-toe",
+        "w-tongue",
+        "w-total",
+        "w-totally"
+      ],
+      "theme": {
+        "h": 210,
+        "e": "📗"
+      },
+      "file": "packs/p4-31.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2293,
+  "total_words": 2313,
   "pack_count": 100
 }
