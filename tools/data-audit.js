@@ -1,57 +1,61 @@
-// Kiểm tra dữ liệu từ vựng: node tools/data-audit.js
-// Hỗ trợ nhiều mục học có cùng cách viết (khác POS hoặc khác sense_id).
+// Structural audit for the vocabulary dataset: node tools/data-audit.js
+// New vocabulary entries use stable IDs for headwords, senses and distractors.
 const fs = require('fs');
 const j = JSON.parse(fs.readFileSync(__dirname + '/../data/a1_trial.json', 'utf8'));
 const W = j.words || [], P = j.packs || [];
-const err = [], ids = new Set(), packIds = new Set(), normalized = Object.create(null);
-const need = ['id', 'word', 'pos', 'level', 'sense', 'phrase', 'examples', 'distractors'];
-const norm = s => String(s || '').normalize('NFKC').trim().toLowerCase().replace(/\s+/g, ' ');
+const err = [], ids = new Set(), senseIds = new Set(), packIds = new Set();
+const byId = new Map(W.map(w => [w.id, w]));
+const normalized = Object.create(null);
+const need = ['id', 'headword_id', 'sense_id', 'word', 'pos', 'level', 'sense', 'phrase', 'examples', 'distractors'];
+const norm = s => String(s || '').normalize('NFKC').trim().toLowerCase().replace(/\\s+/g, ' ');
 
 W.forEach(w => {
-  need.forEach(k => { if (w[k] == null || w[k] === '') err.push((w.id || w.word || '?') + ': thiếu ' + k); });
-  if (ids.has(w.id)) err.push('trùng id ' + w.id);
+  need.forEach(k => { if (w[k] == null || w[k] === '') err.push((w.id || w.word || '?') + ': missing ' + k); });
+  if (ids.has(w.id)) err.push('duplicate word id ' + w.id);
   ids.add(w.id);
+  if (senseIds.has(w.sense_id)) err.push('duplicate sense_id ' + w.sense_id);
+  senseIds.add(w.sense_id);
   const spelling = norm(w.normalized_word || w.word);
-  if (!spelling) err.push((w.id || '?') + ': word rỗng');
+  if (!spelling) err.push((w.id || '?') + ': empty word');
   const key = spelling + '|' + norm(w.pos);
   (normalized[key] = normalized[key] || []).push(w);
-  if (!['A1', 'A2', 'B1', 'B2'].includes(w.level)) err.push(w.id + ': level lạ ' + w.level);
-  if (!w.sense || !w.sense.vi || !w.sense.def_en) err.push(w.id + ': thiếu nghĩa');
-  if (!Array.isArray(w.examples) || w.examples.length < 1) err.push(w.id + ': không có ví dụ');
-  if (!Array.isArray(w.distractors) || w.distractors.length < 3) err.push(w.id + ': thiếu đáp án nhiễu');
-  if ((w.distractors || []).includes(w.sense && w.sense.vi)) err.push(w.id + ': đáp án nhiễu trùng đáp án đúng');
-  if (w.sense_id != null && !String(w.sense_id).trim()) err.push(w.id + ': sense_id rỗng');
+  if (!['A1', 'A2', 'B1', 'B2'].includes(w.level)) err.push(w.id + ': invalid level ' + w.level);
+  if (!w.sense || !w.sense.vi || !w.sense.def_en) err.push(w.id + ': incomplete meaning');
+  if (!Array.isArray(w.examples) || w.examples.length < 1) err.push(w.id + ': no examples');
+  if (!Array.isArray(w.distractors) || w.distractors.length < 3) err.push(w.id + ': fewer than 3 distractors');
+  (w.distractors || []).forEach(ref => {
+    if (!byId.has(ref)) err.push(w.id + ': unknown distractor reference ' + ref);
+    if (ref === w.id) err.push(w.id + ': self-referencing distractor');
+  });
+  if (w.sense_id != null && !String(w.sense_id).trim()) err.push(w.id + ': empty sense_id');
 });
 
-// Cùng headword được phép có nhiều POS. Cùng headword + POS chỉ được lặp
-// khi từng mục có sense_id riêng, không trùng nhau.
+// Same spelling can have different parts of speech. Repeated spelling + POS
+// must represent distinct senses with distinct sense_id values.
 Object.entries(normalized).forEach(([key, entries]) => {
-  if (entries.length < 2) return;
-  const senses = entries.map(w => w.sense_id);
-  const hasDuplicatePos = Object.keys(entries.reduce((o, w) => {
-    const p = norm(w.pos); o[p] = (o[p] || 0) + 1; return o;
-  }, {})).some(p => entries.filter(w => norm(w.pos) === p).length > 1);
-  if (hasDuplicatePos) {
-    const samePos = entries.filter(w => entries.filter(x => norm(x.pos) === norm(w.pos)).length > 1);
+  const groups = Object.create(null);
+  entries.forEach(w => { (groups[norm(w.pos)] = groups[norm(w.pos)] || []).push(w); });
+  Object.entries(groups).forEach(([pos, samePos]) => {
+    if (samePos.length < 2) return;
     const keys = samePos.map(w => String(w.sense_id || ''));
     if (keys.some(x => !x) || new Set(keys).size !== keys.length)
-      err.push('trùng headword + POS cần sense_id riêng: ' + key + ' (' + samePos.map(w => w.id).join(', ') + ')');
-  }
+      err.push('repeated headword + POS requires unique sense_id: ' + key + ' (' + pos + ')');
+  });
 });
 
 P.forEach(p => {
-  if (packIds.has(p.id)) err.push('trùng pack id ' + p.id);
+  if (packIds.has(p.id)) err.push('duplicate pack id ' + p.id);
   packIds.add(p.id);
-  if (!Array.isArray(p.words)) err.push(p.id + ': words phải là mảng');
-  else p.words.forEach(id => { if (!ids.has(id)) err.push(p.id + ': không tìm thấy word id ' + id); });
+  if (!Array.isArray(p.words)) err.push(p.id + ': words must be an array');
+  else p.words.forEach(id => { if (!ids.has(id)) err.push(p.id + ': unknown word id ' + id); });
 });
 
 const miss = k => W.filter(w => w[k] == null).length;
-console.log('Từ:', W.length, '| gói:', P.length);
-console.log('Cấu trúc cho phép cùng cách viết ở nhiều loại từ; cùng loại từ cần sense_id nếu có nhiều nghĩa.');
-console.log('Còn thiếu: phonetic', miss('phonetic'), '· audio', miss('audio'), '· frequency', miss('frequency'));
-console.log('Nháp chưa duyệt (nghĩa/cụm/ví dụ):', W.filter(w => w.status === 'draft').length);
+console.log('Words:', W.length, '| packs:', P.length);
+console.log('Stable word/headword/sense IDs and ID-based distractor references are required.');
+console.log('Missing: phonetic', miss('phonetic'), '· audio', miss('audio'), '· frequency', miss('frequency'));
+console.log('Draft entries (meaning/phrase/examples not yet reviewed):', W.filter(w => w.status === 'draft').length);
 const lv = {}; W.forEach(w => lv[w.level] = (lv[w.level] || 0) + 1);
-console.log('Theo level:', JSON.stringify(lv));
-console.log(err.length ? 'LỖI (' + err.length + '):\n' + err.join('\n') : 'Không có lỗi cấu trúc.');
+console.log('By level:', JSON.stringify(lv));
+console.log(err.length ? 'ERRORS (' + err.length + '):\\n' + err.join('\\n') : 'No structural errors.');
 process.exit(err.length ? 1 : 0);
