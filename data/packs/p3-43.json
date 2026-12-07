@@ -61,8 +61,8 @@
       ],
       "distractors": [
         "condition",
-        "place",
-        "reason"
+        "situation",
+        "circumstance"
       ],
       "dot": 3,
       "pack": "p3-43",
@@ -432,9 +432,9 @@
         }
       ],
       "distractors": [
-        "accident",
-        "problem",
-        "result"
+        "plan",
+        "approach",
+        "tactic"
       ],
       "dot": 3,
       "pack": "p3-43",
@@ -476,9 +476,9 @@
         }
       ],
       "distractors": [
-        "comfort",
-        "excitement",
-        "energy"
+        "pressure",
+        "tension",
+        "anxiety"
       ],
       "dot": 3,
       "pack": "p3-43",
@@ -520,9 +520,9 @@
         }
       ],
       "distractors": [
-        "surface",
-        "colour",
-        "weight"
+        "framework",
+        "organization",
+        "arrangement"
       ],
       "dot": 3,
       "pack": "p3-43",
@@ -684,9 +684,9 @@
         }
       ],
       "distractors": [
-        "each",
-        "every",
-        "another"
+        "that kind of",
+        "similar",
+        "same"
       ],
       "dot": 3,
       "pack": "p3-43",
