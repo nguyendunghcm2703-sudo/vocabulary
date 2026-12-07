@@ -324,17 +324,17 @@
         "def_en": "a short piece of writing that helps you remember something"
       },
       "phrase": {
-        "en": "take a note",
-        "vi": "ghi chú"
+        "en": "make a note",
+        "vi": "ghi lại một ghi chú"
       },
       "examples": [
         {
-          "en": "I wrote a note for my colleague.",
-          "vi": "Tôi viết một lời nhắn cho đồng nghiệp."
+          "en": "I made a note of the meeting time.",
+          "vi": "Tôi đã ghi lại thời gian cuộc họp."
         },
         {
-          "en": "Please note the new address.",
-          "vi": "Vui lòng ghi lại địa chỉ mới."
+          "en": "She left a note on the kitchen table.",
+          "vi": "Cô ấy để lại một lời nhắn trên bàn bếp."
         }
       ],
       "distractors": [
