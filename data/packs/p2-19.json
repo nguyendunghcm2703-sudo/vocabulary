@@ -644,17 +644,17 @@
         "def_en": "a series of movements to music"
       },
       "phrase": {
-        "en": "go dancing",
-        "vi": "đi nhảy"
+        "en": "a traditional dance",
+        "vi": "một điệu nhảy truyền thống"
       },
       "examples": [
         {
-          "en": "Would you like to dance?",
-          "vi": "Bạn có muốn nhảy không?"
+          "en": "They learned a traditional dance at school.",
+          "vi": "Họ học một điệu nhảy truyền thống ở trường."
         },
         {
-          "en": "They learned a traditional dance.",
-          "vi": "Họ đã học một điệu nhảy truyền thống."
+          "en": "The dancers performed a beautiful dance.",
+          "vi": "Các vũ công trình diễn một điệu nhảy đẹp."
         }
       ],
       "distractors": [
