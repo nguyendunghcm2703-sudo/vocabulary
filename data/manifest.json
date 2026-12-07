@@ -3947,8 +3947,42 @@
       },
       "file": "packs/p4-25.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-26",
+      "dot": 4,
+      "title_vi": "Trách nhiệm, nguồn lực và đời sống",
+      "title_en": "Responsibility, resources & everyday life",
+      "words": [
+        "w-release",
+        "w-reliable",
+        "w-religion",
+        "w-religious",
+        "w-remain",
+        "w-remind",
+        "w-remote",
+        "w-renewable",
+        "w-rent",
+        "w-repeated",
+        "w-represent",
+        "w-require",
+        "w-reservation",
+        "w-resource",
+        "w-respect",
+        "w-responsibility",
+        "w-responsible",
+        "w-retire",
+        "w-retired",
+        "w-revise"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p4-26.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2193,
+  "total_words": 2213,
   "pack_count": 100
 }
