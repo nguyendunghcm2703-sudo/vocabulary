@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p5-14",
+    "dot": 5,
+    "title_vi": "Đánh giá, công việc và đời sống",
+    "title_en": "Judgement, work & everyday life",
+    "words": [
+      "w-faith",
+      "w-fault",
+      "w-fee",
+      "w-fellow",
+      "w-hesitate",
+      "w-honour",
+      "w-impatient",
+      "w-inch",
+      "w-incident",
+      "w-interrupt",
+      "w-investigation",
+      "w-investment",
+      "w-joy",
+      "w-judgement",
+      "w-junior",
+      "w-justice",
+      "w-justify",
+      "w-labour",
+      "w-landscape",
+      "w-largely"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "🌱"
+    }
+  },
+  "words": [
+    {
+      "id": "w-faith",
+      "word": "faith",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-14",
+      "sense": {
+        "vi": "niềm tin; lòng tin",
+        "def_en": "strong belief or trust in someone or something"
+      },
+      "phrase": {
+        "en": "have faith in",
+        "vi": "tin tưởng vào"
+      },
+      "examples": [
+        {
+          "en": "I have faith in the team's ability to solve the problem.",
+          "vi": "Tôi tin tưởng vào khả năng giải quyết vấn đề của cả nhóm."
+        },
+        {
+          "en": "Her faith in education encouraged her to become a teacher.",
+          "vi": "Niềm tin vào giáo dục đã khuyến khích cô ấy trở thành giáo viên."
+        }
+      ],
+      "distractors": [
+        "doubt",
+        "fear",
+        "confusion"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "faith",
+      "topics": [
+        "p5-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fault",
+      "word": "fault",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-14",
+      "sense": {
+        "vi": "lỗi; khuyết điểm; trách nhiệm",
+        "def_en": "a mistake or weakness; responsibility for something wrong"
+      },
+      "phrase": {
+        "en": "find fault with",
+        "vi": "chê trách; tìm lỗi ở"
+      },
+      "examples": [
+        {
+          "en": "It is easy to find fault with a plan after it fails.",
+          "vi": "Sau khi một kế hoạch thất bại, việc tìm lỗi của nó rất dễ dàng."
+        },
+        {
+          "en": "The report was accurate, with only one small fault.",
+          "vi": "Báo cáo chính xác, chỉ có một lỗi nhỏ."
+        }
+      ],
+      "distractors": [
+        "advantage",
+        "benefit",
+        "success"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "fault",
+      "topics": [
+        "p5-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fee",
+      "word": "fee",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-14",
+      "sense": {
+        "vi": "khoản phí; lệ phí",
+        "def_en": "an amount of money paid for a service or privilege"
+      },
+      "phrase": {
+        "en": "an entrance fee",
+        "vi": "phí vào cửa"
+      },
+      "examples": [
+        {
+          "en": "There is no entrance fee for children under five.",
+          "vi": "Trẻ em dưới năm tuổi không phải trả phí vào cửa."
+        },
+        {
+          "en": "The bank charges a small fee for this service.",
+          "vi": "Ngân hàng thu một khoản phí nhỏ cho dịch vụ này."
+        }
+      ],
+      "distractors": [
+        "salary",
+        "income",
+        "profit"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "fee",
+      "topics": [
+        "p5-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fellow",
+      "word": "fellow",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-14",
+      "sense": {
+        "vi": "đồng nghiệp; người cùng nhóm",
+        "def_en": "a person who has a particular quality or is part of a group"
+      },
+      "phrase": {
+        "en": "a fellow student",
+        "vi": "một bạn học"
+      },
+      "examples": [
+        {
+          "en": "A fellow student helped me understand the assignment.",
+          "vi": "Một bạn học đã giúp tôi hiểu bài tập."
+        },
+        {
+          "en": "She introduced me to a fellow researcher at the event.",
+          "vi": "Cô ấy giới thiệu tôi với một nhà nghiên cứu cùng lĩnh vực tại sự kiện."
+        }
+      ],
+      "distractors": [
+        "stranger",
+        "customer",
+        "manager"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "fellow",
+      "topics": [
+        "p5-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hesitate",
+      "word": "hesitate",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-14",
+      "sense": {
+        "vi": "do dự; ngập ngừng",
+        "def_en": "to pause before doing or saying something because you are uncertain"
+      },
+      "phrase": {
+        "en": "hesitate to ask",
+        "vi": "ngần ngại hỏi"
+      },
+      "examples": [
+        {
+          "en": "Don't hesitate to ask if you need help.",
+          "vi": "Đừng ngần ngại hỏi nếu bạn cần giúp đỡ."
+        },
+        {
+          "en": "He hesitated for a moment before answering the question.",
+          "vi": "Anh ấy ngập ngừng một lát trước khi trả lời câu hỏi."
+        }
+      ],
+      "distractors": [
+        "decide",
+        "continue",
+        "insist"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "hesitate",
+      "topics": [
+        "p5-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-honour",
+      "word": "honour",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-14",
+      "sense": {
+        "vi": "danh dự; sự kính trọng",
+        "def_en": "respect or admiration; a quality of being honest and fair"
+      },
+      "phrase": {
+        "en": "in honour of",
+        "vi": "để tỏ lòng kính trọng"
+      },
+      "examples": [
+        {
+          "en": "The school held a ceremony in honour of its founder.",
+          "vi": "Trường tổ chức một buổi lễ để tỏ lòng kính trọng người sáng lập."
+        },
+        {
+          "en": "It was an honour to meet the visiting professor.",
+          "vi": "Được gặp vị giáo sư đến thăm là một vinh dự."
+        }
+      ],
+      "distractors": [
+        "shame",
+        "failure",
+        "pressure"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "honour",
+      "topics": [
+        "p5-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-impatient",
+      "word": "impatient",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-14",
+      "sense": {
+        "vi": "thiếu kiên nhẫn; sốt ruột",
+        "def_en": "annoyed because something is taking too long"
+      },
+      "phrase": {
+        "en": "become impatient",
+        "vi": "trở nên sốt ruột"
+      },
+      "examples": [
+        {
+          "en": "Try not to become impatient when learning a new skill.",
+          "vi": "Cố gắng đừng mất kiên nhẫn khi học một kỹ năng mới."
+        },
+        {
+          "en": "The children were impatient to open their presents.",
+          "vi": "Bọn trẻ nóng lòng muốn mở quà."
+        }
+      ],
+      "distractors": [
+        "patient",
+        "relaxed",
+        "careful"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "impatient",
+      "topics": [
+        "p5-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-inch",
+      "word": "inch",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-14",
+      "sense": {
+        "vi": "inch; đơn vị đo chiều dài bằng 2,54 cm",
+        "def_en": "a unit for measuring length, equal to 2.54 centimetres"
+      },
+      "phrase": {
+        "en": "six inches long",
+        "vi": "dài sáu inch"
+      },
+      "examples": [
+        {
+          "en": "The screen is just over ten inches wide.",
+          "vi": "Màn hình rộng hơn mười inch một chút."
+        },
+        {
+          "en": "The plant has grown several inches this month.",
+          "vi": "Cây đã cao thêm vài inch trong tháng này."
+        }
+      ],
+      "distractors": [
+        "kilogram",
+        "litre",
+        "degree"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "inch",
+      "topics": [
+        "p5-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-incident",
+      "word": "incident",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-14",
+      "sense": {
+        "vi": "sự việc; sự cố; biến cố",
+        "def_en": "an event, especially one that is unusual or important"
+      },
+      "phrase": {
+        "en": "a minor incident",
+        "vi": "một sự cố nhỏ"
+      },
+      "examples": [
+        {
+          "en": "The staff dealt with the incident quickly.",
+          "vi": "Nhân viên đã nhanh chóng xử lý sự cố."
+        },
+        {
+          "en": "The report describes an incident at the airport.",
+          "vi": "Báo cáo mô tả một sự việc xảy ra tại sân bay."
+        }
+      ],
+      "distractors": [
+        "routine",
+        "schedule",
+        "tradition"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "incident",
+      "topics": [
+        "p5-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-interrupt",
+      "word": "interrupt",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-14",
+      "sense": {
+        "vi": "làm gián đoạn; ngắt lời",
+        "def_en": "to stop someone while they are speaking or doing something"
+      },
+      "phrase": {
+        "en": "interrupt a meeting",
+        "vi": "làm gián đoạn cuộc họp"
+      },
+      "examples": [
+        {
+          "en": "Please don't interrupt while someone else is speaking.",
+          "vi": "Vui lòng đừng ngắt lời khi người khác đang nói."
+        },
+        {
+          "en": "A phone call interrupted our discussion.",
+          "vi": "Một cuộc điện thoại đã làm gián đoạn cuộc thảo luận của chúng tôi."
+        }
+      ],
+      "distractors": [
+        "continue",
+        "complete",
+        "organize"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "interrupt",
+      "topics": [
+        "p5-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-investigation",
+      "word": "investigation",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-14",
+      "sense": {
+        "vi": "cuộc điều tra; sự nghiên cứu kỹ lưỡng",
+        "def_en": "the process of carefully examining a situation to discover the truth"
+      },
+      "phrase": {
+        "en": "carry out an investigation",
+        "vi": "tiến hành điều tra"
+      },
+      "examples": [
+        {
+          "en": "The company started an investigation into the problem.",
+          "vi": "Công ty bắt đầu tiến hành điều tra vấn đề."
+        },
+        {
+          "en": "The investigation took several weeks to complete.",
+          "vi": "Cuộc điều tra mất vài tuần để hoàn tất."
+        }
+      ],
+      "distractors": [
+        "celebration",
+        "conversation",
+        "competition"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "investigation",
+      "topics": [
+        "p5-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-investment",
+      "word": "investment",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-14",
+      "sense": {
+        "vi": "sự đầu tư; khoản đầu tư",
+        "def_en": "the act of putting money, time, or effort into something to gain a benefit"
+      },
+      "phrase": {
+        "en": "make an investment",
+        "vi": "thực hiện một khoản đầu tư"
+      },
+      "examples": [
+        {
+          "en": "Learning a language is an investment in your future.",
+          "vi": "Học một ngôn ngữ là sự đầu tư cho tương lai của bạn."
+        },
+        {
+          "en": "The company plans a major investment in new technology.",
+          "vi": "Công ty dự định đầu tư lớn vào công nghệ mới."
+        }
+      ],
+      "distractors": [
+        "expense",
+        "debt",
+        "discount"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "investment",
+      "topics": [
+        "p5-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-joy",
+      "word": "joy",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-14",
+      "sense": {
+        "vi": "niềm vui; sự hân hoan",
+        "def_en": "a feeling of great happiness"
+      },
+      "phrase": {
+        "en": "a source of joy",
+        "vi": "nguồn vui"
+      },
+      "examples": [
+        {
+          "en": "Spending time with friends is a source of joy for her.",
+          "vi": "Dành thời gian bên bạn bè là niềm vui của cô ấy."
+        },
+        {
+          "en": "The children shouted with joy when they saw the surprise.",
+          "vi": "Bọn trẻ reo lên vui sướng khi nhìn thấy điều bất ngờ."
+        }
+      ],
+      "distractors": [
+        "sorrow",
+        "anger",
+        "worry"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "joy",
+      "topics": [
+        "p5-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-judgement",
+      "word": "judgement",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-14",
+      "sense": {
+        "vi": "sự phán xét; nhận định; phán quyết",
+        "def_en": "an opinion or decision formed after considering something"
+      },
+      "phrase": {
+        "en": "use your judgement",
+        "vi": "sử dụng khả năng phán đoán"
+      },
+      "examples": [
+        {
+          "en": "You should use your own judgement when choosing a course.",
+          "vi": "Bạn nên tự cân nhắc khi chọn một khóa học."
+        },
+        {
+          "en": "The judge announced the final judgement in court.",
+          "vi": "Thẩm phán công bố phán quyết cuối cùng tại tòa."
+        }
+      ],
+      "distractors": [
+        "permission",
+        "invitation",
+        "prediction"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "judgement",
+      "topics": [
+        "p5-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-junior",
+      "word": "junior",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-14",
+      "sense": {
+        "vi": "trẻ hơn; cấp dưới; cấp bậc thấp hơn",
+        "def_en": "having a lower rank or being younger than someone else"
+      },
+      "phrase": {
+        "en": "a junior colleague",
+        "vi": "một đồng nghiệp cấp dưới"
+      },
+      "examples": [
+        {
+          "en": "She is a junior member of the research team.",
+          "vi": "Cô ấy là thành viên cấp bậc thấp hơn trong nhóm nghiên cứu."
+        },
+        {
+          "en": "The company offers training for junior staff.",
+          "vi": "Công ty tổ chức đào tạo cho nhân viên mới hoặc cấp dưới."
+        }
+      ],
+      "distractors": [
+        "senior",
+        "former",
+        "external"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "junior",
+      "topics": [
+        "p5-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-justice",
+      "word": "justice",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-14",
+      "sense": {
+        "vi": "công lý; sự công bằng",
+        "def_en": "the quality of being fair and treating people equally"
+      },
+      "phrase": {
+        "en": "social justice",
+        "vi": "công bằng xã hội"
+      },
+      "examples": [
+        {
+          "en": "The organization works to promote justice and equality.",
+          "vi": "Tổ chức hoạt động nhằm thúc đẩy công lý và bình đẳng."
+        },
+        {
+          "en": "Everyone deserves to be treated with justice and respect.",
+          "vi": "Mọi người đều xứng đáng được đối xử công bằng và tôn trọng."
+        }
+      ],
+      "distractors": [
+        "injustice",
+        "conflict",
+        "authority"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "justice",
+      "topics": [
+        "p5-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-justify",
+      "word": "justify",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-14",
+      "sense": {
+        "vi": "biện minh; chứng minh là đúng",
+        "def_en": "to give a good reason for something or show that it is reasonable"
+      },
+      "phrase": {
+        "en": "justify a decision",
+        "vi": "biện minh cho một quyết định"
+      },
+      "examples": [
+        {
+          "en": "Can you justify the extra cost of this option?",
+          "vi": "Bạn có thể giải thích lý do hợp lý cho khoản chi phí phát sinh của lựa chọn này không?"
+        },
+        {
+          "en": "The results justify the time we spent on the project.",
+          "vi": "Kết quả chứng minh thời gian chúng tôi dành cho dự án là xứng đáng."
+        }
+      ],
+      "distractors": [
+        "question",
+        "ignore",
+        "delay"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "justify",
+      "topics": [
+        "p5-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-labour",
+      "word": "labour",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-14",
+      "sense": {
+        "vi": "lao động; công việc; sức lao động",
+        "def_en": "work, especially physical work; workers considered as a group"
+      },
+      "phrase": {
+        "en": "manual labour",
+        "vi": "lao động chân tay"
+      },
+      "examples": [
+        {
+          "en": "The project depends on skilled labour.",
+          "vi": "Dự án phụ thuộc vào lực lượng lao động có tay nghề."
+        },
+        {
+          "en": "The cost of labour has increased in recent years.",
+          "vi": "Chi phí nhân công đã tăng trong những năm gần đây."
+        }
+      ],
+      "distractors": [
+        "leisure",
+        "holiday",
+        "equipment"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "labour",
+      "topics": [
+        "p5-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-landscape",
+      "word": "landscape",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-14",
+      "sense": {
+        "vi": "phong cảnh; cảnh quan",
+        "def_en": "the natural features of an area of land"
+      },
+      "phrase": {
+        "en": "a beautiful landscape",
+        "vi": "một cảnh quan đẹp"
+      },
+      "examples": [
+        {
+          "en": "We stopped to admire the mountain landscape.",
+          "vi": "Chúng tôi dừng lại để chiêm ngưỡng phong cảnh núi non."
+        },
+        {
+          "en": "The landscape changes dramatically along the coast.",
+          "vi": "Cảnh quan thay đổi rõ rệt dọc theo bờ biển."
+        }
+      ],
+      "distractors": [
+        "architecture",
+        "temperature",
+        "population"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "landscape",
+      "topics": [
+        "p5-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-largely",
+      "word": "largely",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-14",
+      "sense": {
+        "vi": "phần lớn; chủ yếu",
+        "def_en": "mostly or mainly"
+      },
+      "phrase": {
+        "en": "largely responsible",
+        "vi": "chịu trách nhiệm phần lớn"
+      },
+      "examples": [
+        {
+          "en": "The success of the event was largely due to good planning.",
+          "vi": "Thành công của sự kiện phần lớn nhờ khâu lên kế hoạch tốt."
+        },
+        {
+          "en": "The two proposals are largely similar.",
+          "vi": "Hai đề xuất nhìn chung khá giống nhau."
+        }
+      ],
+      "distractors": [
+        "barely",
+        "occasionally",
+        "equally"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "largely",
+      "topics": [
+        "p5-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
