@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-34",
+    "dot": 3,
+    "title_vi": "Giao tiếp, khoa học và đời sống",
+    "title_en": "Communication, Science & Everyday Life",
+    "words": [
+      "w-per",
+      "w-percent",
+      "w-perform",
+      "w-perhaps",
+      "w-permission",
+      "w-personality",
+      "w-pet",
+      "w-petrol",
+      "w-physical",
+      "w-physics",
+      "w-pick",
+      "w-pilot",
+      "w-planet",
+      "w-plastic",
+      "w-plate",
+      "w-platform",
+      "w-pleased",
+      "w-pocket",
+      "w-polite",
+      "w-pollution"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-per",
+      "word": "per",
+      "pos": "prep.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-34",
+      "sense": {
+        "vi": "cho mỗi; trên mỗi",
+        "def_en": "for each; used to show a rate or amount for one unit"
+      },
+      "phrase": {
+        "en": "per person",
+        "vi": "tính cho mỗi người"
+      },
+      "examples": [
+        {
+          "en": "The room costs 500,000 dong per night.",
+          "vi": "Căn phòng có giá 500.000 đồng mỗi đêm."
+        },
+        {
+          "en": "The bus comes every 20 minutes.",
+          "vi": "Xe buýt đến mỗi 20 phút."
+        }
+      ],
+      "distractors": [
+        "for",
+        "during",
+        "under"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "per",
+      "topics": [
+        "p3-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-percent",
+      "word": "per cent",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-34",
+      "sense": {
+        "vi": "phần trăm",
+        "def_en": "one part in every hundred"
+      },
+      "phrase": {
+        "en": "ten per cent",
+        "vi": "mười phần trăm"
+      },
+      "examples": [
+        {
+          "en": "The price went up by five per cent.",
+          "vi": "Giá đã tăng năm phần trăm."
+        },
+        {
+          "en": "Only 20 per cent of the class was absent.",
+          "vi": "Chỉ có 20 phần trăm lớp học vắng mặt."
+        }
+      ],
+      "distractors": [
+        "half",
+        "double",
+        "fraction"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "percent",
+      "topics": [
+        "p3-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-perform",
+      "word": "perform",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-34",
+      "sense": {
+        "vi": "biểu diễn; thực hiện",
+        "def_en": "to do a task or present music, acting, or another show"
+      },
+      "phrase": {
+        "en": "perform a song",
+        "vi": "biểu diễn một bài hát"
+      },
+      "examples": [
+        {
+          "en": "The band will perform tonight.",
+          "vi": "Ban nhạc sẽ biểu diễn tối nay."
+        },
+        {
+          "en": "She performed the task very well.",
+          "vi": "Cô ấy thực hiện nhiệm vụ rất tốt."
+        }
+      ],
+      "distractors": [
+        "watch",
+        "cancel",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "perform",
+      "topics": [
+        "p3-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-perhaps",
+      "word": "perhaps",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-34",
+      "sense": {
+        "vi": "có lẽ; có thể",
+        "def_en": "used when something is possible but not certain"
+      },
+      "phrase": {
+        "en": "perhaps later",
+        "vi": "có lẽ để sau"
+      },
+      "examples": [
+        {
+          "en": "Perhaps we can meet after lunch.",
+          "vi": "Có lẽ chúng ta có thể gặp nhau sau bữa trưa."
+        },
+        {
+          "en": "It will perhaps rain this evening.",
+          "vi": "Có thể tối nay trời sẽ mưa."
+        }
+      ],
+      "distractors": [
+        "certainly",
+        "never",
+        "already"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "perhaps",
+      "topics": [
+        "p3-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-permission",
+      "word": "permission",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-34",
+      "sense": {
+        "vi": "sự cho phép",
+        "def_en": "the act of allowing someone to do something"
+      },
+      "phrase": {
+        "en": "ask for permission",
+        "vi": "xin phép"
+      },
+      "examples": [
+        {
+          "en": "You need permission to use this room.",
+          "vi": "Bạn cần được cho phép để sử dụng căn phòng này."
+        },
+        {
+          "en": "My teacher gave me permission to leave early.",
+          "vi": "Giáo viên cho phép tôi về sớm."
+        }
+      ],
+      "distractors": [
+        "advice",
+        "promise",
+        "invitation"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "permission",
+      "topics": [
+        "p3-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-personality",
+      "word": "personality",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-34",
+      "sense": {
+        "vi": "tính cách; cá tính",
+        "def_en": "the combination of qualities that makes a person different from others"
+      },
+      "phrase": {
+        "en": "a friendly personality",
+        "vi": "tính cách thân thiện"
+      },
+      "examples": [
+        {
+          "en": "Her personality makes people feel welcome.",
+          "vi": "Tính cách của cô ấy khiến mọi người cảm thấy được chào đón."
+        },
+        {
+          "en": "We have very different personalities.",
+          "vi": "Chúng tôi có tính cách rất khác nhau."
+        }
+      ],
+      "distractors": [
+        "appearance",
+        "height",
+        "address"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "personality",
+      "topics": [
+        "p3-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pet",
+      "word": "pet",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-34",
+      "sense": {
+        "vi": "thú cưng",
+        "def_en": "an animal that someone keeps at home for company"
+      },
+      "phrase": {
+        "en": "have a pet",
+        "vi": "nuôi thú cưng"
+      },
+      "examples": [
+        {
+          "en": "Their family has a small pet.",
+          "vi": "Gia đình họ nuôi một con thú cưng nhỏ."
+        },
+        {
+          "en": "A pet needs care and attention.",
+          "vi": "Thú cưng cần được chăm sóc và quan tâm."
+        }
+      ],
+      "distractors": [
+        "wild animal",
+        "farm",
+        "insect"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "pet",
+      "topics": [
+        "p3-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-petrol",
+      "word": "petrol",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-34",
+      "sense": {
+        "vi": "xăng",
+        "def_en": "the liquid fuel used in many cars"
+      },
+      "phrase": {
+        "en": "a petrol station",
+        "vi": "trạm xăng"
+      },
+      "examples": [
+        {
+          "en": "We stopped at a petrol station on the way.",
+          "vi": "Chúng tôi dừng ở một trạm xăng trên đường đi."
+        },
+        {
+          "en": "Petrol is more expensive this month.",
+          "vi": "Xăng tháng này đắt hơn."
+        }
+      ],
+      "distractors": [
+        "water",
+        "milk",
+        "electricity"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "petrol",
+      "topics": [
+        "p3-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-physical",
+      "word": "physical",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-34",
+      "sense": {
+        "vi": "thuộc thể chất; về mặt cơ thể",
+        "def_en": "connected with the body rather than the mind"
+      },
+      "phrase": {
+        "en": "physical activity",
+        "vi": "hoạt động thể chất"
+      },
+      "examples": [
+        {
+          "en": "Walking is a simple form of physical activity.",
+          "vi": "Đi bộ là một hình thức hoạt động thể chất đơn giản."
+        },
+        {
+          "en": "The job requires physical strength.",
+          "vi": "Công việc đòi hỏi sức khỏe thể chất."
+        }
+      ],
+      "distractors": [
+        "mental",
+        "emotional",
+        "digital"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "physical",
+      "topics": [
+        "p3-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-physics",
+      "word": "physics",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-34",
+      "sense": {
+        "vi": "vật lý",
+        "def_en": "the scientific study of matter, energy, and how they behave"
+      },
+      "phrase": {
+        "en": "study physics",
+        "vi": "học vật lý"
+      },
+      "examples": [
+        {
+          "en": "We learn about light and sound in physics.",
+          "vi": "Chúng tôi học về ánh sáng và âm thanh trong môn vật lý."
+        },
+        {
+          "en": "Physics helps explain how the natural world works.",
+          "vi": "Vật lý giúp giải thích cách thế giới tự nhiên vận hành."
+        }
+      ],
+      "distractors": [
+        "history",
+        "literature",
+        "geography"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "physics",
+      "topics": [
+        "p3-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pick",
+      "word": "pick",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-34",
+      "sense": {
+        "vi": "chọn; nhặt; lấy",
+        "def_en": "to choose or take something from a group or place"
+      },
+      "phrase": {
+        "en": "pick a number",
+        "vi": "chọn một con số"
+      },
+      "examples": [
+        {
+          "en": "Please pick one answer.",
+          "vi": "Vui lòng chọn một câu trả lời."
+        },
+        {
+          "en": "I picked up my bag from the floor.",
+          "vi": "Tôi nhấc túi lên khỏi sàn."
+        }
+      ],
+      "distractors": [
+        "drop",
+        "lend",
+        "hide"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "pick",
+      "topics": [
+        "p3-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pilot",
+      "word": "pilot",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-34",
+      "sense": {
+        "vi": "phi công",
+        "def_en": "a person who flies an aircraft"
+      },
+      "phrase": {
+        "en": "an experienced pilot",
+        "vi": "một phi công giàu kinh nghiệm"
+      },
+      "examples": [
+        {
+          "en": "The pilot welcomed everyone on board.",
+          "vi": "Phi công chào đón mọi người trên máy bay."
+        },
+        {
+          "en": "Her brother is training to become a pilot.",
+          "vi": "Anh trai cô ấy đang được đào tạo để trở thành phi công."
+        }
+      ],
+      "distractors": [
+        "passenger",
+        "mechanic",
+        "tourist"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "pilot",
+      "topics": [
+        "p3-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-planet",
+      "word": "planet",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-34",
+      "sense": {
+        "vi": "hành tinh",
+        "def_en": "a large round object that moves around a star"
+      },
+      "phrase": {
+        "en": "the planet Earth",
+        "vi": "hành tinh Trái Đất"
+      },
+      "examples": [
+        {
+          "en": "Earth is the planet where we live.",
+          "vi": "Trái Đất là hành tinh chúng ta đang sống."
+        },
+        {
+          "en": "Scientists study other planets in space.",
+          "vi": "Các nhà khoa học nghiên cứu những hành tinh khác trong không gian."
+        }
+      ],
+      "distractors": [
+        "star",
+        "cloud",
+        "island"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "planet",
+      "topics": [
+        "p3-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-plastic",
+      "word": "plastic",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-34",
+      "sense": {
+        "vi": "nhựa",
+        "def_en": "a light material that can be shaped and used to make many products"
+      },
+      "phrase": {
+        "en": "plastic bottles",
+        "vi": "chai nhựa"
+      },
+      "examples": [
+        {
+          "en": "Please put the plastic bottles in this box.",
+          "vi": "Vui lòng đặt các chai nhựa vào chiếc hộp này."
+        },
+        {
+          "en": "This chair is made of plastic.",
+          "vi": "Chiếc ghế này được làm bằng nhựa."
+        }
+      ],
+      "distractors": [
+        "wood",
+        "cotton",
+        "glass"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "plastic",
+      "topics": [
+        "p3-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-plate",
+      "word": "plate",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-34",
+      "sense": {
+        "vi": "đĩa",
+        "def_en": "a flat, usually round object used for serving or eating food"
+      },
+      "phrase": {
+        "en": "a dinner plate",
+        "vi": "đĩa ăn"
+      },
+      "examples": [
+        {
+          "en": "There are three clean plates on the table.",
+          "vi": "Có ba chiếc đĩa sạch trên bàn."
+        },
+        {
+          "en": "He put the fruit on a plate.",
+          "vi": "Anh ấy đặt trái cây lên đĩa."
+        }
+      ],
+      "distractors": [
+        "bowl",
+        "cup",
+        "spoon"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "plate",
+      "topics": [
+        "p3-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-platform",
+      "word": "platform",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-34",
+      "sense": {
+        "vi": "sân ga; bục; nền tảng",
+        "def_en": "a raised area, especially where people wait for a train or give a talk"
+      },
+      "phrase": {
+        "en": "train platform",
+        "vi": "sân ga"
+      },
+      "examples": [
+        {
+          "en": "We waited on the platform for the train.",
+          "vi": "Chúng tôi đợi tàu trên sân ga."
+        },
+        {
+          "en": "The speaker walked onto the platform.",
+          "vi": "Diễn giả bước lên bục."
+        }
+      ],
+      "distractors": [
+        "tunnel",
+        "ticket",
+        "corridor"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "platform",
+      "topics": [
+        "p3-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pleased",
+      "word": "pleased",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-34",
+      "sense": {
+        "vi": "vui; hài lòng",
+        "def_en": "happy or satisfied about something"
+      },
+      "phrase": {
+        "en": "be pleased with",
+        "vi": "hài lòng với"
+      },
+      "examples": [
+        {
+          "en": "I'm pleased with your progress.",
+          "vi": "Tôi hài lòng với sự tiến bộ của bạn."
+        },
+        {
+          "en": "She was pleased to hear the good news.",
+          "vi": "Cô ấy vui khi nghe tin tốt."
+        }
+      ],
+      "distractors": [
+        "upset",
+        "bored",
+        "worried"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "pleased",
+      "topics": [
+        "p3-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pocket",
+      "word": "pocket",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-34",
+      "sense": {
+        "vi": "túi áo; túi quần",
+        "def_en": "a small part of clothing used for carrying things"
+      },
+      "phrase": {
+        "en": "in your pocket",
+        "vi": "trong túi áo/quần"
+      },
+      "examples": [
+        {
+          "en": "I keep my keys in my pocket.",
+          "vi": "Tôi để chìa khóa trong túi."
+        },
+        {
+          "en": "He found a coin in his coat pocket.",
+          "vi": "Anh ấy tìm thấy một đồng xu trong túi áo khoác."
+        }
+      ],
+      "distractors": [
+        "sleeve",
+        "collar",
+        "button"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "pocket",
+      "topics": [
+        "p3-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-polite",
+      "word": "polite",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-34",
+      "sense": {
+        "vi": "lịch sự",
+        "def_en": "showing good manners and respect for other people"
+      },
+      "phrase": {
+        "en": "a polite question",
+        "vi": "một câu hỏi lịch sự"
+      },
+      "examples": [
+        {
+          "en": "It is polite to say thank you.",
+          "vi": "Nói cảm ơn là phép lịch sự."
+        },
+        {
+          "en": "The receptionist was friendly and polite.",
+          "vi": "Nhân viên lễ tân thân thiện và lịch sự."
+        }
+      ],
+      "distractors": [
+        "rude",
+        "careless",
+        "lazy"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "polite",
+      "topics": [
+        "p3-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pollution",
+      "word": "pollution",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-34",
+      "sense": {
+        "vi": "sự ô nhiễm",
+        "def_en": "harmful substances or waste in the air, water, or environment"
+      },
+      "phrase": {
+        "en": "air pollution",
+        "vi": "ô nhiễm không khí"
+      },
+      "examples": [
+        {
+          "en": "Traffic causes air pollution in many cities.",
+          "vi": "Giao thông gây ô nhiễm không khí ở nhiều thành phố."
+        },
+        {
+          "en": "The river is affected by pollution.",
+          "vi": "Con sông bị ảnh hưởng bởi ô nhiễm."
+        }
+      ],
+      "distractors": [
+        "recycling",
+        "weather",
+        "wildlife"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "pollution",
+      "topics": [
+        "p3-34"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
