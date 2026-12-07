@@ -155,7 +155,7 @@
     {
       "id": "w-pin",
       "word": "pin",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-22",
@@ -175,6 +175,10 @@
         {
           "en": "There was a small pin on the map.",
           "vi": "Có một chiếc ghim nhỏ trên bản đồ."
+        },
+        {
+          "en": "Pin the notice to the board.",
+          "vi": "Ghim thông báo lên bảng."
         }
       ],
       "distractors": [
@@ -395,7 +399,7 @@
     {
       "id": "w-plot",
       "word": "plot",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-22",
@@ -415,6 +419,10 @@
         {
           "en": "I understood the plot after reading the final chapter.",
           "vi": "Tôi hiểu cốt truyện sau khi đọc chương cuối."
+        },
+        {
+          "en": "They plotted a route on the map.",
+          "vi": "Họ vạch một lộ trình trên bản đồ."
         }
       ],
       "distractors": [
