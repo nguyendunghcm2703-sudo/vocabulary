@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p4-13",
+    "dot": 4,
+    "title_vi": "Thiên nhiên, cảm xúc và cuộc sống",
+    "title_en": "Nature, Feelings & Everyday Life",
+    "words": [
+      "w-explode",
+      "w-explosion",
+      "w-fighting",
+      "w-fixed",
+      "w-flag",
+      "w-flood",
+      "w-flour",
+      "w-flow",
+      "w-fold",
+      "w-folk",
+      "w-force",
+      "w-forever",
+      "w-frame",
+      "w-freeze",
+      "w-frequently",
+      "w-friendship",
+      "w-frighten",
+      "w-frightened",
+      "w-frightening",
+      "w-frozen"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-explode",
+      "word": "explode",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-13",
+      "sense": {
+        "vi": "nổ; phát nổ",
+        "def_en": "to burst or break apart suddenly, often with a loud noise"
+      },
+      "phrase": {
+        "en": "a balloon can explode",
+        "vi": "một quả bóng có thể nổ"
+      },
+      "examples": [
+        {
+          "en": "The balloon may explode if it gets too hot.",
+          "vi": "Quả bóng có thể nổ nếu quá nóng."
+        },
+        {
+          "en": "The news said that a gas pipe had exploded nearby.",
+          "vi": "Tin tức cho biết một đường ống khí gần đó đã phát nổ."
+        }
+      ],
+      "distractors": [
+        "expand",
+        "disappear",
+        "freeze"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "explode",
+      "topics": [
+        "p4-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-explosion",
+      "word": "explosion",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-13",
+      "sense": {
+        "vi": "vụ nổ; sự bùng nổ",
+        "def_en": "a sudden event in which something bursts apart with force and noise"
+      },
+      "phrase": {
+        "en": "a loud explosion",
+        "vi": "một tiếng nổ lớn"
+      },
+      "examples": [
+        {
+          "en": "We heard a loud explosion in the distance.",
+          "vi": "Chúng tôi nghe thấy một tiếng nổ lớn từ xa."
+        },
+        {
+          "en": "The report explained what caused the explosion.",
+          "vi": "Bản báo cáo giải thích nguyên nhân gây ra vụ nổ."
+        }
+      ],
+      "distractors": [
+        "whisper",
+        "arrival",
+        "silence"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "explosion",
+      "topics": [
+        "p4-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fighting",
+      "word": "fighting",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-13",
+      "sense": {
+        "vi": "sự đánh nhau; giao tranh",
+        "def_en": "physical conflict between people or groups"
+      },
+      "phrase": {
+        "en": "stop the fighting",
+        "vi": "chấm dứt việc đánh nhau"
+      },
+      "examples": [
+        {
+          "en": "The teacher stepped in and stopped the fighting.",
+          "vi": "Giáo viên can thiệp và ngăn cuộc đánh nhau lại."
+        },
+        {
+          "en": "The film shows the effects of fighting on ordinary families.",
+          "vi": "Bộ phim cho thấy ảnh hưởng của xung đột đối với các gia đình bình thường."
+        }
+      ],
+      "distractors": [
+        "celebration",
+        "agreement",
+        "cooperation"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fighting",
+      "topics": [
+        "p4-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fixed",
+      "word": "fixed",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-13",
+      "sense": {
+        "vi": "đã được sửa; cố định",
+        "def_en": "repaired, arranged, or staying in one position"
+      },
+      "phrase": {
+        "en": "a fixed date",
+        "vi": "một ngày cố định"
+      },
+      "examples": [
+        {
+          "en": "We have a fixed date for the school concert.",
+          "vi": "Chúng tôi đã có ngày cố định cho buổi hòa nhạc của trường."
+        },
+        {
+          "en": "The technician returned my fixed laptop yesterday.",
+          "vi": "Hôm qua kỹ thuật viên đã trả lại chiếc máy tính xách tay được sửa xong cho tôi."
+        }
+      ],
+      "distractors": [
+        "broken",
+        "temporary",
+        "moving"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fixed",
+      "topics": [
+        "p4-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-flag",
+      "word": "flag",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-13",
+      "sense": {
+        "vi": "lá cờ",
+        "def_en": "a piece of cloth with a special design used as a symbol of a country or group"
+      },
+      "phrase": {
+        "en": "raise a flag",
+        "vi": "kéo cờ lên"
+      },
+      "examples": [
+        {
+          "en": "They raised the national flag outside the school.",
+          "vi": "Họ kéo quốc kỳ lên bên ngoài trường học."
+        },
+        {
+          "en": "Each team has a flag with its own colours.",
+          "vi": "Mỗi đội có một lá cờ mang màu sắc riêng."
+        }
+      ],
+      "distractors": [
+        "uniform",
+        "badge",
+        "poster"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "flag",
+      "topics": [
+        "p4-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-flood",
+      "word": "flood",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-13",
+      "sense": {
+        "vi": "lũ lụt; trận ngập",
+        "def_en": "a large amount of water covering land that is usually dry"
+      },
+      "phrase": {
+        "en": "a serious flood",
+        "vi": "một trận lũ nghiêm trọng"
+      },
+      "examples": [
+        {
+          "en": "Heavy rain caused a flood in several villages.",
+          "vi": "Mưa lớn gây ngập lụt ở một số ngôi làng."
+        },
+        {
+          "en": "The road was closed because of the flood.",
+          "vi": "Con đường bị đóng do lũ lụt."
+        }
+      ],
+      "distractors": [
+        "drought",
+        "heatwave",
+        "earthquake"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "flood",
+      "topics": [
+        "p4-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-flour",
+      "word": "flour",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-13",
+      "sense": {
+        "vi": "bột mì",
+        "def_en": "a soft powder made from grain and used for making bread and cakes"
+      },
+      "phrase": {
+        "en": "a bag of flour",
+        "vi": "một túi bột mì"
+      },
+      "examples": [
+        {
+          "en": "We need some flour to make the birthday cake.",
+          "vi": "Chúng ta cần một ít bột mì để làm bánh sinh nhật."
+        },
+        {
+          "en": "Mix the flour with the other ingredients in a large bowl.",
+          "vi": "Trộn bột mì với các nguyên liệu khác trong một chiếc bát lớn."
+        }
+      ],
+      "distractors": [
+        "sugar",
+        "oil",
+        "salt"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "flour",
+      "topics": [
+        "p4-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-flow",
+      "word": "flow",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-13",
+      "sense": {
+        "vi": "chảy; lưu thông",
+        "def_en": "to move continuously and smoothly in one direction"
+      },
+      "phrase": {
+        "en": "water flows",
+        "vi": "nước chảy"
+      },
+      "examples": [
+        {
+          "en": "The river flows through the centre of the town.",
+          "vi": "Con sông chảy qua trung tâm thị trấn."
+        },
+        {
+          "en": "Traffic flows more smoothly after the new road opened.",
+          "vi": "Giao thông lưu thông thuận lợi hơn sau khi con đường mới mở."
+        }
+      ],
+      "distractors": [
+        "stop",
+        "break",
+        "sink"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "flow",
+      "topics": [
+        "p4-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fold",
+      "word": "fold",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-13",
+      "sense": {
+        "vi": "gấp; gập",
+        "def_en": "to bend something so that one part lies over another"
+      },
+      "phrase": {
+        "en": "fold a piece of paper",
+        "vi": "gấp một tờ giấy"
+      },
+      "examples": [
+        {
+          "en": "Please fold the map before putting it away.",
+          "vi": "Vui lòng gấp bản đồ lại trước khi cất đi."
+        },
+        {
+          "en": "She folded the clean clothes and put them in a drawer.",
+          "vi": "Cô ấy gấp quần áo sạch rồi đặt vào ngăn kéo."
+        }
+      ],
+      "distractors": [
+        "tear",
+        "stretch",
+        "spill"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fold",
+      "topics": [
+        "p4-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-folk",
+      "word": "folk",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-13",
+      "sense": {
+        "vi": "mọi người; dân gian",
+        "def_en": "people in general, especially when considered as a group"
+      },
+      "phrase": {
+        "en": "local folk",
+        "vi": "người dân địa phương"
+      },
+      "examples": [
+        {
+          "en": "The local folk were friendly and welcoming.",
+          "vi": "Người dân địa phương thân thiện và hiếu khách."
+        },
+        {
+          "en": "Folk music is an important part of the region's culture.",
+          "vi": "Âm nhạc dân gian là một phần quan trọng trong văn hóa vùng này."
+        }
+      ],
+      "distractors": [
+        "machines",
+        "buildings",
+        "animals"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "folk",
+      "topics": [
+        "p4-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-force",
+      "word": "force",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-13",
+      "sense": {
+        "vi": "sức mạnh; lực",
+        "def_en": "strength or power that can make something move or happen"
+      },
+      "phrase": {
+        "en": "use force",
+        "vi": "dùng sức mạnh"
+      },
+      "examples": [
+        {
+          "en": "You need some force to open this heavy door.",
+          "vi": "Bạn cần dùng một chút sức để mở cánh cửa nặng này."
+        },
+        {
+          "en": "The force of the wind pushed the boat away from the shore.",
+          "vi": "Sức gió đẩy con thuyền ra xa bờ."
+        }
+      ],
+      "distractors": [
+        "permission",
+        "patience",
+        "silence"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "force",
+      "topics": [
+        "p4-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-forever",
+      "word": "forever",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-13",
+      "sense": {
+        "vi": "mãi mãi; luôn luôn",
+        "def_en": "for all time, or for a very long time"
+      },
+      "phrase": {
+        "en": "last forever",
+        "vi": "kéo dài mãi mãi"
+      },
+      "examples": [
+        {
+          "en": "Good friends can stay in your memory forever.",
+          "vi": "Những người bạn tốt có thể ở mãi trong ký ức của bạn."
+        },
+        {
+          "en": "It felt like we had been waiting forever.",
+          "vi": "Cảm giác như chúng tôi đã chờ đợi mãi không thôi."
+        }
+      ],
+      "distractors": [
+        "briefly",
+        "rarely",
+        "recently"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "forever",
+      "topics": [
+        "p4-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-frame",
+      "word": "frame",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-13",
+      "sense": {
+        "vi": "khung; khuôn",
+        "def_en": "a structure that surrounds or supports something"
+      },
+      "phrase": {
+        "en": "a photo frame",
+        "vi": "khung ảnh"
+      },
+      "examples": [
+        {
+          "en": "I put a family photo in a wooden frame.",
+          "vi": "Tôi đặt một bức ảnh gia đình vào khung gỗ."
+        },
+        {
+          "en": "The window frame needs a fresh coat of paint.",
+          "vi": "Khung cửa sổ cần được sơn một lớp mới."
+        }
+      ],
+      "distractors": [
+        "curtain",
+        "shelf",
+        "carpet"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "frame",
+      "topics": [
+        "p4-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-freeze",
+      "word": "freeze",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-13",
+      "sense": {
+        "vi": "đóng băng; đông cứng",
+        "def_en": "to become hard because of cold, or to make something very cold"
+      },
+      "phrase": {
+        "en": "water can freeze",
+        "vi": "nước có thể đóng băng"
+      },
+      "examples": [
+        {
+          "en": "Water will freeze when the temperature is low enough.",
+          "vi": "Nước sẽ đóng băng khi nhiệt độ đủ thấp."
+        },
+        {
+          "en": "My phone seemed to freeze while I was opening the app.",
+          "vi": "Điện thoại của tôi dường như bị đơ khi tôi đang mở ứng dụng."
+        }
+      ],
+      "distractors": [
+        "melt",
+        "boil",
+        "dry"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "freeze",
+      "topics": [
+        "p4-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-frequently",
+      "word": "frequently",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-13",
+      "sense": {
+        "vi": "thường xuyên",
+        "def_en": "very often or many times"
+      },
+      "phrase": {
+        "en": "visit frequently",
+        "vi": "ghé thăm thường xuyên"
+      },
+      "examples": [
+        {
+          "en": "She frequently visits her grandparents at weekends.",
+          "vi": "Cô ấy thường xuyên thăm ông bà vào cuối tuần."
+        },
+        {
+          "en": "This bus runs frequently during the day.",
+          "vi": "Xe buýt này chạy thường xuyên vào ban ngày."
+        }
+      ],
+      "distractors": [
+        "hardly",
+        "once",
+        "never"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "frequently",
+      "topics": [
+        "p4-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-friendship",
+      "word": "friendship",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-13",
+      "sense": {
+        "vi": "tình bạn",
+        "def_en": "a relationship between people who like and trust each other"
+      },
+      "phrase": {
+        "en": "a close friendship",
+        "vi": "một tình bạn thân thiết"
+      },
+      "examples": [
+        {
+          "en": "Their friendship began when they were at primary school.",
+          "vi": "Tình bạn của họ bắt đầu khi họ còn học tiểu học."
+        },
+        {
+          "en": "Honesty is important in a lasting friendship.",
+          "vi": "Sự chân thành rất quan trọng trong một tình bạn lâu dài."
+        }
+      ],
+      "distractors": [
+        "competition",
+        "business",
+        "distance"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "friendship",
+      "topics": [
+        "p4-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-frighten",
+      "word": "frighten",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-13",
+      "sense": {
+        "vi": "làm sợ; khiến hoảng sợ",
+        "def_en": "to make someone feel afraid"
+      },
+      "phrase": {
+        "en": "frighten someone",
+        "vi": "làm ai đó sợ"
+      },
+      "examples": [
+        {
+          "en": "The sudden noise may frighten the little dog.",
+          "vi": "Tiếng động bất ngờ có thể làm chú chó nhỏ sợ."
+        },
+        {
+          "en": "I didn't mean to frighten you by coming in quietly.",
+          "vi": "Tôi không có ý làm bạn giật mình khi lặng lẽ bước vào."
+        }
+      ],
+      "distractors": [
+        "comfort",
+        "amuse",
+        "relax"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "frighten",
+      "topics": [
+        "p4-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-frightened",
+      "word": "frightened",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-13",
+      "sense": {
+        "vi": "sợ hãi; hoảng sợ",
+        "def_en": "feeling afraid or worried"
+      },
+      "phrase": {
+        "en": "feel frightened",
+        "vi": "cảm thấy sợ hãi"
+      },
+      "examples": [
+        {
+          "en": "The child was frightened by the thunder.",
+          "vi": "Đứa trẻ sợ tiếng sấm."
+        },
+        {
+          "en": "I felt frightened when I got lost in the unfamiliar area.",
+          "vi": "Tôi cảm thấy sợ khi bị lạc ở khu vực xa lạ."
+        }
+      ],
+      "distractors": [
+        "brave",
+        "pleased",
+        "relaxed"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "frightened",
+      "topics": [
+        "p4-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-frightening",
+      "word": "frightening",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-13",
+      "sense": {
+        "vi": "đáng sợ; gây sợ hãi",
+        "def_en": "making someone feel afraid"
+      },
+      "phrase": {
+        "en": "a frightening experience",
+        "vi": "một trải nghiệm đáng sợ"
+      },
+      "examples": [
+        {
+          "en": "The storm was frightening, but we stayed safely indoors.",
+          "vi": "Cơn bão thật đáng sợ, nhưng chúng tôi ở trong nhà an toàn."
+        },
+        {
+          "en": "It can be frightening to speak in front of a large audience.",
+          "vi": "Nói trước đông người có thể khiến người ta sợ."
+        }
+      ],
+      "distractors": [
+        "comforting",
+        "pleasant",
+        "funny"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "frightening",
+      "topics": [
+        "p4-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-frozen",
+      "word": "frozen",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-13",
+      "sense": {
+        "vi": "đông lạnh; bị đóng băng",
+        "def_en": "kept or made very cold so that it becomes hard"
+      },
+      "phrase": {
+        "en": "frozen vegetables",
+        "vi": "rau củ đông lạnh"
+      },
+      "examples": [
+        {
+          "en": "Frozen vegetables are useful when you have little time to cook.",
+          "vi": "Rau củ đông lạnh rất tiện khi bạn có ít thời gian nấu nướng."
+        },
+        {
+          "en": "The lake was frozen during the coldest part of winter.",
+          "vi": "Hồ nước bị đóng băng vào thời điểm lạnh nhất mùa đông."
+        }
+      ],
+      "distractors": [
+        "fresh",
+        "boiling",
+        "warm"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "frozen",
+      "topics": [
+        "p4-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
