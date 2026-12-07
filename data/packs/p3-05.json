@@ -102,7 +102,7 @@
     {
       "id": "w-blue",
       "word": "blue",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "A1",
       "dot": 3,
       "pack": "p3-05",
@@ -122,6 +122,10 @@
         {
           "en": "She has blue eyes.",
           "vi": "Cô ấy có đôi mắt xanh dương."
+        },
+        {
+          "en": "The sky turned blue after the rain.",
+          "vi": "Bầu trời chuyển sang màu xanh sau cơn mưa."
         }
       ],
       "distractors": [
@@ -142,7 +146,7 @@
     {
       "id": "w-black",
       "word": "black",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "A1",
       "dot": 3,
       "pack": "p3-05",
@@ -162,6 +166,10 @@
         {
           "en": "He has a black bag.",
           "vi": "Anh ấy có cái túi màu đen."
+        },
+        {
+          "en": "Black goes well with many other colours.",
+          "vi": "Màu đen hợp với nhiều màu khác."
         }
       ],
       "distractors": [
@@ -182,7 +190,7 @@
     {
       "id": "w-green",
       "word": "green",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "A1",
       "dot": 3,
       "pack": "p3-05",
@@ -202,6 +210,10 @@
         {
           "en": "I like green apples.",
           "vi": "Tôi thích táo xanh."
+        },
+        {
+          "en": "Green is often associated with nature.",
+          "vi": "Màu xanh lá thường gắn liền với thiên nhiên."
         }
       ],
       "distractors": [
@@ -222,7 +234,7 @@
     {
       "id": "w-yellow",
       "word": "yellow",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "A1",
       "dot": 3,
       "pack": "p3-05",
@@ -242,6 +254,10 @@
         {
           "en": "She has a yellow hat.",
           "vi": "Cô ấy có một cái mũ màu vàng."
+        },
+        {
+          "en": "Yellow is easy to see in bright sunlight.",
+          "vi": "Màu vàng dễ nhìn thấy dưới ánh nắng."
         }
       ],
       "distractors": [
