@@ -3573,8 +3573,42 @@
       },
       "file": "packs/p4-14.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-15",
+      "dot": 4,
+      "title_vi": "Cảm xúc, tin tức và xã hội",
+      "title_en": "Feelings, News & Society",
+      "words": [
+        "w-growth",
+        "w-guard",
+        "w-guilty",
+        "w-hang",
+        "w-happiness",
+        "w-hardly",
+        "w-headline",
+        "w-heating",
+        "w-heavily",
+        "w-helicopter",
+        "w-highlight",
+        "w-highly",
+        "w-hire",
+        "w-historic",
+        "w-historical",
+        "w-honest",
+        "w-horrible",
+        "w-horror",
+        "w-host",
+        "w-hunt"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p4-15.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1973,
+  "total_words": 1993,
   "pack_count": 100
 }
