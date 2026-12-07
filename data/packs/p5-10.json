@@ -195,7 +195,7 @@
     {
       "id": "w-estimate",
       "word": "estimate",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-10",
@@ -215,6 +215,10 @@
         {
           "en": "We estimated the cost before starting the project.",
           "vi": "Chúng tôi đã ước tính chi phí trước khi bắt đầu dự án."
+        },
+        {
+          "en": "The builder gave us an estimate for the repairs.",
+          "vi": "Thợ xây đưa cho chúng tôi bảng ước tính chi phí sửa chữa."
         }
       ],
       "distractors": [
@@ -355,7 +359,7 @@
     {
       "id": "w-excuse",
       "word": "excuse",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-10",
@@ -375,6 +379,10 @@
         {
           "en": "She gave an excuse for missing the meeting.",
           "vi": "Cô ấy đưa ra lý do để giải thích việc bỏ lỡ cuộc họp."
+        },
+        {
+          "en": "Please excuse my late reply.",
+          "vi": "Xin thứ lỗi vì tôi trả lời muộn."
         }
       ],
       "distractors": [
@@ -395,7 +403,7 @@
     {
       "id": "w-executive",
       "word": "executive",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-10",
@@ -415,6 +423,10 @@
         {
           "en": "She works as an executive for an international firm.",
           "vi": "Cô ấy làm quản lý cấp cao cho một công ty quốc tế."
+        },
+        {
+          "en": "She has an executive role in the company.",
+          "vi": "Cô ấy giữ một vị trí điều hành trong công ty."
         }
       ],
       "distractors": [
