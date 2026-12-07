@@ -75,7 +75,7 @@
     {
       "id": "w-narrative",
       "word": "narrative",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-20",
@@ -95,6 +95,10 @@
         {
           "en": "The documentary presents the events through one person's narrative.",
           "vi": "Bộ phim tài liệu trình bày sự việc qua lời kể của một người."
+        },
+        {
+          "en": "The book uses a simple narrative style.",
+          "vi": "Cuốn sách sử dụng lối kể chuyện đơn giản."
         }
       ],
       "distractors": [
@@ -155,7 +159,7 @@
     {
       "id": "w-native",
       "word": "native",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-20",
@@ -175,6 +179,10 @@
         {
           "en": "These plants are native to the region.",
           "vi": "Những loài cây này có nguồn gốc bản địa ở khu vực này."
+        },
+        {
+          "en": "The natives welcomed the visitors.",
+          "vi": "Người dân bản địa chào đón khách."
         }
       ],
       "distractors": [
@@ -395,7 +403,7 @@
     {
       "id": "w-nor",
       "word": "nor",
-      "pos": "conj.",
+      "pos": "conj./adv.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-20",
@@ -415,6 +423,10 @@
         {
           "en": "He did not call, nor did he send a message.",
           "vi": "Anh ấy không gọi điện cũng không gửi tin nhắn."
+        },
+        {
+          "en": "He didn't call, nor did he send a message.",
+          "vi": "Anh ấy không gọi điện, cũng không gửi tin nhắn."
         }
       ],
       "distractors": [
@@ -675,7 +687,7 @@
     {
       "id": "w-official",
       "word": "official",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-20",
@@ -695,6 +707,10 @@
         {
           "en": "You can find the official information on the website.",
           "vi": "Bạn có thể tìm thông tin chính thức trên trang web."
+        },
+        {
+          "en": "A government official answered the questions.",
+          "vi": "Một quan chức chính phủ đã trả lời các câu hỏi."
         }
       ],
       "distractors": [
