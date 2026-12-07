@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p4-11",
+    "dot": 4,
+    "title_vi": "Cảm xúc, cơ hội và trải nghiệm",
+    "title_en": "Emotions, Opportunities & Experiences",
+    "words": [
+      "w-embarrassing",
+      "w-emergency",
+      "w-emotion",
+      "w-employment",
+      "w-encourage",
+      "w-enemy",
+      "w-engaged",
+      "w-engineering",
+      "w-entertain",
+      "w-entertainment",
+      "w-entrance",
+      "w-entry",
+      "w-environmental",
+      "w-episode",
+      "w-equal",
+      "w-equally",
+      "w-escape",
+      "w-essential",
+      "w-eventually",
+      "w-examine"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-embarrassing",
+      "word": "embarrassing",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-11",
+      "sense": {
+        "vi": "gây ngượng; đáng xấu hổ",
+        "def_en": "making someone feel shy or uncomfortable"
+      },
+      "phrase": {
+        "en": "an embarrassing moment",
+        "vi": "một khoảnh khắc ngượng ngùng"
+      },
+      "examples": [
+        {
+          "en": "It was an embarrassing moment when I called her by the wrong name.",
+          "vi": "Đó là khoảnh khắc ngượng ngùng khi tôi gọi nhầm tên cô ấy."
+        },
+        {
+          "en": "The mistake was embarrassing, but everyone understood.",
+          "vi": "Lỗi đó khá đáng xấu hổ, nhưng mọi người đều thông cảm."
+        }
+      ],
+      "distractors": [
+        "amusing",
+        "ordinary",
+        "comfortable"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "embarrassing",
+      "topics": [
+        "p4-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-emergency",
+      "word": "emergency",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-11",
+      "sense": {
+        "vi": "tình huống khẩn cấp",
+        "def_en": "a sudden serious situation that needs immediate action"
+      },
+      "phrase": {
+        "en": "in an emergency",
+        "vi": "trong trường hợp khẩn cấp"
+      },
+      "examples": [
+        {
+          "en": "Call this number in an emergency.",
+          "vi": "Hãy gọi số này trong trường hợp khẩn cấp."
+        },
+        {
+          "en": "The school has a plan for emergencies.",
+          "vi": "Trường học có kế hoạch ứng phó với các tình huống khẩn cấp."
+        }
+      ],
+      "distractors": [
+        "appointment",
+        "celebration",
+        "routine"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "emergency",
+      "topics": [
+        "p4-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-emotion",
+      "word": "emotion",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-11",
+      "sense": {
+        "vi": "cảm xúc",
+        "def_en": "a strong feeling such as happiness, sadness or anger"
+      },
+      "phrase": {
+        "en": "show emotion",
+        "vi": "thể hiện cảm xúc"
+      },
+      "examples": [
+        {
+          "en": "Music can bring out different emotions.",
+          "vi": "Âm nhạc có thể khơi gợi nhiều cảm xúc khác nhau."
+        },
+        {
+          "en": "He spoke about the experience with great emotion.",
+          "vi": "Anh ấy kể về trải nghiệm đó với nhiều cảm xúc."
+        }
+      ],
+      "distractors": [
+        "decision",
+        "opinion",
+        "habit"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "emotion",
+      "topics": [
+        "p4-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-employment",
+      "word": "employment",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-11",
+      "sense": {
+        "vi": "việc làm; tình trạng có việc làm",
+        "def_en": "the state of having paid work"
+      },
+      "phrase": {
+        "en": "employment opportunities",
+        "vi": "cơ hội việc làm"
+      },
+      "examples": [
+        {
+          "en": "The new factory will create more employment opportunities.",
+          "vi": "Nhà máy mới sẽ tạo thêm nhiều cơ hội việc làm."
+        },
+        {
+          "en": "The report looks at employment among young people.",
+          "vi": "Báo cáo xem xét tình hình việc làm của người trẻ."
+        }
+      ],
+      "distractors": [
+        "education",
+        "entertainment",
+        "transport"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "employment",
+      "topics": [
+        "p4-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-encourage",
+      "word": "encourage",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-11",
+      "sense": {
+        "vi": "khuyến khích; động viên",
+        "def_en": "to give someone support or confidence to do something"
+      },
+      "phrase": {
+        "en": "encourage someone to try",
+        "vi": "khuyến khích ai thử"
+      },
+      "examples": [
+        {
+          "en": "My teacher encouraged me to speak English every day.",
+          "vi": "Giáo viên khuyến khích tôi nói tiếng Anh mỗi ngày."
+        },
+        {
+          "en": "Parents should encourage children to ask questions.",
+          "vi": "Cha mẹ nên khuyến khích trẻ đặt câu hỏi."
+        }
+      ],
+      "distractors": [
+        "prevent",
+        "criticize",
+        "refuse"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "encourage",
+      "topics": [
+        "p4-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-enemy",
+      "word": "enemy",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-11",
+      "sense": {
+        "vi": "kẻ thù; đối thủ",
+        "def_en": "a person who dislikes or opposes someone"
+      },
+      "phrase": {
+        "en": "make an enemy",
+        "vi": "tạo ra kẻ thù"
+      },
+      "examples": [
+        {
+          "en": "He did not want to make an enemy of his neighbour.",
+          "vi": "Anh ấy không muốn biến người hàng xóm thành kẻ thù."
+        },
+        {
+          "en": "In the story, the two old enemies finally become friends.",
+          "vi": "Trong câu chuyện, hai kẻ thù lâu năm cuối cùng trở thành bạn."
+        }
+      ],
+      "distractors": [
+        "relative",
+        "colleague",
+        "guest"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "enemy",
+      "topics": [
+        "p4-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-engaged",
+      "word": "engaged",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-11",
+      "sense": {
+        "vi": "đã đính hôn; bận",
+        "def_en": "having agreed to marry someone; busy doing something"
+      },
+      "phrase": {
+        "en": "get engaged",
+        "vi": "đính hôn"
+      },
+      "examples": [
+        {
+          "en": "They got engaged during their holiday.",
+          "vi": "Họ đã đính hôn trong kỳ nghỉ."
+        },
+        {
+          "en": "I'm afraid the manager is engaged at the moment.",
+          "vi": "Tôi e rằng người quản lý hiện đang bận."
+        }
+      ],
+      "distractors": [
+        "available",
+        "single",
+        "relaxed"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "engaged",
+      "topics": [
+        "p4-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-engineering",
+      "word": "engineering",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-11",
+      "sense": {
+        "vi": "ngành kỹ thuật; kỹ thuật",
+        "def_en": "the study or work of designing and building machines, roads and other structures"
+      },
+      "phrase": {
+        "en": "study engineering",
+        "vi": "học ngành kỹ thuật"
+      },
+      "examples": [
+        {
+          "en": "She plans to study engineering at university.",
+          "vi": "Cô ấy dự định học ngành kỹ thuật ở đại học."
+        },
+        {
+          "en": "Engineering has an important role in modern transport.",
+          "vi": "Kỹ thuật đóng vai trò quan trọng trong giao thông hiện đại."
+        }
+      ],
+      "distractors": [
+        "literature",
+        "history",
+        "geography"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "engineering",
+      "topics": [
+        "p4-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-entertain",
+      "word": "entertain",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-11",
+      "sense": {
+        "vi": "giải trí; làm vui",
+        "def_en": "to interest or amuse someone"
+      },
+      "phrase": {
+        "en": "entertain the audience",
+        "vi": "giải trí cho khán giả"
+      },
+      "examples": [
+        {
+          "en": "The musicians entertained the audience for two hours.",
+          "vi": "Các nhạc công đã biểu diễn giải trí cho khán giả trong hai giờ."
+        },
+        {
+          "en": "He told stories to entertain the children.",
+          "vi": "Anh ấy kể chuyện để làm bọn trẻ vui."
+        }
+      ],
+      "distractors": [
+        "bore",
+        "frighten",
+        "interrupt"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "entertain",
+      "topics": [
+        "p4-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-entertainment",
+      "word": "entertainment",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-11",
+      "sense": {
+        "vi": "sự giải trí; chương trình giải trí",
+        "def_en": "films, music and other activities that people enjoy"
+      },
+      "phrase": {
+        "en": "live entertainment",
+        "vi": "chương trình giải trí trực tiếp"
+      },
+      "examples": [
+        {
+          "en": "The hotel provides evening entertainment for guests.",
+          "vi": "Khách sạn tổ chức chương trình giải trí buổi tối cho khách."
+        },
+        {
+          "en": "There is plenty of entertainment in the city.",
+          "vi": "Có rất nhiều hoạt động giải trí trong thành phố."
+        }
+      ],
+      "distractors": [
+        "employment",
+        "equipment",
+        "education"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "entertainment",
+      "topics": [
+        "p4-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-entrance",
+      "word": "entrance",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-11",
+      "sense": {
+        "vi": "lối vào; cửa vào",
+        "def_en": "a door or place through which you can enter a building or area"
+      },
+      "phrase": {
+        "en": "main entrance",
+        "vi": "lối vào chính"
+      },
+      "examples": [
+        {
+          "en": "Please wait for me at the main entrance.",
+          "vi": "Vui lòng đợi tôi ở lối vào chính."
+        },
+        {
+          "en": "The entrance to the museum is on the left.",
+          "vi": "Lối vào bảo tàng nằm bên trái."
+        }
+      ],
+      "distractors": [
+        "exit",
+        "roof",
+        "corner"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "entrance",
+      "topics": [
+        "p4-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-entry",
+      "word": "entry",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-11",
+      "sense": {
+        "vi": "mục ghi; sự tham gia; lối vào",
+        "def_en": "an item written in a list or book, or the act of taking part in something"
+      },
+      "phrase": {
+        "en": "a dictionary entry",
+        "vi": "một mục từ trong từ điển"
+      },
+      "examples": [
+        {
+          "en": "Each entry in the list has a short explanation.",
+          "vi": "Mỗi mục trong danh sách đều có phần giải thích ngắn."
+        },
+        {
+          "en": "The competition received over a hundred entries.",
+          "vi": "Cuộc thi nhận được hơn một trăm bài dự thi."
+        }
+      ],
+      "distractors": [
+        "ending",
+        "cover",
+        "title"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "entry",
+      "topics": [
+        "p4-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-environmental",
+      "word": "environmental",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-11",
+      "sense": {
+        "vi": "thuộc về môi trường",
+        "def_en": "connected with the natural world and the effects of human activity on it"
+      },
+      "phrase": {
+        "en": "environmental problems",
+        "vi": "các vấn đề môi trường"
+      },
+      "examples": [
+        {
+          "en": "The group works on environmental projects.",
+          "vi": "Nhóm làm việc trong các dự án môi trường."
+        },
+        {
+          "en": "We should make more environmental improvements at school.",
+          "vi": "Chúng ta nên thực hiện thêm những cải thiện về môi trường ở trường học."
+        }
+      ],
+      "distractors": [
+        "financial",
+        "cultural",
+        "personal"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "environmental",
+      "topics": [
+        "p4-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-episode",
+      "word": "episode",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-11",
+      "sense": {
+        "vi": "tập phim; giai đoạn; sự kiện",
+        "def_en": "one part of a television or radio series, or one event in a longer experience"
+      },
+      "phrase": {
+        "en": "the next episode",
+        "vi": "tập tiếp theo"
+      },
+      "examples": [
+        {
+          "en": "I watched the final episode last night.",
+          "vi": "Tôi đã xem tập cuối vào tối qua."
+        },
+        {
+          "en": "She described an unusual episode from her childhood.",
+          "vi": "Cô ấy kể về một sự kiện khác thường thời thơ ấu."
+        }
+      ],
+      "distractors": [
+        "chapter",
+        "season",
+        "channel"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "episode",
+      "topics": [
+        "p4-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-equal",
+      "word": "equal",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-11",
+      "sense": {
+        "vi": "bằng nhau; bình đẳng",
+        "def_en": "the same in size, amount, value or rights"
+      },
+      "phrase": {
+        "en": "equal opportunities",
+        "vi": "cơ hội bình đẳng"
+      },
+      "examples": [
+        {
+          "en": "All students should have equal opportunities.",
+          "vi": "Tất cả học sinh nên có cơ hội bình đẳng."
+        },
+        {
+          "en": "The two teams are equal in strength.",
+          "vi": "Hai đội có sức mạnh ngang nhau."
+        }
+      ],
+      "distractors": [
+        "different",
+        "uneven",
+        "opposite"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "equal",
+      "topics": [
+        "p4-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-equally",
+      "word": "equally",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-11",
+      "sense": {
+        "vi": "một cách ngang bằng; như nhau",
+        "def_en": "to the same degree or in the same amount"
+      },
+      "phrase": {
+        "en": "equally important",
+        "vi": "quan trọng như nhau"
+      },
+      "examples": [
+        {
+          "en": "Both ideas are equally important.",
+          "vi": "Cả hai ý tưởng đều quan trọng như nhau."
+        },
+        {
+          "en": "The prize money was shared equally.",
+          "vi": "Tiền thưởng được chia đều."
+        }
+      ],
+      "distractors": [
+        "separately",
+        "unevenly",
+        "rarely"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "equally",
+      "topics": [
+        "p4-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-escape",
+      "word": "escape",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-11",
+      "sense": {
+        "vi": "trốn thoát; thoát khỏi",
+        "def_en": "to get away from a place or situation"
+      },
+      "phrase": {
+        "en": "escape from danger",
+        "vi": "thoát khỏi nguy hiểm"
+      },
+      "examples": [
+        {
+          "en": "The bird escaped from its cage.",
+          "vi": "Con chim đã thoát khỏi lồng."
+        },
+        {
+          "en": "We used the side door to escape the crowded room.",
+          "vi": "Chúng tôi dùng cửa bên để ra khỏi căn phòng đông người."
+        }
+      ],
+      "distractors": [
+        "enter",
+        "approach",
+        "follow"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "escape",
+      "topics": [
+        "p4-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-essential",
+      "word": "essential",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-11",
+      "sense": {
+        "vi": "thiết yếu; cần thiết",
+        "def_en": "completely necessary or very important"
+      },
+      "phrase": {
+        "en": "essential information",
+        "vi": "thông tin thiết yếu"
+      },
+      "examples": [
+        {
+          "en": "Good communication is essential for teamwork.",
+          "vi": "Giao tiếp tốt là điều thiết yếu khi làm việc nhóm."
+        },
+        {
+          "en": "Water is essential for life.",
+          "vi": "Nước là thứ thiết yếu cho sự sống."
+        }
+      ],
+      "distractors": [
+        "optional",
+        "unusual",
+        "extra"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "essential",
+      "topics": [
+        "p4-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-eventually",
+      "word": "eventually",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-11",
+      "sense": {
+        "vi": "cuối cùng; rốt cuộc",
+        "def_en": "at the end of a process or period of time"
+      },
+      "phrase": {
+        "en": "eventually succeed",
+        "vi": "cuối cùng thành công"
+      },
+      "examples": [
+        {
+          "en": "After several attempts, she eventually found the answer.",
+          "vi": "Sau vài lần thử, cuối cùng cô ấy cũng tìm ra đáp án."
+        },
+        {
+          "en": "We eventually decided to travel by train.",
+          "vi": "Cuối cùng chúng tôi quyết định đi tàu."
+        }
+      ],
+      "distractors": [
+        "immediately",
+        "initially",
+        "suddenly"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "eventually",
+      "topics": [
+        "p4-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-examine",
+      "word": "examine",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-11",
+      "sense": {
+        "vi": "kiểm tra; xem xét",
+        "def_en": "to look at something carefully in order to learn about it"
+      },
+      "phrase": {
+        "en": "examine the results",
+        "vi": "xem xét kết quả"
+      },
+      "examples": [
+        {
+          "en": "The doctor will examine your knee.",
+          "vi": "Bác sĩ sẽ kiểm tra đầu gối của bạn."
+        },
+        {
+          "en": "We need to examine the facts before making a decision.",
+          "vi": "Chúng ta cần xem xét sự thật trước khi đưa ra quyết định."
+        }
+      ],
+      "distractors": [
+        "ignore",
+        "damage",
+        "replace"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "examine",
+      "topics": [
+        "p4-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
