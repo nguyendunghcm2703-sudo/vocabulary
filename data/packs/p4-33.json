@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p4-33",
+    "dot": 4,
+    "title_vi": "Giá trị, lựa chọn và cộng đồng",
+    "title_en": "Value, choices & community",
+    "words": [
+      "w-union",
+      "w-unpleasant",
+      "w-update",
+      "w-upset",
+      "w-used",
+      "w-valuable",
+      "w-value",
+      "w-various",
+      "w-version",
+      "w-viewer",
+      "w-volunteer",
+      "w-vote",
+      "w-warn",
+      "w-warning",
+      "w-waste",
+      "w-weigh",
+      "w-western",
+      "w-whatever",
+      "w-whenever",
+      "w-whether"
+    ],
+    "theme": {
+      "h": 235,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-union",
+      "word": "union",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-33",
+      "sense": {
+        "vi": "công đoàn; liên minh",
+        "def_en": "an organization that represents workers, or a group of people or countries joined together"
+      },
+      "phrase": {
+        "en": "a trade union",
+        "vi": "công đoàn"
+      },
+      "examples": [
+        {
+          "en": "The workers joined a union to discuss their rights.",
+          "vi": "Người lao động tham gia công đoàn để thảo luận về quyền lợi của mình."
+        },
+        {
+          "en": "The two groups formed a union to work together.",
+          "vi": "Hai nhóm thành lập một liên minh để cùng hợp tác."
+        }
+      ],
+      "distractors": [
+        "audience",
+        "department",
+        "committee"
+      ],
+      "status": "draft",
+      "icon": "👥",
+      "normalized_word": "union",
+      "topics": [
+        "p4-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-unpleasant",
+      "word": "unpleasant",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-33",
+      "sense": {
+        "vi": "khó chịu; không dễ chịu",
+        "def_en": "not pleasant or enjoyable"
+      },
+      "phrase": {
+        "en": "an unpleasant experience",
+        "vi": "một trải nghiệm khó chịu"
+      },
+      "examples": [
+        {
+          "en": "The strong smell made the walk unpleasant.",
+          "vi": "Mùi nồng khiến chuyến đi bộ trở nên khó chịu."
+        },
+        {
+          "en": "We had an unpleasant journey because of the heavy rain.",
+          "vi": "Chúng tôi có một chuyến đi không dễ chịu vì mưa lớn."
+        }
+      ],
+      "distractors": [
+        "pleasant",
+        "comfortable",
+        "exciting"
+      ],
+      "status": "draft",
+      "icon": "🌧️",
+      "normalized_word": "unpleasant",
+      "topics": [
+        "p4-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-update",
+      "word": "update",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-33",
+      "sense": {
+        "vi": "cập nhật; làm mới thông tin",
+        "def_en": "to add the most recent information or make something more modern"
+      },
+      "phrase": {
+        "en": "update the information",
+        "vi": "cập nhật thông tin"
+      },
+      "examples": [
+        {
+          "en": "Please update your contact details if they have changed.",
+          "vi": "Vui lòng cập nhật thông tin liên hệ nếu chúng đã thay đổi."
+        },
+        {
+          "en": "The team will update the website tomorrow.",
+          "vi": "Nhóm sẽ cập nhật trang web vào ngày mai."
+        }
+      ],
+      "distractors": [
+        "remove",
+        "delete",
+        "repeat"
+      ],
+      "status": "draft",
+      "icon": "🔄",
+      "normalized_word": "update",
+      "topics": [
+        "p4-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-upset",
+      "word": "upset",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-33",
+      "sense": {
+        "vi": "buồn bã; thất vọng hoặc lo lắng",
+        "def_en": "unhappy or worried because something unpleasant has happened"
+      },
+      "phrase": {
+        "en": "feel upset",
+        "vi": "cảm thấy buồn"
+      },
+      "examples": [
+        {
+          "en": "She felt upset when the event was cancelled.",
+          "vi": "Cô ấy cảm thấy buồn khi sự kiện bị hủy."
+        },
+        {
+          "en": "He was upset about missing the last bus.",
+          "vi": "Anh ấy buồn vì lỡ chuyến xe buýt cuối cùng."
+        }
+      ],
+      "distractors": [
+        "pleased",
+        "relaxed",
+        "proud"
+      ],
+      "status": "draft",
+      "icon": "😟",
+      "normalized_word": "upset",
+      "topics": [
+        "p4-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-used",
+      "word": "used",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-33",
+      "sense": {
+        "vi": "đã qua sử dụng; không còn mới",
+        "def_en": "owned or used by someone before"
+      },
+      "phrase": {
+        "en": "a used car",
+        "vi": "một chiếc xe đã qua sử dụng"
+      },
+      "examples": [
+        {
+          "en": "They bought a used bicycle in good condition.",
+          "vi": "Họ mua một chiếc xe đạp đã qua sử dụng còn tốt."
+        },
+        {
+          "en": "The shop sells both new and used books.",
+          "vi": "Cửa hàng bán cả sách mới và sách đã qua sử dụng."
+        }
+      ],
+      "distractors": [
+        "brand-new",
+        "unused",
+        "modern"
+      ],
+      "status": "draft",
+      "icon": "♻️",
+      "normalized_word": "used",
+      "topics": [
+        "p4-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-valuable",
+      "word": "valuable",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-33",
+      "sense": {
+        "vi": "có giá trị; hữu ích và quan trọng",
+        "def_en": "worth a lot of money, or very useful or important"
+      },
+      "phrase": {
+        "en": "valuable information",
+        "vi": "thông tin có giá trị"
+      },
+      "examples": [
+        {
+          "en": "The guide gave us valuable advice about the area.",
+          "vi": "Người hướng dẫn cho chúng tôi lời khuyên hữu ích về khu vực này."
+        },
+        {
+          "en": "Time is valuable, so plan your day carefully.",
+          "vi": "Thời gian rất quý giá, vì vậy hãy lên kế hoạch cho ngày của bạn cẩn thận."
+        }
+      ],
+      "distractors": [
+        "useless",
+        "ordinary",
+        "cheap"
+      ],
+      "status": "draft",
+      "icon": "💎",
+      "normalized_word": "valuable",
+      "topics": [
+        "p4-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-value",
+      "word": "value",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-33",
+      "sense": {
+        "vi": "giá trị; tầm quan trọng",
+        "def_en": "how useful or important something is, or how much it is worth"
+      },
+      "phrase": {
+        "en": "good value",
+        "vi": "đáng tiền"
+      },
+      "examples": [
+        {
+          "en": "This course offers good value for the price.",
+          "vi": "Khóa học này có giá trị tốt so với mức giá."
+        },
+        {
+          "en": "The value of the old painting increased over time.",
+          "vi": "Giá trị của bức tranh cũ tăng theo thời gian."
+        }
+      ],
+      "distractors": [
+        "cost",
+        "size",
+        "weight"
+      ],
+      "status": "draft",
+      "icon": "💠",
+      "normalized_word": "value",
+      "topics": [
+        "p4-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-various",
+      "word": "various",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-33",
+      "sense": {
+        "vi": "nhiều loại; khác nhau",
+        "def_en": "several different types of something"
+      },
+      "phrase": {
+        "en": "for various reasons",
+        "vi": "vì nhiều lý do khác nhau"
+      },
+      "examples": [
+        {
+          "en": "The library has books on various subjects.",
+          "vi": "Thư viện có sách về nhiều chủ đề khác nhau."
+        },
+        {
+          "en": "People travel for various reasons, including work and study.",
+          "vi": "Mọi người đi du lịch vì nhiều lý do, bao gồm công việc và học tập."
+        }
+      ],
+      "distractors": [
+        "identical",
+        "single",
+        "limited"
+      ],
+      "status": "draft",
+      "icon": "🧩",
+      "normalized_word": "various",
+      "topics": [
+        "p4-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-version",
+      "word": "version",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-33",
+      "sense": {
+        "vi": "phiên bản; bản thể hiện",
+        "def_en": "a form of something that is different in some way from other forms"
+      },
+      "phrase": {
+        "en": "the latest version",
+        "vi": "phiên bản mới nhất"
+      },
+      "examples": [
+        {
+          "en": "Please install the latest version of the application.",
+          "vi": "Vui lòng cài đặt phiên bản mới nhất của ứng dụng."
+        },
+        {
+          "en": "This is a shorter version of the original story.",
+          "vi": "Đây là phiên bản ngắn hơn của câu chuyện gốc."
+        }
+      ],
+      "distractors": [
+        "method",
+        "chapter",
+        "purpose"
+      ],
+      "status": "draft",
+      "icon": "📱",
+      "normalized_word": "version",
+      "topics": [
+        "p4-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-viewer",
+      "word": "viewer",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-33",
+      "sense": {
+        "vi": "người xem; khán giả",
+        "def_en": "a person who watches television, a video, or an online stream"
+      },
+      "phrase": {
+        "en": "regular viewers",
+        "vi": "những người xem thường xuyên"
+      },
+      "examples": [
+        {
+          "en": "The programme attracts viewers from many countries.",
+          "vi": "Chương trình thu hút người xem từ nhiều quốc gia."
+        },
+        {
+          "en": "Viewers can send questions during the live show.",
+          "vi": "Người xem có thể gửi câu hỏi trong chương trình trực tiếp."
+        }
+      ],
+      "distractors": [
+        "performer",
+        "speaker",
+        "writer"
+      ],
+      "status": "draft",
+      "icon": "📺",
+      "normalized_word": "viewer",
+      "topics": [
+        "p4-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-volunteer",
+      "word": "volunteer",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-33",
+      "sense": {
+        "vi": "tình nguyện viên",
+        "def_en": "a person who offers to do something without being paid"
+      },
+      "phrase": {
+        "en": "a volunteer worker",
+        "vi": "một tình nguyện viên"
+      },
+      "examples": [
+        {
+          "en": "A volunteer helped visitors find their seats.",
+          "vi": "Một tình nguyện viên giúp khách tìm chỗ ngồi."
+        },
+        {
+          "en": "She works as a volunteer at the local library.",
+          "vi": "Cô ấy làm tình nguyện tại thư viện địa phương."
+        }
+      ],
+      "distractors": [
+        "manager",
+        "customer",
+        "passenger"
+      ],
+      "status": "draft",
+      "icon": "🤲",
+      "normalized_word": "volunteer",
+      "topics": [
+        "p4-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-vote",
+      "word": "vote",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-33",
+      "sense": {
+        "vi": "phiếu bầu; cuộc bỏ phiếu",
+        "def_en": "a formal choice made by people, usually by marking a paper or using an electronic system"
+      },
+      "phrase": {
+        "en": "cast a vote",
+        "vi": "bỏ phiếu"
+      },
+      "examples": [
+        {
+          "en": "Each member has one vote in the decision.",
+          "vi": "Mỗi thành viên có một phiếu trong quyết định này."
+        },
+        {
+          "en": "The final vote will take place next week.",
+          "vi": "Cuộc bỏ phiếu cuối cùng sẽ diễn ra vào tuần tới."
+        }
+      ],
+      "distractors": [
+        "speech",
+        "survey",
+        "meeting"
+      ],
+      "status": "draft",
+      "icon": "🗳️",
+      "normalized_word": "vote",
+      "topics": [
+        "p4-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-warn",
+      "word": "warn",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-33",
+      "sense": {
+        "vi": "cảnh báo; nhắc trước về điều có thể nguy hiểm hoặc không tốt",
+        "def_en": "to tell someone about a possible problem or danger"
+      },
+      "phrase": {
+        "en": "warn someone about",
+        "vi": "cảnh báo ai về điều gì"
+      },
+      "examples": [
+        {
+          "en": "The sign warns drivers about the sharp turn.",
+          "vi": "Biển báo cảnh báo tài xế về khúc cua gấp."
+        },
+        {
+          "en": "I warned him that the road was closed.",
+          "vi": "Tôi đã cảnh báo anh ấy rằng con đường đã bị đóng."
+        }
+      ],
+      "distractors": [
+        "invite",
+        "promise",
+        "thank"
+      ],
+      "status": "draft",
+      "icon": "⚠️",
+      "normalized_word": "warn",
+      "topics": [
+        "p4-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-warning",
+      "word": "warning",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-33",
+      "sense": {
+        "vi": "lời cảnh báo; dấu hiệu cảnh báo",
+        "def_en": "something that tells you about a possible problem or danger"
+      },
+      "phrase": {
+        "en": "a clear warning",
+        "vi": "một lời cảnh báo rõ ràng"
+      },
+      "examples": [
+        {
+          "en": "The weather service issued a warning about strong winds.",
+          "vi": "Cơ quan khí tượng đưa ra cảnh báo về gió mạnh."
+        },
+        {
+          "en": "He ignored the warning and arrived late.",
+          "vi": "Anh ấy phớt lờ lời nhắc và đến muộn."
+        }
+      ],
+      "distractors": [
+        "reward",
+        "request",
+        "suggestion"
+      ],
+      "status": "draft",
+      "icon": "🚨",
+      "normalized_word": "warning",
+      "topics": [
+        "p4-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-waste",
+      "word": "waste",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-33",
+      "sense": {
+        "vi": "sự lãng phí; chất thải",
+        "def_en": "the unnecessary use of something, or material that is no longer needed"
+      },
+      "phrase": {
+        "en": "food waste",
+        "vi": "rác thải thực phẩm"
+      },
+      "examples": [
+        {
+          "en": "The school is trying to reduce food waste.",
+          "vi": "Nhà trường đang cố gắng giảm rác thải thực phẩm."
+        },
+        {
+          "en": "Leaving the lights on all day is a waste of electricity.",
+          "vi": "Để đèn bật cả ngày là một sự lãng phí điện."
+        }
+      ],
+      "distractors": [
+        "benefit",
+        "supply",
+        "profit"
+      ],
+      "status": "draft",
+      "icon": "🗑️",
+      "normalized_word": "waste",
+      "topics": [
+        "p4-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-weigh",
+      "word": "weigh",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-33",
+      "sense": {
+        "vi": "cân; nặng bao nhiêu",
+        "def_en": "to find out how heavy something is, or to have a particular weight"
+      },
+      "phrase": {
+        "en": "weigh the luggage",
+        "vi": "cân hành lý"
+      },
+      "examples": [
+        {
+          "en": "We need to weigh the luggage before going to the airport.",
+          "vi": "Chúng ta cần cân hành lý trước khi ra sân bay."
+        },
+        {
+          "en": "The parcel weighs less than two kilograms.",
+          "vi": "Bưu kiện nặng chưa đến hai ki-lô-gam."
+        }
+      ],
+      "distractors": [
+        "measure",
+        "count",
+        "divide"
+      ],
+      "status": "draft",
+      "icon": "⚖️",
+      "normalized_word": "weigh",
+      "topics": [
+        "p4-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-western",
+      "word": "western",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-33",
+      "sense": {
+        "vi": "thuộc phía tây; thuộc phương Tây",
+        "def_en": "connected with the west part of a country or with Europe and North America"
+      },
+      "phrase": {
+        "en": "western Europe",
+        "vi": "Tây Âu"
+      },
+      "examples": [
+        {
+          "en": "They travelled through western Europe by train.",
+          "vi": "Họ đi du lịch khắp Tây Âu bằng tàu hỏa."
+        },
+        {
+          "en": "The western side of the island is less crowded.",
+          "vi": "Phía tây của hòn đảo ít đông đúc hơn."
+        }
+      ],
+      "distractors": [
+        "eastern",
+        "southern",
+        "northern"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "western",
+      "topics": [
+        "p4-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-whatever",
+      "word": "whatever",
+      "pos": "det.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-33",
+      "sense": {
+        "vi": "bất cứ điều gì; bất kể điều gì",
+        "def_en": "any thing or things, no matter what"
+      },
+      "phrase": {
+        "en": "whatever you need",
+        "vi": "bất cứ thứ gì bạn cần"
+      },
+      "examples": [
+        {
+          "en": "You can choose whatever book you like.",
+          "vi": "Bạn có thể chọn bất cứ cuốn sách nào bạn thích."
+        },
+        {
+          "en": "Whatever happens, we will keep in touch.",
+          "vi": "Dù chuyện gì xảy ra, chúng ta vẫn giữ liên lạc."
+        }
+      ],
+      "distractors": [
+        "whichever",
+        "someone",
+        "nowhere"
+      ],
+      "status": "draft",
+      "icon": "🔤",
+      "normalized_word": "whatever",
+      "topics": [
+        "p4-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-whenever",
+      "word": "whenever",
+      "pos": "conj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-33",
+      "sense": {
+        "vi": "bất cứ khi nào; mỗi khi",
+        "def_en": "at any time that; every time that"
+      },
+      "phrase": {
+        "en": "whenever possible",
+        "vi": "bất cứ khi nào có thể"
+      },
+      "examples": [
+        {
+          "en": "You can call me whenever you need help.",
+          "vi": "Bạn có thể gọi tôi bất cứ khi nào cần giúp đỡ."
+        },
+        {
+          "en": "Whenever it rains, the garden looks greener.",
+          "vi": "Mỗi khi trời mưa, khu vườn trông xanh hơn."
+        }
+      ],
+      "distractors": [
+        "although",
+        "unless",
+        "because"
+      ],
+      "status": "draft",
+      "icon": "⏰",
+      "normalized_word": "whenever",
+      "topics": [
+        "p4-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-whether",
+      "word": "whether",
+      "pos": "conj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-33",
+      "sense": {
+        "vi": "liệu rằng; có ... hay không",
+        "def_en": "used to introduce two possibilities or to express doubt"
+      },
+      "phrase": {
+        "en": "whether or not",
+        "vi": "dù có hay không"
+      },
+      "examples": [
+        {
+          "en": "I do not know whether the shop is open today.",
+          "vi": "Tôi không biết liệu hôm nay cửa hàng có mở cửa hay không."
+        },
+        {
+          "en": "Please tell me whether you can come tomorrow.",
+          "vi": "Vui lòng cho tôi biết liệu ngày mai bạn có thể đến hay không."
+        }
+      ],
+      "distractors": [
+        "therefore",
+        "wherever",
+        "during"
+      ],
+      "status": "draft",
+      "icon": "❔",
+      "normalized_word": "whether",
+      "topics": [
+        "p4-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
