@@ -35,7 +35,7 @@
     {
       "id": "w-figure",
       "word": "figure",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-23",
@@ -55,6 +55,10 @@
         {
           "en": "The figure in the painting looks familiar.",
           "vi": "Nhân vật trong bức tranh trông rất quen."
+        },
+        {
+          "en": "We figured the journey would take about an hour.",
+          "vi": "Chúng tôi tính rằng chuyến đi sẽ mất khoảng một giờ."
         }
       ],
       "distractors": [
