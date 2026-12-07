@@ -35,7 +35,7 @@
     {
       "id": "w-expert",
       "word": "expert",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-22",
@@ -195,7 +195,7 @@
     {
       "id": "w-extreme",
       "word": "extreme",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-22",
@@ -555,7 +555,7 @@
     {
       "id": "w-fear",
       "word": "fear",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-22",
@@ -595,7 +595,7 @@
     {
       "id": "w-feature",
       "word": "feature",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-22",
@@ -635,7 +635,7 @@
     {
       "id": "w-feed",
       "word": "feed",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-22",
@@ -675,7 +675,7 @@
     {
       "id": "w-female",
       "word": "female",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-22",
@@ -795,7 +795,7 @@
     {
       "id": "w-fight",
       "word": "fight",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-22",
