@@ -2627,7 +2627,41 @@
       },
       "file": "packs/p3-34.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-35",
+      "dot": 3,
+      "title_vi": "Xã hội, công việc và công nghệ",
+      "title_en": "Society, Work & Technology",
+      "words": [
+        "w-pop",
+        "w-population",
+        "w-position",
+        "w-possession",
+        "w-possibility",
+        "w-poster",
+        "w-power",
+        "w-predict",
+        "w-president",
+        "w-prevent",
+        "w-print",
+        "w-printer",
+        "w-prison",
+        "w-prize",
+        "w-process",
+        "w-produce",
+        "w-professional",
+        "w-professor",
+        "w-profile",
+        "w-program"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "📗"
+      },
+      "file": "packs/p3-35.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1419
+  "total_words": 1439
 }
