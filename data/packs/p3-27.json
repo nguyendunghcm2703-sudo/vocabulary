@@ -258,9 +258,9 @@
         }
       ],
       "distractors": [
-        "furniture",
-        "clothing",
-        "vehicle"
+        "tool",
+        "device",
+        "equipment"
       ],
       "status": "draft",
       "icon": "📗",
@@ -618,9 +618,9 @@
         }
       ],
       "distractors": [
-        "person",
-        "place",
-        "event"
+        "object",
+        "thing",
+        "product"
       ],
       "status": "draft",
       "icon": "📗",
