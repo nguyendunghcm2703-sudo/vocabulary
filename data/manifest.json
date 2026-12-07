@@ -5239,6 +5239,41 @@
       },
       "file": "packs/p5-30.json",
       "word_count": 19
+    },
+    {
+      "id": "p5-31",
+      "dot": 5,
+      "title_vi": "Con người, cuộc sống và giao tiếp",
+      "title_en": "People, life & communication",
+      "words": [
+        "w-kiss",
+        "w-prisoner",
+        "w-punish",
+        "w-punishment",
+        "w-romantic",
+        "w-servant",
+        "w-shoot",
+        "w-victim",
+        "w-violent",
+        "w-wi-fi",
+        "w-wing",
+        "w-within",
+        "w-wonder",
+        "w-wool",
+        "w-worldwide",
+        "w-written",
+        "w-yard",
+        "w-youth",
+        "w-ugly",
+        "w-set",
+        "w-set"
+      ],
+      "theme": {
+        "h": 290,
+        "e": "📘"
+      },
+      "file": "packs/p5-31.json",
+      "word_count": 20
     }
   ],
   "total_words": 2533,
