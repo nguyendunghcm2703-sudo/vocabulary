@@ -235,7 +235,7 @@
     {
       "id": "w-flood",
       "word": "flood",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-13",
@@ -255,6 +255,10 @@
         {
           "en": "The road was closed because of the flood.",
           "vi": "Con đường bị đóng do lũ lụt."
+        },
+        {
+          "en": "Heavy rain flooded several streets.",
+          "vi": "Mưa lớn làm ngập một số con đường."
         }
       ],
       "distractors": [
@@ -315,7 +319,7 @@
     {
       "id": "w-flow",
       "word": "flow",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-13",
@@ -335,6 +339,10 @@
         {
           "en": "Traffic flows more smoothly after the new road opened.",
           "vi": "Giao thông lưu thông thuận lợi hơn sau khi con đường mới mở."
+        },
+        {
+          "en": "There was a steady flow of traffic.",
+          "vi": "Giao thông lưu thông đều đặn."
         }
       ],
       "distractors": [
@@ -355,7 +363,7 @@
     {
       "id": "w-fold",
       "word": "fold",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-13",
@@ -375,6 +383,10 @@
         {
           "en": "She folded the clean clothes and put them in a drawer.",
           "vi": "Cô ấy gấp quần áo sạch rồi đặt vào ngăn kéo."
+        },
+        {
+          "en": "Make a fold along the dotted line.",
+          "vi": "Hãy gấp theo đường chấm."
         }
       ],
       "distractors": [
@@ -395,7 +407,7 @@
     {
       "id": "w-folk",
       "word": "folk",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-13",
@@ -415,6 +427,10 @@
         {
           "en": "Folk music is an important part of the region's culture.",
           "vi": "Âm nhạc dân gian là một phần quan trọng trong văn hóa vùng này."
+        },
+        {
+          "en": "Folk music is popular in this region.",
+          "vi": "Nhạc dân gian phổ biến ở vùng này."
         }
       ],
       "distractors": [
@@ -435,7 +451,7 @@
     {
       "id": "w-force",
       "word": "force",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-13",
@@ -455,6 +471,10 @@
         {
           "en": "The force of the wind pushed the boat away from the shore.",
           "vi": "Sức gió đẩy con thuyền ra xa bờ."
+        },
+        {
+          "en": "They forced the door open.",
+          "vi": "Họ buộc cánh cửa phải mở ra."
         }
       ],
       "distractors": [
@@ -515,7 +535,7 @@
     {
       "id": "w-frame",
       "word": "frame",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-13",
@@ -535,6 +555,10 @@
         {
           "en": "The window frame needs a fresh coat of paint.",
           "vi": "Khung cửa sổ cần được sơn một lớp mới."
+        },
+        {
+          "en": "The artist framed the photograph.",
+          "vi": "Nghệ sĩ đóng khung bức ảnh."
         }
       ],
       "distractors": [
