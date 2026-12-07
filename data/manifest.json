@@ -4389,8 +4389,42 @@
       },
       "file": "packs/p5-05.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-06",
+      "dot": 5,
+      "title_vi": "Tổ chức, sáng tạo và tư duy phản biện",
+      "title_en": "Organisations, creativity & critical thinking",
+      "words": [
+        "w-corporate",
+        "w-council",
+        "w-county",
+        "w-courage",
+        "w-creation",
+        "w-creature",
+        "w-crew",
+        "w-crisis",
+        "w-criterion",
+        "w-critic",
+        "w-critical",
+        "w-criticism",
+        "w-criticize",
+        "w-crop",
+        "w-crucial",
+        "w-curve",
+        "w-curved",
+        "w-debate",
+        "w-decent",
+        "w-declare"
+      ],
+      "theme": {
+        "h": 250,
+        "e": "🧭"
+      },
+      "file": "packs/p5-06.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2453,
-  "pack_count": 136
+  "total_words": 2473,
+  "pack_count": 137
 }
