@@ -3981,8 +3981,42 @@
       },
       "file": "packs/p4-26.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-27",
+      "dot": 4,
+      "title_vi": "Mô tả, khoa học và môi trường",
+      "title_en": "Description, science & surroundings",
+      "words": [
+        "w-risk",
+        "w-robot",
+        "w-roll",
+        "w-rough",
+        "w-row",
+        "w-royal",
+        "w-rugby",
+        "w-safety",
+        "w-sailor",
+        "w-sample",
+        "w-sand",
+        "w-scan",
+        "w-scientific",
+        "w-script",
+        "w-secondary",
+        "w-security",
+        "w-seed",
+        "w-sensible",
+        "w-seriously",
+        "w-setting"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p4-27.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2213,
+  "total_words": 2233,
   "pack_count": 100
 }
