@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p5-23",
+    "dot": 5,
+    "title_vi": "Thái độ, thử thách và cách diễn đạt",
+    "title_en": "Attitudes, challenges & expression",
+    "words": [
+      "w-self",
+      "w-severe",
+      "w-shame",
+      "w-soul",
+      "w-spiritual",
+      "w-split",
+      "w-sponsor",
+      "w-stare",
+      "w-steel",
+      "w-struggle",
+      "w-surround",
+      "w-surrounding",
+      "w-suspect",
+      "w-sweep",
+      "w-sympathy",
+      "w-tale",
+      "w-temporary",
+      "w-thus",
+      "w-tone",
+      "w-tough"
+    ],
+    "theme": {
+      "h": 245,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-self",
+      "word": "self",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-23",
+      "sense": {
+        "vi": "bản thân; cái tôi",
+        "def_en": "a person's own identity or character"
+      },
+      "phrase": {
+        "en": "be yourself",
+        "vi": "hãy là chính mình"
+      },
+      "examples": [
+        {
+          "en": "You need to be yourself when you speak to the group.",
+          "vi": "Bạn cần là chính mình khi nói chuyện với cả nhóm."
+        },
+        {
+          "en": "She has learned to trust herself.",
+          "vi": "Cô ấy đã học được cách tin vào bản thân."
+        }
+      ],
+      "distractors": [
+        "appearance",
+        "background",
+        "memory"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "self",
+      "topics": [
+        "p5-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-severe",
+      "word": "severe",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-23",
+      "sense": {
+        "vi": "nghiêm trọng; khắc nghiệt",
+        "def_en": "very serious or very difficult to deal with"
+      },
+      "phrase": {
+        "en": "severe weather",
+        "vi": "thời tiết khắc nghiệt"
+      },
+      "examples": [
+        {
+          "en": "The region is expecting severe weather this weekend.",
+          "vi": "Khu vực này dự kiến có thời tiết khắc nghiệt vào cuối tuần này."
+        },
+        {
+          "en": "The delay caused severe problems for the project.",
+          "vi": "Sự chậm trễ gây ra những vấn đề nghiêm trọng cho dự án."
+        }
+      ],
+      "distractors": [
+        "minor",
+        "ordinary",
+        "gentle"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "severe",
+      "topics": [
+        "p5-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shame",
+      "word": "shame",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-23",
+      "sense": {
+        "vi": "sự xấu hổ; điều đáng tiếc",
+        "def_en": "a feeling of embarrassment or disappointment about something"
+      },
+      "phrase": {
+        "en": "a sense of shame",
+        "vi": "cảm giác xấu hổ"
+      },
+      "examples": [
+        {
+          "en": "He felt a sense of shame after being rude to his colleague.",
+          "vi": "Anh ấy cảm thấy xấu hổ sau khi cư xử thô lỗ với đồng nghiệp."
+        },
+        {
+          "en": "It's a shame that the event was cancelled.",
+          "vi": "Thật đáng tiếc khi sự kiện bị hủy."
+        }
+      ],
+      "distractors": [
+        "anger",
+        "happiness",
+        "surprise"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "shame",
+      "topics": [
+        "p5-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-soul",
+      "word": "soul",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-23",
+      "sense": {
+        "vi": "tâm hồn; linh hồn",
+        "def_en": "the spiritual part of a person, often thought to continue after death"
+      },
+      "phrase": {
+        "en": "a kind soul",
+        "vi": "một tâm hồn tốt bụng"
+      },
+      "examples": [
+        {
+          "en": "She is a kind soul who always listens to others.",
+          "vi": "Cô ấy có tâm hồn tốt bụng và luôn lắng nghe người khác."
+        },
+        {
+          "en": "Music can speak to the soul.",
+          "vi": "Âm nhạc có thể chạm đến tâm hồn."
+        }
+      ],
+      "distractors": [
+        "body",
+        "mind",
+        "voice"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "soul",
+      "topics": [
+        "p5-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-spiritual",
+      "word": "spiritual",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-23",
+      "sense": {
+        "vi": "thuộc tinh thần; tâm linh",
+        "def_en": "connected with the human spirit or religious beliefs"
+      },
+      "phrase": {
+        "en": "spiritual growth",
+        "vi": "sự phát triển tinh thần"
+      },
+      "examples": [
+        {
+          "en": "For him, walking in nature is a spiritual experience.",
+          "vi": "Đối với anh ấy, đi bộ giữa thiên nhiên là một trải nghiệm tinh thần."
+        },
+        {
+          "en": "The book explores spiritual questions.",
+          "vi": "Cuốn sách khám phá những câu hỏi về tâm linh."
+        }
+      ],
+      "distractors": [
+        "know",
+        "prove",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "spiritual",
+      "topics": [
+        "p5-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-split",
+      "word": "split",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-23",
+      "sense": {
+        "vi": "chia; tách ra",
+        "def_en": "to divide something into two or more parts"
+      },
+      "phrase": {
+        "en": "split the bill",
+        "vi": "chia hóa đơn"
+      },
+      "examples": [
+        {
+          "en": "Let's split the bill equally.",
+          "vi": "Chúng ta hãy chia đều hóa đơn."
+        },
+        {
+          "en": "The road splits into two smaller streets.",
+          "vi": "Con đường tách thành hai phố nhỏ hơn."
+        }
+      ],
+      "distractors": [
+        "join",
+        "combine",
+        "collect"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "split",
+      "topics": [
+        "p5-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sponsor",
+      "word": "sponsor",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-23",
+      "sense": {
+        "vi": "nhà tài trợ",
+        "def_en": "a person or organization that gives money to support an event or activity"
+      },
+      "phrase": {
+        "en": "the main sponsor",
+        "vi": "nhà tài trợ chính"
+      },
+      "examples": [
+        {
+          "en": "A local company became the main sponsor of the event.",
+          "vi": "Một công ty địa phương trở thành nhà tài trợ chính cho sự kiện."
+        },
+        {
+          "en": "The team thanked its sponsors after the match.",
+          "vi": "Đội bóng cảm ơn các nhà tài trợ sau trận đấu."
+        }
+      ],
+      "distractors": [
+        "customer",
+        "manager",
+        "visitor"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sponsor",
+      "topics": [
+        "p5-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-stare",
+      "word": "stare",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-23",
+      "sense": {
+        "vi": "nhìn chằm chằm",
+        "def_en": "to look at someone or something for a long time"
+      },
+      "phrase": {
+        "en": "stare at the screen",
+        "vi": "nhìn chằm chằm vào màn hình"
+      },
+      "examples": [
+        {
+          "en": "He stared at the screen, trying to understand the chart.",
+          "vi": "Anh ấy nhìn chằm chằm vào màn hình, cố hiểu biểu đồ."
+        },
+        {
+          "en": "It's rude to stare at people.",
+          "vi": "Nhìn chằm chằm vào người khác là bất lịch sự."
+        }
+      ],
+      "distractors": [
+        "glance",
+        "notice",
+        "watch"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "stare",
+      "topics": [
+        "p5-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-steel",
+      "word": "steel",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-23",
+      "sense": {
+        "vi": "thép",
+        "def_en": "a strong hard metal made mainly from iron"
+      },
+      "phrase": {
+        "en": "a steel bridge",
+        "vi": "cây cầu thép"
+      },
+      "examples": [
+        {
+          "en": "The new bridge is made of steel.",
+          "vi": "Cây cầu mới được làm bằng thép."
+        },
+        {
+          "en": "Steel is widely used in construction.",
+          "vi": "Thép được sử dụng rộng rãi trong xây dựng."
+        }
+      ],
+      "distractors": [
+        "wood",
+        "plastic",
+        "glass"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "steel",
+      "topics": [
+        "p5-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-struggle",
+      "word": "struggle",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-23",
+      "sense": {
+        "vi": "chật vật; cố gắng vượt qua",
+        "def_en": "to try very hard to do something difficult"
+      },
+      "phrase": {
+        "en": "struggle to understand",
+        "vi": "chật vật để hiểu"
+      },
+      "examples": [
+        {
+          "en": "I sometimes struggle to understand fast speech.",
+          "vi": "Đôi khi tôi chật vật để hiểu lời nói nhanh."
+        },
+        {
+          "en": "They struggled to find a solution.",
+          "vi": "Họ đã cố gắng rất nhiều để tìm ra giải pháp."
+        }
+      ],
+      "distractors": [
+        "rest",
+        "success",
+        "habit"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "struggle",
+      "topics": [
+        "p5-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-surround",
+      "word": "surround",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-23",
+      "sense": {
+        "vi": "bao quanh",
+        "def_en": "to be all around something or someone"
+      },
+      "phrase": {
+        "en": "be surrounded by trees",
+        "vi": "được bao quanh bởi cây cối"
+      },
+      "examples": [
+        {
+          "en": "The house is surrounded by tall trees.",
+          "vi": "Ngôi nhà được bao quanh bởi những cây cao."
+        },
+        {
+          "en": "A high wall surrounds the garden.",
+          "vi": "Một bức tường cao bao quanh khu vườn."
+        }
+      ],
+      "distractors": [
+        "building",
+        "street",
+        "garden"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "surround",
+      "topics": [
+        "p5-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-surrounding",
+      "word": "surrounding",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-23",
+      "sense": {
+        "vi": "xung quanh; lân cận",
+        "def_en": "near or around a particular place"
+      },
+      "phrase": {
+        "en": "the surrounding area",
+        "vi": "khu vực xung quanh"
+      },
+      "examples": [
+        {
+          "en": "The surrounding villages depend on the river.",
+          "vi": "Các ngôi làng lân cận phụ thuộc vào con sông."
+        },
+        {
+          "en": "We explored the surrounding countryside.",
+          "vi": "Chúng tôi khám phá vùng nông thôn xung quanh."
+        }
+      ],
+      "distractors": [
+        "building",
+        "street",
+        "garden"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "surrounding",
+      "topics": [
+        "p5-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-suspect",
+      "word": "suspect",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-23",
+      "sense": {
+        "vi": "nghi ngờ",
+        "def_en": "to think that something is probably true, especially without proof"
+      },
+      "phrase": {
+        "en": "suspect that",
+        "vi": "nghi rằng"
+      },
+      "examples": [
+        {
+          "en": "I suspect that the meeting will finish late.",
+          "vi": "Tôi nghi rằng cuộc họp sẽ kết thúc muộn."
+        },
+        {
+          "en": "Police suspect that the fire started accidentally.",
+          "vi": "Cảnh sát nghi ngờ đám cháy bắt đầu do tai nạn."
+        }
+      ],
+      "distractors": [
+        "know",
+        "prove",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "suspect",
+      "topics": [
+        "p5-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sweep",
+      "word": "sweep",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-23",
+      "sense": {
+        "vi": "quét; lướt qua",
+        "def_en": "to clean a floor or surface using a brush, or move quickly across an area"
+      },
+      "phrase": {
+        "en": "sweep the floor",
+        "vi": "quét sàn nhà"
+      },
+      "examples": [
+        {
+          "en": "Could you sweep the floor before dinner?",
+          "vi": "Bạn có thể quét sàn trước bữa tối không?"
+        },
+        {
+          "en": "A cool breeze swept through the room.",
+          "vi": "Một làn gió mát lướt qua căn phòng."
+        }
+      ],
+      "distractors": [
+        "wash",
+        "dust",
+        "polish"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sweep",
+      "topics": [
+        "p5-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sympathy",
+      "word": "sympathy",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-23",
+      "sense": {
+        "vi": "sự cảm thông; lòng trắc ẩn",
+        "def_en": "the feeling of understanding and caring about someone else's problems"
+      },
+      "phrase": {
+        "en": "express sympathy",
+        "vi": "bày tỏ sự cảm thông"
+      },
+      "examples": [
+        {
+          "en": "We sent a card to express our sympathy.",
+          "vi": "Chúng tôi gửi một tấm thiệp để bày tỏ sự cảm thông."
+        },
+        {
+          "en": "She showed sympathy for her friend's situation.",
+          "vi": "Cô ấy thể hiện sự cảm thông với hoàn cảnh của bạn mình."
+        }
+      ],
+      "distractors": [
+        "advice",
+        "respect",
+        "attention"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sympathy",
+      "topics": [
+        "p5-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tale",
+      "word": "tale",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-23",
+      "sense": {
+        "vi": "câu chuyện; truyện kể",
+        "def_en": "a story, especially one that is imaginative or interesting"
+      },
+      "phrase": {
+        "en": "tell a tale",
+        "vi": "kể một câu chuyện"
+      },
+      "examples": [
+        {
+          "en": "My grandfather often told us a tale from his childhood.",
+          "vi": "Ông tôi thường kể cho chúng tôi nghe một câu chuyện thời thơ ấu của ông."
+        },
+        {
+          "en": "The film is a tale of friendship and courage.",
+          "vi": "Bộ phim là câu chuyện về tình bạn và lòng dũng cảm."
+        }
+      ],
+      "distractors": [
+        "poem",
+        "article",
+        "report"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "tale",
+      "topics": [
+        "p5-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-temporary",
+      "word": "temporary",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-23",
+      "sense": {
+        "vi": "tạm thời",
+        "def_en": "lasting for only a limited period of time"
+      },
+      "phrase": {
+        "en": "temporary solution",
+        "vi": "giải pháp tạm thời"
+      },
+      "examples": [
+        {
+          "en": "We found a temporary solution to the problem.",
+          "vi": "Chúng tôi tìm được một giải pháp tạm thời cho vấn đề."
+        },
+        {
+          "en": "She is staying in temporary accommodation.",
+          "vi": "Cô ấy đang ở chỗ trọ tạm thời."
+        }
+      ],
+      "distractors": [
+        "daily",
+        "recent",
+        "modern"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "temporary",
+      "topics": [
+        "p5-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-thus",
+      "word": "thus",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-23",
+      "sense": {
+        "vi": "do đó; vì vậy",
+        "def_en": "as a result of something just mentioned"
+      },
+      "phrase": {
+        "en": "and thus",
+        "vi": "và do đó"
+      },
+      "examples": [
+        {
+          "en": "The road was closed, thus making the journey longer.",
+          "vi": "Con đường bị đóng, do đó khiến chuyến đi dài hơn."
+        },
+        {
+          "en": "The data was incomplete and thus difficult to use.",
+          "vi": "Dữ liệu không đầy đủ và vì vậy khó sử dụng."
+        }
+      ],
+      "distractors": [
+        "reason",
+        "method",
+        "purpose"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "thus",
+      "topics": [
+        "p5-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tone",
+      "word": "tone",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-23",
+      "sense": {
+        "vi": "giọng điệu; sắc thái",
+        "def_en": "the way a person speaks or writes that shows their feelings or attitude"
+      },
+      "phrase": {
+        "en": "a friendly tone",
+        "vi": "giọng điệu thân thiện"
+      },
+      "examples": [
+        {
+          "en": "Try to keep a friendly tone in your email.",
+          "vi": "Hãy cố giữ giọng điệu thân thiện trong email."
+        },
+        {
+          "en": "Her tone became more serious.",
+          "vi": "Giọng điệu của cô ấy trở nên nghiêm túc hơn."
+        }
+      ],
+      "distractors": [
+        "volume",
+        "accent",
+        "language"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "tone",
+      "topics": [
+        "p5-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tough",
+      "word": "tough",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-23",
+      "sense": {
+        "vi": "khó khăn; kiên cường",
+        "def_en": "difficult to do or deal with; strong enough to face difficulty"
+      },
+      "phrase": {
+        "en": "a tough decision",
+        "vi": "một quyết định khó khăn"
+      },
+      "examples": [
+        {
+          "en": "It was a tough decision, but we had to make it.",
+          "vi": "Đó là một quyết định khó khăn, nhưng chúng tôi phải đưa ra."
+        },
+        {
+          "en": "The course is tough, but you can learn a lot.",
+          "vi": "Khóa học khá khó, nhưng bạn có thể học được nhiều điều."
+        }
+      ],
+      "distractors": [
+        "simple",
+        "easy",
+        "comfortable"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "tough",
+      "topics": [
+        "p5-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
