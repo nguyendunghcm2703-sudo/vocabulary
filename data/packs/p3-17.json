@@ -117,7 +117,7 @@
     {
       "id": "w-control",
       "word": "control",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-17",
@@ -197,7 +197,7 @@
     {
       "id": "w-copy",
       "word": "copy",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-17",
@@ -317,7 +317,7 @@
     {
       "id": "w-count",
       "word": "count",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-17",
@@ -397,7 +397,7 @@
     {
       "id": "w-cover",
       "word": "cover",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-17",
@@ -597,7 +597,7 @@
     {
       "id": "w-criminal",
       "word": "criminal",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-17",
@@ -637,7 +637,7 @@
     {
       "id": "w-cross",
       "word": "cross",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-17",
@@ -757,7 +757,7 @@
     {
       "id": "w-cry",
       "word": "cry",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-17",
@@ -877,7 +877,7 @@
     {
       "id": "w-cycle",
       "word": "cycle",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-17",
