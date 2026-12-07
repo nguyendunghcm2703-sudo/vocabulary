@@ -84,13 +84,13 @@
         "def_en": "to say or write something when someone asks you a question"
       },
       "phrase": {
-        "en": "answer a question",
-        "vi": "trả lời một câu hỏi"
+        "en": "the correct answer",
+        "vi": "câu trả lời đúng"
       },
       "examples": [
         {
-          "en": "Can you answer this question?",
-          "vi": "Bạn có thể trả lời câu hỏi này không?"
+          "en": "What's the answer to this question?",
+          "vi": "Câu trả lời cho câu hỏi này là gì?"
         },
         {
           "en": "I don't know the answer.",
@@ -240,21 +240,21 @@
       "dot": 2,
       "pack": "p2-12",
       "sense": {
-        "vi": "nhận; lấy; có được",
-        "def_en": "to receive or obtain something"
+        "vi": "nhận; lấy; đi (bằng phương tiện)",
+        "def_en": "to receive or obtain something; to travel by a particular form of transport"
       },
       "phrase": {
         "en": "get a message",
-        "vi": "nhận một tin nhắn"
+        "vi": "nhận được tin nhắn"
       },
       "examples": [
         {
-          "en": "Did you get my email?",
-          "vi": "Bạn đã nhận được email của tôi chưa?"
+          "en": "Did you get my message this morning?",
+          "vi": "Sáng nay bạn đã nhận được tin nhắn của tôi chưa?"
         },
         {
-          "en": "I get the bus to work.",
-          "vi": "Tôi đi làm bằng xe buýt."
+          "en": "I get the bus to work every morning.",
+          "vi": "Mỗi sáng tôi đi xe buýt đến chỗ làm."
         }
       ],
       "distractors": [
