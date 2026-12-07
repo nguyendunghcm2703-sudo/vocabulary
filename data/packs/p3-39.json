@@ -58,9 +58,9 @@
         }
       ],
       "distractors": [
-        "driver",
-        "swimmer",
-        "player"
+        "athlete",
+        "jogger",
+        "competitor"
       ],
       "status": "draft",
       "icon": "📗",
@@ -298,9 +298,9 @@
         }
       ],
       "distractors": [
-        "price",
-        "ticket",
-        "rent"
+        "wages",
+        "pay",
+        "income"
       ],
       "status": "draft",
       "icon": "📗",
@@ -338,9 +338,9 @@
         }
       ],
       "distractors": [
-        "repair",
-        "delivery",
-        "meeting"
+        "discount",
+        "offer",
+        "clearance"
       ],
       "status": "draft",
       "icon": "📗",
@@ -538,9 +538,9 @@
         }
       ],
       "distractors": [
-        "chapter",
-        "ticket",
-        "sound"
+        "view",
+        "sight",
+        "setting"
       ],
       "status": "draft",
       "icon": "📗",
@@ -578,9 +578,9 @@
         }
       ],
       "distractors": [
-        "address",
-        "menu",
-        "message"
+        "timetable",
+        "agenda",
+        "plan"
       ],
       "status": "draft",
       "icon": "📗",
@@ -698,9 +698,9 @@
         }
       ],
       "distractors": [
-        "hide",
-        "follow",
-        "carry"
+        "look for",
+        "investigate",
+        "examine"
       ],
       "status": "draft",
       "icon": "📗",
@@ -778,9 +778,9 @@
         }
       ],
       "distractors": [
-        "shelf",
-        "desk",
-        "floor"
+        "chair",
+        "bench",
+        "stool"
       ],
       "status": "draft",
       "icon": "📗",
