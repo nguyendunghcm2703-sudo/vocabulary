@@ -53,8 +53,8 @@
           "vi": "Căn phòng có giá 500.000 đồng mỗi đêm."
         },
         {
-          "en": "The bus comes every 20 minutes.",
-          "vi": "Xe buýt đến mỗi 20 phút."
+          "en": "The bus runs once per hour.",
+          "vi": "Xe buýt chạy một chuyến mỗi giờ."
         }
       ],
       "distractors": [
@@ -173,8 +173,8 @@
           "vi": "Có lẽ chúng ta có thể gặp nhau sau bữa trưa."
         },
         {
-          "en": "It will perhaps rain this evening.",
-          "vi": "Có thể tối nay trời sẽ mưa."
+          "en": "Perhaps it will rain this evening.",
+          "vi": "Có lẽ tối nay trời sẽ mưa."
         }
       ],
       "distractors": [
@@ -289,8 +289,8 @@
       },
       "examples": [
         {
-          "en": "Their family has a small pet.",
-          "vi": "Gia đình họ nuôi một con thú cưng nhỏ."
+          "en": "They have a dog as a pet.",
+          "vi": "Họ nuôi một chú chó làm thú cưng."
         },
         {
           "en": "A pet needs care and attention.",
@@ -453,8 +453,8 @@
           "vi": "Vui lòng chọn một câu trả lời."
         },
         {
-          "en": "I picked up my bag from the floor.",
-          "vi": "Tôi nhấc túi lên khỏi sàn."
+          "en": "I picked a book from the shelf.",
+          "vi": "Tôi lấy một quyển sách từ trên kệ."
         }
       ],
       "distractors": [
