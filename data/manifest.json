@@ -5001,6 +5001,40 @@
       },
       "file": "packs/p5-23.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-24",
+      "dot": 5,
+      "title_vi": "Tầm nhìn, giá trị và đời sống",
+      "title_en": "Vision, value & everyday life",
+      "words": [
+        "w-virtual",
+        "w-vision",
+        "w-visual",
+        "w-vital",
+        "w-volume",
+        "w-wage",
+        "w-weakness",
+        "w-wealth",
+        "w-wealthy",
+        "w-well-being",
+        "w-whereas",
+        "w-wherever",
+        "w-widely",
+        "w-wildlife",
+        "w-willing",
+        "w-wire",
+        "w-wise",
+        "w-witness",
+        "w-worth",
+        "w-wrap"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p5-24.json",
+      "word_count": 20
     }
   ],
   "total_words": 2533,
