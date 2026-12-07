@@ -75,7 +75,7 @@
     {
       "id": "w-stuff",
       "word": "stuff",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-30",
@@ -95,6 +95,10 @@
         {
           "en": "There is too much stuff on my desk.",
           "vi": "Có quá nhiều đồ trên bàn làm việc của tôi."
+        },
+        {
+          "en": "She stuffed the clothes into a large bag.",
+          "vi": "Cô ấy nhét quần áo vào một chiếc túi lớn."
         }
       ],
       "distractors": [
@@ -395,7 +399,7 @@
     {
       "id": "w-supply",
       "word": "supply",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-30",
@@ -415,6 +419,10 @@
         {
           "en": "The shop received a fresh supply of books.",
           "vi": "Cửa hàng nhận được một đợt sách mới."
+        },
+        {
+          "en": "The company supplies food to local schools.",
+          "vi": "Công ty cung cấp thực phẩm cho các trường học địa phương."
         }
       ],
       "distractors": [
@@ -595,7 +603,7 @@
     {
       "id": "w-switch",
       "word": "switch",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-30",
@@ -615,6 +623,10 @@
         {
           "en": "I switched to a different bus at the city centre.",
           "vi": "Tôi chuyển sang một chuyến xe buýt khác ở trung tâm thành phố."
+        },
+        {
+          "en": "We need a switch for the hallway light.",
+          "vi": "Chúng ta cần một công tắc cho đèn hành lang."
         }
       ],
       "distractors": [
@@ -795,7 +807,7 @@
     {
       "id": "w-tax",
       "word": "tax",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-30",
@@ -815,6 +827,10 @@
         {
           "en": "The price includes tax, so you do not need to pay extra.",
           "vi": "Giá đã bao gồm thuế nên bạn không cần trả thêm."
+        },
+        {
+          "en": "The government plans to tax some imported goods.",
+          "vi": "Chính phủ dự định đánh thuế một số hàng hóa nhập khẩu."
         }
       ],
       "distractors": [
