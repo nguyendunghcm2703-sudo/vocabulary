@@ -825,7 +825,12 @@
       ],
       "phonetic": null,
       "audio": null,
-      "frequency": null
+      "frequency": null,
+      "distractors": [
+        "receive",
+        "avoid",
+        "refuse"
+      ]
     }
   ]
 }
