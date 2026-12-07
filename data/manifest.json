@@ -4083,8 +4083,42 @@
       },
       "file": "packs/p4-29.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-30",
+      "dot": 4,
+      "title_vi": "Công việc, kỹ năng và môi trường",
+      "title_en": "Work, skills & the environment",
+      "words": [
+        "w-studio",
+        "w-stuff",
+        "w-substance",
+        "w-successfully",
+        "w-sudden",
+        "w-suffer",
+        "w-suitable",
+        "w-summarize",
+        "w-summary",
+        "w-supply",
+        "w-supporter",
+        "w-surely",
+        "w-surface",
+        "w-survive",
+        "w-switch",
+        "w-symptom",
+        "w-tail",
+        "w-talent",
+        "w-talented",
+        "w-tax"
+      ],
+      "theme": {
+        "h": 190,
+        "e": "📗"
+      },
+      "file": "packs/p4-30.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2273,
+  "total_words": 2293,
   "pack_count": 100
 }
