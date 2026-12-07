@@ -315,7 +315,7 @@
     {
       "id": "w-somewhere",
       "word": "somewhere",
-      "pos": "adv.",
+      "pos": "adv./pron.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-42",
@@ -355,7 +355,7 @@
     {
       "id": "w-sort",
       "word": "sort",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-42",
@@ -375,6 +375,10 @@
         {
           "en": "I have never seen this sort of flower before.",
           "vi": "Tôi chưa từng thấy loại hoa này trước đây."
+        },
+        {
+          "en": "We need to sort the books by subject.",
+          "vi": "Chúng ta cần phân loại sách theo chủ đề."
         }
       ],
       "distractors": [
@@ -555,7 +559,7 @@
     {
       "id": "w-speed",
       "word": "speed",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-42",
@@ -575,6 +579,10 @@
         {
           "en": "Please reduce your speed near the school.",
           "vi": "Vui lòng giảm tốc độ khi đến gần trường học."
+        },
+        {
+          "en": "The new train can speed up the journey.",
+          "vi": "Chuyến tàu mới có thể rút ngắn thời gian di chuyển."
         }
       ],
       "distractors": [
@@ -675,7 +683,7 @@
     {
       "id": "w-square",
       "word": "square",
-      "pos": "n.",
+      "pos": "adj./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-42",
@@ -695,6 +703,10 @@
         {
           "en": "We met in the town square.",
           "vi": "Chúng tôi gặp nhau ở quảng trường thị trấn."
+        },
+        {
+          "en": "The room has a square window.",
+          "vi": "Căn phòng có một cửa sổ hình vuông."
         }
       ],
       "distractors": [
@@ -715,7 +727,7 @@
     {
       "id": "w-stage",
       "word": "stage",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-42",
@@ -735,6 +747,10 @@
         {
           "en": "The band walked onto the stage.",
           "vi": "Ban nhạc bước lên sân khấu."
+        },
+        {
+          "en": "The company staged a public event in the town centre.",
+          "vi": "Công ty tổ chức một sự kiện công cộng ở trung tâm thị trấn."
         }
       ],
       "distractors": [
