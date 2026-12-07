@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-38",
+    "dot": 3,
+    "title_vi": "Công việc, giao tiếp và cuộc sống",
+    "title_en": "Work, Communication & Daily Life",
+    "words": [
+      "w-repair",
+      "w-replace",
+      "w-reply",
+      "w-reporter",
+      "w-request",
+      "w-research",
+      "w-researcher",
+      "w-respond",
+      "w-response",
+      "w-rest",
+      "w-review",
+      "w-ring",
+      "w-rise",
+      "w-rock",
+      "w-role",
+      "w-roof",
+      "w-round",
+      "w-route",
+      "w-rubbish",
+      "w-rude"
+    ],
+    "theme": {
+      "h": 160,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-repair",
+      "word": "repair",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-38",
+      "sense": {
+        "vi": "sửa chữa; khắc phục",
+        "def_en": "to fix something that is broken or damaged"
+      },
+      "phrase": {
+        "en": "repair a bike",
+        "vi": "sửa xe đạp"
+      },
+      "examples": [
+        {
+          "en": "Can you repair this old chair?",
+          "vi": "Bạn có thể sửa chiếc ghế cũ này không?"
+        },
+        {
+          "en": "The road is being repaired this week.",
+          "vi": "Con đường đang được sửa trong tuần này."
+        }
+      ],
+      "distractors": [
+        "damage",
+        "replace",
+        "borrow"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "repair",
+      "topics": [
+        "p3-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-replace",
+      "word": "replace",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-38",
+      "sense": {
+        "vi": "thay thế",
+        "def_en": "to put something new in the place of something old or broken"
+      },
+      "phrase": {
+        "en": "replace a battery",
+        "vi": "thay pin"
+      },
+      "examples": [
+        {
+          "en": "We need to replace the kitchen light.",
+          "vi": "Chúng ta cần thay đèn bếp."
+        },
+        {
+          "en": "You can replace the old file with this one.",
+          "vi": "Bạn có thể thay tệp cũ bằng tệp này."
+        }
+      ],
+      "distractors": [
+        "remove",
+        "repair",
+        "return"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "replace",
+      "topics": [
+        "p3-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-reply",
+      "word": "reply",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-38",
+      "sense": {
+        "vi": "trả lời; hồi đáp",
+        "def_en": "to answer someone by speaking, writing, or using a message"
+      },
+      "phrase": {
+        "en": "reply to an email",
+        "vi": "trả lời email"
+      },
+      "examples": [
+        {
+          "en": "I will reply to your message this evening.",
+          "vi": "Tôi sẽ trả lời tin nhắn của bạn tối nay."
+        },
+        {
+          "en": "She replied politely to the question.",
+          "vi": "Cô ấy lịch sự trả lời câu hỏi."
+        }
+      ],
+      "distractors": [
+        "ask",
+        "explain",
+        "invite"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "reply",
+      "topics": [
+        "p3-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-reporter",
+      "word": "reporter",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-38",
+      "sense": {
+        "vi": "phóng viên",
+        "def_en": "a person whose job is to collect and report news"
+      },
+      "phrase": {
+        "en": "a television reporter",
+        "vi": "phóng viên truyền hình"
+      },
+      "examples": [
+        {
+          "en": "The reporter asked the mayor a question.",
+          "vi": "Phóng viên hỏi thị trưởng một câu."
+        },
+        {
+          "en": "A reporter spoke to people outside the station.",
+          "vi": "Một phóng viên đã trò chuyện với mọi người bên ngoài nhà ga."
+        }
+      ],
+      "distractors": [
+        "viewer",
+        "artist",
+        "customer"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "reporter",
+      "topics": [
+        "p3-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-request",
+      "word": "request",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-38",
+      "sense": {
+        "vi": "lời yêu cầu; đề nghị",
+        "def_en": "an act of asking for something, or something that you ask for"
+      },
+      "phrase": {
+        "en": "make a request",
+        "vi": "đưa ra yêu cầu"
+      },
+      "examples": [
+        {
+          "en": "The teacher received a request for extra help.",
+          "vi": "Giáo viên nhận được yêu cầu hỗ trợ thêm."
+        },
+        {
+          "en": "Your request will be considered tomorrow.",
+          "vi": "Yêu cầu của bạn sẽ được xem xét vào ngày mai."
+        }
+      ],
+      "distractors": [
+        "reply",
+        "reason",
+        "promise"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "request",
+      "topics": [
+        "p3-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-research",
+      "word": "research",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-38",
+      "sense": {
+        "vi": "nghiên cứu",
+        "def_en": "the careful study of a subject to discover new information"
+      },
+      "phrase": {
+        "en": "do research",
+        "vi": "tiến hành nghiên cứu"
+      },
+      "examples": [
+        {
+          "en": "She is doing research on city transport.",
+          "vi": "Cô ấy đang nghiên cứu về giao thông đô thị."
+        },
+        {
+          "en": "Our research took several months.",
+          "vi": "Nghiên cứu của chúng tôi kéo dài vài tháng."
+        }
+      ],
+      "distractors": [
+        "holiday",
+        "performance",
+        "permission"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "research",
+      "topics": [
+        "p3-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-researcher",
+      "word": "researcher",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-38",
+      "sense": {
+        "vi": "nhà nghiên cứu",
+        "def_en": "a person who studies a subject carefully to discover new information"
+      },
+      "phrase": {
+        "en": "a medical researcher",
+        "vi": "nhà nghiên cứu y học"
+      },
+      "examples": [
+        {
+          "en": "The researcher spoke about her latest work.",
+          "vi": "Nhà nghiên cứu nói về công trình mới nhất của cô ấy."
+        },
+        {
+          "en": "Researchers collected information from local schools.",
+          "vi": "Các nhà nghiên cứu thu thập thông tin từ những trường học địa phương."
+        }
+      ],
+      "distractors": [
+        "reporter",
+        "manager",
+        "passenger"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "researcher",
+      "topics": [
+        "p3-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-respond",
+      "word": "respond",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-38",
+      "sense": {
+        "vi": "phản hồi; đáp lại",
+        "def_en": "to say or do something as an answer to what someone has said or done"
+      },
+      "phrase": {
+        "en": "respond to a question",
+        "vi": "trả lời một câu hỏi"
+      },
+      "examples": [
+        {
+          "en": "Please respond to the email by Friday.",
+          "vi": "Vui lòng phản hồi email trước thứ Sáu."
+        },
+        {
+          "en": "He did not respond when I called his name.",
+          "vi": "Anh ấy không đáp lại khi tôi gọi tên."
+        }
+      ],
+      "distractors": [
+        "request",
+        "repeat",
+        "receive"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "respond",
+      "topics": [
+        "p3-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-response",
+      "word": "response",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-38",
+      "sense": {
+        "vi": "câu trả lời; phản hồi",
+        "def_en": "something that you say or do as an answer"
+      },
+      "phrase": {
+        "en": "a quick response",
+        "vi": "phản hồi nhanh"
+      },
+      "examples": [
+        {
+          "en": "Thank you for your quick response.",
+          "vi": "Cảm ơn bạn đã phản hồi nhanh."
+        },
+        {
+          "en": "We are waiting for a response from the office.",
+          "vi": "Chúng tôi đang chờ phản hồi từ văn phòng."
+        }
+      ],
+      "distractors": [
+        "question",
+        "request",
+        "reason"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "response",
+      "topics": [
+        "p3-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rest",
+      "word": "rest",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-38",
+      "sense": {
+        "vi": "phần còn lại",
+        "def_en": "the part of something that remains after some has been used, taken, or dealt with"
+      },
+      "phrase": {
+        "en": "the rest of the day",
+        "vi": "thời gian còn lại trong ngày"
+      },
+      "examples": [
+        {
+          "en": "I will finish the rest of the work tomorrow.",
+          "vi": "Tôi sẽ hoàn thành phần công việc còn lại vào ngày mai."
+        },
+        {
+          "en": "You can keep the rest of the cake.",
+          "vi": "Bạn có thể giữ phần bánh còn lại."
+        }
+      ],
+      "distractors": [
+        "beginning",
+        "middle",
+        "whole"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "rest",
+      "topics": [
+        "p3-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-review",
+      "word": "review",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-38",
+      "sense": {
+        "vi": "bài đánh giá; sự xem xét",
+        "def_en": "a report giving an opinion about something, or the act of looking at it again"
+      },
+      "phrase": {
+        "en": "write a review",
+        "vi": "viết bài đánh giá"
+      },
+      "examples": [
+        {
+          "en": "I read a review of the new film.",
+          "vi": "Tôi đã đọc bài đánh giá về bộ phim mới."
+        },
+        {
+          "en": "Let's review the main points before the test.",
+          "vi": "Hãy cùng ôn lại những điểm chính trước bài kiểm tra."
+        }
+      ],
+      "distractors": [
+        "recipe",
+        "request",
+        "record"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "review",
+      "topics": [
+        "p3-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ring",
+      "word": "ring",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-38",
+      "sense": {
+        "vi": "chiếc nhẫn",
+        "def_en": "a small circular piece of jewellery worn on a finger"
+      },
+      "phrase": {
+        "en": "a gold ring",
+        "vi": "chiếc nhẫn vàng"
+      },
+      "examples": [
+        {
+          "en": "She wears a silver ring.",
+          "vi": "Cô ấy đeo một chiếc nhẫn bạc."
+        },
+        {
+          "en": "He bought a ring for his mother.",
+          "vi": "Anh ấy mua một chiếc nhẫn cho mẹ."
+        }
+      ],
+      "distractors": [
+        "bracelet",
+        "necklace",
+        "watch"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "ring",
+      "topics": [
+        "p3-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rise",
+      "word": "rise",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-38",
+      "sense": {
+        "vi": "tăng lên; mọc lên; đứng dậy",
+        "def_en": "to move upwards or become higher"
+      },
+      "phrase": {
+        "en": "prices rise",
+        "vi": "giá tăng"
+      },
+      "examples": [
+        {
+          "en": "The sun rises early in summer.",
+          "vi": "Mặt trời mọc sớm vào mùa hè."
+        },
+        {
+          "en": "Food prices may rise next month.",
+          "vi": "Giá thực phẩm có thể tăng vào tháng tới."
+        }
+      ],
+      "distractors": [
+        "fall",
+        "drop",
+        "lower"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "rise",
+      "topics": [
+        "p3-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rock",
+      "word": "rock",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-38",
+      "sense": {
+        "vi": "nhạc rock",
+        "def_en": "a type of popular music with a strong beat and electric instruments"
+      },
+      "phrase": {
+        "en": "a rock band",
+        "vi": "ban nhạc rock"
+      },
+      "examples": [
+        {
+          "en": "My brother listens to rock music.",
+          "vi": "Anh trai tôi nghe nhạc rock."
+        },
+        {
+          "en": "The band played rock at the festival.",
+          "vi": "Ban nhạc chơi nhạc rock tại lễ hội."
+        }
+      ],
+      "distractors": [
+        "classical music",
+        "weather",
+        "painting"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "rock",
+      "topics": [
+        "p3-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-role",
+      "word": "role",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-38",
+      "sense": {
+        "vi": "vai trò",
+        "def_en": "the position or function that someone or something has"
+      },
+      "phrase": {
+        "en": "play a role",
+        "vi": "đóng một vai trò"
+      },
+      "examples": [
+        {
+          "en": "Parents play an important role in education.",
+          "vi": "Cha mẹ đóng vai trò quan trọng trong giáo dục."
+        },
+        {
+          "en": "What is your role in the project?",
+          "vi": "Vai trò của bạn trong dự án là gì?"
+        }
+      ],
+      "distractors": [
+        "reason",
+        "result",
+        "region"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "role",
+      "topics": [
+        "p3-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-roof",
+      "word": "roof",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-38",
+      "sense": {
+        "vi": "mái nhà",
+        "def_en": "the outside covering on top of a building"
+      },
+      "phrase": {
+        "en": "on the roof",
+        "vi": "trên mái nhà"
+      },
+      "examples": [
+        {
+          "en": "There is a small garden on the roof.",
+          "vi": "Có một khu vườn nhỏ trên mái nhà."
+        },
+        {
+          "en": "The rain made a noise on the roof.",
+          "vi": "Mưa tạo ra tiếng động trên mái nhà."
+        }
+      ],
+      "distractors": [
+        "floor",
+        "wall",
+        "ceiling"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "roof",
+      "topics": [
+        "p3-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-round",
+      "word": "round",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-38",
+      "sense": {
+        "vi": "tròn; hình tròn",
+        "def_en": "shaped like a circle or a ball"
+      },
+      "phrase": {
+        "en": "a round table",
+        "vi": "một chiếc bàn tròn"
+      },
+      "examples": [
+        {
+          "en": "We sat around a round table.",
+          "vi": "Chúng tôi ngồi quanh một chiếc bàn tròn."
+        },
+        {
+          "en": "The children made a round shape with paper.",
+          "vi": "Bọn trẻ tạo một hình tròn bằng giấy."
+        }
+      ],
+      "distractors": [
+        "square",
+        "straight",
+        "flat"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "round",
+      "topics": [
+        "p3-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-route",
+      "word": "route",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-38",
+      "sense": {
+        "vi": "tuyến đường; lộ trình",
+        "def_en": "the way from one place to another"
+      },
+      "phrase": {
+        "en": "a bus route",
+        "vi": "tuyến xe buýt"
+      },
+      "examples": [
+        {
+          "en": "Which bus route goes to the museum?",
+          "vi": "Tuyến xe buýt nào đi đến bảo tàng?"
+        },
+        {
+          "en": "We planned a new route for our walk.",
+          "vi": "Chúng tôi đã lên kế hoạch một lộ trình mới cho chuyến đi bộ."
+        }
+      ],
+      "distractors": [
+        "address",
+        "ticket",
+        "station"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "route",
+      "topics": [
+        "p3-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rubbish",
+      "word": "rubbish",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-38",
+      "sense": {
+        "vi": "rác; điều vô lý",
+        "def_en": "things that people throw away because they do not want them"
+      },
+      "phrase": {
+        "en": "take out the rubbish",
+        "vi": "đổ rác"
+      },
+      "examples": [
+        {
+          "en": "Please put the rubbish in the correct bin.",
+          "vi": "Vui lòng bỏ rác vào đúng thùng."
+        },
+        {
+          "en": "The streets were clean, with very little rubbish.",
+          "vi": "Đường phố sạch sẽ, có rất ít rác."
+        }
+      ],
+      "distractors": [
+        "furniture",
+        "equipment",
+        "luggage"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "rubbish",
+      "topics": [
+        "p3-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rude",
+      "word": "rude",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-38",
+      "sense": {
+        "vi": "thô lỗ; bất lịch sự",
+        "def_en": "not polite or showing respect for other people"
+      },
+      "phrase": {
+        "en": "a rude comment",
+        "vi": "lời nhận xét thô lỗ"
+      },
+      "examples": [
+        {
+          "en": "It is rude to interrupt someone.",
+          "vi": "Ngắt lời người khác là bất lịch sự."
+        },
+        {
+          "en": "The customer was rude to the waiter.",
+          "vi": "Vị khách đã cư xử thô lỗ với người phục vụ."
+        }
+      ],
+      "distractors": [
+        "polite",
+        "helpful",
+        "patient"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "rude",
+      "topics": [
+        "p3-38"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
