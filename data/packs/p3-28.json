@@ -658,9 +658,9 @@
         }
       ],
       "distractors": [
-        "custom",
-        "suggestion",
-        "choice"
+        "rule",
+        "regulation",
+        "policy"
       ],
       "status": "draft",
       "icon": "📗",
