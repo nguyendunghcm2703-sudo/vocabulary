@@ -5172,6 +5172,40 @@
       },
       "file": "packs/p5-28.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-29",
+      "dot": 5,
+      "title_vi": "Cảm xúc, xã hội và những khái niệm",
+      "title_en": "Feelings, society & concepts",
+      "words": [
+        "w-accuse",
+        "w-aggressive",
+        "w-beg",
+        "w-blind",
+        "w-defence",
+        "w-depressed",
+        "w-depressing",
+        "w-desperate",
+        "w-heaven",
+        "w-holy",
+        "w-hunting",
+        "w-infection",
+        "w-lord",
+        "w-nightmare",
+        "w-pension1",
+        "w-pregnant",
+        "w-scream",
+        "w-swear",
+        "w-threat",
+        "w-threaten"
+      ],
+      "theme": {
+        "h": 290,
+        "e": "📘"
+      },
+      "file": "packs/p5-29.json",
+      "word_count": 20
     }
   ],
   "total_words": 2533,
