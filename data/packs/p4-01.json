@@ -75,7 +75,7 @@
     {
       "id": "w-academic",
       "word": "academic",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-01",
@@ -95,6 +95,10 @@
         {
           "en": "The academic year begins in September.",
           "vi": "Năm học bắt đầu vào tháng Chín."
+        },
+        {
+          "en": "The academic gave a talk about language learning.",
+          "vi": "Nhà nghiên cứu đã có một buổi nói chuyện về việc học ngôn ngữ."
         }
       ],
       "distractors": [
@@ -115,7 +119,7 @@
     {
       "id": "w-access",
       "word": "access",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-01",
@@ -135,6 +139,10 @@
         {
           "en": "The website gives users access to useful lessons.",
           "vi": "Trang web giúp người dùng tiếp cận những bài học hữu ích."
+        },
+        {
+          "en": "Students can access the library online.",
+          "vi": "Học sinh có thể truy cập thư viện trực tuyến."
         }
       ],
       "distractors": [
@@ -195,7 +203,7 @@
     {
       "id": "w-account",
       "word": "account",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-01",
@@ -215,6 +223,10 @@
         {
           "en": "She gave an account of what happened.",
           "vi": "Cô ấy kể lại những gì đã xảy ra."
+        },
+        {
+          "en": "The shop accounts for most of its sales online.",
+          "vi": "Cửa hàng thực hiện hạch toán phần lớn doanh số trực tuyến."
         }
       ],
       "distractors": [
@@ -755,7 +767,7 @@
     {
       "id": "w-aim",
       "word": "aim",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-01",
@@ -775,6 +787,10 @@
         {
           "en": "The project aims to help local students.",
           "vi": "Dự án nhằm hỗ trợ học sinh địa phương."
+        },
+        {
+          "en": "Our main aim is to improve communication.",
+          "vi": "Mục tiêu chính của chúng tôi là cải thiện giao tiếp."
         }
       ],
       "distractors": [
@@ -795,7 +811,7 @@
     {
       "id": "w-alarm",
       "word": "alarm",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-01",
@@ -815,6 +831,10 @@
         {
           "en": "The fire alarm rang during the exercise.",
           "vi": "Chuông báo cháy reo trong buổi diễn tập."
+        },
+        {
+          "en": "The smoke alarm went off.",
+          "vi": "Chuông báo khói đã reo."
         }
       ],
       "distractors": [
