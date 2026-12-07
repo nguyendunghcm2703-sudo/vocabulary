@@ -3879,8 +3879,42 @@
       },
       "file": "packs/p4-23.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-24",
+      "dot": 4,
+      "title_vi": "Công việc, mục tiêu và thành tựu",
+      "title_en": "Work, Goals & Achievement",
+      "words": [
+        "w-prince",
+        "w-princess",
+        "w-printing",
+        "w-private",
+        "w-producer",
+        "w-production",
+        "w-profession",
+        "w-profit",
+        "w-promote",
+        "w-proper",
+        "w-properly",
+        "w-property",
+        "w-protest",
+        "w-proud",
+        "w-prove",
+        "w-qualification",
+        "w-qualified",
+        "w-qualify",
+        "w-queue",
+        "w-quit"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p4-24.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2153,
+  "total_words": 2173,
   "pack_count": 100
 }
