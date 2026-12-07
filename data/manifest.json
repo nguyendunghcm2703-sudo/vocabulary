@@ -5206,6 +5206,39 @@
       },
       "file": "packs/p5-29.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-30",
+      "dot": 5,
+      "title_vi": "Cơ thể, sức khỏe và xã hội",
+      "title_en": "The body, health & society",
+      "words": [
+        "w-armed",
+        "w-arms",
+        "w-breast",
+        "w-bullet",
+        "w-cancer",
+        "w-evil",
+        "w-gang",
+        "w-harm",
+        "w-harmful",
+        "w-hell",
+        "w-lung",
+        "w-military",
+        "w-shooting",
+        "w-shot",
+        "w-tank",
+        "w-tear1",
+        "w-tear2",
+        "w-violence",
+        "w-wound"
+      ],
+      "theme": {
+        "h": 290,
+        "e": "📘"
+      },
+      "file": "packs/p5-30.json",
+      "word_count": 19
     }
   ],
   "total_words": 2533,
