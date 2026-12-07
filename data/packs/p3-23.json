@@ -41,7 +41,7 @@
       "pack": "p3-23",
       "sense": {
         "vi": "con số; hình dáng; nhân vật",
-        "def_en": "a number, shape, or person, especially one who is important"
+        "def_en": "a number, a shape, or a person, especially an important person"
       },
       "phrase": {
         "en": "a large figure",
@@ -53,8 +53,8 @@
           "vi": "Con số cuối cùng cao hơn chúng tôi mong đợi."
         },
         {
-          "en": "The book includes a figure of a famous scientist.",
-          "vi": "Cuốn sách có hình minh họa một nhà khoa học nổi tiếng."
+          "en": "The figure in the painting looks familiar.",
+          "vi": "Nhân vật trong bức tranh trông rất quen."
         }
       ],
       "distractors": [
