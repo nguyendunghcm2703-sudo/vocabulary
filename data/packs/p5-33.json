@@ -478,17 +478,17 @@
       "dot": 5,
       "pack": "p5-33",
       "sense": {
-        "vi": "chủng tộc; nhóm người",
-        "def_en": "one of the main groups into which people have traditionally been divided according to physical features"
+        "vi": "chủng tộc; nhóm người được phân loại theo những đặc điểm ngoại hình hoặc nguồn gốc",
+        "def_en": "a social group of people who share or are perceived to share certain physical traits or ancestry"
       },
       "phrase": {
         "en": "racial equality",
-        "vi": "bình đẳng chủng tộc"
+        "vi": "bình đẳng giữa các chủng tộc"
       },
       "examples": [
         {
-          "en": "The course discusses the history of race and migration.",
-          "vi": "Khóa học thảo luận về lịch sử chủng tộc và sự di cư."
+          "en": "The course examines how ideas about race have changed over time.",
+          "vi": "Khóa học xem xét cách quan niệm về chủng tộc đã thay đổi theo thời gian."
         },
         {
           "en": "The law protects people from discrimination based on race.",
