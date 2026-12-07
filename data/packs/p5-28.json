@@ -35,7 +35,7 @@
     {
       "id": "w-bet",
       "word": "bet",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-28",
@@ -55,6 +55,10 @@
         {
           "en": "I would not bet on the weather staying sunny.",
           "vi": "Tôi không dám chắc thời tiết sẽ tiếp tục nắng."
+        },
+        {
+          "en": "He placed a small bet on the result.",
+          "vi": "Anh ấy đặt một khoản cược nhỏ vào kết quả."
         }
       ],
       "distractors": [
@@ -675,7 +679,7 @@
     {
       "id": "w-rescue",
       "word": "rescue",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-28",
@@ -695,6 +699,10 @@
         {
           "en": "The team worked together to rescue the stranded passengers.",
           "vi": "Cả đội phối hợp để giải cứu những hành khách bị mắc kẹt."
+        },
+        {
+          "en": "The rescue took several hours.",
+          "vi": "Chiến dịch giải cứu kéo dài vài giờ."
         }
       ],
       "distractors": [
@@ -715,7 +723,7 @@
     {
       "id": "w-shock",
       "word": "shock",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-28",
@@ -735,6 +743,10 @@
         {
           "en": "To my shock, the small shop had closed.",
           "vi": "Tôi rất bất ngờ khi cửa hàng nhỏ đã đóng cửa."
+        },
+        {
+          "en": "The announcement shocked everyone.",
+          "vi": "Thông báo đó khiến mọi người sửng sốt."
         }
       ],
       "distractors": [
