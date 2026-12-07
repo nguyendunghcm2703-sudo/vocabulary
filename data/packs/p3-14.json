@@ -35,7 +35,7 @@
     {
       "id": "w-burn",
       "word": "burn",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-14",
@@ -155,7 +155,7 @@
     {
       "id": "w-camp",
       "word": "camp",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-14",
@@ -235,7 +235,7 @@
     {
       "id": "w-care",
       "word": "care",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-14",
@@ -555,7 +555,7 @@
     {
       "id": "w-catch",
       "word": "catch",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-14",
@@ -595,7 +595,7 @@
     {
       "id": "w-cause",
       "word": "cause",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-14",
