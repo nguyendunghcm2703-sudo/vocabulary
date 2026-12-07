@@ -4661,6 +4661,40 @@
       },
       "file": "packs/p5-13.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-14",
+      "dot": 5,
+      "title_vi": "Đánh giá, công việc và đời sống",
+      "title_en": "Judgement, work & everyday life",
+      "words": [
+        "w-faith",
+        "w-fault",
+        "w-fee",
+        "w-fellow",
+        "w-hesitate",
+        "w-honour",
+        "w-impatient",
+        "w-inch",
+        "w-incident",
+        "w-interrupt",
+        "w-investigation",
+        "w-investment",
+        "w-joy",
+        "w-judgement",
+        "w-junior",
+        "w-justice",
+        "w-justify",
+        "w-labour",
+        "w-landscape",
+        "w-largely"
+      ],
+      "theme": {
+        "h": 145,
+        "e": "🌱"
+      },
+      "file": "packs/p5-14.json",
+      "word_count": 20
     }
   ],
   "total_words": 2533,
