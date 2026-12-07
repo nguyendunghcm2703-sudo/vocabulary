@@ -155,7 +155,7 @@
     {
       "id": "w-secure",
       "word": "secure",
-      "pos": "adj.",
+      "pos": "v./adj.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-21",
@@ -175,6 +175,10 @@
         {
           "en": "The documents are kept in a secure place.",
           "vi": "Các tài liệu được giữ ở một nơi an toàn."
+        },
+        {
+          "en": "Please secure the door before you leave.",
+          "vi": "Vui lòng khóa chắc cửa trước khi rời đi."
         }
       ],
       "distractors": [
@@ -635,7 +639,7 @@
     {
       "id": "w-shelter",
       "word": "shelter",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-21",
@@ -655,6 +659,10 @@
         {
           "en": "The hikers found shelter from the rain under a rocky ledge.",
           "vi": "Những người đi bộ đường dài tìm được chỗ trú mưa dưới một mỏm đá."
+        },
+        {
+          "en": "The trees sheltered us from the rain.",
+          "vi": "Những cái cây che mưa cho chúng tôi."
         }
       ],
       "distractors": [
