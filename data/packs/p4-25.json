@@ -75,7 +75,7 @@
     {
       "id": "w-quote",
       "word": "quote",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-25",
@@ -95,6 +95,10 @@
         {
           "en": "The article quotes a local teacher.",
           "vi": "Bài báo trích dẫn lời một giáo viên địa phương."
+        },
+        {
+          "en": "The article included a quote from the mayor.",
+          "vi": "Bài báo có một câu trích dẫn từ thị trưởng."
         }
       ],
       "distractors": [
@@ -155,7 +159,7 @@
     {
       "id": "w-range",
       "word": "range",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-25",
@@ -175,6 +179,10 @@
         {
           "en": "Temperatures in this area range from 18 to 30 degrees.",
           "vi": "Nhiệt độ ở khu vực này dao động từ 18 đến 30 độ."
+        },
+        {
+          "en": "Prices range from ten to fifty dollars.",
+          "vi": "Giá cả dao động từ mười đến năm mươi đô la."
         }
       ],
       "distractors": [
@@ -715,7 +723,7 @@
     {
       "id": "w-relative",
       "word": "relative",
-      "pos": "n.",
+      "pos": "adj./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-25",
@@ -735,6 +743,10 @@
         {
           "en": "She often visits her relatives during the holidays.",
           "vi": "Cô ấy thường thăm họ hàng trong các kỳ nghỉ."
+        },
+        {
+          "en": "The relative size of the rooms is important.",
+          "vi": "Kích thước tương đối của các căn phòng rất quan trọng."
         }
       ],
       "distractors": [
