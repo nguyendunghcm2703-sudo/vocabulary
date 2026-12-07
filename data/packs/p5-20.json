@@ -35,7 +35,7 @@
     {
       "id": "w-representative",
       "word": "representative",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-20",
@@ -55,6 +55,10 @@
         {
           "en": "Each class elected a representative for the student council.",
           "vi": "Mỗi lớp bầu một đại diện vào hội đồng học sinh."
+        },
+        {
+          "en": "A representative sample was chosen for the study.",
+          "vi": "Một mẫu đại diện đã được chọn cho nghiên cứu."
         }
       ],
       "distractors": [
@@ -155,7 +159,7 @@
     {
       "id": "w-reserve",
       "word": "reserve",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-20",
@@ -175,6 +179,10 @@
         {
           "en": "The hotel has a reserve of rooms for unexpected guests.",
           "vi": "Khách sạn giữ sẵn một số phòng cho những vị khách ngoài dự kiến."
+        },
+        {
+          "en": "We reserved a table for six.",
+          "vi": "Chúng tôi đã đặt bàn cho sáu người."
         }
       ],
       "distractors": [
@@ -195,7 +203,7 @@
     {
       "id": "w-resident",
       "word": "resident",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-20",
@@ -215,6 +223,10 @@
         {
           "en": "The building provides services for older residents.",
           "vi": "Tòa nhà cung cấp dịch vụ cho những cư dân lớn tuổi."
+        },
+        {
+          "en": "The resident population has grown steadily.",
+          "vi": "Dân số cư trú đã tăng đều đặn."
         }
       ],
       "distractors": [
@@ -395,7 +407,7 @@
     {
       "id": "w-reward",
       "word": "reward",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-20",
@@ -415,6 +427,10 @@
         {
           "en": "For many people, learning a new skill is its own reward.",
           "vi": "Đối với nhiều người, học một kỹ năng mới tự nó đã là phần thưởng."
+        },
+        {
+          "en": "The school rewarded the team for its hard work.",
+          "vi": "Nhà trường thưởng cho đội vì sự chăm chỉ."
         }
       ],
       "distractors": [
@@ -555,7 +571,7 @@
     {
       "id": "w-rubber",
       "word": "rubber",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-20",
@@ -575,6 +591,10 @@
         {
           "en": "These shoes have rubber soles.",
           "vi": "Đôi giày này có đế cao su."
+        },
+        {
+          "en": "The boots have rubber soles.",
+          "vi": "Đôi ủng có đế cao su."
         }
       ],
       "distractors": [
@@ -635,7 +655,7 @@
     {
       "id": "w-rush",
       "word": "rush",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-20",
@@ -655,6 +675,10 @@
         {
           "en": "She rushed to catch the last bus.",
           "vi": "Cô ấy vội chạy để kịp chuyến xe buýt cuối cùng."
+        },
+        {
+          "en": "There was a sudden rush for the exits.",
+          "vi": "Mọi người đột ngột đổ xô về phía lối ra."
         }
       ],
       "distractors": [
