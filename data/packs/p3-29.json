@@ -75,7 +75,7 @@
     {
       "id": "w-least",
       "word": "least",
-      "pos": "det.",
+      "pos": "det./pron./adv.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-29",
@@ -115,7 +115,7 @@
     {
       "id": "w-lecture",
       "word": "lecture",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-29",
@@ -124,8 +124,8 @@
         "def_en": "a talk given to a group of people, especially students, to teach them about a subject"
       },
       "phrase": {
-        "en": "give a lecture",
-        "vi": "giảng bài"
+        "en": "lecture someone about something",
+        "vi": "giảng giải hoặc trách mắng ai về điều gì"
       },
       "examples": [
         {
@@ -133,8 +133,8 @@
           "vi": "Chúng tôi tham dự một buổi giảng về biến đổi khí hậu."
         },
         {
-          "en": "The lecture lasted for an hour.",
-          "vi": "Buổi giảng kéo dài một giờ."
+          "en": "My parents lectured me about being careful online.",
+          "vi": "Bố mẹ giảng giải cho tôi về việc cẩn thận khi sử dụng Internet."
         }
       ],
       "distractors": [
@@ -235,7 +235,7 @@
     {
       "id": "w-less",
       "word": "less",
-      "pos": "det.",
+      "pos": "det./pron./adv.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-29",
@@ -275,7 +275,7 @@
     {
       "id": "w-level",
       "word": "level",
-      "pos": "n.",
+      "pos": "n./adj./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-29",
@@ -355,7 +355,7 @@
     {
       "id": "w-lift",
       "word": "lift",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-29",
@@ -364,8 +364,8 @@
         "def_en": "to move something or someone to a higher position"
       },
       "phrase": {
-        "en": "lift a box",
-        "vi": "nhấc một chiếc hộp"
+        "en": "give someone a lift",
+        "vi": "cho ai đi nhờ xe"
       },
       "examples": [
         {
@@ -373,8 +373,8 @@
           "vi": "Bạn có thể giúp tôi nâng chiếc bàn này không?"
         },
         {
-          "en": "He lifted the child onto the chair.",
-          "vi": "Anh ấy bế đứa trẻ lên ghế."
+          "en": "My neighbour gave me a lift to the station.",
+          "vi": "Người hàng xóm cho tôi đi nhờ xe đến nhà ga."
         }
       ],
       "distractors": [
@@ -435,7 +435,7 @@
     {
       "id": "w-link",
       "word": "link",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-29",
@@ -444,8 +444,8 @@
         "def_en": "a connection between people, things or ideas"
       },
       "phrase": {
-        "en": "a link between",
-        "vi": "mối liên hệ giữa"
+        "en": "link two ideas",
+        "vi": "liên kết hai ý tưởng"
       },
       "examples": [
         {
@@ -453,8 +453,8 @@
           "vi": "Có mối liên hệ chặt chẽ giữa giấc ngủ và sức khỏe."
         },
         {
-          "en": "Click the link to read the article.",
-          "vi": "Nhấp vào đường dẫn để đọc bài viết."
+          "en": "The report links poor sleep to stress.",
+          "vi": "Báo cáo liên hệ tình trạng thiếu ngủ với căng thẳng."
         }
       ],
       "distractors": [
@@ -515,7 +515,7 @@
     {
       "id": "w-lock",
       "word": "lock",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-29",
@@ -524,8 +524,8 @@
         "def_en": "to fasten something with a key or another device so that it cannot be opened"
       },
       "phrase": {
-        "en": "lock the door",
-        "vi": "khóa cửa"
+        "en": "a door lock",
+        "vi": "ổ khóa cửa"
       },
       "examples": [
         {
@@ -533,8 +533,8 @@
           "vi": "Vui lòng khóa cửa khi bạn rời đi."
         },
         {
-          "en": "He forgot to lock his bicycle.",
-          "vi": "Anh ấy quên khóa xe đạp."
+          "en": "The lock on the front door is broken.",
+          "vi": "Ổ khóa ở cửa trước bị hỏng."
         }
       ],
       "distractors": [
@@ -635,7 +635,7 @@
     {
       "id": "w-loud",
       "word": "loud",
-      "pos": "adj.",
+      "pos": "adj./adv.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-29",
@@ -755,7 +755,7 @@
     {
       "id": "w-low",
       "word": "low",
-      "pos": "adj.",
+      "pos": "adj./adv./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-29",
