@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-35",
+    "dot": 3,
+    "title_vi": "Xã hội, công việc và công nghệ",
+    "title_en": "Society, Work & Technology",
+    "words": [
+      "w-pop",
+      "w-population",
+      "w-position",
+      "w-possession",
+      "w-possibility",
+      "w-poster",
+      "w-power",
+      "w-predict",
+      "w-president",
+      "w-prevent",
+      "w-print",
+      "w-printer",
+      "w-prison",
+      "w-prize",
+      "w-process",
+      "w-produce",
+      "w-professional",
+      "w-professor",
+      "w-profile",
+      "w-program"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-pop",
+      "word": "pop",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-35",
+      "sense": {
+        "vi": "nhạc pop; nhạc đại chúng",
+        "def_en": "modern popular music, often with a strong beat and simple songs"
+      },
+      "phrase": {
+        "en": "pop music",
+        "vi": "nhạc pop"
+      },
+      "examples": [
+        {
+          "en": "My sister listens to pop music every day.",
+          "vi": "Chị tôi nghe nhạc pop mỗi ngày."
+        },
+        {
+          "en": "The festival has several pop bands.",
+          "vi": "Lễ hội có một số ban nhạc pop."
+        }
+      ],
+      "distractors": [
+        "classical music",
+        "silence",
+        "noise"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "pop",
+      "topics": [
+        "p3-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-population",
+      "word": "population",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-35",
+      "sense": {
+        "vi": "dân số",
+        "def_en": "all the people who live in a particular place"
+      },
+      "phrase": {
+        "en": "the local population",
+        "vi": "dân số địa phương"
+      },
+      "examples": [
+        {
+          "en": "The population of the city is growing.",
+          "vi": "Dân số thành phố đang tăng."
+        },
+        {
+          "en": "Most of the population lives near the coast.",
+          "vi": "Phần lớn dân số sống gần bờ biển."
+        }
+      ],
+      "distractors": [
+        "community",
+        "government",
+        "countryside"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "population",
+      "topics": [
+        "p3-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-position",
+      "word": "position",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-35",
+      "sense": {
+        "vi": "vị trí; chức vụ",
+        "def_en": "the place where someone or something is, or a job in an organization"
+      },
+      "phrase": {
+        "en": "a comfortable position",
+        "vi": "một vị trí thoải mái"
+      },
+      "examples": [
+        {
+          "en": "Please return the chair to its original position.",
+          "vi": "Vui lòng đặt chiếc ghế về vị trí ban đầu."
+        },
+        {
+          "en": "She applied for a position in the sales team.",
+          "vi": "Cô ấy ứng tuyển một vị trí trong nhóm bán hàng."
+        }
+      ],
+      "distractors": [
+        "direction",
+        "distance",
+        "purpose"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "position",
+      "topics": [
+        "p3-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-possession",
+      "word": "possession",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-35",
+      "sense": {
+        "vi": "tài sản; vật sở hữu",
+        "def_en": "something that belongs to someone"
+      },
+      "phrase": {
+        "en": "personal possessions",
+        "vi": "đồ dùng cá nhân"
+      },
+      "examples": [
+        {
+          "en": "Please keep your possessions with you.",
+          "vi": "Vui lòng giữ đồ đạc cá nhân bên mình."
+        },
+        {
+          "en": "The old watch is his most valuable possession.",
+          "vi": "Chiếc đồng hồ cũ là tài sản quý giá nhất của anh ấy."
+        }
+      ],
+      "distractors": [
+        "permission",
+        "property",
+        "relationship"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "possession",
+      "topics": [
+        "p3-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-possibility",
+      "word": "possibility",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-35",
+      "sense": {
+        "vi": "khả năng; điều có thể xảy ra",
+        "def_en": "something that may happen or be true"
+      },
+      "phrase": {
+        "en": "a real possibility",
+        "vi": "một khả năng có thật"
+      },
+      "examples": [
+        {
+          "en": "There is a possibility of rain tomorrow.",
+          "vi": "Ngày mai có khả năng trời mưa."
+        },
+        {
+          "en": "We should consider every possibility.",
+          "vi": "Chúng ta nên cân nhắc mọi khả năng."
+        }
+      ],
+      "distractors": [
+        "certainty",
+        "decision",
+        "difficulty"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "possibility",
+      "topics": [
+        "p3-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-poster",
+      "word": "poster",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-35",
+      "sense": {
+        "vi": "áp phích; tranh quảng cáo",
+        "def_en": "a large printed picture or notice put on a wall"
+      },
+      "phrase": {
+        "en": "a concert poster",
+        "vi": "áp phích buổi hòa nhạc"
+      },
+      "examples": [
+        {
+          "en": "There is a poster on the classroom wall.",
+          "vi": "Có một tấm áp phích trên tường lớp học."
+        },
+        {
+          "en": "I saw a poster for the new film.",
+          "vi": "Tôi thấy áp phích quảng cáo bộ phim mới."
+        }
+      ],
+      "distractors": [
+        "letter",
+        "label",
+        "receipt"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "poster",
+      "topics": [
+        "p3-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-power",
+      "word": "power",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-35",
+      "sense": {
+        "vi": "sức mạnh; quyền lực; năng lượng",
+        "def_en": "the ability to control or influence, or the energy used to make things work"
+      },
+      "phrase": {
+        "en": "electric power",
+        "vi": "điện năng"
+      },
+      "examples": [
+        {
+          "en": "The storm caused a power cut.",
+          "vi": "Cơn bão gây mất điện."
+        },
+        {
+          "en": "Education gives people the power to make choices.",
+          "vi": "Giáo dục trao cho mọi người khả năng đưa ra lựa chọn."
+        }
+      ],
+      "distractors": [
+        "weakness",
+        "permission",
+        "silence"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "power",
+      "topics": [
+        "p3-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-predict",
+      "word": "predict",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-35",
+      "sense": {
+        "vi": "dự đoán",
+        "def_en": "to say what you think will happen in the future"
+      },
+      "phrase": {
+        "en": "predict the future",
+        "vi": "dự đoán tương lai"
+      },
+      "examples": [
+        {
+          "en": "It is difficult to predict the weather accurately.",
+          "vi": "Rất khó dự đoán thời tiết chính xác."
+        },
+        {
+          "en": "Experts predict that prices will rise.",
+          "vi": "Các chuyên gia dự đoán giá sẽ tăng."
+        }
+      ],
+      "distractors": [
+        "remember",
+        "describe",
+        "compare"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "predict",
+      "topics": [
+        "p3-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-president",
+      "word": "president",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-35",
+      "sense": {
+        "vi": "tổng thống; chủ tịch",
+        "def_en": "the elected leader of a country or the head of an organization"
+      },
+      "phrase": {
+        "en": "the president of a country",
+        "vi": "tổng thống của một quốc gia"
+      },
+      "examples": [
+        {
+          "en": "The president gave a short speech.",
+          "vi": "Tổng thống có bài phát biểu ngắn."
+        },
+        {
+          "en": "She was elected president of the student club.",
+          "vi": "Cô ấy được bầu làm chủ tịch câu lạc bộ sinh viên."
+        }
+      ],
+      "distractors": [
+        "visitor",
+        "passenger",
+        "manager"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "president",
+      "topics": [
+        "p3-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-prevent",
+      "word": "prevent",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-35",
+      "sense": {
+        "vi": "ngăn chặn; phòng tránh",
+        "def_en": "to stop something from happening or someone from doing something"
+      },
+      "phrase": {
+        "en": "prevent an accident",
+        "vi": "ngăn ngừa tai nạn"
+      },
+      "examples": [
+        {
+          "en": "Good planning can prevent problems.",
+          "vi": "Lập kế hoạch tốt có thể ngăn ngừa vấn đề."
+        },
+        {
+          "en": "This rule helps prevent mistakes.",
+          "vi": "Quy định này giúp ngăn ngừa sai sót."
+        }
+      ],
+      "distractors": [
+        "allow",
+        "cause",
+        "invite"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "prevent",
+      "topics": [
+        "p3-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-print",
+      "word": "print",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-35",
+      "sense": {
+        "vi": "in; in ra giấy",
+        "def_en": "to produce words or pictures on paper using a machine"
+      },
+      "phrase": {
+        "en": "print a document",
+        "vi": "in một tài liệu"
+      },
+      "examples": [
+        {
+          "en": "I need to print this page for class.",
+          "vi": "Tôi cần in trang này cho lớp học."
+        },
+        {
+          "en": "The office can print your tickets.",
+          "vi": "Văn phòng có thể in vé cho bạn."
+        }
+      ],
+      "distractors": [
+        "delete",
+        "fold",
+        "erase"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "print",
+      "topics": [
+        "p3-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-printer",
+      "word": "printer",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-35",
+      "sense": {
+        "vi": "máy in",
+        "def_en": "a machine that puts text or pictures onto paper"
+      },
+      "phrase": {
+        "en": "a colour printer",
+        "vi": "máy in màu"
+      },
+      "examples": [
+        {
+          "en": "The printer is next to my computer.",
+          "vi": "Máy in ở cạnh máy tính của tôi."
+        },
+        {
+          "en": "Our office needs a new printer.",
+          "vi": "Văn phòng chúng tôi cần một máy in mới."
+        }
+      ],
+      "distractors": [
+        "scanner",
+        "keyboard",
+        "screen"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "printer",
+      "topics": [
+        "p3-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-prison",
+      "word": "prison",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-35",
+      "sense": {
+        "vi": "nhà tù",
+        "def_en": "a place where people are kept as punishment for a crime"
+      },
+      "phrase": {
+        "en": "go to prison",
+        "vi": "vào tù"
+      },
+      "examples": [
+        {
+          "en": "The story is about a man who escapes from prison.",
+          "vi": "Câu chuyện kể về một người đàn ông trốn khỏi nhà tù."
+        },
+        {
+          "en": "The prison is outside the town.",
+          "vi": "Nhà tù nằm bên ngoài thị trấn."
+        }
+      ],
+      "distractors": [
+        "hospital",
+        "school",
+        "museum"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "prison",
+      "topics": [
+        "p3-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-prize",
+      "word": "prize",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-35",
+      "sense": {
+        "vi": "giải thưởng; phần thưởng",
+        "def_en": "something given to someone who wins a competition"
+      },
+      "phrase": {
+        "en": "win a prize",
+        "vi": "giành giải thưởng"
+      },
+      "examples": [
+        {
+          "en": "Our team won first prize.",
+          "vi": "Đội chúng tôi giành giải nhất."
+        },
+        {
+          "en": "The winner received a book as a prize.",
+          "vi": "Người chiến thắng nhận được một cuốn sách làm giải thưởng."
+        }
+      ],
+      "distractors": [
+        "fee",
+        "salary",
+        "ticket"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "prize",
+      "topics": [
+        "p3-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-process",
+      "word": "process",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-35",
+      "sense": {
+        "vi": "quá trình",
+        "def_en": "a series of actions that are done to achieve a result"
+      },
+      "phrase": {
+        "en": "the learning process",
+        "vi": "quá trình học tập"
+      },
+      "examples": [
+        {
+          "en": "Learning a language takes time and practice.",
+          "vi": "Học một ngôn ngữ cần thời gian và luyện tập."
+        },
+        {
+          "en": "The application process is simple.",
+          "vi": "Quy trình đăng ký rất đơn giản."
+        }
+      ],
+      "distractors": [
+        "result",
+        "holiday",
+        "opinion"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "process",
+      "topics": [
+        "p3-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-produce",
+      "word": "produce",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-35",
+      "sense": {
+        "vi": "sản xuất; tạo ra",
+        "def_en": "to make or grow something, especially in large amounts"
+      },
+      "phrase": {
+        "en": "produce food",
+        "vi": "sản xuất thực phẩm"
+      },
+      "examples": [
+        {
+          "en": "This farm produces fresh vegetables.",
+          "vi": "Trang trại này trồng rau tươi."
+        },
+        {
+          "en": "The factory produces parts for cars.",
+          "vi": "Nhà máy sản xuất linh kiện ô tô."
+        }
+      ],
+      "distractors": [
+        "consume",
+        "borrow",
+        "destroy"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "produce",
+      "topics": [
+        "p3-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-professional",
+      "word": "professional",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-35",
+      "sense": {
+        "vi": "chuyên nghiệp; thuộc nghề nghiệp",
+        "def_en": "relating to a job that needs special training or showing the skills of an expert"
+      },
+      "phrase": {
+        "en": "professional advice",
+        "vi": "lời khuyên chuyên môn"
+      },
+      "examples": [
+        {
+          "en": "You should ask a professional teacher for advice.",
+          "vi": "Bạn nên hỏi ý kiến một giáo viên chuyên môn."
+        },
+        {
+          "en": "She always behaves in a professional way.",
+          "vi": "Cô ấy luôn cư xử một cách chuyên nghiệp."
+        }
+      ],
+      "distractors": [
+        "amateur",
+        "personal",
+        "casual"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "professional",
+      "topics": [
+        "p3-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-professor",
+      "word": "professor",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-35",
+      "sense": {
+        "vi": "giáo sư",
+        "def_en": "a senior teacher at a university or college"
+      },
+      "phrase": {
+        "en": "a university professor",
+        "vi": "giáo sư đại học"
+      },
+      "examples": [
+        {
+          "en": "The professor gave a talk about science.",
+          "vi": "Giáo sư có buổi nói chuyện về khoa học."
+        },
+        {
+          "en": "He hopes to become a professor one day.",
+          "vi": "Một ngày nào đó anh ấy hy vọng trở thành giáo sư."
+        }
+      ],
+      "distractors": [
+        "student",
+        "coach",
+        "secretary"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "professor",
+      "topics": [
+        "p3-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-profile",
+      "word": "profile",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-35",
+      "sense": {
+        "vi": "hồ sơ; thông tin giới thiệu",
+        "def_en": "a short description of a person, organization, or thing"
+      },
+      "phrase": {
+        "en": "a personal profile",
+        "vi": "hồ sơ cá nhân"
+      },
+      "examples": [
+        {
+          "en": "Please complete your profile before using the app.",
+          "vi": "Vui lòng hoàn thành hồ sơ trước khi sử dụng ứng dụng."
+        },
+        {
+          "en": "The website shows a profile of each teacher.",
+          "vi": "Trang web hiển thị thông tin giới thiệu về từng giáo viên."
+        }
+      ],
+      "distractors": [
+        "schedule",
+        "receipt",
+        "instruction"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "profile",
+      "topics": [
+        "p3-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-program",
+      "word": "program",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-35",
+      "sense": {
+        "vi": "chương trình",
+        "def_en": "a planned series of activities, or a set of instructions for a computer"
+      },
+      "phrase": {
+        "en": "a training program",
+        "vi": "chương trình đào tạo"
+      },
+      "examples": [
+        {
+          "en": "I joined a short English learning program.",
+          "vi": "Tôi tham gia một chương trình học tiếng Anh ngắn hạn."
+        },
+        {
+          "en": "The television program starts at eight.",
+          "vi": "Chương trình truyền hình bắt đầu lúc tám giờ."
+        }
+      ],
+      "distractors": [
+        "problem",
+        "holiday",
+        "machine"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "program",
+      "topics": [
+        "p3-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
