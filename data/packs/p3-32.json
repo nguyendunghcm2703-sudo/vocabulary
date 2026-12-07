@@ -75,7 +75,7 @@
     {
       "id": "w-neither",
       "word": "neither",
-      "pos": "det.",
+      "pos": "det./pron./adv.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-32",
@@ -315,7 +315,7 @@
     {
       "id": "w-normal",
       "word": "normal",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-32",
@@ -325,7 +325,7 @@
       },
       "phrase": {
         "en": "back to normal",
-        "vi": "trở lại bình thường"
+        "vi": "trở lại trạng thái bình thường"
       },
       "examples": [
         {
@@ -333,8 +333,8 @@
           "vi": "Thời tiết bình thường đối với thời điểm này trong năm."
         },
         {
-          "en": "It is normal to feel tired after a long journey.",
-          "vi": "Cảm thấy mệt sau một chuyến đi dài là điều bình thường."
+          "en": "After a few days, things were back to normal.",
+          "vi": "Sau vài ngày, mọi thứ đã trở lại bình thường."
         }
       ],
       "distractors": [
@@ -395,7 +395,7 @@
     {
       "id": "w-notice",
       "word": "notice",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-32",
@@ -404,8 +404,8 @@
         "def_en": "to see or become aware of someone or something"
       },
       "phrase": {
-        "en": "notice a difference",
-        "vi": "nhận thấy sự khác biệt"
+        "en": "put up a notice",
+        "vi": "treo một thông báo"
       },
       "examples": [
         {
@@ -413,8 +413,8 @@
           "vi": "Bạn có để ý tấm biển mới ở bên ngoài không?"
         },
         {
-          "en": "I noticed that the room was much warmer.",
-          "vi": "Tôi nhận thấy căn phòng ấm hơn nhiều."
+          "en": "The school put up a notice about the meeting.",
+          "vi": "Nhà trường đã dán thông báo về cuộc họp."
         }
       ],
       "distractors": [
@@ -595,7 +595,7 @@
     {
       "id": "w-offer",
       "word": "offer",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-32",
@@ -604,8 +604,8 @@
         "def_en": "to say that you are willing to give or do something for someone"
       },
       "phrase": {
-        "en": "offer help",
-        "vi": "đề nghị giúp đỡ"
+        "en": "a special offer",
+        "vi": "một ưu đãi đặc biệt"
       },
       "examples": [
         {
@@ -613,8 +613,8 @@
           "vi": "Người hàng xóm đề nghị mang giúp những chiếc hộp."
         },
         {
-          "en": "The hotel offers free breakfast.",
-          "vi": "Khách sạn cung cấp bữa sáng miễn phí."
+          "en": "The shop has a special offer this week.",
+          "vi": "Cửa hàng có ưu đãi đặc biệt trong tuần này."
         }
       ],
       "distractors": [
