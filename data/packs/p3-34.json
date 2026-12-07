@@ -58,9 +58,9 @@
         }
       ],
       "distractors": [
-        "for",
-        "during",
-        "under"
+        "each",
+        "every",
+        "by"
       ],
       "status": "draft",
       "icon": "📗",
@@ -98,9 +98,9 @@
         }
       ],
       "distractors": [
-        "half",
-        "double",
-        "fraction"
+        "percentage",
+        "proportion",
+        "ratio"
       ],
       "status": "draft",
       "icon": "📗",
@@ -258,9 +258,9 @@
         }
       ],
       "distractors": [
-        "appearance",
-        "height",
-        "address"
+        "character",
+        "temperament",
+        "nature"
       ],
       "status": "draft",
       "icon": "📗",
@@ -298,9 +298,9 @@
         }
       ],
       "distractors": [
-        "wild animal",
-        "farm",
-        "insect"
+        "companion animal",
+        "farm animal",
+        "wild animal"
       ],
       "status": "draft",
       "icon": "📗",
@@ -458,9 +458,9 @@
         }
       ],
       "distractors": [
-        "drop",
-        "lend",
-        "hide"
+        "choose",
+        "select",
+        "collect"
       ],
       "status": "draft",
       "icon": "📗",
@@ -658,9 +658,9 @@
         }
       ],
       "distractors": [
-        "tunnel",
-        "ticket",
-        "corridor"
+        "track",
+        "concourse",
+        "carriage"
       ],
       "status": "draft",
       "icon": "📗",
@@ -818,9 +818,9 @@
         }
       ],
       "distractors": [
-        "recycling",
-        "weather",
-        "wildlife"
+        "contamination",
+        "litter",
+        "waste"
       ],
       "status": "draft",
       "icon": "📗",
