@@ -1,19 +1,19 @@
 {
   "source": "The Oxford 3000 PDF supplied by the user",
-  "extraction_note": "Normalized source index of 3,000 distinct headwords extracted from the Oxford 3000 PDF supplied by the user. The combined entry 'a, an' is split into two searchable headwords. Repeated POS/CEFR rows for 'used to', 'it' and 'may' are merged while retaining all POS and CEFR tags. Source metadata only: learner definitions, translations, collocations, examples and practice content are authored separately.",
+  "extraction_note": "Normalized source index of 3,000 headword entries extracted from the Oxford 3000 PDF supplied by the user. The combined source entry 'a, an' is retained as one headword; the separate entries 'nuclear' and 'number' are preserved independently. Repeated POS/CEFR rows for 'used to', 'it' and 'may' are merged while retaining all POS and CEFR tags. Source metadata only: learner definitions, translations, collocations, examples and practice content are authored separately.",
   "row_count": 3000,
   "distinct_headwords": 3000,
   "records": [
     {
-      "word": "a",
+      "word": "a, an",
       "pos": [
         "indefinite article"
       ],
       "level": "A1",
+      "source_text": "a, an indefinite article A1",
       "levels": [
         "A1"
-      ],
-      "source_text": "a, an indefinite article A1"
+      ]
     },
     {
       "word": "abandon",
@@ -1174,17 +1174,6 @@
         "A2",
         "B2"
       ]
-    },
-    {
-      "word": "an",
-      "pos": [
-        "indefinite article"
-      ],
-      "level": "A1",
-      "levels": [
-        "A1"
-      ],
-      "source_text": "a, an indefinite article A1"
     },
     {
       "word": "analyse",
@@ -20122,17 +20111,25 @@
     {
       "word": "nuclear",
       "pos": [
-        "adj.",
-        "number",
+        "adj."
+      ],
+      "level": "B1",
+      "source_text": "nuclear adj. B1",
+      "levels": [
+        "B1"
+      ]
+    },
+    {
+      "word": "number",
+      "pos": [
         "n.",
         "v."
       ],
       "level": "A1",
-      "source_text": "nuclear adj. B1 number n. A1, v. A2",
+      "source_text": "number n. A1, v. A2",
       "levels": [
         "A1",
-        "A2",
-        "B1"
+        "A2"
       ]
     },
     {
