@@ -4142,7 +4142,8 @@
         "w-toe",
         "w-tongue",
         "w-total",
-        "w-totally"
+        "w-totally",
+        "w-trade"
       ],
       "theme": {
         "h": 210,
@@ -4152,6 +4153,6 @@
       "word_count": 20
     }
   ],
-  "total_words": 2313,
+  "total_words": 2314,
   "pack_count": 100
 }
