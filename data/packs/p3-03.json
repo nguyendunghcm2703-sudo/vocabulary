@@ -44,9 +44,9 @@
         }
       ],
       "distractors": [
-        "key",
-        "bag",
-        "box"
+        "park",
+        "field",
+        "yard"
       ],
       "status": "draft",
       "icon": "🌷",
@@ -85,12 +85,16 @@
         {
           "en": "Please key your details into the form.",
           "vi": "Vui lòng nhập thông tin của bạn vào biểu mẫu."
+        },
+        {
+          "en": "Trust is a key part of a good friendship.",
+          "vi": "Sự tin tưởng là một phần then chốt của tình bạn tốt."
         }
       ],
       "distractors": [
-        "garden",
-        "bag",
-        "weekend"
+        "lock",
+        "code",
+        "password"
       ],
       "status": "draft",
       "icon": "🔑",
@@ -128,9 +132,9 @@
         }
       ],
       "distractors": [
-        "garden",
-        "key",
-        "country"
+        "backpack",
+        "suitcase",
+        "box"
       ],
       "status": "draft",
       "icon": "👜",
@@ -168,9 +172,9 @@
         }
       ],
       "distractors": [
-        "garden",
-        "key",
-        "house"
+        "container",
+        "case",
+        "bag"
       ],
       "status": "draft",
       "icon": "📦",
@@ -208,9 +212,9 @@
         }
       ],
       "distractors": [
-        "garden",
-        "key",
-        "room"
+        "card",
+        "document",
+        "notebook"
       ],
       "status": "draft",
       "icon": "📄",
@@ -248,9 +252,9 @@
         }
       ],
       "distractors": [
-        "garden",
-        "key",
-        "park"
+        "pencil",
+        "marker",
+        "crayon"
       ],
       "status": "draft",
       "icon": "🖊️",
