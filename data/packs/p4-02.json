@@ -795,7 +795,7 @@
     {
       "id": "w-arrest",
       "word": "arrest",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-02",
@@ -815,6 +815,10 @@
         {
           "en": "Officers can arrest someone when there is legal reason.",
           "vi": "Các sĩ quan có thể bắt giữ một người khi có căn cứ pháp lý."
+        },
+        {
+          "en": "The police made an arrest yesterday.",
+          "vi": "Cảnh sát đã bắt giữ một người vào hôm qua."
         }
       ],
       "distractors": [
