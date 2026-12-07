@@ -1666,8 +1666,7 @@
       "title_vi": "Từ nền tảng và giao tiếp hằng ngày",
       "title_en": "Core Words & Everyday Communication",
       "words": [
-        "w-a",
-        "w-an",
+        "w-a-an",
         "w-beer",
         "w-die",
         "w-diet",
@@ -1692,7 +1691,7 @@
         "e": "📘"
       },
       "file": "packs/p2-48.json",
-      "word_count": 20
+      "word_count": 19
     },
     {
       "id": "p2-49",
@@ -1734,7 +1733,7 @@
       "title_vi": "Bản thân và thế giới xung quanh",
       "title_en": "People & The World Around Us",
       "words": [
-        "w-nuclear",
+        "w-number",
         "w-young",
         "w-your",
         "w-yourself"
@@ -4007,14 +4006,15 @@
         "w-seed",
         "w-sensible",
         "w-seriously",
-        "w-setting"
+        "w-setting",
+        "w-nuclear"
       ],
       "theme": {
         "h": 260,
         "e": "📘"
       },
       "file": "packs/p4-27.json",
-      "word_count": 20
+      "word_count": 21
     },
     {
       "id": "p4-28",
