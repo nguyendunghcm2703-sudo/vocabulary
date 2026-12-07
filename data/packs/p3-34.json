@@ -75,7 +75,7 @@
     {
       "id": "w-percent",
       "word": "per cent",
-      "pos": "n.",
+      "pos": "n./adj./adv.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-34",
@@ -93,8 +93,8 @@
           "vi": "Giá đã tăng năm phần trăm."
         },
         {
-          "en": "Only 20 per cent of the class was absent.",
-          "vi": "Chỉ có 20 phần trăm lớp học vắng mặt."
+          "en": "The company announced a 10 per cent increase in sales.",
+          "vi": "Công ty công bố doanh số tăng 10 phần trăm."
         }
       ],
       "distractors": [
@@ -435,7 +435,7 @@
     {
       "id": "w-pick",
       "word": "pick",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-34",
@@ -444,8 +444,8 @@
         "def_en": "to choose or take something from a group or place"
       },
       "phrase": {
-        "en": "pick a number",
-        "vi": "chọn một con số"
+        "en": "pick of the day",
+        "vi": "lựa chọn trong ngày"
       },
       "examples": [
         {
@@ -453,8 +453,8 @@
           "vi": "Vui lòng chọn một câu trả lời."
         },
         {
-          "en": "I picked a book from the shelf.",
-          "vi": "Tôi lấy một quyển sách từ trên kệ."
+          "en": "The blue one is my first pick.",
+          "vi": "Chiếc màu xanh là lựa chọn hàng đầu của tôi."
         }
       ],
       "distractors": [
@@ -555,7 +555,7 @@
     {
       "id": "w-plastic",
       "word": "plastic",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-34",
@@ -570,11 +570,11 @@
       "examples": [
         {
           "en": "Please put the plastic bottles in this box.",
-          "vi": "Vui lòng đặt các chai nhựa vào chiếc hộp này."
+          "vi": "Vui lòng đặt những chai nhựa vào chiếc hộp này."
         },
         {
-          "en": "This chair is made of plastic.",
-          "vi": "Chiếc ghế này được làm bằng nhựa."
+          "en": "We need a plastic bag for these things.",
+          "vi": "Chúng tôi cần một chiếc túi nhựa để đựng những thứ này."
         }
       ],
       "distractors": [
