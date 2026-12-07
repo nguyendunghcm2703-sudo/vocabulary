@@ -35,7 +35,7 @@
     {
       "id": "w-support",
       "word": "support",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "sense": {
         "vi": "ủng hộ; hỗ trợ",
@@ -53,6 +53,10 @@
         {
           "en": "The teacher supported us during the project.",
           "vi": "Giáo viên đã hỗ trợ chúng tôi trong suốt dự án."
+        },
+        {
+          "en": "The project received strong support from local people.",
+          "vi": "Dự án nhận được sự ủng hộ mạnh mẽ từ người dân địa phương."
         }
       ],
       "distractors": [
@@ -115,7 +119,7 @@
     {
       "id": "w-surprise",
       "word": "surprise",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "sense": {
         "vi": "sự ngạc nhiên; điều bất ngờ",
@@ -133,6 +137,10 @@
         {
           "en": "We have a surprise for your birthday.",
           "vi": "Chúng tôi có một điều bất ngờ dành cho sinh nhật bạn."
+        },
+        {
+          "en": "The news surprised everyone in the room.",
+          "vi": "Tin tức đó khiến mọi người trong phòng ngạc nhiên."
         }
       ],
       "distractors": [
@@ -235,7 +243,7 @@
     {
       "id": "w-survey",
       "word": "survey",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "sense": {
         "vi": "cuộc khảo sát",
@@ -253,6 +261,10 @@
         {
           "en": "The survey asked people about their free-time activities.",
           "vi": "Cuộc khảo sát hỏi mọi người về các hoạt động lúc rảnh rỗi."
+        },
+        {
+          "en": "The team surveyed local residents about transport.",
+          "vi": "Nhóm đã khảo sát cư dân địa phương về giao thông."
         }
       ],
       "distractors": [
@@ -275,7 +287,7 @@
     {
       "id": "w-sweet",
       "word": "sweet",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "A2",
       "sense": {
         "vi": "ngọt; có vị đường",
@@ -293,6 +305,10 @@
         {
           "en": "Mangoes are usually sweet when they are ripe.",
           "vi": "Xoài thường ngọt khi chín."
+        },
+        {
+          "en": "Would you like a sweet after dinner?",
+          "vi": "Bạn có muốn ăn một món ngọt sau bữa tối không?"
         }
       ],
       "distractors": [
@@ -435,7 +451,7 @@
     {
       "id": "w-target",
       "word": "target",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "sense": {
         "vi": "mục tiêu",
@@ -453,6 +469,10 @@
         {
           "en": "She reached her target after months of practice.",
           "vi": "Cô ấy đã đạt mục tiêu sau nhiều tháng luyện tập."
+        },
+        {
+          "en": "The campaign targets young readers.",
+          "vi": "Chiến dịch hướng đến độc giả trẻ."
         }
       ],
       "distractors": [
@@ -515,7 +535,7 @@
     {
       "id": "w-taste",
       "word": "taste",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "sense": {
         "vi": "vị; hương vị",
@@ -533,6 +553,10 @@
         {
           "en": "I like the taste of fresh oranges.",
           "vi": "Tôi thích vị của cam tươi."
+        },
+        {
+          "en": "Taste the soup before you add more salt.",
+          "vi": "Hãy nếm súp trước khi cho thêm muối."
         }
       ],
       "distractors": [
@@ -715,7 +739,7 @@
     {
       "id": "w-term",
       "word": "term",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "sense": {
         "vi": "thuật ngữ; học kỳ",
@@ -733,6 +757,10 @@
         {
           "en": "What does this term mean in English?",
           "vi": "Thuật ngữ này có nghĩa gì trong tiếng Anh?"
+        },
+        {
+          "en": "The agreement is due to terminate at the end of June.",
+          "vi": "Thỏa thuận dự kiến chấm dứt vào cuối tháng Sáu."
         }
       ],
       "distractors": [
