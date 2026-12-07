@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-37",
+    "dot": 3,
+    "title_vi": "Thông tin, học tập và môi trường",
+    "title_en": "Information, Learning & Environment",
+    "words": [
+      "w-reach",
+      "w-react",
+      "w-realize",
+      "w-receive",
+      "w-recent",
+      "w-recently",
+      "w-reception",
+      "w-recipe",
+      "w-recognize",
+      "w-recommend",
+      "w-record",
+      "w-recording",
+      "w-recycle",
+      "w-reduce",
+      "w-refer",
+      "w-refuse",
+      "w-region",
+      "w-regular",
+      "w-relationship",
+      "w-remove"
+    ],
+    "theme": {
+      "h": 155,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-reach",
+      "word": "reach",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-37",
+      "sense": {
+        "vi": "đến; đạt tới",
+        "def_en": "to arrive at a place or succeed in getting to a particular level"
+      },
+      "phrase": {
+        "en": "reach an agreement",
+        "vi": "đạt được thỏa thuận"
+      },
+      "examples": [
+        {
+          "en": "We reached the station just before noon.",
+          "vi": "Chúng tôi đến nhà ga ngay trước buổi trưa."
+        },
+        {
+          "en": "She worked hard to reach her goal.",
+          "vi": "Cô ấy đã nỗ lực để đạt được mục tiêu."
+        }
+      ],
+      "distractors": [
+        "leave",
+        "miss",
+        "avoid"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "reach",
+      "topics": [
+        "p3-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-react",
+      "word": "react",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-37",
+      "sense": {
+        "vi": "phản ứng",
+        "def_en": "to behave or feel in a particular way because of something that happens"
+      },
+      "phrase": {
+        "en": "react quickly",
+        "vi": "phản ứng nhanh"
+      },
+      "examples": [
+        {
+          "en": "How did your friends react to the news?",
+          "vi": "Bạn bè của bạn phản ứng thế nào với tin đó?"
+        },
+        {
+          "en": "He reacted calmly to the problem.",
+          "vi": "Anh ấy bình tĩnh phản ứng trước vấn đề."
+        }
+      ],
+      "distractors": [
+        "ignore",
+        "repeat",
+        "prepare"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "react",
+      "topics": [
+        "p3-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-realize",
+      "word": "realize",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-37",
+      "sense": {
+        "vi": "nhận ra; nhận thức được",
+        "def_en": "to understand or become aware of something"
+      },
+      "phrase": {
+        "en": "realize a mistake",
+        "vi": "nhận ra một lỗi sai"
+      },
+      "examples": [
+        {
+          "en": "I didn't realize the shop was closed.",
+          "vi": "Tôi không nhận ra cửa hàng đã đóng cửa."
+        },
+        {
+          "en": "She realized that she had the wrong address.",
+          "vi": "Cô ấy nhận ra mình có địa chỉ sai."
+        }
+      ],
+      "distractors": [
+        "forget",
+        "promise",
+        "explain"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "realize",
+      "topics": [
+        "p3-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-receive",
+      "word": "receive",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-37",
+      "sense": {
+        "vi": "nhận; tiếp nhận",
+        "def_en": "to get something that someone gives or sends you"
+      },
+      "phrase": {
+        "en": "receive a message",
+        "vi": "nhận tin nhắn"
+      },
+      "examples": [
+        {
+          "en": "Did you receive my email?",
+          "vi": "Bạn đã nhận được email của tôi chưa?"
+        },
+        {
+          "en": "We received a warm welcome at the school.",
+          "vi": "Chúng tôi nhận được sự chào đón nồng nhiệt tại trường."
+        }
+      ],
+      "distractors": [
+        "send",
+        "offer",
+        "refuse"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "receive",
+      "topics": [
+        "p3-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-recent",
+      "word": "recent",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-37",
+      "sense": {
+        "vi": "gần đây; mới xảy ra",
+        "def_en": "happening or starting not long ago"
+      },
+      "phrase": {
+        "en": "recent changes",
+        "vi": "những thay đổi gần đây"
+      },
+      "examples": [
+        {
+          "en": "Have there been any recent changes?",
+          "vi": "Gần đây có thay đổi nào không?"
+        },
+        {
+          "en": "I read a recent article about the city.",
+          "vi": "Tôi đã đọc một bài báo gần đây về thành phố."
+        }
+      ],
+      "distractors": [
+        "ancient",
+        "usual",
+        "future"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "recent",
+      "topics": [
+        "p3-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-recently",
+      "word": "recently",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-37",
+      "sense": {
+        "vi": "gần đây; mới đây",
+        "def_en": "not long ago"
+      },
+      "phrase": {
+        "en": "recently opened",
+        "vi": "mới khai trương gần đây"
+      },
+      "examples": [
+        {
+          "en": "The café has recently opened.",
+          "vi": "Quán cà phê mới khai trương gần đây."
+        },
+        {
+          "en": "Have you seen him recently?",
+          "vi": "Gần đây bạn có gặp anh ấy không?"
+        }
+      ],
+      "distractors": [
+        "soon",
+        "usually",
+        "already"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "recently",
+      "topics": [
+        "p3-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-reception",
+      "word": "reception",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-37",
+      "sense": {
+        "vi": "quầy lễ tân; sự tiếp đón",
+        "def_en": "the place where visitors go first in a hotel or office"
+      },
+      "phrase": {
+        "en": "at reception",
+        "vi": "tại quầy lễ tân"
+      },
+      "examples": [
+        {
+          "en": "Please leave your key at reception.",
+          "vi": "Vui lòng để chìa khóa tại quầy lễ tân."
+        },
+        {
+          "en": "The receptionist is waiting at the front desk.",
+          "vi": "Nhân viên lễ tân đang đợi ở quầy phía trước."
+        }
+      ],
+      "distractors": [
+        "kitchen",
+        "platform",
+        "entrance"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "reception",
+      "topics": [
+        "p3-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-recipe",
+      "word": "recipe",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-37",
+      "sense": {
+        "vi": "công thức nấu ăn",
+        "def_en": "a set of instructions for preparing a particular dish"
+      },
+      "phrase": {
+        "en": "a simple recipe",
+        "vi": "một công thức đơn giản"
+      },
+      "examples": [
+        {
+          "en": "This recipe is easy to follow.",
+          "vi": "Công thức này rất dễ làm theo."
+        },
+        {
+          "en": "My father gave me his recipe for tomato soup.",
+          "vi": "Bố tôi đã đưa tôi công thức nấu súp cà chua của ông."
+        }
+      ],
+      "distractors": [
+        "menu",
+        "ingredient",
+        "plate"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "recipe",
+      "topics": [
+        "p3-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-recognize",
+      "word": "recognize",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-37",
+      "sense": {
+        "vi": "nhận ra; nhận diện",
+        "def_en": "to know someone or something because you have seen or heard them before"
+      },
+      "phrase": {
+        "en": "recognize a face",
+        "vi": "nhận ra một khuôn mặt"
+      },
+      "examples": [
+        {
+          "en": "I didn't recognize him with his new glasses.",
+          "vi": "Tôi không nhận ra anh ấy khi anh ấy đeo kính mới."
+        },
+        {
+          "en": "Do you recognize this song?",
+          "vi": "Bạn có nhận ra bài hát này không?"
+        }
+      ],
+      "distractors": [
+        "forget",
+        "discover",
+        "introduce"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "recognize",
+      "topics": [
+        "p3-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-recommend",
+      "word": "recommend",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-37",
+      "sense": {
+        "vi": "giới thiệu; khuyên dùng",
+        "def_en": "to suggest that someone or something is good or suitable"
+      },
+      "phrase": {
+        "en": "recommend a book",
+        "vi": "giới thiệu một cuốn sách"
+      },
+      "examples": [
+        {
+          "en": "Can you recommend a good film?",
+          "vi": "Bạn có thể giới thiệu một bộ phim hay không?"
+        },
+        {
+          "en": "The teacher recommended this dictionary.",
+          "vi": "Giáo viên đã giới thiệu cuốn từ điển này."
+        }
+      ],
+      "distractors": [
+        "refuse",
+        "warn",
+        "avoid"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "recommend",
+      "topics": [
+        "p3-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-record",
+      "word": "record",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-37",
+      "sense": {
+        "vi": "bản ghi; hồ sơ",
+        "def_en": "information kept in written or electronic form"
+      },
+      "phrase": {
+        "en": "keep a record",
+        "vi": "lưu hồ sơ"
+      },
+      "examples": [
+        {
+          "en": "The school keeps a record of each student's progress.",
+          "vi": "Trường lưu hồ sơ về sự tiến bộ của mỗi học sinh."
+        },
+        {
+          "en": "I found the old record in a box.",
+          "vi": "Tôi tìm thấy bản ghi cũ trong một chiếc hộp."
+        }
+      ],
+      "distractors": [
+        "message",
+        "recipe",
+        "ticket"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "record",
+      "topics": [
+        "p3-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-recording",
+      "word": "recording",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-37",
+      "sense": {
+        "vi": "bản ghi âm; bản thu",
+        "def_en": "sound or images that have been saved so they can be played again"
+      },
+      "phrase": {
+        "en": "make a recording",
+        "vi": "thực hiện bản ghi âm"
+      },
+      "examples": [
+        {
+          "en": "I listened to a recording of the lesson.",
+          "vi": "Tôi đã nghe bản ghi âm của bài học."
+        },
+        {
+          "en": "The recording was clear and easy to understand.",
+          "vi": "Bản ghi âm rõ ràng và dễ hiểu."
+        }
+      ],
+      "distractors": [
+        "broadcast",
+        "conversation",
+        "performance"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "recording",
+      "topics": [
+        "p3-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-recycle",
+      "word": "recycle",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-37",
+      "sense": {
+        "vi": "tái chế",
+        "def_en": "to treat used materials so they can be used again"
+      },
+      "phrase": {
+        "en": "recycle paper",
+        "vi": "tái chế giấy"
+      },
+      "examples": [
+        {
+          "en": "Our school asks students to recycle paper.",
+          "vi": "Trường chúng tôi yêu cầu học sinh tái chế giấy."
+        },
+        {
+          "en": "These bottles can be recycled.",
+          "vi": "Những chai này có thể được tái chế."
+        }
+      ],
+      "distractors": [
+        "waste",
+        "repair",
+        "replace"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "recycle",
+      "topics": [
+        "p3-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-reduce",
+      "word": "reduce",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-37",
+      "sense": {
+        "vi": "giảm; làm giảm",
+        "def_en": "to make something smaller or less in amount, size, or number"
+      },
+      "phrase": {
+        "en": "reduce costs",
+        "vi": "giảm chi phí"
+      },
+      "examples": [
+        {
+          "en": "We need to reduce the amount of plastic we use.",
+          "vi": "Chúng ta cần giảm lượng nhựa sử dụng."
+        },
+        {
+          "en": "Walking can help reduce traffic in the city.",
+          "vi": "Đi bộ có thể giúp giảm ùn tắc giao thông trong thành phố."
+        }
+      ],
+      "distractors": [
+        "increase",
+        "collect",
+        "measure"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "reduce",
+      "topics": [
+        "p3-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-refer",
+      "word": "refer",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-37",
+      "sense": {
+        "vi": "đề cập; tham chiếu",
+        "def_en": "to mention or direct someone to something for information"
+      },
+      "phrase": {
+        "en": "refer to a map",
+        "vi": "tham khảo bản đồ"
+      },
+      "examples": [
+        {
+          "en": "Please refer to the map on page ten.",
+          "vi": "Vui lòng xem bản đồ ở trang mười."
+        },
+        {
+          "en": "The teacher referred to an earlier lesson.",
+          "vi": "Giáo viên nhắc đến một bài học trước đó."
+        }
+      ],
+      "distractors": [
+        "remove",
+        "repeat",
+        "describe"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "refer",
+      "topics": [
+        "p3-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-refuse",
+      "word": "refuse",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-37",
+      "sense": {
+        "vi": "từ chối",
+        "def_en": "to say that you will not do or accept something"
+      },
+      "phrase": {
+        "en": "refuse an offer",
+        "vi": "từ chối một lời đề nghị"
+      },
+      "examples": [
+        {
+          "en": "He refused to answer the question.",
+          "vi": "Anh ấy từ chối trả lời câu hỏi."
+        },
+        {
+          "en": "She refused the invitation politely.",
+          "vi": "Cô ấy lịch sự từ chối lời mời."
+        }
+      ],
+      "distractors": [
+        "accept",
+        "allow",
+        "invite"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "refuse",
+      "topics": [
+        "p3-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-region",
+      "word": "region",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-37",
+      "sense": {
+        "vi": "khu vực; vùng miền",
+        "def_en": "a particular area of a country or the world"
+      },
+      "phrase": {
+        "en": "a mountain region",
+        "vi": "vùng núi"
+      },
+      "examples": [
+        {
+          "en": "This region is famous for its beautiful beaches.",
+          "vi": "Vùng này nổi tiếng với những bãi biển đẹp."
+        },
+        {
+          "en": "The northern region is usually cooler.",
+          "vi": "Khu vực phía bắc thường mát hơn."
+        }
+      ],
+      "distractors": [
+        "direction",
+        "border",
+        "village"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "region",
+      "topics": [
+        "p3-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-regular",
+      "word": "regular",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-37",
+      "sense": {
+        "vi": "đều đặn; thường xuyên",
+        "def_en": "happening or done often, usually at the same time"
+      },
+      "phrase": {
+        "en": "regular exercise",
+        "vi": "tập thể dục đều đặn"
+      },
+      "examples": [
+        {
+          "en": "Regular practice helps you improve.",
+          "vi": "Luyện tập đều đặn giúp bạn tiến bộ."
+        },
+        {
+          "en": "We have regular meetings on Mondays.",
+          "vi": "Chúng tôi có các cuộc họp định kỳ vào thứ Hai."
+        }
+      ],
+      "distractors": [
+        "rare",
+        "sudden",
+        "special"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "regular",
+      "topics": [
+        "p3-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-relationship",
+      "word": "relationship",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-37",
+      "sense": {
+        "vi": "mối quan hệ",
+        "def_en": "the way two or more people or things are connected"
+      },
+      "phrase": {
+        "en": "a close relationship",
+        "vi": "mối quan hệ thân thiết"
+      },
+      "examples": [
+        {
+          "en": "They have a good relationship with their neighbours.",
+          "vi": "Họ có mối quan hệ tốt với hàng xóm."
+        },
+        {
+          "en": "The relationship between the two ideas is clear.",
+          "vi": "Mối liên hệ giữa hai ý tưởng rất rõ ràng."
+        }
+      ],
+      "distractors": [
+        "distance",
+        "argument",
+        "difference"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "relationship",
+      "topics": [
+        "p3-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-remove",
+      "word": "remove",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-37",
+      "sense": {
+        "vi": "loại bỏ; di chuyển khỏi",
+        "def_en": "to take something away from a place"
+      },
+      "phrase": {
+        "en": "remove a label",
+        "vi": "gỡ nhãn"
+      },
+      "examples": [
+        {
+          "en": "Please remove your shoes before entering.",
+          "vi": "Vui lòng cởi giày trước khi vào."
+        },
+        {
+          "en": "You can remove the old file from the folder.",
+          "vi": "Bạn có thể xóa tệp cũ khỏi thư mục."
+        }
+      ],
+      "distractors": [
+        "add",
+        "include",
+        "replace"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "remove",
+      "topics": [
+        "p3-37"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
