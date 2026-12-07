@@ -515,7 +515,7 @@
     {
       "id": "w-contact",
       "word": "contact",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-07",
@@ -535,6 +535,10 @@
         {
           "en": "I have a contact at the local office.",
           "vi": "Tôi có một người quen liên hệ ở văn phòng địa phương."
+        },
+        {
+          "en": "Please contact me by email.",
+          "vi": "Vui lòng liên hệ với tôi qua email."
         }
       ],
       "distractors": [
@@ -675,7 +679,7 @@
     {
       "id": "w-contrast",
       "word": "contrast",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-07",
@@ -695,6 +699,10 @@
         {
           "en": "In contrast, the second plan is much cheaper.",
           "vi": "Ngược lại, kế hoạch thứ hai rẻ hơn nhiều."
+        },
+        {
+          "en": "The white walls contrast with the dark floor.",
+          "vi": "Những bức tường trắng tương phản với sàn nhà tối màu."
         }
       ],
       "distractors": [
