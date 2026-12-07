@@ -249,8 +249,8 @@
       },
       "examples": [
         {
-          "en": "This food has too much fat.",
-          "vi": "Món ăn này có quá nhiều chất béo."
+          "en": "A fat orange cat was sleeping on the sofa.",
+          "vi": "Một chú mèo cam mập đang ngủ trên ghế sofa."
         },
         {
           "en": "Would you like low-fat yoghurt?",
@@ -573,8 +573,8 @@
           "vi": "Có mười bốn học sinh trong phòng."
         },
         {
-          "en": "The shop opens at fourteen hundred hours.",
-          "vi": "Cửa hàng mở cửa lúc 14 giờ."
+          "en": "My cousin is fourteen years old.",
+          "vi": "Em họ tôi mười bốn tuổi."
         }
       ],
       "distractors": [
