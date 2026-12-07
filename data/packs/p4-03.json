@@ -521,7 +521,7 @@
       "pack": "p4-03",
       "sense": {
         "vi": "sự cân bằng",
-        "def_en": "a situation in which different things are equal or in the correct proportions"
+        "def_en": "a state in which things are equal or in the right proportions; to keep something steady or put it in an equal position"
       },
       "phrase": {
         "en": "work-life balance",
@@ -541,8 +541,8 @@
           "vi": "Cô ấy giữ quyển sách thăng bằng trên đầu."
         },
         {
-          "en": "She balanced the book on her head.",
-          "vi": "Cô ấy giữ quyển sách thăng bằng trên đầu."
+          "en": "She balanced the book carefully on her head.",
+          "vi": "Cô ấy cẩn thận giữ quyển sách thăng bằng trên đầu."
         }
       ],
       "distractors": [
@@ -569,7 +569,7 @@
       "pack": "p4-03",
       "sense": {
         "vi": "cấm; không cho phép",
-        "def_en": "to officially say that something must not be done"
+        "def_en": "to officially say that something is not allowed; an official rule that says something is not allowed"
       },
       "phrase": {
         "en": "ban plastic bags",
@@ -589,8 +589,8 @@
           "vi": "Thành phố ban hành lệnh cấm túi nhựa."
         },
         {
-          "en": "The city introduced a ban on plastic bags.",
-          "vi": "Thành phố ban hành lệnh cấm túi nhựa."
+          "en": "There is a ban on smoking inside the building.",
+          "vi": "Có lệnh cấm hút thuốc bên trong tòa nhà."
         }
       ],
       "distractors": [
@@ -617,7 +617,7 @@
       "pack": "p4-03",
       "sense": {
         "vi": "cơ sở; nền tảng",
-        "def_en": "the main part or starting point on which something is built"
+        "def_en": "the main part or starting point on which something is built; to use something as the main support or starting point for an idea or decision"
       },
       "phrase": {
         "en": "a solid base",
@@ -637,8 +637,8 @@
           "vi": "Bộ phim dựa trên một câu chuyện có thật."
         },
         {
-          "en": "The film is based on a true story.",
-          "vi": "Bộ phim dựa trên một câu chuyện có thật."
+          "en": "The company is based in Ho Chi Minh City.",
+          "vi": "Công ty đặt trụ sở tại Thành phố Hồ Chí Minh."
         }
       ],
       "distractors": [
@@ -785,7 +785,7 @@
       "pack": "p4-03",
       "sense": {
         "vi": "trận chiến; cuộc đấu tranh",
-        "def_en": "a fight between opposing groups, or a difficult struggle"
+        "def_en": "a fight between opposing groups, or a difficult struggle; to try hard to deal with a problem"
       },
       "phrase": {
         "en": "a long battle",
@@ -805,8 +805,8 @@
           "vi": "Hai đội cạnh tranh quyết liệt để giành vị trí đầu tiên."
         },
         {
-          "en": "The two teams battled for first place.",
-          "vi": "Hai đội cạnh tranh quyết liệt để giành vị trí đầu tiên."
+          "en": "The two countries fought a long battle over the border.",
+          "vi": "Hai quốc gia đã trải qua một cuộc chiến kéo dài vì vấn đề biên giới."
         }
       ],
       "distractors": [
@@ -833,7 +833,7 @@
       "pack": "p4-03",
       "sense": {
         "vi": "đánh bại; thắng",
-        "def_en": "to defeat someone in a game or competition"
+        "def_en": "to defeat someone in a game or competition; a regular sound or movement, especially in music or the heart"
       },
       "phrase": {
         "en": "beat a team",
@@ -849,8 +849,8 @@
           "vi": "Cô ấy vượt qua thành tích cá nhân của mình trong cuộc đua."
         },
         {
-          "en": "They won after a close-fought beat.",
-          "vi": "Họ giành chiến thắng sau một trận đấu sít sao."
+          "en": "The song has a strong beat that makes people want to dance.",
+          "vi": "Bài hát có nhịp điệu mạnh mẽ khiến mọi người muốn nhảy."
         },
         {
           "en": "They beat their rivals in the final.",
