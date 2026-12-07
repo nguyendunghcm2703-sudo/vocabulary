@@ -649,8 +649,8 @@
       },
       "examples": [
         {
-          "en": "The task was difficult, but interesting indeed.",
-          "vi": "Nhiệm vụ khó, nhưng quả thực rất thú vị."
+          "en": "The task was indeed difficult but interesting.",
+          "vi": "Nhiệm vụ này quả thực khó nhưng thú vị."
         },
         {
           "en": "She is indeed one of the most helpful people here.",
