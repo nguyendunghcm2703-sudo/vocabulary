@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-44",
+    "dot": 3,
+    "title_vi": "Hỗ trợ, công nghệ và mục tiêu",
+    "title_en": "Support, Technology & Goals",
+    "words": [
+      "w-support",
+      "w-suppose",
+      "w-surprise",
+      "w-surprised",
+      "w-surprising",
+      "w-survey",
+      "w-sweet",
+      "w-symbol",
+      "w-system",
+      "w-tablet",
+      "w-target",
+      "w-task",
+      "w-taste",
+      "w-teaching",
+      "w-technology",
+      "w-teenage",
+      "w-temperature",
+      "w-term",
+      "w-themselves",
+      "w-thick"
+    ],
+    "theme": {
+      "h": 185,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-support",
+      "word": "support",
+      "pos": "v.",
+      "level": "A2",
+      "sense": {
+        "vi": "ủng hộ; hỗ trợ",
+        "def_en": "to help someone or something by giving what is needed"
+      },
+      "phrase": {
+        "en": "support a friend",
+        "vi": "ủng hộ một người bạn"
+      },
+      "examples": [
+        {
+          "en": "help",
+          "vi": "oppose"
+        },
+        {
+          "en": "ignore"
+        }
+      ],
+      "distractors": [
+        "My family always supports my plans.",
+        "Gia đình tôi luôn ủng hộ những kế hoạch của tôi.",
+        "The teacher supported us during the project.",
+        "Giáo viên đã hỗ trợ chúng tôi trong suốt dự án."
+      ],
+      "dot": 3,
+      "pack": "p3-44",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "support",
+      "topics": [
+        "p3-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-suppose",
+      "word": "suppose",
+      "pos": "v.",
+      "level": "A2",
+      "sense": {
+        "vi": "cho rằng; giả sử",
+        "def_en": "to think or believe that something is probably true"
+      },
+      "phrase": {
+        "en": "I suppose so",
+        "vi": "Tôi nghĩ là vậy"
+      },
+      "examples": [
+        {
+          "en": "know",
+          "vi": "prove"
+        },
+        {
+          "en": "deny"
+        }
+      ],
+      "distractors": [
+        "I suppose the shop is still open.",
+        "Tôi nghĩ cửa hàng vẫn còn mở.",
+        "What do you suppose will happen next?",
+        "Bạn nghĩ điều gì sẽ xảy ra tiếp theo?"
+      ],
+      "dot": 3,
+      "pack": "p3-44",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "suppose",
+      "topics": [
+        "p3-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-surprise",
+      "word": "surprise",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "sự ngạc nhiên; điều bất ngờ",
+        "def_en": "an unexpected event or fact that makes you feel surprised"
+      },
+      "phrase": {
+        "en": "a big surprise",
+        "vi": "một bất ngờ lớn"
+      },
+      "examples": [
+        {
+          "en": "plan",
+          "vi": "habit"
+        },
+        {
+          "en": "warning"
+        }
+      ],
+      "distractors": [
+        "Her visit was a lovely surprise.",
+        "Chuyến thăm của cô ấy là một bất ngờ thú vị.",
+        "We have a surprise for your birthday.",
+        "Chúng tôi có một điều bất ngờ dành cho sinh nhật của bạn."
+      ],
+      "dot": 3,
+      "pack": "p3-44",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "surprise",
+      "topics": [
+        "p3-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-surprised",
+      "word": "surprised",
+      "pos": "adj.",
+      "level": "A2",
+      "sense": {
+        "vi": "ngạc nhiên",
+        "def_en": "feeling that something is unexpected"
+      },
+      "phrase": {
+        "en": "be surprised at something",
+        "vi": "ngạc nhiên về điều gì"
+      },
+      "examples": [
+        {
+          "en": "bored",
+          "vi": "certain"
+        },
+        {
+          "en": "relaxed"
+        }
+      ],
+      "distractors": [
+        "I was surprised at how quickly he learned.",
+        "Tôi ngạc nhiên vì anh ấy học nhanh đến thế.",
+        "She looked surprised when I arrived.",
+        "Cô ấy trông có vẻ ngạc nhiên khi tôi đến."
+      ],
+      "dot": 3,
+      "pack": "p3-44",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "surprised",
+      "topics": [
+        "p3-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-surprising",
+      "word": "surprising",
+      "pos": "adj.",
+      "level": "A2",
+      "sense": {
+        "vi": "đáng ngạc nhiên",
+        "def_en": "unexpected and causing surprise"
+      },
+      "phrase": {
+        "en": "a surprising result",
+        "vi": "một kết quả đáng ngạc nhiên"
+      },
+      "examples": [
+        {
+          "en": "usual",
+          "vi": "boring"
+        },
+        {
+          "en": "clear"
+        }
+      ],
+      "distractors": [
+        "The result was surprising to everyone.",
+        "Kết quả khiến mọi người đều ngạc nhiên.",
+        "It is surprising how much you can learn in a week.",
+        "Thật đáng ngạc nhiên khi bạn có thể học được nhiều đến vậy trong một tuần."
+      ],
+      "dot": 3,
+      "pack": "p3-44",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "surprising",
+      "topics": [
+        "p3-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-survey",
+      "word": "survey",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "cuộc khảo sát",
+        "def_en": "a set of questions used to find out what people think or do"
+      },
+      "phrase": {
+        "en": "do a survey",
+        "vi": "tiến hành khảo sát"
+      },
+      "examples": [
+        {
+          "en": "lesson",
+          "vi": "journey"
+        },
+        {
+          "en": "performance"
+        }
+      ],
+      "distractors": [
+        "We did a survey about public transport.",
+        "Chúng tôi đã thực hiện một cuộc khảo sát về giao thông công cộng.",
+        "The survey asked people about their free-time activities.",
+        "Cuộc khảo sát hỏi mọi người về các hoạt động lúc rảnh rỗi."
+      ],
+      "dot": 3,
+      "pack": "p3-44",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "survey",
+      "topics": [
+        "p3-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sweet",
+      "word": "sweet",
+      "pos": "adj.",
+      "level": "A2",
+      "sense": {
+        "vi": "ngọt; có vị đường",
+        "def_en": "having a taste like sugar"
+      },
+      "phrase": {
+        "en": "sweet fruit",
+        "vi": "trái cây ngọt"
+      },
+      "examples": [
+        {
+          "en": "bitter",
+          "vi": "salty"
+        },
+        {
+          "en": "sour"
+        }
+      ],
+      "distractors": [
+        "This tea is too sweet for me.",
+        "Trà này quá ngọt đối với tôi.",
+        "Mangoes are usually sweet when they are ripe.",
+        "Xoài thường ngọt khi chín."
+      ],
+      "dot": 3,
+      "pack": "p3-44",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "sweet",
+      "topics": [
+        "p3-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-symbol",
+      "word": "symbol",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "biểu tượng; ký hiệu",
+        "def_en": "a picture or sign that represents an idea or something else"
+      },
+      "phrase": {
+        "en": "a national symbol",
+        "vi": "biểu tượng quốc gia"
+      },
+      "examples": [
+        {
+          "en": "sound",
+          "vi": "number"
+        },
+        {
+          "en": "message"
+        }
+      ],
+      "distractors": [
+        "A heart is a symbol of love.",
+        "Trái tim là biểu tượng của tình yêu.",
+        "The flag is an important national symbol.",
+        "Lá cờ là một biểu tượng quốc gia quan trọng."
+      ],
+      "dot": 3,
+      "pack": "p3-44",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "symbol",
+      "topics": [
+        "p3-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-system",
+      "word": "system",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "hệ thống",
+        "def_en": "a group of connected parts that work together"
+      },
+      "phrase": {
+        "en": "a computer system",
+        "vi": "hệ thống máy tính"
+      },
+      "examples": [
+        {
+          "en": "detail",
+          "vi": "choice"
+        },
+        {
+          "en": "surface"
+        }
+      ],
+      "distractors": [
+        "The school has a new computer system.",
+        "Trường học có một hệ thống máy tính mới.",
+        "Our booking system is easy to use.",
+        "Hệ thống đặt chỗ của chúng tôi rất dễ sử dụng."
+      ],
+      "dot": 3,
+      "pack": "p3-44",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "system",
+      "topics": [
+        "p3-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tablet",
+      "word": "tablet",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "máy tính bảng",
+        "def_en": "a small portable computer with a screen that you touch"
+      },
+      "phrase": {
+        "en": "use a tablet",
+        "vi": "sử dụng máy tính bảng"
+      },
+      "examples": [
+        {
+          "en": "keyboard",
+          "vi": "printer"
+        },
+        {
+          "en": "camera"
+        }
+      ],
+      "distractors": [
+        "I read the news on my tablet.",
+        "Tôi đọc tin tức trên máy tính bảng.",
+        "The children use a tablet for their lessons.",
+        "Bọn trẻ sử dụng máy tính bảng cho các bài học."
+      ],
+      "dot": 3,
+      "pack": "p3-44",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "tablet",
+      "topics": [
+        "p3-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-target",
+      "word": "target",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "mục tiêu",
+        "def_en": "something that you want to achieve or reach"
+      },
+      "phrase": {
+        "en": "reach a target",
+        "vi": "đạt được mục tiêu"
+      },
+      "examples": [
+        {
+          "en": "mistake",
+          "vi": " excuse"
+        },
+        {
+          "en": "memory"
+        }
+      ],
+      "distractors": [
+        "Our target is to finish the work by Friday.",
+        "Mục tiêu của chúng tôi là hoàn thành công việc trước thứ Sáu.",
+        "She reached her target after months of practice.",
+        "Cô ấy đã đạt mục tiêu sau nhiều tháng luyện tập."
+      ],
+      "dot": 3,
+      "pack": "p3-44",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "target",
+      "topics": [
+        "p3-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-task",
+      "word": "task",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "nhiệm vụ; công việc",
+        "def_en": "a piece of work that someone has to do"
+      },
+      "phrase": {
+        "en": "complete a task",
+        "vi": "hoàn thành một nhiệm vụ"
+      },
+      "examples": [
+        {
+          "en": "reward",
+          "vi": "holiday"
+        },
+        {
+          "en": "opinion"
+        }
+      ],
+      "distractors": [
+        "My first task is to answer these emails.",
+        "Nhiệm vụ đầu tiên của tôi là trả lời những email này.",
+        "The teacher gave us a short writing task.",
+        "Giáo viên giao cho chúng tôi một bài tập viết ngắn."
+      ],
+      "dot": 3,
+      "pack": "p3-44",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "task",
+      "topics": [
+        "p3-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-taste",
+      "word": "taste",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "vị; hương vị",
+        "def_en": "the particular quality of food or drink that you notice when you eat or drink it"
+      },
+      "phrase": {
+        "en": "a sweet taste",
+        "vi": "vị ngọt"
+      },
+      "examples": [
+        {
+          "en": "smell",
+          "vi": "shape"
+        },
+        {
+          "en": "sound"
+        }
+      ],
+      "distractors": [
+        "This soup has a wonderful taste.",
+        "Món súp này có hương vị tuyệt vời.",
+        "I like the taste of fresh oranges.",
+        "Tôi thích vị của cam tươi."
+      ],
+      "dot": 3,
+      "pack": "p3-44",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "taste",
+      "topics": [
+        "p3-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-teaching",
+      "word": "teaching",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "việc giảng dạy",
+        "def_en": "the work of helping people learn something"
+      },
+      "phrase": {
+        "en": "teaching experience",
+        "vi": "kinh nghiệm giảng dạy"
+      },
+      "examples": [
+        {
+          "en": "shopping",
+          "vi": "painting"
+        },
+        {
+          "en": "travelling"
+        }
+      ],
+      "distractors": [
+        "Teaching can be a very rewarding job.",
+        "Giảng dạy có thể là một công việc rất đáng giá.",
+        "She has ten years of teaching experience.",
+        "Cô ấy có mười năm kinh nghiệm giảng dạy."
+      ],
+      "dot": 3,
+      "pack": "p3-44",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "teaching",
+      "topics": [
+        "p3-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-technology",
+      "word": "technology",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "công nghệ",
+        "def_en": "the use of scientific knowledge to make useful tools and machines"
+      },
+      "phrase": {
+        "en": "modern technology",
+        "vi": "công nghệ hiện đại"
+      },
+      "examples": [
+        {
+          "en": "agriculture",
+          "vi": "literature"
+        },
+        {
+          "en": "architecture"
+        }
+      ],
+      "distractors": [
+        "Technology has changed the way we communicate.",
+        "Công nghệ đã thay đổi cách chúng ta giao tiếp.",
+        "The school uses technology in many lessons.",
+        "Trường học sử dụng công nghệ trong nhiều bài học."
+      ],
+      "dot": 3,
+      "pack": "p3-44",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "technology",
+      "topics": [
+        "p3-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-teenage",
+      "word": "teenage",
+      "pos": "adj.",
+      "level": "A2",
+      "sense": {
+        "vi": "thuộc tuổi thiếu niên",
+        "def_en": "connected with the period of life when someone is between 13 and 19"
+      },
+      "phrase": {
+        "en": "teenage years",
+        "vi": "những năm tuổi thiếu niên"
+      },
+      "examples": [
+        {
+          "en": "elderly",
+          "vi": "daily"
+        },
+        {
+          "en": "early"
+        }
+      ],
+      "distractors": [
+        "He spent his teenage years in the countryside.",
+        "Anh ấy trải qua những năm tuổi thiếu niên ở vùng nông thôn.",
+        "Teenage students often have busy schedules.",
+        "Học sinh tuổi thiếu niên thường có lịch trình bận rộn."
+      ],
+      "dot": 3,
+      "pack": "p3-44",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "teenage",
+      "topics": [
+        "p3-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-temperature",
+      "word": "temperature",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "nhiệt độ",
+        "def_en": "a measure of how hot or cold something is"
+      },
+      "phrase": {
+        "en": "high temperature",
+        "vi": "nhiệt độ cao"
+      },
+      "examples": [
+        {
+          "en": "distance",
+          "vi": "pressure"
+        },
+        {
+          "en": "height"
+        }
+      ],
+      "distractors": [
+        "The temperature is lower this morning.",
+        "Nhiệt độ sáng nay thấp hơn.",
+        "Please check the water temperature before you swim.",
+        "Vui lòng kiểm tra nhiệt độ nước trước khi bơi."
+      ],
+      "dot": 3,
+      "pack": "p3-44",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "temperature",
+      "topics": [
+        "p3-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-term",
+      "word": "term",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "thuật ngữ; học kỳ",
+        "def_en": "a word or expression with a particular meaning; also, a period of study"
+      },
+      "phrase": {
+        "en": "school term",
+        "vi": "học kỳ"
+      },
+      "examples": [
+        {
+          "en": "sentence",
+          "vi": "holiday"
+        },
+        {
+          "en": "subject"
+        }
+      ],
+      "distractors": [
+        "The autumn term starts in September.",
+        "Học kỳ mùa thu bắt đầu vào tháng Chín.",
+        "What does this term mean in English?",
+        "Thuật ngữ này có nghĩa gì trong tiếng Anh?"
+      ],
+      "dot": 3,
+      "pack": "p3-44",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "term",
+      "topics": [
+        "p3-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-themselves",
+      "word": "themselves",
+      "pos": "pron.",
+      "level": "A2",
+      "sense": {
+        "vi": "chính họ; tự họ",
+        "def_en": "used to refer to two or more people who do something to or for those same people"
+      },
+      "phrase": {
+        "en": "by themselves",
+        "vi": "tự họ; một mình họ"
+      },
+      "examples": [
+        {
+          "en": "ourselves",
+          "vi": "yourself"
+        },
+        {
+          "en": "itself"
+        }
+      ],
+      "distractors": [
+        "The students prepared the room themselves.",
+        "Các học sinh tự chuẩn bị căn phòng.",
+        "They introduced themselves to the new neighbours.",
+        "Họ tự giới thiệu với những người hàng xóm mới."
+      ],
+      "dot": 3,
+      "pack": "p3-44",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "themselves",
+      "topics": [
+        "p3-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-thick",
+      "word": "thick",
+      "pos": "adj.",
+      "level": "A2",
+      "sense": {
+        "vi": "dày; đặc",
+        "def_en": "having a large distance between opposite sides or surfaces"
+      },
+      "phrase": {
+        "en": "a thick book",
+        "vi": "một cuốn sách dày"
+      },
+      "examples": [
+        {
+          "en": "thin",
+          "vi": "narrow"
+        },
+        {
+          "en": "shallow"
+        }
+      ],
+      "distractors": [
+        "I need a thick coat for winter.",
+        "Tôi cần một chiếc áo khoác dày cho mùa đông.",
+        "The forest was covered in thick fog.",
+        "Khu rừng bị bao phủ bởi màn sương dày đặc."
+      ],
+      "dot": 3,
+      "pack": "p3-44",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "thick",
+      "topics": [
+        "p3-44"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
