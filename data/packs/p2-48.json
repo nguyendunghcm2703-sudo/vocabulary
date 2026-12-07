@@ -5,8 +5,7 @@
     "title_vi": "Từ nền tảng và giao tiếp hằng ngày",
     "title_en": "Core Words & Everyday Communication",
     "words": [
-      "w-a",
-      "w-an",
+      "w-a-an",
       "w-beer",
       "w-die",
       "w-diet",
@@ -33,28 +32,28 @@
   },
   "words": [
     {
-      "id": "w-a",
-      "word": "a",
+      "id": "w-a-an",
+      "word": "a, an",
       "pos": "indefinite article",
       "level": "A1",
       "dot": 2,
       "pack": "p2-48",
       "sense": {
-        "vi": "một (đứng trước danh từ đếm được số ít)",
-        "def_en": "used before a singular countable noun when mentioning something for the first time"
+        "vi": "mạo từ bất định “a/an”, mang nghĩa “một”; dùng “a” trước âm phụ âm và “an” trước âm nguyên âm",
+        "def_en": "the indefinite article used before a singular countable noun: a before a consonant sound and an before a vowel sound"
       },
       "phrase": {
-        "en": "a cup of tea",
-        "vi": "một tách trà"
+        "en": "a book / an apple",
+        "vi": "một quyển sách / một quả táo"
       },
       "examples": [
         {
-          "en": "I have a question.",
-          "vi": "Tôi có một câu hỏi."
+          "en": "I bought a book and an apple.",
+          "vi": "Tôi đã mua một quyển sách và một quả táo."
         },
         {
-          "en": "She works in a small office.",
-          "vi": "Cô ấy làm việc trong một văn phòng nhỏ."
+          "en": "She wants to be a teacher and an artist.",
+          "vi": "Cô ấy muốn trở thành giáo viên và nghệ sĩ."
         }
       ],
       "distractors": [
@@ -64,47 +63,7 @@
       ],
       "status": "draft",
       "icon": "📘",
-      "normalized_word": "a",
-      "topics": [
-        "p2-48"
-      ],
-      "phonetic": null,
-      "audio": null,
-      "frequency": null
-    },
-    {
-      "id": "w-an",
-      "word": "an",
-      "pos": "indefinite article",
-      "level": "A1",
-      "dot": 2,
-      "pack": "p2-48",
-      "sense": {
-        "vi": "một (đứng trước từ bắt đầu bằng âm nguyên âm)",
-        "def_en": "used before a singular countable noun that begins with a vowel sound"
-      },
-      "phrase": {
-        "en": "an apple",
-        "vi": "một quả táo"
-      },
-      "examples": [
-        {
-          "en": "He ate an orange after lunch.",
-          "vi": "Anh ấy ăn một quả cam sau bữa trưa."
-        },
-        {
-          "en": "I need an answer today.",
-          "vi": "Hôm nay tôi cần một câu trả lời."
-        }
-      ],
-      "distractors": [
-        "the",
-        "these",
-        "those"
-      ],
-      "status": "draft",
-      "icon": "📘",
-      "normalized_word": "an",
+      "normalized_word": "a, an",
       "topics": [
         "p2-48"
       ],
