@@ -115,7 +115,7 @@
     {
       "id": "w-transport",
       "word": "transport",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "sense": {
         "vi": "giao thông; phương tiện vận chuyển",
@@ -133,6 +133,10 @@
         {
           "en": "The cost of transport has increased.",
           "vi": "Chi phí đi lại đã tăng."
+        },
+        {
+          "en": "The company transports fresh food to local shops.",
+          "vi": "Công ty vận chuyển thực phẩm tươi đến các cửa hàng địa phương."
         }
       ],
       "distractors": [
@@ -195,7 +199,7 @@
     {
       "id": "w-trouble",
       "word": "trouble",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "sense": {
         "vi": "rắc rối; khó khăn",
@@ -213,6 +217,10 @@
         {
           "en": "Call me if you have any trouble.",
           "vi": "Hãy gọi cho tôi nếu bạn gặp rắc rối."
+        },
+        {
+          "en": "I don't want to trouble you with another request.",
+          "vi": "Tôi không muốn làm phiền bạn bằng một yêu cầu nữa."
         }
       ],
       "distractors": [
@@ -275,7 +283,7 @@
     {
       "id": "w-twin",
       "word": "twin",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "A2",
       "sense": {
         "vi": "anh/chị/em sinh đôi",
@@ -293,6 +301,10 @@
         {
           "en": "The twins started school this year.",
           "vi": "Cặp song sinh bắt đầu đi học năm nay."
+        },
+        {
+          "en": "They booked a twin room at the hotel.",
+          "vi": "Họ đặt một phòng hai giường đơn ở khách sạn."
         }
       ],
       "distractors": [
@@ -355,7 +367,7 @@
     {
       "id": "w-underground",
       "word": "underground",
-      "pos": "adj.",
+      "pos": "adj./adv.",
       "level": "A2",
       "sense": {
         "vi": "ngầm; dưới lòng đất",
@@ -373,6 +385,10 @@
         {
           "en": "The city has a large underground car park.",
           "vi": "Thành phố có một bãi đỗ xe ngầm lớn."
+        },
+        {
+          "en": "The train travels underground through the city centre.",
+          "vi": "Tàu chạy ngầm qua trung tâm thành phố."
         }
       ],
       "distractors": [
@@ -675,7 +691,7 @@
     {
       "id": "w-used-to",
       "word": "used to",
-      "pos": "modal v.",
+      "pos": "modal v./adj.",
       "level": "A2",
       "sense": {
         "vi": "đã từng; thường đã làm trong quá khứ",
@@ -693,6 +709,10 @@
         {
           "en": "She used to work in a small bookshop.",
           "vi": "Cô ấy từng làm việc trong một hiệu sách nhỏ."
+        },
+        {
+          "en": "I am used to getting up early.",
+          "vi": "Tôi đã quen với việc thức dậy sớm."
         }
       ],
       "distractors": [
