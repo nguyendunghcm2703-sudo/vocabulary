@@ -98,9 +98,9 @@
         }
       ],
       "distractors": [
-        "community",
-        "government",
-        "countryside"
+        "residents",
+        "inhabitants",
+        "citizens"
       ],
       "status": "draft",
       "icon": "📗",
@@ -138,9 +138,9 @@
         }
       ],
       "distractors": [
-        "direction",
-        "distance",
-        "purpose"
+        "location",
+        "place",
+        "role"
       ],
       "status": "draft",
       "icon": "📗",
@@ -178,9 +178,9 @@
         }
       ],
       "distractors": [
-        "permission",
-        "property",
-        "relationship"
+        "belonging",
+        "ownership",
+        "property"
       ],
       "status": "draft",
       "icon": "📗",
@@ -218,9 +218,9 @@
         }
       ],
       "distractors": [
-        "certainty",
-        "decision",
-        "difficulty"
+        "chance",
+        "probability",
+        "opportunity"
       ],
       "status": "draft",
       "icon": "📗",
@@ -258,9 +258,9 @@
         }
       ],
       "distractors": [
-        "letter",
-        "label",
-        "receipt"
+        "flyer",
+        "notice",
+        "banner"
       ],
       "status": "draft",
       "icon": "📗",
@@ -298,9 +298,9 @@
         }
       ],
       "distractors": [
-        "weakness",
-        "permission",
-        "silence"
+        "strength",
+        "energy",
+        "authority"
       ],
       "status": "draft",
       "icon": "📗",
@@ -578,9 +578,9 @@
         }
       ],
       "distractors": [
-        "fee",
-        "salary",
-        "ticket"
+        "award",
+        "trophy",
+        "medal"
       ],
       "status": "draft",
       "icon": "📗",
@@ -618,9 +618,9 @@
         }
       ],
       "distractors": [
-        "result",
-        "holiday",
-        "opinion"
+        "procedure",
+        "method",
+        "sequence"
       ],
       "status": "draft",
       "icon": "📗",
@@ -818,9 +818,9 @@
         }
       ],
       "distractors": [
-        "problem",
-        "holiday",
-        "machine"
+        "software",
+        "application",
+        "schedule"
       ],
       "status": "draft",
       "icon": "📗",
