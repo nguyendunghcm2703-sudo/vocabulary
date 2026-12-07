@@ -49,9 +49,9 @@
         }
       ],
       "distractors": [
-        "world",
-        "street",
-        "shoe"
+        "location",
+        "area",
+        "spot"
       ],
       "status": "draft",
       "icon": "📍",
@@ -89,9 +89,9 @@
         }
       ],
       "distractors": [
-        "world",
-        "street",
-        "paper"
+        "town",
+        "village",
+        "capital"
       ],
       "status": "draft",
       "icon": "🏙️",
@@ -129,9 +129,9 @@
         }
       ],
       "distractors": [
-        "world",
-        "street",
-        "nose"
+        "city",
+        "village",
+        "suburb"
       ],
       "status": "draft",
       "icon": "🏘️",
@@ -169,9 +169,9 @@
         }
       ],
       "distractors": [
-        "world",
-        "street",
-        "floor"
+        "nation",
+        "state",
+        "island"
       ],
       "status": "draft",
       "icon": "🗺️",
@@ -209,9 +209,9 @@
         }
       ],
       "distractors": [
-        "place",
-        "city",
-        "room"
+        "planet",
+        "earth",
+        "universe"
       ],
       "status": "draft",
       "icon": "🌍",
@@ -249,9 +249,9 @@
         }
       ],
       "distractors": [
-        "place",
-        "city",
-        "bag"
+        "road",
+        "avenue",
+        "lane"
       ],
       "status": "draft",
       "icon": "🛣️",
@@ -293,9 +293,9 @@
         }
       ],
       "distractors": [
-        "place",
-        "city",
-        "office"
+        "store",
+        "market",
+        "supermarket"
       ],
       "status": "draft",
       "icon": "🏪",
