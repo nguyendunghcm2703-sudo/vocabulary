@@ -418,9 +418,9 @@
         }
       ],
       "distractors": [
-        "lesson",
-        "subject",
-        "minute"
+        "qualification",
+        "certificate",
+        "diploma"
       ],
       "status": "draft",
       "icon": "📗",
@@ -498,9 +498,9 @@
         }
       ],
       "distractors": [
-        "customer",
-        "building",
-        "meeting"
+        "section",
+        "division",
+        "branch"
       ],
       "status": "draft",
       "icon": "📗",
