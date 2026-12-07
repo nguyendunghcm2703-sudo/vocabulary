@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p5-20",
+    "dot": 5,
+    "title_vi": "Con người, cộng đồng và sự phát triển",
+    "title_en": "People, communities & development",
+    "words": [
+      "w-representative",
+      "w-reputation",
+      "w-requirement",
+      "w-reserve",
+      "w-resident",
+      "w-resist",
+      "w-resolve",
+      "w-retain",
+      "w-reveal",
+      "w-reward",
+      "w-rhythm",
+      "w-root",
+      "w-rub",
+      "w-rubber",
+      "w-rural",
+      "w-rush",
+      "w-satellite",
+      "w-satisfied",
+      "w-satisfy",
+      "w-saving"
+    ],
+    "theme": {
+      "h": 175,
+      "e": "🌿"
+    }
+  },
+  "words": [
+    {
+      "id": "w-representative",
+      "word": "representative",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-20",
+      "sense": {
+        "vi": "đại diện; người đại diện",
+        "def_en": "a person chosen to act or speak for others"
+      },
+      "phrase": {
+        "en": "a company representative",
+        "vi": "đại diện công ty"
+      },
+      "examples": [
+        {
+          "en": "A representative will answer questions from customers.",
+          "vi": "Một đại diện sẽ trả lời các câu hỏi của khách hàng."
+        },
+        {
+          "en": "Each class elected a representative for the student council.",
+          "vi": "Mỗi lớp bầu một đại diện vào hội đồng học sinh."
+        }
+      ],
+      "distractors": [
+        "customer",
+        "competitor",
+        "observer"
+      ],
+      "status": "draft",
+      "icon": "🌿",
+      "normalized_word": "representative",
+      "topics": [
+        "p5-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-reputation",
+      "word": "reputation",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-20",
+      "sense": {
+        "vi": "danh tiếng; uy tín",
+        "def_en": "the opinion that people have about someone or something"
+      },
+      "phrase": {
+        "en": "a good reputation",
+        "vi": "danh tiếng tốt"
+      },
+      "examples": [
+        {
+          "en": "The restaurant has a reputation for excellent service.",
+          "vi": "Nhà hàng có tiếng về dịch vụ xuất sắc."
+        },
+        {
+          "en": "A company can take years to build a strong reputation.",
+          "vi": "Một công ty có thể mất nhiều năm để xây dựng uy tín vững chắc."
+        }
+      ],
+      "distractors": [
+        "appearance",
+        "location",
+        "ability"
+      ],
+      "status": "draft",
+      "icon": "🌿",
+      "normalized_word": "reputation",
+      "topics": [
+        "p5-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-requirement",
+      "word": "requirement",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-20",
+      "sense": {
+        "vi": "yêu cầu; điều kiện cần thiết",
+        "def_en": "something that is needed or demanded"
+      },
+      "phrase": {
+        "en": "entry requirements",
+        "vi": "các yêu cầu đầu vào"
+      },
+      "examples": [
+        {
+          "en": "Check the entry requirements before applying for the course.",
+          "vi": "Hãy kiểm tra các yêu cầu đầu vào trước khi đăng ký khóa học."
+        },
+        {
+          "en": "Good communication is an important requirement for this job.",
+          "vi": "Giao tiếp tốt là một yêu cầu quan trọng đối với công việc này."
+        }
+      ],
+      "distractors": [
+        "suggestion",
+        "advantage",
+        "permission"
+      ],
+      "status": "draft",
+      "icon": "🌿",
+      "normalized_word": "requirement",
+      "topics": [
+        "p5-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-reserve",
+      "word": "reserve",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-20",
+      "sense": {
+        "vi": "khu bảo tồn; khoản dự trữ; chỗ đặt trước",
+        "def_en": "a supply kept for future use, or a place kept for a particular purpose"
+      },
+      "phrase": {
+        "en": "a nature reserve",
+        "vi": "khu bảo tồn thiên nhiên"
+      },
+      "examples": [
+        {
+          "en": "We spent the afternoon walking through a nature reserve.",
+          "vi": "Chúng tôi dành buổi chiều đi bộ qua một khu bảo tồn thiên nhiên."
+        },
+        {
+          "en": "The hotel has a reserve of rooms for unexpected guests.",
+          "vi": "Khách sạn giữ sẵn một số phòng cho những vị khách ngoài dự kiến."
+        }
+      ],
+      "distractors": [
+        "factory",
+        "market",
+        "station"
+      ],
+      "status": "draft",
+      "icon": "🌿",
+      "normalized_word": "reserve",
+      "topics": [
+        "p5-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-resident",
+      "word": "resident",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-20",
+      "sense": {
+        "vi": "cư dân; người sinh sống tại một nơi",
+        "def_en": "a person who lives in a particular place"
+      },
+      "phrase": {
+        "en": "local residents",
+        "vi": "cư dân địa phương"
+      },
+      "examples": [
+        {
+          "en": "Local residents were invited to the community meeting.",
+          "vi": "Cư dân địa phương được mời tham dự cuộc họp cộng đồng."
+        },
+        {
+          "en": "The building provides services for older residents.",
+          "vi": "Tòa nhà cung cấp dịch vụ cho những cư dân lớn tuổi."
+        }
+      ],
+      "distractors": [
+        "tourist",
+        "visitor",
+        "commuter"
+      ],
+      "status": "draft",
+      "icon": "🌿",
+      "normalized_word": "resident",
+      "topics": [
+        "p5-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-resist",
+      "word": "resist",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-20",
+      "sense": {
+        "vi": "chống lại; không chịu khuất phục",
+        "def_en": "to try to stop or fight against something"
+      },
+      "phrase": {
+        "en": "resist change",
+        "vi": "chống lại sự thay đổi"
+      },
+      "examples": [
+        {
+          "en": "Some people resist change even when it may be useful.",
+          "vi": "Một số người chống lại sự thay đổi ngay cả khi nó có thể hữu ích."
+        },
+        {
+          "en": "The material can resist heat and moisture.",
+          "vi": "Vật liệu này có thể chịu được nhiệt và độ ẩm."
+        }
+      ],
+      "distractors": [
+        "accept",
+        "welcome",
+        "allow"
+      ],
+      "status": "draft",
+      "icon": "🌿",
+      "normalized_word": "resist",
+      "topics": [
+        "p5-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-resolve",
+      "word": "resolve",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-20",
+      "sense": {
+        "vi": "giải quyết; tìm ra câu trả lời",
+        "def_en": "to find an answer to a problem or disagreement"
+      },
+      "phrase": {
+        "en": "resolve an issue",
+        "vi": "giải quyết một vấn đề"
+      },
+      "examples": [
+        {
+          "en": "We need to resolve this issue before the next meeting.",
+          "vi": "Chúng ta cần giải quyết vấn đề này trước cuộc họp tiếp theo."
+        },
+        {
+          "en": "The two teams met to resolve their differences.",
+          "vi": "Hai nhóm gặp nhau để giải quyết những bất đồng."
+        }
+      ],
+      "distractors": [
+        "create",
+        "repeat",
+        "postpone"
+      ],
+      "status": "draft",
+      "icon": "🌿",
+      "normalized_word": "resolve",
+      "topics": [
+        "p5-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-retain",
+      "word": "retain",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-20",
+      "sense": {
+        "vi": "giữ lại; duy trì",
+        "def_en": "to keep something or continue to have it"
+      },
+      "phrase": {
+        "en": "retain information",
+        "vi": "ghi nhớ thông tin"
+      },
+      "examples": [
+        {
+          "en": "Short reviews help learners retain new vocabulary.",
+          "vi": "Những lần ôn tập ngắn giúp người học ghi nhớ từ vựng mới."
+        },
+        {
+          "en": "The company hopes to retain its experienced staff.",
+          "vi": "Công ty hy vọng giữ chân được những nhân viên giàu kinh nghiệm."
+        }
+      ],
+      "distractors": [
+        "release",
+        "remove",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "🌿",
+      "normalized_word": "retain",
+      "topics": [
+        "p5-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-reveal",
+      "word": "reveal",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-20",
+      "sense": {
+        "vi": "tiết lộ; hé lộ; cho thấy",
+        "def_en": "to make something known that was previously secret or unknown"
+      },
+      "phrase": {
+        "en": "reveal the truth",
+        "vi": "tiết lộ sự thật"
+      },
+      "examples": [
+        {
+          "en": "The report will reveal the results of the survey.",
+          "vi": "Báo cáo sẽ tiết lộ kết quả khảo sát."
+        },
+        {
+          "en": "Her expression revealed how pleased she was.",
+          "vi": "Vẻ mặt của cô ấy cho thấy cô ấy vui đến mức nào."
+        }
+      ],
+      "distractors": [
+        "hide",
+        "cover",
+        "protect"
+      ],
+      "status": "draft",
+      "icon": "🌿",
+      "normalized_word": "reveal",
+      "topics": [
+        "p5-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-reward",
+      "word": "reward",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-20",
+      "sense": {
+        "vi": "phần thưởng; sự tưởng thưởng",
+        "def_en": "something given to someone for good work or an achievement"
+      },
+      "phrase": {
+        "en": "a valuable reward",
+        "vi": "một phần thưởng có giá trị"
+      },
+      "examples": [
+        {
+          "en": "The winner received a reward for the best project.",
+          "vi": "Người chiến thắng nhận được phần thưởng cho dự án xuất sắc nhất."
+        },
+        {
+          "en": "For many people, learning a new skill is its own reward.",
+          "vi": "Đối với nhiều người, học một kỹ năng mới tự nó đã là phần thưởng."
+        }
+      ],
+      "distractors": [
+        "penalty",
+        "expense",
+        "request"
+      ],
+      "status": "draft",
+      "icon": "🌿",
+      "normalized_word": "reward",
+      "topics": [
+        "p5-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rhythm",
+      "word": "rhythm",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-20",
+      "sense": {
+        "vi": "nhịp điệu; tiết tấu",
+        "def_en": "a regular pattern of sounds, movements, or events"
+      },
+      "phrase": {
+        "en": "a steady rhythm",
+        "vi": "nhịp điệu đều đặn"
+      },
+      "examples": [
+        {
+          "en": "The song has a gentle rhythm that is easy to follow.",
+          "vi": "Bài hát có nhịp điệu nhẹ nhàng, dễ theo."
+        },
+        {
+          "en": "Walking can help you develop a natural daily rhythm.",
+          "vi": "Đi bộ có thể giúp bạn hình thành nhịp sinh hoạt hằng ngày tự nhiên."
+        }
+      ],
+      "distractors": [
+        "volume",
+        "silence",
+        "speed"
+      ],
+      "status": "draft",
+      "icon": "🌿",
+      "normalized_word": "rhythm",
+      "topics": [
+        "p5-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-root",
+      "word": "root",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-20",
+      "sense": {
+        "vi": "gốc; rễ; nguồn gốc",
+        "def_en": "the part of a plant that grows under the ground, or the basic source of something"
+      },
+      "phrase": {
+        "en": "the root of a problem",
+        "vi": "nguyên nhân gốc rễ của vấn đề"
+      },
+      "examples": [
+        {
+          "en": "We need to understand the root of the problem.",
+          "vi": "Chúng ta cần hiểu nguyên nhân gốc rễ của vấn đề."
+        },
+        {
+          "en": "The word has its roots in an older language.",
+          "vi": "Từ này có nguồn gốc từ một ngôn ngữ cổ hơn."
+        }
+      ],
+      "distractors": [
+        "branch",
+        "leaf",
+        "surface"
+      ],
+      "status": "draft",
+      "icon": "🌿",
+      "normalized_word": "root",
+      "topics": [
+        "p5-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rub",
+      "word": "rub",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-20",
+      "sense": {
+        "vi": "chà; xoa",
+        "def_en": "to move your hand or an object backwards and forwards over a surface"
+      },
+      "phrase": {
+        "en": "rub your hands",
+        "vi": "xoa hai bàn tay"
+      },
+      "examples": [
+        {
+          "en": "Rub the surface gently with a clean cloth.",
+          "vi": "Hãy nhẹ nhàng chà bề mặt bằng một miếng vải sạch."
+        },
+        {
+          "en": "She rubbed her eyes after reading for a long time.",
+          "vi": "Cô ấy dụi mắt sau khi đọc sách trong thời gian dài."
+        }
+      ],
+      "distractors": [
+        "press",
+        "lift",
+        "fold"
+      ],
+      "status": "draft",
+      "icon": "🌿",
+      "normalized_word": "rub",
+      "topics": [
+        "p5-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rubber",
+      "word": "rubber",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-20",
+      "sense": {
+        "vi": "cao su; làm bằng cao su",
+        "def_en": "a strong material that can stretch and is made from the juice of certain plants or by a chemical process"
+      },
+      "phrase": {
+        "en": "a rubber band",
+        "vi": "dây chun"
+      },
+      "examples": [
+        {
+          "en": "The box is held closed with a rubber band.",
+          "vi": "Chiếc hộp được giữ kín bằng một sợi dây chun."
+        },
+        {
+          "en": "These shoes have rubber soles.",
+          "vi": "Đôi giày này có đế cao su."
+        }
+      ],
+      "distractors": [
+        "leather",
+        "cotton",
+        "glass"
+      ],
+      "status": "draft",
+      "icon": "🌿",
+      "normalized_word": "rubber",
+      "topics": [
+        "p5-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rural",
+      "word": "rural",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-20",
+      "sense": {
+        "vi": "thuộc nông thôn; ở vùng quê",
+        "def_en": "connected with the countryside rather than towns or cities"
+      },
+      "phrase": {
+        "en": "a rural area",
+        "vi": "khu vực nông thôn"
+      },
+      "examples": [
+        {
+          "en": "The project supports schools in rural areas.",
+          "vi": "Dự án hỗ trợ các trường học ở vùng nông thôn."
+        },
+        {
+          "en": "Rural communities often have different transport needs.",
+          "vi": "Các cộng đồng nông thôn thường có nhu cầu đi lại khác nhau."
+        }
+      ],
+      "distractors": [
+        "urban",
+        "industrial",
+        "central"
+      ],
+      "status": "draft",
+      "icon": "🌿",
+      "normalized_word": "rural",
+      "topics": [
+        "p5-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rush",
+      "word": "rush",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-20",
+      "sense": {
+        "vi": "vội vã; lao nhanh",
+        "def_en": "to do something or go somewhere in a hurry"
+      },
+      "phrase": {
+        "en": "rush to finish",
+        "vi": "vội vàng hoàn thành"
+      },
+      "examples": [
+        {
+          "en": "There is no need to rush; take your time.",
+          "vi": "Không cần phải vội; cứ từ từ."
+        },
+        {
+          "en": "She rushed to catch the last bus.",
+          "vi": "Cô ấy vội chạy để kịp chuyến xe buýt cuối cùng."
+        }
+      ],
+      "distractors": [
+        "wait",
+        "relax",
+        "remain"
+      ],
+      "status": "draft",
+      "icon": "🌿",
+      "normalized_word": "rush",
+      "topics": [
+        "p5-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-satellite",
+      "word": "satellite",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-20",
+      "sense": {
+        "vi": "vệ tinh",
+        "def_en": "an object that moves around a larger object in space, or a device sent into space to collect information"
+      },
+      "phrase": {
+        "en": "a weather satellite",
+        "vi": "vệ tinh thời tiết"
+      },
+      "examples": [
+        {
+          "en": "The satellite sends images of clouds back to Earth.",
+          "vi": "Vệ tinh gửi hình ảnh mây về Trái Đất."
+        },
+        {
+          "en": "Scientists use satellite data to study changes in the environment.",
+          "vi": "Các nhà khoa học sử dụng dữ liệu vệ tinh để nghiên cứu những thay đổi của môi trường."
+        }
+      ],
+      "distractors": [
+        "aircraft",
+        "submarine",
+        "telescope"
+      ],
+      "status": "draft",
+      "icon": "🌿",
+      "normalized_word": "satellite",
+      "topics": [
+        "p5-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-satisfied",
+      "word": "satisfied",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-20",
+      "sense": {
+        "vi": "hài lòng; thỏa mãn",
+        "def_en": "pleased because something has happened or because you have what you need"
+      },
+      "phrase": {
+        "en": "feel satisfied",
+        "vi": "cảm thấy hài lòng"
+      },
+      "examples": [
+        {
+          "en": "Customers were satisfied with the quality of the service.",
+          "vi": "Khách hàng hài lòng với chất lượng dịch vụ."
+        },
+        {
+          "en": "I felt satisfied after completing the task.",
+          "vi": "Tôi cảm thấy hài lòng sau khi hoàn thành nhiệm vụ."
+        }
+      ],
+      "distractors": [
+        "disappointed",
+        "confused",
+        "uncertain"
+      ],
+      "status": "draft",
+      "icon": "🌿",
+      "normalized_word": "satisfied",
+      "topics": [
+        "p5-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-satisfy",
+      "word": "satisfy",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-20",
+      "sense": {
+        "vi": "làm hài lòng; đáp ứng",
+        "def_en": "to make someone pleased, or to provide what is needed"
+      },
+      "phrase": {
+        "en": "satisfy a need",
+        "vi": "đáp ứng một nhu cầu"
+      },
+      "examples": [
+        {
+          "en": "The new course aims to satisfy learners' needs.",
+          "vi": "Khóa học mới nhằm đáp ứng nhu cầu của người học."
+        },
+        {
+          "en": "The explanation did not satisfy everyone's questions.",
+          "vi": "Lời giải thích chưa giải đáp được thắc mắc của tất cả mọi người."
+        }
+      ],
+      "distractors": [
+        "disappoint",
+        "confuse",
+        "ignore"
+      ],
+      "status": "draft",
+      "icon": "🌿",
+      "normalized_word": "satisfy",
+      "topics": [
+        "p5-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-saving",
+      "word": "saving",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-20",
+      "sense": {
+        "vi": "tiền tiết kiệm; khoản tiết kiệm",
+        "def_en": "money that has been saved, or the act of using less money or resources"
+      },
+      "phrase": {
+        "en": "personal savings",
+        "vi": "tiền tiết kiệm cá nhân"
+      },
+      "examples": [
+        {
+          "en": "She uses her savings to pay for evening classes.",
+          "vi": "Cô ấy dùng tiền tiết kiệm để trả học phí các lớp buổi tối."
+        },
+        {
+          "en": "Energy savings can reduce the cost of running a home.",
+          "vi": "Việc tiết kiệm năng lượng có thể giảm chi phí vận hành một ngôi nhà."
+        }
+      ],
+      "distractors": [
+        "debt",
+        "expense",
+        "salary"
+      ],
+      "status": "draft",
+      "icon": "🌿",
+      "normalized_word": "saving",
+      "topics": [
+        "p5-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
