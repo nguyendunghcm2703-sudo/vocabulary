@@ -75,7 +75,7 @@
     {
       "id": "w-fuel",
       "word": "fuel",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-14",
@@ -95,6 +95,10 @@
         {
           "en": "The car needs more fuel before the journey.",
           "vi": "Chiếc xe cần thêm nhiên liệu trước chuyến đi."
+        },
+        {
+          "en": "The news fuelled public debate.",
+          "vi": "Tin tức làm dấy lên cuộc tranh luận trong công chúng."
         }
       ],
       "distractors": [
@@ -115,7 +119,7 @@
     {
       "id": "w-function",
       "word": "function",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-14",
@@ -135,6 +139,10 @@
         {
           "en": "This room serves the function of a small meeting space.",
           "vi": "Căn phòng này có chức năng như một không gian họp nhỏ."
+        },
+        {
+          "en": "The machine functions well in cold weather.",
+          "vi": "Máy hoạt động tốt trong thời tiết lạnh."
         }
       ],
       "distractors": [
@@ -475,7 +483,7 @@
     {
       "id": "w-giant",
       "word": "giant",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-14",
@@ -495,6 +503,10 @@
         {
           "en": "They planted a giant tree in the centre of the garden.",
           "vi": "Họ trồng một cây rất lớn ở giữa khu vườn."
+        },
+        {
+          "en": "A giant stood at the entrance in the story.",
+          "vi": "Trong câu chuyện, một người khổng lồ đứng ở lối vào."
         }
       ],
       "distractors": [
@@ -675,7 +687,7 @@
     {
       "id": "w-grade",
       "word": "grade",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-14",
@@ -695,6 +707,10 @@
         {
           "en": "The teacher explained how each project would be given a grade.",
           "vi": "Giáo viên giải thích cách chấm điểm từng dự án."
+        },
+        {
+          "en": "Teachers grade the essays at the end of term.",
+          "vi": "Giáo viên chấm bài luận vào cuối học kỳ."
         }
       ],
       "distractors": [
@@ -715,7 +731,7 @@
     {
       "id": "w-graduate",
       "word": "graduate",
-      "pos": "v.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-14",
@@ -735,6 +751,10 @@
         {
           "en": "After she graduates, she plans to look for a job.",
           "vi": "Sau khi tốt nghiệp, cô ấy dự định tìm việc làm."
+        },
+        {
+          "en": "She is a recent graduate of the university.",
+          "vi": "Cô ấy là người mới tốt nghiệp đại học."
         }
       ],
       "distractors": [
