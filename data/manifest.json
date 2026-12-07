@@ -5274,6 +5274,29 @@
       },
       "file": "packs/p5-31.json",
       "word_count": 21
+    },
+    {
+      "id": "p5-32",
+      "dot": 5,
+      "title_vi": "Sức khỏe, an toàn và xã hội",
+      "title_en": "Health, safety & society",
+      "words": [
+        "w-killing",
+        "w-murder",
+        "w-poison",
+        "w-poisonous",
+        "w-sex",
+        "w-sexual",
+        "w-underwear",
+        "w-weapon",
+        "w-per-cent"
+      ],
+      "theme": {
+        "h": 290,
+        "e": "📘"
+      },
+      "file": "packs/p5-32.json",
+      "word_count": 9
     }
   ],
   "total_words": 2533,
