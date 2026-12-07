@@ -4763,6 +4763,40 @@
       },
       "file": "packs/p5-16.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-17",
+      "dot": 5,
+      "title_vi": "Quan điểm, giai đoạn và sự tham gia",
+      "title_en": "Perspectives, phases & participation",
+      "words": [
+        "w-outer",
+        "w-outline",
+        "w-overall",
+        "w-owe",
+        "w-pace",
+        "w-panel",
+        "w-participant",
+        "w-partly",
+        "w-passage",
+        "w-permanent",
+        "w-permit",
+        "w-perspective",
+        "w-phase",
+        "w-phenomenon",
+        "w-philosophy",
+        "w-pile",
+        "w-pitch",
+        "w-plain",
+        "w-pointed",
+        "w-popularity"
+      ],
+      "theme": {
+        "h": 225,
+        "e": "📘"
+      },
+      "file": "packs/p5-17.json",
+      "word_count": 20
     }
   ],
   "total_words": 2533,
