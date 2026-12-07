@@ -98,9 +98,9 @@
         }
       ],
       "distractors": [
-        "individual",
-        "visitor",
-        "crowd"
+        "company",
+        "association",
+        "institution"
       ],
       "status": "draft",
       "icon": "📗",
@@ -138,9 +138,9 @@
         }
       ],
       "distractors": [
-        "confuse",
-        "disorder",
-        "cancel"
+        "arrange",
+        "plan",
+        "coordinate"
       ],
       "status": "draft",
       "icon": "📗",
@@ -298,8 +298,8 @@
         }
       ],
       "distractors": [
-        "guest",
-        "employee",
+        "buyer",
+        "tenant",
         "customer"
       ],
       "status": "draft",
@@ -338,9 +338,9 @@
         }
       ],
       "distractors": [
-        "unpack",
-        "empty",
-        "remove"
+        "bundle",
+        "package",
+        "collection"
       ],
       "status": "draft",
       "icon": "📗",
@@ -538,9 +538,9 @@
         }
       ],
       "distractors": [
-        "driving",
-        "walking",
-        "traffic"
+        "car park",
+        "parking area",
+        "garage"
       ],
       "status": "draft",
       "icon": "📗",
@@ -738,9 +738,9 @@
         }
       ],
       "distractors": [
-        "accident",
-        "exception",
-        "difference"
+        "design",
+        "arrangement",
+        "sequence"
       ],
       "status": "draft",
       "icon": "📗",
@@ -818,9 +818,9 @@
         }
       ],
       "distractors": [
-        "pound",
-        "note",
-        "dollar"
+        "cent",
+        "coin",
+        "pence"
       ],
       "status": "draft",
       "icon": "📗",
