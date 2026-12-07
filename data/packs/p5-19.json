@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p5-19",
+    "dot": 5,
+    "title_vi": "Tiến bộ, đánh giá và sự tin cậy",
+    "title_en": "Progress, evaluation & trust",
+    "words": [
+      "w-pursue",
+      "w-rank",
+      "w-rapid",
+      "w-rapidly",
+      "w-raw",
+      "w-realistic",
+      "w-reasonable",
+      "w-recall",
+      "w-recover",
+      "w-reduction",
+      "w-regard",
+      "w-regional",
+      "w-register",
+      "w-regret",
+      "w-regulation",
+      "w-relatively",
+      "w-relevant",
+      "w-relief",
+      "w-rely",
+      "w-remark"
+    ],
+    "theme": {
+      "h": 195,
+      "e": "📚"
+    }
+  },
+  "words": [
+    {
+      "id": "w-pursue",
+      "word": "pursue",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-19",
+      "sense": {
+        "vi": "theo đuổi; tiếp tục thực hiện",
+        "def_en": "to continue doing something or trying to achieve something over a period of time"
+      },
+      "phrase": {
+        "en": "pursue a goal",
+        "vi": "theo đuổi một mục tiêu"
+      },
+      "examples": [
+        {
+          "en": "She decided to pursue a career in education.",
+          "vi": "Cô ấy quyết định theo đuổi sự nghiệp trong ngành giáo dục."
+        },
+        {
+          "en": "We should pursue this idea further before making a decision.",
+          "vi": "Chúng ta nên tiếp tục phát triển ý tưởng này trước khi đưa ra quyết định."
+        }
+      ],
+      "distractors": [
+        "abandon",
+        "avoid",
+        "delay"
+      ],
+      "status": "draft",
+      "icon": "📚",
+      "normalized_word": "pursue",
+      "topics": [
+        "p5-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rank",
+      "word": "rank",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-19",
+      "sense": {
+        "vi": "xếp hạng; thứ hạng",
+        "def_en": "a position in a list that shows how good, important, or successful someone or something is"
+      },
+      "phrase": {
+        "en": "a high rank",
+        "vi": "thứ hạng cao"
+      },
+      "examples": [
+        {
+          "en": "The university has a high rank in the national list.",
+          "vi": "Trường đại học có thứ hạng cao trong danh sách toàn quốc."
+        },
+        {
+          "en": "The players were ranked according to their results.",
+          "vi": "Các cầu thủ được xếp hạng dựa trên kết quả của họ."
+        }
+      ],
+      "distractors": [
+        "score",
+        "prize",
+        "level"
+      ],
+      "status": "draft",
+      "icon": "📚",
+      "normalized_word": "rank",
+      "topics": [
+        "p5-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rapid",
+      "word": "rapid",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-19",
+      "sense": {
+        "vi": "nhanh; mau lẹ",
+        "def_en": "happening or moving very quickly"
+      },
+      "phrase": {
+        "en": "rapid growth",
+        "vi": "sự phát triển nhanh chóng"
+      },
+      "examples": [
+        {
+          "en": "The city has experienced rapid growth in recent years.",
+          "vi": "Thành phố đã trải qua sự phát triển nhanh chóng trong những năm gần đây."
+        },
+        {
+          "en": "There has been a rapid change in the way people communicate.",
+          "vi": "Cách mọi người giao tiếp đã thay đổi nhanh chóng."
+        }
+      ],
+      "distractors": [
+        "slow",
+        "steady",
+        "gradual"
+      ],
+      "status": "draft",
+      "icon": "📚",
+      "normalized_word": "rapid",
+      "topics": [
+        "p5-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rapidly",
+      "word": "rapidly",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-19",
+      "sense": {
+        "vi": "một cách nhanh chóng",
+        "def_en": "very quickly"
+      },
+      "phrase": {
+        "en": "increase rapidly",
+        "vi": "tăng nhanh chóng"
+      },
+      "examples": [
+        {
+          "en": "The number of users increased rapidly after the update.",
+          "vi": "Số lượng người dùng tăng nhanh sau bản cập nhật."
+        },
+        {
+          "en": "Technology is changing rapidly.",
+          "vi": "Công nghệ đang thay đổi nhanh chóng."
+        }
+      ],
+      "distractors": [
+        "slowly",
+        "rarely",
+        "gradually"
+      ],
+      "status": "draft",
+      "icon": "📚",
+      "normalized_word": "rapidly",
+      "topics": [
+        "p5-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-raw",
+      "word": "raw",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-19",
+      "sense": {
+        "vi": "thô; chưa qua chế biến; nguyên bản",
+        "def_en": "not cooked or processed, or in a natural and unfinished state"
+      },
+      "phrase": {
+        "en": "raw materials",
+        "vi": "nguyên liệu thô"
+      },
+      "examples": [
+        {
+          "en": "The factory uses raw materials from local suppliers.",
+          "vi": "Nhà máy sử dụng nguyên liệu thô từ các nhà cung cấp địa phương."
+        },
+        {
+          "en": "The report is based on raw data collected last month.",
+          "vi": "Báo cáo dựa trên dữ liệu thô được thu thập tháng trước."
+        }
+      ],
+      "distractors": [
+        "cooked",
+        "finished",
+        "artificial"
+      ],
+      "status": "draft",
+      "icon": "📚",
+      "normalized_word": "raw",
+      "topics": [
+        "p5-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-realistic",
+      "word": "realistic",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-19",
+      "sense": {
+        "vi": "thực tế; có tính khả thi",
+        "def_en": "based on what is possible or likely rather than on hopes or imagination"
+      },
+      "phrase": {
+        "en": "a realistic plan",
+        "vi": "một kế hoạch thực tế"
+      },
+      "examples": [
+        {
+          "en": "We need a realistic estimate of the time required.",
+          "vi": "Chúng ta cần một ước tính thực tế về thời gian cần thiết."
+        },
+        {
+          "en": "Her expectations are realistic given the available resources.",
+          "vi": "Kỳ vọng của cô ấy phù hợp với những nguồn lực hiện có."
+        }
+      ],
+      "distractors": [
+        "impossible",
+        "unusual",
+        "idealistic"
+      ],
+      "status": "draft",
+      "icon": "📚",
+      "normalized_word": "realistic",
+      "topics": [
+        "p5-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-reasonable",
+      "word": "reasonable",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-19",
+      "sense": {
+        "vi": "hợp lý; phải chăng; biết điều",
+        "def_en": "fair and sensible"
+      },
+      "phrase": {
+        "en": "a reasonable price",
+        "vi": "một mức giá hợp lý"
+      },
+      "examples": [
+        {
+          "en": "The hotel offers good service at a reasonable price.",
+          "vi": "Khách sạn cung cấp dịch vụ tốt với mức giá phải chăng."
+        },
+        {
+          "en": "It is reasonable to ask for more information before deciding.",
+          "vi": "Việc yêu cầu thêm thông tin trước khi quyết định là hợp lý."
+        }
+      ],
+      "distractors": [
+        "unfair",
+        "extreme",
+        "expensive"
+      ],
+      "status": "draft",
+      "icon": "📚",
+      "normalized_word": "reasonable",
+      "topics": [
+        "p5-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-recall",
+      "word": "recall",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-19",
+      "sense": {
+        "vi": "nhớ lại; gợi nhớ",
+        "def_en": "to remember something from the past"
+      },
+      "phrase": {
+        "en": "recall a name",
+        "vi": "nhớ lại một cái tên"
+      },
+      "examples": [
+        {
+          "en": "I cannot recall where I put the document.",
+          "vi": "Tôi không nhớ mình đã đặt tài liệu ở đâu."
+        },
+        {
+          "en": "The story helped her recall an important lesson.",
+          "vi": "Câu chuyện giúp cô ấy nhớ lại một bài học quan trọng."
+        }
+      ],
+      "distractors": [
+        "forget",
+        "ignore",
+        "predict"
+      ],
+      "status": "draft",
+      "icon": "📚",
+      "normalized_word": "recall",
+      "topics": [
+        "p5-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-recover",
+      "word": "recover",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-19",
+      "sense": {
+        "vi": "hồi phục; lấy lại",
+        "def_en": "to return to a normal or better condition after a problem or difficulty"
+      },
+      "phrase": {
+        "en": "recover from a setback",
+        "vi": "vượt qua một trở ngại"
+      },
+      "examples": [
+        {
+          "en": "The team worked hard to recover from the early delay.",
+          "vi": "Nhóm đã làm việc chăm chỉ để khắc phục sự chậm trễ ban đầu."
+        },
+        {
+          "en": "It took the company several months to recover its position.",
+          "vi": "Công ty mất vài tháng để lấy lại vị thế."
+        }
+      ],
+      "distractors": [
+        "decline",
+        "worsen",
+        "abandon"
+      ],
+      "status": "draft",
+      "icon": "📚",
+      "normalized_word": "recover",
+      "topics": [
+        "p5-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-reduction",
+      "word": "reduction",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-19",
+      "sense": {
+        "vi": "sự giảm bớt; cắt giảm",
+        "def_en": "the act of making something smaller or less in amount, size, or number"
+      },
+      "phrase": {
+        "en": "a reduction in costs",
+        "vi": "sự cắt giảm chi phí"
+      },
+      "examples": [
+        {
+          "en": "The new process led to a reduction in paperwork.",
+          "vi": "Quy trình mới giúp giảm bớt giấy tờ."
+        },
+        {
+          "en": "We have seen a significant reduction in waiting times.",
+          "vi": "Chúng tôi nhận thấy thời gian chờ đã giảm đáng kể."
+        }
+      ],
+      "distractors": [
+        "increase",
+        "addition",
+        "expansion"
+      ],
+      "status": "draft",
+      "icon": "📚",
+      "normalized_word": "reduction",
+      "topics": [
+        "p5-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-regard",
+      "word": "regard",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-19",
+      "sense": {
+        "vi": "coi; xem xét; liên quan đến",
+        "def_en": "to think about someone or something in a particular way"
+      },
+      "phrase": {
+        "en": "regard something as important",
+        "vi": "coi điều gì là quan trọng"
+      },
+      "examples": [
+        {
+          "en": "Many people regard the library as a valuable community space.",
+          "vi": "Nhiều người xem thư viện là một không gian cộng đồng có giá trị."
+        },
+        {
+          "en": "The school is widely regarded as one of the best in the area.",
+          "vi": "Ngôi trường được nhiều người đánh giá là một trong những trường tốt nhất khu vực."
+        }
+      ],
+      "distractors": [
+        "forget",
+        "dismiss",
+        "misunderstand"
+      ],
+      "status": "draft",
+      "icon": "📚",
+      "normalized_word": "regard",
+      "topics": [
+        "p5-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-regional",
+      "word": "regional",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-19",
+      "sense": {
+        "vi": "thuộc khu vực; mang tính vùng miền",
+        "def_en": "relating to a particular area of a country or the world"
+      },
+      "phrase": {
+        "en": "regional differences",
+        "vi": "sự khác biệt giữa các vùng"
+      },
+      "examples": [
+        {
+          "en": "The report compares regional differences in transport.",
+          "vi": "Báo cáo so sánh sự khác biệt về giao thông giữa các vùng."
+        },
+        {
+          "en": "The company plans to open a regional office.",
+          "vi": "Công ty dự định mở một văn phòng khu vực."
+        }
+      ],
+      "distractors": [
+        "global",
+        "national",
+        "personal"
+      ],
+      "status": "draft",
+      "icon": "📚",
+      "normalized_word": "regional",
+      "topics": [
+        "p5-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-register",
+      "word": "register",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-19",
+      "sense": {
+        "vi": "đăng ký; ghi danh",
+        "def_en": "to put information on an official list or record"
+      },
+      "phrase": {
+        "en": "register for a course",
+        "vi": "đăng ký một khóa học"
+      },
+      "examples": [
+        {
+          "en": "You can register for the workshop online.",
+          "vi": "Bạn có thể đăng ký hội thảo trực tuyến."
+        },
+        {
+          "en": "All visitors must register at the front desk.",
+          "vi": "Tất cả khách tham quan phải đăng ký tại quầy lễ tân."
+        }
+      ],
+      "distractors": [
+        "cancel",
+        "withdraw",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📚",
+      "normalized_word": "register",
+      "topics": [
+        "p5-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-regret",
+      "word": "regret",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-19",
+      "sense": {
+        "vi": "hối tiếc; tiếc nuối",
+        "def_en": "to feel sorry about something you have done or something that has happened"
+      },
+      "phrase": {
+        "en": "regret a decision",
+        "vi": "hối tiếc về một quyết định"
+      },
+      "examples": [
+        {
+          "en": "I regret not asking more questions during the meeting.",
+          "vi": "Tôi tiếc vì đã không đặt thêm câu hỏi trong cuộc họp."
+        },
+        {
+          "en": "She later regretted turning down the opportunity.",
+          "vi": "Sau đó cô ấy hối tiếc vì đã từ chối cơ hội đó."
+        }
+      ],
+      "distractors": [
+        "celebrate",
+        "approve",
+        "welcome"
+      ],
+      "status": "draft",
+      "icon": "📚",
+      "normalized_word": "regret",
+      "topics": [
+        "p5-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-regulation",
+      "word": "regulation",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-19",
+      "sense": {
+        "vi": "quy định; quy chế",
+        "def_en": "an official rule or set of rules that controls how something is done"
+      },
+      "phrase": {
+        "en": "safety regulations",
+        "vi": "các quy định an toàn"
+      },
+      "examples": [
+        {
+          "en": "The company must follow the latest safety regulations.",
+          "vi": "Công ty phải tuân thủ các quy định an toàn mới nhất."
+        },
+        {
+          "en": "New regulations will come into effect next month.",
+          "vi": "Các quy định mới sẽ có hiệu lực vào tháng tới."
+        }
+      ],
+      "distractors": [
+        "suggestion",
+        "custom",
+        "exception"
+      ],
+      "status": "draft",
+      "icon": "📚",
+      "normalized_word": "regulation",
+      "topics": [
+        "p5-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-relatively",
+      "word": "relatively",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-19",
+      "sense": {
+        "vi": "tương đối; khá",
+        "def_en": "to a certain degree, especially when compared with something else"
+      },
+      "phrase": {
+        "en": "relatively easy",
+        "vi": "tương đối dễ"
+      },
+      "examples": [
+        {
+          "en": "The instructions are relatively easy to follow.",
+          "vi": "Các hướng dẫn tương đối dễ làm theo."
+        },
+        {
+          "en": "Housing is relatively expensive in the city centre.",
+          "vi": "Nhà ở tương đối đắt đỏ tại trung tâm thành phố."
+        }
+      ],
+      "distractors": [
+        "completely",
+        "absolutely",
+        "equally"
+      ],
+      "status": "draft",
+      "icon": "📚",
+      "normalized_word": "relatively",
+      "topics": [
+        "p5-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-relevant",
+      "word": "relevant",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-19",
+      "sense": {
+        "vi": "có liên quan; thích hợp",
+        "def_en": "closely connected with the subject or situation being discussed"
+      },
+      "phrase": {
+        "en": "relevant information",
+        "vi": "thông tin liên quan"
+      },
+      "examples": [
+        {
+          "en": "Please include only relevant details in your application.",
+          "vi": "Vui lòng chỉ đưa những chi tiết liên quan vào đơn đăng ký."
+        },
+        {
+          "en": "Her experience is highly relevant to this position.",
+          "vi": "Kinh nghiệm của cô ấy rất phù hợp với vị trí này."
+        }
+      ],
+      "distractors": [
+        "unrelated",
+        "unnecessary",
+        "opposite"
+      ],
+      "status": "draft",
+      "icon": "📚",
+      "normalized_word": "relevant",
+      "topics": [
+        "p5-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-relief",
+      "word": "relief",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-19",
+      "sense": {
+        "vi": "sự nhẹ nhõm; sự giảm bớt",
+        "def_en": "a feeling of comfort after worry or difficulty has ended"
+      },
+      "phrase": {
+        "en": "a sense of relief",
+        "vi": "cảm giác nhẹ nhõm"
+      },
+      "examples": [
+        {
+          "en": "It was a relief to hear that everyone arrived safely.",
+          "vi": "Thật nhẹ nhõm khi biết mọi người đã đến nơi an toàn."
+        },
+        {
+          "en": "The rain brought some relief from the heat.",
+          "vi": "Cơn mưa giúp giảm bớt cái nóng."
+        }
+      ],
+      "distractors": [
+        "pressure",
+        "concern",
+        "burden"
+      ],
+      "status": "draft",
+      "icon": "📚",
+      "normalized_word": "relief",
+      "topics": [
+        "p5-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rely",
+      "word": "rely",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-19",
+      "sense": {
+        "vi": "dựa vào; tin cậy",
+        "def_en": "to need or depend on someone or something"
+      },
+      "phrase": {
+        "en": "rely on a friend",
+        "vi": "dựa vào một người bạn"
+      },
+      "examples": [
+        {
+          "en": "You can rely on her to finish the work on time.",
+          "vi": "Bạn có thể tin tưởng cô ấy sẽ hoàn thành công việc đúng hạn."
+        },
+        {
+          "en": "Many small businesses rely on regular customers.",
+          "vi": "Nhiều doanh nghiệp nhỏ phụ thuộc vào khách hàng thường xuyên."
+        }
+      ],
+      "distractors": [
+        "doubt",
+        "avoid",
+        "reject"
+      ],
+      "status": "draft",
+      "icon": "📚",
+      "normalized_word": "rely",
+      "topics": [
+        "p5-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-remark",
+      "word": "remark",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-19",
+      "sense": {
+        "vi": "lời nhận xét; nhận xét ngắn",
+        "def_en": "something that you say or write that expresses an opinion"
+      },
+      "phrase": {
+        "en": "make a remark",
+        "vi": "đưa ra nhận xét"
+      },
+      "examples": [
+        {
+          "en": "He made a useful remark about the final design.",
+          "vi": "Anh ấy đưa ra một nhận xét hữu ích về thiết kế cuối cùng."
+        },
+        {
+          "en": "Her brief remark started an interesting discussion.",
+          "vi": "Nhận xét ngắn của cô ấy mở đầu một cuộc thảo luận thú vị."
+        }
+      ],
+      "distractors": [
+        "question",
+        "instruction",
+        "promise"
+      ],
+      "status": "draft",
+      "icon": "📚",
+      "normalized_word": "remark",
+      "topics": [
+        "p5-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
