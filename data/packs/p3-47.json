@@ -138,9 +138,9 @@
         }
       ],
       "distractors": [
-        "building",
-        "journey",
-        "passenger"
+        "car",
+        "truck",
+        "bus"
       ],
       "status": "draft",
       "icon": "📗",
@@ -182,9 +182,9 @@
         }
       ],
       "distractors": [
-        "noise",
-        "smell",
-        "temperature"
+        "sight",
+        "scenery",
+        "outlook"
       ],
       "status": "draft",
       "icon": "📗",
@@ -222,9 +222,9 @@
         }
       ],
       "distractors": [
-        "vitamin",
-        "mineral",
-        "bacteria"
+        "pathogen",
+        "germ",
+        "infection"
       ],
       "status": "draft",
       "icon": "📗",
@@ -262,9 +262,9 @@
         }
       ],
       "distractors": [
-        "face",
-        "gesture",
-        "shadow"
+        "sound",
+        "tone",
+        "speech"
       ],
       "status": "draft",
       "icon": "📗",
@@ -386,9 +386,9 @@
         }
       ],
       "distractors": [
-        "cloud",
-        "stone",
-        "forest"
+        "swell",
+        "surge",
+        "tide"
       ],
       "status": "draft",
       "icon": "📗",
@@ -466,9 +466,9 @@
         }
       ],
       "distractors": [
-        "cable",
-        "screen",
-        "keyboard"
+        "internet",
+        "website",
+        "network"
       ],
       "status": "draft",
       "icon": "📗",
@@ -506,9 +506,9 @@
         }
       ],
       "distractors": [
-        "birthday",
-        "meeting",
-        "lesson"
+        "marriage",
+        "ceremony",
+        "celebration"
       ],
       "status": "draft",
       "icon": "📗",
@@ -546,9 +546,9 @@
         }
       ],
       "distractors": [
-        "height",
-        "length",
-        "speed"
+        "mass",
+        "load",
+        "heaviness"
       ],
       "status": "draft",
       "icon": "📗",
@@ -586,9 +586,9 @@
         }
       ],
       "distractors": [
-        "dry",
-        "empty",
-        "warm"
+        "damp",
+        "moist",
+        "soaked"
       ],
       "status": "draft",
       "icon": "📗",
@@ -714,9 +714,9 @@
         }
       ],
       "distractors": [
-        "half",
-        "single",
-        "broken"
+        "entire",
+        "complete",
+        "total"
       ],
       "status": "draft",
       "icon": "📗",
@@ -834,9 +834,9 @@
         }
       ],
       "distractors": [
-        "domestic",
-        "tame",
-        "artificial"
+        "untamed",
+        "feral",
+        "domestic"
       ],
       "status": "draft",
       "icon": "📗",
