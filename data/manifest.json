@@ -3233,8 +3233,42 @@
       },
       "file": "packs/p4-04.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-05",
+      "dot": 4,
+      "title_vi": "Học tập và cộng đồng",
+      "title_en": "Learning & community",
+      "words": [
+        "w-campus",
+        "w-candidate",
+        "w-cap",
+        "w-captain",
+        "w-careless",
+        "w-category",
+        "w-ceiling",
+        "w-celebration",
+        "w-central",
+        "w-ceremony",
+        "w-chain",
+        "w-challenge",
+        "w-champion",
+        "w-channel",
+        "w-chapter",
+        "w-charge",
+        "w-cheat",
+        "w-cheerful",
+        "w-chemical",
+        "w-chest"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p4-05.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1773,
+  "total_words": 1793,
   "pack_count": 100
 }
