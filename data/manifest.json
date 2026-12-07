@@ -3471,8 +3471,42 @@
       },
       "file": "packs/p4-11.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-12",
+      "dot": 4,
+      "title_vi": "Khám phá, trải nghiệm và đời sống",
+      "title_en": "Exploration, Experience & Everyday Life",
+      "words": [
+        "w-exchange",
+        "w-excitement",
+        "w-exhibition",
+        "w-expand",
+        "w-expected",
+        "w-expedition",
+        "w-experienced",
+        "w-explore",
+        "w-export",
+        "w-fairly",
+        "w-familiar",
+        "w-fancy",
+        "w-fascinating",
+        "w-fashionable",
+        "w-fasten",
+        "w-favour",
+        "w-fence",
+        "w-file",
+        "w-financial",
+        "w-fitness"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p4-12.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1913,
+  "total_words": 1933,
   "pack_count": 100
 }
