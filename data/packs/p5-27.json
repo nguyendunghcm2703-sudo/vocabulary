@@ -36,7 +36,7 @@
     {
       "id": "w-capture",
       "word": "capture",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-27",
@@ -56,6 +56,10 @@
         {
           "en": "This report captures the main points of the discussion.",
           "vi": "Bản báo cáo này ghi lại những điểm chính của cuộc thảo luận."
+        },
+        {
+          "en": "The camera captured the beautiful view.",
+          "vi": "Máy ảnh ghi lại khung cảnh tuyệt đẹp."
         }
       ],
       "distractors": [
@@ -76,7 +80,7 @@
     {
       "id": "w-conflict",
       "word": "conflict",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-27",
@@ -96,6 +100,10 @@
         {
           "en": "The story explores the conflict between tradition and change.",
           "vi": "Câu chuyện khám phá mâu thuẫn giữa truyền thống và sự thay đổi."
+        },
+        {
+          "en": "The two groups conflicted over the proposed changes.",
+          "vi": "Hai nhóm bất đồng gay gắt về những thay đổi được đề xuất."
         }
       ],
       "distractors": [
@@ -116,7 +124,7 @@
     {
       "id": "w-defeat",
       "word": "defeat",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-27",
@@ -136,6 +144,10 @@
         {
           "en": "She defeated several strong players to reach the final.",
           "vi": "Cô ấy vượt qua nhiều đối thủ mạnh để vào chung kết."
+        },
+        {
+          "en": "Our team suffered a narrow defeat.",
+          "vi": "Đội chúng tôi chịu một thất bại sít sao."
         }
       ],
       "distractors": [
@@ -396,7 +408,7 @@
     {
       "id": "w-mass",
       "word": "mass",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-27",
@@ -416,6 +428,10 @@
         {
           "en": "A mass of clouds covered the sky.",
           "vi": "Một khối mây lớn bao phủ bầu trời."
+        },
+        {
+          "en": "The building has a mass of about 500 tonnes.",
+          "vi": "Tòa nhà có khối lượng khoảng 500 tấn."
         }
       ],
       "distractors": [
@@ -516,7 +532,7 @@
     {
       "id": "w-strike",
       "word": "strike",
-      "pos": "n.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-27",
@@ -536,6 +552,10 @@
         {
           "en": "The strike caused delays across the transport network.",
           "vi": "Cuộc đình công gây ra tình trạng chậm trễ trên toàn mạng lưới giao thông."
+        },
+        {
+          "en": "The workers voted to strike.",
+          "vi": "Các công nhân bỏ phiếu quyết định đình công."
         }
       ],
       "distractors": [
@@ -556,7 +576,7 @@
     {
       "id": "w-transfer",
       "word": "transfer",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B2",
       "dot": 5,
       "pack": "p5-27",
@@ -576,6 +596,10 @@
         {
           "en": "The company transferred her to its Singapore office.",
           "vi": "Công ty chuyển cô ấy đến văn phòng ở Singapore."
+        },
+        {
+          "en": "The club completed the transfer of the player.",
+          "vi": "Câu lạc bộ đã hoàn tất việc chuyển nhượng cầu thủ."
         }
       ],
       "distractors": [
