@@ -80,7 +80,7 @@
       "dot": 5,
       "pack": "p5-19",
       "sense": {
-        "vi": "xếp hạng; thứ hạng",
+        "vi": "thứ hạng; cấp bậc",
         "def_en": "a position in a list that shows how good, important, or successful someone or something is"
       },
       "phrase": {
@@ -89,12 +89,12 @@
       },
       "examples": [
         {
-          "en": "The university has a high rank in the national list.",
-          "vi": "Trường đại học có thứ hạng cao trong danh sách toàn quốc."
+          "en": "She achieved a high rank in the competition.",
+          "vi": "Cô ấy đạt thứ hạng cao trong cuộc thi."
         },
         {
-          "en": "The players were ranked according to their results.",
-          "vi": "Các cầu thủ được xếp hạng dựa trên kết quả của họ."
+          "en": "He holds a senior rank in the organization.",
+          "vi": "Anh ấy giữ cấp bậc cao trong tổ chức."
         }
       ],
       "distractors": [
