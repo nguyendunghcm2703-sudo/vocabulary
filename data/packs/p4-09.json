@@ -555,7 +555,7 @@
     {
       "id": "w-discount",
       "word": "discount",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-09",
@@ -575,6 +575,10 @@
         {
           "en": "The shop offers a ten per cent discount.",
           "vi": "Cửa hàng giảm giá mười phần trăm."
+        },
+        {
+          "en": "The shop discounted the old stock.",
+          "vi": "Cửa hàng giảm giá số hàng tồn cũ."
         }
       ],
       "distractors": [
@@ -595,7 +599,7 @@
     {
       "id": "w-dislike",
       "word": "dislike",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-09",
@@ -615,6 +619,10 @@
         {
           "en": "He dislikes noisy places.",
           "vi": "Anh ấy không thích những nơi ồn ào."
+        },
+        {
+          "en": "He has a strong dislike of loud music.",
+          "vi": "Anh ấy rất không thích nhạc lớn."
         }
       ],
       "distractors": [
@@ -635,7 +643,7 @@
     {
       "id": "w-divide",
       "word": "divide",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-09",
@@ -655,6 +663,10 @@
         {
           "en": "We divided the work equally.",
           "vi": "Chúng tôi chia công việc đồng đều."
+        },
+        {
+          "en": "There was a clear divide between the two groups.",
+          "vi": "Có sự chia rẽ rõ rệt giữa hai nhóm."
         }
       ],
       "distractors": [
@@ -755,7 +767,7 @@
     {
       "id": "w-doubt",
       "word": "doubt",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-09",
@@ -775,6 +787,10 @@
         {
           "en": "There is no doubt that practice helps you improve.",
           "vi": "Không còn nghi ngờ gì rằng luyện tập giúp bạn tiến bộ."
+        },
+        {
+          "en": "I doubt that the train will arrive on time.",
+          "vi": "Tôi nghi ngờ rằng tàu sẽ đến đúng giờ."
         }
       ],
       "distractors": [
