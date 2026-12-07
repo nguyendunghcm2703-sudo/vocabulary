@@ -173,8 +173,8 @@
           "vi": "Không, tôi không cần giúp đỡ."
         },
         {
-          "en": "There is no milk in the fridge.",
-          "vi": "Không có sữa trong tủ lạnh."
+          "en": "No, I don't think so.",
+          "vi": "Không, tôi không nghĩ vậy."
         }
       ],
       "distractors": [
@@ -289,12 +289,12 @@
       },
       "examples": [
         {
-          "en": "We drove north for two hours.",
-          "vi": "Chúng tôi lái xe về phía bắc trong hai giờ."
-        },
-        {
           "en": "The north of the country is cooler.",
           "vi": "Miền bắc của đất nước mát hơn."
+        },
+        {
+          "en": "My grandparents live in the north.",
+          "vi": "Ông bà tôi sống ở miền bắc."
         }
       ],
       "distractors": [
