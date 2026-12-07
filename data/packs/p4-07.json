@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p4-07",
+    "dot": 4,
+    "title_vi": "Tư duy, giao tiếp và quyết định",
+    "title_en": "Thinking, Communication & Decisions",
+    "words": [
+      "w-concentrate",
+      "w-conclude",
+      "w-conclusion",
+      "w-confident",
+      "w-confirm",
+      "w-confuse",
+      "w-confused",
+      "w-connection",
+      "w-consequence",
+      "w-consist",
+      "w-consume",
+      "w-consumer",
+      "w-contact",
+      "w-container",
+      "w-content",
+      "w-continuous",
+      "w-contrast",
+      "w-convenient",
+      "w-convince",
+      "w-costume"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-concentrate",
+      "word": "concentrate",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-07",
+      "sense": {
+        "vi": "tập trung",
+        "def_en": "to give all your attention to something"
+      },
+      "phrase": {
+        "en": "concentrate on your work",
+        "vi": "tập trung vào công việc"
+      },
+      "examples": [
+        {
+          "en": "I find it hard to concentrate when the room is noisy.",
+          "vi": "Tôi thấy khó tập trung khi căn phòng ồn ào."
+        },
+        {
+          "en": "Please concentrate on the main question.",
+          "vi": "Hãy tập trung vào câu hỏi chính."
+        }
+      ],
+      "distractors": [
+        "relax",
+        "ignore",
+        "interrupt"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "concentrate",
+      "topics": [
+        "p4-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-conclude",
+      "word": "conclude",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-07",
+      "sense": {
+        "vi": "kết luận; đi đến kết luận",
+        "def_en": "to decide something after thinking about the facts"
+      },
+      "phrase": {
+        "en": "conclude that something is true",
+        "vi": "kết luận rằng điều gì là đúng"
+      },
+      "examples": [
+        {
+          "en": "The report concludes that more research is needed.",
+          "vi": "Báo cáo kết luận rằng cần nghiên cứu thêm."
+        },
+        {
+          "en": "We can conclude that the plan was successful.",
+          "vi": "Chúng ta có thể kết luận rằng kế hoạch đã thành công."
+        }
+      ],
+      "distractors": [
+        "wonder",
+        "doubt",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "conclude",
+      "topics": [
+        "p4-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-conclusion",
+      "word": "conclusion",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-07",
+      "sense": {
+        "vi": "kết luận",
+        "def_en": "a decision or opinion reached after considering information"
+      },
+      "phrase": {
+        "en": "reach a conclusion",
+        "vi": "đi đến kết luận"
+      },
+      "examples": [
+        {
+          "en": "We reached the same conclusion.",
+          "vi": "Chúng tôi đi đến cùng một kết luận."
+        },
+        {
+          "en": "The conclusion of the report is easy to understand.",
+          "vi": "Phần kết luận của báo cáo rất dễ hiểu."
+        }
+      ],
+      "distractors": [
+        "question",
+        "example",
+        "beginning"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "conclusion",
+      "topics": [
+        "p4-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-confident",
+      "word": "confident",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-07",
+      "sense": {
+        "vi": "tự tin",
+        "def_en": "feeling sure about your abilities or yourself"
+      },
+      "phrase": {
+        "en": "feel confident",
+        "vi": "cảm thấy tự tin"
+      },
+      "examples": [
+        {
+          "en": "She feels confident about the interview.",
+          "vi": "Cô ấy cảm thấy tự tin về buổi phỏng vấn."
+        },
+        {
+          "en": "Practice can help you become more confident.",
+          "vi": "Luyện tập có thể giúp bạn trở nên tự tin hơn."
+        }
+      ],
+      "distractors": [
+        "nervous",
+        "uncertain",
+        "ashamed"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "confident",
+      "topics": [
+        "p4-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-confirm",
+      "word": "confirm",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-07",
+      "sense": {
+        "vi": "xác nhận",
+        "def_en": "to say or show that something is true or definite"
+      },
+      "phrase": {
+        "en": "confirm a booking",
+        "vi": "xác nhận đặt chỗ"
+      },
+      "examples": [
+        {
+          "en": "Please confirm your appointment by email.",
+          "vi": "Vui lòng xác nhận lịch hẹn qua email."
+        },
+        {
+          "en": "The hotel called to confirm our reservation.",
+          "vi": "Khách sạn gọi để xác nhận đặt phòng của chúng tôi."
+        }
+      ],
+      "distractors": [
+        "cancel",
+        "deny",
+        "hide"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "confirm",
+      "topics": [
+        "p4-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-confuse",
+      "word": "confuse",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-07",
+      "sense": {
+        "vi": "làm bối rối; gây nhầm lẫn",
+        "def_en": "to make someone unable to understand something clearly"
+      },
+      "phrase": {
+        "en": "confuse two names",
+        "vi": "nhầm lẫn hai cái tên"
+      },
+      "examples": [
+        {
+          "en": "The similar names confuse me.",
+          "vi": "Những cái tên giống nhau khiến tôi bối rối."
+        },
+        {
+          "en": "Don't confuse the two documents.",
+          "vi": "Đừng nhầm lẫn hai tài liệu đó."
+        }
+      ],
+      "distractors": [
+        "explain",
+        "remind",
+        "inform"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "confuse",
+      "topics": [
+        "p4-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-confused",
+      "word": "confused",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-07",
+      "sense": {
+        "vi": "bối rối; không hiểu rõ",
+        "def_en": "unable to understand something or think clearly about it"
+      },
+      "phrase": {
+        "en": "feel confused",
+        "vi": "cảm thấy bối rối"
+      },
+      "examples": [
+        {
+          "en": "I was confused by the instructions.",
+          "vi": "Tôi bối rối vì những hướng dẫn đó."
+        },
+        {
+          "en": "He looked confused when I changed the plan.",
+          "vi": "Anh ấy trông có vẻ bối rối khi tôi thay đổi kế hoạch."
+        }
+      ],
+      "distractors": [
+        "certain",
+        "pleased",
+        "relaxed"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "confused",
+      "topics": [
+        "p4-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-connection",
+      "word": "connection",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-07",
+      "sense": {
+        "vi": "sự kết nối; mối liên hệ",
+        "def_en": "a relationship or link between people, things or places"
+      },
+      "phrase": {
+        "en": "internet connection",
+        "vi": "kết nối internet"
+      },
+      "examples": [
+        {
+          "en": "The internet connection is slow today.",
+          "vi": "Kết nối internet hôm nay chậm."
+        },
+        {
+          "en": "There is a strong connection between the two ideas.",
+          "vi": "Có mối liên hệ chặt chẽ giữa hai ý tưởng."
+        }
+      ],
+      "distractors": [
+        "distance",
+        "difference",
+        "argument"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "connection",
+      "topics": [
+        "p4-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-consequence",
+      "word": "consequence",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-07",
+      "sense": {
+        "vi": "hậu quả; kết quả",
+        "def_en": "a result of an action or situation, especially a bad one"
+      },
+      "phrase": {
+        "en": "face the consequences",
+        "vi": "đối mặt với hậu quả"
+      },
+      "examples": [
+        {
+          "en": "Every decision has a consequence.",
+          "vi": "Mỗi quyết định đều có một kết quả."
+        },
+        {
+          "en": "He understood the consequences of being late.",
+          "vi": "Anh ấy hiểu hậu quả của việc đến muộn."
+        }
+      ],
+      "distractors": [
+        "intention",
+        "permission",
+        "method"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "consequence",
+      "topics": [
+        "p4-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-consist",
+      "word": "consist",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-07",
+      "sense": {
+        "vi": "bao gồm; gồm có",
+        "def_en": "to be made up of particular parts or things"
+      },
+      "phrase": {
+        "en": "consist of three parts",
+        "vi": "gồm ba phần"
+      },
+      "examples": [
+        {
+          "en": "The course consists of ten lessons.",
+          "vi": "Khóa học gồm mười bài học."
+        },
+        {
+          "en": "A healthy meal should consist of different foods.",
+          "vi": "Một bữa ăn lành mạnh nên bao gồm nhiều loại thực phẩm khác nhau."
+        }
+      ],
+      "distractors": [
+        "belong",
+        "depend",
+        "continue"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "consist",
+      "topics": [
+        "p4-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-consume",
+      "word": "consume",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-07",
+      "sense": {
+        "vi": "tiêu thụ; sử dụng",
+        "def_en": "to use food, energy or another resource"
+      },
+      "phrase": {
+        "en": "consume less energy",
+        "vi": "tiêu thụ ít năng lượng hơn"
+      },
+      "examples": [
+        {
+          "en": "This machine consumes very little electricity.",
+          "vi": "Máy này tiêu thụ rất ít điện."
+        },
+        {
+          "en": "People should avoid consuming too much sugar.",
+          "vi": "Mọi người nên tránh tiêu thụ quá nhiều đường."
+        }
+      ],
+      "distractors": [
+        "produce",
+        "save",
+        "create"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "consume",
+      "topics": [
+        "p4-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-consumer",
+      "word": "consumer",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-07",
+      "sense": {
+        "vi": "người tiêu dùng",
+        "def_en": "a person who buys or uses goods and services"
+      },
+      "phrase": {
+        "en": "consumer choice",
+        "vi": "sự lựa chọn của người tiêu dùng"
+      },
+      "examples": [
+        {
+          "en": "Consumers can compare prices online.",
+          "vi": "Người tiêu dùng có thể so sánh giá trực tuyến."
+        },
+        {
+          "en": "The company listens to its consumers.",
+          "vi": "Công ty lắng nghe người tiêu dùng."
+        }
+      ],
+      "distractors": [
+        "producer",
+        "employee",
+        "visitor"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "consumer",
+      "topics": [
+        "p4-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-contact",
+      "word": "contact",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-07",
+      "sense": {
+        "vi": "sự liên hệ; người liên lạc",
+        "def_en": "communication with someone, or a person you can communicate with"
+      },
+      "phrase": {
+        "en": "keep in contact",
+        "vi": "giữ liên lạc"
+      },
+      "examples": [
+        {
+          "en": "Please keep in contact after the course.",
+          "vi": "Hãy giữ liên lạc sau khóa học."
+        },
+        {
+          "en": "I have a contact at the local office.",
+          "vi": "Tôi có một người quen liên hệ ở văn phòng địa phương."
+        }
+      ],
+      "distractors": [
+        "silence",
+        "distance",
+        "secret"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "contact",
+      "topics": [
+        "p4-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-container",
+      "word": "container",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-07",
+      "sense": {
+        "vi": "đồ chứa; vật đựng",
+        "def_en": "an object used for holding or storing something"
+      },
+      "phrase": {
+        "en": "a plastic container",
+        "vi": "hộp nhựa"
+      },
+      "examples": [
+        {
+          "en": "Put the leftovers in a container.",
+          "vi": "Hãy cho thức ăn thừa vào hộp."
+        },
+        {
+          "en": "The container is large enough for all the books.",
+          "vi": "Chiếc hộp đủ lớn để đựng tất cả sách."
+        }
+      ],
+      "distractors": [
+        "envelope",
+        "blanket",
+        "machine"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "container",
+      "topics": [
+        "p4-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-content",
+      "word": "content",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-07",
+      "sense": {
+        "vi": "nội dung",
+        "def_en": "the information or ideas contained in something such as a book, website or speech"
+      },
+      "phrase": {
+        "en": "online content",
+        "vi": "nội dung trực tuyến"
+      },
+      "examples": [
+        {
+          "en": "The website has useful content for learners.",
+          "vi": "Trang web có nội dung hữu ích cho người học."
+        },
+        {
+          "en": "I read the content before sharing the page.",
+          "vi": "Tôi đọc nội dung trước khi chia sẻ trang đó."
+        }
+      ],
+      "distractors": [
+        "cover",
+        "title",
+        "price"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "content",
+      "topics": [
+        "p4-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-continuous",
+      "word": "continuous",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-07",
+      "sense": {
+        "vi": "liên tục; không gián đoạn",
+        "def_en": "continuing without stopping or being interrupted"
+      },
+      "phrase": {
+        "en": "continuous improvement",
+        "vi": "sự cải thiện liên tục"
+      },
+      "examples": [
+        {
+          "en": "The machine makes a continuous noise.",
+          "vi": "Chiếc máy phát ra tiếng ồn liên tục."
+        },
+        {
+          "en": "Learning a language requires continuous practice.",
+          "vi": "Học một ngôn ngữ đòi hỏi sự luyện tập liên tục."
+        }
+      ],
+      "distractors": [
+        "occasional",
+        "temporary",
+        "separate"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "continuous",
+      "topics": [
+        "p4-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-contrast",
+      "word": "contrast",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-07",
+      "sense": {
+        "vi": "sự tương phản; sự khác biệt rõ rệt",
+        "def_en": "a clear difference between two things"
+      },
+      "phrase": {
+        "en": "in contrast",
+        "vi": "trái lại; ngược lại"
+      },
+      "examples": [
+        {
+          "en": "There is a strong contrast between the two pictures.",
+          "vi": "Có sự tương phản rõ rệt giữa hai bức tranh."
+        },
+        {
+          "en": "In contrast, the second plan is much cheaper.",
+          "vi": "Ngược lại, kế hoạch thứ hai rẻ hơn nhiều."
+        }
+      ],
+      "distractors": [
+        "similarity",
+        "agreement",
+        "connection"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "contrast",
+      "topics": [
+        "p4-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-convenient",
+      "word": "convenient",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-07",
+      "sense": {
+        "vi": "thuận tiện",
+        "def_en": "useful or easy for someone because it saves time or effort"
+      },
+      "phrase": {
+        "en": "a convenient time",
+        "vi": "thời gian thuận tiện"
+      },
+      "examples": [
+        {
+          "en": "Is tomorrow afternoon convenient for you?",
+          "vi": "Chiều mai có thuận tiện cho bạn không?"
+        },
+        {
+          "en": "Online banking is convenient for many people.",
+          "vi": "Ngân hàng trực tuyến thuận tiện với nhiều người."
+        }
+      ],
+      "distractors": [
+        "inconvenient",
+        "distant",
+        "complicated"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "convenient",
+      "topics": [
+        "p4-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-convince",
+      "word": "convince",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-07",
+      "sense": {
+        "vi": "thuyết phục",
+        "def_en": "to make someone believe that something is true or persuade them to do something"
+      },
+      "phrase": {
+        "en": "convince someone to try",
+        "vi": "thuyết phục ai thử"
+      },
+      "examples": [
+        {
+          "en": "She convinced me to join the course.",
+          "vi": "Cô ấy thuyết phục tôi tham gia khóa học."
+        },
+        {
+          "en": "The evidence convinced him that he was wrong.",
+          "vi": "Bằng chứng thuyết phục anh ấy rằng mình đã sai."
+        }
+      ],
+      "distractors": [
+        "prevent",
+        "confuse",
+        "warn"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "convince",
+      "topics": [
+        "p4-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-costume",
+      "word": "costume",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-07",
+      "sense": {
+        "vi": "trang phục hóa trang; trang phục biểu diễn",
+        "def_en": "clothes worn by an actor or to make you look like someone or something else"
+      },
+      "phrase": {
+        "en": "a traditional costume",
+        "vi": "trang phục truyền thống"
+      },
+      "examples": [
+        {
+          "en": "The dancers wore colourful costumes.",
+          "vi": "Các vũ công mặc trang phục nhiều màu sắc."
+        },
+        {
+          "en": "He bought a costume for the school play.",
+          "vi": "Anh ấy mua trang phục cho vở diễn ở trường."
+        }
+      ],
+      "distractors": [
+        "uniform",
+        "uniformity",
+        "jewellery"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "costume",
+      "topics": [
+        "p4-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
