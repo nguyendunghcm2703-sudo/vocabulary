@@ -40,21 +40,21 @@
       "dot": 2,
       "pack": "p2-49",
       "sense": {
-        "vi": "何时；什么时候",
+        "vi": "khi nào; lúc nào",
         "def_en": "used to ask or talk about the time at which something happens"
       },
       "phrase": {
         "en": "when do you start?",
-        "vi": "你什么时候开始？"
+        "vi": "Bạn bắt đầu lúc nào?"
       },
       "examples": [
         {
           "en": "When does the next bus arrive?",
-          "vi": "下一班公交车什么时候到？"
+          "vi": "Chuyến xe buýt tiếp theo đến lúc nào?"
         },
         {
           "en": "I remember when we first met.",
-          "vi": "我记得我们第一次见面的时候。"
+          "vi": "Tôi nhớ lúc chúng ta mới gặp nhau."
         }
       ],
       "distractors": [
@@ -80,21 +80,21 @@
       "dot": 2,
       "pack": "p2-49",
       "sense": {
-        "vi": "哪里；在什么地方",
+        "vi": "ở đâu; nơi nào",
         "def_en": "used to ask or talk about the place in which something happens"
       },
       "phrase": {
         "en": "where are you from?",
-        "vi": "你来自哪里？"
+        "vi": "Bạn đến từ đâu?"
       },
       "examples": [
         {
           "en": "Where did you put my keys?",
-          "vi": "你把我的钥匙放在哪里了？"
+          "vi": "Bạn đã để chìa khóa của tôi ở đâu?"
         },
         {
           "en": "This is the café where we met.",
-          "vi": "这就是我们见面的那家咖啡馆。"
+          "vi": "Đây là quán cà phê nơi chúng ta đã gặp nhau."
         }
       ],
       "distractors": [
@@ -120,21 +120,21 @@
       "dot": 2,
       "pack": "p2-49",
       "sense": {
-        "vi": "哪一个；哪个",
+        "vi": "nào; cái nào; người nào",
         "def_en": "used to ask or refer to one or more people or things from a group"
       },
       "phrase": {
         "en": "which one do you prefer?",
-        "vi": "你更喜欢哪一个？"
+        "vi": "Bạn thích cái nào hơn?"
       },
       "examples": [
         {
           "en": "Which bus goes to the airport?",
-          "vi": "哪路公交车去机场？"
+          "vi": "Xe buýt nào đi đến sân bay?"
         },
         {
           "en": "I don't know which answer is correct.",
-          "vi": "我不知道哪个答案是正确的。"
+          "vi": "Tôi không biết câu trả lời nào là đúng."
         }
       ],
       "distractors": [
@@ -160,21 +160,21 @@
       "dot": 2,
       "pack": "p2-49",
       "sense": {
-        "vi": "将；会（表示将来）",
+        "vi": "sẽ (dùng để nói về tương lai)",
         "def_en": "used to talk about the future or say that someone is willing to do something"
       },
       "phrase": {
         "en": "will be ready",
-        "vi": "将会准备好"
+        "vi": "sẽ sẵn sàng"
       },
       "examples": [
         {
           "en": "I'll call you when I get home.",
-          "vi": "我到家后会给你打电话。"
+          "vi": "Tôi sẽ gọi cho bạn khi về đến nhà."
         },
         {
           "en": "Don't worry; everything will be fine.",
-          "vi": "别担心，一切都会好起来的。"
+          "vi": "Đừng lo; mọi chuyện sẽ ổn thôi."
         }
       ],
       "distractors": [
@@ -200,21 +200,21 @@
       "dot": 2,
       "pack": "p2-49",
       "sense": {
-        "vi": "葡萄酒",
+        "vi": "rượu vang",
         "def_en": "an alcoholic drink made from grapes"
       },
       "phrase": {
         "en": "red wine",
-        "vi": "红葡萄酒"
+        "vi": "rượu vang đỏ"
       },
       "examples": [
         {
           "en": "The shop sells wine from different countries.",
-          "vi": "这家商店出售来自不同国家的葡萄酒。"
+          "vi": "Cửa hàng bán rượu vang từ nhiều quốc gia khác nhau."
         },
         {
           "en": "The bottle of wine was on the table.",
-          "vi": "那瓶葡萄酒在桌子上。"
+          "vi": "Chai rượu vang ở trên bàn."
         }
       ],
       "distractors": [
@@ -240,21 +240,21 @@
       "dot": 2,
       "pack": "p2-49",
       "sense": {
-        "vi": "冬天；冬季",
+        "vi": "mùa đông",
         "def_en": "the coldest season of the year, after autumn and before spring"
       },
       "phrase": {
         "en": "in winter",
-        "vi": "在冬天"
+        "vi": "vào mùa đông"
       },
       "examples": [
         {
           "en": "It often rains here in winter.",
-          "vi": "这里冬天经常下雨。"
+          "vi": "Ở đây trời thường mưa vào mùa đông."
         },
         {
           "en": "We usually visit our family during the winter.",
-          "vi": "我们通常在冬季探望家人。"
+          "vi": "Chúng tôi thường đi thăm gia đình vào mùa đông."
         }
       ],
       "distractors": [
@@ -280,21 +280,21 @@
       "dot": 2,
       "pack": "p2-49",
       "sense": {
-        "vi": "和；与；带有",
+        "vi": "với; cùng với; bằng",
         "def_en": "in the company of someone or something; having or using something"
       },
       "phrase": {
         "en": "with my family",
-        "vi": "和我的家人在一起"
+        "vi": "cùng với gia đình tôi"
       },
       "examples": [
         {
           "en": "Would you like to come with us?",
-          "vi": "你愿意和我们一起去吗？"
+          "vi": "Bạn có muốn đi cùng chúng tôi không?"
         },
         {
           "en": "She opened the door with a key.",
-          "vi": "她用钥匙打开了门。"
+          "vi": "Cô ấy dùng chìa khóa để mở cửa."
         }
       ],
       "distractors": [
@@ -320,21 +320,21 @@
       "dot": 2,
       "pack": "p2-49",
       "sense": {
-        "vi": "没有；不带",
+        "vi": "không có; thiếu; không dùng",
         "def_en": "not having or not using something"
       },
       "phrase": {
         "en": "without a doubt",
-        "vi": "毫无疑问"
+        "vi": "không chút nghi ngờ; chắc chắn"
       },
       "examples": [
         {
           "en": "I can't work without my glasses.",
-          "vi": "没有眼镜我无法工作。"
+          "vi": "Tôi không thể làm việc nếu không có kính."
         },
         {
           "en": "He left without saying goodbye.",
-          "vi": "他没有道别就离开了。"
+          "vi": "Anh ấy rời đi mà không nói lời tạm biệt."
         }
       ],
       "distractors": [
@@ -360,21 +360,21 @@
       "dot": 2,
       "pack": "p2-49",
       "sense": {
-        "vi": "精彩的；极好的",
+        "vi": "tuyệt vời; rất tốt đẹp",
         "def_en": "very good, enjoyable or pleasant"
       },
       "phrase": {
         "en": "a wonderful idea",
-        "vi": "一个绝妙的主意"
+        "vi": "một ý tưởng tuyệt vời"
       },
       "examples": [
         {
           "en": "We had a wonderful time together.",
-          "vi": "我们一起度过了愉快的时光。"
+          "vi": "Chúng tôi đã có khoảng thời gian tuyệt vời bên nhau."
         },
         {
           "en": "What a wonderful view!",
-          "vi": "景色真美！"
+          "vi": "Khung cảnh đẹp tuyệt vời!"
         }
       ],
       "distractors": [
@@ -400,21 +400,21 @@
       "dot": 2,
       "pack": "p2-49",
       "sense": {
-        "vi": "单词；词语",
+        "vi": "từ; từ ngữ",
         "def_en": "a single unit of language that has meaning"
       },
       "phrase": {
         "en": "learn a new word",
-        "vi": "学习一个新单词"
+        "vi": "học một từ mới"
       },
       "examples": [
         {
           "en": "I learned five new English words today.",
-          "vi": "我今天学了五个英语新单词。"
+          "vi": "Hôm nay tôi đã học năm từ tiếng Anh mới."
         },
         {
           "en": "Could you explain this word?",
-          "vi": "你能解释一下这个词吗？"
+          "vi": "Bạn có thể giải thích từ này không?"
         }
       ],
       "distractors": [
@@ -440,21 +440,21 @@
       "dot": 2,
       "pack": "p2-49",
       "sense": {
-        "vi": "工人；工作人员",
+        "vi": "người lao động; công nhân; nhân viên",
         "def_en": "a person who does a job, especially one that involves physical work"
       },
       "phrase": {
         "en": "office worker",
-        "vi": "办公室职员"
+        "vi": "nhân viên văn phòng"
       },
       "examples": [
         {
           "en": "The workers start at eight in the morning.",
-          "vi": "工人们早上八点开始工作。"
+          "vi": "Những người công nhân bắt đầu làm việc lúc tám giờ sáng."
         },
         {
           "en": "Every worker needs a safe place to work.",
-          "vi": "每位工作人员都需要安全的工作环境。"
+          "vi": "Mỗi người lao động đều cần một nơi làm việc an toàn."
         }
       ],
       "distractors": [
@@ -480,21 +480,21 @@
       "dot": 2,
       "pack": "p2-49",
       "sense": {
-        "vi": "会；愿意（用于假设、礼貌表达等）",
+        "vi": "sẽ; sẽ muốn (dùng trong giả định hoặc lời đề nghị lịch sự)",
         "def_en": "used to talk about an imagined situation or to make a polite request"
       },
       "phrase": {
         "en": "would like to",
-        "vi": "想要；愿意"
+        "vi": "muốn; mong muốn (would like to)"
       },
       "examples": [
         {
           "en": "I would like a glass of water, please.",
-          "vi": "请给我一杯水。"
+          "vi": "Tôi muốn một cốc nước, làm ơn."
         },
         {
           "en": "What would you do in this situation?",
-          "vi": "在这种情况下你会怎么做？"
+          "vi": "Bạn sẽ làm gì trong tình huống này?"
         }
       ],
       "distractors": [
@@ -520,21 +520,21 @@
       "dot": 2,
       "pack": "p2-49",
       "sense": {
-        "vi": "写；书写",
+        "vi": "viết; ghi lại",
         "def_en": "to produce words or letters with a pen, keyboard or other tool"
       },
       "phrase": {
         "en": "write a message",
-        "vi": "写一条消息"
+        "vi": "viết một tin nhắn"
       },
       "examples": [
         {
           "en": "Please write your name here.",
-          "vi": "请在这里写下你的名字。"
+          "vi": "Vui lòng viết tên bạn ở đây."
         },
         {
           "en": "I write in my diary every evening.",
-          "vi": "我每天晚上写日记。"
+          "vi": "Tôi viết nhật ký mỗi tối."
         }
       ],
       "distractors": [
@@ -560,21 +560,21 @@
       "dot": 2,
       "pack": "p2-49",
       "sense": {
-        "vi": "作家；作者",
+        "vi": "nhà văn; người viết; tác giả",
         "def_en": "a person who writes books, stories or other texts"
       },
       "phrase": {
         "en": "a famous writer",
-        "vi": "一位著名作家"
+        "vi": "một nhà văn nổi tiếng"
       },
       "examples": [
         {
           "en": "The writer is working on a new book.",
-          "vi": "这位作家正在写一本新书。"
+          "vi": "Nhà văn đang viết một cuốn sách mới."
         },
         {
           "en": "Her dream is to become a writer.",
-          "vi": "她的梦想是成为一名作家。"
+          "vi": "Ước mơ của cô ấy là trở thành nhà văn."
         }
       ],
       "distractors": [
@@ -600,21 +600,21 @@
       "dot": 2,
       "pack": "p2-49",
       "sense": {
-        "vi": "写作；书写",
+        "vi": "việc viết; kỹ năng viết; chữ viết",
         "def_en": "the activity or skill of forming words and sentences"
       },
       "phrase": {
         "en": "English writing",
-        "vi": "英语写作"
+        "vi": "kỹ năng viết tiếng Anh"
       },
       "examples": [
         {
           "en": "Writing helps me remember new words.",
-          "vi": "写作帮助我记住新单词。"
+          "vi": "Viết giúp tôi ghi nhớ từ mới."
         },
         {
           "en": "His writing is clear and easy to read.",
-          "vi": "他的字迹清晰易读。"
+          "vi": "Chữ viết của anh ấy rõ ràng và dễ đọc."
         }
       ],
       "distractors": [
@@ -640,21 +640,21 @@
       "dot": 2,
       "pack": "p2-49",
       "sense": {
-        "vi": "错误的；不正确的",
+        "vi": "sai; không đúng; nhầm",
         "def_en": "not correct or not true"
       },
       "phrase": {
         "en": "the wrong answer",
-        "vi": "错误的答案"
+        "vi": "câu trả lời sai"
       },
       "examples": [
         {
           "en": "I think this address is wrong.",
-          "vi": "我觉得这个地址不对。"
+          "vi": "Tôi nghĩ địa chỉ này không đúng."
         },
         {
           "en": "If something goes wrong, please tell me.",
-          "vi": "如果出了什么问题，请告诉我。"
+          "vi": "Nếu có vấn đề gì xảy ra, vui lòng cho tôi biết."
         }
       ],
       "distractors": [
@@ -680,21 +680,21 @@
       "dot": 2,
       "pack": "p2-49",
       "sense": {
-        "vi": "是的；对（非正式）",
+        "vi": "ừ; vâng; đúng vậy (thân mật)",
         "def_en": "an informal way of saying yes"
       },
       "phrase": {
         "en": "yeah, sure",
-        "vi": "嗯，当然"
+        "vi": "Ừ, được thôi."
       },
       "examples": [
         {
           "en": "“Are you ready?” “Yeah!”",
-          "vi": "“你准备好了吗？”“好了！”"
+          "vi": "“Bạn sẵn sàng chưa?” “Ừ!”"
         },
         {
           "en": "Yeah, I understand what you mean.",
-          "vi": "嗯，我明白你的意思。"
+          "vi": "Ừ, tôi hiểu ý bạn."
         }
       ],
       "distractors": [
@@ -720,21 +720,21 @@
       "dot": 2,
       "pack": "p2-49",
       "sense": {
-        "vi": "是；好的",
+        "vi": "vâng; có; đồng ý",
         "def_en": "used to give a positive answer or show agreement"
       },
       "phrase": {
         "en": "yes, please",
-        "vi": "好的，请给我"
+        "vi": "Vâng, làm ơn."
       },
       "examples": [
         {
           "en": "“Would you like some tea?” “Yes, please.”",
-          "vi": "“你想喝点茶吗？”“好的，谢谢。”"
+          "vi": "“Bạn có muốn uống trà không?” “Vâng, làm ơn.”"
         },
         {
           "en": "Yes, that's exactly what I wanted.",
-          "vi": "是的，那正是我想要的。"
+          "vi": "Đúng vậy, đó chính xác là điều tôi muốn."
         }
       ],
       "distractors": [
@@ -760,21 +760,21 @@
       "dot": 2,
       "pack": "p2-49",
       "sense": {
-        "vi": "昨天",
+        "vi": "hôm qua",
         "def_en": "on the day before today"
       },
       "phrase": {
         "en": "yesterday morning",
-        "vi": "昨天早上"
+        "vi": "sáng hôm qua"
       },
       "examples": [
         {
           "en": "I spoke to her yesterday.",
-          "vi": "我昨天和她谈过。"
+          "vi": "Hôm qua tôi đã nói chuyện với cô ấy."
         },
         {
           "en": "It was colder yesterday than today.",
-          "vi": "昨天比今天冷。"
+          "vi": "Hôm qua trời lạnh hơn hôm nay."
         }
       ],
       "distractors": [
@@ -800,21 +800,21 @@
       "dot": 2,
       "pack": "p2-49",
       "sense": {
-        "vi": "你；你们",
+        "vi": "bạn; các bạn; anh/chị (ngôi thứ hai)",
         "def_en": "used to refer to the person or people being spoken or written to"
       },
       "phrase": {
         "en": "you and me",
-        "vi": "你和我"
+        "vi": "bạn và tôi"
       },
       "examples": [
         {
           "en": "You can sit here if you like.",
-          "vi": "如果你愿意，可以坐在这里。"
+          "vi": "Bạn có thể ngồi ở đây nếu muốn."
         },
         {
           "en": "I hope you have a good day.",
-          "vi": "希望你今天过得愉快。"
+          "vi": "Tôi chúc bạn có một ngày tốt lành."
         }
       ],
       "distractors": [
