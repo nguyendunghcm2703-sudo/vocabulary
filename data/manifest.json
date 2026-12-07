@@ -4695,6 +4695,40 @@
       },
       "file": "packs/p5-14.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-15",
+      "dot": 5,
+      "title_vi": "Lãnh đạo, công việc và phương pháp",
+      "title_en": "Leadership, work & methods",
+      "words": [
+        "w-leadership",
+        "w-league",
+        "w-lean",
+        "w-licence",
+        "w-limited",
+        "w-lively",
+        "w-load",
+        "w-loan",
+        "w-logical",
+        "w-long-term",
+        "w-loose",
+        "w-lower",
+        "w-maintain",
+        "w-majority",
+        "w-massive",
+        "w-matching",
+        "w-maximum",
+        "w-means",
+        "w-measurement",
+        "w-melt"
+      ],
+      "theme": {
+        "h": 185,
+        "e": "🧩"
+      },
+      "file": "packs/p5-15.json",
+      "word_count": 20
     }
   ],
   "total_words": 2533,
