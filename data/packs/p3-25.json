@@ -259,8 +259,8 @@
       ],
       "distractors": [
         "cold",
-        "shade",
-        "wind"
+        "warmth",
+        "temperature"
       ],
       "status": "draft",
       "icon": "📗",
@@ -818,9 +818,9 @@
         }
       ],
       "distractors": [
-        "surface",
-        "edge",
-        "corner"
+        "gap",
+        "opening",
+        "pit"
       ],
       "status": "draft",
       "icon": "📗",
