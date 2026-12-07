@@ -281,7 +281,7 @@
       "pack": "p2-23",
       "sense": {
         "vi": "đàn ghi-ta",
-        "def_en": "a musical instrument with strings that you play by holding and moving your fingers over them"
+        "def_en": "a musical instrument with strings that you play by plucking or strumming them"
       },
       "phrase": {
         "en": "play the guitar",
@@ -773,8 +773,8 @@
           "vi": "Bức tường quá cao để trèo qua."
         },
         {
-          "en": "They live in a high building.",
-          "vi": "Họ sống trong một tòa nhà cao."
+          "en": "That building is very high.",
+          "vi": "Tòa nhà đó rất cao."
         }
       ],
       "distractors": [
