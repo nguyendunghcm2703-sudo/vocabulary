@@ -35,7 +35,7 @@
     {
       "id": "w-pop",
       "word": "pop",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-35",
@@ -53,8 +53,8 @@
           "vi": "Chị tôi nghe nhạc pop mỗi ngày."
         },
         {
-          "en": "The festival has several pop bands.",
-          "vi": "Lễ hội có một số ban nhạc pop."
+          "en": "They played some pop music at the party.",
+          "vi": "Họ mở một vài bản nhạc pop tại bữa tiệc."
         }
       ],
       "distractors": [
@@ -115,7 +115,7 @@
     {
       "id": "w-position",
       "word": "position",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-35",
@@ -133,8 +133,8 @@
           "vi": "Vui lòng đặt chiếc ghế về vị trí ban đầu."
         },
         {
-          "en": "She applied for a position in the sales team.",
-          "vi": "Cô ấy ứng tuyển một vị trí trong nhóm bán hàng."
+          "en": "Please position the chair near the window.",
+          "vi": "Vui lòng đặt chiếc ghế gần cửa sổ."
         }
       ],
       "distractors": [
@@ -275,7 +275,7 @@
     {
       "id": "w-power",
       "word": "power",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-35",
@@ -293,8 +293,8 @@
           "vi": "Cơn bão gây mất điện."
         },
         {
-          "en": "Education gives people the power to make choices.",
-          "vi": "Giáo dục trao cho mọi người khả năng đưa ra lựa chọn."
+          "en": "The engine is powered by electricity.",
+          "vi": "Động cơ được vận hành bằng điện."
         }
       ],
       "distractors": [
@@ -435,7 +435,7 @@
     {
       "id": "w-print",
       "word": "print",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-35",
@@ -453,8 +453,8 @@
           "vi": "Tôi cần in trang này cho lớp học."
         },
         {
-          "en": "The office can print your tickets.",
-          "vi": "Văn phòng có thể in vé cho bạn."
+          "en": "The print on this page is too small to read.",
+          "vi": "Chữ in trên trang này quá nhỏ để đọc."
         }
       ],
       "distractors": [
@@ -595,7 +595,7 @@
     {
       "id": "w-process",
       "word": "process",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-35",
@@ -609,12 +609,12 @@
       },
       "examples": [
         {
-          "en": "Learning a language takes time and practice.",
-          "vi": "Học một ngôn ngữ cần thời gian và luyện tập."
-        },
-        {
           "en": "The application process is simple.",
           "vi": "Quy trình đăng ký rất đơn giản."
+        },
+        {
+          "en": "The computer processes the information quickly.",
+          "vi": "Máy tính xử lý thông tin rất nhanh."
         }
       ],
       "distractors": [
@@ -675,7 +675,7 @@
     {
       "id": "w-professional",
       "word": "professional",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-35",
@@ -693,8 +693,8 @@
           "vi": "Bạn nên hỏi ý kiến một giáo viên chuyên môn."
         },
         {
-          "en": "She always behaves in a professional way.",
-          "vi": "Cô ấy luôn cư xử một cách chuyên nghiệp."
+          "en": "You should ask a professional for advice.",
+          "vi": "Bạn nên hỏi ý kiến một chuyên gia."
         }
       ],
       "distractors": [
@@ -795,7 +795,7 @@
     {
       "id": "w-program",
       "word": "program",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-35",
@@ -813,8 +813,8 @@
           "vi": "Tôi đã cài một chương trình mới trên máy tính xách tay."
         },
         {
-          "en": "This program helps students practise English.",
-          "vi": "Chương trình này giúp học sinh luyện tiếng Anh."
+          "en": "She programs computers for a living.",
+          "vi": "Cô ấy kiếm sống bằng nghề lập trình máy tính."
         }
       ],
       "distractors": [
