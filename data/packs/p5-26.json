@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p5-26",
+    "dot": 5,
+    "title_vi": "Xã hội, tư duy và sự chuyển đổi",
+    "title_en": "Society, thinking & transformation",
+    "words": [
+      "w-conservative",
+      "w-elect",
+      "w-failure",
+      "w-feather",
+      "w-gender",
+      "w-impose",
+      "w-launch",
+      "w-minister",
+      "w-nerve",
+      "w-obey",
+      "w-obligation",
+      "w-parliament",
+      "w-psychologist",
+      "w-psychology",
+      "w-rid",
+      "w-transform",
+      "w-transition",
+      "w-tropical",
+      "w-trust",
+      "w-venue"
+    ],
+    "theme": {
+      "h": 290,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-conservative",
+      "word": "conservative",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-26",
+      "sense": {
+        "vi": "thận trọng; ít muốn thay đổi",
+        "def_en": "not liking sudden changes or new ideas"
+      },
+      "phrase": {
+        "en": "a conservative approach",
+        "vi": "cách tiếp cận thận trọng"
+      },
+      "examples": [
+        {
+          "en": "They took a conservative approach to spending.",
+          "vi": "Họ chọn cách chi tiêu thận trọng."
+        },
+        {
+          "en": "The estimate is deliberately conservative.",
+          "vi": "Con số ước tính được đưa ra một cách thận trọng có chủ ý."
+        }
+      ],
+      "distractors": [
+        "radical",
+        "careless",
+        "temporary"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "conservative",
+      "topics": [
+        "p5-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-elect",
+      "word": "elect",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-26",
+      "sense": {
+        "vi": "bầu chọn",
+        "def_en": "to choose someone for a position by voting"
+      },
+      "phrase": {
+        "en": "elect a president",
+        "vi": "bầu chọn tổng thống"
+      },
+      "examples": [
+        {
+          "en": "Members will elect a new chairperson next month.",
+          "vi": "Các thành viên sẽ bầu chủ tịch mới vào tháng tới."
+        },
+        {
+          "en": "The committee was elected by local residents.",
+          "vi": "Ủy ban được cư dân địa phương bầu chọn."
+        }
+      ],
+      "distractors": [
+        "appoint",
+        "dismiss",
+        "employ"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "elect",
+      "topics": [
+        "p5-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-failure",
+      "word": "failure",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-26",
+      "sense": {
+        "vi": "sự thất bại; người/vật không thành công",
+        "def_en": "a lack of success in doing something"
+      },
+      "phrase": {
+        "en": "fear of failure",
+        "vi": "nỗi sợ thất bại"
+      },
+      "examples": [
+        {
+          "en": "Fear of failure can stop people from trying.",
+          "vi": "Nỗi sợ thất bại có thể ngăn mọi người thử sức."
+        },
+        {
+          "en": "The project was not a failure; we learned a lot.",
+          "vi": "Dự án không phải là một thất bại; chúng tôi đã học được nhiều điều."
+        }
+      ],
+      "distractors": [
+        "success",
+        "progress",
+        "attempt"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "failure",
+      "topics": [
+        "p5-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-feather",
+      "word": "feather",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-26",
+      "sense": {
+        "vi": "lông vũ",
+        "def_en": "one of the soft, light parts covering a bird's body"
+      },
+      "phrase": {
+        "en": "a bird's feather",
+        "vi": "một chiếc lông chim"
+      },
+      "examples": [
+        {
+          "en": "A white feather lay on the windowsill.",
+          "vi": "Một chiếc lông trắng nằm trên bậu cửa sổ."
+        },
+        {
+          "en": "The pillow is filled with soft feathers.",
+          "vi": "Chiếc gối được nhồi bằng lông vũ mềm."
+        }
+      ],
+      "distractors": [
+        "shell",
+        "scale",
+        "branch"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "feather",
+      "topics": [
+        "p5-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-gender",
+      "word": "gender",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-26",
+      "sense": {
+        "vi": "giới tính",
+        "def_en": "the state of being male, female or another identity"
+      },
+      "phrase": {
+        "en": "gender equality",
+        "vi": "bình đẳng giới"
+      },
+      "examples": [
+        {
+          "en": "The course discusses gender equality at work.",
+          "vi": "Khóa học thảo luận về bình đẳng giới tại nơi làm việc."
+        },
+        {
+          "en": "The form asks for your age and gender.",
+          "vi": "Biểu mẫu hỏi tuổi và giới tính của bạn."
+        }
+      ],
+      "distractors": [
+        "height",
+        "nationality",
+        "income"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "gender",
+      "topics": [
+        "p5-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-impose",
+      "word": "impose",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-26",
+      "sense": {
+        "vi": "áp đặt; bắt buộc",
+        "def_en": "to officially force a rule, tax or condition on someone"
+      },
+      "phrase": {
+        "en": "impose a restriction",
+        "vi": "áp đặt một hạn chế"
+      },
+      "examples": [
+        {
+          "en": "The school may impose a limit on class sizes.",
+          "vi": "Trường có thể áp dụng giới hạn sĩ số lớp học."
+        },
+        {
+          "en": "The new rule imposes extra costs on small businesses.",
+          "vi": "Quy định mới áp đặt thêm chi phí lên các doanh nghiệp nhỏ."
+        }
+      ],
+      "distractors": [
+        "remove",
+        "recommend",
+        "avoid"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "impose",
+      "topics": [
+        "p5-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-launch",
+      "word": "launch",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-26",
+      "sense": {
+        "vi": "ra mắt; khởi động",
+        "def_en": "to start something important or make a new product available"
+      },
+      "phrase": {
+        "en": "launch a product",
+        "vi": "ra mắt một sản phẩm"
+      },
+      "examples": [
+        {
+          "en": "The company plans to launch its new app in June.",
+          "vi": "Công ty dự định ra mắt ứng dụng mới vào tháng Sáu."
+        },
+        {
+          "en": "They launched a campaign to encourage reading.",
+          "vi": "Họ khởi động một chiến dịch khuyến khích đọc sách."
+        }
+      ],
+      "distractors": [
+        "cancel",
+        "withdraw",
+        "postpone"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "launch",
+      "topics": [
+        "p5-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-minister",
+      "word": "minister",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-26",
+      "sense": {
+        "vi": "bộ trưởng",
+        "def_en": "a senior member of a government responsible for an area of public activity"
+      },
+      "phrase": {
+        "en": "foreign minister",
+        "vi": "bộ trưởng ngoại giao"
+      },
+      "examples": [
+        {
+          "en": "The foreign minister will attend the meeting.",
+          "vi": "Bộ trưởng ngoại giao sẽ tham dự cuộc họp."
+        },
+        {
+          "en": "The minister announced a new education policy.",
+          "vi": "Bộ trưởng công bố một chính sách giáo dục mới."
+        }
+      ],
+      "distractors": [
+        "mayor",
+        "judge",
+        "director"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "minister",
+      "topics": [
+        "p5-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-nerve",
+      "word": "nerve",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-26",
+      "sense": {
+        "vi": "dây thần kinh; sự can đảm",
+        "def_en": "a fibre in the body that carries messages, or courage to do something difficult"
+      },
+      "phrase": {
+        "en": "have the nerve to do something",
+        "vi": "đủ can đảm để làm việc gì"
+      },
+      "examples": [
+        {
+          "en": "She had the nerve to speak in front of the whole audience.",
+          "vi": "Cô ấy đủ can đảm để phát biểu trước toàn thể khán giả."
+        },
+        {
+          "en": "The doctor explained how the nerve sends signals.",
+          "vi": "Bác sĩ giải thích cách dây thần kinh truyền tín hiệu."
+        }
+      ],
+      "distractors": [
+        "muscle",
+        "bone",
+        "patience"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "nerve",
+      "topics": [
+        "p5-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-obey",
+      "word": "obey",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-26",
+      "sense": {
+        "vi": "tuân theo; vâng lời",
+        "def_en": "to do what a rule, law or person tells you to do"
+      },
+      "phrase": {
+        "en": "obey the rules",
+        "vi": "tuân thủ quy tắc"
+      },
+      "examples": [
+        {
+          "en": "All visitors must obey the safety rules.",
+          "vi": "Tất cả khách tham quan phải tuân thủ quy tắc an toàn."
+        },
+        {
+          "en": "The machine will not work unless you obey the instructions.",
+          "vi": "Máy sẽ không hoạt động nếu bạn không làm theo hướng dẫn."
+        }
+      ],
+      "distractors": [
+        "ignore",
+        "challenge",
+        "invent"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "obey",
+      "topics": [
+        "p5-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-obligation",
+      "word": "obligation",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-26",
+      "sense": {
+        "vi": "nghĩa vụ; bổn phận",
+        "def_en": "something that you must do because of a law, rule or promise"
+      },
+      "phrase": {
+        "en": "legal obligation",
+        "vi": "nghĩa vụ pháp lý"
+      },
+      "examples": [
+        {
+          "en": "Parents have an obligation to care for their children.",
+          "vi": "Cha mẹ có nghĩa vụ chăm sóc con cái."
+        },
+        {
+          "en": "I have no obligation to accept the offer.",
+          "vi": "Tôi không có nghĩa vụ phải chấp nhận lời đề nghị."
+        }
+      ],
+      "distractors": [
+        "privilege",
+        "option",
+        "permission"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "obligation",
+      "topics": [
+        "p5-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-parliament",
+      "word": "parliament",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-26",
+      "sense": {
+        "vi": "quốc hội",
+        "def_en": "the group of people elected to make and change a country's laws"
+      },
+      "phrase": {
+        "en": "member of parliament",
+        "vi": "nghị sĩ quốc hội"
+      },
+      "examples": [
+        {
+          "en": "Parliament will debate the proposal next week.",
+          "vi": "Quốc hội sẽ thảo luận đề xuất vào tuần tới."
+        },
+        {
+          "en": "The law was approved by parliament.",
+          "vi": "Luật đã được quốc hội thông qua."
+        }
+      ],
+      "distractors": [
+        "court",
+        "cabinet",
+        "embassy"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "parliament",
+      "topics": [
+        "p5-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-psychologist",
+      "word": "psychologist",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-26",
+      "sense": {
+        "vi": "nhà tâm lý học",
+        "def_en": "a person who studies the mind and behaviour"
+      },
+      "phrase": {
+        "en": "clinical psychologist",
+        "vi": "nhà tâm lý học lâm sàng"
+      },
+      "examples": [
+        {
+          "en": "A psychologist can help people understand their behaviour.",
+          "vi": "Nhà tâm lý học có thể giúp mọi người hiểu hành vi của mình."
+        },
+        {
+          "en": "She spoke to a psychologist about workplace stress.",
+          "vi": "Cô ấy trao đổi với một nhà tâm lý học về căng thẳng nơi làm việc."
+        }
+      ],
+      "distractors": [
+        "architect",
+        "biologist",
+        "journalist"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "psychologist",
+      "topics": [
+        "p5-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-psychology",
+      "word": "psychology",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-26",
+      "sense": {
+        "vi": "tâm lý học",
+        "def_en": "the scientific study of the mind and behaviour"
+      },
+      "phrase": {
+        "en": "study psychology",
+        "vi": "học ngành tâm lý học"
+      },
+      "examples": [
+        {
+          "en": "He is studying psychology at university.",
+          "vi": "Anh ấy đang học tâm lý học ở đại học."
+        },
+        {
+          "en": "Psychology helps explain why people make certain decisions.",
+          "vi": "Tâm lý học giúp giải thích vì sao mọi người đưa ra những quyết định nhất định."
+        }
+      ],
+      "distractors": [
+        "geography",
+        "chemistry",
+        "economics"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "psychology",
+      "topics": [
+        "p5-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rid",
+      "word": "rid",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-26",
+      "sense": {
+        "vi": "loại bỏ; thoát khỏi",
+        "def_en": "to make someone or something free from something unwanted"
+      },
+      "phrase": {
+        "en": "get rid of clutter",
+        "vi": "dọn bỏ đồ đạc lộn xộn"
+      },
+      "examples": [
+        {
+          "en": "I need to get rid of these old files.",
+          "vi": "Tôi cần loại bỏ những tệp cũ này."
+        },
+        {
+          "en": "The update should rid the system of several errors.",
+          "vi": "Bản cập nhật sẽ giúp hệ thống loại bỏ một số lỗi."
+        }
+      ],
+      "distractors": [
+        "collect",
+        "create",
+        "protect"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "rid",
+      "topics": [
+        "p5-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-transform",
+      "word": "transform",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-26",
+      "sense": {
+        "vi": "biến đổi; chuyển hóa",
+        "def_en": "to change the form, appearance or character of something completely"
+      },
+      "phrase": {
+        "en": "transform a space",
+        "vi": "thay đổi hoàn toàn một không gian"
+      },
+      "examples": [
+        {
+          "en": "A little paint can transform the room.",
+          "vi": "Một chút sơn có thể làm thay đổi hoàn toàn căn phòng."
+        },
+        {
+          "en": "Digital tools have transformed the way we learn.",
+          "vi": "Các công cụ số đã thay đổi cách chúng ta học."
+        }
+      ],
+      "distractors": [
+        "preserve",
+        "repeat",
+        "measure"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "transform",
+      "topics": [
+        "p5-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-transition",
+      "word": "transition",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-26",
+      "sense": {
+        "vi": "sự chuyển đổi; giai đoạn chuyển tiếp",
+        "def_en": "the process of changing from one state or situation to another"
+      },
+      "phrase": {
+        "en": "a smooth transition",
+        "vi": "một sự chuyển tiếp suôn sẻ"
+      },
+      "examples": [
+        {
+          "en": "The transition to online learning took several weeks.",
+          "vi": "Quá trình chuyển sang học trực tuyến mất vài tuần."
+        },
+        {
+          "en": "Good planning can make the transition easier.",
+          "vi": "Lập kế hoạch tốt có thể giúp quá trình chuyển đổi dễ dàng hơn."
+        }
+      ],
+      "distractors": [
+        "tradition",
+        "decision",
+        "competition"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "transition",
+      "topics": [
+        "p5-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tropical",
+      "word": "tropical",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-26",
+      "sense": {
+        "vi": "nhiệt đới",
+        "def_en": "belonging to or typical of the hot areas near the equator"
+      },
+      "phrase": {
+        "en": "tropical climate",
+        "vi": "khí hậu nhiệt đới"
+      },
+      "examples": [
+        {
+          "en": "Many tropical plants need plenty of sunlight.",
+          "vi": "Nhiều loài cây nhiệt đới cần nhiều ánh nắng."
+        },
+        {
+          "en": "They visited a tropical island during the holiday.",
+          "vi": "Họ đã thăm một hòn đảo nhiệt đới trong kỳ nghỉ."
+        }
+      ],
+      "distractors": [
+        "polar",
+        "mountainous",
+        "indoor"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "tropical",
+      "topics": [
+        "p5-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-trust",
+      "word": "trust",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-26",
+      "sense": {
+        "vi": "sự tin tưởng; lòng tin",
+        "def_en": "the belief that someone is honest and reliable"
+      },
+      "phrase": {
+        "en": "build trust",
+        "vi": "xây dựng lòng tin"
+      },
+      "examples": [
+        {
+          "en": "Trust is essential in a good working relationship.",
+          "vi": "Sự tin tưởng là điều thiết yếu trong một mối quan hệ công việc tốt."
+        },
+        {
+          "en": "It takes time to build trust with new colleagues.",
+          "vi": "Cần thời gian để xây dựng lòng tin với đồng nghiệp mới."
+        }
+      ],
+      "distractors": [
+        "doubt",
+        "pressure",
+        "competition"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "trust",
+      "topics": [
+        "p5-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-venue",
+      "word": "venue",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-26",
+      "sense": {
+        "vi": "địa điểm tổ chức",
+        "def_en": "a place where an event or activity happens"
+      },
+      "phrase": {
+        "en": "an event venue",
+        "vi": "địa điểm tổ chức sự kiện"
+      },
+      "examples": [
+        {
+          "en": "We still need to choose a venue for the conference.",
+          "vi": "Chúng tôi vẫn cần chọn địa điểm tổ chức hội nghị."
+        },
+        {
+          "en": "The venue can hold up to five hundred people.",
+          "vi": "Địa điểm này có thể chứa tối đa năm trăm người."
+        }
+      ],
+      "distractors": [
+        "schedule",
+        "audience",
+        "invitation"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "venue",
+      "topics": [
+        "p5-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
