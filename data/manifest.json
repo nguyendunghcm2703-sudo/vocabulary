@@ -3709,8 +3709,42 @@
       },
       "file": "packs/p4-18.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-19",
+      "dot": 4,
+      "title_vi": "Đời sống, suy nghĩ và hoạt động",
+      "title_en": "Life, Ideas & Activities",
+      "words": [
+        "w-luxury",
+        "w-mad",
+        "w-magic",
+        "w-mainly",
+        "w-mall",
+        "w-management",
+        "w-marketing",
+        "w-marriage",
+        "w-meanwhile",
+        "w-measure",
+        "w-medium",
+        "w-mental",
+        "w-mess",
+        "w-mild",
+        "w-mix",
+        "w-mixture",
+        "w-mood",
+        "w-mud",
+        "w-muscle",
+        "w-mystery"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p4-19.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2053,
+  "total_words": 2073,
   "pack_count": 100
 }
