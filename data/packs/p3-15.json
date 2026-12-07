@@ -115,7 +115,7 @@
     {
       "id": "w-chat",
       "word": "chat",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-15",
@@ -395,7 +395,7 @@
     {
       "id": "w-circle",
       "word": "circle",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-15",
@@ -475,7 +475,7 @@
     {
       "id": "w-clear",
       "word": "clear",
-      "pos": "adj.",
+      "pos": "adj./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-15",
@@ -755,7 +755,7 @@
     {
       "id": "w-coach",
       "word": "coach",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-15",
