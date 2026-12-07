@@ -155,7 +155,7 @@
     {
       "id": "w-original",
       "word": "original",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-33",
@@ -164,8 +164,8 @@
         "def_en": "existing first, or made or created for the first time"
       },
       "phrase": {
-        "en": "the original plan",
-        "vi": "kế hoạch ban đầu"
+        "en": "the original",
+        "vi": "bản gốc"
       },
       "examples": [
         {
@@ -173,8 +173,8 @@
           "vi": "Kế hoạch ban đầu là đi bằng tàu hỏa."
         },
         {
-          "en": "This is the original version of the document.",
-          "vi": "Đây là phiên bản gốc của tài liệu."
+          "en": "The original is kept in the museum.",
+          "vi": "Bản gốc được lưu giữ trong bảo tàng."
         }
       ],
       "distractors": [
@@ -315,7 +315,7 @@
     {
       "id": "w-pack",
       "word": "pack",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-33",
@@ -324,8 +324,8 @@
         "def_en": "to put things into a bag, box, or container so they can be carried or stored"
       },
       "phrase": {
-        "en": "pack a suitcase",
-        "vi": "đóng gói va-li"
+        "en": "a pack of cards",
+        "vi": "một bộ bài"
       },
       "examples": [
         {
@@ -333,8 +333,8 @@
           "vi": "Tôi cần xếp quần áo vào va-li cho chuyến đi."
         },
         {
-          "en": "She packed some sandwiches for lunch.",
-          "vi": "Cô ấy chuẩn bị vài chiếc bánh sandwich cho bữa trưa."
+          "en": "We played a game with a pack of cards.",
+          "vi": "Chúng tôi chơi một trò chơi với một bộ bài."
         }
       ],
       "distractors": [
@@ -595,7 +595,7 @@
     {
       "id": "w-pass",
       "word": "pass",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-33",
@@ -604,8 +604,8 @@
         "def_en": "to go past something, succeed in a test, or give something to someone"
       },
       "phrase": {
-        "en": "pass an exam",
-        "vi": "đỗ một kỳ thi"
+        "en": "a bus pass",
+        "vi": "thẻ đi xe buýt"
       },
       "examples": [
         {
@@ -613,8 +613,8 @@
           "vi": "Cô ấy hy vọng vượt qua kỳ thi lái xe."
         },
         {
-          "en": "Could you pass me the salt, please?",
-          "vi": "Bạn có thể đưa lọ muối cho tôi được không?"
+          "en": "I use a monthly bus pass to travel to work.",
+          "vi": "Tôi dùng thẻ xe buýt tháng để đi làm."
         }
       ],
       "distractors": [
@@ -675,7 +675,7 @@
     {
       "id": "w-patient",
       "word": "patient",
-      "pos": "n.",
+      "pos": "n./adj.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-33",
@@ -684,8 +684,8 @@
         "def_en": "a person who is receiving medical care"
       },
       "phrase": {
-        "en": "a hospital patient",
-        "vi": "bệnh nhân trong bệnh viện"
+        "en": "be patient",
+        "vi": "kiên nhẫn"
       },
       "examples": [
         {
@@ -693,8 +693,8 @@
           "vi": "Bác sĩ nói chuyện với từng bệnh nhân."
         },
         {
-          "en": "The patient is waiting to see a nurse.",
-          "vi": "Bệnh nhân đang chờ gặp y tá."
+          "en": "Please be patient while we check your details.",
+          "vi": "Vui lòng kiên nhẫn trong khi chúng tôi kiểm tra thông tin của bạn."
         }
       ],
       "distractors": [
