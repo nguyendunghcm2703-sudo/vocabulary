@@ -3035,8 +3035,42 @@
       },
       "file": "packs/p3-46.json",
       "word_count": 20
+    },
+    {
+      "id": "p3-47",
+      "dot": 3,
+      "title_vi": "Phương tiện, thiên nhiên và cuộc sống",
+      "title_en": "Transport, Nature & Everyday Life",
+      "words": [
+        "w-van",
+        "w-variety",
+        "w-vehicle",
+        "w-view",
+        "w-virus",
+        "w-voice",
+        "w-war",
+        "w-washing",
+        "w-wave",
+        "w-weak",
+        "w-web",
+        "w-wedding",
+        "w-weight",
+        "w-wet",
+        "w-wheel",
+        "w-while",
+        "w-whole",
+        "w-whose",
+        "w-wide",
+        "w-wild"
+      ],
+      "theme": {
+        "h": 185,
+        "e": "📗"
+      },
+      "file": "packs/p3-47.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1659,
-  "pack_count": 96
+  "total_words": 1679,
+  "pack_count": 97
 }
