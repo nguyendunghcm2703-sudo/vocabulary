@@ -161,7 +161,7 @@
       "pack": "p3-25",
       "sense": {
         "vi": "cơn đau đầu",
-        "def_en": "a continuous pain in your head"
+        "def_en": "a pain in your head"
       },
       "phrase": {
         "en": "have a headache",
@@ -235,7 +235,7 @@
     {
       "id": "w-heat",
       "word": "heat",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-25",
@@ -244,8 +244,8 @@
         "def_en": "the quality of being hot, or the energy that makes something hot"
       },
       "phrase": {
-        "en": "in the heat",
-        "vi": "trong cái nóng"
+        "en": "extreme heat",
+        "vi": "cái nóng gay gắt"
       },
       "examples": [
         {
@@ -555,7 +555,7 @@
     {
       "id": "w-hike",
       "word": "hike",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-25",
@@ -675,7 +675,7 @@
     {
       "id": "w-hit",
       "word": "hit",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-25",
@@ -755,7 +755,7 @@
     {
       "id": "w-hold",
       "word": "hold",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-25",
