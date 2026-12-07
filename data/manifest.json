@@ -3199,8 +3199,42 @@
       },
       "file": "packs/p4-03.json",
       "word_count": 20
+    },
+    {
+      "id": "p4-04",
+      "dot": 4,
+      "title_vi": "Niềm tin và cuộc sống",
+      "title_en": "Beliefs & everyday life",
+      "words": [
+        "w-beauty",
+        "w-bee",
+        "w-belief",
+        "w-bell",
+        "w-bend",
+        "w-bite",
+        "w-block",
+        "w-bomb",
+        "w-border",
+        "w-bother",
+        "w-branch",
+        "w-brand",
+        "w-brave",
+        "w-breathe",
+        "w-breathing",
+        "w-bride",
+        "w-bubble",
+        "w-bury",
+        "w-calm",
+        "w-campaign"
+      ],
+      "theme": {
+        "h": 260,
+        "e": "📘"
+      },
+      "file": "packs/p4-04.json",
+      "word_count": 20
     }
   ],
-  "total_words": 1753,
+  "total_words": 1773,
   "pack_count": 100
 }
