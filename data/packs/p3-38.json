@@ -35,7 +35,7 @@
     {
       "id": "w-repair",
       "word": "repair",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-38",
@@ -53,8 +53,8 @@
           "vi": "Bạn có thể sửa chiếc ghế cũ này không?"
         },
         {
-          "en": "The road is being repaired this week.",
-          "vi": "Con đường đang được sửa trong tuần này."
+          "en": "The repair took two hours.",
+          "vi": "Việc sửa chữa mất hai giờ."
         }
       ],
       "distractors": [
@@ -115,7 +115,7 @@
     {
       "id": "w-reply",
       "word": "reply",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-38",
@@ -133,8 +133,8 @@
           "vi": "Tôi sẽ trả lời tin nhắn của bạn tối nay."
         },
         {
-          "en": "She replied politely to the question.",
-          "vi": "Cô ấy lịch sự trả lời câu hỏi."
+          "en": "I received a quick reply to my email.",
+          "vi": "Tôi nhận được phản hồi nhanh cho email của mình."
         }
       ],
       "distractors": [
@@ -235,7 +235,7 @@
     {
       "id": "w-research",
       "word": "research",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-38",
@@ -253,8 +253,8 @@
           "vi": "Cô ấy đang nghiên cứu về giao thông đô thị."
         },
         {
-          "en": "Our research took several months.",
-          "vi": "Nghiên cứu của chúng tôi kéo dài vài tháng."
+          "en": "The team is researching ways to save energy.",
+          "vi": "Nhóm đang nghiên cứu các cách tiết kiệm năng lượng."
         }
       ],
       "distractors": [
@@ -435,7 +435,7 @@
     {
       "id": "w-review",
       "word": "review",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-38",
@@ -453,8 +453,8 @@
           "vi": "Tôi đã đọc bài đánh giá về bộ phim mới."
         },
         {
-          "en": "Let's read the review before we choose a film.",
-          "vi": "Hãy đọc bài đánh giá trước khi chúng ta chọn phim."
+          "en": "Let's review the main points before the test.",
+          "vi": "Hãy ôn lại những ý chính trước bài kiểm tra."
         }
       ],
       "distractors": [
@@ -515,7 +515,7 @@
     {
       "id": "w-rise",
       "word": "rise",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-38",
@@ -533,8 +533,8 @@
           "vi": "Mặt trời mọc sớm vào mùa hè."
         },
         {
-          "en": "Food prices may rise next month.",
-          "vi": "Giá thực phẩm có thể tăng vào tháng tới."
+          "en": "There was a sharp rise in food prices.",
+          "vi": "Giá thực phẩm đã tăng mạnh."
         }
       ],
       "distractors": [
@@ -675,7 +675,7 @@
     {
       "id": "w-round",
       "word": "round",
-      "pos": "adj.",
+      "pos": "adj./adv./prep./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-38",
@@ -693,8 +693,8 @@
           "vi": "Chúng tôi ngồi quanh một chiếc bàn tròn."
         },
         {
-          "en": "The children made a round shape with paper.",
-          "vi": "Bọn trẻ tạo một hình tròn bằng giấy."
+          "en": "We walked round the lake before the next round of the game.",
+          "vi": "Chúng tôi đi vòng quanh hồ trước vòng tiếp theo của trò chơi."
         }
       ],
       "distractors": [
