@@ -136,9 +136,9 @@
         }
       ],
       "distractors": [
-        "sleeping",
-        "running",
-        "cooking"
+        "reasoning",
+        "reflection",
+        "thought"
       ],
       "dot": 3,
       "pack": "p3-45",
@@ -176,9 +176,9 @@
         }
       ],
       "distractors": [
-        "noise",
-        "habit",
-        "decision"
+        "idea",
+        "opinion",
+        "belief"
       ],
       "dot": 3,
       "pack": "p3-45",
@@ -348,9 +348,9 @@
         }
       ],
       "distractors": [
-        "problem",
-        "warning",
-        "mistake"
+        "advice",
+        "suggestion",
+        "hint"
       ],
       "dot": 3,
       "pack": "p3-45",
@@ -388,9 +388,9 @@
         }
       ],
       "distractors": [
-        "toy",
-        "gift",
-        "uniform"
+        "instrument",
+        "device",
+        "equipment"
       ],
       "dot": 3,
       "pack": "p3-45",
@@ -520,9 +520,9 @@
         }
       ],
       "distractors": [
-        "lesson",
-        "meeting",
-        "race"
+        "trip",
+        "excursion",
+        "visit"
       ],
       "dot": 3,
       "pack": "p3-45",
@@ -680,9 +680,9 @@
         }
       ],
       "distractors": [
-        "bridge",
-        "tunnel",
-        "garden"
+        "skyscraper",
+        "structure",
+        "building"
       ],
       "dot": 3,
       "pack": "p3-45",
@@ -724,9 +724,9 @@
         }
       ],
       "distractors": [
-        "tool",
-        "machine",
-        "uniform"
+        "doll",
+        "model",
+        "game"
       ],
       "dot": 3,
       "pack": "p3-45",
@@ -768,9 +768,9 @@
         }
       ],
       "distractors": [
-        "roof",
-        "wall",
-        "ceiling"
+        "path",
+        "course",
+        "railway"
       ],
       "dot": 3,
       "pack": "p3-45",
