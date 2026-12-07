@@ -262,7 +262,7 @@
     {
       "id": "w-farm",
       "word": "farm",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A1",
       "dot": 3,
       "pack": "p3-08",
@@ -282,6 +282,10 @@
         {
           "en": "There are many animals on the farm.",
           "vi": "Có nhiều con vật ở nông trại."
+        },
+        {
+          "en": "Many families farm this land.",
+          "vi": "Nhiều gia đình canh tác mảnh đất này."
         }
       ],
       "distractors": [
