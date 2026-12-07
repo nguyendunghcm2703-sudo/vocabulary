@@ -453,8 +453,8 @@
           "vi": "Đọc sách là sở thích yêu thích của tôi."
         },
         {
-          "en": "She has a hobby of collecting postcards.",
-          "vi": "Cô ấy có sở thích sưu tầm bưu thiếp."
+          "en": "Her hobby is collecting postcards.",
+          "vi": "Sở thích của cô ấy là sưu tầm bưu thiếp."
         }
       ],
       "distractors": [
@@ -684,7 +684,7 @@
         "def_en": "used to introduce a statement that contrasts with what came before"
       },
       "phrase": {
-        "en": "small; however, useful",
+        "en": "however, I disagree",
         "vi": "nhỏ; tuy nhiên, hữu ích"
       },
       "examples": [
