@@ -12,8 +12,7 @@
       "w-sex",
       "w-sexual",
       "w-underwear",
-      "w-weapon",
-      "w-per-cent"
+      "w-weapon"
     ],
     "theme": {
       "h": 290,
@@ -334,46 +333,6 @@
       "status": "draft",
       "icon": "📘",
       "normalized_word": "weapon",
-      "topics": [
-        "p5-32"
-      ],
-      "phonetic": null,
-      "audio": null,
-      "frequency": null
-    },
-    {
-      "id": "w-per-cent",
-      "word": "per cent",
-      "pos": "n.",
-      "level": "A2",
-      "dot": 5,
-      "pack": "p5-32",
-      "sense": {
-        "vi": "phần trăm",
-        "def_en": "one part in every hundred; used to express a proportion"
-      },
-      "phrase": {
-        "en": "fifty per cent",
-        "vi": "năm mươi phần trăm"
-      },
-      "examples": [
-        {
-          "en": "About sixty per cent of the students completed the survey.",
-          "vi": "Khoảng sáu mươi phần trăm học sinh đã hoàn thành khảo sát."
-        },
-        {
-          "en": "The price increased by five per cent last year.",
-          "vi": "Giá đã tăng năm phần trăm vào năm ngoái."
-        }
-      ],
-      "distractors": [
-        "fraction",
-        "total",
-        "average"
-      ],
-      "status": "draft",
-      "icon": "📘",
-      "normalized_word": "per-cent",
       "topics": [
         "p5-32"
       ],
