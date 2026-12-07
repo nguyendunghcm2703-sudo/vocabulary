@@ -4967,6 +4967,40 @@
       },
       "file": "packs/p5-22.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-23",
+      "dot": 5,
+      "title_vi": "Thái độ, thử thách và cách diễn đạt",
+      "title_en": "Attitudes, challenges & expression",
+      "words": [
+        "w-self",
+        "w-severe",
+        "w-shame",
+        "w-soul",
+        "w-spiritual",
+        "w-split",
+        "w-sponsor",
+        "w-stare",
+        "w-steel",
+        "w-struggle",
+        "w-surround",
+        "w-surrounding",
+        "w-suspect",
+        "w-sweep",
+        "w-sympathy",
+        "w-tale",
+        "w-temporary",
+        "w-thus",
+        "w-tone",
+        "w-tough"
+      ],
+      "theme": {
+        "h": 245,
+        "e": "📘"
+      },
+      "file": "packs/p5-23.json",
+      "word_count": 20
     }
   ],
   "total_words": 2533,
