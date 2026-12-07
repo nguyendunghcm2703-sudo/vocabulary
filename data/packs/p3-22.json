@@ -778,9 +778,9 @@
         }
       ],
       "distractors": [
-        "ceiling",
-        "corner",
-        "island"
+        "area",
+        "subject",
+        "sector"
       ],
       "status": "draft",
       "icon": "📗",
