@@ -539,7 +539,7 @@
       ],
       "distractors": [
         "quality",
-        "quality",
+        "amount",
         "kind"
       ],
       "status": "draft",
