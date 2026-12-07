@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p4-08",
+    "dot": 4,
+    "title_vi": "Nhà cửa, xã hội và khái niệm",
+    "title_en": "Homes, Society & Concepts",
+    "words": [
+      "w-cottage",
+      "w-cotton",
+      "w-countryside",
+      "w-court",
+      "w-covered",
+      "w-cruel",
+      "w-cultural",
+      "w-currency",
+      "w-current",
+      "w-currently",
+      "w-curtain",
+      "w-custom",
+      "w-damage",
+      "w-decade",
+      "w-decorate",
+      "w-define",
+      "w-definite",
+      "w-definition",
+      "w-deliver",
+      "w-departure"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-cottage",
+      "word": "cottage",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-08",
+      "sense": {
+        "vi": "ngôi nhà nhỏ ở vùng nông thôn",
+        "def_en": "a small house, often in the countryside"
+      },
+      "phrase": {
+        "en": "stay in a country cottage",
+        "vi": "nghỉ trong một ngôi nhà nhỏ ở miền quê"
+      },
+      "examples": [
+        {
+          "en": "We rented a cottage near the lake for the weekend.",
+          "vi": "Chúng tôi thuê một ngôi nhà nhỏ gần hồ vào cuối tuần."
+        },
+        {
+          "en": "The old cottage has a beautiful garden.",
+          "vi": "Ngôi nhà nhỏ cũ có một khu vườn đẹp."
+        }
+      ],
+      "distractors": [
+        "apartment",
+        "office",
+        "factory"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "cottage",
+      "topics": [
+        "p4-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cotton",
+      "word": "cotton",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-08",
+      "sense": {
+        "vi": "bông; vải cotton",
+        "def_en": "a soft material made from the fibres of a plant"
+      },
+      "phrase": {
+        "en": "a cotton shirt",
+        "vi": "một chiếc áo sơ mi cotton"
+      },
+      "examples": [
+        {
+          "en": "This shirt is made of cotton.",
+          "vi": "Chiếc áo này được làm từ vải cotton."
+        },
+        {
+          "en": "Cotton clothes are comfortable in hot weather.",
+          "vi": "Quần áo cotton dễ chịu khi thời tiết nóng."
+        }
+      ],
+      "distractors": [
+        "wool",
+        "metal",
+        "glass"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "cotton",
+      "topics": [
+        "p4-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-countryside",
+      "word": "countryside",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-08",
+      "sense": {
+        "vi": "vùng nông thôn",
+        "def_en": "land outside towns and cities, with fields and villages"
+      },
+      "phrase": {
+        "en": "live in the countryside",
+        "vi": "sống ở vùng nông thôn"
+      },
+      "examples": [
+        {
+          "en": "My grandparents live in the countryside.",
+          "vi": "Ông bà tôi sống ở vùng nông thôn."
+        },
+        {
+          "en": "We went for a long walk in the countryside.",
+          "vi": "Chúng tôi đi bộ một quãng dài ở vùng nông thôn."
+        }
+      ],
+      "distractors": [
+        "downtown",
+        "airport",
+        "factory"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "countryside",
+      "topics": [
+        "p4-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-court",
+      "word": "court",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-08",
+      "sense": {
+        "vi": "tòa án; sân thi đấu",
+        "def_en": "a place where legal cases are heard or where some sports are played"
+      },
+      "phrase": {
+        "en": "go to court",
+        "vi": "ra tòa"
+      },
+      "examples": [
+        {
+          "en": "The case will be heard in court next month.",
+          "vi": "Vụ việc sẽ được xét xử tại tòa vào tháng tới."
+        },
+        {
+          "en": "The children played basketball on the court.",
+          "vi": "Bọn trẻ chơi bóng rổ trên sân."
+        }
+      ],
+      "distractors": [
+        "library",
+        "kitchen",
+        "station"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "court",
+      "topics": [
+        "p4-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-covered",
+      "word": "covered",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-08",
+      "sense": {
+        "vi": "được che phủ; có mái che",
+        "def_en": "having something over or across a surface"
+      },
+      "phrase": {
+        "en": "a covered area",
+        "vi": "một khu vực có mái che"
+      },
+      "examples": [
+        {
+          "en": "We waited in a covered area near the entrance.",
+          "vi": "Chúng tôi đợi ở khu vực có mái che gần lối vào."
+        },
+        {
+          "en": "The hills were covered with snow.",
+          "vi": "Những ngọn đồi được phủ đầy tuyết."
+        }
+      ],
+      "distractors": [
+        "empty",
+        "broken",
+        "open"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "covered",
+      "topics": [
+        "p4-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cruel",
+      "word": "cruel",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-08",
+      "sense": {
+        "vi": "độc ác; tàn nhẫn",
+        "def_en": "causing pain or suffering without caring about others"
+      },
+      "phrase": {
+        "en": "a cruel joke",
+        "vi": "một trò đùa tàn nhẫn"
+      },
+      "examples": [
+        {
+          "en": "It was cruel to laugh at his mistake.",
+          "vi": "Thật tàn nhẫn khi cười nhạo lỗi của anh ấy."
+        },
+        {
+          "en": "The story describes a cruel ruler.",
+          "vi": "Câu chuyện miêu tả một người cai trị độc ác."
+        }
+      ],
+      "distractors": [
+        "kind",
+        "patient",
+        "gentle"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "cruel",
+      "topics": [
+        "p4-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cultural",
+      "word": "cultural",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-08",
+      "sense": {
+        "vi": "thuộc về văn hóa",
+        "def_en": "connected with the ideas, customs and arts of a society"
+      },
+      "phrase": {
+        "en": "cultural differences",
+        "vi": "những khác biệt văn hóa"
+      },
+      "examples": [
+        {
+          "en": "The festival celebrates cultural traditions.",
+          "vi": "Lễ hội tôn vinh các truyền thống văn hóa."
+        },
+        {
+          "en": "Travel helps us understand cultural differences.",
+          "vi": "Du lịch giúp chúng ta hiểu những khác biệt văn hóa."
+        }
+      ],
+      "distractors": [
+        "physical",
+        "medical",
+        "personal"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "cultural",
+      "topics": [
+        "p4-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-currency",
+      "word": "currency",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-08",
+      "sense": {
+        "vi": "tiền tệ",
+        "def_en": "the money used by a particular country"
+      },
+      "phrase": {
+        "en": "foreign currency",
+        "vi": "ngoại tệ"
+      },
+      "examples": [
+        {
+          "en": "You can exchange foreign currency at the airport.",
+          "vi": "Bạn có thể đổi ngoại tệ ở sân bay."
+        },
+        {
+          "en": "The euro is the currency used in many European countries.",
+          "vi": "Đồng euro là tiền tệ được sử dụng ở nhiều quốc gia châu Âu."
+        }
+      ],
+      "distractors": [
+        "weather",
+        "language",
+        "furniture"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "currency",
+      "topics": [
+        "p4-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-current",
+      "word": "current",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-08",
+      "sense": {
+        "vi": "hiện tại; đang diễn ra",
+        "def_en": "happening or existing now"
+      },
+      "phrase": {
+        "en": "current situation",
+        "vi": "tình hình hiện tại"
+      },
+      "examples": [
+        {
+          "en": "Please write your current address on the form.",
+          "vi": "Vui lòng ghi địa chỉ hiện tại vào biểu mẫu."
+        },
+        {
+          "en": "The current plan is working well.",
+          "vi": "Kế hoạch hiện tại đang hoạt động tốt."
+        }
+      ],
+      "distractors": [
+        "ancient",
+        "future",
+        "former"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "current",
+      "topics": [
+        "p4-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-currently",
+      "word": "currently",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-08",
+      "sense": {
+        "vi": "hiện nay; vào lúc này",
+        "def_en": "at the present time"
+      },
+      "phrase": {
+        "en": "currently available",
+        "vi": "hiện đang có sẵn"
+      },
+      "examples": [
+        {
+          "en": "The museum is currently closed for repairs.",
+          "vi": "Bảo tàng hiện đang đóng cửa để sửa chữa."
+        },
+        {
+          "en": "She is currently studying in Canada.",
+          "vi": "Hiện cô ấy đang học ở Canada."
+        }
+      ],
+      "distractors": [
+        "rarely",
+        "yesterday",
+        "eventually"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "currently",
+      "topics": [
+        "p4-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-curtain",
+      "word": "curtain",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-08",
+      "sense": {
+        "vi": "rèm cửa",
+        "def_en": "a piece of cloth that covers a window or separates part of a room"
+      },
+      "phrase": {
+        "en": "close the curtains",
+        "vi": "kéo rèm lại"
+      },
+      "examples": [
+        {
+          "en": "Please close the curtains before the film starts.",
+          "vi": "Vui lòng kéo rèm lại trước khi bộ phim bắt đầu."
+        },
+        {
+          "en": "The curtains are a light blue colour.",
+          "vi": "Rèm cửa có màu xanh nhạt."
+        }
+      ],
+      "distractors": [
+        "carpet",
+        "ceiling",
+        "shelf"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "curtain",
+      "topics": [
+        "p4-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-custom",
+      "word": "custom",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-08",
+      "sense": {
+        "vi": "phong tục; tập quán",
+        "def_en": "a traditional way of behaving in a particular society"
+      },
+      "phrase": {
+        "en": "local customs",
+        "vi": "phong tục địa phương"
+      },
+      "examples": [
+        {
+          "en": "Removing your shoes is a common custom in some homes.",
+          "vi": "Cởi giày là phong tục phổ biến ở một số gia đình."
+        },
+        {
+          "en": "Visitors should respect local customs.",
+          "vi": "Du khách nên tôn trọng phong tục địa phương."
+        }
+      ],
+      "distractors": [
+        "machine",
+        "accident",
+        "weather"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "custom",
+      "topics": [
+        "p4-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-damage",
+      "word": "damage",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-08",
+      "sense": {
+        "vi": "thiệt hại; sự hư hỏng",
+        "def_en": "physical harm that makes something less useful or valuable"
+      },
+      "phrase": {
+        "en": "cause damage",
+        "vi": "gây thiệt hại"
+      },
+      "examples": [
+        {
+          "en": "The storm caused serious damage to the roof.",
+          "vi": "Cơn bão gây thiệt hại nghiêm trọng cho mái nhà."
+        },
+        {
+          "en": "The phone has some damage to its screen.",
+          "vi": "Điện thoại bị hư hỏng một phần màn hình."
+        }
+      ],
+      "distractors": [
+        "benefit",
+        "progress",
+        "comfort"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "damage",
+      "topics": [
+        "p4-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-decade",
+      "word": "decade",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-08",
+      "sense": {
+        "vi": "thập kỷ; mười năm",
+        "def_en": "a period of ten years"
+      },
+      "phrase": {
+        "en": "over the last decade",
+        "vi": "trong thập kỷ vừa qua"
+      },
+      "examples": [
+        {
+          "en": "Technology has changed a lot over the last decade.",
+          "vi": "Công nghệ đã thay đổi rất nhiều trong thập kỷ vừa qua."
+        },
+        {
+          "en": "They have lived here for more than a decade.",
+          "vi": "Họ đã sống ở đây hơn mười năm."
+        }
+      ],
+      "distractors": [
+        "century",
+        "minute",
+        "season"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "decade",
+      "topics": [
+        "p4-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-decorate",
+      "word": "decorate",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-08",
+      "sense": {
+        "vi": "trang trí",
+        "def_en": "to make a place look more attractive by adding things to it"
+      },
+      "phrase": {
+        "en": "decorate a room",
+        "vi": "trang trí một căn phòng"
+      },
+      "examples": [
+        {
+          "en": "We decorated the room with flowers.",
+          "vi": "Chúng tôi trang trí căn phòng bằng hoa."
+        },
+        {
+          "en": "They plan to decorate their house before the holiday.",
+          "vi": "Họ dự định trang trí nhà trước kỳ nghỉ."
+        }
+      ],
+      "distractors": [
+        "remove",
+        "repair",
+        "measure"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "decorate",
+      "topics": [
+        "p4-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-define",
+      "word": "define",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-08",
+      "sense": {
+        "vi": "định nghĩa; xác định",
+        "def_en": "to explain the meaning of a word or idea"
+      },
+      "phrase": {
+        "en": "define a term",
+        "vi": "định nghĩa một thuật ngữ"
+      },
+      "examples": [
+        {
+          "en": "Can you define the word 'freedom'?",
+          "vi": "Bạn có thể định nghĩa từ 'tự do' không?"
+        },
+        {
+          "en": "The rules clearly define each person's role.",
+          "vi": "Các quy định xác định rõ vai trò của từng người."
+        }
+      ],
+      "distractors": [
+        "hide",
+        "borrow",
+        "divide"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "define",
+      "topics": [
+        "p4-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-definite",
+      "word": "definite",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-08",
+      "sense": {
+        "vi": "rõ ràng; chắc chắn",
+        "def_en": "clear and certain, not likely to change"
+      },
+      "phrase": {
+        "en": "a definite answer",
+        "vi": "một câu trả lời chắc chắn"
+      },
+      "examples": [
+        {
+          "en": "We need a definite date for the meeting.",
+          "vi": "Chúng ta cần một ngày họp cụ thể."
+        },
+        {
+          "en": "There is no definite evidence yet.",
+          "vi": "Hiện vẫn chưa có bằng chứng rõ ràng."
+        }
+      ],
+      "distractors": [
+        "uncertain",
+        "temporary",
+        "similar"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "definite",
+      "topics": [
+        "p4-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-definition",
+      "word": "definition",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-08",
+      "sense": {
+        "vi": "định nghĩa",
+        "def_en": "a statement that explains the meaning of a word or idea"
+      },
+      "phrase": {
+        "en": "a clear definition",
+        "vi": "một định nghĩa rõ ràng"
+      },
+      "examples": [
+        {
+          "en": "The dictionary gives a simple definition of the word.",
+          "vi": "Từ điển đưa ra định nghĩa đơn giản cho từ đó."
+        },
+        {
+          "en": "Please read the definition before answering.",
+          "vi": "Hãy đọc định nghĩa trước khi trả lời."
+        }
+      ],
+      "distractors": [
+        "question",
+        "example",
+        "translation"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "definition",
+      "topics": [
+        "p4-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-deliver",
+      "word": "deliver",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-08",
+      "sense": {
+        "vi": "giao; chuyển đến",
+        "def_en": "to take something to a person or place"
+      },
+      "phrase": {
+        "en": "deliver a package",
+        "vi": "giao một bưu kiện"
+      },
+      "examples": [
+        {
+          "en": "The company will deliver the package tomorrow.",
+          "vi": "Công ty sẽ giao bưu kiện vào ngày mai."
+        },
+        {
+          "en": "Could you deliver these documents to the office?",
+          "vi": "Bạn có thể chuyển những tài liệu này đến văn phòng không?"
+        }
+      ],
+      "distractors": [
+        "collect",
+        "destroy",
+        "borrow"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "deliver",
+      "topics": [
+        "p4-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-departure",
+      "word": "departure",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-08",
+      "sense": {
+        "vi": "sự khởi hành; giờ khởi hành",
+        "def_en": "the act or time of leaving a place"
+      },
+      "phrase": {
+        "en": "departure time",
+        "vi": "giờ khởi hành"
+      },
+      "examples": [
+        {
+          "en": "Our departure time is six in the morning.",
+          "vi": "Giờ khởi hành của chúng tôi là sáu giờ sáng."
+        },
+        {
+          "en": "Please check the departure board at the station.",
+          "vi": "Vui lòng kiểm tra bảng giờ khởi hành tại nhà ga."
+        }
+      ],
+      "distractors": [
+        "arrival",
+        "entrance",
+        "meeting"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "departure",
+      "topics": [
+        "p4-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
