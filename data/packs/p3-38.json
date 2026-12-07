@@ -453,8 +453,8 @@
           "vi": "Tôi đã đọc bài đánh giá về bộ phim mới."
         },
         {
-          "en": "Let's review the main points before the test.",
-          "vi": "Hãy cùng ôn lại những điểm chính trước bài kiểm tra."
+          "en": "Let's read the review before we choose a film.",
+          "vi": "Hãy đọc bài đánh giá trước khi chúng ta chọn phim."
         }
       ],
       "distractors": [
@@ -761,7 +761,7 @@
       "pack": "p3-38",
       "sense": {
         "vi": "rác; điều vô lý",
-        "def_en": "things that people throw away because they do not want them"
+        "def_en": "things that people throw away, or an informal word for something that is very bad or untrue"
       },
       "phrase": {
         "en": "take out the rubbish",
