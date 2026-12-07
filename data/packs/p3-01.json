@@ -23,7 +23,7 @@
     {
       "id": "w-house",
       "word": "house",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A1",
       "dot": 3,
       "pack": "p3-01",
@@ -43,6 +43,10 @@
         {
           "en": "My house has a garden.",
           "vi": "Nhà tôi có một khu vườn."
+        },
+        {
+          "en": "The charity housed several families after the flood.",
+          "vi": "Tổ chức từ thiện bố trí chỗ ở cho một số gia đình sau trận lũ."
         }
       ],
       "distractors": [
@@ -63,7 +67,7 @@
     {
       "id": "w-home",
       "word": "home",
-      "pos": "n.",
+      "pos": "n./adv./adj.",
       "level": "A1",
       "dot": 3,
       "pack": "p3-01",
@@ -83,6 +87,10 @@
         {
           "en": "I go home at six.",
           "vi": "Tôi về nhà lúc sáu giờ."
+        },
+        {
+          "en": "They walked home after school.",
+          "vi": "Họ đi bộ về nhà sau giờ học."
         }
       ],
       "distractors": [
