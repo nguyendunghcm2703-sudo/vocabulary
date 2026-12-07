@@ -92,7 +92,10 @@
           "en": "Please contact us if you need further information.",
           "vi": "Vui lòng liên hệ với chúng tôi nếu bạn cần thêm thông tin."
         },
-        "The school plans to offer further training next year."
+        {
+          "en": "The school plans to offer further training next year.",
+          "vi": "Trường dự định cung cấp chương trình đào tạo bổ sung vào năm tới."
+        }
       ],
       "distractors": [
         "previous",
