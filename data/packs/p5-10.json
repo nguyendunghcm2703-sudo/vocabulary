@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p5-10",
+    "dot": 5,
+    "title_vi": "Đánh giá, công việc và khám phá",
+    "title_en": "Evaluation, work & exploration",
+    "words": [
+      "w-entire",
+      "w-entirely",
+      "w-establish",
+      "w-estate",
+      "w-estimate",
+      "w-ethical",
+      "w-evaluate",
+      "w-examination",
+      "w-excuse",
+      "w-executive",
+      "w-existence",
+      "w-expectation",
+      "w-expense",
+      "w-exploration",
+      "w-expose",
+      "w-extend",
+      "w-extent",
+      "w-external",
+      "w-extraordinary",
+      "w-facility"
+    ],
+    "theme": {
+      "h": 250,
+      "e": "🧭"
+    }
+  },
+  "words": [
+    {
+      "id": "w-entire",
+      "word": "entire",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-10",
+      "sense": {
+        "vi": "toàn bộ; toàn thể",
+        "def_en": "including every part or member of something"
+      },
+      "phrase": {
+        "en": "the entire day",
+        "vi": "cả ngày"
+      },
+      "examples": [
+        {
+          "en": "We spent the entire afternoon preparing for the presentation.",
+          "vi": "Chúng tôi dành cả buổi chiều để chuẩn bị cho bài thuyết trình."
+        },
+        {
+          "en": "The entire team agreed with the final decision.",
+          "vi": "Toàn bộ nhóm đồng ý với quyết định cuối cùng."
+        }
+      ],
+      "distractors": [
+        "whole",
+        "partial",
+        "limited"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "entire",
+      "topics": [
+        "p5-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-entirely",
+      "word": "entirely",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-10",
+      "sense": {
+        "vi": "hoàn toàn; trọn vẹn",
+        "def_en": "completely or in every way"
+      },
+      "phrase": {
+        "en": "entirely different",
+        "vi": "hoàn toàn khác"
+      },
+      "examples": [
+        {
+          "en": "The two plans are entirely different.",
+          "vi": "Hai kế hoạch hoàn toàn khác nhau."
+        },
+        {
+          "en": "I entirely agree with your suggestion.",
+          "vi": "Tôi hoàn toàn đồng ý với đề xuất của bạn."
+        }
+      ],
+      "distractors": [
+        "partly",
+        "rarely",
+        "nearly"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "entirely",
+      "topics": [
+        "p5-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-establish",
+      "word": "establish",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-10",
+      "sense": {
+        "vi": "thành lập; thiết lập",
+        "def_en": "to create or start an organization, system, or relationship"
+      },
+      "phrase": {
+        "en": "establish a company",
+        "vi": "thành lập một công ty"
+      },
+      "examples": [
+        {
+          "en": "They hope to establish a small business this year.",
+          "vi": "Họ hy vọng thành lập một doanh nghiệp nhỏ trong năm nay."
+        },
+        {
+          "en": "The school was established over fifty years ago.",
+          "vi": "Ngôi trường được thành lập cách đây hơn năm mươi năm."
+        }
+      ],
+      "distractors": [
+        "destroy",
+        "remove",
+        "borrow"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "establish",
+      "topics": [
+        "p5-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-estate",
+      "word": "estate",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-10",
+      "sense": {
+        "vi": "bất động sản; khu đất",
+        "def_en": "land or buildings that someone owns"
+      },
+      "phrase": {
+        "en": "a large estate",
+        "vi": "một khu đất rộng lớn"
+      },
+      "examples": [
+        {
+          "en": "Her family owns an estate in the countryside.",
+          "vi": "Gia đình cô ấy sở hữu một khu đất ở vùng nông thôn."
+        },
+        {
+          "en": "The estate includes several old buildings.",
+          "vi": "Khu bất động sản này gồm một số tòa nhà cổ."
+        }
+      ],
+      "distractors": [
+        "journey",
+        "equipment",
+        "permission"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "estate",
+      "topics": [
+        "p5-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-estimate",
+      "word": "estimate",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-10",
+      "sense": {
+        "vi": "ước tính; sự ước tính",
+        "def_en": "to calculate or judge an amount, value, or size roughly"
+      },
+      "phrase": {
+        "en": "estimate the cost",
+        "vi": "ước tính chi phí"
+      },
+      "examples": [
+        {
+          "en": "Can you estimate how long the journey will take?",
+          "vi": "Bạn có thể ước tính chuyến đi sẽ mất bao lâu không?"
+        },
+        {
+          "en": "The initial estimate was higher than the final cost.",
+          "vi": "Ước tính ban đầu cao hơn chi phí cuối cùng."
+        }
+      ],
+      "distractors": [
+        "celebrate",
+        "translate",
+        "deliver"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "estimate",
+      "topics": [
+        "p5-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ethical",
+      "word": "ethical",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-10",
+      "sense": {
+        "vi": "có đạo đức; thuộc về nguyên tắc đúng sai",
+        "def_en": "relating to principles of what is right and wrong"
+      },
+      "phrase": {
+        "en": "ethical standards",
+        "vi": "các tiêu chuẩn đạo đức"
+      },
+      "examples": [
+        {
+          "en": "The company follows strict ethical standards.",
+          "vi": "Công ty tuân thủ các tiêu chuẩn đạo đức nghiêm ngặt."
+        },
+        {
+          "en": "We discussed the ethical questions raised by the new technology.",
+          "vi": "Chúng tôi thảo luận những vấn đề đạo đức do công nghệ mới đặt ra."
+        }
+      ],
+      "distractors": [
+        "physical",
+        "musical",
+        "seasonal"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "ethical",
+      "topics": [
+        "p5-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-evaluate",
+      "word": "evaluate",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-10",
+      "sense": {
+        "vi": "đánh giá; thẩm định",
+        "def_en": "to judge the quality, value, or importance of something"
+      },
+      "phrase": {
+        "en": "evaluate the results",
+        "vi": "đánh giá kết quả"
+      },
+      "examples": [
+        {
+          "en": "We need more time to evaluate the results.",
+          "vi": "Chúng ta cần thêm thời gian để đánh giá kết quả."
+        },
+        {
+          "en": "The manager will evaluate each proposal carefully.",
+          "vi": "Người quản lý sẽ đánh giá kỹ từng đề xuất."
+        }
+      ],
+      "distractors": [
+        "decorate",
+        "announce",
+        "combine"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "evaluate",
+      "topics": [
+        "p5-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-examination",
+      "word": "examination",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-10",
+      "sense": {
+        "vi": "kỳ thi; sự kiểm tra",
+        "def_en": "a formal test of knowledge or ability"
+      },
+      "phrase": {
+        "en": "take an examination",
+        "vi": "tham gia một kỳ thi"
+      },
+      "examples": [
+        {
+          "en": "She has an important examination next week.",
+          "vi": "Cô ấy có một kỳ thi quan trọng vào tuần tới."
+        },
+        {
+          "en": "The examination included both written and spoken tasks.",
+          "vi": "Bài kiểm tra bao gồm cả phần viết và phần nói."
+        }
+      ],
+      "distractors": [
+        "celebration",
+        "direction",
+        "invitation"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "examination",
+      "topics": [
+        "p5-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-excuse",
+      "word": "excuse",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-10",
+      "sense": {
+        "vi": "lời xin lỗi; tha thứ; viện cớ",
+        "def_en": "a reason given to explain why something cannot be done; or to say sorry"
+      },
+      "phrase": {
+        "en": "make an excuse",
+        "vi": "đưa ra lời viện cớ"
+      },
+      "examples": [
+        {
+          "en": "He was late, but he had a good excuse.",
+          "vi": "Anh ấy đến muộn, nhưng có lý do chính đáng."
+        },
+        {
+          "en": "Please excuse the noise while we repair the room.",
+          "vi": "Xin thứ lỗi vì tiếng ồn trong lúc chúng tôi sửa phòng."
+        }
+      ],
+      "distractors": [
+        "reward",
+        "advice",
+        "schedule"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "excuse",
+      "topics": [
+        "p5-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-executive",
+      "word": "executive",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-10",
+      "sense": {
+        "vi": "giám đốc điều hành; thuộc ban điều hành",
+        "def_en": "a person who manages an organization, or relating to senior management"
+      },
+      "phrase": {
+        "en": "chief executive",
+        "vi": "giám đốc điều hành"
+      },
+      "examples": [
+        {
+          "en": "The executive discussed the company's future plans.",
+          "vi": "Giám đốc điều hành đã thảo luận các kế hoạch tương lai của công ty."
+        },
+        {
+          "en": "She works in an executive role at an international firm.",
+          "vi": "Cô ấy đảm nhiệm vị trí điều hành tại một công ty quốc tế."
+        }
+      ],
+      "distractors": [
+        "passenger",
+        "volunteer",
+        "assistant"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "executive",
+      "topics": [
+        "p5-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-existence",
+      "word": "existence",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-10",
+      "sense": {
+        "vi": "sự tồn tại; cuộc sống",
+        "def_en": "the state of being real or alive"
+      },
+      "phrase": {
+        "en": "the existence of something",
+        "vi": "sự tồn tại của điều gì đó"
+      },
+      "examples": [
+        {
+          "en": "Scientists found evidence of the existence of water on the planet.",
+          "vi": "Các nhà khoa học tìm thấy bằng chứng về sự tồn tại của nước trên hành tinh đó."
+        },
+        {
+          "en": "The organization has been in existence for many years.",
+          "vi": "Tổ chức này đã tồn tại trong nhiều năm."
+        }
+      ],
+      "distractors": [
+        "appearance",
+        "movement",
+        "agreement"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "existence",
+      "topics": [
+        "p5-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-expectation",
+      "word": "expectation",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-10",
+      "sense": {
+        "vi": "sự mong đợi; kỳ vọng",
+        "def_en": "a belief about what will happen or what someone should do"
+      },
+      "phrase": {
+        "en": "meet expectations",
+        "vi": "đáp ứng kỳ vọng"
+      },
+      "examples": [
+        {
+          "en": "The service was better than our expectations.",
+          "vi": "Dịch vụ tốt hơn những gì chúng tôi mong đợi."
+        },
+        {
+          "en": "Parents sometimes have high expectations of their children.",
+          "vi": "Đôi khi cha mẹ đặt nhiều kỳ vọng vào con cái."
+        }
+      ],
+      "distractors": [
+        "instructions",
+        "consequences",
+        "opportunities"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "expectation",
+      "topics": [
+        "p5-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-expense",
+      "word": "expense",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-10",
+      "sense": {
+        "vi": "chi phí; khoản chi",
+        "def_en": "the money needed to buy or do something"
+      },
+      "phrase": {
+        "en": "travel expenses",
+        "vi": "chi phí đi lại"
+      },
+      "examples": [
+        {
+          "en": "The company will cover your travel expenses.",
+          "vi": "Công ty sẽ chi trả chi phí đi lại cho bạn."
+        },
+        {
+          "en": "We should compare the quality as well as the expense.",
+          "vi": "Chúng ta nên so sánh cả chất lượng lẫn chi phí."
+        }
+      ],
+      "distractors": [
+        "income",
+        "profit",
+        "discount"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "expense",
+      "topics": [
+        "p5-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-exploration",
+      "word": "exploration",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-10",
+      "sense": {
+        "vi": "sự khám phá; thăm dò",
+        "def_en": "the act of travelling through or studying a place or subject to learn about it"
+      },
+      "phrase": {
+        "en": "space exploration",
+        "vi": "khám phá không gian"
+      },
+      "examples": [
+        {
+          "en": "The museum has an exhibition about ocean exploration.",
+          "vi": "Bảo tàng có một cuộc triển lãm về việc khám phá đại dương."
+        },
+        {
+          "en": "Exploration can lead to new scientific discoveries.",
+          "vi": "Việc thăm dò có thể dẫn đến những khám phá khoa học mới."
+        }
+      ],
+      "distractors": [
+        "production",
+        "translation",
+        "celebration"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "exploration",
+      "topics": [
+        "p5-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-expose",
+      "word": "expose",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-10",
+      "sense": {
+        "vi": "phơi bày; làm lộ; tiếp xúc",
+        "def_en": "to show something hidden or make someone experience something"
+      },
+      "phrase": {
+        "en": "expose a problem",
+        "vi": "phơi bày một vấn đề"
+      },
+      "examples": [
+        {
+          "en": "The report may expose weaknesses in the current system.",
+          "vi": "Báo cáo có thể làm lộ những điểm yếu trong hệ thống hiện tại."
+        },
+        {
+          "en": "Children should not be exposed to unsuitable content.",
+          "vi": "Trẻ em không nên tiếp xúc với nội dung không phù hợp."
+        }
+      ],
+      "distractors": [
+        "protect",
+        "conceal",
+        "repair"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "expose",
+      "topics": [
+        "p5-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-extend",
+      "word": "extend",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-10",
+      "sense": {
+        "vi": "kéo dài; mở rộng",
+        "def_en": "to make something longer or larger, or to continue it"
+      },
+      "phrase": {
+        "en": "extend the deadline",
+        "vi": "gia hạn thời hạn"
+      },
+      "examples": [
+        {
+          "en": "They agreed to extend the deadline by one week.",
+          "vi": "Họ đồng ý gia hạn thời hạn thêm một tuần."
+        },
+        {
+          "en": "The railway line will be extended to the airport.",
+          "vi": "Tuyến đường sắt sẽ được kéo dài đến sân bay."
+        }
+      ],
+      "distractors": [
+        "reduce",
+        "cancel",
+        "interrupt"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "extend",
+      "topics": [
+        "p5-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-extent",
+      "word": "extent",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-10",
+      "sense": {
+        "vi": "mức độ; phạm vi",
+        "def_en": "the size, importance, or degree of something"
+      },
+      "phrase": {
+        "en": "to a certain extent",
+        "vi": "ở một mức độ nhất định"
+      },
+      "examples": [
+        {
+          "en": "I agree with you to a certain extent.",
+          "vi": "Tôi đồng ý với bạn ở một mức độ nhất định."
+        },
+        {
+          "en": "The full extent of the changes is not yet clear.",
+          "vi": "Mức độ đầy đủ của những thay đổi vẫn chưa rõ."
+        }
+      ],
+      "distractors": [
+        "method",
+        "purpose",
+        "surface"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "extent",
+      "topics": [
+        "p5-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-external",
+      "word": "external",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-10",
+      "sense": {
+        "vi": "bên ngoài; thuộc về bên ngoài",
+        "def_en": "connected with the outside of something"
+      },
+      "phrase": {
+        "en": "external factors",
+        "vi": "các yếu tố bên ngoài"
+      },
+      "examples": [
+        {
+          "en": "External factors can affect the final result.",
+          "vi": "Các yếu tố bên ngoài có thể ảnh hưởng đến kết quả cuối cùng."
+        },
+        {
+          "en": "The building has an external staircase.",
+          "vi": "Tòa nhà có một cầu thang bên ngoài."
+        }
+      ],
+      "distractors": [
+        "internal",
+        "central",
+        "personal"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "external",
+      "topics": [
+        "p5-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-extraordinary",
+      "word": "extraordinary",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-10",
+      "sense": {
+        "vi": "phi thường; khác thường",
+        "def_en": "very unusual or surprising"
+      },
+      "phrase": {
+        "en": "an extraordinary achievement",
+        "vi": "một thành tựu phi thường"
+      },
+      "examples": [
+        {
+          "en": "It was an extraordinary experience for everyone involved.",
+          "vi": "Đó là một trải nghiệm phi thường đối với tất cả những người tham gia."
+        },
+        {
+          "en": "She showed extraordinary patience during the difficult project.",
+          "vi": "Cô ấy thể hiện sự kiên nhẫn phi thường trong dự án khó khăn."
+        }
+      ],
+      "distractors": [
+        "ordinary",
+        "typical",
+        "average"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "extraordinary",
+      "topics": [
+        "p5-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-facility",
+      "word": "facility",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-10",
+      "sense": {
+        "vi": "cơ sở vật chất; tiện nghi",
+        "def_en": "a place, service, or piece of equipment provided for a particular purpose"
+      },
+      "phrase": {
+        "en": "sports facilities",
+        "vi": "cơ sở vật chất thể thao"
+      },
+      "examples": [
+        {
+          "en": "The hotel has excellent facilities for business meetings.",
+          "vi": "Khách sạn có cơ sở vật chất tuyệt vời cho các cuộc họp công việc."
+        },
+        {
+          "en": "The university is improving its sports facilities.",
+          "vi": "Trường đại học đang cải thiện cơ sở vật chất thể thao."
+        }
+      ],
+      "distractors": [
+        "schedule",
+        "attitude",
+        "decision"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "facility",
+      "topics": [
+        "p5-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
