@@ -58,9 +58,9 @@
         }
       ],
       "distractors": [
-        "delay",
-        "failure",
-        "permission"
+        "development",
+        "improvement",
+        "advance"
       ],
       "status": "draft",
       "icon": "📗",
@@ -418,9 +418,9 @@
         }
       ],
       "distractors": [
-        "result",
-        "method",
-        "accident"
+        "aim",
+        "goal",
+        "intention"
       ],
       "status": "draft",
       "icon": "📗",
@@ -538,9 +538,9 @@
         }
       ],
       "distractors": [
-        "quality",
         "amount",
-        "kind"
+        "number",
+        "volume"
       ],
       "status": "draft",
       "icon": "📗",
@@ -778,9 +778,9 @@
         }
       ],
       "distractors": [
-        "amount",
-        "reason",
-        "quality"
+        "speed",
+        "pace",
+        "frequency"
       ],
       "status": "draft",
       "icon": "📗",
