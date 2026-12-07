@@ -181,7 +181,7 @@
     {
       "id": "w-red",
       "word": "red",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "A1",
       "dot": 3,
       "pack": "p3-04",
@@ -201,6 +201,10 @@
         {
           "en": "She has a red bag.",
           "vi": "Cô ấy có một cái túi màu đỏ."
+        },
+        {
+          "en": "Red is my favourite colour.",
+          "vi": "Màu đỏ là màu tôi yêu thích nhất."
         }
       ],
       "distractors": [
@@ -221,7 +225,7 @@
     {
       "id": "w-white",
       "word": "white",
-      "pos": "adj.",
+      "pos": "adj./n.",
       "level": "A1",
       "dot": 3,
       "pack": "p3-04",
@@ -241,6 +245,10 @@
         {
           "en": "My shoes are white.",
           "vi": "Giày của tôi màu trắng."
+        },
+        {
+          "en": "The flag is red, white and blue.",
+          "vi": "Lá cờ có màu đỏ, trắng và xanh dương."
         }
       ],
       "distractors": [
