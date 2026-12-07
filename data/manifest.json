@@ -4355,8 +4355,42 @@
       },
       "file": "packs/p5-04.json",
       "word_count": 20
+    },
+    {
+      "id": "p5-05",
+      "dot": 5,
+      "title_vi": "Tư duy, tập trung và đóng góp",
+      "title_en": "Thinking, focus & contribution",
+      "words": [
+        "w-component",
+        "w-concentration",
+        "w-concept",
+        "w-concern",
+        "w-concerned",
+        "w-conduct",
+        "w-confidence",
+        "w-confusing",
+        "w-conscious",
+        "w-consideration",
+        "w-consistent",
+        "w-constant",
+        "w-constantly",
+        "w-construct",
+        "w-construction",
+        "w-contemporary",
+        "w-contribute",
+        "w-contribution",
+        "w-convert",
+        "w-convinced"
+      ],
+      "theme": {
+        "h": 250,
+        "e": "🧭"
+      },
+      "file": "packs/p5-05.json",
+      "word_count": 20
     }
   ],
-  "total_words": 2433,
-  "pack_count": 135
+  "total_words": 2453,
+  "pack_count": 136
 }
