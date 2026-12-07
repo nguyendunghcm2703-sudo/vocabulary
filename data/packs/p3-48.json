@@ -136,9 +136,9 @@
         }
       ],
       "distractors": [
-        "refuse",
-        "forget",
-        "avoid"
+        "hope",
+        "desire",
+        "dream"
       ],
       "status": "draft",
       "icon": "📗",
@@ -296,9 +296,9 @@
         }
       ],
       "distractors": [
-        "relaxed",
-        "confident",
-        "pleased"
+        "anxious",
+        "concerned",
+        "nervous"
       ],
       "status": "draft",
       "icon": "📗",
@@ -340,9 +340,9 @@
         }
       ],
       "distractors": [
-        "celebrate",
-        "relax",
-        "admire"
+        "concern",
+        "anxiety",
+        "fear"
       ],
       "status": "draft",
       "icon": "📗",
@@ -384,9 +384,9 @@
         }
       ],
       "distractors": [
-        "better",
-        "easier",
-        "kinder"
+        "poorer",
+        "more serious",
+        "less good"
       ],
       "status": "draft",
       "icon": "📗",
@@ -428,9 +428,9 @@
         }
       ],
       "distractors": [
-        "best",
-        "finest",
-        "easiest"
+        "poorest",
+        "most serious",
+        "least good"
       ],
       "status": "draft",
       "icon": "📗",
@@ -512,9 +512,9 @@
         }
       ],
       "distractors": [
-        "already",
-        "always",
-        "often"
+        "still",
+        "so far",
+        "up to now"
       ],
       "status": "draft",
       "icon": "📗",
