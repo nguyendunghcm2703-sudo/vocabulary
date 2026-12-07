@@ -35,7 +35,7 @@
     {
       "id": "w-reach",
       "word": "reach",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-37",
@@ -53,8 +53,8 @@
           "vi": "Chúng tôi đến nhà ga ngay trước buổi trưa."
         },
         {
-          "en": "She worked hard to reach her goal.",
-          "vi": "Cô ấy đã nỗ lực để đạt được mục tiêu."
+          "en": "Keep your phone within reach.",
+          "vi": "Hãy để điện thoại trong tầm với."
         }
       ],
       "distractors": [
@@ -435,7 +435,7 @@
     {
       "id": "w-record",
       "word": "record",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-37",
@@ -453,8 +453,8 @@
           "vi": "Trường lưu hồ sơ về sự tiến bộ của mỗi học sinh."
         },
         {
-          "en": "Please keep a record of your daily practice.",
-          "vi": "Hãy ghi lại quá trình luyện tập hằng ngày."
+          "en": "The camera can record videos in low light.",
+          "vi": "Máy ảnh có thể quay video trong điều kiện thiếu sáng."
         }
       ],
       "distractors": [
