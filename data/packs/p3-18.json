@@ -35,7 +35,7 @@
     {
       "id": "w-daily",
       "word": "daily",
-      "pos": "adj.",
+      "pos": "adj./adv.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-18",
@@ -195,7 +195,7 @@
     {
       "id": "w-deal",
       "word": "deal",
-      "pos": "v.",
+      "pos": "v./n.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-18",
@@ -315,7 +315,7 @@
     {
       "id": "w-deep",
       "word": "deep",
-      "pos": "adj.",
+      "pos": "adj./adv.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-18",
@@ -555,7 +555,7 @@
     {
       "id": "w-desert",
       "word": "desert",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "A2",
       "dot": 3,
       "pack": "p3-18",
