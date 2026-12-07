@@ -155,7 +155,7 @@
     {
       "id": "w-shift",
       "word": "shift",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-28",
@@ -175,6 +175,10 @@
         {
           "en": "The shop needs more staff for the evening shift.",
           "vi": "Cửa hàng cần thêm nhân viên cho ca tối."
+        },
+        {
+          "en": "The workers shifted the boxes to another room.",
+          "vi": "Các công nhân chuyển những chiếc hộp sang phòng khác."
         }
       ],
       "distractors": [
@@ -355,7 +359,7 @@
     {
       "id": "w-signal",
       "word": "signal",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-28",
@@ -375,6 +379,10 @@
         {
           "en": "She raised her hand as a signal to the teacher.",
           "vi": "Cô ấy giơ tay làm tín hiệu cho giáo viên."
+        },
+        {
+          "en": "The driver signalled before turning left.",
+          "vi": "Người lái xe bật tín hiệu trước khi rẽ trái."
         }
       ],
       "distractors": [
@@ -635,7 +643,7 @@
     {
       "id": "w-slice",
       "word": "slice",
-      "pos": "n.",
+      "pos": "n./v.",
       "level": "B1",
       "dot": 4,
       "pack": "p4-28",
@@ -655,6 +663,10 @@
         {
           "en": "She cut the cake into eight slices.",
           "vi": "Cô ấy cắt chiếc bánh thành tám miếng."
+        },
+        {
+          "en": "Could you slice the bread, please?",
+          "vi": "Bạn có thể cắt lát bánh mì giúp tôi không?"
         }
       ],
       "distractors": [
