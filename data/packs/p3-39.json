@@ -133,11 +133,8 @@
           "vi": "Đáng tiếc là cửa hàng đã đóng cửa."
         },
         {
-          "en": [
-            "happily",
-            "quickly",
-            "carefully"
-          ]
+          "en": "Sadly, our team lost the final game.",
+          "vi": "Đáng tiếc là đội chúng tôi đã thua trận chung kết."
         }
       ],
       "status": "draft",
@@ -148,7 +145,12 @@
       ],
       "phonetic": null,
       "audio": null,
-      "frequency": null
+      "frequency": null,
+      "distractors": [
+        "happily",
+        "quickly",
+        "carefully"
+      ]
     },
     {
       "id": "w-safe",
@@ -811,11 +813,8 @@
           "vi": "Thứ hai, chúng ta cần thảo luận về ngân sách."
         },
         {
-          "en": [
-            "finally",
-            "usually",
-            "recently"
-          ]
+          "en": "Secondly, we should consider the cost.",
+          "vi": "Thứ hai, chúng ta nên cân nhắc chi phí."
         }
       ],
       "status": "draft",
@@ -826,7 +825,12 @@
       ],
       "phonetic": null,
       "audio": null,
-      "frequency": null
+      "frequency": null,
+      "distractors": [
+        "finally",
+        "usually",
+        "recently"
+      ]
     }
   ]
 }
