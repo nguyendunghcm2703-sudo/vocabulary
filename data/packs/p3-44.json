@@ -47,18 +47,18 @@
       },
       "examples": [
         {
-          "en": "help",
-          "vi": "oppose"
+          "en": "My family always supports my plans.",
+          "vi": "Gia đình tôi luôn ủng hộ những kế hoạch của tôi."
         },
         {
-          "en": "ignore"
+          "en": "The teacher supported us during the project.",
+          "vi": "Giáo viên đã hỗ trợ chúng tôi trong suốt dự án."
         }
       ],
       "distractors": [
-        "My family always supports my plans.",
-        "Gia đình tôi luôn ủng hộ những kế hoạch của tôi.",
-        "The teacher supported us during the project.",
-        "Giáo viên đã hỗ trợ chúng tôi trong suốt dự án."
+        "help",
+        "oppose",
+        "ignore"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -87,18 +87,18 @@
       },
       "examples": [
         {
-          "en": "know",
-          "vi": "prove"
+          "en": "I suppose the shop is still open.",
+          "vi": "Tôi nghĩ cửa hàng vẫn còn mở."
         },
         {
-          "en": "deny"
+          "en": "What do you suppose will happen next?",
+          "vi": "Bạn nghĩ điều gì sẽ xảy ra tiếp theo?"
         }
       ],
       "distractors": [
-        "I suppose the shop is still open.",
-        "Tôi nghĩ cửa hàng vẫn còn mở.",
-        "What do you suppose will happen next?",
-        "Bạn nghĩ điều gì sẽ xảy ra tiếp theo?"
+        "know",
+        "prove",
+        "deny"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -127,18 +127,18 @@
       },
       "examples": [
         {
-          "en": "plan",
-          "vi": "habit"
+          "en": "Her visit was a lovely surprise.",
+          "vi": "Chuyến thăm của cô ấy là một bất ngờ thú vị."
         },
         {
-          "en": "warning"
+          "en": "We have a surprise for your birthday.",
+          "vi": "Chúng tôi có một điều bất ngờ dành cho sinh nhật bạn."
         }
       ],
       "distractors": [
-        "Her visit was a lovely surprise.",
-        "Chuyến thăm của cô ấy là một bất ngờ thú vị.",
-        "We have a surprise for your birthday.",
-        "Chúng tôi có một điều bất ngờ dành cho sinh nhật của bạn."
+        "plan",
+        "habit",
+        "warning"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -167,18 +167,18 @@
       },
       "examples": [
         {
-          "en": "bored",
-          "vi": "certain"
+          "en": "I was surprised at how quickly he learned.",
+          "vi": "Tôi ngạc nhiên vì anh ấy học nhanh đến thế."
         },
         {
-          "en": "relaxed"
+          "en": "She looked surprised when I arrived.",
+          "vi": "Cô ấy trông có vẻ ngạc nhiên khi tôi đến."
         }
       ],
       "distractors": [
-        "I was surprised at how quickly he learned.",
-        "Tôi ngạc nhiên vì anh ấy học nhanh đến thế.",
-        "She looked surprised when I arrived.",
-        "Cô ấy trông có vẻ ngạc nhiên khi tôi đến."
+        "bored",
+        "certain",
+        "relaxed"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -207,18 +207,18 @@
       },
       "examples": [
         {
-          "en": "usual",
-          "vi": "boring"
+          "en": "The result was surprising to everyone.",
+          "vi": "Kết quả khiến mọi người đều ngạc nhiên."
         },
         {
-          "en": "clear"
+          "en": "It is surprising how much you can learn in a week.",
+          "vi": "Thật đáng ngạc nhiên khi bạn có thể học được nhiều đến vậy trong một tuần."
         }
       ],
       "distractors": [
-        "The result was surprising to everyone.",
-        "Kết quả khiến mọi người đều ngạc nhiên.",
-        "It is surprising how much you can learn in a week.",
-        "Thật đáng ngạc nhiên khi bạn có thể học được nhiều đến vậy trong một tuần."
+        "usual",
+        "boring",
+        "clear"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -247,18 +247,18 @@
       },
       "examples": [
         {
-          "en": "lesson",
-          "vi": "journey"
+          "en": "We did a survey about public transport.",
+          "vi": "Chúng tôi đã thực hiện một cuộc khảo sát về giao thông công cộng."
         },
         {
-          "en": "performance"
+          "en": "The survey asked people about their free-time activities.",
+          "vi": "Cuộc khảo sát hỏi mọi người về các hoạt động lúc rảnh rỗi."
         }
       ],
       "distractors": [
-        "We did a survey about public transport.",
-        "Chúng tôi đã thực hiện một cuộc khảo sát về giao thông công cộng.",
-        "The survey asked people about their free-time activities.",
-        "Cuộc khảo sát hỏi mọi người về các hoạt động lúc rảnh rỗi."
+        "lesson",
+        "journey",
+        "performance"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -287,18 +287,18 @@
       },
       "examples": [
         {
-          "en": "bitter",
-          "vi": "salty"
+          "en": "This tea is too sweet for me.",
+          "vi": "Trà này quá ngọt đối với tôi."
         },
         {
-          "en": "sour"
+          "en": "Mangoes are usually sweet when they are ripe.",
+          "vi": "Xoài thường ngọt khi chín."
         }
       ],
       "distractors": [
-        "This tea is too sweet for me.",
-        "Trà này quá ngọt đối với tôi.",
-        "Mangoes are usually sweet when they are ripe.",
-        "Xoài thường ngọt khi chín."
+        "bitter",
+        "salty",
+        "sour"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -327,18 +327,18 @@
       },
       "examples": [
         {
-          "en": "sound",
-          "vi": "number"
+          "en": "A heart is a symbol of love.",
+          "vi": "Trái tim là biểu tượng của tình yêu."
         },
         {
-          "en": "message"
+          "en": "The flag is an important national symbol.",
+          "vi": "Lá cờ là một biểu tượng quốc gia quan trọng."
         }
       ],
       "distractors": [
-        "A heart is a symbol of love.",
-        "Trái tim là biểu tượng của tình yêu.",
-        "The flag is an important national symbol.",
-        "Lá cờ là một biểu tượng quốc gia quan trọng."
+        "sound",
+        "number",
+        "message"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -367,18 +367,18 @@
       },
       "examples": [
         {
-          "en": "detail",
-          "vi": "choice"
+          "en": "The school has a new computer system.",
+          "vi": "Trường học có một hệ thống máy tính mới."
         },
         {
-          "en": "surface"
+          "en": "Our booking system is easy to use.",
+          "vi": "Hệ thống đặt chỗ của chúng tôi rất dễ sử dụng."
         }
       ],
       "distractors": [
-        "The school has a new computer system.",
-        "Trường học có một hệ thống máy tính mới.",
-        "Our booking system is easy to use.",
-        "Hệ thống đặt chỗ của chúng tôi rất dễ sử dụng."
+        "detail",
+        "choice",
+        "surface"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -407,18 +407,18 @@
       },
       "examples": [
         {
-          "en": "keyboard",
-          "vi": "printer"
+          "en": "I read the news on my tablet.",
+          "vi": "Tôi đọc tin tức trên máy tính bảng."
         },
         {
-          "en": "camera"
+          "en": "The children use a tablet for their lessons.",
+          "vi": "Bọn trẻ sử dụng máy tính bảng cho các bài học."
         }
       ],
       "distractors": [
-        "I read the news on my tablet.",
-        "Tôi đọc tin tức trên máy tính bảng.",
-        "The children use a tablet for their lessons.",
-        "Bọn trẻ sử dụng máy tính bảng cho các bài học."
+        "keyboard",
+        "printer",
+        "camera"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -447,11 +447,12 @@
       },
       "examples": [
         {
-          "en": "mistake",
-          "vi": " excuse"
+          "en": "Our target is to finish the work by Friday.",
+          "vi": "Mục tiêu của chúng tôi là hoàn thành công việc trước thứ Sáu."
         },
         {
-          "en": "memory"
+          "en": "She reached her target after months of practice.",
+          "vi": "Cô ấy đã đạt mục tiêu sau nhiều tháng luyện tập."
         }
       ],
       "distractors": [
@@ -486,18 +487,18 @@
       },
       "examples": [
         {
-          "en": "reward",
-          "vi": "holiday"
+          "en": "My first task is to answer these emails.",
+          "vi": "Nhiệm vụ đầu tiên của tôi là trả lời những email này."
         },
         {
-          "en": "opinion"
+          "en": "The teacher gave us a short writing task.",
+          "vi": "Giáo viên giao cho chúng tôi một bài tập viết ngắn."
         }
       ],
       "distractors": [
-        "My first task is to answer these emails.",
-        "Nhiệm vụ đầu tiên của tôi là trả lời những email này.",
-        "The teacher gave us a short writing task.",
-        "Giáo viên giao cho chúng tôi một bài tập viết ngắn."
+        "reward",
+        "holiday",
+        "opinion"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -526,18 +527,18 @@
       },
       "examples": [
         {
-          "en": "smell",
-          "vi": "shape"
+          "en": "This soup has a wonderful taste.",
+          "vi": "Món súp này có hương vị tuyệt vời."
         },
         {
-          "en": "sound"
+          "en": "I like the taste of fresh oranges.",
+          "vi": "Tôi thích vị của cam tươi."
         }
       ],
       "distractors": [
-        "This soup has a wonderful taste.",
-        "Món súp này có hương vị tuyệt vời.",
-        "I like the taste of fresh oranges.",
-        "Tôi thích vị của cam tươi."
+        "smell",
+        "shape",
+        "sound"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -566,18 +567,18 @@
       },
       "examples": [
         {
-          "en": "shopping",
-          "vi": "painting"
+          "en": "Teaching can be a very rewarding job.",
+          "vi": "Giảng dạy có thể là một công việc rất đáng giá."
         },
         {
-          "en": "travelling"
+          "en": "She has ten years of teaching experience.",
+          "vi": "Cô ấy có mười năm kinh nghiệm giảng dạy."
         }
       ],
       "distractors": [
-        "Teaching can be a very rewarding job.",
-        "Giảng dạy có thể là một công việc rất đáng giá.",
-        "She has ten years of teaching experience.",
-        "Cô ấy có mười năm kinh nghiệm giảng dạy."
+        "shopping",
+        "painting",
+        "travelling"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -606,18 +607,18 @@
       },
       "examples": [
         {
-          "en": "agriculture",
-          "vi": "literature"
+          "en": "Technology has changed the way we communicate.",
+          "vi": "Công nghệ đã thay đổi cách chúng ta giao tiếp."
         },
         {
-          "en": "architecture"
+          "en": "The school uses technology in many lessons.",
+          "vi": "Trường học sử dụng công nghệ trong nhiều bài học."
         }
       ],
       "distractors": [
-        "Technology has changed the way we communicate.",
-        "Công nghệ đã thay đổi cách chúng ta giao tiếp.",
-        "The school uses technology in many lessons.",
-        "Trường học sử dụng công nghệ trong nhiều bài học."
+        "agriculture",
+        "literature",
+        "architecture"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -646,18 +647,18 @@
       },
       "examples": [
         {
-          "en": "elderly",
-          "vi": "daily"
+          "en": "He spent his teenage years in the countryside.",
+          "vi": "Anh ấy trải qua những năm tuổi thiếu niên ở vùng nông thôn."
         },
         {
-          "en": "early"
+          "en": "Teenage students often have busy schedules.",
+          "vi": "Học sinh tuổi thiếu niên thường có lịch trình bận rộn."
         }
       ],
       "distractors": [
-        "He spent his teenage years in the countryside.",
-        "Anh ấy trải qua những năm tuổi thiếu niên ở vùng nông thôn.",
-        "Teenage students often have busy schedules.",
-        "Học sinh tuổi thiếu niên thường có lịch trình bận rộn."
+        "elderly",
+        "daily",
+        "early"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -686,18 +687,18 @@
       },
       "examples": [
         {
-          "en": "distance",
-          "vi": "pressure"
+          "en": "The temperature is lower this morning.",
+          "vi": "Nhiệt độ sáng nay thấp hơn."
         },
         {
-          "en": "height"
+          "en": "Please check the water temperature before you swim.",
+          "vi": "Vui lòng kiểm tra nhiệt độ nước trước khi bơi."
         }
       ],
       "distractors": [
-        "The temperature is lower this morning.",
-        "Nhiệt độ sáng nay thấp hơn.",
-        "Please check the water temperature before you swim.",
-        "Vui lòng kiểm tra nhiệt độ nước trước khi bơi."
+        "distance",
+        "pressure",
+        "height"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -726,18 +727,18 @@
       },
       "examples": [
         {
-          "en": "sentence",
-          "vi": "holiday"
+          "en": "The autumn term starts in September.",
+          "vi": "Học kỳ mùa thu bắt đầu vào tháng Chín."
         },
         {
-          "en": "subject"
+          "en": "What does this term mean in English?",
+          "vi": "Thuật ngữ này có nghĩa gì trong tiếng Anh?"
         }
       ],
       "distractors": [
-        "The autumn term starts in September.",
-        "Học kỳ mùa thu bắt đầu vào tháng Chín.",
-        "What does this term mean in English?",
-        "Thuật ngữ này có nghĩa gì trong tiếng Anh?"
+        "sentence",
+        "holiday",
+        "subject"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -766,18 +767,18 @@
       },
       "examples": [
         {
-          "en": "ourselves",
-          "vi": "yourself"
+          "en": "The students prepared the room themselves.",
+          "vi": "Các học sinh tự chuẩn bị căn phòng."
         },
         {
-          "en": "itself"
+          "en": "They introduced themselves to the new neighbours.",
+          "vi": "Họ tự giới thiệu với những người hàng xóm mới."
         }
       ],
       "distractors": [
-        "The students prepared the room themselves.",
-        "Các học sinh tự chuẩn bị căn phòng.",
-        "They introduced themselves to the new neighbours.",
-        "Họ tự giới thiệu với những người hàng xóm mới."
+        "ourselves",
+        "yourself",
+        "itself"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -806,18 +807,18 @@
       },
       "examples": [
         {
-          "en": "thin",
-          "vi": "narrow"
+          "en": "I need a thick coat for winter.",
+          "vi": "Tôi cần một chiếc áo khoác dày cho mùa đông."
         },
         {
-          "en": "shallow"
+          "en": "The forest was covered in thick fog.",
+          "vi": "Khu rừng bị bao phủ bởi màn sương dày đặc."
         }
       ],
       "distractors": [
-        "I need a thick coat for winter.",
-        "Tôi cần một chiếc áo khoác dày cho mùa đông.",
-        "The forest was covered in thick fog.",
-        "Khu rừng bị bao phủ bởi màn sương dày đặc."
+        "thin",
+        "narrow",
+        "shallow"
       ],
       "dot": 3,
       "pack": "p3-44",
