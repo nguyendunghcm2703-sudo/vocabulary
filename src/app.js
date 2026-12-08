@@ -12,6 +12,7 @@ const navh=$('#navh');
 const EN=()=>S.lm==='en';
 const PR=()=>S.lm!=='vi';
 const t=(vi,en)=>EN()?en:vi;
+const pageTitle=(vi,en)=>EN()?en:`<span>${en}</span><small style="display:block;font:500 13px/1.35 system-ui;color:var(--muted);margin-top:2px">${vi}</small>`;
 const fmt=n=>n.toLocaleString(EN()?'en-US':'vi-VN');
 const D={
 'Bắt đầu học từ mức này':'Start learning from this level',
@@ -394,7 +395,7 @@ function homeBody(){
   const row=(lab,n,c)=>`<div class="row" style="margin-top:8px"><span style="width:118px;font-size:14px">${lab}</span><div class="bar sp"><div style="width:${n/tot*100}%;background:${c}"></div></div><b class="note" style="width:62px;text-align:right">${n}/${tot}</b></div>`;
   const lmn={vi:['Hỗ trợ tiếng Việt','Vietnamese support'],bal:['Cân bằng','Balanced'],en:['Hoàn toàn tiếng Anh','English immersion']};
   return `
-  <div class="top"><div class="sp"><div class="ser" style="font-size:26px;font-weight:700">${t('Hôm nay','Today')}</div><div class="note" style="margin-top:3px">${t('Hành trình chinh phục 3.000 từ tiếng Anh','Your journey through 3,000 English words')}</div></div><button class="btn g" data-a="settings" aria-label="${t('Cài đặt','Settings')}" title="${t('Cài đặt','Settings')}" style="width:42px;height:42px;padding:8px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06-1.7 2.94-.08-.02a1.7 1.7 0 0 0-1.76.7l-.04.07h-3.4l-.04-.07a1.7 1.7 0 0 0-1.76-.7l-.08.02-1.7-2.94.06-.06A1.7 1.7 0 0 0 9.6 15l-.08-.04v-3.4l.08-.04a1.7 1.7 0 0 0-.34-1.88L9.2 9.58l1.7-2.94.08.02a1.7 1.7 0 0 0 1.76-.7l.04-.07h3.4l.04.07a1.7 1.7 0 0 0 1.76.7l.08-.02 1.7 2.94-.06.06A1.7 1.7 0 0 0 19.4 11.5l.08.04v3.4z" transform="translate(-2 -1) scale(1.16)"/></svg></button></div>
+  <div class="top"><div class="sp"><div class="ser" style="font-size:26px;font-weight:700">${pageTitle('Hôm nay','Today')}</div><div class="note" style="margin-top:3px">${t('Hành trình chinh phục 3.000 từ tiếng Anh','Your journey through 3,000 English words')}</div></div><button class="btn g" data-a="settings" aria-label="${t('Cài đặt','Settings')}" title="${t('Cài đặt','Settings')}" style="width:42px;height:42px;padding:8px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06-1.7 2.94-.08-.02a1.7 1.7 0 0 0-1.76.7l-.04.07h-3.4l-.04-.07a1.7 1.7 0 0 0-1.76-.7l-.08.02-1.7-2.94.06-.06A1.7 1.7 0 0 0 9.6 15l-.08-.04v-3.4l.08-.04a1.7 1.7 0 0 0-.34-1.88L9.2 9.58l1.7-2.94.08.02a1.7 1.7 0 0 0 1.76-.7l.04-.07h3.4l.04.07a1.7 1.7 0 0 0 1.76.7l.08-.02 1.7 2.94-.06.06A1.7 1.7 0 0 0 19.4 11.5l.08.04v3.4z" transform="translate(-2 -1) scale(1.16)"/></svg></button></div>
   <!--cols-->${ring()}
   <div class="two" style="margin-top:12px">
     <div class="card"><div class="lbl">${t('Luyện kỹ năng','Practice skills')}</div><div class="ser big2">${li.length?t('Sẵn sàng','Ready'): '–'}</div><div class="note">${t('Biến từ đã học thành khả năng sử dụng','Turn learned words into usable skills')}</div><button class="btn g" data-a="tab" data-v="practice" style="padding-left:0">${t('Mở luyện','Open')} →</button></div>
@@ -456,7 +457,7 @@ function learnBody(){
   <span class="chp st-learning">${stn('learning')} ${stc.learning||0}</span><span class="chp st-developing">${stn('developing')} ${stc.developing||0}</span><span class="chp st-reflex">${stn('reflex')} ${stc.reflex||0}</span>
   <p class="note" style="margin:10px 0 0">${t('Gợi ý chỉ để định hướng. Bạn có thể học bất kỳ gói nào, hoặc tra bất kỳ từ nào bằng nút kính lúp.','Suggestions are only guidance. You can study any pack, or look up any word with the magnifier.')}</p></div>`;
   return `
-  <div class="top"><div class="ser sp" style="font-size:26px;font-weight:700">${t('Học','Learn')}</div></div>
+  <div class="top"><div class="ser sp" style="font-size:26px;font-weight:700">${pageTitle('Học','Learn')}</div></div>
   <div class="cols">${today}${prog}</div>
   <div class="lbl" style="margin:22px 0 8px">${t('Chủ đề và bài học','Topics and lessons')} (${ps.length})</div>
   <div class="seg wrap" role="group">${modes.map(m=>`<button data-a="study" data-v="${m[0]}" aria-pressed="${S.study===m[0]}" class="${S.study===m[0]?'on':''}">${m[1]}</button>`).join('')}</div>
@@ -481,10 +482,10 @@ function actCard(a){
 }
 function practiceBody(){
   const n=learnedIds().length,rec=recommend();
-  if(n<1)return `<div class="top"><div class="ser sp" style="font-size:26px;font-weight:700">${t('Luyện tập','Practice')}</div></div>
+  if(n<1)return `<div class="top"><div class="ser sp" style="font-size:26px;font-weight:700">${pageTitle('Luyện tập','Practice')}</div></div>
   <div class="card"><b>${t('Học một gói trước đã.','Learn a pack first.')}</b><div class="note">${t('Luyện tập dùng các từ bạn đã gặp.','Practice uses words you have met.')}</div><button class="btn p" data-a="tab" data-v="learn" style="width:100%;margin-top:10px">${t('Đến phần Học','Go to Learn')}</button></div>`;
   return `
-  <div class="top"><div class="ser sp" style="font-size:26px;font-weight:700">${t('Luyện tập','Practice')}</div></div>
+  <div class="top"><div class="ser sp" style="font-size:26px;font-weight:700">${pageTitle('Luyện tập','Practice')}</div></div>
   <div class="pmenu">
   <div class="feat">${aico('mix')}<div class="atx"><div class="ser" style="font-size:22px;font-weight:700">${t('Luyện tập trộn','Mixed Practice')}</div>
   <div class="note" style="font-size:14.5px">${t('Bài luyện cá nhân hoá theo kỹ năng còn yếu của bạn.','Personalized practice based on your weaker skills.')}</div>
@@ -500,7 +501,7 @@ function reviewBody(){
   const li=learnedIds(),due=li.filter(i=>isDue(i)||status(i)==='review');
   const weak=li.filter(i=>status(i)==='review').slice(0,6);
   return `
-  <div class="top"><div class="ser sp" style="font-size:26px;font-weight:700">${t('Ôn tập','Review')}</div></div>
+  <div class="top"><div class="ser sp" style="font-size:26px;font-weight:700">${pageTitle('Ôn tập','Review')}</div></div>
   <!--cols--><div class="big"><div class="ser" style="font-size:32px;font-weight:700">${due.length}</div><div style="font-size:15px">${due.length?t('từ cần ôn','words to review'):t('Không có thẻ nào cần ôn.','Nothing to review right now.')} ${due.length?'':nextDueText()}</div>
   <button class="btn w" data-a="pstart" data-k="review" data-v="mix" ${due.length?'':'disabled'} style="width:100%;margin-top:12px">${t('Bắt đầu ôn','Start review')}</button></div>
   <p class="note" style="margin:8px 0 0">${t('Ôn tập dùng tiếng Anh trước. Gợi ý tiếng Việt hiện khi bạn bấm. Một lần đúng chưa đủ để coi là thuộc.','Review is English-first. Vietnamese hints appear when you ask. One correct answer is never enough to count as mastered.')}</p>
