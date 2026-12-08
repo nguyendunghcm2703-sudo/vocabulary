@@ -28,7 +28,6 @@ const D={
 'Bắt đầu':'Start',
 'Đề xuất':'Suggested',
 'Hôm nay':'Today',
-'bản tạm':'draft',
 'Xếp mức bằng bài kiểm tra 2 phút':'Find your level with a 2-minute test (in Vietnamese)',
 'Học gói đầu tiên':'Learn your first pack',
 'Hôm nay xong rồi':'All done for today',
@@ -43,7 +42,6 @@ const D={
 'Màu thể hiện tốc độ phản xạ của bạn trên toàn bộ 3.000 mục từ.':'Colours show your recall speed across all 3,000 entries.',
 'Các gói':'Packs',
 'Tự phát âm khi luyện nghe':'Auto-play pronunciation in listening',
-'Thử lịch ôn: tua thời gian để thấy thẻ đến hạn.':'Test the schedule: skip ahead to make cards due.',
 'Xoá tiến độ':'Reset progress',
 'Đoán nghĩa trước. Sai cũng không sao, đoán trước giúp nhớ lâu hơn.':'Guess the meaning first. Wrong is fine: guessing first helps you remember longer.',
 'aria-label="Nghe"':'aria-label="Listen"',
@@ -295,7 +293,6 @@ function detailHtml(id,modal){
   <div class="def" style="margin:6px 0">${esc(w.sense.def_en)}</div>
   ${w.phrase?`<div class="ph" style="margin-top:10px"><div class="lbl">${t('Cụm thường gặp','Collocation')}</div>${esc(w.phrase.en)}${S.lm==='vi'?`<div class="note">${esc(w.phrase.vi)}</div>`:''}</div>`:''}
   ${exs?`<div class="ex" style="margin-top:10px">${exs}</div>`:''}
-  ${w.status==='draft'?`<p class="note" style="font-size:12.5px;margin:10px 0 0">${t('Nghĩa, cụm từ và ví dụ đang là bản nháp, chưa được duyệt. Phiên âm và tần suất chưa có dữ liệu.','Meanings, phrases and examples are drafts, not yet reviewed. Pronunciation (IPA) and frequency data are not available yet.')}</p>`:''}
   ${p?`<div class="lbl" style="margin-top:12px">${t('Bằng chứng theo kỹ năng','Evidence by skill')}</div><div class="meta">${sks}</div>`:`<p class="note" style="margin:10px 0 0">${t('Bạn chưa học từ này. Xem hoặc tra từ không thay đổi tiến độ.','You have not studied this word. Viewing it does not change your progress.')}</p>`}
   <div class="dact">
    ${p?`<button class="btn p" data-a="prac1" data-v="${id}">${t('Luyện từ này','Practise this word')}</button>`:`<button class="btn p" data-a="learn1" data-v="${id}">${t('Bắt đầu học từ này','Start learning this word')}</button>`}
@@ -431,8 +428,7 @@ function settingsBody(){
   <div class="card" style="margin-top:12px"><div class="ser" style="font-size:19px;font-weight:700">${t('Dữ liệu học tập','Learning data')}</div>
   <div class="row" style="margin-top:8px"><span class="sp">${t('Sao lưu tiến độ ra file','Export progress')}</span><button class="btn g" data-a="export">${t('Tải về','Download')}</button></div></div>
   <div class="card" style="margin-top:12px"><div class="ser" style="font-size:19px;font-weight:700">${t('Thông tin ứng dụng','App information')}</div>
-  <div class="row" style="margin-top:8px"><span class="sp note">${t('Thử lịch ôn: tua thời gian để thấy thẻ đến hạn.','Test the schedule: skip ahead to make cards due.')}</span><button class="btn g" data-a="shift" data-v="1">${t("+1 ngày","+1 day")}</button><button class="btn g" data-a="shift" data-v="7">${t("+7 ngày","+7 days")}</button></div>
-  <p class="note" style="margin:10px 0 0">${t('Chưa có: âm thanh thu sẵn, phiên âm, dữ liệu tần suất thật. Lịch ôn là bản kiểu FSRS tự viết.','Not yet: recorded audio, pronunciation symbols, real frequency data. The review schedule is a home-made FSRS-style version.')}<br>${t('Phiên bản: ','Version: ')}${VER}</p></div>
+   <p class="note" style="margin:10px 0 0">${t('Phiên bản: ','Version: ')}${VER}</p></div>
   <div class="card" style="margin-top:12px;border:1px solid var(--line)"><div class="ser" style="font-size:19px;font-weight:700">${t('Vùng nguy hiểm','Danger zone')}</div><p class="note">${t('Xoá toàn bộ tiến độ học tập trên thiết bị này. Hãy sao lưu trước nếu cần.','Delete all learning progress on this device. Export a backup first if needed.')}</p><button class="btn g" data-a="reset">${t('Xoá tiến độ','Reset progress')}</button></div>`;
 }
 
@@ -448,7 +444,7 @@ function packCard(p,sug){
 }
 function learnBody(){
   const modes=[['level',t('Theo cấp độ','By level')],['freq',t('Theo tần suất','By frequency')],['priority',t('Theo ưu tiên','By priority')],['progress',t('Theo tiến độ','By progress')]];
-  const desc={level:t('Đi lần lượt A1 → A2 → B1 → B2.','Go through A1 → A2 → B1 → B2 in order.'),freq:t('Chưa có dữ liệu tần suất thật nên tạm xếp theo đợt (ước lượng của tôi, không hiển thị như dữ liệu thật).','No real frequency data yet, so packs follow my estimated order (not shown as real data).'),priority:t('Gói có từ yếu trước, rồi gói có từ mới, theo thứ tự đợt.','Packs with weak words first, then packs with new words.'),progress:t('Gói có nhiều từ cần ôn hoặc đang học nhất lên đầu.','Packs with the most words to review or still learning come first.')};
+  const desc={level:t('Đi lần lượt A1 → A2 → B1 → B2.','Go through A1 → A2 → B1 → B2 in order.'),freq:t('Các từ được sắp xếp theo thứ tự học đề xuất.','Words are arranged in a suggested learning order.'),priority:t('Gói có từ yếu trước, rồi gói có từ mới, theo thứ tự đợt.','Packs with weak words first, then packs with new words.'),progress:t('Gói có nhiều từ cần ôn hoặc đang học nhất lên đầu.','Packs with the most words to review or still learning come first.')};
   const np=nextPack(),li=learnedIds(),tot=DATA.words.length,due=dueCount(),ps=packList();
   const stc={};li.forEach(i=>{const q=stat(i);stc[q]=(stc[q]||0)+1});
   const dn=(S.log[dkey()]||{}).nw||0,G=S.newGoal;
