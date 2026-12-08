@@ -645,7 +645,7 @@
     },
     {
       "id": "w-tear1",
-      "word": "tear1",
+      "word": "tear",
       "pos": "v./n.",
       "level": "B2",
       "dot": 5,
@@ -679,7 +679,7 @@
       ],
       "status": "draft",
       "icon": "📘",
-      "normalized_word": "tear1",
+      "normalized_word": "tear",
       "topics": [
         "p5-30"
       ],
@@ -689,7 +689,7 @@
     },
     {
       "id": "w-tear2",
-      "word": "tear2",
+      "word": "tear",
       "pos": "n.",
       "level": "B2",
       "dot": 5,
@@ -719,7 +719,7 @@
       ],
       "status": "draft",
       "icon": "📘",
-      "normalized_word": "tear2",
+      "normalized_word": "tear",
       "topics": [
         "p5-30"
       ],
