@@ -58,6 +58,9 @@ for (const entry of manifest.packs) {
 
   for (const word of part.words) {
     if (!word.id || !word.word) throw new Error(entry.file + ': từ thiếu id hoặc word');
+    const spellingVariants = manifest.meta && manifest.meta.spelling_variants;
+    const alternatives = spellingVariants && spellingVariants[(word.normalized_word || word.word).trim().toLowerCase()];
+    if (Array.isArray(alternatives) && alternatives.length) word.variants = alternatives;
     if (seenWordIds.has(word.id)) throw new Error('Trùng word id: ' + word.id);
     if (word.pack !== part.pack.id) {
       throw new Error(word.id + ': pack không khớp file ' + entry.file);
