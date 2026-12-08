@@ -398,7 +398,7 @@ function homeBody(){
   <!--cols-->${ring()}
   <div class="two" style="margin-top:12px">
     <div class="card"><div class="lbl">${t('Luyện kỹ năng','Practice skills')}</div><div class="ser big2">${li.length?t('Sẵn sàng','Ready'): '–'}</div><div class="note">${t('Biến từ đã học thành khả năng sử dụng','Turn learned words into usable skills')}</div><button class="btn g" data-a="tab" data-v="practice" style="padding-left:0">${t('Mở luyện','Open')} →</button></div>
-    <div class="card"><div class="lbl">${t('Ôn tập','Review')}</div><div class="ser big2">${due}</div><div class="note">${t('thẻ đến hạn','cards due')}</div><button class="btn g" data-a="tab" data-v="review" style="padding-left:0">${t('Mở ôn tập','Open')} →</button></div>
+    <div class="card"><div class="lbl">${t('Ôn tập','Review')}</div><div class="ser big2">${due}</div><div class="note">${t('từ cần ôn','words to review')}</div><button class="btn g" data-a="tab" data-v="review" style="padding-left:0">${t('Mở ôn tập','Open')} →</button></div>
   </div>
   ${learnCard(np)}
   <div class="card" style="margin-top:12px"><div class="ser" style="font-size:19px;font-weight:700">${t('Tiến độ của bạn','Your progress')}</div>
@@ -501,7 +501,7 @@ function reviewBody(){
   const weak=li.filter(i=>status(i)==='review').slice(0,6);
   return `
   <div class="top"><div class="ser sp" style="font-size:26px;font-weight:700">${t('Ôn tập','Review')}</div></div>
-  <!--cols--><div class="big"><div class="ser" style="font-size:32px;font-weight:700">${due.length}</div><div style="font-size:15px">${due.length?t('thẻ cần ôn hôm nay','cards to review'):t('Không có thẻ nào cần ôn.','Nothing to review right now.')} ${due.length?'':nextDueText()}</div>
+  <!--cols--><div class="big"><div class="ser" style="font-size:32px;font-weight:700">${due.length}</div><div style="font-size:15px">${due.length?t('từ cần ôn','words to review'):t('Không có thẻ nào cần ôn.','Nothing to review right now.')} ${due.length?'':nextDueText()}</div>
   <button class="btn w" data-a="pstart" data-k="review" data-v="mix" ${due.length?'':'disabled'} style="width:100%;margin-top:12px">${t('Bắt đầu ôn','Start review')}</button></div>
   <p class="note" style="margin:8px 0 0">${t('Ôn tập dùng tiếng Anh trước. Gợi ý tiếng Việt hiện khi bạn bấm. Một lần đúng chưa đủ để coi là thuộc.','Review is English-first. Vietnamese hints appear when you ask. One correct answer is never enough to count as mastered.')}</p>
   <div class="card" style="margin-top:12px"><div class="lbl">${t('Ưu tiên ôn','Review priority')}</div>
