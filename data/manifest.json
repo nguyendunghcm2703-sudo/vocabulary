@@ -29,7 +29,80 @@
         "source": null,
         "status": "missing",
         "note": "Không tự suy đoán."
+      },
+      "spelling_variants": {
+        "source": "Oxford 3000 headwords; common British/American spelling equivalents",
+        "status": "curated",
+        "note": "AmE alternatives only; these are search/display aliases, not additional vocabulary entries."
       }
+    },
+    "spelling_variants": {
+      "behaviour": [
+        "behavior"
+      ],
+      "colour": [
+        "color"
+      ],
+      "favour": [
+        "favor"
+      ],
+      "honour": [
+        "honor"
+      ],
+      "humour": [
+        "humor"
+      ],
+      "labour": [
+        "labor"
+      ],
+      "neighbour": [
+        "neighbor"
+      ],
+      "centre": [
+        "center"
+      ],
+      "kilometre": [
+        "kilometer"
+      ],
+      "metre": [
+        "meter"
+      ],
+      "theatre": [
+        "theater"
+      ],
+      "analyse": [
+        "analyze"
+      ],
+      "dialogue": [
+        "dialog"
+      ],
+      "traveller": [
+        "traveler"
+      ],
+      "grey": [
+        "gray"
+      ],
+      "jewellery": [
+        "jewelry"
+      ],
+      "licence": [
+        "license"
+      ],
+      "defence": [
+        "defense"
+      ],
+      "offence": [
+        "offense"
+      ],
+      "practise": [
+        "practice"
+      ],
+      "programme": [
+        "program"
+      ],
+      "tyre": [
+        "tire"
+      ]
     }
   },
   "packs": [
