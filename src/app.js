@@ -212,6 +212,8 @@ function lev(a,b,max){
   return p[b.length];
 }
 const prioIds=()=>Object.keys(S.prio||{}).filter(i=>W[i]);
+const WORD_GROUPS=DATA.words.reduce((groups,w)=>{const k=String(w.word||'').toLowerCase();(groups[k]||(groups[k]=[])).push(w);return groups},{});
+const wordLabel=w=>{const group=WORD_GROUPS[String(w.word||'').toLowerCase()]||[];if(group.length<2)return w.word;return w.word+' ('+(group.findIndex(x=>x.id===w.id)+1)+')'};
 function dBase(){
   let a=DATA.words;
   if(DQ.view==='prio')a=a.filter(w=>S.prio[w.id]);
@@ -240,7 +242,7 @@ function dFind(){
 }
 function dRow(w,fz){
   const s=stat(w.id),mean=S.lm==='en'?w.sense.def_en:w.sense.vi;
-  return `<button class="drow${DQ.sel===w.id&&isDesk()?' sel':''}" data-a="dsel" data-v="${w.id}"><span class="dw"><b class="ser">${esc(w.word)}</b> <span class="note">${esc(posOf(w).map(posL).join(', '))}</span>${w.phonetic?` <span class="note">${esc(w.phonetic)}</span>`:''}${fz.has(w.id)?` <span class="note">· ${t('gần đúng','close match')}</span>`:''}</span><span class="dm note">${esc(mean)}</span><span class="dc"><span class="chp">${esc(w.level)}</span><span class="chp st-${s}">${stn(s)}</span>${S.prio[w.id]?`<span class="star" title="${t('Ưu tiên','Priority')}" aria-label="${t('Trong danh sách ưu tiên','In priority list')}">★</span>`:''}</span></button>`;
+  return `<button class="drow${DQ.sel===w.id&&isDesk()?' sel':''}" data-a="dsel" data-v="${w.id}"><span class="dw"><b class="ser">${esc(wordLabel(w))}</b> <span class="note">${esc(posOf(w).map(posL).join(', '))}</span>${w.phonetic?` <span class="note">${esc(w.phonetic)}</span>`:''}${fz.has(w.id)?` <span class="note">· ${t('gần đúng','close match')}</span>`:''}</span><span class="dm note">${esc(mean)}</span><span class="dc"><span class="chp">${esc(w.level)}</span><span class="chp st-${s}">${stn(s)}</span>${S.prio[w.id]?`<span class="star" title="${t('Ưu tiên','Priority')}" aria-label="${t('Trong danh sách ưu tiên','In priority list')}">★</span>`:''}</span></button>`;
 }
 function dFilHtml(){
   const posSet=[...new Set(DATA.words.flatMap(posOf))];
