@@ -375,7 +375,7 @@ function renderTab(tab){
   stopN();P=null;theme(null);fx(null);S.tab=tab;
   if(DOPEN){DOPEN=false;if(history.state&&history.state.dict)history.back()}
   navh.innerHTML=nav(tab);
-  let h=({home:homeBody,learn:learnBody,practice:practiceBody,review:reviewBody}[tab]||homeBody)();
+  let h=({home:homeBody,learn:learnBody,practice:practiceBody,review:reviewBody,settings:settingsBody}[tab]||homeBody)();
   if(h.includes('<!--cols-->'))h=h.replace('<!--cols-->','<div class="cols">')+'</div>';
   app.innerHTML='<!--tab-->'+h;
 }
@@ -389,13 +389,12 @@ function learnCard(np){
 }
 function homeBody(){
   const li=learnedIds(),due=dueCount(),np=nextPack(),tot=DATA.words.length;
-  const counts={};DATA.words.forEach(w=>{const s=st(w.id);counts[s]=(counts[s]||0)+1});
   const stc={};li.forEach(i=>{const s=stat(i);stc[s]=(stc[s]||0)+1});const nrev=li.filter(i=>Store.needsReview(S,i)).length;
   const und=(stc.developing||0)+(stc.reflex||0),mas=stc.reflex||0;
   const row=(lab,n,c)=>`<div class="row" style="margin-top:8px"><span style="width:118px;font-size:14px">${lab}</span><div class="bar sp"><div style="width:${n/tot*100}%;background:${c}"></div></div><b class="note" style="width:62px;text-align:right">${n}/${tot}</b></div>`;
   const lmn={vi:['Hỗ trợ tiếng Việt','Vietnamese support'],bal:['Cân bằng','Balanced'],en:['Hoàn toàn tiếng Anh','English immersion']};
   return `
-  <div class="top"><div class="ser sp" style="font-size:26px;font-weight:700">${t('Hôm nay','Today')}</div><span class="pill">${t('bản tạm','draft')}</span></div>
+  <div class="top"><div class="ser sp" style="font-size:26px;font-weight:700">${t('Hôm nay','Today')}</div><div class="row" style="gap:8px"><span class="pill">${t('bản tạm','draft')}</span><button class="btn g" data-a="settings" aria-label="${t('Cài đặt','Settings')}" title="${t('Cài đặt','Settings')}" style="width:42px;height:42px;padding:8px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06-1.7 2.94-.08-.02a1.7 1.7 0 0 0-1.76.7l-.04.07h-3.4l-.04-.07a1.7 1.7 0 0 0-1.76-.7l-.08.02-1.7-2.94.06-.06A1.7 1.7 0 0 0 9.6 15l-.08-.04v-3.4l.08-.04a1.7 1.7 0 0 0-.34-1.88L9.2 9.58l1.7-2.94.08.02a1.7 1.7 0 0 0 1.76-.7l.04-.07h3.4l.04.07a1.7 1.7 0 0 0 1.76.7l.08-.02 1.7 2.94-.06.06A1.7 1.7 0 0 0 19.4 11.5l.08.04v3.4z" transform="translate(-2 -1) scale(1.16)"/></svg></button></div></div>
   <!--cols-->${ring()}
   ${learnCard(np)}
   <div class="two" style="margin-top:12px">
@@ -406,16 +405,28 @@ function homeBody(){
   ${row(t('Đã gặp','Encountered'),li.length,'var(--blue)')}${row(t('Đang vững','Developing'),und,'var(--blue)')}${row(t('Phản xạ','Reflex'),mas,'var(--blue)')}
   <p class="note" style="margin:10px 0 0">${t('Đang học '+(stc.learning||0)+' · Cần ôn '+nrev+'. Trạng thái chỉ lên khi có đủ bằng chứng qua nhiều ngày, một câu đúng chưa đủ.','Learning '+(stc.learning||0)+' · Needs review '+nrev+'. Status only rises with enough evidence across days; one right answer is not enough.')}</p></div>
   ${placementChip()}
-  <div class="card" style="margin-top:12px"><div class="lbl">${t('Ngôn ngữ học','Study language')}</div>
+`;
+}
+
+function settingsBody(){
+  const lmn={vi:['Hỗ trợ tiếng Việt','Vietnamese support'],bal:['Cân bằng','Balanced'],en:['Hoàn toàn tiếng Anh','English immersion']};
+  return `
+  <div class="top"><button class="btn g" data-a="settingsback">← ${t('Quay lại','Back')}</button><div class="ser sp" style="font-size:24px;font-weight:700">${t('Cài đặt','Settings')}</div></div>
+  <div class="card" style="margin-top:12px"><div class="ser" style="font-size:19px;font-weight:700">${t('Tuỳ chỉnh việc học','Learning preferences')}</div>
+  <div class="lbl" style="margin-top:12px">${t('Ngôn ngữ học','Study language')}</div>
   <div class="seg" role="group">${['vi','bal','en'].map(k=>`<button data-a="lm" data-v="${k}" aria-pressed="${S.lm===k}" class="${S.lm===k?'on':''}">${lmn[k][EN()?1:0]}</button>`).join('')}</div>
   <p class="note" style="margin:6px 0 10px">${S.lm==='vi'?t('Nghĩa tiếng Việt, bản dịch luôn hiện.','Vietnamese meanings and translations always shown.'):S.lm==='bal'?t('Định nghĩa tiếng Anh trước, tiếng Việt hiện cùng ở phần học. Khi luyện, gợi ý tiếng Việt chỉ hiện khi bạn bấm.','English definitions first; Vietnamese shown alongside while learning. In practice, Vietnamese hints appear only on request.'):t('Toàn bộ bằng tiếng Anh, không có tiếng Việt.','Everything in English, no Vietnamese.')} ${t('Đổi chế độ không làm mất tiến độ.','Changing this never resets progress.')}</p>
   <div class="row"><span class="sp">${t('Từ mới mỗi ngày','New words per day')}</span><select class="selx" data-k="goal" aria-label="${t('Từ mới mỗi ngày','New words per day')}">${[10,20,30,50].map(n=>`<option value="${n}" ${S.newGoal===n?'selected':''}>${n}</option>`).join('')}</select></div>
   <div class="row" style="margin-top:6px"><span class="sp">${t('Hình emoji cho từ','Emoji pictures')}</span><button class="btn g" data-a="emo">${S.emo?t('Đang bật','On'):t('Đang tắt','Off')}</button></div>
-  <div class="row" style="margin-top:6px"><span class="sp">${t('Sao lưu tiến độ ra file','Export progress')}</span><button class="btn g" data-a="export">${t('Tải về','Download')}</button></div>
-  <div class="row" style="margin-top:6px"><span class="sp">${t('Tự phát âm khi luyện nghe','Auto-play pronunciation in listening')}</span><button class="btn g" data-a="audio">${S.audio===true?t('Đang bật','On'):S.audio===false?t('Đang tắt','Off'):t('Chưa chọn','Not set')}</button></div>
-  <div class="row" style="margin-top:6px"><span class="sp note">${t('Thử lịch ôn: tua thời gian để thấy thẻ đến hạn.','Test the schedule: skip ahead to make cards due.')}</span><button class="btn g" data-a="shift" data-v="1">${t("+1 ngày","+1 day")}</button><button class="btn g" data-a="shift" data-v="7">${t("+7 ngày","+7 days")}</button></div>
-  <div class="row" style="margin-top:6px"><span class="sp note">${t('Chưa có: âm thanh thu sẵn, phiên âm, dữ liệu tần suất thật. Lịch ôn là bản kiểu FSRS tự viết.','Not yet: recorded audio, pronunciation symbols, real frequency data. The review schedule is a home-made FSRS-style version.')}<br>${t('Phiên bản: ','Version: ')}${VER}</span><button class="btn g" data-a="reset">${t('Xoá tiến độ','Reset progress')}</button></div></div>`;
+  <div class="row" style="margin-top:6px"><span class="sp">${t('Tự phát âm khi luyện nghe','Auto-play pronunciation in listening')}</span><button class="btn g" data-a="audio">${S.audio===true?t('Đang bật','On'):S.audio===false?t('Đang tắt','Off'):t('Chưa chọn','Not set')}</button></div></div>
+  <div class="card" style="margin-top:12px"><div class="ser" style="font-size:19px;font-weight:700">${t('Dữ liệu học tập','Learning data')}</div>
+  <div class="row" style="margin-top:8px"><span class="sp">${t('Sao lưu tiến độ ra file','Export progress')}</span><button class="btn g" data-a="export">${t('Tải về','Download')}</button></div></div>
+  <div class="card" style="margin-top:12px"><div class="ser" style="font-size:19px;font-weight:700">${t('Thông tin ứng dụng','App information')}</div>
+  <div class="row" style="margin-top:8px"><span class="sp note">${t('Thử lịch ôn: tua thời gian để thấy thẻ đến hạn.','Test the schedule: skip ahead to make cards due.')}</span><button class="btn g" data-a="shift" data-v="1">${t("+1 ngày","+1 day")}</button><button class="btn g" data-a="shift" data-v="7">${t("+7 ngày","+7 days")}</button></div>
+  <p class="note" style="margin:10px 0 0">${t('Chưa có: âm thanh thu sẵn, phiên âm, dữ liệu tần suất thật. Lịch ôn là bản kiểu FSRS tự viết.','Not yet: recorded audio, pronunciation symbols, real frequency data. The review schedule is a home-made FSRS-style version.')}<br>${t('Phiên bản: ','Version: ')}${VER}</p></div>
+  <div class="card" style="margin-top:12px;border:1px solid var(--line)"><div class="ser" style="font-size:19px;font-weight:700">${t('Vùng nguy hiểm','Danger zone')}</div><p class="note">${t('Xoá toàn bộ tiến độ học tập trên thiết bị này. Hãy sao lưu trước nếu cần.','Delete all learning progress on this device. Export a backup first if needed.')}</p><button class="btn g" data-a="reset">${t('Xoá tiến độ','Reset progress')}</button></div>`;
 }
+
 function packInfo(p){const k=p.words.length,l=p.words.filter(i=>S.learned[i]).length,v=p.words.filter(i=>{const q=stat(i);return q==='developing'||q==='reflex'}).length;return {k,l,v,state:l===0?'new':l<k?'part':'done'}}
 function packCard(p,sug){
   const x=packInfo(p),lab=x.state==='new'?t('Chưa học','Not started'):x.state==='part'?t('Đang học '+x.l+'/'+x.k,'In progress '+x.l+'/'+x.k):t('Đã học · '+x.v+' từ vững','Learned · '+x.v+' solid');
@@ -939,6 +950,8 @@ document.addEventListener('click',e=>{
   const a=b.dataset.a,v=b.dataset.v;
   if(a==='home'){stopN();home()}
   else if(a==='tab')renderTab(v);
+  else if(a==='settings')renderTab('settings');
+  else if(a==='settingsback')renderTab('home');
   else if(a==='dict')openDict();
   else if(a==='dback'){if(history.state&&history.state.dict)history.back();else closeDict()}
   else if(a==='dclr'){DQ.q='';DQ.n=50;const i=$('#dq');if(i){i.value='';i.focus()}dUpdate('res')}
