@@ -1,6 +1,8 @@
 (function(){
 'use strict';
 const W={};DATA.words.forEach(w=>W[w.id]=w);
+// One representative per visible headword for distractor lookup; IDs still identify each sense.
+const byText={};DATA.words.forEach(w=>{if(!byText[w.word])byText[w.word]=w;});
 const KEY='vocab_v2';
 const VER='__APP_VERSION__';
 let S=Store.state;
