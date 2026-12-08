@@ -286,7 +286,7 @@ function detailHtml(id,modal){
   <div class="row"><span class="chp st-${s}">${stn(s)}</span>${Store.needsReview(S,id)?`<span class="chp st-review">${stn('review')}</span>`:''}${pr?`<span class="chp st-priority">★ ${t('Ưu tiên','Priority')}</span>`:''}<span class="sp"></span>${modal?`<button class="x" data-a="mclose" aria-label="${t('Đóng','Close')}" style="margin:0">×</button>`:''}</div>
   <div class="dtw"><b class="ser">${esc(w.word)}</b><button class="snd" data-a="say" data-v="${esc(w.word)}" aria-label="${t('Nghe phát âm','Listen')}" style="width:44px;height:44px">${ICON.snd}</button></div>
   ${w.phonetic?`<div class="note" style="font-size:16px">${esc(w.phonetic)}</div>`:''}
-  ${w.variants&&w.variants.length?`<div class="note" style="margin-top:4px">AmE: ${w.variants.map(esc).join(', ')}</div>`:''}
+  ${w.variants&&w.variants.length?`<div class="note" style="margin-top:4px">English (US): ${w.variants.map(esc).join(', ')}</div>`:''}
   <div class="meta">${posOf(w).map(x=>`<span class="chp">${esc(posL(x))}</span>`).join('')}<span class="chp">${esc(w.level)}</span>${pk?`<span class="chp">${esc(pt(pk))}</span>`:''}${w.frequency!=null?`<span class="chp">${t('Tần suất','Frequency')}: ${esc(w.frequency)}</span>`:''}</div>
   ${vi?`<div class="vi" style="margin:10px 0 4px">${esc(w.sense.vi)}</div>`:''}
   <div class="def" style="margin:6px 0">${esc(w.sense.def_en)}</div>
