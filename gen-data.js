@@ -15,7 +15,7 @@ const packs = [];
 const words = [];
 const seenPackIds = new Set();
 const seenWordIds = new Set();
-const seenNormalizedWords = new Set();
+
 
 for (const entry of manifest.packs) {
   if (!entry.id || !entry.file) {
@@ -62,12 +62,11 @@ for (const entry of manifest.packs) {
     if (word.pack !== part.pack.id) {
       throw new Error(word.id + ': pack không khớp file ' + entry.file);
     }
+    // Nhiều mục có thể dùng chung một headword (homographs / nhiều nghĩa).
+    // ID mới là định danh duy nhất; normalized_word không bắt buộc duy nhất.
     const normalized = (word.normalized_word || word.word).trim().toLowerCase();
-    if (seenNormalizedWords.has(normalized)) {
-      throw new Error('Trùng từ chuẩn hoá: ' + normalized);
-    }
+    if (!normalized) throw new Error(word.id + ': normalized_word rỗng');
     seenWordIds.add(word.id);
-    seenNormalizedWords.add(normalized);
     words.push(word);
   }
 }
