@@ -266,3 +266,15 @@ input[type=search]::-webkit-search-cancel-button{display:none}
 .btn:focus-visible,.acard:focus-visible,.mic:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 body:not(.hasnav) #app{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right));padding-bottom:max(40px,env(safe-area-inset-bottom))}
 @media (prefers-color-scheme:dark){.fbx.no{background:#3a2220;border-color:#7d4a44}.fbx.no>b:first-child{color:#f0a89e}}
+
+
+/* Header actions: dictionary + settings */
+#navh{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"brand actions" "tabs tabs"}
+.actions{grid-area:actions;display:flex;align-items:center;gap:8px}
+.setbtn{width:44px;height:44px;flex:none;display:grid;place-items:center;border:0;border-radius:12px;background:var(--chipbg);color:var(--blue);padding:0}
+.setbtn:hover{background:var(--blue2)}
+.setbtn svg{display:block;width:22px;height:22px}
+@media (min-width:768px){
+  #navh{grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"brand tabs actions"}
+  .actions{justify-self:end}
+}
