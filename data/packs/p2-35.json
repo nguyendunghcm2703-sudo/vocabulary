@@ -34,7 +34,7 @@
   "words": [
     {
       "id": "w-close",
-      "word": "close1",
+      "word": "close",
       "pos": "v.",
       "level": "A1",
       "dot": 2,
@@ -64,7 +64,7 @@
       ],
       "status": "draft",
       "icon": "📘",
-      "normalized_word": "close1",
+      "normalized_word": "close",
       "topics": [
         "p2-35"
       ],
@@ -194,7 +194,7 @@
     },
     {
       "id": "w-last",
-      "word": "last1 (final)",
+      "word": "last",
       "pos": "det.",
       "level": "A1",
       "dot": 2,
@@ -224,7 +224,7 @@
       ],
       "status": "draft",
       "icon": "📘",
-      "normalized_word": "last1-final",
+      "normalized_word": "last",
       "topics": [
         "p2-35"
       ],
@@ -234,7 +234,7 @@
     },
     {
       "id": "w-lie",
-      "word": "lie2 (tell a lie)",
+      "word": "lie",
       "pos": "v.",
       "level": "B1",
       "dot": 2,
@@ -264,7 +264,7 @@
       ],
       "status": "draft",
       "icon": "📘",
-      "normalized_word": "lie2-tell-a-lie",
+      "normalized_word": "lie",
       "topics": [
         "p2-35"
       ],
