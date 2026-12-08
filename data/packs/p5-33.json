@@ -112,7 +112,7 @@
     },
     {
       "id": "w-can2",
-      "word": "can2",
+      "word": "can",
       "pos": "n.",
       "level": "A2",
       "dot": 5,
@@ -142,7 +142,7 @@
       ],
       "status": "draft",
       "icon": "📘",
-      "normalized_word": "can2",
+      "normalized_word": "can",
       "topics": [
         "p5-33"
       ],
@@ -152,7 +152,7 @@
     },
     {
       "id": "w-close2",
-      "word": "close2",
+      "word": "close",
       "pos": "adj./adv.",
       "level": "A2",
       "dot": 5,
@@ -186,7 +186,7 @@
       ],
       "status": "draft",
       "icon": "📘",
-      "normalized_word": "close2",
+      "normalized_word": "close",
       "topics": [
         "p5-33"
       ],
@@ -236,7 +236,7 @@
     },
     {
       "id": "w-last1-taking-time",
-      "word": "last1 (taking time)",
+      "word": "last",
       "pos": "v.",
       "level": "A2",
       "dot": 5,
@@ -266,7 +266,7 @@
       ],
       "status": "draft",
       "icon": "📘",
-      "normalized_word": "last1-taking-time",
+      "normalized_word": "last",
       "topics": [
         "p5-33"
       ],
@@ -276,7 +276,7 @@
     },
     {
       "id": "w-lie1",
-      "word": "lie1",
+      "word": "lie",
       "pos": "v.",
       "level": "A1",
       "dot": 5,
@@ -306,7 +306,7 @@
       ],
       "status": "draft",
       "icon": "📘",
-      "normalized_word": "lie1",
+      "normalized_word": "lie",
       "topics": [
         "p5-33"
       ],
@@ -396,7 +396,7 @@
     },
     {
       "id": "w-live2",
-      "word": "live2",
+      "word": "live",
       "pos": "adj./adv.",
       "level": "B1",
       "dot": 5,
@@ -430,7 +430,7 @@
       ],
       "status": "draft",
       "icon": "📘",
-      "normalized_word": "live2",
+      "normalized_word": "live",
       "topics": [
         "p5-33"
       ],
@@ -564,7 +564,7 @@
     },
     {
       "id": "w-ring2",
-      "word": "ring2",
+      "word": "ring",
       "pos": "v./n.",
       "level": "A2",
       "dot": 5,
@@ -598,7 +598,7 @@
       ],
       "status": "draft",
       "icon": "📘",
-      "normalized_word": "ring2",
+      "normalized_word": "ring",
       "topics": [
         "p5-33"
       ],
@@ -648,7 +648,7 @@
     },
     {
       "id": "w-second1-unit-of-time",
-      "word": "second1 (unit of time)",
+      "word": "second",
       "pos": "n.",
       "level": "A1",
       "dot": 5,
@@ -678,7 +678,7 @@
       ],
       "status": "draft",
       "icon": "📘",
-      "normalized_word": "second1-unit-of-time",
+      "normalized_word": "second",
       "topics": [
         "p5-33"
       ],
@@ -728,7 +728,7 @@
     },
     {
       "id": "w-wind2",
-      "word": "wind2",
+      "word": "wind",
       "pos": "v.",
       "level": "B2",
       "dot": 5,
@@ -758,7 +758,7 @@
       ],
       "status": "draft",
       "icon": "📘",
-      "normalized_word": "wind2",
+      "normalized_word": "wind",
       "topics": [
         "p5-33"
       ],
