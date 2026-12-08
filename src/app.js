@@ -103,7 +103,7 @@ const nm=k=>NAMEV[k][EN()?1:0];
 function st(id){const p=S.learned[id];if(!p)return 'new';const n=p.ms.length;if(n<3)return 'learning';const m=med(p.ms.slice(-5));if(m<2000&&p.streak>=3)return 'instant';if(m<4000)return 'ok';return 'slow'}
 function learnedIds(){return DATA.words.filter(w=>S.learned[w.id]).map(w=>w.id)}
 function isDue(id){const p=S.learned[id];return !!p&&(p.due==null||p.due<=Date.now())}
-function dueIds(){return learnedIds().filter(isDue)}
+function dueIds(){return learnedIds().filter(i=>isDue(i)||status(i)==='review')}
 function dueCount(){return dueIds().length}
 function nextDueText(){
   const ids=learnedIds().filter(i=>!isDue(i));if(!ids.length)return '';
@@ -396,11 +396,11 @@ function homeBody(){
   return `
   <div class="top"><div class="sp"><div class="ser" style="font-size:26px;font-weight:700">${t('Hôm nay','Today')}</div><div class="note" style="margin-top:3px">${t('Hành trình chinh phục 3.000 từ tiếng Anh','Your journey through 3,000 English words')}</div></div><button class="btn g" data-a="settings" aria-label="${t('Cài đặt','Settings')}" title="${t('Cài đặt','Settings')}" style="width:42px;height:42px;padding:8px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06-1.7 2.94-.08-.02a1.7 1.7 0 0 0-1.76.7l-.04.07h-3.4l-.04-.07a1.7 1.7 0 0 0-1.76-.7l-.08.02-1.7-2.94.06-.06A1.7 1.7 0 0 0 9.6 15l-.08-.04v-3.4l.08-.04a1.7 1.7 0 0 0-.34-1.88L9.2 9.58l1.7-2.94.08.02a1.7 1.7 0 0 0 1.76-.7l.04-.07h3.4l.04.07a1.7 1.7 0 0 0 1.76.7l.08-.02 1.7 2.94-.06.06A1.7 1.7 0 0 0 19.4 11.5l.08.04v3.4z" transform="translate(-2 -1) scale(1.16)"/></svg></button></div>
   <!--cols-->${ring()}
-  ${learnCard(np)}
   <div class="two" style="margin-top:12px">
     <div class="card"><div class="lbl">${t('Luyện kỹ năng','Practice skills')}</div><div class="ser big2">${li.length?t('Sẵn sàng','Ready'): '–'}</div><div class="note">${t('Biến từ đã học thành khả năng sử dụng','Turn learned words into usable skills')}</div><button class="btn g" data-a="tab" data-v="practice" style="padding-left:0">${t('Mở luyện','Open')} →</button></div>
     <div class="card"><div class="lbl">${t('Ôn tập','Review')}</div><div class="ser big2">${due}</div><div class="note">${t('thẻ đến hạn','cards due')}</div><button class="btn g" data-a="tab" data-v="review" style="padding-left:0">${t('Mở ôn tập','Open')} →</button></div>
   </div>
+  ${learnCard(np)}
   <div class="card" style="margin-top:12px"><div class="ser" style="font-size:19px;font-weight:700">${t('Tiến độ của bạn','Your progress')}</div>
   ${row(t('Đã gặp','Encountered'),li.length,'var(--blue)')}${row(t('Đang vững','Developing'),und,'var(--blue)')}${row(t('Phản xạ','Reflex'),mas,'var(--blue)')}
   <p class="note" style="margin:10px 0 0">${t('Đang học '+(stc.learning||0)+' · Cần ôn '+nrev+'. Trạng thái chỉ lên khi có đủ bằng chứng qua nhiều ngày, một câu đúng chưa đủ.','Learning '+(stc.learning||0)+' · Needs review '+nrev+'. Status only rises with enough evidence across days; one right answer is not enough.')}</p></div>
