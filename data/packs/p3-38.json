@@ -478,7 +478,7 @@
     },
     {
       "id": "w-ring",
-      "word": "ring1",
+      "word": "ring",
       "pos": "n.",
       "level": "A2",
       "dot": 3,
@@ -508,7 +508,7 @@
       ],
       "status": "draft",
       "icon": "📗",
-      "normalized_word": "ring1",
+      "normalized_word": "ring",
       "topics": [
         "p3-38"
       ],
