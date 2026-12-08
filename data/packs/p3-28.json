@@ -754,7 +754,7 @@
     },
     {
       "id": "w-lead",
-      "word": "lead1",
+      "word": "lead",
       "pos": "v./n.",
       "level": "A2",
       "dot": 3,
@@ -784,7 +784,7 @@
       ],
       "status": "draft",
       "icon": "📗",
-      "normalized_word": "lead1",
+      "normalized_word": "lead",
       "topics": [
         "p3-28"
       ],
