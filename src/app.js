@@ -170,7 +170,10 @@ function nav(cur){
   const d=dueCount();
   return `<div class="brand"><b class="logo" aria-hidden="true">V</b><span class="ser">Vocabulary Reflex</span></div>
   <nav class="tabs" role="tablist" aria-label="${t('Điều hướng','Navigation')}">${TABS.map(x=>`<button role="tab" aria-selected="${x[0]===cur}" class="${x[0]===cur?'on':''}" data-a="tab" data-v="${x[0]}">${t(x[1],x[2])}${x[0]==='review'&&d?`<i class="bd">${d}</i>`:''}</button>`).join('')}</nav>
-  <button class="srch ${cur==='dict'?'on':''}" data-a="dict" aria-label="${t('Tra từ điển','Dictionary')}" title="${t('Tra từ điển','Dictionary')}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span class="stx">${t('Tra từ điển','Dictionary')}</span></button>`;
+  <div class="actions">
+    <button class="srch ${cur==='dict'?'on':''}" data-a="dict" aria-label="${t('Tra từ điển','Dictionary')}" title="${t('Tra từ điển','Dictionary')}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span class="stx">${t('Tra từ điển','Dictionary')}</span></button>
+    ${cur!=='settings'?`<button class="setbtn" data-a="settings" aria-label="${t('Cài đặt','Settings')}" title="${t('Cài đặt','Settings')}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06-1.7 2.94-.08-.02a1.7 1.7 0 0 0-1.76.7l-.04.07h-3.4l-.04-.07a1.7 1.7 0 0 0-1.76-.7l-.08.02-1.7-2.94.06-.06A1.7 1.7 0 0 0 9.6 15l-.08-.04v-3.4l.08-.04a1.7 1.7 0 0 0-.34-1.88L9.2 9.58l1.7-2.94.08.02.08-.02 1.7 2.94-.06.06A1.7 1.7 0 0 0 12.4 11.5l.08.04v3.4z" transform="translate(-2 -1) scale(1.16)"/></svg></button>`:``}
+  </div>`;
 }
 function packList(){
   let ps=DATA.packs.slice();
@@ -376,6 +379,7 @@ function onboarding(){
   <button class="btn g" data-a="lvl" data-v="skip" style="width:100%;margin-top:10px">Bỏ qua, học từ đầu</button>
   <p class="note" style="margin-top:14px">Bạn có thể bắt đầu từ mức phù hợp. Mức này chỉ gợi ý nơi bắt đầu, không đánh dấu từ nào là đã biết.</p>`;
 }
+let settingsReturn='home';
 function renderTab(tab){
   stopN();P=null;theme(null);fx(null);S.tab=tab;
   if(DOPEN){DOPEN=false;if(history.state&&history.state.dict)history.back()}
@@ -399,7 +403,7 @@ function homeBody(){
   const row=(lab,n,c)=>`<div class="row" style="margin-top:8px"><span style="width:118px;font-size:14px">${lab}</span><div class="bar sp"><div style="width:${n/tot*100}%;background:${c}"></div></div><b class="note" style="width:62px;text-align:right">${n}/${tot}</b></div>`;
   const lmn={vi:['Hỗ trợ tiếng Việt','Vietnamese support'],bal:['Cân bằng','Balanced'],en:['Hoàn toàn tiếng Anh','English immersion']};
   return `
-  <div class="top"><div class="sp"><div class="ser" style="font-size:26px;font-weight:700">${pageTitle('Hôm nay','Today')}</div><div class="note" style="margin-top:3px">${t('Hành trình chinh phục 3.000 từ tiếng Anh','Your journey through 3,000 English words')}</div></div><button class="btn g" data-a="settings" aria-label="${t('Cài đặt','Settings')}" title="${t('Cài đặt','Settings')}" style="width:42px;height:42px;padding:8px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06-1.7 2.94-.08-.02a1.7 1.7 0 0 0-1.76.7l-.04.07h-3.4l-.04-.07a1.7 1.7 0 0 0-1.76-.7l-.08.02-1.7-2.94.06-.06A1.7 1.7 0 0 0 9.6 15l-.08-.04v-3.4l.08-.04a1.7 1.7 0 0 0-.34-1.88L9.2 9.58l1.7-2.94.08.02a1.7 1.7 0 0 0 1.76-.7l.04-.07h3.4l.04.07a1.7 1.7 0 0 0 1.76.7l.08-.02 1.7 2.94-.06.06A1.7 1.7 0 0 0 19.4 11.5l.08.04v3.4z" transform="translate(-2 -1) scale(1.16)"/></svg></button></div>
+  <div class="top"><div class="sp"><div class="ser" style="font-size:26px;font-weight:700">${pageTitle('Hôm nay','Today')}</div><div class="note" style="margin-top:3px">${t('Hành trình chinh phục 3.000 từ tiếng Anh','Your journey through 3,000 English words')}</div></div></div>
   <!--cols-->${ring()}
   <div class="two" style="margin-top:12px">
     <div class="card"><div class="lbl">${t('Luyện kỹ năng','Practice skills')}</div><div class="ser big2">${li.length?t('Sẵn sàng','Ready'): '–'}</div><div class="note">${t('Biến từ đã học thành khả năng sử dụng','Turn learned words into usable skills')}</div><button class="btn g" data-a="tab" data-v="practice" style="padding-left:0">${t('Mở luyện','Open')} →</button></div>
@@ -955,8 +959,8 @@ document.addEventListener('click',e=>{
   const a=b.dataset.a,v=b.dataset.v;
   if(a==='home'){stopN();home()}
   else if(a==='tab')renderTab(v);
-  else if(a==='settings')renderTab('settings');
-  else if(a==='settingsback')renderTab('home');
+  else if(a==='settings'){settingsReturn=S.tab==='settings'?'home':S.tab;renderTab('settings')}
+  else if(a==='settingsback')renderTab(settingsReturn);
   else if(a==='dict')openDict();
   else if(a==='dback'){if(history.state&&history.state.dict)history.back();else closeDict()}
   else if(a==='dclr'){DQ.q='';DQ.n=50;const i=$('#dq');if(i){i.value='';i.focus()}dUpdate('res')}
