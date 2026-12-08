@@ -74,7 +74,7 @@
     },
     {
       "id": "w-do",
-      "word": "do1",
+      "word": "do",
       "pos": "v.",
       "level": "A1",
       "dot": 2,
@@ -104,7 +104,7 @@
       ],
       "status": "draft",
       "icon": "📘",
-      "normalized_word": "do1",
+      "normalized_word": "do",
       "topics": [
         "p2-38"
       ],
