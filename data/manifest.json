@@ -18,7 +18,7 @@
       "phonetic": {
         "source": "Britfone British IPA dictionary (3.0.1), exact headword matching",
         "status": "partial",
-        "note": "Added IPA for 2670 of 3,000 Oxford headwords. Numbered multiple-pronunciation entries and unmatched forms are left blank."
+        "note": "Added British IPA for 2670 of 3,000 Oxford headwords. Stress marks are placed at syllable onsets; numbered multiple-pronunciation entries and unmatched forms are left blank."
       },
       "audio": {
         "source": null,
