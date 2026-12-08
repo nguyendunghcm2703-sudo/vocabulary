@@ -314,7 +314,7 @@
     },
     {
       "id": "w-second",
-      "word": "second1 (next after the first)",
+      "word": "second",
       "pos": "det./number",
       "level": "A1",
       "dot": 2,
@@ -344,7 +344,7 @@
       ],
       "status": "draft",
       "icon": "📘",
-      "normalized_word": "second1-next-after-the-first",
+      "normalized_word": "second",
       "topics": [
         "p2-39"
       ],
