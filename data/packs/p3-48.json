@@ -28,7 +28,7 @@
   "words": [
     {
       "id": "w-wind",
-      "word": "wind1",
+      "word": "wind",
       "pos": "n.",
       "level": "A2",
       "dot": 3,
@@ -58,7 +58,7 @@
       ],
       "status": "draft",
       "icon": "📗",
-      "normalized_word": "wind1",
+      "normalized_word": "wind",
       "topics": [
         "p3-48"
       ],
