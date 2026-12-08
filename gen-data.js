@@ -13,6 +13,7 @@ if (!Array.isArray(manifest.packs) || manifest.packs.length === 0) {
 
 const packs = [];
 const words = [];
+const PHONETIC = read('phonetic.json');
 const seenPackIds = new Set();
 const seenWordIds = new Set();
 
@@ -61,6 +62,8 @@ for (const entry of manifest.packs) {
     const spellingVariants = manifest.meta && manifest.meta.spelling_variants;
     const alternatives = spellingVariants && spellingVariants[(word.normalized_word || word.word).trim().toLowerCase()];
     if (Array.isArray(alternatives) && alternatives.length) word.variants = alternatives;
+    const ipa = PHONETIC[(word.normalized_word || word.word).trim().toLowerCase()];
+    if (!word.phonetic && ipa) word.phonetic = ipa;
     if (seenWordIds.has(word.id)) throw new Error('Trùng word id: ' + word.id);
     if (word.pack !== part.pack.id) {
       throw new Error(word.id + ': pack không khớp file ' + entry.file);
