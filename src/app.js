@@ -203,7 +203,7 @@ const posOf=w=>String(w.pos||'').split(/[,;/]\s*/).map(x=>x.trim()).filter(Boole
 const STRANK={new:0,learning:1,developing:2,reflex:3};
 const DQ={fo:false,q:'',view:'all',lv:[],st:[],pos:'',topic:'',sort:'alpha',n:50,sel:null};
 let IX=null,DOPEN=false,DRET=null,DT=null;
-const ix=()=>{if(!IX){IX={};DATA.words.forEach(w=>IX[w.id]={en:nz(w.word),vi:nz(w.sense.vi),df:nz(w.sense.def_en)})}return IX};
+const ix=()=>{if(!IX){IX={};DATA.words.forEach(w=>IX[w.id]={en:nz(w.word),alt:nz((w.variants||[]).join(' ')),vi:nz(w.sense.vi),df:nz(w.sense.def_en)})}return IX};
 function lev(a,b,max){
   if(Math.abs(a.length-b.length)>max)return max+1;
   if(a.length===b.length){let i=0;while(i<a.length&&a[i]===b[i])i++;if(i<a.length-1&&a[i]===b[i+1]&&a[i+1]===b[i]&&a.slice(i+2)===b.slice(i+2))return 1}
@@ -231,7 +231,7 @@ function dFind(){
   const a=dBase(),q=nz(DQ.q),X=ix();
   if(!q)return {list:sortWords(a,DQ.sort),fz:new Set()};
   const sc=w=>{const e=X[w.id];let s=0;
-    if(e.en===q)s=100;else if(e.en.startsWith(q))s=80;else if((' '+e.en).includes(' '+q))s=60;else if(e.en.includes(q))s=50;
+    if(e.en===q)s=100;else if(e.alt===q)s=95;else if(e.en.startsWith(q))s=80;else if(e.alt.startsWith(q))s=75;else if((' '+e.en).includes(' '+q))s=60;else if(e.en.includes(q)||e.alt.includes(q))s=50;
     if(e.vi===q)s=Math.max(s,70);else if(e.vi.startsWith(q))s=Math.max(s,45);else if((' '+e.vi).includes(' '+q))s=Math.max(s,42);else if(e.vi.includes(q))s=Math.max(s,38);
     if(!s&&q.length>=4&&(' '+e.df).includes(' '+q))s=10;
     return s};
@@ -286,6 +286,7 @@ function detailHtml(id,modal){
   <div class="row"><span class="chp st-${s}">${stn(s)}</span>${Store.needsReview(S,id)?`<span class="chp st-review">${stn('review')}</span>`:''}${pr?`<span class="chp st-priority">★ ${t('Ưu tiên','Priority')}</span>`:''}<span class="sp"></span>${modal?`<button class="x" data-a="mclose" aria-label="${t('Đóng','Close')}" style="margin:0">×</button>`:''}</div>
   <div class="dtw"><b class="ser">${esc(w.word)}</b><button class="snd" data-a="say" data-v="${esc(w.word)}" aria-label="${t('Nghe phát âm','Listen')}" style="width:44px;height:44px">${ICON.snd}</button></div>
   ${w.phonetic?`<div class="note" style="font-size:16px">${esc(w.phonetic)}</div>`:''}
+  ${w.variants&&w.variants.length?`<div class="note" style="margin-top:4px">AmE: ${w.variants.map(esc).join(', ')}</div>`:''}
   <div class="meta">${posOf(w).map(x=>`<span class="chp">${esc(posL(x))}</span>`).join('')}<span class="chp">${esc(w.level)}</span>${pk?`<span class="chp">${esc(pt(pk))}</span>`:''}${w.frequency!=null?`<span class="chp">${t('Tần suất','Frequency')}: ${esc(w.frequency)}</span>`:''}</div>
   ${vi?`<div class="vi" style="margin:10px 0 4px">${esc(w.sense.vi)}</div>`:''}
   <div class="def" style="margin:6px 0">${esc(w.sense.def_en)}</div>
