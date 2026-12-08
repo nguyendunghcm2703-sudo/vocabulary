@@ -406,10 +406,6 @@ function homeBody(){
   ${row(t('Đã gặp','Encountered'),li.length,'var(--blue)')}${row(t('Đang vững','Developing'),und,'var(--blue)')}${row(t('Phản xạ','Reflex'),mas,'var(--blue)')}
   <p class="note" style="margin:10px 0 0">${t('Đang học '+(stc.learning||0)+' · Cần ôn '+nrev+'. Trạng thái chỉ lên khi có đủ bằng chứng qua nhiều ngày, một câu đúng chưa đủ.','Learning '+(stc.learning||0)+' · Needs review '+nrev+'. Status only rises with enough evidence across days; one right answer is not enough.')}</p></div>
   ${placementChip()}
-  <div class="card" style="margin-top:12px"><div class="row"><div class="ser sp" style="font-size:19px;font-weight:700">${t('Bản đồ từ vựng','Vocabulary map')}</div><div class="note">${li.length}/${tot} ${t('từ','words')}</div></div>
-  <div class="map">${DATA.packs.flatMap(p=>p.words).map(i=>`<i title="${esc(W[i].word)}" style="background:${COL[st(i)]}"></i>`).join('')}</div>
-  <div class="leg">${['instant','ok','slow','learning','new'].map(k=>`<span><b style="background:${COL[k]}"></b>${nm(k)} ${counts[k]||0}</span>`).join('')}</div>
-  <p class="note" style="margin:8px 0 0">${t('Màu thể hiện tốc độ phản xạ của bạn trên toàn bộ 3.000 mục từ.','Colours show your recall speed across all 3,000 entries.')}</p></div>
   <div class="card" style="margin-top:12px"><div class="lbl">${t('Ngôn ngữ học','Study language')}</div>
   <div class="seg" role="group">${['vi','bal','en'].map(k=>`<button data-a="lm" data-v="${k}" aria-pressed="${S.lm===k}" class="${S.lm===k?'on':''}">${lmn[k][EN()?1:0]}</button>`).join('')}</div>
   <p class="note" style="margin:6px 0 10px">${S.lm==='vi'?t('Nghĩa tiếng Việt, bản dịch luôn hiện.','Vietnamese meanings and translations always shown.'):S.lm==='bal'?t('Định nghĩa tiếng Anh trước, tiếng Việt hiện cùng ở phần học. Khi luyện, gợi ý tiếng Việt chỉ hiện khi bạn bấm.','English definitions first; Vietnamese shown alongside while learning. In practice, Vietnamese hints appear only on request.'):t('Toàn bộ bằng tiếng Anh, không có tiếng Việt.','Everything in English, no Vietnamese.')} ${t('Đổi chế độ không làm mất tiến độ.','Changing this never resets progress.')}</p>
