@@ -62,7 +62,7 @@ for (const entry of manifest.packs || []) {
 }
 
 const ids = new Set();
-const normalized = new Map();
+
 const required = ['id', 'word', 'pos', 'level', 'sense', 'phrase', 'examples', 'distractors'];
 for (const w of words) {
   for (const key of required) {
@@ -71,9 +71,10 @@ for (const w of words) {
   if (ids.has(w.id)) errors.push('Trùng id ' + w.id);
   ids.add(w.id);
 
+  // Cho phép nhiều mục từ cùng headword khi chúng là các nghĩa / từ loại khác nhau.
+  // ID là khóa duy nhất; normalized_word có thể trùng giữa các homograph.
   const key = (w.normalized_word || w.word || '').trim().toLowerCase();
-  if (!normalized.has(key)) normalized.set(key, []);
-  normalized.get(key).push(w.id);
+  if (!key) errors.push((w.id || w.word) + ': normalized_word rỗng');
 
   if (!['A1', 'A2', 'B1', 'B2'].includes(w.level)) errors.push(w.id + ': level lạ ' + w.level);
   if (!w.sense?.vi || !w.sense?.def_en) errors.push(w.id + ': thiếu nghĩa song ngữ');
@@ -99,9 +100,6 @@ for (const w of words) {
     }
   }
   if (!w.pack || !packIds.has(w.pack)) errors.push(w.id + ': pack không tồn tại: ' + w.pack);
-}
-for (const [word, refs] of normalized) {
-  if (word && refs.length > 1) errors.push('Trùng từ chuẩn hoá "' + word + '": ' + refs.join(', '));
 }
 
 let bank = [];
