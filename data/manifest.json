@@ -16,9 +16,9 @@
         "status": "draft"
       },
       "phonetic": {
-        "source": null,
-        "status": "missing",
-        "note": "Không tự suy đoán. Cần nguồn thật."
+        "source": "Britfone British IPA dictionary (3.0.1), exact headword matching",
+        "status": "partial",
+        "note": "Added IPA for 2670 of 3,000 Oxford headwords. Numbered multiple-pronunciation entries and unmatched forms are left blank."
       },
       "audio": {
         "source": null,
