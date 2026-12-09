@@ -271,3 +271,22 @@ input[type=search]::-webkit-search-cancel-button{display:none}
 .btn:focus-visible,.acard:focus-visible,.mic:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 body:not(.hasnav) #app{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right));padding-bottom:max(40px,env(safe-area-inset-bottom))}
 @media (prefers-color-scheme:dark){.fbx.no{background:#3a2220;border-color:#7d4a44}.fbx.no>b:first-child{color:#f0a89e}}
+
+
+/* Compact vocabulary totals on the Today screen. */
+.vocab-stats{
+  display:grid;grid-template-columns:1fr 1fr;gap:0;
+  margin:0 0 12px;padding:12px 14px;
+  border:1px solid var(--line);border-radius:14px;
+  background:var(--card);
+}
+.vocab-stats>div{display:flex;flex-direction:column;gap:3px;min-width:0}
+.vocab-stats>div+div{border-left:1px solid var(--line);padding-left:16px}
+.vocab-stats b{font:700 25px/1.15 var(--font-sans);font-variant-numeric:tabular-nums;color:var(--ink)}
+.vocab-stats span{font:500 13px/1.35 var(--font-sans);color:var(--mut)}
+@media(max-width:380px){
+  .vocab-stats{padding:10px 12px;margin-bottom:10px}
+  .vocab-stats>div+div{padding-left:12px}
+  .vocab-stats b{font-size:22px}
+  .vocab-stats span{font-size:12px}
+}
