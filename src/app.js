@@ -395,21 +395,19 @@ function learnCard(np){
 }
 function homeBody(){
   const li=learnedIds(),due=dueCount(),np=nextPack(),tot=DATA.words.length;
-  const stc={};li.forEach(i=>{const s=stat(i);stc[s]=(stc[s]||0)+1});const nrev=li.filter(i=>Store.needsReview(S,i)).length;
-  const und=(stc.developing||0)+(stc.reflex||0),mas=stc.reflex||0;
-  const row=(lab,n,c)=>`<div class="row" style="margin-top:8px"><span style="width:118px;font-size:14px">${lab}</span><div class="bar sp"><div style="width:${n/tot*100}%;background:${c}"></div></div><b class="note" style="width:62px;text-align:right">${n}/${tot}</b></div>`;
-  const lmn={vi:['Hỗ trợ tiếng Việt','Vietnamese support'],bal:['Cân bằng','Balanced'],en:['Hoàn toàn tiếng Anh','English immersion']};
+  const mastered=li.filter(i=>stat(i)==='reflex').length;
   return `
   <div class="top"><div class="sp"><div class="ser" style="font-size:26px;font-weight:700">${pageTitle('Hôm nay','Today')}</div><div class="note" style="margin-top:3px">${t('Hành trình chinh phục 3.000 từ tiếng Anh','Your journey through 3,000 English words')}</div></div></div>
+  <div class="vocab-stats" aria-label="${t('Tiến độ từ vựng','Vocabulary progress')}">
+    <div><b>${fmt(li.length)}</b><span>${t('Từ đã học','Words learned')}</span></div>
+    <div><b>${fmt(mastered)}</b><span>${t('Đã thuần thục','Mastered')}</span></div>
+  </div>
   <!--cols-->${ring()}
   <div class="two" style="margin-top:12px">
     <div class="card"><div class="lbl">${t('Luyện kỹ năng','Practice skills')}</div><div class="ser big2">${li.length?t('Sẵn sàng','Ready'): '–'}</div><div class="note">${t('Biến từ đã học thành khả năng sử dụng','Turn learned words into usable skills')}</div><button class="btn g" data-a="tab" data-v="practice" style="padding-left:0">${t('Mở luyện','Open')} →</button></div>
     <div class="card"><div class="lbl">${t('Ôn tập','Review')}</div><div class="ser big2">${due}</div><div class="note">${t('từ cần ôn','words to review')}</div><button class="btn g" data-a="tab" data-v="review" style="padding-left:0">${t('Mở ôn tập','Open')} →</button></div>
   </div>
   ${learnCard(np)}
-  <div class="card" style="margin-top:12px"><div class="ser" style="font-size:19px;font-weight:700">${t('Tiến độ của bạn','Your progress')}</div>
-  ${row(t('Đã gặp','Encountered'),li.length,'var(--blue)')}${row(t('Đang vững','Developing'),und,'var(--blue)')}${row(t('Phản xạ','Reflex'),mas,'var(--blue)')}
-  <p class="note" style="margin:10px 0 0">${t('Đang học '+(stc.learning||0)+' · Cần ôn '+nrev+'. Trạng thái chỉ lên khi có đủ bằng chứng qua nhiều ngày, một câu đúng chưa đủ.','Learning '+(stc.learning||0)+' · Needs review '+nrev+'. Status only rises with enough evidence across days; one right answer is not enough.')}</p></div>
   ${placementChip()}
 `;
 }
