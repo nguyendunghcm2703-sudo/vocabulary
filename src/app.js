@@ -394,7 +394,7 @@ function learnCard(np){
   return `<div class="card"><b>${t('Bạn đã học hết các gói hiện có.','You have learned every available pack.')}</b><div class="note">${t('Hãy tiếp tục ôn tập để củng cố những từ đã học.','Keep reviewing to strengthen the words you have learned.')}</div></div>`;
 }
 function homeBody(){
-  const li=learnedIds(),due=dueCount(),np=nextPack(),tot=DATA.words.length;
+  const li=learnedIds(),due=dueCount(),np=nextPack();
   const mastered=li.filter(i=>stat(i)==='reflex').length;
   return `
   <div class="top"><div class="sp"><div class="ser" style="font-size:26px;font-weight:700">${pageTitle('Hôm nay','Today')}</div><div class="note" style="margin-top:3px">${t('Hành trình chinh phục 3.000 từ tiếng Anh','Your journey through 3,000 English words')}</div></div></div>
