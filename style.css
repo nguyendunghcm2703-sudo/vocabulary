@@ -349,3 +349,22 @@ button,select,input,textarea{max-width:100%}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important}
 }
+
+
+/* Compact vocabulary totals on the Today screen. */
+.vocab-stats{
+  display:grid;grid-template-columns:1fr 1fr;gap:0;
+  margin:0 0 12px;padding:12px 14px;
+  border:1px solid var(--line);border-radius:14px;
+  background:var(--card,transparent);
+}
+.vocab-stats>div{display:flex;flex-direction:column;gap:2px;min-width:0}
+.vocab-stats>div+div{border-left:1px solid var(--line);padding-left:16px}
+.vocab-stats b{font:700 23px/1.15 var(--font-sans);font-variant-numeric:tabular-nums}
+.vocab-stats span{font-size:13px;line-height:1.35;color:var(--muted)}
+@media(max-width:380px){
+  .vocab-stats{padding:10px 12px;margin-bottom:10px}
+  .vocab-stats>div+div{padding-left:12px}
+  .vocab-stats b{font-size:21px}
+  .vocab-stats span{font-size:12px}
+}
