@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-29",
+    "dot": 3,
+    "title_vi": "Học tập, giao tiếp và đời sống",
+    "title_en": "Learning, Communication & Daily Life",
+    "words": [
+      "w-learning",
+      "w-least",
+      "w-lecture",
+      "w-lemon",
+      "w-lend",
+      "w-less",
+      "w-level",
+      "w-lifestyle",
+      "w-lift",
+      "w-likely",
+      "w-link",
+      "w-listener",
+      "w-lock",
+      "w-lorry",
+      "w-lost",
+      "w-loud",
+      "w-loudly",
+      "w-lovely",
+      "w-low",
+      "w-luck"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-learning",
+      "word": "learning",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-29",
+      "sense": {
+        "vi": "việc học; sự học tập",
+        "def_en": "the process of gaining knowledge or skills by studying or experiencing things"
+      },
+      "phrase": {
+        "en": "language learning",
+        "vi": "việc học ngôn ngữ"
+      },
+      "examples": [
+        {
+          "en": "Learning a language takes time and practice.",
+          "vi": "Việc học một ngôn ngữ cần thời gian và sự luyện tập."
+        },
+        {
+          "en": "Online learning is popular with many students.",
+          "vi": "Học trực tuyến phổ biến với nhiều học sinh."
+        }
+      ],
+      "distractors": [
+        "study",
+        "education",
+        "teaching"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "learning",
+      "topics": [
+        "p3-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-least",
+      "word": "least",
+      "pos": "det./pron./adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-29",
+      "sense": {
+        "vi": "ít nhất; nhỏ nhất",
+        "def_en": "the smallest amount or number of something"
+      },
+      "phrase": {
+        "en": "at least",
+        "vi": "ít nhất"
+      },
+      "examples": [
+        {
+          "en": "You should drink at least six glasses of water a day.",
+          "vi": "Bạn nên uống ít nhất sáu cốc nước mỗi ngày."
+        },
+        {
+          "en": "This is the least expensive option.",
+          "vi": "Đây là lựa chọn ít tốn kém nhất."
+        }
+      ],
+      "distractors": [
+        "most",
+        "many",
+        "more"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "least",
+      "topics": [
+        "p3-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lecture",
+      "word": "lecture",
+      "pos": "n./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-29",
+      "sense": {
+        "vi": "bài giảng; buổi thuyết trình",
+        "def_en": "a talk given to a group of people, especially students, to teach them about a subject"
+      },
+      "phrase": {
+        "en": "lecture someone about something",
+        "vi": "giảng giải hoặc trách mắng ai về điều gì"
+      },
+      "examples": [
+        {
+          "en": "We attended a lecture about climate change.",
+          "vi": "Chúng tôi tham dự một buổi giảng về biến đổi khí hậu."
+        },
+        {
+          "en": "My parents lectured me about being careful online.",
+          "vi": "Bố mẹ giảng giải cho tôi về việc cẩn thận khi sử dụng Internet."
+        }
+      ],
+      "distractors": [
+        "holiday",
+        "concert",
+        "interview"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "lecture",
+      "topics": [
+        "p3-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lemon",
+      "word": "lemon",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-29",
+      "sense": {
+        "vi": "quả chanh vàng",
+        "def_en": "a yellow citrus fruit with a sour taste"
+      },
+      "phrase": {
+        "en": "lemon juice",
+        "vi": "nước chanh"
+      },
+      "examples": [
+        {
+          "en": "Would you like lemon in your tea?",
+          "vi": "Bạn có muốn cho chanh vào trà không?"
+        },
+        {
+          "en": "She added some lemon juice to the salad.",
+          "vi": "Cô ấy thêm một ít nước chanh vào món salad."
+        }
+      ],
+      "distractors": [
+        "peach",
+        "potato",
+        "grape"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "lemon",
+      "topics": [
+        "p3-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lend",
+      "word": "lend",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-29",
+      "sense": {
+        "vi": "cho mượn; cho vay",
+        "def_en": "to give something to someone for a short time, expecting it to be returned"
+      },
+      "phrase": {
+        "en": "lend someone a book",
+        "vi": "cho ai đó mượn sách"
+      },
+      "examples": [
+        {
+          "en": "Could you lend me your dictionary?",
+          "vi": "Bạn có thể cho tôi mượn từ điển không?"
+        },
+        {
+          "en": "My brother often lends me his bike.",
+          "vi": "Anh trai tôi thường cho tôi mượn xe đạp."
+        }
+      ],
+      "distractors": [
+        "borrow",
+        "keep",
+        "buy"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "lend",
+      "topics": [
+        "p3-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-less",
+      "word": "less",
+      "pos": "det./pron./adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-29",
+      "sense": {
+        "vi": "ít hơn; ít",
+        "def_en": "a smaller amount of something"
+      },
+      "phrase": {
+        "en": "less time",
+        "vi": "ít thời gian hơn"
+      },
+      "examples": [
+        {
+          "en": "I have less free time this week.",
+          "vi": "Tuần này tôi có ít thời gian rảnh hơn."
+        },
+        {
+          "en": "Try to use less sugar in your coffee.",
+          "vi": "Hãy thử dùng ít đường hơn trong cà phê."
+        }
+      ],
+      "distractors": [
+        "more",
+        "most",
+        "many"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "less",
+      "topics": [
+        "p3-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-level",
+      "word": "level",
+      "pos": "n./adj./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-29",
+      "sense": {
+        "vi": "mức độ; cấp độ; trình độ",
+        "def_en": "a particular standard, amount or stage of something"
+      },
+      "phrase": {
+        "en": "a high level",
+        "vi": "mức độ cao"
+      },
+      "examples": [
+        {
+          "en": "Her English is at an intermediate level.",
+          "vi": "Tiếng Anh của cô ấy ở trình độ trung cấp."
+        },
+        {
+          "en": "The water level rose after the rain.",
+          "vi": "Mực nước dâng lên sau cơn mưa."
+        }
+      ],
+      "distractors": [
+        "stage",
+        "standard",
+        "degree"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "level",
+      "topics": [
+        "p3-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lifestyle",
+      "word": "lifestyle",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-29",
+      "sense": {
+        "vi": "lối sống",
+        "def_en": "the way a person or group lives"
+      },
+      "phrase": {
+        "en": "a healthy lifestyle",
+        "vi": "lối sống lành mạnh"
+      },
+      "examples": [
+        {
+          "en": "Walking every day is part of his lifestyle.",
+          "vi": "Đi bộ mỗi ngày là một phần trong lối sống của anh ấy."
+        },
+        {
+          "en": "Moving to the countryside changed their lifestyle.",
+          "vi": "Chuyển về nông thôn đã thay đổi lối sống của họ."
+        }
+      ],
+      "distractors": [
+        "routine",
+        "way of life",
+        "habit"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "lifestyle",
+      "topics": [
+        "p3-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lift",
+      "word": "lift",
+      "pos": "v./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-29",
+      "sense": {
+        "vi": "nâng; nhấc",
+        "def_en": "to move something or someone to a higher position"
+      },
+      "phrase": {
+        "en": "give someone a lift",
+        "vi": "cho ai đi nhờ xe"
+      },
+      "examples": [
+        {
+          "en": "Can you help me lift this table?",
+          "vi": "Bạn có thể giúp tôi nâng chiếc bàn này không?"
+        },
+        {
+          "en": "My neighbour gave me a lift to the station.",
+          "vi": "Người hàng xóm cho tôi đi nhờ xe đến nhà ga."
+        }
+      ],
+      "distractors": [
+        "lower",
+        "drop",
+        "push"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "lift",
+      "topics": [
+        "p3-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-likely",
+      "word": "likely",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-29",
+      "sense": {
+        "vi": "có khả năng; có thể xảy ra",
+        "def_en": "expected to happen or to be true"
+      },
+      "phrase": {
+        "en": "very likely",
+        "vi": "rất có khả năng"
+      },
+      "examples": [
+        {
+          "en": "It is likely to rain this afternoon.",
+          "vi": "Chiều nay có khả năng trời sẽ mưa."
+        },
+        {
+          "en": "She is the most likely person to know the answer.",
+          "vi": "Cô ấy là người có khả năng biết câu trả lời nhất."
+        }
+      ],
+      "distractors": [
+        "unlikely",
+        "impossible",
+        "certain"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "likely",
+      "topics": [
+        "p3-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-link",
+      "word": "link",
+      "pos": "n./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-29",
+      "sense": {
+        "vi": "mối liên hệ; đường dẫn",
+        "def_en": "a connection between people, things or ideas"
+      },
+      "phrase": {
+        "en": "link two ideas",
+        "vi": "liên kết hai ý tưởng"
+      },
+      "examples": [
+        {
+          "en": "There is a strong link between sleep and health.",
+          "vi": "Có mối liên hệ chặt chẽ giữa giấc ngủ và sức khỏe."
+        },
+        {
+          "en": "The report links poor sleep to stress.",
+          "vi": "Báo cáo liên hệ tình trạng thiếu ngủ với căng thẳng."
+        }
+      ],
+      "distractors": [
+        "connection",
+        "relationship",
+        "tie"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "link",
+      "topics": [
+        "p3-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-listener",
+      "word": "listener",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-29",
+      "sense": {
+        "vi": "người nghe",
+        "def_en": "a person who listens to something, especially a broadcast or a speaker"
+      },
+      "phrase": {
+        "en": "a good listener",
+        "vi": "một người biết lắng nghe"
+      },
+      "examples": [
+        {
+          "en": "A good listener pays attention to the speaker.",
+          "vi": "Một người biết lắng nghe sẽ chú ý đến người nói."
+        },
+        {
+          "en": "The radio programme has thousands of listeners.",
+          "vi": "Chương trình phát thanh có hàng nghìn người nghe."
+        }
+      ],
+      "distractors": [
+        "speaker",
+        "writer",
+        "performer"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "listener",
+      "topics": [
+        "p3-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lock",
+      "word": "lock",
+      "pos": "v./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-29",
+      "sense": {
+        "vi": "khóa; chốt",
+        "def_en": "to fasten something with a key or another device so that it cannot be opened"
+      },
+      "phrase": {
+        "en": "a door lock",
+        "vi": "ổ khóa cửa"
+      },
+      "examples": [
+        {
+          "en": "Please lock the door when you leave.",
+          "vi": "Vui lòng khóa cửa khi bạn rời đi."
+        },
+        {
+          "en": "The lock on the front door is broken.",
+          "vi": "Ổ khóa ở cửa trước bị hỏng."
+        }
+      ],
+      "distractors": [
+        "open",
+        "unlock",
+        "enter"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "lock",
+      "topics": [
+        "p3-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lorry",
+      "word": "lorry",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-29",
+      "sense": {
+        "vi": "xe tải",
+        "def_en": "a large road vehicle used for carrying goods"
+      },
+      "phrase": {
+        "en": "a delivery lorry",
+        "vi": "xe tải giao hàng"
+      },
+      "examples": [
+        {
+          "en": "A lorry was waiting outside the warehouse.",
+          "vi": "Một chiếc xe tải đang đợi bên ngoài nhà kho."
+        },
+        {
+          "en": "The lorry carries food to local shops.",
+          "vi": "Chiếc xe tải chở thực phẩm đến các cửa hàng địa phương."
+        }
+      ],
+      "distractors": [
+        "bicycle",
+        "scooter",
+        "train"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "lorry",
+      "topics": [
+        "p3-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lost",
+      "word": "lost",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-29",
+      "sense": {
+        "vi": "bị lạc; thất lạc; mất",
+        "def_en": "unable to find your way or unable to find something"
+      },
+      "phrase": {
+        "en": "get lost",
+        "vi": "bị lạc"
+      },
+      "examples": [
+        {
+          "en": "We got lost in the old part of the city.",
+          "vi": "Chúng tôi bị lạc ở khu phố cổ."
+        },
+        {
+          "en": "I found the lost keys under the sofa.",
+          "vi": "Tôi tìm thấy chùm chìa khóa bị thất lạc dưới ghế sofa."
+        }
+      ],
+      "distractors": [
+        "found",
+        "safe",
+        "ready"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "lost",
+      "topics": [
+        "p3-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-loud",
+      "word": "loud",
+      "pos": "adj./adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-29",
+      "sense": {
+        "vi": "to; lớn tiếng",
+        "def_en": "making a lot of noise"
+      },
+      "phrase": {
+        "en": "loud music",
+        "vi": "nhạc lớn"
+      },
+      "examples": [
+        {
+          "en": "The music was too loud for a quiet café.",
+          "vi": "Nhạc quá to đối với một quán cà phê yên tĩnh."
+        },
+        {
+          "en": "He has a loud voice.",
+          "vi": "Anh ấy có giọng nói lớn."
+        }
+      ],
+      "distractors": [
+        "quiet",
+        "silent",
+        "soft"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "loud",
+      "topics": [
+        "p3-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-loudly",
+      "word": "loudly",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-29",
+      "sense": {
+        "vi": "một cách to tiếng",
+        "def_en": "in a way that makes a lot of noise"
+      },
+      "phrase": {
+        "en": "speak loudly",
+        "vi": "nói to"
+      },
+      "examples": [
+        {
+          "en": "The children laughed loudly at the joke.",
+          "vi": "Bọn trẻ cười lớn trước câu chuyện đùa."
+        },
+        {
+          "en": "Please don't talk so loudly in the library.",
+          "vi": "Vui lòng đừng nói to như vậy trong thư viện."
+        }
+      ],
+      "distractors": [
+        "quietly",
+        "softly",
+        "gently"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "loudly",
+      "topics": [
+        "p3-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lovely",
+      "word": "lovely",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-29",
+      "sense": {
+        "vi": "đẹp; dễ thương; thú vị",
+        "def_en": "very pleasant, attractive or enjoyable"
+      },
+      "phrase": {
+        "en": "a lovely day",
+        "vi": "một ngày đẹp trời"
+      },
+      "examples": [
+        {
+          "en": "We had a lovely time at the beach.",
+          "vi": "Chúng tôi đã có khoảng thời gian tuyệt vời ở bãi biển."
+        },
+        {
+          "en": "What a lovely picture!",
+          "vi": "Bức tranh thật đẹp!"
+        }
+      ],
+      "distractors": [
+        "awful",
+        "unpleasant",
+        "boring"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "lovely",
+      "topics": [
+        "p3-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-low",
+      "word": "low",
+      "pos": "adj./adv./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-29",
+      "sense": {
+        "vi": "thấp; nhỏ",
+        "def_en": "not high or tall, or lower than usual in amount or level"
+      },
+      "phrase": {
+        "en": "a low price",
+        "vi": "một mức giá thấp"
+      },
+      "examples": [
+        {
+          "en": "The table is too low for this chair.",
+          "vi": "Chiếc bàn quá thấp so với chiếc ghế này."
+        },
+        {
+          "en": "Temperatures will remain low tonight.",
+          "vi": "Nhiệt độ sẽ tiếp tục ở mức thấp tối nay."
+        }
+      ],
+      "distractors": [
+        "high",
+        "tall",
+        "deep"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "low",
+      "topics": [
+        "p3-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-luck",
+      "word": "luck",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-29",
+      "sense": {
+        "vi": "may mắn; vận may",
+        "def_en": "success or something good that happens by chance"
+      },
+      "phrase": {
+        "en": "good luck",
+        "vi": "chúc may mắn"
+      },
+      "examples": [
+        {
+          "en": "Good luck with your English exam!",
+          "vi": "Chúc bạn may mắn trong kỳ thi tiếng Anh!"
+        },
+        {
+          "en": "By good luck, we found a table near the window.",
+          "vi": "May mắn thay, chúng tôi tìm được một bàn gần cửa sổ."
+        }
+      ],
+      "distractors": [
+        "failure",
+        "problem",
+        "effort"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "luck",
+      "topics": [
+        "p3-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

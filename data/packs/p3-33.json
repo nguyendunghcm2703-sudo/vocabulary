@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-33",
+    "dot": 3,
+    "title_vi": "Công việc, đời sống và xã hội",
+    "title_en": "Work, Daily Life & Society",
+    "words": [
+      "w-ordinary",
+      "w-organization",
+      "w-organize",
+      "w-original",
+      "w-ourselves",
+      "w-oven",
+      "w-owner",
+      "w-pack",
+      "w-pain",
+      "w-painter",
+      "w-palace",
+      "w-pants",
+      "w-parking",
+      "w-particular",
+      "w-pass",
+      "w-passenger",
+      "w-patient",
+      "w-pattern",
+      "w-peace",
+      "w-penny"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-ordinary",
+      "word": "ordinary",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-33",
+      "sense": {
+        "vi": "bình thường; thông thường",
+        "def_en": "not special or different from what is usual"
+      },
+      "phrase": {
+        "en": "an ordinary day",
+        "vi": "một ngày bình thường"
+      },
+      "examples": [
+        {
+          "en": "It was an ordinary Monday at the office.",
+          "vi": "Đó là một ngày thứ Hai bình thường ở văn phòng."
+        },
+        {
+          "en": "She wore ordinary clothes for the journey.",
+          "vi": "Cô ấy mặc quần áo thường ngày cho chuyến đi."
+        }
+      ],
+      "distractors": [
+        "special",
+        "unusual",
+        "extraordinary"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "ordinary",
+      "topics": [
+        "p3-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-organization",
+      "word": "organization",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-33",
+      "sense": {
+        "vi": "tổ chức; cơ cấu tổ chức",
+        "def_en": "a group of people who work together for a particular purpose"
+      },
+      "phrase": {
+        "en": "a local organization",
+        "vi": "một tổ chức địa phương"
+      },
+      "examples": [
+        {
+          "en": "She works for an international organization.",
+          "vi": "Cô ấy làm việc cho một tổ chức quốc tế."
+        },
+        {
+          "en": "The organization helps families in the area.",
+          "vi": "Tổ chức này giúp đỡ các gia đình trong khu vực."
+        }
+      ],
+      "distractors": [
+        "company",
+        "association",
+        "institution"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "organization",
+      "topics": [
+        "p3-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-organize",
+      "word": "organize",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-33",
+      "sense": {
+        "vi": "tổ chức; sắp xếp",
+        "def_en": "to arrange something so that it happens in an effective way"
+      },
+      "phrase": {
+        "en": "organize a meeting",
+        "vi": "tổ chức một cuộc họp"
+      },
+      "examples": [
+        {
+          "en": "We need to organize a meeting for next week.",
+          "vi": "Chúng ta cần sắp xếp một cuộc họp vào tuần tới."
+        },
+        {
+          "en": "He helped organize the books by subject.",
+          "vi": "Anh ấy giúp sắp xếp sách theo chủ đề."
+        }
+      ],
+      "distractors": [
+        "arrange",
+        "plan",
+        "coordinate"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "organize",
+      "topics": [
+        "p3-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-original",
+      "word": "original",
+      "pos": "adj./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-33",
+      "sense": {
+        "vi": "nguyên bản; ban đầu; độc đáo",
+        "def_en": "existing first, or made or created for the first time"
+      },
+      "phrase": {
+        "en": "the original",
+        "vi": "bản gốc"
+      },
+      "examples": [
+        {
+          "en": "The original plan was to travel by train.",
+          "vi": "Kế hoạch ban đầu là đi bằng tàu hỏa."
+        },
+        {
+          "en": "The original is kept in the museum.",
+          "vi": "Bản gốc được lưu giữ trong bảo tàng."
+        }
+      ],
+      "distractors": [
+        "copy",
+        "false",
+        "modern"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "original",
+      "topics": [
+        "p3-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ourselves",
+      "word": "ourselves",
+      "pos": "pron.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-33",
+      "sense": {
+        "vi": "chính chúng tôi; tự chúng tôi",
+        "def_en": "used when the people doing an action are also affected by it"
+      },
+      "phrase": {
+        "en": "enjoy ourselves",
+        "vi": "tận hưởng khoảng thời gian vui vẻ"
+      },
+      "examples": [
+        {
+          "en": "We really enjoyed ourselves at the concert.",
+          "vi": "Chúng tôi đã thực sự vui vẻ tại buổi hòa nhạc."
+        },
+        {
+          "en": "We made the shelves ourselves.",
+          "vi": "Chúng tôi tự làm những chiếc kệ."
+        }
+      ],
+      "distractors": [
+        "themselves",
+        "yourself",
+        "himself"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "ourselves",
+      "topics": [
+        "p3-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-oven",
+      "word": "oven",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-33",
+      "sense": {
+        "vi": "lò nướng",
+        "def_en": "a piece of equipment used for cooking food with heat"
+      },
+      "phrase": {
+        "en": "heat the oven",
+        "vi": "làm nóng lò nướng"
+      },
+      "examples": [
+        {
+          "en": "Put the bread in the oven for twenty minutes.",
+          "vi": "Cho bánh mì vào lò nướng trong hai mươi phút."
+        },
+        {
+          "en": "The oven is too hot for the cake.",
+          "vi": "Lò nướng quá nóng để nướng bánh."
+        }
+      ],
+      "distractors": [
+        "fridge",
+        "freezer",
+        "sink"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "oven",
+      "topics": [
+        "p3-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-owner",
+      "word": "owner",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-33",
+      "sense": {
+        "vi": "chủ sở hữu; người chủ",
+        "def_en": "a person who owns something"
+      },
+      "phrase": {
+        "en": "the owner of the shop",
+        "vi": "chủ cửa hàng"
+      },
+      "examples": [
+        {
+          "en": "The owner welcomed us into the small café.",
+          "vi": "Chủ quán chào đón chúng tôi vào quán cà phê nhỏ."
+        },
+        {
+          "en": "Who is the owner of this bicycle?",
+          "vi": "Ai là chủ sở hữu chiếc xe đạp này?"
+        }
+      ],
+      "distractors": [
+        "buyer",
+        "tenant",
+        "customer"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "owner",
+      "topics": [
+        "p3-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pack",
+      "word": "pack",
+      "pos": "v./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-33",
+      "sense": {
+        "vi": "đóng gói; xếp đồ",
+        "def_en": "to put things into a bag, box, or container so they can be carried or stored"
+      },
+      "phrase": {
+        "en": "a pack of cards",
+        "vi": "một bộ bài"
+      },
+      "examples": [
+        {
+          "en": "I need to pack my clothes for the trip.",
+          "vi": "Tôi cần xếp quần áo vào va-li cho chuyến đi."
+        },
+        {
+          "en": "We played a game with a pack of cards.",
+          "vi": "Chúng tôi chơi một trò chơi với một bộ bài."
+        }
+      ],
+      "distractors": [
+        "bundle",
+        "package",
+        "collection"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "pack",
+      "topics": [
+        "p3-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pain",
+      "word": "pain",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-33",
+      "sense": {
+        "vi": "cơn đau; sự đau đớn",
+        "def_en": "a feeling of physical suffering in part of the body"
+      },
+      "phrase": {
+        "en": "feel pain",
+        "vi": "cảm thấy đau"
+      },
+      "examples": [
+        {
+          "en": "He felt pain in his back after the long journey.",
+          "vi": "Anh ấy bị đau lưng sau chuyến đi dài."
+        },
+        {
+          "en": "The pain soon became less severe.",
+          "vi": "Cơn đau nhanh chóng giảm đi."
+        }
+      ],
+      "distractors": [
+        "comfort",
+        "pleasure",
+        "relief"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "pain",
+      "topics": [
+        "p3-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-painter",
+      "word": "painter",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-33",
+      "sense": {
+        "vi": "họa sĩ; thợ sơn",
+        "def_en": "a person whose job or activity is painting pictures or surfaces"
+      },
+      "phrase": {
+        "en": "a famous painter",
+        "vi": "một họa sĩ nổi tiếng"
+      },
+      "examples": [
+        {
+          "en": "The painter showed us her latest work.",
+          "vi": "Nữ họa sĩ cho chúng tôi xem tác phẩm mới nhất."
+        },
+        {
+          "en": "We hired a painter to decorate the room.",
+          "vi": "Chúng tôi thuê một thợ sơn để trang trí căn phòng."
+        }
+      ],
+      "distractors": [
+        "singer",
+        "builder",
+        "photographer"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "painter",
+      "topics": [
+        "p3-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-palace",
+      "word": "palace",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-33",
+      "sense": {
+        "vi": "cung điện",
+        "def_en": "a large impressive building where a king, queen, or other important person lives"
+      },
+      "phrase": {
+        "en": "a royal palace",
+        "vi": "cung điện hoàng gia"
+      },
+      "examples": [
+        {
+          "en": "The old palace is open to visitors.",
+          "vi": "Cung điện cổ mở cửa đón khách tham quan."
+        },
+        {
+          "en": "We visited a beautiful palace near the river.",
+          "vi": "Chúng tôi tham quan một cung điện đẹp gần bờ sông."
+        }
+      ],
+      "distractors": [
+        "cottage",
+        "factory",
+        "station"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "palace",
+      "topics": [
+        "p3-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pants",
+      "word": "pants",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-33",
+      "sense": {
+        "vi": "quần lót (Anh-Anh); quần dài (Anh-Mỹ)",
+        "def_en": "underwear worn on the lower part of the body in British English; trousers in North American English"
+      },
+      "phrase": {
+        "en": "a pair of pants",
+        "vi": "một chiếc quần lót (Anh-Anh); một chiếc quần dài (Anh-Mỹ)"
+      },
+      "examples": [
+        {
+          "en": "He packed two pairs of pants for the trip.",
+          "vi": "Anh ấy đã mang theo hai chiếc quần lót cho chuyến đi."
+        },
+        {
+          "en": "I bought a new pair of pants yesterday.",
+          "vi": "Hôm qua tôi đã mua một chiếc quần lót mới."
+        }
+      ],
+      "distractors": [
+        "shirt",
+        "coat",
+        "scarf"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "pants",
+      "topics": [
+        "p3-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-parking",
+      "word": "parking",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-33",
+      "sense": {
+        "vi": "việc đỗ xe; chỗ đỗ xe",
+        "def_en": "the act of leaving a vehicle in a place for a period of time"
+      },
+      "phrase": {
+        "en": "parking space",
+        "vi": "chỗ đỗ xe"
+      },
+      "examples": [
+        {
+          "en": "There is no parking outside the building.",
+          "vi": "Không có chỗ đỗ xe bên ngoài tòa nhà."
+        },
+        {
+          "en": "The hotel offers free parking for guests.",
+          "vi": "Khách sạn có chỗ đỗ xe miễn phí cho khách."
+        }
+      ],
+      "distractors": [
+        "car park",
+        "parking area",
+        "garage"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "parking",
+      "topics": [
+        "p3-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-particular",
+      "word": "particular",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-33",
+      "sense": {
+        "vi": "cụ thể; riêng biệt; đặc biệt",
+        "def_en": "used to describe one specific person or thing"
+      },
+      "phrase": {
+        "en": "a particular reason",
+        "vi": "một lý do cụ thể"
+      },
+      "examples": [
+        {
+          "en": "Is there a particular book you are looking for?",
+          "vi": "Có quyển sách cụ thể nào mà bạn đang tìm không?"
+        },
+        {
+          "en": "This shop is popular with a particular group of customers.",
+          "vi": "Cửa hàng này được một nhóm khách hàng nhất định yêu thích."
+        }
+      ],
+      "distractors": [
+        "general",
+        "usual",
+        "common"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "particular",
+      "topics": [
+        "p3-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pass",
+      "word": "pass",
+      "pos": "v./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-33",
+      "sense": {
+        "vi": "đi qua; vượt qua; đưa cho",
+        "def_en": "to go past something, succeed in a test, or give something to someone"
+      },
+      "phrase": {
+        "en": "a bus pass",
+        "vi": "thẻ đi xe buýt"
+      },
+      "examples": [
+        {
+          "en": "She hopes to pass her driving test.",
+          "vi": "Cô ấy hy vọng vượt qua kỳ thi lái xe."
+        },
+        {
+          "en": "I use a monthly bus pass to travel to work.",
+          "vi": "Tôi dùng thẻ xe buýt tháng để đi làm."
+        }
+      ],
+      "distractors": [
+        "fail",
+        "keep",
+        "stay"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "pass",
+      "topics": [
+        "p3-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-passenger",
+      "word": "passenger",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-33",
+      "sense": {
+        "vi": "hành khách",
+        "def_en": "a person who travels in a vehicle but does not drive it"
+      },
+      "phrase": {
+        "en": "a train passenger",
+        "vi": "hành khách đi tàu"
+      },
+      "examples": [
+        {
+          "en": "Every passenger must have a ticket.",
+          "vi": "Mỗi hành khách đều phải có vé."
+        },
+        {
+          "en": "The bus was full of passengers.",
+          "vi": "Xe buýt chật kín hành khách."
+        }
+      ],
+      "distractors": [
+        "driver",
+        "pilot",
+        "pedestrian"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "passenger",
+      "topics": [
+        "p3-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-patient",
+      "word": "patient",
+      "pos": "n./adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-33",
+      "sense": {
+        "vi": "bệnh nhân",
+        "def_en": "a person who is receiving medical care"
+      },
+      "phrase": {
+        "en": "be patient",
+        "vi": "kiên nhẫn"
+      },
+      "examples": [
+        {
+          "en": "The doctor spoke to each patient.",
+          "vi": "Bác sĩ nói chuyện với từng bệnh nhân."
+        },
+        {
+          "en": "Please be patient while we check your details.",
+          "vi": "Vui lòng kiên nhẫn trong khi chúng tôi kiểm tra thông tin của bạn."
+        }
+      ],
+      "distractors": [
+        "doctor",
+        "visitor",
+        "surgeon"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "patient",
+      "topics": [
+        "p3-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pattern",
+      "word": "pattern",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-33",
+      "sense": {
+        "vi": "mẫu; kiểu; hoa văn",
+        "def_en": "a repeated design or a particular way in which something happens"
+      },
+      "phrase": {
+        "en": "a regular pattern",
+        "vi": "một khuôn mẫu đều đặn"
+      },
+      "examples": [
+        {
+          "en": "The shirt has a simple blue pattern.",
+          "vi": "Chiếc áo có hoa văn màu xanh đơn giản."
+        },
+        {
+          "en": "I noticed a pattern in the way he works.",
+          "vi": "Tôi nhận thấy một quy luật trong cách anh ấy làm việc."
+        }
+      ],
+      "distractors": [
+        "design",
+        "arrangement",
+        "sequence"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "pattern",
+      "topics": [
+        "p3-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-peace",
+      "word": "peace",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-33",
+      "sense": {
+        "vi": "hòa bình; sự yên bình",
+        "def_en": "a situation in which there is no war, or a state of calm"
+      },
+      "phrase": {
+        "en": "live in peace",
+        "vi": "sống trong hòa bình"
+      },
+      "examples": [
+        {
+          "en": "Everyone hopes for peace in the region.",
+          "vi": "Mọi người đều hy vọng khu vực sẽ có hòa bình."
+        },
+        {
+          "en": "I enjoy the peace of the countryside.",
+          "vi": "Tôi thích sự yên bình của vùng nông thôn."
+        }
+      ],
+      "distractors": [
+        "war",
+        "conflict",
+        "noise"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "peace",
+      "topics": [
+        "p3-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-penny",
+      "word": "penny",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-33",
+      "sense": {
+        "vi": "đồng xu penny",
+        "def_en": "a small British coin, worth one hundredth of a pound"
+      },
+      "phrase": {
+        "en": "a penny coin",
+        "vi": "một đồng xu penny"
+      },
+      "examples": [
+        {
+          "en": "The ticket costs just one penny.",
+          "vi": "Tấm vé chỉ có giá một penny."
+        },
+        {
+          "en": "He found a penny on the pavement.",
+          "vi": "Anh ấy tìm thấy một đồng penny trên vỉa hè."
+        }
+      ],
+      "distractors": [
+        "cent",
+        "coin",
+        "pence"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "penny",
+      "topics": [
+        "p3-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

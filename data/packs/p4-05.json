@@ -1,0 +1,856 @@
+{
+  "pack": {
+    "id": "p4-05",
+    "dot": 4,
+    "title_vi": "Học tập và cộng đồng",
+    "title_en": "Learning & community",
+    "words": [
+      "w-campus",
+      "w-candidate",
+      "w-cap",
+      "w-captain",
+      "w-careless",
+      "w-category",
+      "w-ceiling",
+      "w-celebration",
+      "w-central",
+      "w-ceremony",
+      "w-chain",
+      "w-challenge",
+      "w-champion",
+      "w-channel",
+      "w-chapter",
+      "w-charge",
+      "w-cheat",
+      "w-cheerful",
+      "w-chemical",
+      "w-chest"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-campus",
+      "word": "campus",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-05",
+      "sense": {
+        "vi": "khuôn viên trường đại học",
+        "def_en": "the buildings and land of a university or college"
+      },
+      "phrase": {
+        "en": "on campus",
+        "vi": "trong khuôn viên trường"
+      },
+      "examples": [
+        {
+          "en": "There is a small café on campus.",
+          "vi": "Có một quán cà phê nhỏ trong khuôn viên trường."
+        },
+        {
+          "en": "She lives in a student room near the campus.",
+          "vi": "Cô ấy sống trong phòng dành cho sinh viên gần khuôn viên trường."
+        }
+      ],
+      "distractors": [
+        "factory",
+        "airport",
+        "harbour"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "campus",
+      "topics": [
+        "p4-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-candidate",
+      "word": "candidate",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-05",
+      "sense": {
+        "vi": "ứng viên; người dự tuyển",
+        "def_en": "a person who is being considered for a job, position, or election"
+      },
+      "phrase": {
+        "en": "job candidate",
+        "vi": "ứng viên xin việc"
+      },
+      "examples": [
+        {
+          "en": "Each candidate will have an interview next week.",
+          "vi": "Mỗi ứng viên sẽ có một buổi phỏng vấn vào tuần tới."
+        },
+        {
+          "en": "The best candidate has experience in this field.",
+          "vi": "Ứng viên phù hợp nhất có kinh nghiệm trong lĩnh vực này."
+        }
+      ],
+      "distractors": [
+        "customer",
+        "manager",
+        "colleague"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "candidate",
+      "topics": [
+        "p4-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cap",
+      "word": "cap",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-05",
+      "sense": {
+        "vi": "mũ lưỡi trai; nắp đậy",
+        "def_en": "a soft hat with a flat or curved front, or a cover for a container"
+      },
+      "phrase": {
+        "en": "wear a cap",
+        "vi": "đội mũ lưỡi trai"
+      },
+      "examples": [
+        {
+          "en": "He put on a cap before going outside.",
+          "vi": "Anh ấy đội mũ trước khi ra ngoài."
+        },
+        {
+          "en": "Please put the cap back on the bottle.",
+          "vi": "Vui lòng đậy nắp chai lại."
+        }
+      ],
+      "distractors": [
+        "scarf",
+        "glove",
+        "belt"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "cap",
+      "topics": [
+        "p4-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-captain",
+      "word": "captain",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-05",
+      "sense": {
+        "vi": "đội trưởng; thuyền trưởng",
+        "def_en": "the person who leads a team, ship, or aircraft"
+      },
+      "phrase": {
+        "en": "team captain",
+        "vi": "đội trưởng"
+      },
+      "examples": [
+        {
+          "en": "Our captain encouraged everyone before the match.",
+          "vi": "Đội trưởng động viên mọi người trước trận đấu."
+        },
+        {
+          "en": "The ship's captain welcomed the passengers.",
+          "vi": "Thuyền trưởng chào đón các hành khách."
+        }
+      ],
+      "distractors": [
+        "spectator",
+        "coach",
+        "referee"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "captain",
+      "topics": [
+        "p4-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-careless",
+      "word": "careless",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-05",
+      "sense": {
+        "vi": "bất cẩn; cẩu thả",
+        "def_en": "not giving enough attention to what you are doing"
+      },
+      "phrase": {
+        "en": "careless mistake",
+        "vi": "lỗi bất cẩn"
+      },
+      "examples": [
+        {
+          "en": "I made a careless mistake in the report.",
+          "vi": "Tôi mắc một lỗi bất cẩn trong báo cáo."
+        },
+        {
+          "en": "Be careful with the glass; don't be careless.",
+          "vi": "Hãy cẩn thận với chiếc ly, đừng bất cẩn."
+        }
+      ],
+      "distractors": [
+        "patient",
+        "honest",
+        "gentle"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "careless",
+      "topics": [
+        "p4-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-category",
+      "word": "category",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-05",
+      "sense": {
+        "vi": "loại; hạng mục; thể loại",
+        "def_en": "a group of things that have similar features"
+      },
+      "phrase": {
+        "en": "in this category",
+        "vi": "trong hạng mục này"
+      },
+      "examples": [
+        {
+          "en": "Books are arranged by category in the library.",
+          "vi": "Sách được sắp xếp theo thể loại trong thư viện."
+        },
+        {
+          "en": "Which category does this product belong to?",
+          "vi": "Sản phẩm này thuộc nhóm nào?"
+        }
+      ],
+      "distractors": [
+        "direction",
+        "occasion",
+        "surface"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "category",
+      "topics": [
+        "p4-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ceiling",
+      "word": "ceiling",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-05",
+      "sense": {
+        "vi": "trần nhà",
+        "def_en": "the inside surface at the top of a room"
+      },
+      "phrase": {
+        "en": "ceiling light",
+        "vi": "đèn trần"
+      },
+      "examples": [
+        {
+          "en": "There is a fan on the ceiling.",
+          "vi": "Có một chiếc quạt trên trần nhà."
+        },
+        {
+          "en": "The room has a high wooden ceiling.",
+          "vi": "Căn phòng có trần gỗ cao."
+        }
+      ],
+      "distractors": [
+        "floor",
+        "roof",
+        "wall"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "ceiling",
+      "topics": [
+        "p4-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-celebration",
+      "word": "celebration",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-05",
+      "sense": {
+        "vi": "lễ kỷ niệm; sự ăn mừng",
+        "def_en": "an event or activity held to show that something is special or successful"
+      },
+      "phrase": {
+        "en": "a family celebration",
+        "vi": "buổi sum họp ăn mừng của gia đình"
+      },
+      "examples": [
+        {
+          "en": "We had a small celebration after the exam.",
+          "vi": "Chúng tôi tổ chức một buổi ăn mừng nhỏ sau kỳ thi."
+        },
+        {
+          "en": "The town's celebration lasted all weekend.",
+          "vi": "Lễ hội của thị trấn kéo dài suốt cuối tuần."
+        }
+      ],
+      "distractors": [
+        "argument",
+        "appointment",
+        "lesson"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "celebration",
+      "topics": [
+        "p4-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-central",
+      "word": "central",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-05",
+      "sense": {
+        "vi": "ở trung tâm; chủ yếu",
+        "def_en": "in the middle of an area, or most important to something"
+      },
+      "phrase": {
+        "en": "central location",
+        "vi": "vị trí trung tâm"
+      },
+      "examples": [
+        {
+          "en": "The hotel is in a central location.",
+          "vi": "Khách sạn nằm ở vị trí trung tâm."
+        },
+        {
+          "en": "Communication is central to good teamwork.",
+          "vi": "Giao tiếp là yếu tố cốt lõi của làm việc nhóm tốt."
+        }
+      ],
+      "distractors": [
+        "distant",
+        "minor",
+        "temporary"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "central",
+      "topics": [
+        "p4-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ceremony",
+      "word": "ceremony",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-05",
+      "sense": {
+        "vi": "buổi lễ; nghi thức",
+        "def_en": "a formal event held for a special occasion"
+      },
+      "phrase": {
+        "en": "opening ceremony",
+        "vi": "lễ khai mạc"
+      },
+      "examples": [
+        {
+          "en": "The opening ceremony begins at six.",
+          "vi": "Lễ khai mạc bắt đầu lúc sáu giờ."
+        },
+        {
+          "en": "They invited us to the graduation ceremony.",
+          "vi": "Họ mời chúng tôi đến dự lễ tốt nghiệp."
+        }
+      ],
+      "distractors": [
+        "practice",
+        "journey",
+        "meeting"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "ceremony",
+      "topics": [
+        "p4-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-chain",
+      "word": "chain",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-05",
+      "sense": {
+        "vi": "dây xích; chuỗi; hệ thống cửa hàng",
+        "def_en": "a series of connected metal rings or a group of connected businesses or events"
+      },
+      "phrase": {
+        "en": "a chain of shops",
+        "vi": "chuỗi cửa hàng"
+      },
+      "examples": [
+        {
+          "en": "She bought a notebook from a chain of bookshops.",
+          "vi": "Cô ấy mua một quyển sổ ở một chuỗi nhà sách."
+        },
+        {
+          "en": "A bicycle chain needs regular cleaning.",
+          "vi": "Xích xe đạp cần được vệ sinh thường xuyên."
+        },
+        {
+          "en": "The store chains its bicycles outside.",
+          "vi": "Cửa hàng khóa xe đạp bên ngoài."
+        }
+      ],
+      "distractors": [
+        "thread",
+        "branch",
+        "row"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "chain",
+      "topics": [
+        "p4-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-challenge",
+      "word": "challenge",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-05",
+      "sense": {
+        "vi": "thử thách; điều khó khăn",
+        "def_en": "something difficult that tests your ability or effort"
+      },
+      "phrase": {
+        "en": "face a challenge",
+        "vi": "đối mặt với thử thách"
+      },
+      "examples": [
+        {
+          "en": "Learning to speak confidently is a challenge.",
+          "vi": "Học cách nói tự tin là một thử thách."
+        },
+        {
+          "en": "The team is ready for its next challenge.",
+          "vi": "Đội đã sẵn sàng cho thử thách tiếp theo."
+        },
+        {
+          "en": "The teacher challenged us to think differently.",
+          "vi": "Giáo viên thách thức chúng tôi suy nghĩ theo cách khác."
+        }
+      ],
+      "distractors": [
+        "comfort",
+        "advantage",
+        "routine"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "challenge",
+      "topics": [
+        "p4-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-champion",
+      "word": "champion",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-05",
+      "sense": {
+        "vi": "nhà vô địch; người chiến thắng",
+        "def_en": "a person or team that has won a competition"
+      },
+      "phrase": {
+        "en": "the world champion",
+        "vi": "nhà vô địch thế giới"
+      },
+      "examples": [
+        {
+          "en": "She became the national champion last year.",
+          "vi": "Cô ấy trở thành nhà vô địch quốc gia năm ngoái."
+        },
+        {
+          "en": "The champion thanked the supporters after the final.",
+          "vi": "Nhà vô địch cảm ơn những người ủng hộ sau trận chung kết."
+        }
+      ],
+      "distractors": [
+        "beginner",
+        "spectator",
+        "opponent"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "champion",
+      "topics": [
+        "p4-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-channel",
+      "word": "channel",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-05",
+      "sense": {
+        "vi": "kênh truyền hình; kênh; đường dẫn",
+        "def_en": "a television station, or a way through which information or something flows"
+      },
+      "phrase": {
+        "en": "TV channel",
+        "vi": "kênh truyền hình"
+      },
+      "examples": [
+        {
+          "en": "I watched the match on a sports channel.",
+          "vi": "Tôi xem trận đấu trên một kênh thể thao."
+        },
+        {
+          "en": "Email is one channel for contacting the office.",
+          "vi": "Email là một kênh để liên hệ với văn phòng."
+        }
+      ],
+      "distractors": [
+        "screen",
+        "episode",
+        "headline"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "channel",
+      "topics": [
+        "p4-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-chapter",
+      "word": "chapter",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-05",
+      "sense": {
+        "vi": "chương sách",
+        "def_en": "one of the main sections of a book"
+      },
+      "phrase": {
+        "en": "the first chapter",
+        "vi": "chương đầu tiên"
+      },
+      "examples": [
+        {
+          "en": "I read one chapter before going to bed.",
+          "vi": "Tôi đọc một chương trước khi đi ngủ."
+        },
+        {
+          "en": "The final chapter explains the main idea.",
+          "vi": "Chương cuối giải thích ý chính."
+        }
+      ],
+      "distractors": [
+        "paragraph",
+        "title",
+        "cover"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "chapter",
+      "topics": [
+        "p4-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-charge",
+      "word": "charge",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-05",
+      "sense": {
+        "vi": "phí; khoản tiền phải trả",
+        "def_en": "an amount of money asked for a service or product"
+      },
+      "phrase": {
+        "en": "extra charge",
+        "vi": "phụ phí"
+      },
+      "examples": [
+        {
+          "en": "There is no extra charge for delivery.",
+          "vi": "Không có phụ phí giao hàng."
+        },
+        {
+          "en": "The hotel added a small service charge.",
+          "vi": "Khách sạn cộng thêm một khoản phí dịch vụ nhỏ."
+        },
+        {
+          "en": "They charged me ten dollars for delivery.",
+          "vi": "Họ tính tôi mười đô la phí giao hàng."
+        }
+      ],
+      "distractors": [
+        "discount",
+        "salary",
+        "profit"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "charge",
+      "topics": [
+        "p4-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cheat",
+      "word": "cheat",
+      "pos": "v./n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-05",
+      "sense": {
+        "vi": "gian lận; lừa dối",
+        "def_en": "to act dishonestly in order to gain an advantage"
+      },
+      "phrase": {
+        "en": "cheat in an exam",
+        "vi": "gian lận trong kỳ thi"
+      },
+      "examples": [
+        {
+          "en": "You should never cheat in an exam.",
+          "vi": "Bạn không bao giờ nên gian lận trong kỳ thi."
+        },
+        {
+          "en": "He admitted that he had cheated in the game.",
+          "vi": "Anh ấy thừa nhận đã gian lận trong trò chơi."
+        },
+        {
+          "en": "He was accused of cheating in the game.",
+          "vi": "Anh ấy bị cáo buộc gian lận trong trò chơi."
+        }
+      ],
+      "distractors": [
+        "practise",
+        "compete",
+        "prepare"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "cheat",
+      "topics": [
+        "p4-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cheerful",
+      "word": "cheerful",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-05",
+      "sense": {
+        "vi": "vui vẻ; lạc quan",
+        "def_en": "happy and positive in a way that makes other people feel happy"
+      },
+      "phrase": {
+        "en": "a cheerful person",
+        "vi": "một người vui vẻ"
+      },
+      "examples": [
+        {
+          "en": "Her cheerful voice made the meeting more pleasant.",
+          "vi": "Giọng nói vui vẻ của cô ấy khiến cuộc họp dễ chịu hơn."
+        },
+        {
+          "en": "He always seems cheerful in the morning.",
+          "vi": "Anh ấy lúc nào cũng có vẻ vui vẻ vào buổi sáng."
+        }
+      ],
+      "distractors": [
+        "serious",
+        "silent",
+        "anxious"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "cheerful",
+      "topics": [
+        "p4-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-chemical",
+      "word": "chemical",
+      "pos": "adj./n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-05",
+      "sense": {
+        "vi": "thuộc hóa học; hóa chất",
+        "def_en": "relating to chemistry or to substances produced by chemical processes"
+      },
+      "phrase": {
+        "en": "chemical reaction",
+        "vi": "phản ứng hóa học"
+      },
+      "examples": [
+        {
+          "en": "The students observed a simple chemical reaction.",
+          "vi": "Các học sinh quan sát một phản ứng hóa học đơn giản."
+        },
+        {
+          "en": "Some cleaning products contain strong chemicals.",
+          "vi": "Một số sản phẩm tẩy rửa chứa hóa chất mạnh."
+        },
+        {
+          "en": "The laboratory tested the chemical.",
+          "vi": "Phòng thí nghiệm đã kiểm tra hóa chất đó."
+        }
+      ],
+      "distractors": [
+        "natural",
+        "musical",
+        "digital"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "chemical",
+      "topics": [
+        "p4-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-chest",
+      "word": "chest",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-05",
+      "sense": {
+        "vi": "ngực; lồng ngực",
+        "def_en": "the front part of the body between the neck and the stomach"
+      },
+      "phrase": {
+        "en": "chest pain",
+        "vi": "đau ngực"
+      },
+      "examples": [
+        {
+          "en": "He carried the box against his chest.",
+          "vi": "Anh ấy ôm chiếc hộp trước ngực."
+        },
+        {
+          "en": "The doctor listened to her chest.",
+          "vi": "Bác sĩ nghe tim phổi của cô ấy."
+        }
+      ],
+      "distractors": [
+        "shoulder",
+        "stomach",
+        "back"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "chest",
+      "topics": [
+        "p4-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

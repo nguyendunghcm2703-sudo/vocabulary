@@ -1,0 +1,852 @@
+{
+  "pack": {
+    "id": "p4-29",
+    "dot": 4,
+    "title_vi": "Xã hội, đặc điểm và đời sống",
+    "title_en": "Society, qualities & everyday life",
+    "words": [
+      "w-soil",
+      "w-solid",
+      "w-southern",
+      "w-specifically",
+      "w-spending",
+      "w-spicy",
+      "w-spirit",
+      "w-spoken",
+      "w-spot",
+      "w-spread",
+      "w-stadium",
+      "w-staff",
+      "w-standard",
+      "w-statistic",
+      "w-statue",
+      "w-stick",
+      "w-stranger",
+      "w-strength",
+      "w-string",
+      "w-strongly"
+    ],
+    "theme": {
+      "h": 275,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-soil",
+      "word": "soil",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-29",
+      "sense": {
+        "vi": "đất; lớp đất trên bề mặt Trái Đất",
+        "def_en": "the material on the ground in which plants grow"
+      },
+      "phrase": {
+        "en": "healthy soil",
+        "vi": "Đất tốt cho cây phát triển."
+      },
+      "examples": [
+        {
+          "en": "Farmers need healthy soil to grow vegetables.",
+          "vi": "Nông dân cần đất tốt để trồng rau."
+        },
+        {
+          "en": "The soil is very dry after a week without rain.",
+          "vi": "Đất rất khô sau một tuần không có mưa."
+        }
+      ],
+      "distractors": [
+        "water",
+        "air",
+        "stone"
+      ],
+      "status": "draft",
+      "icon": "🌱",
+      "normalized_word": "soil",
+      "topics": [
+        "p4-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-solid",
+      "word": "solid",
+      "pos": "adj./n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-29",
+      "sense": {
+        "vi": "rắn; chắc chắn, không dễ vỡ",
+        "def_en": "firm and hard, not liquid or gas"
+      },
+      "phrase": {
+        "en": "a solid surface",
+        "vi": "một bề mặt chắc chắn"
+      },
+      "examples": [
+        {
+          "en": "Make sure the table stands on a solid surface.",
+          "vi": "Hãy chắc chắn chiếc bàn được đặt trên bề mặt vững chắc."
+        },
+        {
+          "en": "The path is solid enough for bicycles.",
+          "vi": "Con đường đủ chắc chắn để đi xe đạp."
+        },
+        {
+          "en": "The table is made of solid wood.",
+          "vi": "Chiếc bàn được làm từ gỗ nguyên khối."
+        }
+      ],
+      "distractors": [
+        "liquid",
+        "soft",
+        "empty"
+      ],
+      "status": "draft",
+      "icon": "🧱",
+      "normalized_word": "solid",
+      "topics": [
+        "p4-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-southern",
+      "word": "southern",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-29",
+      "sense": {
+        "vi": "thuộc phía nam",
+        "def_en": "connected with the south part of a country or area"
+      },
+      "phrase": {
+        "en": "the southern coast",
+        "vi": "bờ biển phía nam"
+      },
+      "examples": [
+        {
+          "en": "They spent their holiday on the southern coast.",
+          "vi": "Họ dành kỳ nghỉ ở bờ biển phía nam."
+        },
+        {
+          "en": "The southern part of the city is quieter.",
+          "vi": "Khu vực phía nam thành phố yên tĩnh hơn."
+        }
+      ],
+      "distractors": [
+        "northern",
+        "western",
+        "central"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "southern",
+      "topics": [
+        "p4-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-specifically",
+      "word": "specifically",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-29",
+      "sense": {
+        "vi": "cụ thể là; một cách cụ thể",
+        "def_en": "in a clear and exact way, giving particular details"
+      },
+      "phrase": {
+        "en": "ask specifically for",
+        "vi": "yêu cầu cụ thể về"
+      },
+      "examples": [
+        {
+          "en": "I asked specifically for a room with a window.",
+          "vi": "Tôi đã yêu cầu cụ thể một căn phòng có cửa sổ."
+        },
+        {
+          "en": "The guide explains specifically how the system works.",
+          "vi": "Hướng dẫn giải thích cụ thể cách hệ thống hoạt động."
+        }
+      ],
+      "distractors": [
+        "generally",
+        "rarely",
+        "carelessly"
+      ],
+      "status": "draft",
+      "icon": "🎯",
+      "normalized_word": "specifically",
+      "topics": [
+        "p4-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-spending",
+      "word": "spending",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-29",
+      "sense": {
+        "vi": "việc chi tiêu; khoản chi tiêu",
+        "def_en": "the money that a person or organization uses"
+      },
+      "phrase": {
+        "en": "control your spending",
+        "vi": "kiểm soát việc chi tiêu"
+      },
+      "examples": [
+        {
+          "en": "Keeping a simple budget can help control your spending.",
+          "vi": "Lập ngân sách đơn giản có thể giúp bạn kiểm soát chi tiêu."
+        },
+        {
+          "en": "The report shows an increase in public spending.",
+          "vi": "Báo cáo cho thấy chi tiêu công tăng lên."
+        }
+      ],
+      "distractors": [
+        "earning",
+        "saving",
+        "borrowing"
+      ],
+      "status": "draft",
+      "icon": "💳",
+      "normalized_word": "spending",
+      "topics": [
+        "p4-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-spicy",
+      "word": "spicy",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-29",
+      "sense": {
+        "vi": "cay; có nhiều gia vị cay",
+        "def_en": "having a strong hot taste because of spices"
+      },
+      "phrase": {
+        "en": "spicy food",
+        "vi": "đồ ăn cay"
+      },
+      "examples": [
+        {
+          "en": "This soup is too spicy for me.",
+          "vi": "Món súp này quá cay đối với tôi."
+        },
+        {
+          "en": "Would you like the spicy version or the mild one?",
+          "vi": "Bạn muốn món cay hay món ít cay?"
+        }
+      ],
+      "distractors": [
+        "sweet",
+        "bland",
+        "frozen"
+      ],
+      "status": "draft",
+      "icon": "🌶️",
+      "normalized_word": "spicy",
+      "topics": [
+        "p4-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-spirit",
+      "word": "spirit",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-29",
+      "sense": {
+        "vi": "tinh thần; thái độ và năng lượng của một người hoặc nhóm",
+        "def_en": "the attitude, energy, and feelings of a person or group"
+      },
+      "phrase": {
+        "en": "team spirit",
+        "vi": "tinh thần đồng đội"
+      },
+      "examples": [
+        {
+          "en": "The players showed great team spirit.",
+          "vi": "Các cầu thủ thể hiện tinh thần đồng đội tuyệt vời."
+        },
+        {
+          "en": "Her positive spirit helped everyone stay calm.",
+          "vi": "Tinh thần tích cực của cô ấy giúp mọi người giữ bình tĩnh."
+        }
+      ],
+      "distractors": [
+        "equipment",
+        "schedule",
+        "surface"
+      ],
+      "status": "draft",
+      "icon": "✨",
+      "normalized_word": "spirit",
+      "topics": [
+        "p4-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-spoken",
+      "word": "spoken",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-29",
+      "sense": {
+        "vi": "được nói ra bằng lời; thuộc về lời nói",
+        "def_en": "expressed by speaking rather than writing"
+      },
+      "phrase": {
+        "en": "spoken English",
+        "vi": "tiếng Anh giao tiếp"
+      },
+      "examples": [
+        {
+          "en": "Listening regularly can improve your spoken English.",
+          "vi": "Luyện nghe thường xuyên có thể cải thiện tiếng Anh nói của bạn."
+        },
+        {
+          "en": "The course includes both written and spoken practice.",
+          "vi": "Khóa học bao gồm cả luyện tập viết và nói."
+        }
+      ],
+      "distractors": [
+        "written",
+        "printed",
+        "painted"
+      ],
+      "status": "draft",
+      "icon": "🗣️",
+      "normalized_word": "spoken",
+      "topics": [
+        "p4-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-spot",
+      "word": "spot",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-29",
+      "sense": {
+        "vi": "địa điểm; chỗ; vết",
+        "def_en": "a particular place, or a small mark on a surface"
+      },
+      "phrase": {
+        "en": "a quiet spot",
+        "vi": "một nơi yên tĩnh"
+      },
+      "examples": [
+        {
+          "en": "We found a quiet spot to have lunch.",
+          "vi": "Chúng tôi tìm được một chỗ yên tĩnh để ăn trưa."
+        },
+        {
+          "en": "There is a small spot of paint on your sleeve.",
+          "vi": "Có một vết sơn nhỏ trên tay áo bạn."
+        },
+        {
+          "en": "I spotted a mistake in the report.",
+          "vi": "Tôi phát hiện một lỗi trong báo cáo."
+        }
+      ],
+      "distractors": [
+        "journey",
+        "moment",
+        "noise"
+      ],
+      "status": "draft",
+      "icon": "📍",
+      "normalized_word": "spot",
+      "topics": [
+        "p4-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-spread",
+      "word": "spread",
+      "pos": "v./n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-29",
+      "sense": {
+        "vi": "lan ra; trải rộng; phân phát",
+        "def_en": "to move over a larger area or make something cover a larger area"
+      },
+      "phrase": {
+        "en": "spread the news",
+        "vi": "lan truyền tin tức"
+      },
+      "examples": [
+        {
+          "en": "Please spread the books across the table.",
+          "vi": "Hãy trải những quyển sách ra khắp mặt bàn."
+        },
+        {
+          "en": "The news spread quickly through the school.",
+          "vi": "Tin tức lan nhanh khắp trường."
+        },
+        {
+          "en": "The spread of the news was very quick.",
+          "vi": "Tin tức lan truyền rất nhanh."
+        }
+      ],
+      "distractors": [
+        "collect",
+        "hide",
+        "reduce"
+      ],
+      "status": "draft",
+      "icon": "🌿",
+      "normalized_word": "spread",
+      "topics": [
+        "p4-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-stadium",
+      "word": "stadium",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-29",
+      "sense": {
+        "vi": "sân vận động",
+        "def_en": "a large sports ground with seats for people watching events"
+      },
+      "phrase": {
+        "en": "a football stadium",
+        "vi": "sân vận động bóng đá"
+      },
+      "examples": [
+        {
+          "en": "Thousands of fans arrived at the stadium early.",
+          "vi": "Hàng nghìn người hâm mộ đến sân vận động từ sớm."
+        },
+        {
+          "en": "The new stadium is close to the city centre.",
+          "vi": "Sân vận động mới nằm gần trung tâm thành phố."
+        }
+      ],
+      "distractors": [
+        "library",
+        "factory",
+        "museum"
+      ],
+      "status": "draft",
+      "icon": "🏟️",
+      "normalized_word": "stadium",
+      "topics": [
+        "p4-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-staff",
+      "word": "staff",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-29",
+      "sense": {
+        "vi": "nhân viên; đội ngũ nhân sự",
+        "def_en": "the people who work for an organization or business"
+      },
+      "phrase": {
+        "en": "friendly staff",
+        "vi": "nhân viên thân thiện"
+      },
+      "examples": [
+        {
+          "en": "The hotel staff were helpful and polite.",
+          "vi": "Nhân viên khách sạn nhiệt tình và lịch sự."
+        },
+        {
+          "en": "All staff must attend the short meeting.",
+          "vi": "Tất cả nhân viên phải tham dự cuộc họp ngắn."
+        }
+      ],
+      "distractors": [
+        "customers",
+        "visitors",
+        "passengers"
+      ],
+      "status": "draft",
+      "icon": "👥",
+      "normalized_word": "staff",
+      "topics": [
+        "p4-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-standard",
+      "word": "standard",
+      "pos": "n./adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-29",
+      "sense": {
+        "vi": "tiêu chuẩn; mức chất lượng",
+        "def_en": "a level of quality that people expect or accept"
+      },
+      "phrase": {
+        "en": "a high standard",
+        "vi": "tiêu chuẩn cao"
+      },
+      "examples": [
+        {
+          "en": "The school tries to maintain a high standard of teaching.",
+          "vi": "Trường cố gắng duy trì tiêu chuẩn giảng dạy cao."
+        },
+        {
+          "en": "This product meets the required safety standard.",
+          "vi": "Sản phẩm này đáp ứng tiêu chuẩn an toàn được yêu cầu."
+        },
+        {
+          "en": "The hotel offers rooms to a high standard.",
+          "vi": "Khách sạn cung cấp các phòng đạt tiêu chuẩn cao."
+        }
+      ],
+      "distractors": [
+        "exception",
+        "mistake",
+        "discount"
+      ],
+      "status": "draft",
+      "icon": "📏",
+      "normalized_word": "standard",
+      "topics": [
+        "p4-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-statistic",
+      "word": "statistic",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-29",
+      "sense": {
+        "vi": "số liệu thống kê",
+        "def_en": "a number that represents information collected about something"
+      },
+      "phrase": {
+        "en": "a useful statistic",
+        "vi": "một số liệu hữu ích"
+      },
+      "examples": [
+        {
+          "en": "One statistic cannot explain the whole situation.",
+          "vi": "Một số liệu không thể giải thích toàn bộ tình hình."
+        },
+        {
+          "en": "The website publishes a new statistic every month.",
+          "vi": "Trang web công bố một số liệu mới mỗi tháng."
+        }
+      ],
+      "distractors": [
+        "opinion",
+        "promise",
+        "instruction"
+      ],
+      "status": "draft",
+      "icon": "📊",
+      "normalized_word": "statistic",
+      "topics": [
+        "p4-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-statue",
+      "word": "statue",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-29",
+      "sense": {
+        "vi": "bức tượng",
+        "def_en": "a figure of a person or animal made from stone, metal, or another material"
+      },
+      "phrase": {
+        "en": "a stone statue",
+        "vi": "một bức tượng đá"
+      },
+      "examples": [
+        {
+          "en": "A stone statue stands in the middle of the square.",
+          "vi": "Một bức tượng đá đứng giữa quảng trường."
+        },
+        {
+          "en": "The museum has a small statue from ancient times.",
+          "vi": "Bảo tàng có một bức tượng nhỏ từ thời cổ đại."
+        }
+      ],
+      "distractors": [
+        "painting",
+        "carpet",
+        "poster"
+      ],
+      "status": "draft",
+      "icon": "🗿",
+      "normalized_word": "statue",
+      "topics": [
+        "p4-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-stick",
+      "word": "stick (piece of wood)",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-29",
+      "sense": {
+        "vi": "cành cây; thanh gỗ nhỏ",
+        "def_en": "a thin piece of wood that has fallen from a tree or been cut"
+      },
+      "phrase": {
+        "en": "a walking stick",
+        "vi": "gậy chống"
+      },
+      "examples": [
+        {
+          "en": "He picked up a stick and drew a circle in the sand.",
+          "vi": "Cậu ấy nhặt một cành cây và vẽ một vòng tròn trên cát."
+        },
+        {
+          "en": "The dog ran after a stick in the park.",
+          "vi": "Con chó chạy theo một cành cây trong công viên."
+        }
+      ],
+      "distractors": [
+        "leaf",
+        "shell",
+        "rope"
+      ],
+      "status": "draft",
+      "icon": "🪵",
+      "normalized_word": "stick-piece-of-wood",
+      "topics": [
+        "p4-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-stranger",
+      "word": "stranger",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-29",
+      "sense": {
+        "vi": "người lạ",
+        "def_en": "someone you do not know"
+      },
+      "phrase": {
+        "en": "a complete stranger",
+        "vi": "một người hoàn toàn xa lạ"
+      },
+      "examples": [
+        {
+          "en": "A stranger asked me for directions to the station.",
+          "vi": "Một người lạ hỏi tôi đường đến nhà ga."
+        },
+        {
+          "en": "Children should tell a trusted adult if a stranger makes them uncomfortable.",
+          "vi": "Trẻ em nên nói với một người lớn đáng tin cậy nếu người lạ khiến các em cảm thấy không thoải mái."
+        }
+      ],
+      "distractors": [
+        "neighbour",
+        "relative",
+        "colleague"
+      ],
+      "status": "draft",
+      "icon": "👤",
+      "normalized_word": "stranger",
+      "topics": [
+        "p4-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-strength",
+      "word": "strength",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-29",
+      "sense": {
+        "vi": "sức mạnh; điểm mạnh",
+        "def_en": "the ability to do something that needs physical or mental power"
+      },
+      "phrase": {
+        "en": "physical strength",
+        "vi": "sức mạnh thể chất"
+      },
+      "examples": [
+        {
+          "en": "Swimming can help build physical strength.",
+          "vi": "Bơi lội có thể giúp tăng cường sức mạnh thể chất."
+        },
+        {
+          "en": "One of her strengths is explaining difficult ideas clearly.",
+          "vi": "Một trong những điểm mạnh của cô ấy là giải thích ý tưởng khó một cách rõ ràng."
+        }
+      ],
+      "distractors": [
+        "weakness",
+        "silence",
+        "distance"
+      ],
+      "status": "draft",
+      "icon": "💪",
+      "normalized_word": "strength",
+      "topics": [
+        "p4-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-string",
+      "word": "string",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-29",
+      "sense": {
+        "vi": "sợi dây; dây nhỏ",
+        "def_en": "a long, thin piece of material used for tying things"
+      },
+      "phrase": {
+        "en": "a piece of string",
+        "vi": "một đoạn dây"
+      },
+      "examples": [
+        {
+          "en": "She used a piece of string to tie the box.",
+          "vi": "Cô ấy dùng một đoạn dây để buộc chiếc hộp."
+        },
+        {
+          "en": "The keys were attached to a short string.",
+          "vi": "Những chiếc chìa khóa được buộc vào một sợi dây ngắn."
+        }
+      ],
+      "distractors": [
+        "sheet",
+        "block",
+        "bottle"
+      ],
+      "status": "draft",
+      "icon": "🧵",
+      "normalized_word": "string",
+      "topics": [
+        "p4-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-strongly",
+      "word": "strongly",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-29",
+      "sense": {
+        "vi": "mạnh mẽ; rất kiên quyết",
+        "def_en": "in a powerful or definite way"
+      },
+      "phrase": {
+        "en": "strongly believe",
+        "vi": "tin tưởng mạnh mẽ"
+      },
+      "examples": [
+        {
+          "en": "I strongly believe that daily practice makes a difference.",
+          "vi": "Tôi tin tưởng mạnh mẽ rằng luyện tập hằng ngày tạo nên khác biệt."
+        },
+        {
+          "en": "The teacher strongly encouraged us to ask questions.",
+          "vi": "Giáo viên khuyến khích chúng tôi đặt câu hỏi một cách nhiệt tình."
+        }
+      ],
+      "distractors": [
+        "slightly",
+        "quietly",
+        "possibly"
+      ],
+      "status": "draft",
+      "icon": "📣",
+      "normalized_word": "strongly",
+      "topics": [
+        "p4-29"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

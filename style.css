@@ -266,3 +266,105 @@ input[type=search]::-webkit-search-cancel-button{display:none}
 .btn:focus-visible,.acard:focus-visible,.mic:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 body:not(.hasnav) #app{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right));padding-bottom:max(40px,env(safe-area-inset-bottom))}
 @media (prefers-color-scheme:dark){.fbx.no{background:#3a2220;border-color:#7d4a44}.fbx.no>b:first-child{color:#f0a89e}}
+
+
+/* Header actions: dictionary + settings */
+#navh{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"brand actions" "tabs tabs"}
+.actions{grid-area:actions;display:flex;align-items:center;gap:8px}
+.setbtn{width:44px;height:44px;flex:none;display:grid;place-items:center;border:0;border-radius:12px;background:var(--chipbg);color:var(--blue);padding:0}
+.setbtn:hover{background:var(--blue2)}
+.setbtn svg{display:block;width:22px;height:22px}
+@media (min-width:768px){
+  #navh{grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"brand tabs actions"}
+  .actions{justify-self:end}
+}
+
+
+/* ===== Release typography + responsive refinements ===== */
+:root{
+  --font-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;
+  --font-serif:"Iowan Old Style","Palatino Linotype",Palatino,"Noto Serif","Times New Roman",serif;
+}
+html{font-size:16px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body,button,input,select,textarea{
+  font-family:var(--font-sans);
+}
+body{font-size:16px;line-height:1.45}
+.ser{font-family:var(--font-serif)}
+/* English headwords may retain the editorial serif; Vietnamese stays sans-serif. */
+.q .v,.rev .vi,.rev .def,.ms,.hintbox,.fb,.fbx,.note,.lbl,.badge,.pill,
+.opt,.tabs button,.seg button,.fc,.chp,.leg,.times small,.agroup .lbl,
+.acard .atx,.acard .note,.dw,.dm,.dt,.sel,select,.selx{
+  font-family:var(--font-sans);
+}
+.q .v{font-size:28px;line-height:1.3}
+.rev .vi{font-size:19px;line-height:1.45}
+.rev .def{font-size:17px;line-height:1.5}
+.q .s,.note,.acard .note,.fb,.rev .ex,.fbx .fbl{line-height:1.5}
+.lbl{font-size:13px;letter-spacing:.06em;line-height:1.35}
+.badge{font-size:12px;letter-spacing:.04em}
+.note{font-size:14px}
+.leg,.times small{font-size:13px}
+.tabs button{font-size:14px}
+.seg button{font-size:14px}
+select,.selx,.sels select{font-size:15px}
+.fc,.chp{font-size:13px}
+.opt{font-size:17px;line-height:1.4}
+#qwrap .opt{font-size:17px;line-height:1.4}
+.acard .atx b,.upd span{font-size:16px;line-height:1.4}
+.acard .note{font-size:14px}
+.fbx .fbl{font-size:16px}
+.toast{font-size:14px;line-height:1.4}
+.drow{min-width:0}
+.drow>*{min-width:0}
+.dt .dtw b{overflow-wrap:anywhere}
+.sent{font-family:var(--font-serif)}
+/* Prevent narrow-screen overflow and preserve comfortable tap targets. */
+button,select,input,textarea{max-width:100%}
+@media(max-width:380px){
+  #navh{padding-left:12px;padding-right:12px}
+  #app{padding-left:12px;padding-right:12px}
+  .tabs{gap:2px;padding:3px}
+  .tabs button{font-size:13px;padding-left:2px;padding-right:2px}
+  .actions{gap:6px}
+  .setbtn{width:42px;height:42px}
+  .brand{font-size:17px;gap:7px}
+  .q .w{font-size:38px}
+  .q .v{font-size:25px}
+  .card{padding:14px}
+  .two{gap:8px}
+  .filters{gap:6px}
+  .seg button{font-size:13px;padding-left:5px;padding-right:5px}
+  .drow{padding-left:10px;padding-right:10px}
+}
+@media(min-width:768px){
+  body{font-size:16px}
+  #app{max-width:760px;padding-left:24px;padding-right:24px}
+  #navh{max-width:760px;padding-left:24px;padding-right:24px}
+}
+@media(min-width:1024px){
+  #app{max-width:960px}
+  #navh{max-width:960px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important}
+}
+
+
+/* Compact vocabulary totals on the Today screen. */
+.vocab-stats{
+  display:grid;grid-template-columns:1fr 1fr;gap:0;
+  margin:0 0 12px;padding:12px 14px;
+  border:1px solid var(--line);border-radius:14px;
+  background:var(--card,transparent);
+}
+.vocab-stats>div{display:flex;flex-direction:column;gap:2px;min-width:0}
+.vocab-stats>div+div{border-left:1px solid var(--line);padding-left:16px}
+.vocab-stats b{font:700 23px/1.15 var(--font-sans);font-variant-numeric:tabular-nums}
+.vocab-stats span{font-size:13px;line-height:1.35;color:var(--mut)}
+@media(max-width:380px){
+  .vocab-stats{padding:10px 12px;margin-bottom:10px}
+  .vocab-stats>div+div{padding-left:12px}
+  .vocab-stats b{font-size:21px}
+  .vocab-stats span{font-size:12px}
+}

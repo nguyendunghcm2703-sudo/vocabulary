@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-22",
+    "dot": 3,
+    "title_vi": "Diễn đạt, con người và đời sống",
+    "title_en": "Expression, People & Everyday Life",
+    "words": [
+      "w-expert",
+      "w-explanation",
+      "w-express",
+      "w-expression",
+      "w-extreme",
+      "w-extremely",
+      "w-factor",
+      "w-factory",
+      "w-fail",
+      "w-fair",
+      "w-fan",
+      "w-farming",
+      "w-fashion",
+      "w-fear",
+      "w-feature",
+      "w-feed",
+      "w-female",
+      "w-fiction",
+      "w-field",
+      "w-fight"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-expert",
+      "word": "expert",
+      "pos": "n./adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-22",
+      "sense": {
+        "vi": "chuyên gia; người có kiến thức sâu về một lĩnh vực",
+        "def_en": "a person with a high level of knowledge or skill in a particular subject"
+      },
+      "phrase": {
+        "en": "an expert opinion",
+        "vi": "ý kiến của chuyên gia"
+      },
+      "examples": [
+        {
+          "en": "We asked a computer expert to help us.",
+          "vi": "Chúng tôi nhờ một chuyên gia máy tính giúp đỡ."
+        },
+        {
+          "en": "She is an expert in child education.",
+          "vi": "Cô ấy là chuyên gia về giáo dục trẻ em."
+        }
+      ],
+      "distractors": [
+        "beginner",
+        "visitor",
+        "customer"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "expert",
+      "topics": [
+        "p3-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-explanation",
+      "word": "explanation",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-22",
+      "sense": {
+        "vi": "lời giải thích; sự giải thích",
+        "def_en": "a statement that makes something easier to understand"
+      },
+      "phrase": {
+        "en": "give an explanation",
+        "vi": "đưa ra lời giải thích"
+      },
+      "examples": [
+        {
+          "en": "The teacher gave a clear explanation of the rule.",
+          "vi": "Giáo viên đưa ra lời giải thích rõ ràng về quy tắc."
+        },
+        {
+          "en": "I need an explanation for this change.",
+          "vi": "Tôi cần lời giải thích cho sự thay đổi này."
+        }
+      ],
+      "distractors": [
+        "question",
+        "invitation",
+        "instruction"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "explanation",
+      "topics": [
+        "p3-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-express",
+      "word": "express",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-22",
+      "sense": {
+        "vi": "bày tỏ; thể hiện",
+        "def_en": "to show or communicate a thought, feeling, or idea"
+      },
+      "phrase": {
+        "en": "express an opinion",
+        "vi": "bày tỏ ý kiến"
+      },
+      "examples": [
+        {
+          "en": "It is important to express your ideas clearly.",
+          "vi": "Điều quan trọng là bày tỏ ý tưởng một cách rõ ràng."
+        },
+        {
+          "en": "He found it difficult to express his feelings.",
+          "vi": "Anh ấy thấy khó bày tỏ cảm xúc của mình."
+        }
+      ],
+      "distractors": [
+        "hide",
+        "forget",
+        "borrow"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "express",
+      "topics": [
+        "p3-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-expression",
+      "word": "expression",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-22",
+      "sense": {
+        "vi": "cách diễn đạt; nét mặt",
+        "def_en": "a word or phrase, or the way a person's face shows a feeling"
+      },
+      "phrase": {
+        "en": "facial expression",
+        "vi": "nét mặt; biểu cảm khuôn mặt"
+      },
+      "examples": [
+        {
+          "en": "Her expression changed when she heard the news.",
+          "vi": "Nét mặt cô ấy thay đổi khi nghe tin."
+        },
+        {
+          "en": "That is a common expression in English.",
+          "vi": "Đó là một cách diễn đạt phổ biến trong tiếng Anh."
+        }
+      ],
+      "distractors": [
+        "pronunciation",
+        "conversation",
+        "translation"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "expression",
+      "topics": [
+        "p3-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-extreme",
+      "word": "extreme",
+      "pos": "adj./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-22",
+      "sense": {
+        "vi": "cực độ; rất lớn hoặc nghiêm trọng",
+        "def_en": "very great in degree, or much more than usual"
+      },
+      "phrase": {
+        "en": "extreme weather",
+        "vi": "thời tiết cực đoan"
+      },
+      "examples": [
+        {
+          "en": "The region sometimes has extreme weather.",
+          "vi": "Khu vực này đôi khi có thời tiết cực đoan."
+        },
+        {
+          "en": "We should avoid making extreme changes.",
+          "vi": "Chúng ta nên tránh tạo ra những thay đổi quá mức."
+        }
+      ],
+      "distractors": [
+        "ordinary",
+        "gentle",
+        "similar"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "extreme",
+      "topics": [
+        "p3-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-extremely",
+      "word": "extremely",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-22",
+      "sense": {
+        "vi": "cực kỳ; vô cùng",
+        "def_en": "to a very great degree"
+      },
+      "phrase": {
+        "en": "extremely useful",
+        "vi": "cực kỳ hữu ích"
+      },
+      "examples": [
+        {
+          "en": "This map is extremely useful for visitors.",
+          "vi": "Bản đồ này cực kỳ hữu ích cho du khách."
+        },
+        {
+          "en": "The train was extremely crowded.",
+          "vi": "Chuyến tàu đông nghẹt người."
+        }
+      ],
+      "distractors": [
+        "slightly",
+        "rarely",
+        "almost"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "extremely",
+      "topics": [
+        "p3-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-factor",
+      "word": "factor",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-22",
+      "sense": {
+        "vi": "yếu tố; nhân tố",
+        "def_en": "one of the things that influences a result or situation"
+      },
+      "phrase": {
+        "en": "an important factor",
+        "vi": "một yếu tố quan trọng"
+      },
+      "examples": [
+        {
+          "en": "Cost is an important factor when choosing a course.",
+          "vi": "Chi phí là yếu tố quan trọng khi chọn khóa học."
+        },
+        {
+          "en": "Weather was a major factor in the delay.",
+          "vi": "Thời tiết là yếu tố chính gây ra sự chậm trễ."
+        }
+      ],
+      "distractors": [
+        "result",
+        "purpose",
+        "method"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "factor",
+      "topics": [
+        "p3-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-factory",
+      "word": "factory",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-22",
+      "sense": {
+        "vi": "nhà máy; xưởng sản xuất",
+        "def_en": "a building where goods are made, usually by machines"
+      },
+      "phrase": {
+        "en": "work in a factory",
+        "vi": "làm việc trong nhà máy"
+      },
+      "examples": [
+        {
+          "en": "My uncle works in a food factory.",
+          "vi": "Chú tôi làm việc trong một nhà máy thực phẩm."
+        },
+        {
+          "en": "The factory makes parts for cars.",
+          "vi": "Nhà máy sản xuất các bộ phận ô tô."
+        }
+      ],
+      "distractors": [
+        "office",
+        "library",
+        "market"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "factory",
+      "topics": [
+        "p3-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fail",
+      "word": "fail",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-22",
+      "sense": {
+        "vi": "thất bại; không đạt",
+        "def_en": "to be unsuccessful in doing or achieving something"
+      },
+      "phrase": {
+        "en": "fail an exam",
+        "vi": "trượt kỳ thi"
+      },
+      "examples": [
+        {
+          "en": "If you fail the test, you can try again.",
+          "vi": "Nếu không đạt bài kiểm tra, bạn có thể thử lại."
+        },
+        {
+          "en": "The plan may fail without enough support.",
+          "vi": "Kế hoạch có thể thất bại nếu không có đủ sự hỗ trợ."
+        }
+      ],
+      "distractors": [
+        "succeed",
+        "continue",
+        "prepare"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "fail",
+      "topics": [
+        "p3-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fair",
+      "word": "fair",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-22",
+      "sense": {
+        "vi": "công bằng; hợp lý",
+        "def_en": "reasonable and acceptable, or treating people equally"
+      },
+      "phrase": {
+        "en": "a fair decision",
+        "vi": "một quyết định công bằng"
+      },
+      "examples": [
+        {
+          "en": "The teacher tried to be fair to every student.",
+          "vi": "Giáo viên cố gắng công bằng với mọi học sinh."
+        },
+        {
+          "en": "I think that is a fair price.",
+          "vi": "Tôi nghĩ đó là mức giá hợp lý."
+        }
+      ],
+      "distractors": [
+        "unfair",
+        "careless",
+        "private"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "fair",
+      "topics": [
+        "p3-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fan",
+      "word": "fan",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-22",
+      "sense": {
+        "vi": "người hâm mộ",
+        "def_en": "someone who likes a particular person, team, or activity very much"
+      },
+      "phrase": {
+        "en": "a football fan",
+        "vi": "người hâm mộ bóng đá"
+      },
+      "examples": [
+        {
+          "en": "He has been an Arsenal fan for years.",
+          "vi": "Anh ấy đã là người hâm mộ Arsenal nhiều năm."
+        },
+        {
+          "en": "The singer thanked her fans after the show.",
+          "vi": "Ca sĩ cảm ơn người hâm mộ sau buổi diễn."
+        }
+      ],
+      "distractors": [
+        "coach",
+        "player",
+        "referee"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "fan",
+      "topics": [
+        "p3-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-farming",
+      "word": "farming",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-22",
+      "sense": {
+        "vi": "nghề nông; hoạt động canh tác",
+        "def_en": "the activity of growing crops or keeping animals for food"
+      },
+      "phrase": {
+        "en": "modern farming",
+        "vi": "nông nghiệp hiện đại"
+      },
+      "examples": [
+        {
+          "en": "Farming is an important part of the local economy.",
+          "vi": "Nông nghiệp là một phần quan trọng của nền kinh tế địa phương."
+        },
+        {
+          "en": "The family has a long history of farming.",
+          "vi": "Gia đình này có truyền thống làm nông lâu đời."
+        }
+      ],
+      "distractors": [
+        "banking",
+        "painting",
+        "shopping"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "farming",
+      "topics": [
+        "p3-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fashion",
+      "word": "fashion",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-22",
+      "sense": {
+        "vi": "thời trang; mốt",
+        "def_en": "the popular style of clothes, hair, and appearance at a particular time"
+      },
+      "phrase": {
+        "en": "fashion industry",
+        "vi": "ngành công nghiệp thời trang"
+      },
+      "examples": [
+        {
+          "en": "She is interested in fashion and design.",
+          "vi": "Cô ấy quan tâm đến thời trang và thiết kế."
+        },
+        {
+          "en": "Fashion changes from year to year.",
+          "vi": "Thời trang thay đổi qua từng năm."
+        }
+      ],
+      "distractors": [
+        "furniture",
+        "weather",
+        "traffic"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "fashion",
+      "topics": [
+        "p3-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fear",
+      "word": "fear",
+      "pos": "n./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-22",
+      "sense": {
+        "vi": "nỗi sợ; sự lo sợ",
+        "def_en": "the feeling you have when you think something dangerous or unpleasant may happen"
+      },
+      "phrase": {
+        "en": "a fear of heights",
+        "vi": "nỗi sợ độ cao"
+      },
+      "examples": [
+        {
+          "en": "He has a fear of speaking in front of large groups.",
+          "vi": "Anh ấy sợ nói trước đám đông."
+        },
+        {
+          "en": "Her fear disappeared after she understood the situation.",
+          "vi": "Nỗi sợ của cô ấy biến mất sau khi hiểu tình huống."
+        }
+      ],
+      "distractors": [
+        "hope",
+        "pride",
+        "surprise"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "fear",
+      "topics": [
+        "p3-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-feature",
+      "word": "feature",
+      "pos": "n./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-22",
+      "sense": {
+        "vi": "đặc điểm; tính năng",
+        "def_en": "a typical or important part or quality of something"
+      },
+      "phrase": {
+        "en": "a useful feature",
+        "vi": "một tính năng hữu ích"
+      },
+      "examples": [
+        {
+          "en": "One useful feature of the app is its simple design.",
+          "vi": "Một tính năng hữu ích của ứng dụng là thiết kế đơn giản."
+        },
+        {
+          "en": "The main feature of the town is its old bridge.",
+          "vi": "Đặc điểm nổi bật của thị trấn là cây cầu cổ."
+        }
+      ],
+      "distractors": [
+        "problem",
+        "mistake",
+        "schedule"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "feature",
+      "topics": [
+        "p3-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-feed",
+      "word": "feed",
+      "pos": "v./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-22",
+      "sense": {
+        "vi": "cho ăn; cung cấp thức ăn",
+        "def_en": "to give food to a person or animal"
+      },
+      "phrase": {
+        "en": "feed the animals",
+        "vi": "cho động vật ăn"
+      },
+      "examples": [
+        {
+          "en": "We feed the birds in the garden every morning.",
+          "vi": "Chúng tôi cho chim trong vườn ăn mỗi sáng."
+        },
+        {
+          "en": "Please feed the cat before you leave.",
+          "vi": "Hãy cho mèo ăn trước khi bạn đi."
+        }
+      ],
+      "distractors": [
+        "clean",
+        "follow",
+        "carry"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "feed",
+      "topics": [
+        "p3-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-female",
+      "word": "female",
+      "pos": "adj./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-22",
+      "sense": {
+        "vi": "nữ; giống cái",
+        "def_en": "belonging to the sex that can have babies or produce eggs"
+      },
+      "phrase": {
+        "en": "female students",
+        "vi": "nữ sinh viên"
+      },
+      "examples": [
+        {
+          "en": "The course is open to male and female students.",
+          "vi": "Khóa học dành cho cả nam và nữ sinh viên."
+        },
+        {
+          "en": "The female bird built a nest in the tree.",
+          "vi": "Con chim mái làm tổ trên cây."
+        }
+      ],
+      "distractors": [
+        "male",
+        "young",
+        "adult"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "female",
+      "topics": [
+        "p3-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fiction",
+      "word": "fiction",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-22",
+      "sense": {
+        "vi": "truyện hư cấu; văn học tưởng tượng",
+        "def_en": "stories about people and events that are imagined rather than real"
+      },
+      "phrase": {
+        "en": "science fiction",
+        "vi": "khoa học viễn tưởng"
+      },
+      "examples": [
+        {
+          "en": "I usually read fiction before going to bed.",
+          "vi": "Tôi thường đọc truyện hư cấu trước khi đi ngủ."
+        },
+        {
+          "en": "The library has a large collection of science fiction.",
+          "vi": "Thư viện có một bộ sưu tập lớn truyện khoa học viễn tưởng."
+        }
+      ],
+      "distractors": [
+        "history",
+        "news",
+        "biography"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "fiction",
+      "topics": [
+        "p3-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-field",
+      "word": "field",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-22",
+      "sense": {
+        "vi": "cánh đồng; lĩnh vực",
+        "def_en": "an area of land, or an area of work or study"
+      },
+      "phrase": {
+        "en": "in this field",
+        "vi": "trong lĩnh vực này"
+      },
+      "examples": [
+        {
+          "en": "She wants to work in the field of technology.",
+          "vi": "Cô ấy muốn làm việc trong lĩnh vực công nghệ."
+        },
+        {
+          "en": "The children played in a field near the river.",
+          "vi": "Bọn trẻ chơi trên cánh đồng gần con sông."
+        }
+      ],
+      "distractors": [
+        "area",
+        "subject",
+        "sector"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "field",
+      "topics": [
+        "p3-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fight",
+      "word": "fight",
+      "pos": "v./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-22",
+      "sense": {
+        "vi": "đánh nhau; đấu tranh",
+        "def_en": "to use physical force against someone, or to try hard to stop or change something"
+      },
+      "phrase": {
+        "en": "fight for a cause",
+        "vi": "đấu tranh vì một mục tiêu"
+      },
+      "examples": [
+        {
+          "en": "The two teams will fight for the championship.",
+          "vi": "Hai đội sẽ tranh tài để giành chức vô địch."
+        },
+        {
+          "en": "People worked together to fight poverty.",
+          "vi": "Mọi người cùng nhau đấu tranh chống nghèo đói."
+        }
+      ],
+      "distractors": [
+        "agree",
+        "relax",
+        "whisper"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "fight",
+      "topics": [
+        "p3-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

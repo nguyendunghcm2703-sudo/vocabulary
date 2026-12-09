@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-31",
+    "dot": 2,
+    "title_vi": "Thời gian, giao tiếp và đời sống",
+    "title_en": "Time, Communication & Daily Life",
+    "words": [
+      "w-nice",
+      "w-nineteen",
+      "w-ninety",
+      "w-no",
+      "w-no-one",
+      "w-nobody",
+      "w-north",
+      "w-note",
+      "w-nothing",
+      "w-november",
+      "w-now",
+      "w-nurse",
+      "w-oclock",
+      "w-object",
+      "w-october",
+      "w-off",
+      "w-often",
+      "w-old",
+      "w-once",
+      "w-onion"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-nice",
+      "word": "nice",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-31",
+      "sense": {
+        "vi": "dễ chịu; tốt; tử tế",
+        "def_en": "pleasant, kind or enjoyable"
+      },
+      "phrase": {
+        "en": "a nice person",
+        "vi": "một người dễ mến"
+      },
+      "examples": [
+        {
+          "en": "It's nice to see you again.",
+          "vi": "Thật vui khi gặp lại bạn."
+        },
+        {
+          "en": "She is always nice to new students.",
+          "vi": "Cô ấy luôn tử tế với học sinh mới."
+        }
+      ],
+      "distractors": [
+        "rude",
+        "unpleasant",
+        "unkind"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "nice",
+      "topics": [
+        "p2-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-nineteen",
+      "word": "nineteen",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-31",
+      "sense": {
+        "vi": "mười chín",
+        "def_en": "the number 19"
+      },
+      "phrase": {
+        "en": "nineteen years old",
+        "vi": "mười chín tuổi"
+      },
+      "examples": [
+        {
+          "en": "My cousin is nineteen years old.",
+          "vi": "Em họ tôi mười chín tuổi."
+        },
+        {
+          "en": "There are nineteen students in my class.",
+          "vi": "Có mười chín học sinh trong lớp tôi."
+        }
+      ],
+      "distractors": [
+        "ninety",
+        "nine",
+        "nineteenth"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "nineteen",
+      "topics": [
+        "p2-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ninety",
+      "word": "ninety",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-31",
+      "sense": {
+        "vi": "chín mươi",
+        "def_en": "the number 90"
+      },
+      "phrase": {
+        "en": "ninety minutes",
+        "vi": "chín mươi phút"
+      },
+      "examples": [
+        {
+          "en": "The journey takes ninety minutes.",
+          "vi": "Chuyến đi mất chín mươi phút."
+        },
+        {
+          "en": "There are ninety pages in this book.",
+          "vi": "Cuốn sách này có chín mươi trang."
+        }
+      ],
+      "distractors": [
+        "nineteen",
+        "nine",
+        "ninety-nine"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "ninety",
+      "topics": [
+        "p2-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-no",
+      "word": "no",
+      "pos": "exclam.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-31",
+      "sense": {
+        "vi": "không; không có",
+        "def_en": "used to give a negative answer or say that something is not allowed"
+      },
+      "phrase": {
+        "en": "No, thank you.",
+        "vi": "Không, cảm ơn."
+      },
+      "examples": [
+        {
+          "en": "No, I don't need any help.",
+          "vi": "Không, tôi không cần giúp đỡ."
+        },
+        {
+          "en": "No, I don't think so.",
+          "vi": "Không, tôi không nghĩ vậy."
+        }
+      ],
+      "distractors": [
+        "yes",
+        "perhaps",
+        "maybe"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "no",
+      "topics": [
+        "p2-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-no-one",
+      "word": "no one",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-31",
+      "sense": {
+        "vi": "không ai",
+        "def_en": "not any person"
+      },
+      "phrase": {
+        "en": "no one knows",
+        "vi": "không ai biết"
+      },
+      "examples": [
+        {
+          "en": "No one answered the phone.",
+          "vi": "Không ai trả lời điện thoại."
+        },
+        {
+          "en": "No one was waiting outside.",
+          "vi": "Không có ai đang đợi bên ngoài."
+        }
+      ],
+      "distractors": [
+        "everyone",
+        "someone",
+        "anyone"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "no one",
+      "topics": [
+        "p2-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-nobody",
+      "word": "nobody",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-31",
+      "sense": {
+        "vi": "không ai; chẳng có ai",
+        "def_en": "no person"
+      },
+      "phrase": {
+        "en": "nobody is here",
+        "vi": "không có ai ở đây"
+      },
+      "examples": [
+        {
+          "en": "Nobody knows the answer.",
+          "vi": "Không ai biết câu trả lời."
+        },
+        {
+          "en": "There was nobody at the bus stop.",
+          "vi": "Không có ai ở trạm xe buýt."
+        }
+      ],
+      "distractors": [
+        "somebody",
+        "everybody",
+        "anybody"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "nobody",
+      "topics": [
+        "p2-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-north",
+      "word": "north",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-31",
+      "sense": {
+        "vi": "phía bắc; hướng bắc",
+        "def_en": "the direction that is opposite to south"
+      },
+      "phrase": {
+        "en": "in the north",
+        "vi": "ở phía bắc"
+      },
+      "examples": [
+        {
+          "en": "The north of the country is cooler.",
+          "vi": "Miền bắc của đất nước mát hơn."
+        },
+        {
+          "en": "My grandparents live in the north.",
+          "vi": "Ông bà tôi sống ở miền bắc."
+        }
+      ],
+      "distractors": [
+        "south",
+        "east",
+        "west"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "north",
+      "topics": [
+        "p2-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-note",
+      "word": "note",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-31",
+      "sense": {
+        "vi": "ghi chú; lời nhắn",
+        "def_en": "a short piece of writing that helps you remember something, or a short message"
+      },
+      "phrase": {
+        "en": "make a note",
+        "vi": "ghi lại một ghi chú"
+      },
+      "examples": [
+        {
+          "en": "I made a note of the meeting time.",
+          "vi": "Tôi đã ghi lại thời gian cuộc họp."
+        },
+        {
+          "en": "She left a note on the kitchen table.",
+          "vi": "Cô ấy để lại một lời nhắn trên bàn bếp."
+        }
+      ],
+      "distractors": [
+        "novel",
+        "map",
+        "menu"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "note",
+      "topics": [
+        "p2-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-nothing",
+      "word": "nothing",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-31",
+      "sense": {
+        "vi": "không có gì",
+        "def_en": "not anything"
+      },
+      "phrase": {
+        "en": "nothing to worry about",
+        "vi": "không có gì phải lo"
+      },
+      "examples": [
+        {
+          "en": "There is nothing in the box.",
+          "vi": "Không có gì trong chiếc hộp."
+        },
+        {
+          "en": "I have nothing to add.",
+          "vi": "Tôi không có gì để bổ sung."
+        }
+      ],
+      "distractors": [
+        "something",
+        "anything",
+        "everything"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "nothing",
+      "topics": [
+        "p2-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-november",
+      "word": "November",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-31",
+      "sense": {
+        "vi": "tháng Mười Một",
+        "def_en": "the eleventh month of the year"
+      },
+      "phrase": {
+        "en": "in November",
+        "vi": "vào tháng Mười Một"
+      },
+      "examples": [
+        {
+          "en": "The weather is cooler in November.",
+          "vi": "Thời tiết mát hơn vào tháng Mười Một."
+        },
+        {
+          "en": "Her birthday is in November.",
+          "vi": "Sinh nhật cô ấy vào tháng Mười Một."
+        }
+      ],
+      "distractors": [
+        "October",
+        "December",
+        "September"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "november",
+      "topics": [
+        "p2-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-now",
+      "word": "now",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-31",
+      "sense": {
+        "vi": "bây giờ; hiện tại",
+        "def_en": "at the present time"
+      },
+      "phrase": {
+        "en": "right now",
+        "vi": "ngay bây giờ"
+      },
+      "examples": [
+        {
+          "en": "I am busy right now.",
+          "vi": "Hiện tại tôi đang bận."
+        },
+        {
+          "en": "We can start now.",
+          "vi": "Chúng ta có thể bắt đầu bây giờ."
+        }
+      ],
+      "distractors": [
+        "later",
+        "yesterday",
+        "tomorrow"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "now",
+      "topics": [
+        "p2-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-nurse",
+      "word": "nurse",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-31",
+      "sense": {
+        "vi": "y tá; điều dưỡng",
+        "def_en": "a person whose job is to care for people who are ill"
+      },
+      "phrase": {
+        "en": "a hospital nurse",
+        "vi": "điều dưỡng bệnh viện"
+      },
+      "examples": [
+        {
+          "en": "The nurse checked my temperature.",
+          "vi": "Y tá kiểm tra nhiệt độ của tôi."
+        },
+        {
+          "en": "My sister is a nurse at a local hospital.",
+          "vi": "Chị tôi là điều dưỡng tại một bệnh viện địa phương."
+        }
+      ],
+      "distractors": [
+        "patient",
+        "teacher",
+        "driver"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "nurse",
+      "topics": [
+        "p2-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-oclock",
+      "word": "o’clock",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-31",
+      "sense": {
+        "vi": "giờ đúng",
+        "def_en": "used after a number to say the exact hour"
+      },
+      "phrase": {
+        "en": "at six o’clock",
+        "vi": "lúc sáu giờ"
+      },
+      "examples": [
+        {
+          "en": "The meeting starts at nine o’clock.",
+          "vi": "Cuộc họp bắt đầu lúc chín giờ."
+        },
+        {
+          "en": "It's nearly five o’clock.",
+          "vi": "Sắp đến năm giờ rồi."
+        }
+      ],
+      "distractors": [
+        "minute",
+        "second",
+        "calendar"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "o’clock",
+      "topics": [
+        "p2-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-object",
+      "word": "object",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-31",
+      "sense": {
+        "vi": "đồ vật; vật thể",
+        "def_en": "a thing that you can see or touch"
+      },
+      "phrase": {
+        "en": "a small object",
+        "vi": "một vật nhỏ"
+      },
+      "examples": [
+        {
+          "en": "What is that object on the desk?",
+          "vi": "Vật thể trên bàn kia là gì?"
+        },
+        {
+          "en": "Please move the heavy object carefully.",
+          "vi": "Vui lòng di chuyển vật nặng một cách cẩn thận."
+        }
+      ],
+      "distractors": [
+        "person",
+        "place",
+        "idea"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "object",
+      "topics": [
+        "p2-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-october",
+      "word": "October",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-31",
+      "sense": {
+        "vi": "tháng Mười",
+        "def_en": "the tenth month of the year"
+      },
+      "phrase": {
+        "en": "in October",
+        "vi": "vào tháng Mười"
+      },
+      "examples": [
+        {
+          "en": "We moved here in October.",
+          "vi": "Chúng tôi chuyển đến đây vào tháng Mười."
+        },
+        {
+          "en": "The course ends in October.",
+          "vi": "Khóa học kết thúc vào tháng Mười."
+        }
+      ],
+      "distractors": [
+        "August",
+        "November",
+        "January"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "october",
+      "topics": [
+        "p2-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-off",
+      "word": "off",
+      "pos": "adv./prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-31",
+      "sense": {
+        "vi": "tắt; rời khỏi; cách xa",
+        "def_en": "away from a place or position; not operating"
+      },
+      "phrase": {
+        "en": "turn off the phone",
+        "vi": "tắt điện thoại"
+      },
+      "examples": [
+        {
+          "en": "Please turn off the lights.",
+          "vi": "Vui lòng tắt đèn."
+        },
+        {
+          "en": "The shop is just off the main road.",
+          "vi": "Cửa hàng nằm ngay gần đường chính."
+        }
+      ],
+      "distractors": [
+        "on",
+        "inside",
+        "above"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "off",
+      "topics": [
+        "p2-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-often",
+      "word": "often",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-31",
+      "sense": {
+        "vi": "thường xuyên",
+        "def_en": "many times or regularly"
+      },
+      "phrase": {
+        "en": "very often",
+        "vi": "rất thường xuyên"
+      },
+      "examples": [
+        {
+          "en": "How often do you practise English?",
+          "vi": "Bạn luyện tiếng Anh thường xuyên như thế nào?"
+        },
+        {
+          "en": "I often walk to work.",
+          "vi": "Tôi thường đi bộ đến chỗ làm."
+        }
+      ],
+      "distractors": [
+        "rarely",
+        "never",
+        "once"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "often",
+      "topics": [
+        "p2-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-old",
+      "word": "old",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-31",
+      "sense": {
+        "vi": "già; cũ",
+        "def_en": "having lived for a long time, or having existed for a long time"
+      },
+      "phrase": {
+        "en": "an old friend",
+        "vi": "một người bạn cũ"
+      },
+      "examples": [
+        {
+          "en": "This is an old photograph of my family.",
+          "vi": "Đây là bức ảnh cũ của gia đình tôi."
+        },
+        {
+          "en": "My grandfather is eighty years old.",
+          "vi": "Ông tôi tám mươi tuổi."
+        }
+      ],
+      "distractors": [
+        "new",
+        "young",
+        "modern"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "old",
+      "topics": [
+        "p2-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-once",
+      "word": "once",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-31",
+      "sense": {
+        "vi": "một lần; đã từng",
+        "def_en": "one time, or at some time in the past"
+      },
+      "phrase": {
+        "en": "once a week",
+        "vi": "mỗi tuần một lần"
+      },
+      "examples": [
+        {
+          "en": "I visit my parents once a month.",
+          "vi": "Tôi thăm bố mẹ mỗi tháng một lần."
+        },
+        {
+          "en": "I once lived in a small village.",
+          "vi": "Trước đây tôi từng sống ở một ngôi làng nhỏ."
+        }
+      ],
+      "distractors": [
+        "twice",
+        "often",
+        "always"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "once",
+      "topics": [
+        "p2-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-onion",
+      "word": "onion",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-31",
+      "sense": {
+        "vi": "củ hành tây",
+        "def_en": "a round vegetable with layers and a strong smell and taste"
+      },
+      "phrase": {
+        "en": "chop an onion",
+        "vi": "thái một củ hành tây"
+      },
+      "examples": [
+        {
+          "en": "Add one onion to the soup.",
+          "vi": "Cho một củ hành tây vào súp."
+        },
+        {
+          "en": "I bought some onions at the market.",
+          "vi": "Tôi mua vài củ hành tây ở chợ."
+        }
+      ],
+      "distractors": [
+        "potato",
+        "carrot",
+        "apple"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "onion",
+      "topics": [
+        "p2-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-39",
+    "dot": 3,
+    "title_vi": "Hoạt động, cảm xúc và đời sống",
+    "title_en": "Activities, Feelings & Daily Life",
+    "words": [
+      "w-runner",
+      "w-running",
+      "w-sadly",
+      "w-safe",
+      "w-sail",
+      "w-sailing",
+      "w-salary",
+      "w-sale",
+      "w-sauce",
+      "w-save",
+      "w-scared",
+      "w-scary",
+      "w-scene",
+      "w-schedule",
+      "w-score",
+      "w-screen",
+      "w-search",
+      "w-season",
+      "w-seat",
+      "w-secondly"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-runner",
+      "word": "runner",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-39",
+      "sense": {
+        "vi": "người chạy bộ",
+        "def_en": "a person who runs, especially in a race"
+      },
+      "phrase": {
+        "en": "a long-distance runner",
+        "vi": "vận động viên chạy đường dài"
+      },
+      "examples": [
+        {
+          "en": "The runner crossed the finish line first.",
+          "vi": "Người chạy bộ về đích đầu tiên."
+        },
+        {
+          "en": "She is a fast runner.",
+          "vi": "Cô ấy là người chạy rất nhanh."
+        }
+      ],
+      "distractors": [
+        "athlete",
+        "jogger",
+        "competitor"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "runner",
+      "topics": [
+        "p3-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-running",
+      "word": "running",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-39",
+      "sense": {
+        "vi": "môn chạy bộ",
+        "def_en": "the activity or sport of moving quickly on foot"
+      },
+      "phrase": {
+        "en": "go running",
+        "vi": "đi chạy bộ"
+      },
+      "examples": [
+        {
+          "en": "I go running every morning.",
+          "vi": "Tôi đi chạy bộ mỗi sáng."
+        },
+        {
+          "en": "Running helps me feel more energetic.",
+          "vi": "Chạy bộ giúp tôi cảm thấy nhiều năng lượng hơn."
+        }
+      ],
+      "distractors": [
+        "swimming",
+        "cycling",
+        "dancing"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "running",
+      "topics": [
+        "p3-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sadly",
+      "word": "sadly",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-39",
+      "sense": {
+        "vi": "một cách đáng buồn; tiếc là",
+        "def_en": "used when describing something that makes you feel sad"
+      },
+      "phrase": {
+        "en": "Sadly, we cannot stay longer.",
+        "vi": "Tiếc là chúng tôi không thể ở lại lâu hơn."
+      },
+      "examples": [
+        {
+          "en": "Sadly, the shop was closed.",
+          "vi": "Đáng tiếc là cửa hàng đã đóng cửa."
+        },
+        {
+          "en": "Sadly, our team lost the final game.",
+          "vi": "Đáng tiếc là đội chúng tôi đã thua trận chung kết."
+        }
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "sadly",
+      "topics": [
+        "p3-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null,
+      "distractors": [
+        "happily",
+        "quickly",
+        "carefully"
+      ]
+    },
+    {
+      "id": "w-safe",
+      "word": "safe",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-39",
+      "sense": {
+        "vi": "an toàn",
+        "def_en": "not in danger or likely to be harmed"
+      },
+      "phrase": {
+        "en": "keep someone safe",
+        "vi": "giữ ai đó an toàn"
+      },
+      "examples": [
+        {
+          "en": "Is it safe to walk here at night?",
+          "vi": "Đi bộ ở đây vào ban đêm có an toàn không?"
+        },
+        {
+          "en": "Keep your passport in a safe place.",
+          "vi": "Hãy giữ hộ chiếu ở nơi an toàn."
+        }
+      ],
+      "distractors": [
+        "dangerous",
+        "broken",
+        "empty"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "safe",
+      "topics": [
+        "p3-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sail",
+      "word": "sail",
+      "pos": "v./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-39",
+      "sense": {
+        "vi": "đi thuyền buồm; căng buồm",
+        "def_en": "to travel across water in a boat, usually using wind"
+      },
+      "phrase": {
+        "en": "sail across the sea",
+        "vi": "đi thuyền buồm qua biển"
+      },
+      "examples": [
+        {
+          "en": "They plan to sail around the island.",
+          "vi": "Họ dự định đi thuyền buồm quanh hòn đảo."
+        },
+        {
+          "en": "The boat's sail caught the wind.",
+          "vi": "Cánh buồm của con thuyền đón gió."
+        }
+      ],
+      "distractors": [
+        "drive",
+        "fly",
+        "climb"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "sail",
+      "topics": [
+        "p3-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sailing",
+      "word": "sailing",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-39",
+      "sense": {
+        "vi": "môn đi thuyền buồm",
+        "def_en": "the sport or activity of travelling in a boat using sails"
+      },
+      "phrase": {
+        "en": "go sailing",
+        "vi": "đi thuyền buồm"
+      },
+      "examples": [
+        {
+          "en": "We went sailing on the lake.",
+          "vi": "Chúng tôi đi thuyền buồm trên hồ."
+        },
+        {
+          "en": "Sailing is popular in this area.",
+          "vi": "Đi thuyền buồm rất phổ biến ở khu vực này."
+        }
+      ],
+      "distractors": [
+        "skiing",
+        "fishing",
+        "cycling"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "sailing",
+      "topics": [
+        "p3-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-salary",
+      "word": "salary",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-39",
+      "sense": {
+        "vi": "tiền lương",
+        "def_en": "money that someone receives regularly for their work"
+      },
+      "phrase": {
+        "en": "a monthly salary",
+        "vi": "lương hằng tháng"
+      },
+      "examples": [
+        {
+          "en": "The job offers a good salary.",
+          "vi": "Công việc này có mức lương tốt."
+        },
+        {
+          "en": "Her salary is paid at the end of each month.",
+          "vi": "Cô ấy được trả lương vào cuối mỗi tháng."
+        }
+      ],
+      "distractors": [
+        "wages",
+        "pay",
+        "income"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "salary",
+      "topics": [
+        "p3-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sale",
+      "word": "sale",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-39",
+      "sense": {
+        "vi": "sự giảm giá; đợt bán hàng",
+        "def_en": "an occasion when a shop sells things at lower prices"
+      },
+      "phrase": {
+        "en": "on sale",
+        "vi": "đang được bán giảm giá"
+      },
+      "examples": [
+        {
+          "en": "These shoes are on sale this week.",
+          "vi": "Đôi giày này đang được giảm giá trong tuần này."
+        },
+        {
+          "en": "The summer sale starts tomorrow.",
+          "vi": "Đợt giảm giá mùa hè bắt đầu vào ngày mai."
+        }
+      ],
+      "distractors": [
+        "discount",
+        "offer",
+        "clearance"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "sale",
+      "topics": [
+        "p3-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sauce",
+      "word": "sauce",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-39",
+      "sense": {
+        "vi": "nước xốt",
+        "def_en": "a thick liquid that is served with food to add flavour"
+      },
+      "phrase": {
+        "en": "tomato sauce",
+        "vi": "nước xốt cà chua"
+      },
+      "examples": [
+        {
+          "en": "Would you like some sauce with your rice?",
+          "vi": "Bạn có muốn thêm nước xốt ăn cùng cơm không?"
+        },
+        {
+          "en": "This sauce tastes a little sweet.",
+          "vi": "Loại xốt này có vị hơi ngọt."
+        }
+      ],
+      "distractors": [
+        "soup",
+        "bread",
+        "cheese"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "sauce",
+      "topics": [
+        "p3-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-save",
+      "word": "save",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-39",
+      "sense": {
+        "vi": "tiết kiệm; cứu; lưu",
+        "def_en": "to keep money for later or prevent someone or something from being harmed"
+      },
+      "phrase": {
+        "en": "save money",
+        "vi": "tiết kiệm tiền"
+      },
+      "examples": [
+        {
+          "en": "I'm saving money for a new computer.",
+          "vi": "Tôi đang tiết kiệm tiền để mua máy tính mới."
+        },
+        {
+          "en": "This button lets you save your work.",
+          "vi": "Nút này cho phép bạn lưu công việc của mình."
+        }
+      ],
+      "distractors": [
+        "spend",
+        "waste",
+        "borrow"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "save",
+      "topics": [
+        "p3-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-scared",
+      "word": "scared",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-39",
+      "sense": {
+        "vi": "sợ hãi",
+        "def_en": "feeling afraid"
+      },
+      "phrase": {
+        "en": "be scared of something",
+        "vi": "sợ điều gì đó"
+      },
+      "examples": [
+        {
+          "en": "The child was scared of the dark.",
+          "vi": "Đứa trẻ sợ bóng tối."
+        },
+        {
+          "en": "I felt scared before the interview.",
+          "vi": "Tôi cảm thấy lo sợ trước buổi phỏng vấn."
+        }
+      ],
+      "distractors": [
+        "pleased",
+        "proud",
+        "relaxed"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "scared",
+      "topics": [
+        "p3-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-scary",
+      "word": "scary",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-39",
+      "sense": {
+        "vi": "đáng sợ",
+        "def_en": "making you feel afraid"
+      },
+      "phrase": {
+        "en": "a scary film",
+        "vi": "một bộ phim đáng sợ"
+      },
+      "examples": [
+        {
+          "en": "That was a scary story.",
+          "vi": "Đó là một câu chuyện đáng sợ."
+        },
+        {
+          "en": "The noise outside sounded scary.",
+          "vi": "Tiếng động bên ngoài nghe thật đáng sợ."
+        }
+      ],
+      "distractors": [
+        "boring",
+        "funny",
+        "pleasant"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "scary",
+      "topics": [
+        "p3-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-scene",
+      "word": "scene",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-39",
+      "sense": {
+        "vi": "cảnh; phân cảnh",
+        "def_en": "a part of a film, play or story, or a view of a place"
+      },
+      "phrase": {
+        "en": "a beautiful scene",
+        "vi": "một khung cảnh đẹp"
+      },
+      "examples": [
+        {
+          "en": "The final scene made everyone laugh.",
+          "vi": "Cảnh cuối khiến mọi người bật cười."
+        },
+        {
+          "en": "We stopped to enjoy the scene.",
+          "vi": "Chúng tôi dừng lại để ngắm cảnh."
+        }
+      ],
+      "distractors": [
+        "view",
+        "sight",
+        "setting"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "scene",
+      "topics": [
+        "p3-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-schedule",
+      "word": "schedule",
+      "pos": "n./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-39",
+      "sense": {
+        "vi": "lịch trình; thời gian biểu",
+        "def_en": "a plan that shows when things will happen"
+      },
+      "phrase": {
+        "en": "a busy schedule",
+        "vi": "lịch trình bận rộn"
+      },
+      "examples": [
+        {
+          "en": "I check my schedule every morning.",
+          "vi": "Tôi kiểm tra lịch trình mỗi sáng."
+        },
+        {
+          "en": "The meeting is scheduled for Monday.",
+          "vi": "Cuộc họp được lên lịch vào thứ Hai."
+        }
+      ],
+      "distractors": [
+        "timetable",
+        "agenda",
+        "plan"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "schedule",
+      "topics": [
+        "p3-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-score",
+      "word": "score",
+      "pos": "v./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-39",
+      "sense": {
+        "vi": "ghi bàn; ghi điểm",
+        "def_en": "to get a point or points in a game or test"
+      },
+      "phrase": {
+        "en": "score a goal",
+        "vi": "ghi một bàn thắng"
+      },
+      "examples": [
+        {
+          "en": "She scored twice in the match.",
+          "vi": "Cô ấy ghi hai bàn trong trận đấu."
+        },
+        {
+          "en": "The final score was two–one.",
+          "vi": "Tỷ số cuối cùng là 2–1."
+        }
+      ],
+      "distractors": [
+        "miss",
+        "lose",
+        "draw"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "score",
+      "topics": [
+        "p3-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-screen",
+      "word": "screen",
+      "pos": "n./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-39",
+      "sense": {
+        "vi": "màn hình",
+        "def_en": "the flat surface on a television, computer or phone where pictures appear"
+      },
+      "phrase": {
+        "en": "a computer screen",
+        "vi": "màn hình máy tính"
+      },
+      "examples": [
+        {
+          "en": "The screen is too bright at night.",
+          "vi": "Màn hình quá sáng vào ban đêm."
+        },
+        {
+          "en": "The film will be screened at the festival.",
+          "vi": "Bộ phim sẽ được chiếu tại liên hoan."
+        }
+      ],
+      "distractors": [
+        "keyboard",
+        "battery",
+        "speaker"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "screen",
+      "topics": [
+        "p3-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-search",
+      "word": "search",
+      "pos": "n./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-39",
+      "sense": {
+        "vi": "tìm kiếm",
+        "def_en": "to try to find someone or something"
+      },
+      "phrase": {
+        "en": "search for information",
+        "vi": "tìm kiếm thông tin"
+      },
+      "examples": [
+        {
+          "en": "I searched online for a good dictionary.",
+          "vi": "Tôi tìm một cuốn từ điển tốt trên mạng."
+        },
+        {
+          "en": "The search for a new manager took several weeks.",
+          "vi": "Việc tìm kiếm một người quản lý mới mất vài tuần."
+        }
+      ],
+      "distractors": [
+        "look for",
+        "investigate",
+        "examine"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "search",
+      "topics": [
+        "p3-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-season",
+      "word": "season",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-39",
+      "sense": {
+        "vi": "mùa; mùa giải",
+        "def_en": "one of the four periods of the year, or a period of sports activity"
+      },
+      "phrase": {
+        "en": "the football season",
+        "vi": "mùa giải bóng đá"
+      },
+      "examples": [
+        {
+          "en": "My favourite season is spring.",
+          "vi": "Mùa yêu thích của tôi là mùa xuân."
+        },
+        {
+          "en": "The new season starts in August.",
+          "vi": "Mùa giải mới bắt đầu vào tháng Tám."
+        }
+      ],
+      "distractors": [
+        "weather",
+        "century",
+        "weekend"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "season",
+      "topics": [
+        "p3-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-seat",
+      "word": "seat",
+      "pos": "n./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-39",
+      "sense": {
+        "vi": "ghế; chỗ ngồi",
+        "def_en": "something that you sit on, or a place where you can sit"
+      },
+      "phrase": {
+        "en": "take a seat",
+        "vi": "ngồi xuống"
+      },
+      "examples": [
+        {
+          "en": "Is this seat free?",
+          "vi": "Chỗ ngồi này còn trống không?"
+        },
+        {
+          "en": "The hall can seat 500 people.",
+          "vi": "Hội trường có thể chứa 500 người."
+        }
+      ],
+      "distractors": [
+        "chair",
+        "bench",
+        "stool"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "seat",
+      "topics": [
+        "p3-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-secondly",
+      "word": "secondly",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-39",
+      "sense": {
+        "vi": "thứ hai là; tiếp theo",
+        "def_en": "used to introduce the second point in a list or argument"
+      },
+      "phrase": {
+        "en": "Firstly, check the date. Secondly, check the time.",
+        "vi": "Thứ nhất, hãy kiểm tra ngày. Thứ hai, hãy kiểm tra giờ."
+      },
+      "examples": [
+        {
+          "en": "Secondly, we need to discuss the budget.",
+          "vi": "Thứ hai, chúng ta cần thảo luận về ngân sách."
+        },
+        {
+          "en": "Secondly, we should consider the cost.",
+          "vi": "Thứ hai, chúng ta nên cân nhắc chi phí."
+        }
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "secondly",
+      "topics": [
+        "p3-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null,
+      "distractors": [
+        "finally",
+        "usually",
+        "recently"
+      ]
+    }
+  ]
+}

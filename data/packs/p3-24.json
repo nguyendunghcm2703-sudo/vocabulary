@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-24",
+    "dot": 3,
+    "title_vi": "Nhà cửa, xã hội và mục tiêu",
+    "title_en": "Home, Society & Goals",
+    "words": [
+      "w-furniture",
+      "w-further",
+      "w-gallery",
+      "w-gap",
+      "w-gas",
+      "w-gate",
+      "w-general",
+      "w-gift",
+      "w-goal",
+      "w-god",
+      "w-gold",
+      "w-golf",
+      "w-government",
+      "w-grass",
+      "w-greet",
+      "w-ground",
+      "w-guest",
+      "w-guide",
+      "w-gun",
+      "w-guy"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-furniture",
+      "word": "furniture",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-24",
+      "sense": {
+        "vi": "đồ nội thất",
+        "def_en": "large objects such as chairs, tables, and beds that are used in a room"
+      },
+      "phrase": {
+        "en": "piece of furniture",
+        "vi": "món đồ nội thất"
+      },
+      "examples": [
+        {
+          "en": "We need some new furniture for the living room.",
+          "vi": "Chúng tôi cần một số đồ nội thất mới cho phòng khách."
+        },
+        {
+          "en": "The furniture in this room is quite old.",
+          "vi": "Đồ nội thất trong căn phòng này khá cũ."
+        }
+      ],
+      "distractors": [
+        "equipment",
+        "clothing",
+        "jewellery"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "furniture",
+      "topics": [
+        "p3-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-further",
+      "word": "further",
+      "pos": "adj./adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-24",
+      "sense": {
+        "vi": "thêm; xa hơn; hơn nữa",
+        "def_en": "additional or more advanced"
+      },
+      "phrase": {
+        "en": "further information",
+        "vi": "thông tin thêm"
+      },
+      "examples": [
+        {
+          "en": "Please contact us if you need further information.",
+          "vi": "Vui lòng liên hệ với chúng tôi nếu bạn cần thêm thông tin."
+        },
+        {
+          "en": "The school plans to offer further training next year.",
+          "vi": "Trường dự định cung cấp chương trình đào tạo bổ sung vào năm tới."
+        }
+      ],
+      "distractors": [
+        "previous",
+        "similar",
+        "usual"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "further",
+      "topics": [
+        "p3-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-gallery",
+      "word": "gallery",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-24",
+      "sense": {
+        "vi": "phòng trưng bày; phòng triển lãm",
+        "def_en": "a building or room where works of art are shown"
+      },
+      "phrase": {
+        "en": "art gallery",
+        "vi": "phòng trưng bày nghệ thuật"
+      },
+      "examples": [
+        {
+          "en": "We visited an art gallery during our trip.",
+          "vi": "Chúng tôi đã thăm một phòng trưng bày nghệ thuật trong chuyến đi."
+        },
+        {
+          "en": "The gallery has a new exhibition this month.",
+          "vi": "Phòng trưng bày có một cuộc triển lãm mới trong tháng này."
+        }
+      ],
+      "distractors": [
+        "stadium",
+        "factory",
+        "laboratory"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "gallery",
+      "topics": [
+        "p3-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-gap",
+      "word": "gap",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-24",
+      "sense": {
+        "vi": "khoảng trống; khoảng cách",
+        "def_en": "an empty space between two things or a difference between them"
+      },
+      "phrase": {
+        "en": "a gap between two things",
+        "vi": "khoảng cách giữa hai vật"
+      },
+      "examples": [
+        {
+          "en": "There is a small gap under the door.",
+          "vi": "Có một khe hở nhỏ bên dưới cánh cửa."
+        },
+        {
+          "en": "The course helps students understand the gap between theory and practice.",
+          "vi": "Khóa học giúp học viên hiểu khoảng cách giữa lý thuyết và thực hành."
+        }
+      ],
+      "distractors": [
+        "edge",
+        "surface",
+        "centre"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "gap",
+      "topics": [
+        "p3-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-gas",
+      "word": "gas",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-24",
+      "sense": {
+        "vi": "khí; nhiên liệu khí",
+        "def_en": "a substance like air that is neither a solid nor a liquid; gas is also used as a fuel"
+      },
+      "phrase": {
+        "en": "gas supply",
+        "vi": "nguồn cung cấp khí đốt"
+      },
+      "examples": [
+        {
+          "en": "The kitchen uses gas for cooking.",
+          "vi": "Nhà bếp sử dụng khí đốt để nấu ăn."
+        },
+        {
+          "en": "Some gases cannot be seen or smelled.",
+          "vi": "Một số loại khí không thể nhìn thấy hoặc ngửi thấy."
+        }
+      ],
+      "distractors": [
+        "metal",
+        "wood",
+        "stone"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "gas",
+      "topics": [
+        "p3-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-gate",
+      "word": "gate",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-24",
+      "sense": {
+        "vi": "cổng; cửa ra vào",
+        "def_en": "a door or barrier at the entrance to a place"
+      },
+      "phrase": {
+        "en": "airport gate",
+        "vi": "cửa ra máy bay"
+      },
+      "examples": [
+        {
+          "en": "Our flight leaves from gate twelve.",
+          "vi": "Chuyến bay của chúng tôi khởi hành từ cửa số mười hai."
+        },
+        {
+          "en": "Please close the garden gate behind you.",
+          "vi": "Vui lòng đóng cổng vườn sau khi đi qua."
+        }
+      ],
+      "distractors": [
+        "entrance",
+        "door",
+        "barrier"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "gate",
+      "topics": [
+        "p3-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-general",
+      "word": "general",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-24",
+      "sense": {
+        "vi": "chung; tổng quát; phổ biến",
+        "def_en": "relating to most people or things rather than one particular case"
+      },
+      "phrase": {
+        "en": "in general",
+        "vi": "nói chung"
+      },
+      "examples": [
+        {
+          "en": "In general, the service here is very good.",
+          "vi": "Nói chung, dịch vụ ở đây rất tốt."
+        },
+        {
+          "en": "The report gives general information about the project.",
+          "vi": "Báo cáo cung cấp thông tin tổng quát về dự án."
+        }
+      ],
+      "distractors": [
+        "specific",
+        "private",
+        "exact"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "general",
+      "topics": [
+        "p3-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-gift",
+      "word": "gift",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-24",
+      "sense": {
+        "vi": "món quà; tài năng thiên bẩm",
+        "def_en": "something that you give to someone, or a natural ability"
+      },
+      "phrase": {
+        "en": "birthday gift",
+        "vi": "quà sinh nhật"
+      },
+      "examples": [
+        {
+          "en": "She gave her brother a book as a birthday gift.",
+          "vi": "Cô ấy tặng em trai một quyển sách làm quà sinh nhật."
+        },
+        {
+          "en": "He has a gift for learning languages.",
+          "vi": "Anh ấy có năng khiếu học ngôn ngữ."
+        }
+      ],
+      "distractors": [
+        "bill",
+        "ticket",
+        "receipt"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "gift",
+      "topics": [
+        "p3-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-goal",
+      "word": "goal",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-24",
+      "sense": {
+        "vi": "mục tiêu; bàn thắng",
+        "def_en": "something you want to achieve, or a point scored in a game"
+      },
+      "phrase": {
+        "en": "achieve a goal",
+        "vi": "đạt được mục tiêu"
+      },
+      "examples": [
+        {
+          "en": "My main goal is to speak English more confidently.",
+          "vi": "Mục tiêu chính của tôi là nói tiếng Anh tự tin hơn."
+        },
+        {
+          "en": "The team scored a goal in the final minutes.",
+          "vi": "Đội bóng ghi bàn trong những phút cuối."
+        }
+      ],
+      "distractors": [
+        "rule",
+        "prize",
+        "team"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "goal",
+      "topics": [
+        "p3-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-god",
+      "word": "god",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-24",
+      "sense": {
+        "vi": "thần; vị thần",
+        "def_en": "a being or spirit that people believe has special powers"
+      },
+      "phrase": {
+        "en": "believe in God",
+        "vi": "tin vào Thượng đế"
+      },
+      "examples": [
+        {
+          "en": "The story describes a god from ancient times.",
+          "vi": "Câu chuyện mô tả một vị thần thời cổ đại."
+        },
+        {
+          "en": "Different cultures have different ideas about gods.",
+          "vi": "Các nền văn hóa khác nhau có những quan niệm khác nhau về thần linh."
+        }
+      ],
+      "distractors": [
+        "king",
+        "hero",
+        "leader"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "god",
+      "topics": [
+        "p3-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-gold",
+      "word": "gold",
+      "pos": "n./adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-24",
+      "sense": {
+        "vi": "vàng",
+        "def_en": "a valuable yellow metal used for jewellery and coins"
+      },
+      "phrase": {
+        "en": "gold ring",
+        "vi": "nhẫn vàng"
+      },
+      "examples": [
+        {
+          "en": "The necklace is made of gold.",
+          "vi": "Chiếc vòng cổ được làm bằng vàng."
+        },
+        {
+          "en": "Gold has been valued for thousands of years.",
+          "vi": "Vàng đã được coi trọng trong hàng nghìn năm."
+        }
+      ],
+      "distractors": [
+        "silver",
+        "iron",
+        "copper"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "gold",
+      "topics": [
+        "p3-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-golf",
+      "word": "golf",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-24",
+      "sense": {
+        "vi": "môn gôn; môn đánh gôn",
+        "def_en": "a game in which players hit a small ball into holes using clubs"
+      },
+      "phrase": {
+        "en": "play golf",
+        "vi": "chơi gôn"
+      },
+      "examples": [
+        {
+          "en": "My parents sometimes play golf at weekends.",
+          "vi": "Bố mẹ tôi thỉnh thoảng chơi gôn vào cuối tuần."
+        },
+        {
+          "en": "Golf requires patience and concentration.",
+          "vi": "Môn gôn đòi hỏi sự kiên nhẫn và tập trung."
+        }
+      ],
+      "distractors": [
+        "tennis",
+        "cycling",
+        "boxing"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "golf",
+      "topics": [
+        "p3-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-government",
+      "word": "government",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-24",
+      "sense": {
+        "vi": "chính phủ",
+        "def_en": "the group of people who control and make decisions for a country"
+      },
+      "phrase": {
+        "en": "local government",
+        "vi": "chính quyền địa phương"
+      },
+      "examples": [
+        {
+          "en": "The government announced a new education plan.",
+          "vi": "Chính phủ công bố một kế hoạch giáo dục mới."
+        },
+        {
+          "en": "Local government is responsible for these roads.",
+          "vi": "Chính quyền địa phương chịu trách nhiệm về những con đường này."
+        }
+      ],
+      "distractors": [
+        "community",
+        "company",
+        "audience"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "government",
+      "topics": [
+        "p3-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-grass",
+      "word": "grass",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-24",
+      "sense": {
+        "vi": "cỏ",
+        "def_en": "a common short green plant that covers the ground"
+      },
+      "phrase": {
+        "en": "cut the grass",
+        "vi": "cắt cỏ"
+      },
+      "examples": [
+        {
+          "en": "The children sat on the grass in the park.",
+          "vi": "Bọn trẻ ngồi trên bãi cỏ trong công viên."
+        },
+        {
+          "en": "The grass grows quickly after the rain.",
+          "vi": "Cỏ phát triển nhanh sau cơn mưa."
+        }
+      ],
+      "distractors": [
+        "leaf",
+        "root",
+        "branch"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "grass",
+      "topics": [
+        "p3-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-greet",
+      "word": "greet",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-24",
+      "sense": {
+        "vi": "chào hỏi",
+        "def_en": "to say hello to someone or welcome them"
+      },
+      "phrase": {
+        "en": "greet a visitor",
+        "vi": "chào đón khách"
+      },
+      "examples": [
+        {
+          "en": "The manager stood at the door to greet the guests.",
+          "vi": "Người quản lý đứng ở cửa để chào đón khách."
+        },
+        {
+          "en": "She greeted her neighbours with a friendly smile.",
+          "vi": "Cô ấy chào hàng xóm một cách thân thiện."
+        }
+      ],
+      "distractors": [
+        "invite",
+        "follow",
+        "introduce"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "greet",
+      "topics": [
+        "p3-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ground",
+      "word": "ground",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-24",
+      "sense": {
+        "vi": "mặt đất; nền đất",
+        "def_en": "the surface of the earth"
+      },
+      "phrase": {
+        "en": "on the ground",
+        "vi": "trên mặt đất"
+      },
+      "examples": [
+        {
+          "en": "The children left their bags on the ground.",
+          "vi": "Bọn trẻ để túi trên mặt đất."
+        },
+        {
+          "en": "The ground was wet after the heavy rain.",
+          "vi": "Mặt đất ướt sau trận mưa lớn."
+        }
+      ],
+      "distractors": [
+        "sky",
+        "ceiling",
+        "cloud"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "ground",
+      "topics": [
+        "p3-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-guest",
+      "word": "guest",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-24",
+      "sense": {
+        "vi": "khách; vị khách",
+        "def_en": "a person who is invited to visit or stay somewhere"
+      },
+      "phrase": {
+        "en": "welcome a guest",
+        "vi": "chào đón khách"
+      },
+      "examples": [
+        {
+          "en": "We have a guest staying with us this weekend.",
+          "vi": "Cuối tuần này chúng tôi có khách ở lại nhà."
+        },
+        {
+          "en": "Each guest received a name card.",
+          "vi": "Mỗi vị khách nhận được một tấm thẻ tên."
+        }
+      ],
+      "distractors": [
+        "host",
+        "owner",
+        "neighbour"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "guest",
+      "topics": [
+        "p3-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-guide",
+      "word": "guide",
+      "pos": "n./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-24",
+      "sense": {
+        "vi": "hướng dẫn viên; sách hướng dẫn",
+        "def_en": "a person or book that gives information or directions"
+      },
+      "phrase": {
+        "en": "tour guide",
+        "vi": "hướng dẫn viên du lịch"
+      },
+      "examples": [
+        {
+          "en": "Our tour guide showed us around the old town.",
+          "vi": "Hướng dẫn viên đưa chúng tôi tham quan khu phố cổ."
+        },
+        {
+          "en": "This guide explains how the museum is organised.",
+          "vi": "Cuốn hướng dẫn này giải thích cách bảo tàng được sắp xếp."
+        }
+      ],
+      "distractors": [
+        "instructor",
+        "leader",
+        "manual"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "guide",
+      "topics": [
+        "p3-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-gun",
+      "word": "gun",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-24",
+      "sense": {
+        "vi": "súng",
+        "def_en": "a weapon that fires bullets"
+      },
+      "phrase": {
+        "en": "an old gun in a museum",
+        "vi": "một khẩu súng cổ trong bảo tàng"
+      },
+      "examples": [
+        {
+          "en": "The museum displayed an old gun from its historical collection.",
+          "vi": "Bảo tàng trưng bày một khẩu súng cũ trong bộ sưu tập lịch sử."
+        },
+        {
+          "en": "The report discussed laws about gun ownership.",
+          "vi": "Báo cáo thảo luận về luật sở hữu súng."
+        }
+      ],
+      "distractors": [
+        "tool",
+        "instrument",
+        "machine"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "gun",
+      "topics": [
+        "p3-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-guy",
+      "word": "guy",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-24",
+      "sense": {
+        "vi": "anh chàng; người đàn ông (thân mật)",
+        "def_en": "an informal word for a man or person"
+      },
+      "phrase": {
+        "en": "that guy",
+        "vi": "anh chàng đó"
+      },
+      "examples": [
+        {
+          "en": "I met a friendly guy at the conference.",
+          "vi": "Tôi gặp một anh chàng thân thiện tại hội nghị."
+        },
+        {
+          "en": "Who is that guy talking to Anna?",
+          "vi": "Người đang nói chuyện với Anna là ai vậy?"
+        }
+      ],
+      "distractors": [
+        "lady",
+        "child",
+        "crowd"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "guy",
+      "topics": [
+        "p3-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

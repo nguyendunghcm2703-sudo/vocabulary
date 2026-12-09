@@ -1,0 +1,770 @@
+{
+  "pack": {
+    "id": "p5-33",
+    "dot": 5,
+    "title_vi": "Từ đa nghĩa trong giao tiếp",
+    "title_en": "Words with multiple meanings",
+    "words": [
+      "w-bank-river",
+      "w-bear-deal-with",
+      "w-can2",
+      "w-close2",
+      "w-kind-caring",
+      "w-last1-taking-time",
+      "w-lie1",
+      "w-light-not-heavy",
+      "w-like-similar",
+      "w-live2",
+      "w-mine-hole-in-the-ground",
+      "w-race-of-people",
+      "w-rest-sleep-relax",
+      "w-ring2",
+      "w-rock-stone",
+      "w-second1-unit-of-time",
+      "w-stick-push-into-attach",
+      "w-wind2"
+    ],
+    "theme": {
+      "h": 290,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-bank-river",
+      "word": "bank (river)",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-33",
+      "sense": {
+        "vi": "bờ sông",
+        "def_en": "the land along the side of a river"
+      },
+      "phrase": {
+        "en": "on the river bank",
+        "vi": "ở bên bờ sông"
+      },
+      "examples": [
+        {
+          "en": "We sat on the river bank and watched the boats pass.",
+          "vi": "Chúng tôi ngồi bên bờ sông và ngắm những con thuyền đi qua."
+        },
+        {
+          "en": "Tall trees grow along both banks of the river.",
+          "vi": "Những cây cao mọc dọc hai bờ sông."
+        }
+      ],
+      "distractors": [
+        "bridge",
+        "island",
+        "waterfall"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "bank-river",
+      "topics": [
+        "p5-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bear-deal-with",
+      "word": "bear (deal with)",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-33",
+      "sense": {
+        "vi": "chịu đựng; đối mặt với",
+        "def_en": "to accept or deal with something difficult or unpleasant"
+      },
+      "phrase": {
+        "en": "bear the responsibility",
+        "vi": "gánh vác trách nhiệm"
+      },
+      "examples": [
+        {
+          "en": "She had to bear the responsibility for the final decision.",
+          "vi": "Cô ấy phải gánh vác trách nhiệm cho quyết định cuối cùng."
+        },
+        {
+          "en": "I can't bear the thought of leaving my friends behind.",
+          "vi": "Tôi không thể chịu nổi ý nghĩ phải bỏ lại bạn bè."
+        }
+      ],
+      "distractors": [
+        "avoid",
+        "escape",
+        "ignore"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "bear-deal-with",
+      "topics": [
+        "p5-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-can2",
+      "word": "can",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 5,
+      "pack": "p5-33",
+      "sense": {
+        "vi": "lon; hộp kim loại",
+        "def_en": "a metal container, usually cylindrical, for food or drink"
+      },
+      "phrase": {
+        "en": "a can of beans",
+        "vi": "một hộp đậu"
+      },
+      "examples": [
+        {
+          "en": "He opened a can of beans for lunch.",
+          "vi": "Anh ấy mở một hộp đậu cho bữa trưa."
+        },
+        {
+          "en": "Please put the empty can in the recycling bin.",
+          "vi": "Hãy bỏ chiếc lon rỗng vào thùng tái chế."
+        }
+      ],
+      "distractors": [
+        "jar",
+        "bowl",
+        "plate"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "can",
+      "topics": [
+        "p5-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-close2",
+      "word": "close",
+      "pos": "adj./adv.",
+      "level": "A2",
+      "dot": 5,
+      "pack": "p5-33",
+      "sense": {
+        "vi": "gần; thân thiết",
+        "def_en": "near in space or time; having a strong relationship"
+      },
+      "phrase": {
+        "en": "a close friend",
+        "vi": "một người bạn thân"
+      },
+      "examples": [
+        {
+          "en": "She is a close friend of my family.",
+          "vi": "Cô ấy là một người bạn thân của gia đình tôi."
+        },
+        {
+          "en": "The hotel is close to the railway station.",
+          "vi": "Khách sạn ở gần ga đường sắt."
+        },
+        {
+          "en": "Please stand close to the entrance.",
+          "vi": "Vui lòng đứng gần lối vào."
+        }
+      ],
+      "distractors": [
+        "distant",
+        "separate",
+        "remote"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "close",
+      "topics": [
+        "p5-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-kind-caring",
+      "word": "kind (caring)",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-33",
+      "sense": {
+        "vi": "tốt bụng; tử tế",
+        "def_en": "caring about other people and wanting to help them"
+      },
+      "phrase": {
+        "en": "a kind person",
+        "vi": "một người tốt bụng"
+      },
+      "examples": [
+        {
+          "en": "It was kind of you to help carry the bags.",
+          "vi": "Bạn thật tử tế khi giúp mang những chiếc túi."
+        },
+        {
+          "en": "Our new neighbour is always kind to the children.",
+          "vi": "Người hàng xóm mới của chúng tôi luôn tử tế với bọn trẻ."
+        }
+      ],
+      "distractors": [
+        "selfish",
+        "rude",
+        "careless"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "kind-caring",
+      "topics": [
+        "p5-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-last1-taking-time",
+      "word": "last",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 5,
+      "pack": "p5-33",
+      "sense": {
+        "vi": "kéo dài; tồn tại",
+        "def_en": "to continue for a particular period of time"
+      },
+      "phrase": {
+        "en": "last for an hour",
+        "vi": "kéo dài một giờ"
+      },
+      "examples": [
+        {
+          "en": "The meeting lasted for nearly two hours.",
+          "vi": "Cuộc họp kéo dài gần hai giờ."
+        },
+        {
+          "en": "These batteries should last several months.",
+          "vi": "Những viên pin này có thể dùng được vài tháng."
+        }
+      ],
+      "distractors": [
+        "finish",
+        "begin",
+        "pause"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "last",
+      "topics": [
+        "p5-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lie1",
+      "word": "lie",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 5,
+      "pack": "p5-33",
+      "sense": {
+        "vi": "nằm; ở tư thế nằm",
+        "def_en": "to be in a flat position on a surface"
+      },
+      "phrase": {
+        "en": "lie on the sofa",
+        "vi": "nằm trên ghế sofa"
+      },
+      "examples": [
+        {
+          "en": "I like to lie on the grass and look at the clouds.",
+          "vi": "Tôi thích nằm trên cỏ và ngắm những đám mây."
+        },
+        {
+          "en": "The village lies in a beautiful valley.",
+          "vi": "Ngôi làng nằm trong một thung lũng tuyệt đẹp."
+        }
+      ],
+      "distractors": [
+        "stand",
+        "kneel",
+        "climb"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "lie",
+      "topics": [
+        "p5-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-light-not-heavy",
+      "word": "light (not heavy)",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 5,
+      "pack": "p5-33",
+      "sense": {
+        "vi": "nhẹ; không nặng",
+        "def_en": "weighing little; easy to lift or carry"
+      },
+      "phrase": {
+        "en": "a light bag",
+        "vi": "một chiếc túi nhẹ"
+      },
+      "examples": [
+        {
+          "en": "I packed a light bag for the short trip.",
+          "vi": "Tôi chuẩn bị một chiếc túi nhẹ cho chuyến đi ngắn."
+        },
+        {
+          "en": "This laptop is light enough to carry every day.",
+          "vi": "Chiếc máy tính xách tay này đủ nhẹ để mang theo mỗi ngày."
+        }
+      ],
+      "distractors": [
+        "heavy",
+        "thick",
+        "solid"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "light-not-heavy",
+      "topics": [
+        "p5-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-like-similar",
+      "word": "like (similar)",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 5,
+      "pack": "p5-33",
+      "sense": {
+        "vi": "giống như; tương tự",
+        "def_en": "similar to someone or something"
+      },
+      "phrase": {
+        "en": "something like this",
+        "vi": "một thứ tương tự như thế này"
+      },
+      "examples": [
+        {
+          "en": "I've never heard a story like that before.",
+          "vi": "Tôi chưa từng nghe một câu chuyện như vậy trước đây."
+        },
+        {
+          "en": "Her voice sounds like her mother's.",
+          "vi": "Giọng cô ấy nghe giống giọng mẹ."
+        }
+      ],
+      "distractors": [
+        "unlike",
+        "against",
+        "except"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "like-similar",
+      "topics": [
+        "p5-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-live2",
+      "word": "live",
+      "pos": "adj./adv.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-33",
+      "sense": {
+        "vi": "trực tiếp; phát trực tiếp",
+        "def_en": "broadcast while an event is actually happening, not recorded earlier"
+      },
+      "phrase": {
+        "en": "a live broadcast",
+        "vi": "chương trình phát sóng trực tiếp"
+      },
+      "examples": [
+        {
+          "en": "The final will be shown in a live broadcast tonight.",
+          "vi": "Trận chung kết sẽ được phát sóng trực tiếp tối nay."
+        },
+        {
+          "en": "We watched a live performance from the city theatre.",
+          "vi": "Chúng tôi xem một buổi biểu diễn trực tiếp từ nhà hát thành phố."
+        },
+        {
+          "en": "The band will perform live tonight.",
+          "vi": "Ban nhạc sẽ biểu diễn trực tiếp tối nay."
+        }
+      ],
+      "distractors": [
+        "recorded",
+        "printed",
+        "silent"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "live",
+      "topics": [
+        "p5-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mine-hole-in-the-ground",
+      "word": "mine (hole in the ground)",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-33",
+      "sense": {
+        "vi": "mỏ; hầm mỏ",
+        "def_en": "a deep hole or system of tunnels under the ground where minerals are taken out"
+      },
+      "phrase": {
+        "en": "a coal mine",
+        "vi": "mỏ than"
+      },
+      "examples": [
+        {
+          "en": "The old coal mine is now a museum.",
+          "vi": "Mỏ than cũ hiện nay là một bảo tàng."
+        },
+        {
+          "en": "Many people in the town once worked in the mine.",
+          "vi": "Trước đây, nhiều người trong thị trấn từng làm việc ở mỏ."
+        }
+      ],
+      "distractors": [
+        "factory",
+        "warehouse",
+        "harbour"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "mine-hole-in-the-ground",
+      "topics": [
+        "p5-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-race-of-people",
+      "word": "race (of people)",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-33",
+      "sense": {
+        "vi": "chủng tộc; nhóm người được phân loại theo những đặc điểm ngoại hình hoặc nguồn gốc",
+        "def_en": "a social group of people who share or are perceived to share certain physical traits or ancestry"
+      },
+      "phrase": {
+        "en": "racial equality",
+        "vi": "bình đẳng giữa các chủng tộc"
+      },
+      "examples": [
+        {
+          "en": "The course examines how ideas about race have changed over time.",
+          "vi": "Khóa học xem xét cách quan niệm về chủng tộc đã thay đổi theo thời gian."
+        },
+        {
+          "en": "The law protects people from discrimination based on race.",
+          "vi": "Luật pháp bảo vệ mọi người khỏi sự phân biệt đối xử dựa trên chủng tộc."
+        }
+      ],
+      "distractors": [
+        "profession",
+        "generation",
+        "language"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "race-of-people",
+      "topics": [
+        "p5-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rest-sleep-relax",
+      "word": "rest (sleep/relax)",
+      "pos": "n./v.",
+      "level": "A2",
+      "dot": 5,
+      "pack": "p5-33",
+      "sense": {
+        "vi": "sự nghỉ ngơi; giấc nghỉ",
+        "def_en": "a period of relaxing or sleeping, especially after activity"
+      },
+      "phrase": {
+        "en": "have a rest",
+        "vi": "nghỉ ngơi"
+      },
+      "examples": [
+        {
+          "en": "You should have a rest after such a long journey.",
+          "vi": "Bạn nên nghỉ ngơi sau một hành trình dài như vậy."
+        },
+        {
+          "en": "A short rest helped her feel ready to continue.",
+          "vi": "Một khoảng nghỉ ngắn giúp cô ấy sẵn sàng tiếp tục."
+        },
+        {
+          "en": "You should rest after a long journey.",
+          "vi": "Bạn nên nghỉ ngơi sau một chuyến đi dài."
+        }
+      ],
+      "distractors": [
+        "effort",
+        "exercise",
+        "journey"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "rest-sleep-relax",
+      "topics": [
+        "p5-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ring2",
+      "word": "ring",
+      "pos": "v./n.",
+      "level": "A2",
+      "dot": 5,
+      "pack": "p5-33",
+      "sense": {
+        "vi": "reo; rung chuông",
+        "def_en": "to make a clear sound, or to cause a bell or telephone to make this sound"
+      },
+      "phrase": {
+        "en": "ring the bell",
+        "vi": "rung chuông"
+      },
+      "examples": [
+        {
+          "en": "Please ring the bell when you arrive.",
+          "vi": "Vui lòng bấm chuông khi bạn đến."
+        },
+        {
+          "en": "My phone rang during the meeting.",
+          "vi": "Điện thoại của tôi reo trong cuộc họp."
+        },
+        {
+          "en": "I heard a ring from the front door.",
+          "vi": "Tôi nghe thấy tiếng chuông ở cửa trước."
+        }
+      ],
+      "distractors": [
+        "whistle",
+        "knock",
+        "shout"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "ring",
+      "topics": [
+        "p5-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rock-stone",
+      "word": "rock (stone)",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 5,
+      "pack": "p5-33",
+      "sense": {
+        "vi": "đá; tảng đá",
+        "def_en": "a hard piece of stone"
+      },
+      "phrase": {
+        "en": "a large rock",
+        "vi": "một tảng đá lớn"
+      },
+      "examples": [
+        {
+          "en": "They sat on a rock beside the river.",
+          "vi": "Họ ngồi trên một tảng đá bên bờ sông."
+        },
+        {
+          "en": "The path was covered with small rocks.",
+          "vi": "Con đường phủ đầy những viên đá nhỏ."
+        }
+      ],
+      "distractors": [
+        "sand",
+        "soil",
+        "wood"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "rock-stone",
+      "topics": [
+        "p5-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-second1-unit-of-time",
+      "word": "second",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 5,
+      "pack": "p5-33",
+      "sense": {
+        "vi": "giây",
+        "def_en": "a unit of time equal to one sixtieth of a minute"
+      },
+      "phrase": {
+        "en": "wait a second",
+        "vi": "đợi một giây"
+      },
+      "examples": [
+        {
+          "en": "The light travels a long distance in one second.",
+          "vi": "Ánh sáng đi được một quãng đường dài trong một giây."
+        },
+        {
+          "en": "Please give me a second to check.",
+          "vi": "Vui lòng đợi tôi một giây để kiểm tra."
+        }
+      ],
+      "distractors": [
+        "minute",
+        "hour",
+        "moment"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "second",
+      "topics": [
+        "p5-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-stick-push-into-attach",
+      "word": "stick (push into/attach)",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-33",
+      "sense": {
+        "vi": "dán; gắn; cắm",
+        "def_en": "to push something into or attach something to a surface"
+      },
+      "phrase": {
+        "en": "stick a note on the fridge",
+        "vi": "dán một tờ ghi chú lên tủ lạnh"
+      },
+      "examples": [
+        {
+          "en": "I used tape to stick the photo on the wall.",
+          "vi": "Tôi dùng băng dính để dán bức ảnh lên tường."
+        },
+        {
+          "en": "Stick the label to the front of the box.",
+          "vi": "Dán nhãn vào mặt trước của chiếc hộp."
+        }
+      ],
+      "distractors": [
+        "remove",
+        "fold",
+        "shake"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "stick-push-into-attach",
+      "topics": [
+        "p5-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wind2",
+      "word": "wind",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-33",
+      "sense": {
+        "vi": "quấn; cuộn; uốn quanh",
+        "def_en": "to wrap or twist something around itself or another object"
+      },
+      "phrase": {
+        "en": "wind the cable around the hook",
+        "vi": "quấn dây cáp quanh cái móc"
+      },
+      "examples": [
+        {
+          "en": "She carefully wound the thread around the spool.",
+          "vi": "Cô ấy cẩn thận cuộn sợi chỉ quanh ống."
+        },
+        {
+          "en": "Wind the scarf around your neck if it feels cold.",
+          "vi": "Quấn khăn quanh cổ nếu bạn cảm thấy lạnh."
+        }
+      ],
+      "distractors": [
+        "stretch",
+        "untie",
+        "drop"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "wind",
+      "topics": [
+        "p5-33"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

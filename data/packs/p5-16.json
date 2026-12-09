@@ -1,0 +1,860 @@
+{
+  "pack": {
+    "id": "p5-16",
+    "dot": 5,
+    "title_vi": "Tư duy, thay đổi và đánh giá",
+    "title_en": "Thinking, change & evaluation",
+    "words": [
+      "w-master",
+      "w-mineral",
+      "w-minimum",
+      "w-minor",
+      "w-minority",
+      "w-mission",
+      "w-mixed",
+      "w-modify",
+      "w-monitor",
+      "w-moral",
+      "w-motor",
+      "w-mount",
+      "w-multiple",
+      "w-multiply",
+      "w-mysterious",
+      "w-neat",
+      "w-nevertheless",
+      "w-notion",
+      "w-numerous",
+      "w-objective"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "🧭"
+    }
+  },
+  "words": [
+    {
+      "id": "w-master",
+      "word": "master",
+      "pos": "n./v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-16",
+      "sense": {
+        "vi": "chuyên gia; người rất giỏi trong lĩnh vực nào đó",
+        "def_en": "a person who is very skilled at a particular activity or subject"
+      },
+      "phrase": {
+        "en": "a master of design",
+        "vi": "một chuyên gia thiết kế"
+      },
+      "examples": [
+        {
+          "en": "She is a master of clear and simple communication.",
+          "vi": "Cô ấy là người rất giỏi trong việc giao tiếp rõ ràng và đơn giản."
+        },
+        {
+          "en": "The course is taught by a master of the subject.",
+          "vi": "Khóa học được giảng dạy bởi một chuyên gia trong lĩnh vực này."
+        },
+        {
+          "en": "It takes time to master a new skill.",
+          "vi": "Cần thời gian để thành thạo một kỹ năng mới."
+        }
+      ],
+      "distractors": [
+        "beginner",
+        "assistant",
+        "visitor"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "master",
+      "topics": [
+        "p5-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mineral",
+      "word": "mineral",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-16",
+      "sense": {
+        "vi": "khoáng chất; chất vô cơ tự nhiên",
+        "def_en": "a natural substance found in the earth, often used in industry or needed by the body"
+      },
+      "phrase": {
+        "en": "rich in minerals",
+        "vi": "giàu khoáng chất"
+      },
+      "examples": [
+        {
+          "en": "This region is known for its valuable minerals.",
+          "vi": "Vùng này nổi tiếng với các khoáng sản có giá trị."
+        },
+        {
+          "en": "Some foods contain minerals that help the body function well.",
+          "vi": "Một số thực phẩm chứa khoáng chất giúp cơ thể hoạt động tốt."
+        }
+      ],
+      "distractors": [
+        "fabric",
+        "plastic",
+        "device"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "mineral",
+      "topics": [
+        "p5-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-minimum",
+      "word": "minimum",
+      "pos": "adj./n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-16",
+      "sense": {
+        "vi": "mức tối thiểu; thấp nhất",
+        "def_en": "the smallest amount or number that is possible or allowed"
+      },
+      "phrase": {
+        "en": "the minimum age",
+        "vi": "độ tuổi tối thiểu"
+      },
+      "examples": [
+        {
+          "en": "The minimum age for joining the course is sixteen.",
+          "vi": "Độ tuổi tối thiểu để tham gia khóa học là mười sáu."
+        },
+        {
+          "en": "We need a minimum of three people to run the activity.",
+          "vi": "Chúng ta cần ít nhất ba người để tổ chức hoạt động."
+        },
+        {
+          "en": "The minimum age for the course is sixteen.",
+          "vi": "Độ tuổi tối thiểu để tham gia khóa học là mười sáu."
+        }
+      ],
+      "distractors": [
+        "maximum",
+        "average",
+        "majority"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "minimum",
+      "topics": [
+        "p5-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-minor",
+      "word": "minor",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-16",
+      "sense": {
+        "vi": "nhỏ; không quan trọng; thứ yếu",
+        "def_en": "small or not very important when compared with others"
+      },
+      "phrase": {
+        "en": "a minor problem",
+        "vi": "một vấn đề nhỏ"
+      },
+      "examples": [
+        {
+          "en": "There was a minor delay, but the event started on time.",
+          "vi": "Có một chút chậm trễ, nhưng sự kiện vẫn bắt đầu đúng giờ."
+        },
+        {
+          "en": "The changes are minor and should not affect the final result.",
+          "vi": "Những thay đổi này không đáng kể và sẽ không ảnh hưởng đến kết quả cuối cùng."
+        }
+      ],
+      "distractors": [
+        "major",
+        "serious",
+        "central"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "minor",
+      "topics": [
+        "p5-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-minority",
+      "word": "minority",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-16",
+      "sense": {
+        "vi": "thiểu số; nhóm ít người hơn",
+        "def_en": "a smaller part of a group, especially when compared with the majority"
+      },
+      "phrase": {
+        "en": "a small minority",
+        "vi": "một nhóm thiểu số nhỏ"
+      },
+      "examples": [
+        {
+          "en": "Only a minority of members disagreed with the decision.",
+          "vi": "Chỉ một thiểu số thành viên không đồng ý với quyết định."
+        },
+        {
+          "en": "The survey included people from several minority groups.",
+          "vi": "Cuộc khảo sát bao gồm những người thuộc một số nhóm thiểu số."
+        }
+      ],
+      "distractors": [
+        "majority",
+        "population",
+        "audience"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "minority",
+      "topics": [
+        "p5-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mission",
+      "word": "mission",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-16",
+      "sense": {
+        "vi": "nhiệm vụ; sứ mệnh; chuyến công tác",
+        "def_en": "an important task or purpose, sometimes involving travel"
+      },
+      "phrase": {
+        "en": "a research mission",
+        "vi": "một nhiệm vụ nghiên cứu"
+      },
+      "examples": [
+        {
+          "en": "The team was sent on a mission to collect information.",
+          "vi": "Nhóm được cử đi thực hiện nhiệm vụ thu thập thông tin."
+        },
+        {
+          "en": "Their mission is to make education available to more children.",
+          "vi": "Sứ mệnh của họ là giúp nhiều trẻ em tiếp cận giáo dục hơn."
+        }
+      ],
+      "distractors": [
+        "holiday",
+        "accident",
+        "routine"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "mission",
+      "topics": [
+        "p5-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mixed",
+      "word": "mixed",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-16",
+      "sense": {
+        "vi": "pha trộn; kết hợp nhiều loại",
+        "def_en": "consisting of different things or types"
+      },
+      "phrase": {
+        "en": "a mixed response",
+        "vi": "phản hồi trái chiều"
+      },
+      "examples": [
+        {
+          "en": "The announcement received a mixed response from the public.",
+          "vi": "Thông báo nhận được nhiều phản hồi trái chiều từ công chúng."
+        },
+        {
+          "en": "We have a mixed group of beginners and experienced learners.",
+          "vi": "Nhóm chúng tôi gồm cả người mới bắt đầu và người học có kinh nghiệm."
+        }
+      ],
+      "distractors": [
+        "uniform",
+        "single",
+        "identical"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "mixed",
+      "topics": [
+        "p5-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-modify",
+      "word": "modify",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-16",
+      "sense": {
+        "vi": "điều chỉnh; sửa đổi",
+        "def_en": "to change something slightly, usually to improve it or make it more suitable"
+      },
+      "phrase": {
+        "en": "modify a plan",
+        "vi": "điều chỉnh kế hoạch"
+      },
+      "examples": [
+        {
+          "en": "We may need to modify the schedule because of the weather.",
+          "vi": "Chúng ta có thể cần điều chỉnh lịch trình vì thời tiết."
+        },
+        {
+          "en": "The software allows users to modify their settings.",
+          "vi": "Phần mềm cho phép người dùng thay đổi các cài đặt."
+        }
+      ],
+      "distractors": [
+        "preserve",
+        "repeat",
+        "ignore"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "modify",
+      "topics": [
+        "p5-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-monitor",
+      "word": "monitor",
+      "pos": "n./v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-16",
+      "sense": {
+        "vi": "theo dõi; giám sát",
+        "def_en": "to watch and check a situation or process over a period of time"
+      },
+      "phrase": {
+        "en": "monitor progress",
+        "vi": "theo dõi tiến độ"
+      },
+      "examples": [
+        {
+          "en": "Teachers monitor students' progress throughout the course.",
+          "vi": "Giáo viên theo dõi tiến độ của học sinh trong suốt khóa học."
+        },
+        {
+          "en": "The team will monitor the results over the next few months.",
+          "vi": "Nhóm sẽ theo dõi kết quả trong vài tháng tới."
+        },
+        {
+          "en": "The nurse checked the heart monitor.",
+          "vi": "Y tá kiểm tra màn hình theo dõi tim."
+        }
+      ],
+      "distractors": [
+        "forget",
+        "interrupt",
+        "predict"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "monitor",
+      "topics": [
+        "p5-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-moral",
+      "word": "moral",
+      "pos": "adj./n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-16",
+      "sense": {
+        "vi": "đạo đức; liên quan đến đúng sai",
+        "def_en": "relating to principles of right and wrong behaviour"
+      },
+      "phrase": {
+        "en": "moral values",
+        "vi": "các giá trị đạo đức"
+      },
+      "examples": [
+        {
+          "en": "The discussion raised some important moral questions.",
+          "vi": "Cuộc thảo luận đặt ra một số câu hỏi quan trọng về đạo đức."
+        },
+        {
+          "en": "People may have different moral opinions about the issue.",
+          "vi": "Mọi người có thể có những quan điểm đạo đức khác nhau về vấn đề này."
+        },
+        {
+          "en": "The story has a clear moral.",
+          "vi": "Câu chuyện có một bài học đạo đức rõ ràng."
+        }
+      ],
+      "distractors": [
+        "physical",
+        "financial",
+        "technical"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "moral",
+      "topics": [
+        "p5-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-motor",
+      "word": "motor",
+      "pos": "n./adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-16",
+      "sense": {
+        "vi": "động cơ; mô-tơ",
+        "def_en": "a machine that uses energy to produce movement"
+      },
+      "phrase": {
+        "en": "an electric motor",
+        "vi": "động cơ điện"
+      },
+      "examples": [
+        {
+          "en": "The motor makes a strange noise when the machine starts.",
+          "vi": "Động cơ phát ra tiếng lạ khi máy khởi động."
+        },
+        {
+          "en": "An electric motor powers the small fan.",
+          "vi": "Một động cơ điện vận hành chiếc quạt nhỏ."
+        },
+        {
+          "en": "The motor industry employs many people.",
+          "vi": "Ngành công nghiệp ô tô sử dụng nhiều lao động."
+        }
+      ],
+      "distractors": [
+        "battery",
+        "screen",
+        "cable"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "motor",
+      "topics": [
+        "p5-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mount",
+      "word": "mount",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-16",
+      "sense": {
+        "vi": "lắp đặt; gắn lên; tổ chức",
+        "def_en": "to place or fix something in position, or arrange an event"
+      },
+      "phrase": {
+        "en": "mount a camera",
+        "vi": "lắp một chiếc camera"
+      },
+      "examples": [
+        {
+          "en": "They plan to mount the screen on the wall.",
+          "vi": "Họ dự định gắn màn hình lên tường."
+        },
+        {
+          "en": "The gallery will mount a new exhibition next month.",
+          "vi": "Phòng trưng bày sẽ tổ chức một triển lãm mới vào tháng tới."
+        }
+      ],
+      "distractors": [
+        "remove",
+        "fold",
+        "hide"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "mount",
+      "topics": [
+        "p5-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-multiple",
+      "word": "multiple",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-16",
+      "sense": {
+        "vi": "nhiều; gồm nhiều phần hoặc loại",
+        "def_en": "consisting of many different parts or elements"
+      },
+      "phrase": {
+        "en": "multiple choices",
+        "vi": "nhiều lựa chọn"
+      },
+      "examples": [
+        {
+          "en": "The app supports multiple languages.",
+          "vi": "Ứng dụng hỗ trợ nhiều ngôn ngữ."
+        },
+        {
+          "en": "There are multiple reasons for the change.",
+          "vi": "Có nhiều lý do dẫn đến sự thay đổi này."
+        }
+      ],
+      "distractors": [
+        "single",
+        "simple",
+        "limited"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "multiple",
+      "topics": [
+        "p5-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-multiply",
+      "word": "multiply",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-16",
+      "sense": {
+        "vi": "nhân lên; tăng theo cấp số",
+        "def_en": "to increase a number by adding it to itself a particular number of times"
+      },
+      "phrase": {
+        "en": "multiply two numbers",
+        "vi": "nhân hai số"
+      },
+      "examples": [
+        {
+          "en": "You can multiply the total by four to find the weekly amount.",
+          "vi": "Bạn có thể nhân tổng số với bốn để tìm số lượng mỗi tuần."
+        },
+        {
+          "en": "Children learn to multiply before they study more advanced maths.",
+          "vi": "Trẻ em học phép nhân trước khi học toán nâng cao hơn."
+        }
+      ],
+      "distractors": [
+        "divide",
+        "subtract",
+        "measure"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "multiply",
+      "topics": [
+        "p5-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mysterious",
+      "word": "mysterious",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-16",
+      "sense": {
+        "vi": "bí ẩn; khó giải thích hoặc hiểu",
+        "def_en": "difficult to understand or explain; strange"
+      },
+      "phrase": {
+        "en": "a mysterious event",
+        "vi": "một sự kiện bí ẩn"
+      },
+      "examples": [
+        {
+          "en": "A mysterious light appeared in the sky.",
+          "vi": "Một ánh sáng kỳ lạ xuất hiện trên bầu trời."
+        },
+        {
+          "en": "The novel tells the story of a mysterious island.",
+          "vi": "Cuốn tiểu thuyết kể câu chuyện về một hòn đảo bí ẩn."
+        }
+      ],
+      "distractors": [
+        "obvious",
+        "ordinary",
+        "familiar"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "mysterious",
+      "topics": [
+        "p5-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-neat",
+      "word": "neat",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-16",
+      "sense": {
+        "vi": "gọn gàng; ngăn nắp; chỉnh chu",
+        "def_en": "clean and organized, with everything in the right place"
+      },
+      "phrase": {
+        "en": "a neat desk",
+        "vi": "một chiếc bàn gọn gàng"
+      },
+      "examples": [
+        {
+          "en": "Please keep your notes in a neat folder.",
+          "vi": "Hãy giữ ghi chú của bạn trong một tập hồ sơ ngăn nắp."
+        },
+        {
+          "en": "He wrote a neat summary of the meeting.",
+          "vi": "Anh ấy viết một bản tóm tắt cuộc họp rất gọn gàng."
+        }
+      ],
+      "distractors": [
+        "messy",
+        "careless",
+        "crowded"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "neat",
+      "topics": [
+        "p5-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-nevertheless",
+      "word": "nevertheless",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-16",
+      "sense": {
+        "vi": "tuy nhiên; mặc dù vậy",
+        "def_en": "used to introduce a statement that contrasts with what has just been said"
+      },
+      "phrase": {
+        "en": "nevertheless important",
+        "vi": "dù vậy vẫn quan trọng"
+      },
+      "examples": [
+        {
+          "en": "The journey was tiring; nevertheless, we enjoyed it.",
+          "vi": "Chuyến đi khá mệt; tuy nhiên, chúng tôi vẫn tận hưởng nó."
+        },
+        {
+          "en": "The task is difficult. Nevertheless, we should try.",
+          "vi": "Nhiệm vụ này khó. Dù vậy, chúng ta vẫn nên thử."
+        }
+      ],
+      "distractors": [
+        "therefore",
+        "similarly",
+        "instead"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "nevertheless",
+      "topics": [
+        "p5-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-notion",
+      "word": "notion",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-16",
+      "sense": {
+        "vi": "quan niệm; ý tưởng; khái niệm",
+        "def_en": "an idea or belief about something"
+      },
+      "phrase": {
+        "en": "a common notion",
+        "vi": "một quan niệm phổ biến"
+      },
+      "examples": [
+        {
+          "en": "The book challenges the notion that success comes easily.",
+          "vi": "Cuốn sách phản biện quan niệm rằng thành công đến dễ dàng."
+        },
+        {
+          "en": "I had no notion of how much work the project required.",
+          "vi": "Tôi không hình dung được dự án đòi hỏi nhiều công sức đến thế."
+        }
+      ],
+      "distractors": [
+        "evidence",
+        "method",
+        "detail"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "notion",
+      "topics": [
+        "p5-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-numerous",
+      "word": "numerous",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-16",
+      "sense": {
+        "vi": "nhiều; đông đảo",
+        "def_en": "existing in large numbers"
+      },
+      "phrase": {
+        "en": "numerous opportunities",
+        "vi": "nhiều cơ hội"
+      },
+      "examples": [
+        {
+          "en": "The city offers numerous opportunities for young people.",
+          "vi": "Thành phố mang đến nhiều cơ hội cho người trẻ."
+        },
+        {
+          "en": "We received numerous questions after the presentation.",
+          "vi": "Chúng tôi nhận được rất nhiều câu hỏi sau buổi thuyết trình."
+        }
+      ],
+      "distractors": [
+        "few",
+        "rare",
+        "single"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "numerous",
+      "topics": [
+        "p5-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-objective",
+      "word": "objective",
+      "pos": "n./adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-16",
+      "sense": {
+        "vi": "khách quan; không thiên vị",
+        "def_en": "based on facts rather than personal feelings or opinions"
+      },
+      "phrase": {
+        "en": "an objective view",
+        "vi": "một cái nhìn khách quan"
+      },
+      "examples": [
+        {
+          "en": "Try to take an objective view of the situation.",
+          "vi": "Hãy cố gắng nhìn nhận tình huống một cách khách quan."
+        },
+        {
+          "en": "The report provides an objective assessment of the results.",
+          "vi": "Báo cáo đưa ra đánh giá khách quan về các kết quả."
+        },
+        {
+          "en": "Our main objective is to improve access to education.",
+          "vi": "Mục tiêu chính của chúng tôi là cải thiện khả năng tiếp cận giáo dục."
+        }
+      ],
+      "distractors": [
+        "personal",
+        "emotional",
+        "biased"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "objective",
+      "topics": [
+        "p5-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

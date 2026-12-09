@@ -1,0 +1,848 @@
+{
+  "pack": {
+    "id": "p5-09",
+    "dot": 5,
+    "title_vi": "Học tập, giao tiếp và phát triển",
+    "title_en": "Learning, communication & development",
+    "words": [
+      "w-dozen",
+      "w-draft",
+      "w-dramatic",
+      "w-edit",
+      "w-edition",
+      "w-efficient",
+      "w-elderly",
+      "w-elsewhere",
+      "w-emerge",
+      "w-emotional",
+      "w-emphasis",
+      "w-emphasize",
+      "w-enable",
+      "w-encounter",
+      "w-engage",
+      "w-enhance",
+      "w-enquiry",
+      "w-ensure",
+      "w-enthusiasm",
+      "w-enthusiastic"
+    ],
+    "theme": {
+      "h": 250,
+      "e": "🧭"
+    }
+  },
+  "words": [
+    {
+      "id": "w-dozen",
+      "word": "dozen",
+      "pos": "n./det.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-09",
+      "sense": {
+        "vi": "một tá; mười hai",
+        "def_en": "a group or quantity of twelve"
+      },
+      "phrase": {
+        "en": "a dozen eggs",
+        "vi": "một tá trứng"
+      },
+      "examples": [
+        {
+          "en": "We need a dozen eggs for the cake.",
+          "vi": "Chúng ta cần mười hai quả trứng để làm bánh."
+        },
+        {
+          "en": "The shop sells these notebooks by the dozen.",
+          "vi": "Cửa hàng bán những quyển sổ này theo tá."
+        },
+        {
+          "en": "We bought two dozen eggs.",
+          "vi": "Chúng tôi mua hai tá trứng."
+        }
+      ],
+      "distractors": [
+        "hundred",
+        "pair",
+        "single"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "dozen",
+      "topics": [
+        "p5-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-draft",
+      "word": "draft",
+      "pos": "n./v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-09",
+      "sense": {
+        "vi": "bản nháp",
+        "def_en": "a first version of a piece of writing or a plan"
+      },
+      "phrase": {
+        "en": "the first draft",
+        "vi": "bản nháp đầu tiên"
+      },
+      "examples": [
+        {
+          "en": "I finished the first draft of my report last night.",
+          "vi": "Tối qua tôi đã hoàn thành bản nháp đầu tiên của báo cáo."
+        },
+        {
+          "en": "Please read the draft and suggest any changes.",
+          "vi": "Vui lòng đọc bản nháp và đề xuất những thay đổi nếu có."
+        },
+        {
+          "en": "She drafted a letter to the manager.",
+          "vi": "Cô ấy soạn một lá thư gửi người quản lý."
+        }
+      ],
+      "distractors": [
+        "final copy",
+        "summary",
+        "translation"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "draft",
+      "topics": [
+        "p5-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dramatic",
+      "word": "dramatic",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-09",
+      "sense": {
+        "vi": "đầy kịch tính; đáng kể",
+        "def_en": "exciting or sudden, or very noticeable"
+      },
+      "phrase": {
+        "en": "a dramatic change",
+        "vi": "một sự cải thiện đáng kể"
+      },
+      "examples": [
+        {
+          "en": "There has been a dramatic improvement in her speaking.",
+          "vi": "Khả năng nói của cô ấy đã cải thiện đáng kể."
+        },
+        {
+          "en": "The final minutes of the match were very dramatic.",
+          "vi": "Những phút cuối của trận đấu rất kịch tính."
+        }
+      ],
+      "distractors": [
+        "ordinary",
+        "quiet",
+        "gradual"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "dramatic",
+      "topics": [
+        "p5-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-edit",
+      "word": "edit",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-09",
+      "sense": {
+        "vi": "chỉnh sửa; biên tập",
+        "def_en": "to make changes to a text, film, or recording"
+      },
+      "phrase": {
+        "en": "edit a document",
+        "vi": "chỉnh sửa tài liệu"
+      },
+      "examples": [
+        {
+          "en": "I need to edit this document before sending it.",
+          "vi": "Tôi cần chỉnh sửa tài liệu này trước khi gửi đi."
+        },
+        {
+          "en": "She edited the video to make it shorter.",
+          "vi": "Cô ấy biên tập video để làm cho nó ngắn hơn."
+        }
+      ],
+      "distractors": [
+        "publish",
+        "print",
+        "delete"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "edit",
+      "topics": [
+        "p5-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-edition",
+      "word": "edition",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-09",
+      "sense": {
+        "vi": "ấn bản; phiên bản",
+        "def_en": "a particular form of a book, newspaper, or other publication"
+      },
+      "phrase": {
+        "en": "the latest edition",
+        "vi": "ấn bản mới nhất"
+      },
+      "examples": [
+        {
+          "en": "I bought the latest edition of the dictionary.",
+          "vi": "Tôi đã mua ấn bản mới nhất của cuốn từ điển."
+        },
+        {
+          "en": "This edition includes several useful exercises.",
+          "vi": "Ấn bản này có thêm một số bài tập hữu ích."
+        }
+      ],
+      "distractors": [
+        "chapter",
+        "author",
+        "review"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "edition",
+      "topics": [
+        "p5-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-efficient",
+      "word": "efficient",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-09",
+      "sense": {
+        "vi": "hiệu quả; năng suất",
+        "def_en": "working well without wasting time, energy, or resources"
+      },
+      "phrase": {
+        "en": "an efficient system",
+        "vi": "một hệ thống hiệu quả"
+      },
+      "examples": [
+        {
+          "en": "We need a more efficient way to organise our files.",
+          "vi": "Chúng ta cần một cách tổ chức tệp hiệu quả hơn."
+        },
+        {
+          "en": "The new machine is faster and more efficient.",
+          "vi": "Máy mới nhanh hơn và hoạt động hiệu quả hơn."
+        }
+      ],
+      "distractors": [
+        "wasteful",
+        "slow",
+        "ineffective"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "efficient",
+      "topics": [
+        "p5-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-elderly",
+      "word": "elderly",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-09",
+      "sense": {
+        "vi": "cao tuổi",
+        "def_en": "used to describe people who are old"
+      },
+      "phrase": {
+        "en": "elderly people",
+        "vi": "người cao tuổi"
+      },
+      "examples": [
+        {
+          "en": "The centre offers free activities for elderly people.",
+          "vi": "Trung tâm tổ chức các hoạt động miễn phí cho người cao tuổi."
+        },
+        {
+          "en": "An elderly neighbour helped us find the address.",
+          "vi": "Một người hàng xóm lớn tuổi đã giúp chúng tôi tìm địa chỉ."
+        }
+      ],
+      "distractors": [
+        "young",
+        "middle-aged",
+        "childish"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "elderly",
+      "topics": [
+        "p5-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-elsewhere",
+      "word": "elsewhere",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-09",
+      "sense": {
+        "vi": "ở nơi khác",
+        "def_en": "in, at, or to another place"
+      },
+      "phrase": {
+        "en": "look elsewhere",
+        "vi": "tìm ở nơi khác"
+      },
+      "examples": [
+        {
+          "en": "If the item is not available here, we can look elsewhere.",
+          "vi": "Nếu món hàng không có ở đây, chúng ta có thể tìm ở nơi khác."
+        },
+        {
+          "en": "She decided to study elsewhere after graduation.",
+          "vi": "Sau khi tốt nghiệp, cô ấy quyết định học ở một nơi khác."
+        }
+      ],
+      "distractors": [
+        "here",
+        "nearby",
+        "inside"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "elsewhere",
+      "topics": [
+        "p5-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-emerge",
+      "word": "emerge",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-09",
+      "sense": {
+        "vi": "xuất hiện; nổi lên",
+        "def_en": "to appear or become known after being hidden or unclear"
+      },
+      "phrase": {
+        "en": "emerge from the room",
+        "vi": "xuất hiện từ phía sau căn phòng"
+      },
+      "examples": [
+        {
+          "en": "A small path emerged from behind the trees.",
+          "vi": "Một con đường nhỏ xuất hiện phía sau những hàng cây."
+        },
+        {
+          "en": "New details emerged during the meeting.",
+          "vi": "Những chi tiết mới được hé lộ trong cuộc họp."
+        }
+      ],
+      "distractors": [
+        "disappear",
+        "remain",
+        "hide"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "emerge",
+      "topics": [
+        "p5-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-emotional",
+      "word": "emotional",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-09",
+      "sense": {
+        "vi": "xúc động; thuộc cảm xúc",
+        "def_en": "connected with strong feelings"
+      },
+      "phrase": {
+        "en": "an emotional moment",
+        "vi": "một khoảnh khắc xúc động"
+      },
+      "examples": [
+        {
+          "en": "It was an emotional moment when the team said goodbye.",
+          "vi": "Đó là một khoảnh khắc đầy xúc động khi cả đội nói lời tạm biệt."
+        },
+        {
+          "en": "Music can have a powerful emotional effect.",
+          "vi": "Âm nhạc có thể tạo ra tác động cảm xúc mạnh mẽ."
+        }
+      ],
+      "distractors": [
+        "logical",
+        "unconcerned",
+        "practical"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "emotional",
+      "topics": [
+        "p5-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-emphasis",
+      "word": "emphasis",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-09",
+      "sense": {
+        "vi": "sự nhấn mạnh",
+        "def_en": "special importance given to something"
+      },
+      "phrase": {
+        "en": "place emphasis on",
+        "vi": "nhấn mạnh vào"
+      },
+      "examples": [
+        {
+          "en": "The course places great emphasis on speaking practice.",
+          "vi": "Khóa học đặc biệt chú trọng việc luyện nói."
+        },
+        {
+          "en": "There is too much emphasis on speed and not enough on accuracy.",
+          "vi": "Có quá nhiều sự chú trọng vào tốc độ mà chưa đủ vào độ chính xác."
+        }
+      ],
+      "distractors": [
+        "neglect",
+        "confusion",
+        "weakness"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "emphasis",
+      "topics": [
+        "p5-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-emphasize",
+      "word": "emphasize",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-09",
+      "sense": {
+        "vi": "nhấn mạnh",
+        "def_en": "to give special importance to something when speaking or writing"
+      },
+      "phrase": {
+        "en": "emphasize the importance",
+        "vi": "nhấn mạnh tầm quan trọng"
+      },
+      "examples": [
+        {
+          "en": "The teacher emphasized the importance of regular practice.",
+          "vi": "Giáo viên nhấn mạnh tầm quan trọng của việc luyện tập thường xuyên."
+        },
+        {
+          "en": "I want to emphasize that everyone can make progress.",
+          "vi": "Tôi muốn nhấn mạnh rằng ai cũng có thể tiến bộ."
+        }
+      ],
+      "distractors": [
+        "ignore",
+        "understate",
+        "remove"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "emphasize",
+      "topics": [
+        "p5-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-enable",
+      "word": "enable",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-09",
+      "sense": {
+        "vi": "cho phép; tạo điều kiện",
+        "def_en": "to make it possible for someone to do something"
+      },
+      "phrase": {
+        "en": "enable users to",
+        "vi": "cho phép người dùng"
+      },
+      "examples": [
+        {
+          "en": "The new feature enables users to save their progress.",
+          "vi": "Tính năng mới cho phép người dùng lưu lại tiến độ."
+        },
+        {
+          "en": "Good planning can enable a small team to work effectively.",
+          "vi": "Việc lập kế hoạch tốt có thể giúp một nhóm nhỏ làm việc hiệu quả."
+        }
+      ],
+      "distractors": [
+        "prevent",
+        "forbid",
+        "disable"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "enable",
+      "topics": [
+        "p5-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-encounter",
+      "word": "encounter",
+      "pos": "v./n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-09",
+      "sense": {
+        "vi": "gặp phải; bắt gặp",
+        "def_en": "to experience or meet someone or something, often unexpectedly"
+      },
+      "phrase": {
+        "en": "encounter a problem",
+        "vi": "gặp phải vấn đề"
+      },
+      "examples": [
+        {
+          "en": "We encountered a few problems during the journey.",
+          "vi": "Chúng tôi gặp một vài vấn đề trong chuyến đi."
+        },
+        {
+          "en": "You may encounter unfamiliar words when reading.",
+          "vi": "Bạn có thể bắt gặp những từ chưa quen thuộc khi đọc sách."
+        },
+        {
+          "en": "The team encountered several problems.",
+          "vi": "Nhóm đã gặp phải một số vấn đề."
+        }
+      ],
+      "distractors": [
+        "avoid",
+        "miss",
+        "ignore"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "encounter",
+      "topics": [
+        "p5-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-engage",
+      "word": "engage",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-09",
+      "sense": {
+        "vi": "tham gia; thu hút",
+        "def_en": "to take part in something or attract someone's attention"
+      },
+      "phrase": {
+        "en": "engage in conversation",
+        "vi": "tham gia trò chuyện"
+      },
+      "examples": [
+        {
+          "en": "The teacher encouraged students to engage in discussion.",
+          "vi": "Giáo viên khuyến khích học sinh tham gia thảo luận."
+        },
+        {
+          "en": "The story engages readers from the first page.",
+          "vi": "Câu chuyện thu hút độc giả ngay từ trang đầu tiên."
+        }
+      ],
+      "distractors": [
+        "withdraw",
+        "avoid",
+        "interrupt"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "engage",
+      "topics": [
+        "p5-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-enhance",
+      "word": "enhance",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-09",
+      "sense": {
+        "vi": "nâng cao; cải thiện",
+        "def_en": "to improve the quality, value, or attractiveness of something"
+      },
+      "phrase": {
+        "en": "enhance your skills",
+        "vi": "nâng cao kỹ năng"
+      },
+      "examples": [
+        {
+          "en": "Daily practice can enhance your listening skills.",
+          "vi": "Luyện tập hằng ngày có thể nâng cao kỹ năng nghe của bạn."
+        },
+        {
+          "en": "The photos enhance the presentation.",
+          "vi": "Những bức ảnh làm cho bài thuyết trình hấp dẫn hơn."
+        }
+      ],
+      "distractors": [
+        "damage",
+        "reduce",
+        "weaken"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "enhance",
+      "topics": [
+        "p5-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-enquiry",
+      "word": "enquiry",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-09",
+      "sense": {
+        "vi": "sự hỏi thông tin; yêu cầu tìm hiểu",
+        "def_en": "a question asking for information about something"
+      },
+      "phrase": {
+        "en": "make an enquiry",
+        "vi": "gửi yêu cầu hỏi thông tin"
+      },
+      "examples": [
+        {
+          "en": "I sent an enquiry about the course fees.",
+          "vi": "Tôi đã gửi yêu cầu hỏi thông tin về học phí khóa học."
+        },
+        {
+          "en": "The hotel received an enquiry about room availability.",
+          "vi": "Khách sạn nhận được yêu cầu hỏi về tình trạng phòng trống."
+        }
+      ],
+      "distractors": [
+        "answer",
+        "statement",
+        "decision"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "enquiry",
+      "topics": [
+        "p5-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ensure",
+      "word": "ensure",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-09",
+      "sense": {
+        "vi": "đảm bảo",
+        "def_en": "to make certain that something happens"
+      },
+      "phrase": {
+        "en": "ensure that",
+        "vi": "đảm bảo rằng"
+      },
+      "examples": [
+        {
+          "en": "Please check the figures to ensure that they are correct.",
+          "vi": "Vui lòng kiểm tra các con số để đảm bảo chúng chính xác."
+        },
+        {
+          "en": "Regular backups help ensure that your files are safe.",
+          "vi": "Sao lưu thường xuyên giúp đảm bảo các tệp của bạn được an toàn."
+        }
+      ],
+      "distractors": [
+        "risk",
+        "doubt",
+        "neglect"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "ensure",
+      "topics": [
+        "p5-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-enthusiasm",
+      "word": "enthusiasm",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-09",
+      "sense": {
+        "vi": "sự nhiệt tình; lòng hăng hái",
+        "def_en": "a strong feeling of interest and excitement"
+      },
+      "phrase": {
+        "en": "show enthusiasm",
+        "vi": "thể hiện sự nhiệt tình"
+      },
+      "examples": [
+        {
+          "en": "Her enthusiasm for learning encourages the whole group.",
+          "vi": "Sự nhiệt tình học tập của cô ấy truyền cảm hứng cho cả nhóm."
+        },
+        {
+          "en": "He spoke about the project with great enthusiasm.",
+          "vi": "Anh ấy nói về dự án với sự nhiệt tình lớn."
+        }
+      ],
+      "distractors": [
+        "boredom",
+        "apathy",
+        "disinterest"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "enthusiasm",
+      "topics": [
+        "p5-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-enthusiastic",
+      "word": "enthusiastic",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-09",
+      "sense": {
+        "vi": "nhiệt tình; hào hứng",
+        "def_en": "showing a lot of interest and excitement about something"
+      },
+      "phrase": {
+        "en": "enthusiastic about learning",
+        "vi": "hào hứng với việc học"
+      },
+      "examples": [
+        {
+          "en": "The students were enthusiastic about the new activity.",
+          "vi": "Các học sinh rất hào hứng với hoạt động mới."
+        },
+        {
+          "en": "She is enthusiastic about improving her English.",
+          "vi": "Cô ấy rất nhiệt tình với việc cải thiện tiếng Anh."
+        }
+      ],
+      "distractors": [
+        "uninterested",
+        "reluctant",
+        "indifferent"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "enthusiastic",
+      "topics": [
+        "p5-09"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

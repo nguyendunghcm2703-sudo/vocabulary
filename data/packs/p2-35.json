@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-35",
+    "dot": 2,
+    "title_vi": "Động từ, ý niệm và mô tả",
+    "title_en": "Actions, Ideas & Descriptions",
+    "words": [
+      "w-close",
+      "w-euro",
+      "w-kind",
+      "w-land",
+      "w-last",
+      "w-lie",
+      "w-like",
+      "w-line",
+      "w-love",
+      "w-may",
+      "w-more",
+      "w-most",
+      "w-much",
+      "w-must",
+      "w-my",
+      "w-near",
+      "w-negative",
+      "w-never",
+      "w-new",
+      "w-news"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-close",
+      "word": "close",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-35",
+      "sense": {
+        "vi": "đóng; khép lại",
+        "def_en": "to move something so that an opening or entrance is covered"
+      },
+      "phrase": {
+        "en": "close the door",
+        "vi": "đóng cửa"
+      },
+      "examples": [
+        {
+          "en": "Please close the window.",
+          "vi": "Vui lòng đóng cửa sổ."
+        },
+        {
+          "en": "The shop closes at seven.",
+          "vi": "Cửa hàng đóng cửa lúc bảy giờ."
+        }
+      ],
+      "distractors": [
+        "open",
+        "unlock",
+        "enter"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "close",
+      "topics": [
+        "p2-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-euro",
+      "word": "euro",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-35",
+      "sense": {
+        "vi": "đồng euro",
+        "def_en": "the unit of money used by many countries in the European Union"
+      },
+      "phrase": {
+        "en": "pay in euros",
+        "vi": "thanh toán bằng euro"
+      },
+      "examples": [
+        {
+          "en": "The ticket costs ten euros.",
+          "vi": "Vé có giá mười euro."
+        },
+        {
+          "en": "Can I pay in euros?",
+          "vi": "Tôi có thể thanh toán bằng euro không?"
+        }
+      ],
+      "distractors": [
+        "dollar",
+        "pound",
+        "yen"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "euro",
+      "topics": [
+        "p2-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-kind",
+      "word": "kind (type)",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-35",
+      "sense": {
+        "vi": "loại; kiểu",
+        "def_en": "a group of people or things that have similar features"
+      },
+      "phrase": {
+        "en": "what kind of music",
+        "vi": "loại nhạc nào"
+      },
+      "examples": [
+        {
+          "en": "What kind of food do you like?",
+          "vi": "Bạn thích loại thức ăn nào?"
+        },
+        {
+          "en": "This kind of problem is common.",
+          "vi": "Loại vấn đề này khá phổ biến."
+        }
+      ],
+      "distractors": [
+        "amount",
+        "reason",
+        "place"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "kind",
+      "topics": [
+        "p2-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-land",
+      "word": "land",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-35",
+      "sense": {
+        "vi": "đất; vùng đất",
+        "def_en": "the solid part of the earth that is not covered by water"
+      },
+      "phrase": {
+        "en": "on the land",
+        "vi": "trên đất liền"
+      },
+      "examples": [
+        {
+          "en": "They live on a small piece of land.",
+          "vi": "Họ sống trên một mảnh đất nhỏ."
+        },
+        {
+          "en": "We could see land from the boat.",
+          "vi": "Chúng tôi có thể nhìn thấy đất liền từ thuyền."
+        }
+      ],
+      "distractors": [
+        "sea",
+        "sky",
+        "cloud"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "land",
+      "topics": [
+        "p2-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-last",
+      "word": "last",
+      "pos": "det.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-35",
+      "sense": {
+        "vi": "cuối cùng; gần đây nhất",
+        "def_en": "coming after all the others in time or order"
+      },
+      "phrase": {
+        "en": "last week",
+        "vi": "tuần trước"
+      },
+      "examples": [
+        {
+          "en": "I saw him last Monday.",
+          "vi": "Tôi gặp anh ấy vào thứ Hai tuần trước."
+        },
+        {
+          "en": "She was the last person to leave.",
+          "vi": "Cô ấy là người cuối cùng rời đi."
+        }
+      ],
+      "distractors": [
+        "first",
+        "next",
+        "early"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "last",
+      "topics": [
+        "p2-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-lie",
+      "word": "lie",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 2,
+      "pack": "p2-35",
+      "sense": {
+        "vi": "nói dối",
+        "def_en": "to say something that you know is not true"
+      },
+      "phrase": {
+        "en": "tell a lie",
+        "vi": "nói dối"
+      },
+      "examples": [
+        {
+          "en": "Please don't lie to me.",
+          "vi": "Làm ơn đừng nói dối tôi."
+        },
+        {
+          "en": "He lied about his age.",
+          "vi": "Anh ấy đã nói dối về tuổi của mình."
+        }
+      ],
+      "distractors": [
+        "explain",
+        "promise",
+        "agree"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "lie",
+      "topics": [
+        "p2-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-like",
+      "word": "like (find sb/sth pleasant)",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-35",
+      "sense": {
+        "vi": "thích",
+        "def_en": "to enjoy something or think that someone or something is pleasant"
+      },
+      "phrase": {
+        "en": "like reading",
+        "vi": "thích đọc sách"
+      },
+      "examples": [
+        {
+          "en": "I like listening to music.",
+          "vi": "Tôi thích nghe nhạc."
+        },
+        {
+          "en": "Would you like some tea?",
+          "vi": "Bạn có muốn uống chút trà không?"
+        }
+      ],
+      "distractors": [
+        "hate",
+        "avoid",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "like",
+      "topics": [
+        "p2-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-line",
+      "word": "line",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-35",
+      "sense": {
+        "vi": "hàng; dòng; đường kẻ",
+        "def_en": "a long narrow mark, or a row of people or things"
+      },
+      "phrase": {
+        "en": "stand in line",
+        "vi": "xếp hàng"
+      },
+      "examples": [
+        {
+          "en": "There was a long line outside the shop.",
+          "vi": "Có một hàng dài bên ngoài cửa hàng."
+        },
+        {
+          "en": "Write your name on the first line.",
+          "vi": "Hãy viết tên bạn ở dòng đầu tiên."
+        }
+      ],
+      "distractors": [
+        "circle",
+        "group",
+        "corner"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "line",
+      "topics": [
+        "p2-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-love",
+      "word": "love",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-35",
+      "sense": {
+        "vi": "tình yêu; sự yêu thích",
+        "def_en": "a strong feeling of care or liking for someone or something"
+      },
+      "phrase": {
+        "en": "love of music",
+        "vi": "tình yêu âm nhạc"
+      },
+      "examples": [
+        {
+          "en": "Her love of books started when she was young.",
+          "vi": "Tình yêu sách của cô ấy bắt đầu từ khi còn nhỏ."
+        },
+        {
+          "en": "She showed her love for her family.",
+          "vi": "Cô ấy thể hiện tình yêu thương dành cho gia đình."
+        }
+      ],
+      "distractors": [
+        "fear",
+        "anger",
+        "noise"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "love",
+      "topics": [
+        "p2-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-may",
+      "word": "May",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-35",
+      "sense": {
+        "vi": "tháng Năm",
+        "def_en": "the fifth month of the year"
+      },
+      "phrase": {
+        "en": "in May",
+        "vi": "vào tháng Năm"
+      },
+      "examples": [
+        {
+          "en": "The weather is warm in May.",
+          "vi": "Thời tiết ấm áp vào tháng Năm."
+        },
+        {
+          "en": "Our holiday begins in May.",
+          "vi": "Kỳ nghỉ của chúng tôi bắt đầu vào tháng Năm."
+        }
+      ],
+      "distractors": [
+        "March",
+        "June",
+        "October"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "may",
+      "topics": [
+        "p2-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-more",
+      "word": "more",
+      "pos": "det.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-35",
+      "sense": {
+        "vi": "nhiều hơn; thêm",
+        "def_en": "a greater amount or number of something"
+      },
+      "phrase": {
+        "en": "more time",
+        "vi": "thêm thời gian"
+      },
+      "examples": [
+        {
+          "en": "I need more time to finish this.",
+          "vi": "Tôi cần thêm thời gian để hoàn thành việc này."
+        },
+        {
+          "en": "Would you like more coffee?",
+          "vi": "Bạn có muốn thêm cà phê không?"
+        }
+      ],
+      "distractors": [
+        "less",
+        "fewer",
+        "enough"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "more",
+      "topics": [
+        "p2-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-most",
+      "word": "most",
+      "pos": "det.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-35",
+      "sense": {
+        "vi": "hầu hết; nhiều nhất",
+        "def_en": "the greatest part or amount of something"
+      },
+      "phrase": {
+        "en": "most people",
+        "vi": "hầu hết mọi người"
+      },
+      "examples": [
+        {
+          "en": "Most students enjoy the activity.",
+          "vi": "Hầu hết học sinh thích hoạt động này."
+        },
+        {
+          "en": "I spend most of my free time reading.",
+          "vi": "Tôi dành phần lớn thời gian rảnh để đọc sách."
+        }
+      ],
+      "distractors": [
+        "few",
+        "none",
+        "least"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "most",
+      "topics": [
+        "p2-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-much",
+      "word": "much",
+      "pos": "det.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-35",
+      "sense": {
+        "vi": "nhiều; bao nhiêu",
+        "def_en": "a large amount of something, especially with uncountable nouns"
+      },
+      "phrase": {
+        "en": "too much work",
+        "vi": "quá nhiều việc"
+      },
+      "examples": [
+        {
+          "en": "I don't have much free time today.",
+          "vi": "Hôm nay tôi không có nhiều thời gian rảnh."
+        },
+        {
+          "en": "How much water do we need?",
+          "vi": "Chúng ta cần bao nhiêu nước?"
+        }
+      ],
+      "distractors": [
+        "many",
+        "few",
+        "several"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "much",
+      "topics": [
+        "p2-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-must",
+      "word": "must",
+      "pos": "modal v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-35",
+      "sense": {
+        "vi": "phải; nhất định",
+        "def_en": "used to say that something is necessary or very important"
+      },
+      "phrase": {
+        "en": "must finish",
+        "vi": "phải hoàn thành"
+      },
+      "examples": [
+        {
+          "en": "You must wear a seat belt.",
+          "vi": "Bạn phải thắt dây an toàn."
+        },
+        {
+          "en": "I must remember to call her.",
+          "vi": "Tôi phải nhớ gọi cho cô ấy."
+        }
+      ],
+      "distractors": [
+        "might",
+        "could",
+        "would"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "must",
+      "topics": [
+        "p2-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-my",
+      "word": "my",
+      "pos": "det.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-35",
+      "sense": {
+        "vi": "của tôi",
+        "def_en": "belonging to or connected with the person who is speaking"
+      },
+      "phrase": {
+        "en": "my phone",
+        "vi": "điện thoại của tôi"
+      },
+      "examples": [
+        {
+          "en": "My brother lives in Da Nang.",
+          "vi": "Anh/em trai tôi sống ở Đà Nẵng."
+        },
+        {
+          "en": "Where are my keys?",
+          "vi": "Chìa khóa của tôi đâu rồi?"
+        }
+      ],
+      "distractors": [
+        "your",
+        "their",
+        "his"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "my",
+      "topics": [
+        "p2-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-near",
+      "word": "near",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-35",
+      "sense": {
+        "vi": "gần; ở gần",
+        "def_en": "a short distance from a place or person"
+      },
+      "phrase": {
+        "en": "near the station",
+        "vi": "gần nhà ga"
+      },
+      "examples": [
+        {
+          "en": "There is a supermarket near my house.",
+          "vi": "Có một siêu thị gần nhà tôi."
+        },
+        {
+          "en": "Please sit near the window.",
+          "vi": "Vui lòng ngồi gần cửa sổ."
+        }
+      ],
+      "distractors": [
+        "far from",
+        "inside",
+        "behind"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "near",
+      "topics": [
+        "p2-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-negative",
+      "word": "negative",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-35",
+      "sense": {
+        "vi": "tiêu cực; phủ định",
+        "def_en": "showing that something is not good, wanted or allowed"
+      },
+      "phrase": {
+        "en": "a negative answer",
+        "vi": "một câu trả lời phủ định"
+      },
+      "examples": [
+        {
+          "en": "The test result was negative.",
+          "vi": "Kết quả xét nghiệm là âm tính."
+        },
+        {
+          "en": "Try to avoid negative comments.",
+          "vi": "Hãy cố tránh những lời nhận xét tiêu cực."
+        }
+      ],
+      "distractors": [
+        "positive",
+        "hopeful",
+        "certain"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "negative",
+      "topics": [
+        "p2-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-never",
+      "word": "never",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-35",
+      "sense": {
+        "vi": "không bao giờ",
+        "def_en": "not at any time"
+      },
+      "phrase": {
+        "en": "never give up",
+        "vi": "không bao giờ bỏ cuộc"
+      },
+      "examples": [
+        {
+          "en": "I never drink coffee at night.",
+          "vi": "Tôi không bao giờ uống cà phê vào buổi tối."
+        },
+        {
+          "en": "He has never visited Japan.",
+          "vi": "Anh ấy chưa bao giờ đến Nhật Bản."
+        }
+      ],
+      "distractors": [
+        "always",
+        "often",
+        "sometimes"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "never",
+      "topics": [
+        "p2-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-new",
+      "word": "new",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-35",
+      "sense": {
+        "vi": "mới; mới mẻ",
+        "def_en": "not existing or known before, or recently made or bought"
+      },
+      "phrase": {
+        "en": "a new job",
+        "vi": "một công việc mới"
+      },
+      "examples": [
+        {
+          "en": "She has a new phone.",
+          "vi": "Cô ấy có một chiếc điện thoại mới."
+        },
+        {
+          "en": "We are learning a new skill.",
+          "vi": "Chúng tôi đang học một kỹ năng mới."
+        }
+      ],
+      "distractors": [
+        "old",
+        "broken",
+        "usual"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "new",
+      "topics": [
+        "p2-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-news",
+      "word": "news",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-35",
+      "sense": {
+        "vi": "tin tức",
+        "def_en": "information about recent events that is reported on television, online or in newspapers"
+      },
+      "phrase": {
+        "en": "watch the news",
+        "vi": "xem tin tức"
+      },
+      "examples": [
+        {
+          "en": "I listen to the news every morning.",
+          "vi": "Tôi nghe tin tức mỗi sáng."
+        },
+        {
+          "en": "Have you heard the latest news?",
+          "vi": "Bạn đã nghe tin mới nhất chưa?"
+        }
+      ],
+      "distractors": [
+        "fiction",
+        "fictional story",
+        "advertisement"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "news",
+      "topics": [
+        "p2-35"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-14",
+    "dot": 2,
+    "title_vi": "Địa điểm, con người và hành động",
+    "title_en": "Places, people and actions",
+    "words": [
+      "w-again",
+      "w-arrive",
+      "w-behind",
+      "w-believe",
+      "w-begin",
+      "w-camera",
+      "w-capital",
+      "w-carry",
+      "w-cat",
+      "w-cousin",
+      "w-decide",
+      "w-different",
+      "w-expensive",
+      "w-famous",
+      "w-favourite",
+      "w-history",
+      "w-horse",
+      "w-adult",
+      "w-language",
+      "w-library"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "🧭"
+    }
+  },
+  "words": [
+    {
+      "id": "w-again",
+      "word": "again",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-14",
+      "sense": {
+        "vi": "lại; một lần nữa",
+        "def_en": "one more time; another time"
+      },
+      "phrase": {
+        "en": "try again",
+        "vi": "thử lại"
+      },
+      "examples": [
+        {
+          "en": "Can you say that again, please?",
+          "vi": "Bạn có thể vui lòng nói lại điều đó không?"
+        },
+        {
+          "en": "I want to visit London again.",
+          "vi": "Tôi muốn đến thăm London một lần nữa."
+        }
+      ],
+      "distractors": [
+        "before",
+        "never",
+        "soon"
+      ],
+      "status": "draft",
+      "icon": "🔁",
+      "normalized_word": "again",
+      "topics": [
+        "p2-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-arrive",
+      "word": "arrive",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-14",
+      "sense": {
+        "vi": "đến; tới nơi",
+        "def_en": "to reach a place"
+      },
+      "phrase": {
+        "en": "arrive at the station",
+        "vi": "đến nhà ga"
+      },
+      "examples": [
+        {
+          "en": "What time does the train arrive?",
+          "vi": "Tàu đến lúc mấy giờ?"
+        },
+        {
+          "en": "We arrived home late.",
+          "vi": "Chúng tôi về đến nhà muộn."
+        }
+      ],
+      "distractors": [
+        "leave",
+        "depart",
+        "stay"
+      ],
+      "status": "draft",
+      "icon": "🚉",
+      "normalized_word": "arrive",
+      "topics": [
+        "p2-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-behind",
+      "word": "behind",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-14",
+      "sense": {
+        "vi": "ở phía sau",
+        "def_en": "at or towards the back of something"
+      },
+      "phrase": {
+        "en": "behind the house",
+        "vi": "phía sau ngôi nhà"
+      },
+      "examples": [
+        {
+          "en": "The garden is behind the house.",
+          "vi": "Khu vườn ở phía sau ngôi nhà."
+        },
+        {
+          "en": "Who is standing behind you?",
+          "vi": "Ai đang đứng phía sau bạn?"
+        }
+      ],
+      "distractors": [
+        "in front of",
+        "beside",
+        "between"
+      ],
+      "status": "draft",
+      "icon": "↩️",
+      "normalized_word": "behind",
+      "topics": [
+        "p2-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-believe",
+      "word": "believe",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-14",
+      "sense": {
+        "vi": "tin; tin tưởng",
+        "def_en": "to think that something is true"
+      },
+      "phrase": {
+        "en": "believe me",
+        "vi": "tin tôi"
+      },
+      "examples": [
+        {
+          "en": "I believe you.",
+          "vi": "Tôi tin bạn."
+        },
+        {
+          "en": "She believes that hard work is important.",
+          "vi": "Cô ấy tin rằng làm việc chăm chỉ là điều quan trọng."
+        }
+      ],
+      "distractors": [
+        "doubt",
+        "forget",
+        "know"
+      ],
+      "status": "draft",
+      "icon": "💭",
+      "normalized_word": "believe",
+      "topics": [
+        "p2-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-begin",
+      "word": "begin",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-14",
+      "sense": {
+        "vi": "bắt đầu",
+        "def_en": "to start doing something"
+      },
+      "phrase": {
+        "en": "begin a lesson",
+        "vi": "bắt đầu một bài học"
+      },
+      "examples": [
+        {
+          "en": "The lesson begins at nine.",
+          "vi": "Buổi học bắt đầu lúc chín giờ."
+        },
+        {
+          "en": "Let's begin with an easy question.",
+          "vi": "Chúng ta hãy bắt đầu bằng một câu hỏi dễ."
+        }
+      ],
+      "distractors": [
+        "finish",
+        "stop",
+        "end"
+      ],
+      "status": "draft",
+      "icon": "▶️",
+      "normalized_word": "begin",
+      "topics": [
+        "p2-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-camera",
+      "word": "camera",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-14",
+      "sense": {
+        "vi": "máy ảnh; camera",
+        "def_en": "a device used for taking photographs or recording videos"
+      },
+      "phrase": {
+        "en": "use a camera",
+        "vi": "sử dụng máy ảnh"
+      },
+      "examples": [
+        {
+          "en": "I always take my camera on holiday.",
+          "vi": "Tôi luôn mang máy ảnh theo khi đi nghỉ."
+        },
+        {
+          "en": "This camera takes good photos.",
+          "vi": "Chiếc máy ảnh này chụp ảnh đẹp."
+        }
+      ],
+      "distractors": [
+        "phone",
+        "computer",
+        "radio"
+      ],
+      "status": "draft",
+      "icon": "📷",
+      "normalized_word": "camera",
+      "topics": [
+        "p2-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-capital",
+      "word": "capital",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-14",
+      "sense": {
+        "vi": "thủ đô",
+        "def_en": "the most important city of a country, where its government is"
+      },
+      "phrase": {
+        "en": "capital city",
+        "vi": "thành phố thủ đô"
+      },
+      "examples": [
+        {
+          "en": "Hanoi is the capital of Vietnam.",
+          "vi": "Hà Nội là thủ đô của Việt Nam."
+        },
+        {
+          "en": "What is the capital of Japan?",
+          "vi": "Thủ đô của Nhật Bản là gì?"
+        }
+      ],
+      "distractors": [
+        "village",
+        "island",
+        "country"
+      ],
+      "status": "draft",
+      "icon": "🏙️",
+      "normalized_word": "capital",
+      "topics": [
+        "p2-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-carry",
+      "word": "carry",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-14",
+      "sense": {
+        "vi": "mang; xách; vác",
+        "def_en": "to take something from one place to another"
+      },
+      "phrase": {
+        "en": "carry a bag",
+        "vi": "mang một chiếc túi"
+      },
+      "examples": [
+        {
+          "en": "Can you help me carry these books?",
+          "vi": "Bạn có thể giúp tôi mang những quyển sách này không?"
+        },
+        {
+          "en": "She carries a small bag to work.",
+          "vi": "Cô ấy mang một chiếc túi nhỏ đi làm."
+        }
+      ],
+      "distractors": [
+        "bring",
+        "drop",
+        "leave"
+      ],
+      "status": "draft",
+      "icon": "👜",
+      "normalized_word": "carry",
+      "topics": [
+        "p2-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cat",
+      "word": "cat",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-14",
+      "sense": {
+        "vi": "con mèo",
+        "def_en": "a small animal with soft fur that people often keep as a pet"
+      },
+      "phrase": {
+        "en": "pet cat",
+        "vi": "mèo nuôi"
+      },
+      "examples": [
+        {
+          "en": "Their cat sleeps on the sofa.",
+          "vi": "Con mèo của họ ngủ trên ghế sofa."
+        },
+        {
+          "en": "The cat is drinking milk.",
+          "vi": "Con mèo đang uống sữa."
+        }
+      ],
+      "distractors": [
+        "dog",
+        "bird",
+        "horse"
+      ],
+      "status": "draft",
+      "icon": "🐈",
+      "normalized_word": "cat",
+      "topics": [
+        "p2-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cousin",
+      "word": "cousin",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-14",
+      "sense": {
+        "vi": "anh/chị/em họ",
+        "def_en": "a child of your aunt or uncle"
+      },
+      "phrase": {
+        "en": "my cousin",
+        "vi": "anh/chị/em họ của tôi"
+      },
+      "examples": [
+        {
+          "en": "My cousin lives near my house.",
+          "vi": "Anh họ tôi sống gần nhà tôi."
+        },
+        {
+          "en": "I have three cousins.",
+          "vi": "Tôi có ba anh chị em họ."
+        }
+      ],
+      "distractors": [
+        "neighbour",
+        "classmate",
+        "parent"
+      ],
+      "status": "draft",
+      "icon": "👨‍👩‍👧",
+      "normalized_word": "cousin",
+      "topics": [
+        "p2-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-decide",
+      "word": "decide",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-14",
+      "sense": {
+        "vi": "quyết định",
+        "def_en": "to choose what you will do after thinking about it"
+      },
+      "phrase": {
+        "en": "decide to go",
+        "vi": "quyết định đi"
+      },
+      "examples": [
+        {
+          "en": "We decided to stay at home.",
+          "vi": "Chúng tôi quyết định ở nhà."
+        },
+        {
+          "en": "Have you decided what to eat?",
+          "vi": "Bạn đã quyết định ăn gì chưa?"
+        }
+      ],
+      "distractors": [
+        "forget",
+        "wonder",
+        "remember"
+      ],
+      "status": "draft",
+      "icon": "🤔",
+      "normalized_word": "decide",
+      "topics": [
+        "p2-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-different",
+      "word": "different",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-14",
+      "sense": {
+        "vi": "khác; khác nhau",
+        "def_en": "not the same"
+      },
+      "phrase": {
+        "en": "different from",
+        "vi": "khác với"
+      },
+      "examples": [
+        {
+          "en": "My answer is different from yours.",
+          "vi": "Câu trả lời của tôi khác câu trả lời của bạn."
+        },
+        {
+          "en": "We have different ideas.",
+          "vi": "Chúng tôi có những ý tưởng khác nhau."
+        }
+      ],
+      "distractors": [
+        "same",
+        "similar",
+        "usual"
+      ],
+      "status": "draft",
+      "icon": "🔀",
+      "normalized_word": "different",
+      "topics": [
+        "p2-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-expensive",
+      "word": "expensive",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-14",
+      "sense": {
+        "vi": "đắt; đắt tiền",
+        "def_en": "costing a lot of money"
+      },
+      "phrase": {
+        "en": "expensive clothes",
+        "vi": "quần áo đắt tiền"
+      },
+      "examples": [
+        {
+          "en": "That restaurant is too expensive for me.",
+          "vi": "Nhà hàng đó quá đắt đối với tôi."
+        },
+        {
+          "en": "This phone is more expensive than that one.",
+          "vi": "Chiếc điện thoại này đắt hơn chiếc kia."
+        }
+      ],
+      "distractors": [
+        "cheap",
+        "free",
+        "small"
+      ],
+      "status": "draft",
+      "icon": "💰",
+      "normalized_word": "expensive",
+      "topics": [
+        "p2-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-famous",
+      "word": "famous",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-14",
+      "sense": {
+        "vi": "nổi tiếng",
+        "def_en": "known by many people"
+      },
+      "phrase": {
+        "en": "famous singer",
+        "vi": "ca sĩ nổi tiếng"
+      },
+      "examples": [
+        {
+          "en": "She is a famous singer.",
+          "vi": "Cô ấy là một ca sĩ nổi tiếng."
+        },
+        {
+          "en": "This city is famous for its beaches.",
+          "vi": "Thành phố này nổi tiếng với những bãi biển."
+        }
+      ],
+      "distractors": [
+        "unknown",
+        "quiet",
+        "ordinary"
+      ],
+      "status": "draft",
+      "icon": "⭐",
+      "normalized_word": "famous",
+      "topics": [
+        "p2-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-favourite",
+      "word": "favourite",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-14",
+      "sense": {
+        "vi": "yêu thích nhất",
+        "def_en": "liked more than all the others"
+      },
+      "phrase": {
+        "en": "favourite book",
+        "vi": "quyển sách yêu thích"
+      },
+      "examples": [
+        {
+          "en": "Football is my favourite sport.",
+          "vi": "Bóng đá là môn thể thao tôi yêu thích nhất."
+        },
+        {
+          "en": "What's your favourite food?",
+          "vi": "Món ăn yêu thích của bạn là gì?"
+        }
+      ],
+      "distractors": [
+        "least favourite",
+        "usual",
+        "boring"
+      ],
+      "status": "draft",
+      "icon": "❤️",
+      "normalized_word": "favourite",
+      "topics": [
+        "p2-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-history",
+      "word": "history",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-14",
+      "sense": {
+        "vi": "lịch sử",
+        "def_en": "the study or story of events in the past"
+      },
+      "phrase": {
+        "en": "world history",
+        "vi": "lịch sử thế giới"
+      },
+      "examples": [
+        {
+          "en": "I enjoy learning about history.",
+          "vi": "Tôi thích tìm hiểu về lịch sử."
+        },
+        {
+          "en": "The museum tells the history of the city.",
+          "vi": "Bảo tàng kể về lịch sử của thành phố."
+        }
+      ],
+      "distractors": [
+        "future",
+        "science",
+        "geography"
+      ],
+      "status": "draft",
+      "icon": "📜",
+      "normalized_word": "history",
+      "topics": [
+        "p2-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-horse",
+      "word": "horse",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-14",
+      "sense": {
+        "vi": "con ngựa",
+        "def_en": "a large animal that people can ride"
+      },
+      "phrase": {
+        "en": "ride a horse",
+        "vi": "cưỡi ngựa"
+      },
+      "examples": [
+        {
+          "en": "The children want to ride a horse.",
+          "vi": "Bọn trẻ muốn cưỡi ngựa."
+        },
+        {
+          "en": "That horse is very fast.",
+          "vi": "Con ngựa đó chạy rất nhanh."
+        }
+      ],
+      "distractors": [
+        "cow",
+        "sheep",
+        "cat"
+      ],
+      "status": "draft",
+      "icon": "🐎",
+      "normalized_word": "horse",
+      "topics": [
+        "p2-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-adult",
+      "word": "adult",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-14",
+      "sense": {
+        "vi": "người trưởng thành; người lớn",
+        "def_en": "a person who is fully grown"
+      },
+      "phrase": {
+        "en": "adult ticket",
+        "vi": "vé người lớn"
+      },
+      "examples": [
+        {
+          "en": "Children must travel with an adult.",
+          "vi": "Trẻ em phải đi cùng một người lớn."
+        },
+        {
+          "en": "The film is for adults.",
+          "vi": "Bộ phim dành cho người trưởng thành."
+        }
+      ],
+      "distractors": [
+        "child",
+        "baby",
+        "teenager"
+      ],
+      "status": "draft",
+      "icon": "🧑",
+      "normalized_word": "adult",
+      "topics": [
+        "p2-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-language",
+      "word": "language",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-14",
+      "sense": {
+        "vi": "ngôn ngữ",
+        "def_en": "a system of words that people use to communicate"
+      },
+      "phrase": {
+        "en": "foreign language",
+        "vi": "ngoại ngữ"
+      },
+      "examples": [
+        {
+          "en": "English is not my first language.",
+          "vi": "Tiếng Anh không phải tiếng mẹ đẻ của tôi."
+        },
+        {
+          "en": "She can speak three languages.",
+          "vi": "Cô ấy có thể nói ba ngôn ngữ."
+        }
+      ],
+      "distractors": [
+        "country",
+        "subject",
+        "sentence"
+      ],
+      "status": "draft",
+      "icon": "🗣️",
+      "normalized_word": "language",
+      "topics": [
+        "p2-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-library",
+      "word": "library",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-14",
+      "sense": {
+        "vi": "thư viện",
+        "def_en": "a place where people can read or borrow books"
+      },
+      "phrase": {
+        "en": "public library",
+        "vi": "thư viện công cộng"
+      },
+      "examples": [
+        {
+          "en": "I often study at the library.",
+          "vi": "Tôi thường học ở thư viện."
+        },
+        {
+          "en": "You can borrow books from this library.",
+          "vi": "Bạn có thể mượn sách từ thư viện này."
+        }
+      ],
+      "distractors": [
+        "bookshop",
+        "museum",
+        "classroom"
+      ],
+      "status": "draft",
+      "icon": "📚",
+      "normalized_word": "library",
+      "topics": [
+        "p2-14"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

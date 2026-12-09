@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-13",
+    "dot": 2,
+    "title_vi": "Cảm xúc và đồ vật quen thuộc",
+    "title_en": "Feelings and everyday things",
+    "words": [
+      "w-afraid",
+      "w-angry",
+      "w-animal",
+      "w-ball",
+      "w-beautiful",
+      "w-bicycle",
+      "w-big",
+      "w-bird",
+      "w-bored",
+      "w-boring",
+      "w-brown",
+      "w-bus",
+      "w-busy",
+      "w-cafe",
+      "w-cake",
+      "w-clean",
+      "w-cold",
+      "w-class",
+      "w-classroom",
+      "w-computer"
+    ],
+    "theme": {
+      "h": 325,
+      "e": "🌈"
+    }
+  },
+  "words": [
+    {
+      "id": "w-afraid",
+      "word": "afraid",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-13",
+      "sense": {
+        "vi": "sợ; lo sợ",
+        "def_en": "feeling fear"
+      },
+      "phrase": {
+        "en": "afraid of dogs",
+        "vi": "sợ chó"
+      },
+      "examples": [
+        {
+          "en": "My little brother is afraid of spiders.",
+          "vi": "Em trai tôi sợ nhện."
+        },
+        {
+          "en": "Don't be afraid to ask questions.",
+          "vi": "Đừng ngại đặt câu hỏi."
+        }
+      ],
+      "distractors": [
+        "brave",
+        "angry",
+        "happy"
+      ],
+      "status": "draft",
+      "icon": "😟",
+      "normalized_word": "afraid",
+      "topics": [
+        "p2-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-angry",
+      "word": "angry",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-13",
+      "sense": {
+        "vi": "tức giận; giận dữ",
+        "def_en": "having a strong feeling because something bad has happened"
+      },
+      "phrase": {
+        "en": "get angry",
+        "vi": "nổi giận"
+      },
+      "examples": [
+        {
+          "en": "My teacher was angry because I was late.",
+          "vi": "Giáo viên của tôi tức giận vì tôi đến muộn."
+        },
+        {
+          "en": "Please don't be angry with me.",
+          "vi": "Làm ơn đừng giận tôi."
+        }
+      ],
+      "distractors": [
+        "happy",
+        "afraid",
+        "calm"
+      ],
+      "status": "draft",
+      "icon": "😠",
+      "normalized_word": "angry",
+      "topics": [
+        "p2-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-animal",
+      "word": "animal",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-13",
+      "sense": {
+        "vi": "động vật; con vật",
+        "def_en": "a living thing that can move and is not a plant"
+      },
+      "phrase": {
+        "en": "wild animal",
+        "vi": "động vật hoang dã"
+      },
+      "examples": [
+        {
+          "en": "The children saw many animals at the zoo.",
+          "vi": "Bọn trẻ nhìn thấy nhiều con vật ở sở thú."
+        },
+        {
+          "en": "A dog is my favourite animal.",
+          "vi": "Chó là con vật tôi yêu thích nhất."
+        }
+      ],
+      "distractors": [
+        "plant",
+        "person",
+        "place"
+      ],
+      "status": "draft",
+      "icon": "🐾",
+      "normalized_word": "animal",
+      "topics": [
+        "p2-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ball",
+      "word": "ball",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-13",
+      "sense": {
+        "vi": "quả bóng",
+        "def_en": "a round object used in games and sports"
+      },
+      "phrase": {
+        "en": "play with a ball",
+        "vi": "chơi với quả bóng"
+      },
+      "examples": [
+        {
+          "en": "The children are playing with a ball.",
+          "vi": "Bọn trẻ đang chơi với một quả bóng."
+        },
+        {
+          "en": "Can you throw the ball to me?",
+          "vi": "Bạn có thể ném bóng cho tôi không?"
+        }
+      ],
+      "distractors": [
+        "bike",
+        "bat",
+        "toy"
+      ],
+      "status": "draft",
+      "icon": "⚽",
+      "normalized_word": "ball",
+      "topics": [
+        "p2-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-beautiful",
+      "word": "beautiful",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-13",
+      "sense": {
+        "vi": "đẹp",
+        "def_en": "very attractive to look at"
+      },
+      "phrase": {
+        "en": "beautiful place",
+        "vi": "nơi đẹp"
+      },
+      "examples": [
+        {
+          "en": "This is a beautiful place.",
+          "vi": "Đây là một nơi rất đẹp."
+        },
+        {
+          "en": "She has a beautiful garden.",
+          "vi": "Cô ấy có một khu vườn đẹp."
+        }
+      ],
+      "distractors": [
+        "ugly",
+        "big",
+        "clean"
+      ],
+      "status": "draft",
+      "icon": "🌸",
+      "normalized_word": "beautiful",
+      "topics": [
+        "p2-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bicycle",
+      "word": "bicycle",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-13",
+      "sense": {
+        "vi": "xe đạp",
+        "def_en": "a vehicle with two wheels that you move by turning the pedals"
+      },
+      "phrase": {
+        "en": "ride a bicycle",
+        "vi": "đi xe đạp"
+      },
+      "examples": [
+        {
+          "en": "I ride my bicycle to school.",
+          "vi": "Tôi đi xe đạp đến trường."
+        },
+        {
+          "en": "His new bicycle is blue.",
+          "vi": "Chiếc xe đạp mới của anh ấy màu xanh."
+        }
+      ],
+      "distractors": [
+        "bus",
+        "car",
+        "train"
+      ],
+      "status": "draft",
+      "icon": "🚲",
+      "normalized_word": "bicycle",
+      "topics": [
+        "p2-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-big",
+      "word": "big",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-13",
+      "sense": {
+        "vi": "to; lớn",
+        "def_en": "large in size"
+      },
+      "phrase": {
+        "en": "big house",
+        "vi": "ngôi nhà lớn"
+      },
+      "examples": [
+        {
+          "en": "They live in a big house.",
+          "vi": "Họ sống trong một ngôi nhà lớn."
+        },
+        {
+          "en": "That dog is very big.",
+          "vi": "Con chó đó rất to."
+        }
+      ],
+      "distractors": [
+        "small",
+        "long",
+        "high"
+      ],
+      "status": "draft",
+      "icon": "🏠",
+      "normalized_word": "big",
+      "topics": [
+        "p2-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bird",
+      "word": "bird",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-13",
+      "sense": {
+        "vi": "chim; con chim",
+        "def_en": "an animal with wings and feathers"
+      },
+      "phrase": {
+        "en": "a small bird",
+        "vi": "một con chim nhỏ"
+      },
+      "examples": [
+        {
+          "en": "A bird is sitting in the tree.",
+          "vi": "Một con chim đang đậu trên cây."
+        },
+        {
+          "en": "I can hear the birds in the morning.",
+          "vi": "Tôi có thể nghe tiếng chim vào buổi sáng."
+        }
+      ],
+      "distractors": [
+        "fish",
+        "animal",
+        "tree"
+      ],
+      "status": "draft",
+      "icon": "🐦",
+      "normalized_word": "bird",
+      "topics": [
+        "p2-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bored",
+      "word": "bored",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-13",
+      "sense": {
+        "vi": "chán; buồn chán",
+        "def_en": "feeling that you have nothing interesting to do"
+      },
+      "phrase": {
+        "en": "feel bored",
+        "vi": "cảm thấy buồn chán"
+      },
+      "examples": [
+        {
+          "en": "I'm bored. Let's play a game.",
+          "vi": "Tôi chán quá. Chúng ta chơi trò chơi nhé."
+        },
+        {
+          "en": "The children were bored at home.",
+          "vi": "Bọn trẻ cảm thấy buồn chán khi ở nhà."
+        }
+      ],
+      "distractors": [
+        "boring",
+        "tired",
+        "excited"
+      ],
+      "status": "draft",
+      "icon": "😐",
+      "normalized_word": "bored",
+      "topics": [
+        "p2-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-boring",
+      "word": "boring",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-13",
+      "sense": {
+        "vi": "nhàm chán",
+        "def_en": "not interesting"
+      },
+      "phrase": {
+        "en": "boring film",
+        "vi": "bộ phim nhàm chán"
+      },
+      "examples": [
+        {
+          "en": "The film was really boring.",
+          "vi": "Bộ phim thực sự nhàm chán."
+        },
+        {
+          "en": "This book isn't boring.",
+          "vi": "Cuốn sách này không nhàm chán."
+        }
+      ],
+      "distractors": [
+        "bored",
+        "interesting",
+        "funny"
+      ],
+      "status": "draft",
+      "icon": "🥱",
+      "normalized_word": "boring",
+      "topics": [
+        "p2-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-brown",
+      "word": "brown",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-13",
+      "sense": {
+        "vi": "màu nâu",
+        "def_en": "having the colour of chocolate or coffee"
+      },
+      "phrase": {
+        "en": "brown eyes",
+        "vi": "mắt nâu"
+      },
+      "examples": [
+        {
+          "en": "My dog has brown eyes.",
+          "vi": "Con chó của tôi có đôi mắt nâu."
+        },
+        {
+          "en": "She is wearing a brown coat.",
+          "vi": "Cô ấy đang mặc một chiếc áo khoác màu nâu."
+        }
+      ],
+      "distractors": [
+        "black",
+        "blue",
+        "green"
+      ],
+      "status": "draft",
+      "icon": "🟤",
+      "normalized_word": "brown",
+      "topics": [
+        "p2-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bus",
+      "word": "bus",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-13",
+      "sense": {
+        "vi": "xe buýt",
+        "def_en": "a large vehicle that carries many people"
+      },
+      "phrase": {
+        "en": "by bus",
+        "vi": "bằng xe buýt"
+      },
+      "examples": [
+        {
+          "en": "I go to work by bus.",
+          "vi": "Tôi đi làm bằng xe buýt."
+        },
+        {
+          "en": "The bus is late today.",
+          "vi": "Hôm nay xe buýt đến muộn."
+        }
+      ],
+      "distractors": [
+        "train",
+        "bicycle",
+        "plane"
+      ],
+      "status": "draft",
+      "icon": "🚌",
+      "normalized_word": "bus",
+      "topics": [
+        "p2-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-busy",
+      "word": "busy",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-13",
+      "sense": {
+        "vi": "bận; bận rộn",
+        "def_en": "having a lot of things to do"
+      },
+      "phrase": {
+        "en": "busy day",
+        "vi": "một ngày bận rộn"
+      },
+      "examples": [
+        {
+          "en": "I'm busy this afternoon.",
+          "vi": "Chiều nay tôi bận."
+        },
+        {
+          "en": "The restaurant is always busy at lunch time.",
+          "vi": "Nhà hàng luôn đông khách vào giờ ăn trưa."
+        }
+      ],
+      "distractors": [
+        "free",
+        "quiet",
+        "empty"
+      ],
+      "status": "draft",
+      "icon": "⏰",
+      "normalized_word": "busy",
+      "topics": [
+        "p2-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cafe",
+      "word": "cafe",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-13",
+      "sense": {
+        "vi": "quán cà phê",
+        "def_en": "a place where you can buy coffee and other drinks or food"
+      },
+      "phrase": {
+        "en": "small cafe",
+        "vi": "quán cà phê nhỏ"
+      },
+      "examples": [
+        {
+          "en": "Let's meet at the cafe.",
+          "vi": "Chúng ta gặp nhau ở quán cà phê nhé."
+        },
+        {
+          "en": "There is a cafe near my office.",
+          "vi": "Có một quán cà phê gần văn phòng tôi."
+        }
+      ],
+      "distractors": [
+        "bank",
+        "school",
+        "hotel"
+      ],
+      "status": "draft",
+      "icon": "☕",
+      "normalized_word": "cafe",
+      "topics": [
+        "p2-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cake",
+      "word": "cake",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-13",
+      "sense": {
+        "vi": "bánh ngọt; bánh kem",
+        "def_en": "a sweet food made from flour, eggs and sugar"
+      },
+      "phrase": {
+        "en": "a piece of cake",
+        "vi": "một miếng bánh"
+      },
+      "examples": [
+        {
+          "en": "Would you like a piece of cake?",
+          "vi": "Bạn có muốn ăn một miếng bánh không?"
+        },
+        {
+          "en": "She made a chocolate cake.",
+          "vi": "Cô ấy đã làm một chiếc bánh sô-cô-la."
+        }
+      ],
+      "distractors": [
+        "bread",
+        "rice",
+        "soup"
+      ],
+      "status": "draft",
+      "icon": "🍰",
+      "normalized_word": "cake",
+      "topics": [
+        "p2-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-clean",
+      "word": "clean",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-13",
+      "sense": {
+        "vi": "sạch; sạch sẽ",
+        "def_en": "not dirty"
+      },
+      "phrase": {
+        "en": "clean room",
+        "vi": "phòng sạch"
+      },
+      "examples": [
+        {
+          "en": "Please keep your room clean.",
+          "vi": "Vui lòng giữ phòng của bạn sạch sẽ."
+        },
+        {
+          "en": "The kitchen is clean now.",
+          "vi": "Bây giờ nhà bếp đã sạch rồi."
+        }
+      ],
+      "distractors": [
+        "dirty",
+        "wet",
+        "busy"
+      ],
+      "status": "draft",
+      "icon": "🧼",
+      "normalized_word": "clean",
+      "topics": [
+        "p2-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cold",
+      "word": "cold",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-13",
+      "sense": {
+        "vi": "lạnh",
+        "def_en": "having a low temperature"
+      },
+      "phrase": {
+        "en": "cold weather",
+        "vi": "thời tiết lạnh"
+      },
+      "examples": [
+        {
+          "en": "It's very cold today.",
+          "vi": "Hôm nay trời rất lạnh."
+        },
+        {
+          "en": "I like cold water.",
+          "vi": "Tôi thích nước lạnh."
+        }
+      ],
+      "distractors": [
+        "hot",
+        "warm",
+        "dry"
+      ],
+      "status": "draft",
+      "icon": "❄️",
+      "normalized_word": "cold",
+      "topics": [
+        "p2-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-class",
+      "word": "class",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-13",
+      "sense": {
+        "vi": "lớp học; buổi học",
+        "def_en": "a group of students who learn together, or a lesson"
+      },
+      "phrase": {
+        "en": "English class",
+        "vi": "lớp tiếng Anh"
+      },
+      "examples": [
+        {
+          "en": "Our English class starts at nine.",
+          "vi": "Lớp tiếng Anh của chúng tôi bắt đầu lúc chín giờ."
+        },
+        {
+          "en": "There are twenty students in my class.",
+          "vi": "Có hai mươi học sinh trong lớp tôi."
+        }
+      ],
+      "distractors": [
+        "school",
+        "teacher",
+        "lesson"
+      ],
+      "status": "draft",
+      "icon": "🏫",
+      "normalized_word": "class",
+      "topics": [
+        "p2-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-classroom",
+      "word": "classroom",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-13",
+      "sense": {
+        "vi": "phòng học",
+        "def_en": "a room where students have lessons"
+      },
+      "phrase": {
+        "en": "in the classroom",
+        "vi": "trong lớp học"
+      },
+      "examples": [
+        {
+          "en": "The students are in the classroom.",
+          "vi": "Các học sinh đang ở trong phòng học."
+        },
+        {
+          "en": "Our classroom has four windows.",
+          "vi": "Phòng học của chúng tôi có bốn cửa sổ."
+        }
+      ],
+      "distractors": [
+        "bedroom",
+        "kitchen",
+        "office"
+      ],
+      "status": "draft",
+      "icon": "📚",
+      "normalized_word": "classroom",
+      "topics": [
+        "p2-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-computer",
+      "word": "computer",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-13",
+      "sense": {
+        "vi": "máy tính",
+        "def_en": "an electronic machine that stores information and helps you do different tasks"
+      },
+      "phrase": {
+        "en": "use a computer",
+        "vi": "sử dụng máy tính"
+      },
+      "examples": [
+        {
+          "en": "I use a computer at work.",
+          "vi": "Tôi sử dụng máy tính ở nơi làm việc."
+        },
+        {
+          "en": "Can I use your computer?",
+          "vi": "Tôi có thể sử dụng máy tính của bạn không?"
+        }
+      ],
+      "distractors": [
+        "phone",
+        "camera",
+        "television"
+      ],
+      "status": "draft",
+      "icon": "💻",
+      "normalized_word": "computer",
+      "topics": [
+        "p2-13"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

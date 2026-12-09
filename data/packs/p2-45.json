@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-45",
+    "dot": 2,
+    "title_vi": "Thời gian, du lịch và đời sống",
+    "title_en": "Time, Travel & Everyday Life",
+    "words": [
+      "w-today",
+      "w-together",
+      "w-toilet",
+      "w-tomato",
+      "w-tomorrow",
+      "w-tonight",
+      "w-too",
+      "w-tooth",
+      "w-topic",
+      "w-tourist",
+      "w-traffic",
+      "w-train",
+      "w-travel",
+      "w-tree",
+      "w-trip",
+      "w-trousers",
+      "w-true",
+      "w-try",
+      "w-tuesday",
+      "w-turn"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-today",
+      "word": "today",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-45",
+      "sense": {
+        "vi": "hôm nay",
+        "def_en": "on or during this day"
+      },
+      "phrase": {
+        "en": "today's weather",
+        "vi": "thời tiết hôm nay"
+      },
+      "examples": [
+        {
+          "en": "I'm busy today, but I'm free tomorrow.",
+          "vi": "Hôm nay tôi bận, nhưng ngày mai tôi rảnh."
+        },
+        {
+          "en": "Today is my first day at work.",
+          "vi": "Hôm nay là ngày làm việc đầu tiên của tôi."
+        }
+      ],
+      "distractors": [
+        "yesterday",
+        "tomorrow",
+        "tonight"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "today",
+      "topics": [
+        "p2-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-together",
+      "word": "together",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-45",
+      "sense": {
+        "vi": "cùng nhau",
+        "def_en": "with or near another person or group"
+      },
+      "phrase": {
+        "en": "work together",
+        "vi": "làm việc cùng nhau"
+      },
+      "examples": [
+        {
+          "en": "We study English together every evening.",
+          "vi": "Chúng tôi học tiếng Anh cùng nhau mỗi tối."
+        },
+        {
+          "en": "Let's go to the meeting together.",
+          "vi": "Chúng ta cùng đi đến cuộc họp nhé."
+        }
+      ],
+      "distractors": [
+        "alone",
+        "apart",
+        "away"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "together",
+      "topics": [
+        "p2-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-toilet",
+      "word": "toilet",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-45",
+      "sense": {
+        "vi": "nhà vệ sinh; phòng vệ sinh",
+        "def_en": "a room or place with a toilet"
+      },
+      "phrase": {
+        "en": "use the toilet",
+        "vi": "đi vệ sinh"
+      },
+      "examples": [
+        {
+          "en": "Excuse me, where is the toilet?",
+          "vi": "Xin lỗi, nhà vệ sinh ở đâu?"
+        },
+        {
+          "en": "The toilets are at the end of the hall.",
+          "vi": "Nhà vệ sinh ở cuối hành lang."
+        }
+      ],
+      "distractors": [
+        "kitchen",
+        "bedroom",
+        "balcony"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "toilet",
+      "topics": [
+        "p2-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tomato",
+      "word": "tomato",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-45",
+      "sense": {
+        "vi": "cà chua",
+        "def_en": "a soft, round, usually red fruit used as a vegetable in cooking"
+      },
+      "phrase": {
+        "en": "tomato soup",
+        "vi": "súp cà chua"
+      },
+      "examples": [
+        {
+          "en": "Add a tomato to the salad.",
+          "vi": "Thêm một quả cà chua vào món salad."
+        },
+        {
+          "en": "These tomatoes are fresh.",
+          "vi": "Những quả cà chua này còn tươi."
+        }
+      ],
+      "distractors": [
+        "potato",
+        "carrot",
+        "onion"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "tomato",
+      "topics": [
+        "p2-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tomorrow",
+      "word": "tomorrow",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-45",
+      "sense": {
+        "vi": "ngày mai",
+        "def_en": "on the day after today"
+      },
+      "phrase": {
+        "en": "see you tomorrow",
+        "vi": "hẹn gặp ngày mai"
+      },
+      "examples": [
+        {
+          "en": "I'll call you tomorrow morning.",
+          "vi": "Tôi sẽ gọi cho bạn vào sáng mai."
+        },
+        {
+          "en": "Are you working tomorrow?",
+          "vi": "Ngày mai bạn có làm việc không?"
+        }
+      ],
+      "distractors": [
+        "yesterday",
+        "today",
+        "tonight"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "tomorrow",
+      "topics": [
+        "p2-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tonight",
+      "word": "tonight",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-45",
+      "sense": {
+        "vi": "tối nay",
+        "def_en": "during the evening or night of this day"
+      },
+      "phrase": {
+        "en": "tonight's meeting",
+        "vi": "cuộc họp tối nay"
+      },
+      "examples": [
+        {
+          "en": "We're having dinner with friends tonight.",
+          "vi": "Tối nay chúng tôi ăn tối với bạn bè."
+        },
+        {
+          "en": "I don't want to watch television tonight.",
+          "vi": "Tối nay tôi không muốn xem ti vi."
+        }
+      ],
+      "distractors": [
+        "last night",
+        "tomorrow",
+        "yesterday"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "tonight",
+      "topics": [
+        "p2-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-too",
+      "word": "too",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-45",
+      "sense": {
+        "vi": "cũng; quá",
+        "def_en": "used to say that something is more than is needed or wanted, or that something is true for another person"
+      },
+      "phrase": {
+        "en": "too much",
+        "vi": "quá nhiều"
+      },
+      "examples": [
+        {
+          "en": "This bag is too heavy for me.",
+          "vi": "Chiếc túi này quá nặng đối với tôi."
+        },
+        {
+          "en": "I like football too.",
+          "vi": "Tôi cũng thích bóng đá."
+        }
+      ],
+      "distractors": [
+        "enough",
+        "never",
+        "only"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "too",
+      "topics": [
+        "p2-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tooth",
+      "word": "tooth",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-45",
+      "sense": {
+        "vi": "răng",
+        "def_en": "one of the hard white parts in your mouth that you use for eating"
+      },
+      "phrase": {
+        "en": "brush your teeth",
+        "vi": "đánh răng"
+      },
+      "examples": [
+        {
+          "en": "I have a pain in my tooth.",
+          "vi": "Tôi bị đau răng."
+        },
+        {
+          "en": "You should brush each tooth carefully.",
+          "vi": "Bạn nên chải từng chiếc răng cẩn thận."
+        }
+      ],
+      "distractors": [
+        "tongue",
+        "finger",
+        "knee"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "tooth",
+      "topics": [
+        "p2-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-topic",
+      "word": "topic",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-45",
+      "sense": {
+        "vi": "chủ đề; đề tài",
+        "def_en": "a subject that people talk or write about"
+      },
+      "phrase": {
+        "en": "talk about a topic",
+        "vi": "nói về một chủ đề"
+      },
+      "examples": [
+        {
+          "en": "Today's topic is healthy eating.",
+          "vi": "Chủ đề hôm nay là ăn uống lành mạnh."
+        },
+        {
+          "en": "Choose a topic for your presentation.",
+          "vi": "Hãy chọn một chủ đề cho bài thuyết trình."
+        }
+      ],
+      "distractors": [
+        "answer",
+        "question",
+        "sentence"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "topic",
+      "topics": [
+        "p2-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tourist",
+      "word": "tourist",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-45",
+      "sense": {
+        "vi": "khách du lịch",
+        "def_en": "a person who visits a place for pleasure"
+      },
+      "phrase": {
+        "en": "a foreign tourist",
+        "vi": "khách du lịch nước ngoài"
+      },
+      "examples": [
+        {
+          "en": "The city is full of tourists in summer.",
+          "vi": "Thành phố có rất nhiều khách du lịch vào mùa hè."
+        },
+        {
+          "en": "A tourist asked me for directions.",
+          "vi": "Một du khách hỏi tôi đường đi."
+        }
+      ],
+      "distractors": [
+        "resident",
+        "worker",
+        "driver"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "tourist",
+      "topics": [
+        "p2-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-traffic",
+      "word": "traffic",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-45",
+      "sense": {
+        "vi": "giao thông; xe cộ",
+        "def_en": "the vehicles moving along a road or street"
+      },
+      "phrase": {
+        "en": "heavy traffic",
+        "vi": "giao thông đông đúc"
+      },
+      "examples": [
+        {
+          "en": "There is a lot of traffic this morning.",
+          "vi": "Sáng nay giao thông rất đông."
+        },
+        {
+          "en": "We were late because of the traffic.",
+          "vi": "Chúng tôi đến muộn vì tình trạng giao thông."
+        }
+      ],
+      "distractors": [
+        "weather",
+        "noise",
+        "luggage"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "traffic",
+      "topics": [
+        "p2-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-train",
+      "word": "train",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-45",
+      "sense": {
+        "vi": "tàu hỏa",
+        "def_en": "a number of connected railway vehicles pulled by an engine"
+      },
+      "phrase": {
+        "en": "catch a train",
+        "vi": "bắt tàu"
+      },
+      "examples": [
+        {
+          "en": "I take the train to work.",
+          "vi": "Tôi đi tàu hỏa đến chỗ làm."
+        },
+        {
+          "en": "The train arrives at six o'clock.",
+          "vi": "Chuyến tàu đến lúc sáu giờ."
+        }
+      ],
+      "distractors": [
+        "bus",
+        "plane",
+        "bicycle"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "train",
+      "topics": [
+        "p2-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-travel",
+      "word": "travel",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-45",
+      "sense": {
+        "vi": "đi du lịch; đi lại",
+        "def_en": "to go from one place to another, especially over a long distance"
+      },
+      "phrase": {
+        "en": "travel abroad",
+        "vi": "đi du lịch nước ngoài"
+      },
+      "examples": [
+        {
+          "en": "I'd like to travel around Japan one day.",
+          "vi": "Một ngày nào đó tôi muốn đi du lịch vòng quanh Nhật Bản."
+        },
+        {
+          "en": "She travels to work by train.",
+          "vi": "Cô ấy đi làm bằng tàu hỏa."
+        }
+      ],
+      "distractors": [
+        "stay",
+        "wait",
+        "stop"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "travel",
+      "topics": [
+        "p2-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tree",
+      "word": "tree",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-45",
+      "sense": {
+        "vi": "cây",
+        "def_en": "a tall plant with a trunk, branches and leaves"
+      },
+      "phrase": {
+        "en": "plant a tree",
+        "vi": "trồng một cái cây"
+      },
+      "examples": [
+        {
+          "en": "There is a large tree in our garden.",
+          "vi": "Có một cây lớn trong vườn nhà chúng tôi."
+        },
+        {
+          "en": "The children sat under the tree.",
+          "vi": "Bọn trẻ ngồi dưới gốc cây."
+        }
+      ],
+      "distractors": [
+        "flower",
+        "grass",
+        "leaf"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "tree",
+      "topics": [
+        "p2-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-trip",
+      "word": "trip",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-45",
+      "sense": {
+        "vi": "chuyến đi",
+        "def_en": "a journey to a place and back, often for a short time"
+      },
+      "phrase": {
+        "en": "a business trip",
+        "vi": "chuyến công tác"
+      },
+      "examples": [
+        {
+          "en": "We're planning a trip to Da Nang.",
+          "vi": "Chúng tôi đang lên kế hoạch cho chuyến đi Đà Nẵng."
+        },
+        {
+          "en": "The school trip was great fun.",
+          "vi": "Chuyến đi của trường rất vui."
+        }
+      ],
+      "distractors": [
+        "lesson",
+        "meeting",
+        "holiday"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "trip",
+      "topics": [
+        "p2-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-trousers",
+      "word": "trousers",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-45",
+      "sense": {
+        "vi": "quần dài",
+        "def_en": "a piece of clothing that covers the body from the waist to the feet, with a separate part for each leg"
+      },
+      "phrase": {
+        "en": "a pair of trousers",
+        "vi": "một chiếc quần dài"
+      },
+      "examples": [
+        {
+          "en": "He wore black trousers to the interview.",
+          "vi": "Anh ấy mặc quần dài màu đen đến buổi phỏng vấn."
+        },
+        {
+          "en": "These trousers are too long for me.",
+          "vi": "Chiếc quần này quá dài đối với tôi."
+        }
+      ],
+      "distractors": [
+        "shorts",
+        "gloves",
+        "socks"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "trousers",
+      "topics": [
+        "p2-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-true",
+      "word": "true",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-45",
+      "sense": {
+        "vi": "đúng; có thật",
+        "def_en": "based on facts and not false"
+      },
+      "phrase": {
+        "en": "a true story",
+        "vi": "một câu chuyện có thật"
+      },
+      "examples": [
+        {
+          "en": "Is it true that she is moving abroad?",
+          "vi": "Có thật là cô ấy sắp chuyển ra nước ngoài không?"
+        },
+        {
+          "en": "The story is based on true events.",
+          "vi": "Câu chuyện dựa trên những sự kiện có thật."
+        }
+      ],
+      "distractors": [
+        "false",
+        "wrong",
+        "unclear"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "true",
+      "topics": [
+        "p2-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-try",
+      "word": "try",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-45",
+      "sense": {
+        "vi": "thử; cố gắng",
+        "def_en": "to do something to see if it works or to make an effort to do it"
+      },
+      "phrase": {
+        "en": "try again",
+        "vi": "thử lại"
+      },
+      "examples": [
+        {
+          "en": "You can try again if you make a mistake.",
+          "vi": "Bạn có thể thử lại nếu mắc lỗi."
+        },
+        {
+          "en": "I'm trying to learn five new words a day.",
+          "vi": "Tôi đang cố gắng học năm từ mới mỗi ngày."
+        }
+      ],
+      "distractors": [
+        "avoid",
+        "refuse",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "try",
+      "topics": [
+        "p2-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tuesday",
+      "word": "Tuesday",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-45",
+      "sense": {
+        "vi": "thứ Ba",
+        "def_en": "the day of the week after Monday and before Wednesday"
+      },
+      "phrase": {
+        "en": "on Tuesday",
+        "vi": "vào thứ Ba"
+      },
+      "examples": [
+        {
+          "en": "The class meets every Tuesday.",
+          "vi": "Lớp học gặp nhau vào mỗi thứ Ba."
+        },
+        {
+          "en": "Tuesday is usually a busy day for me.",
+          "vi": "Thứ Ba thường là một ngày bận rộn đối với tôi."
+        }
+      ],
+      "distractors": [
+        "Monday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "tuesday",
+      "topics": [
+        "p2-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-turn",
+      "word": "turn",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-45",
+      "sense": {
+        "vi": "xoay; rẽ; chuyển hướng",
+        "def_en": "to move or make something move around a central point or in a different direction"
+      },
+      "phrase": {
+        "en": "turn left",
+        "vi": "rẽ trái"
+      },
+      "examples": [
+        {
+          "en": "Turn left at the next street.",
+          "vi": "Rẽ trái ở con phố tiếp theo."
+        },
+        {
+          "en": "Please turn the page.",
+          "vi": "Vui lòng lật trang."
+        }
+      ],
+      "distractors": [
+        "stop",
+        "stay",
+        "follow"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "turn",
+      "topics": [
+        "p2-45"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

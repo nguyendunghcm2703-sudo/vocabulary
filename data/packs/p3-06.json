@@ -1,0 +1,311 @@
+{
+  "pack": {
+    "id": "p3-06",
+    "dot": 3,
+    "title_vi": "Thành phố",
+    "words": [
+      "w-place",
+      "w-city",
+      "w-town",
+      "w-country",
+      "w-world",
+      "w-street",
+      "w-shop"
+    ],
+    "title_en": "The city",
+    "theme": {
+      "h": 215,
+      "e": "🏙️"
+    }
+  },
+  "words": [
+    {
+      "id": "w-place",
+      "word": "place",
+      "pos": "n./v.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-06",
+      "sense": {
+        "vi": "nơi; chỗ",
+        "def_en": "a position or an area"
+      },
+      "phrase": {
+        "en": "a nice place",
+        "vi": "một nơi đẹp"
+      },
+      "examples": [
+        {
+          "en": "This is a nice place.",
+          "vi": "Đây là một nơi đẹp."
+        },
+        {
+          "en": "I know a good place to eat.",
+          "vi": "Tôi biết một nơi ăn ngon."
+        },
+        {
+          "en": "Place the cups on the table.",
+          "vi": "Hãy đặt những chiếc cốc lên bàn."
+        }
+      ],
+      "distractors": [
+        "location",
+        "area",
+        "spot"
+      ],
+      "status": "draft",
+      "icon": "📍",
+      "normalized_word": "place",
+      "topics": [
+        "p3-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-city",
+      "word": "city",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-06",
+      "sense": {
+        "vi": "thành phố",
+        "def_en": "a big town where many people live"
+      },
+      "phrase": {
+        "en": "a big city",
+        "vi": "một thành phố lớn"
+      },
+      "examples": [
+        {
+          "en": "I live in a big city.",
+          "vi": "Tôi sống ở một thành phố lớn."
+        },
+        {
+          "en": "The city has many shops.",
+          "vi": "Thành phố có nhiều cửa hàng."
+        }
+      ],
+      "distractors": [
+        "town",
+        "village",
+        "capital"
+      ],
+      "status": "draft",
+      "icon": "🏙️",
+      "normalized_word": "city",
+      "topics": [
+        "p3-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-town",
+      "word": "town",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-06",
+      "sense": {
+        "vi": "thị trấn",
+        "def_en": "a place with houses and shops, smaller than a city"
+      },
+      "phrase": {
+        "en": "a small town",
+        "vi": "một thị trấn nhỏ"
+      },
+      "examples": [
+        {
+          "en": "My town is small.",
+          "vi": "Thị trấn của tôi nhỏ."
+        },
+        {
+          "en": "There is a park in the town.",
+          "vi": "Có một công viên trong thị trấn."
+        }
+      ],
+      "distractors": [
+        "city",
+        "village",
+        "suburb"
+      ],
+      "status": "draft",
+      "icon": "🏘️",
+      "normalized_word": "town",
+      "topics": [
+        "p3-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-country",
+      "word": "country",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-06",
+      "sense": {
+        "vi": "đất nước; quốc gia",
+        "def_en": "a place with its own government, like Vietnam"
+      },
+      "phrase": {
+        "en": "a big country",
+        "vi": "một đất nước lớn"
+      },
+      "examples": [
+        {
+          "en": "Vietnam is a country.",
+          "vi": "Việt Nam là một đất nước."
+        },
+        {
+          "en": "I want to visit many countries.",
+          "vi": "Tôi muốn thăm nhiều nước."
+        }
+      ],
+      "distractors": [
+        "nation",
+        "state",
+        "island"
+      ],
+      "status": "draft",
+      "icon": "🗺️",
+      "normalized_word": "country",
+      "topics": [
+        "p3-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-world",
+      "word": "world",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-06",
+      "sense": {
+        "vi": "thế giới",
+        "def_en": "the earth and all its countries"
+      },
+      "phrase": {
+        "en": "in the world",
+        "vi": "trên thế giới"
+      },
+      "examples": [
+        {
+          "en": "There are many countries in the world.",
+          "vi": "Có nhiều nước trên thế giới."
+        },
+        {
+          "en": "He wants to see the world.",
+          "vi": "Anh ấy muốn khám phá thế giới."
+        }
+      ],
+      "distractors": [
+        "planet",
+        "earth",
+        "universe"
+      ],
+      "status": "draft",
+      "icon": "🌍",
+      "normalized_word": "world",
+      "topics": [
+        "p3-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-street",
+      "word": "street",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-06",
+      "sense": {
+        "vi": "đường phố",
+        "def_en": "a public road in a town or city, usually with buildings along it"
+      },
+      "phrase": {
+        "en": "a long street",
+        "vi": "một con phố dài"
+      },
+      "examples": [
+        {
+          "en": "My house is on this street.",
+          "vi": "Nhà tôi ở trên con phố này."
+        },
+        {
+          "en": "There are many shops along this street.",
+          "vi": "Có nhiều cửa hàng dọc theo con phố này."
+        }
+      ],
+      "distractors": [
+        "road",
+        "avenue",
+        "lane"
+      ],
+      "status": "draft",
+      "icon": "🛣️",
+      "normalized_word": "street",
+      "topics": [
+        "p3-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shop",
+      "word": "shop",
+      "pos": "n./v.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-06",
+      "sense": {
+        "vi": "cửa hàng",
+        "def_en": "a place where you buy things"
+      },
+      "phrase": {
+        "en": "a shop",
+        "vi": "một cửa hàng"
+      },
+      "examples": [
+        {
+          "en": "The shop is open.",
+          "vi": "Cửa hàng đang mở."
+        },
+        {
+          "en": "I buy bread at the shop.",
+          "vi": "Tôi mua bánh mì ở cửa hàng."
+        },
+        {
+          "en": "I usually shop for groceries on Saturdays.",
+          "vi": "Tôi thường mua thực phẩm vào thứ Bảy."
+        }
+      ],
+      "distractors": [
+        "store",
+        "market",
+        "supermarket"
+      ],
+      "status": "draft",
+      "icon": "🏪",
+      "normalized_word": "shop",
+      "topics": [
+        "p3-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

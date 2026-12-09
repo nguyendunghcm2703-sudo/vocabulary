@@ -1,0 +1,922 @@
+{
+  "pack": {
+    "id": "p3-17",
+    "dot": 3,
+    "title_vi": "Đời sống, hoạt động và xã hội",
+    "title_en": "Daily Life, Activities & Society",
+    "words": [
+      "w-continent",
+      "w-continue",
+      "w-control",
+      "w-cooker",
+      "w-copy",
+      "w-corner",
+      "w-correctly",
+      "w-count",
+      "w-couple",
+      "w-cover",
+      "w-crazy",
+      "w-creative",
+      "w-credit",
+      "w-crime",
+      "w-criminal",
+      "w-cross",
+      "w-crowd",
+      "w-crowded",
+      "w-cry",
+      "w-cupboard",
+      "w-curly",
+      "w-cycle"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-continent",
+      "word": "continent",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-17",
+      "sense": {
+        "vi": "châu lục",
+        "def_en": "one of the large areas of land on Earth, such as Africa or Asia"
+      },
+      "phrase": {
+        "en": "the continent of Europe",
+        "vi": "châu lục châu Âu"
+      },
+      "examples": [
+        {
+          "en": "Asia is the largest continent.",
+          "vi": "Châu Á là châu lục lớn nhất."
+        },
+        {
+          "en": "There are seven continents in the world.",
+          "vi": "Trên thế giới có bảy châu lục."
+        }
+      ],
+      "distractors": [
+        "island",
+        "ocean",
+        "country"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "continent",
+      "topics": [
+        "p3-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-continue",
+      "word": "continue",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-17",
+      "sense": {
+        "vi": "tiếp tục",
+        "def_en": "to keep doing something without stopping"
+      },
+      "phrase": {
+        "en": "continue working",
+        "vi": "tiếp tục làm việc"
+      },
+      "examples": [
+        {
+          "en": "Please continue reading the next paragraph.",
+          "vi": "Vui lòng tiếp tục đọc đoạn tiếp theo."
+        },
+        {
+          "en": "The rain continued throughout the afternoon.",
+          "vi": "Trời tiếp tục mưa suốt buổi chiều."
+        }
+      ],
+      "distractors": [
+        "stop",
+        "finish",
+        "pause"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "continue",
+      "topics": [
+        "p3-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-control",
+      "word": "control",
+      "pos": "n./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-17",
+      "sense": {
+        "vi": "sự kiểm soát; quyền điều khiển",
+        "def_en": "the power to make decisions about something or make it work as you want"
+      },
+      "phrase": {
+        "en": "take control",
+        "vi": "nắm quyền kiểm soát"
+      },
+      "examples": [
+        {
+          "en": "She took control of the project.",
+          "vi": "Cô ấy nắm quyền điều hành dự án."
+        },
+        {
+          "en": "The remote control is on the table.",
+          "vi": "Điều khiển từ xa ở trên bàn."
+        }
+      ],
+      "distractors": [
+        "power",
+        "authority",
+        "influence"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "control",
+      "topics": [
+        "p3-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cooker",
+      "word": "cooker",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-17",
+      "sense": {
+        "vi": "bếp nấu",
+        "def_en": "a piece of equipment used for cooking food"
+      },
+      "phrase": {
+        "en": "gas cooker",
+        "vi": "bếp gas"
+      },
+      "examples": [
+        {
+          "en": "The cooker is next to the fridge.",
+          "vi": "Bếp nấu ở cạnh tủ lạnh."
+        },
+        {
+          "en": "He turned off the cooker after making dinner.",
+          "vi": "Anh ấy tắt bếp sau khi nấu bữa tối."
+        }
+      ],
+      "distractors": [
+        "fridge",
+        "sink",
+        "oven glove"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "cooker",
+      "topics": [
+        "p3-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-copy",
+      "word": "copy",
+      "pos": "n./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-17",
+      "sense": {
+        "vi": "bản sao; bản chép",
+        "def_en": "something that is made to look exactly like or be the same as another thing"
+      },
+      "phrase": {
+        "en": "a copy of the document",
+        "vi": "một bản sao của tài liệu"
+      },
+      "examples": [
+        {
+          "en": "Could you make a copy of this document?",
+          "vi": "Bạn có thể tạo một bản sao của tài liệu này không?"
+        },
+        {
+          "en": "Please send me a copy of the report.",
+          "vi": "Vui lòng gửi cho tôi một bản sao của báo cáo."
+        }
+      ],
+      "distractors": [
+        "original",
+        "draft",
+        "summary"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "copy",
+      "topics": [
+        "p3-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-corner",
+      "word": "corner",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-17",
+      "sense": {
+        "vi": "góc",
+        "def_en": "a place where two lines, walls or streets meet"
+      },
+      "phrase": {
+        "en": "at the corner",
+        "vi": "ở góc"
+      },
+      "examples": [
+        {
+          "en": "There is a small shop at the corner of the street.",
+          "vi": "Có một cửa hàng nhỏ ở góc phố."
+        },
+        {
+          "en": "Put the chair in the corner of the room.",
+          "vi": "Hãy đặt chiếc ghế ở góc phòng."
+        }
+      ],
+      "distractors": [
+        "centre",
+        "middle",
+        "edge"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "corner",
+      "topics": [
+        "p3-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-correctly",
+      "word": "correctly",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-17",
+      "sense": {
+        "vi": "một cách chính xác",
+        "def_en": "in a way that is right and has no mistakes"
+      },
+      "phrase": {
+        "en": "spell correctly",
+        "vi": "đánh vần chính xác"
+      },
+      "examples": [
+        {
+          "en": "Make sure you spell my name correctly.",
+          "vi": "Hãy chắc chắn rằng bạn đánh vần đúng tên tôi."
+        },
+        {
+          "en": "She answered all the questions correctly.",
+          "vi": "Cô ấy trả lời chính xác tất cả câu hỏi."
+        }
+      ],
+      "distractors": [
+        "incorrectly",
+        "carelessly",
+        "slowly"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "correctly",
+      "topics": [
+        "p3-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-count",
+      "word": "count",
+      "pos": "v./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-17",
+      "sense": {
+        "vi": "đếm; tính số lượng",
+        "def_en": "to say numbers in order or find the total number of people or things"
+      },
+      "phrase": {
+        "en": "count to ten",
+        "vi": "đếm đến mười"
+      },
+      "examples": [
+        {
+          "en": "Can you count from one to twenty?",
+          "vi": "Bạn có thể đếm từ một đến hai mươi không?"
+        },
+        {
+          "en": "Please count the chairs before the guests arrive.",
+          "vi": "Vui lòng đếm số ghế trước khi khách đến."
+        }
+      ],
+      "distractors": [
+        "guess",
+        "measure",
+        "weigh"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "count",
+      "topics": [
+        "p3-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-couple",
+      "word": "couple",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-17",
+      "sense": {
+        "vi": "hai người; một cặp; vài",
+        "def_en": "two people or things considered together, or a small number of things"
+      },
+      "phrase": {
+        "en": "a married couple",
+        "vi": "một cặp vợ chồng"
+      },
+      "examples": [
+        {
+          "en": "The couple moved to a new apartment.",
+          "vi": "Cặp đôi chuyển đến một căn hộ mới."
+        },
+        {
+          "en": "I'll be ready in a couple of minutes.",
+          "vi": "Tôi sẽ sẵn sàng trong vài phút nữa."
+        }
+      ],
+      "distractors": [
+        "crowd",
+        "single",
+        "group"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "couple",
+      "topics": [
+        "p3-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cover",
+      "word": "cover",
+      "pos": "v./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-17",
+      "sense": {
+        "vi": "che; phủ; bao gồm",
+        "def_en": "to put something over something else, or to include or deal with a subject"
+      },
+      "phrase": {
+        "en": "cover the table",
+        "vi": "phủ khăn lên bàn"
+      },
+      "examples": [
+        {
+          "en": "Cover the food before you put it in the fridge.",
+          "vi": "Hãy đậy thức ăn trước khi cho vào tủ lạnh."
+        },
+        {
+          "en": "The course covers basic computer skills.",
+          "vi": "Khóa học bao gồm các kỹ năng máy tính cơ bản."
+        }
+      ],
+      "distractors": [
+        "uncover",
+        "expose",
+        "remove"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "cover",
+      "topics": [
+        "p3-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-crazy",
+      "word": "crazy",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-17",
+      "sense": {
+        "vi": "điên rồ; rất lạ; say mê",
+        "def_en": "very strange or unreasonable, or extremely enthusiastic about something"
+      },
+      "phrase": {
+        "en": "crazy about football",
+        "vi": "rất mê bóng đá"
+      },
+      "examples": [
+        {
+          "en": "My brother is crazy about football.",
+          "vi": "Em trai tôi rất mê bóng đá."
+        },
+        {
+          "en": "That sounds like a crazy idea.",
+          "vi": "Ý tưởng đó nghe thật điên rồ."
+        }
+      ],
+      "distractors": [
+        "sensible",
+        "calm",
+        "ordinary"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "crazy",
+      "topics": [
+        "p3-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-creative",
+      "word": "creative",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-17",
+      "sense": {
+        "vi": "sáng tạo",
+        "def_en": "able to produce new ideas or make interesting things"
+      },
+      "phrase": {
+        "en": "a creative idea",
+        "vi": "một ý tưởng sáng tạo"
+      },
+      "examples": [
+        {
+          "en": "The children made a creative poster for the school.",
+          "vi": "Các em nhỏ làm một tấm áp phích sáng tạo cho trường."
+        },
+        {
+          "en": "We need a creative way to solve this problem.",
+          "vi": "Chúng ta cần một cách sáng tạo để giải quyết vấn đề này."
+        }
+      ],
+      "distractors": [
+        "unimaginative",
+        "ordinary",
+        "repetitive"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "creative",
+      "topics": [
+        "p3-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-credit",
+      "word": "credit",
+      "pos": "n./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-17",
+      "sense": {
+        "vi": "tín dụng; sự ghi nhận",
+        "def_en": "an arrangement to pay for something later, or praise for an achievement"
+      },
+      "phrase": {
+        "en": "credit card",
+        "vi": "thẻ tín dụng"
+      },
+      "examples": [
+        {
+          "en": "I paid for the tickets by credit card.",
+          "vi": "Tôi thanh toán vé bằng thẻ tín dụng."
+        },
+        {
+          "en": "She deserves credit for the team's success.",
+          "vi": "Cô ấy xứng đáng được ghi nhận vì thành công của đội."
+        },
+        {
+          "en": "The report credits the team with improving the service.",
+          "vi": "Báo cáo ghi nhận công lao của nhóm trong việc cải thiện dịch vụ."
+        }
+      ],
+      "distractors": [
+        "cash",
+        "debt",
+        "blame"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "credit",
+      "topics": [
+        "p3-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-crime",
+      "word": "crime",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-17",
+      "sense": {
+        "vi": "tội phạm; hành vi phạm pháp",
+        "def_en": "an action that is against the law"
+      },
+      "phrase": {
+        "en": "commit a crime",
+        "vi": "phạm tội"
+      },
+      "examples": [
+        {
+          "en": "The police are investigating the crime.",
+          "vi": "Cảnh sát đang điều tra vụ án."
+        },
+        {
+          "en": "The book is about a crime in a small town.",
+          "vi": "Cuốn sách nói về một vụ án ở thị trấn nhỏ."
+        }
+      ],
+      "distractors": [
+        "law",
+        "permission",
+        "reward"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "crime",
+      "topics": [
+        "p3-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-criminal",
+      "word": "criminal",
+      "pos": "n./adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-17",
+      "sense": {
+        "vi": "tội phạm; adj. thuộc tội phạm",
+        "def_en": "a person who has committed a crime, or relating to crime"
+      },
+      "phrase": {
+        "en": "criminal activity",
+        "vi": "hoạt động phạm pháp"
+      },
+      "examples": [
+        {
+          "en": "The criminal was found by the police.",
+          "vi": "Tên tội phạm đã bị cảnh sát tìm thấy."
+        },
+        {
+          "en": "The programme explains how criminal behaviour is investigated.",
+          "vi": "Chương trình giải thích cách hành vi phạm pháp được điều tra."
+        }
+      ],
+      "distractors": [
+        "victim",
+        "witness",
+        "judge"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "criminal",
+      "topics": [
+        "p3-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cross",
+      "word": "cross",
+      "pos": "v./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-17",
+      "sense": {
+        "vi": "băng qua; đi qua",
+        "def_en": "to go from one side of something to the other"
+      },
+      "phrase": {
+        "en": "cross the road",
+        "vi": "băng qua đường"
+      },
+      "examples": [
+        {
+          "en": "Look both ways before you cross the road.",
+          "vi": "Hãy nhìn cả hai phía trước khi băng qua đường."
+        },
+        {
+          "en": "We crossed the bridge on foot.",
+          "vi": "Chúng tôi đi bộ qua cây cầu."
+        }
+      ],
+      "distractors": [
+        "enter",
+        "follow",
+        "remain"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "cross",
+      "topics": [
+        "p3-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-crowd",
+      "word": "crowd",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-17",
+      "sense": {
+        "vi": "đám đông",
+        "def_en": "a large group of people gathered together"
+      },
+      "phrase": {
+        "en": "a large crowd",
+        "vi": "một đám đông lớn"
+      },
+      "examples": [
+        {
+          "en": "A crowd waited outside the stadium.",
+          "vi": "Một đám đông chờ bên ngoài sân vận động."
+        },
+        {
+          "en": "The crowd cheered when the match ended.",
+          "vi": "Đám đông reo hò khi trận đấu kết thúc."
+        }
+      ],
+      "distractors": [
+        "individual",
+        "pair",
+        "family"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "crowd",
+      "topics": [
+        "p3-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-crowded",
+      "word": "crowded",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-17",
+      "sense": {
+        "vi": "đông đúc",
+        "def_en": "full of people or things"
+      },
+      "phrase": {
+        "en": "a crowded bus",
+        "vi": "một chiếc xe buýt đông đúc"
+      },
+      "examples": [
+        {
+          "en": "The train is usually crowded in the morning.",
+          "vi": "Tàu thường đông đúc vào buổi sáng."
+        },
+        {
+          "en": "We found a quiet table away from the crowded entrance.",
+          "vi": "Chúng tôi tìm được một chiếc bàn yên tĩnh, tránh xa lối vào đông người."
+        }
+      ],
+      "distractors": [
+        "empty",
+        "quiet",
+        "spacious"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "crowded",
+      "topics": [
+        "p3-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cry",
+      "word": "cry",
+      "pos": "v./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-17",
+      "sense": {
+        "vi": "khóc; kêu lớn",
+        "def_en": "to produce tears from your eyes, especially because you are sad or hurt, or to shout loudly"
+      },
+      "phrase": {
+        "en": "cry with happiness",
+        "vi": "khóc vì hạnh phúc"
+      },
+      "examples": [
+        {
+          "en": "The film made some people cry.",
+          "vi": "Bộ phim khiến một số người bật khóc."
+        },
+        {
+          "en": "The baby began to cry when it was tired.",
+          "vi": "Em bé bắt đầu khóc khi mệt."
+        }
+      ],
+      "distractors": [
+        "laugh",
+        "smile",
+        "whisper"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "cry",
+      "topics": [
+        "p3-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cupboard",
+      "word": "cupboard",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-17",
+      "sense": {
+        "vi": "tủ đựng đồ",
+        "def_en": "a piece of furniture with shelves or doors used for storing things"
+      },
+      "phrase": {
+        "en": "kitchen cupboard",
+        "vi": "tủ bếp"
+      },
+      "examples": [
+        {
+          "en": "The cups are in the kitchen cupboard.",
+          "vi": "Những chiếc cốc ở trong tủ bếp."
+        },
+        {
+          "en": "Please put the plates back in the cupboard.",
+          "vi": "Vui lòng đặt đĩa trở lại tủ."
+        }
+      ],
+      "distractors": [
+        "drawer",
+        "shelf",
+        "table"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "cupboard",
+      "topics": [
+        "p3-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-curly",
+      "word": "curly",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-17",
+      "sense": {
+        "vi": "xoăn",
+        "def_en": "having hair that forms curves or rings"
+      },
+      "phrase": {
+        "en": "curly hair",
+        "vi": "tóc xoăn"
+      },
+      "examples": [
+        {
+          "en": "Her hair is naturally curly.",
+          "vi": "Tóc cô ấy xoăn tự nhiên."
+        },
+        {
+          "en": "The child has short, curly hair.",
+          "vi": "Đứa trẻ có mái tóc ngắn và xoăn."
+        }
+      ],
+      "distractors": [
+        "straight",
+        "bald",
+        "smooth"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "curly",
+      "topics": [
+        "p3-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cycle",
+      "word": "cycle",
+      "pos": "n./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-17",
+      "sense": {
+        "vi": "xe đạp; chu kỳ",
+        "def_en": "a bicycle, or a series of events that happen again and again"
+      },
+      "phrase": {
+        "en": "the life cycle",
+        "vi": "vòng đời"
+      },
+      "examples": [
+        {
+          "en": "The life cycle of a butterfly is fascinating.",
+          "vi": "Vòng đời của bướm thật thú vị."
+        },
+        {
+          "en": "The water cycle is important for life on Earth.",
+          "vi": "Vòng tuần hoàn nước rất quan trọng đối với sự sống trên Trái Đất."
+        }
+      ],
+      "distractors": [
+        "car",
+        "bus",
+        "train"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "cycle",
+      "topics": [
+        "p3-17"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

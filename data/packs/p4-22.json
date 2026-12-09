@@ -1,0 +1,844 @@
+{
+  "pack": {
+    "id": "p4-22",
+    "dot": 4,
+    "title_vi": "Nghệ thuật, ý tưởng và xã hội",
+    "title_en": "Arts, Ideas & Society",
+    "words": [
+      "w-persuade",
+      "w-photographer",
+      "w-photography",
+      "w-pin",
+      "w-pipe",
+      "w-planning",
+      "w-pleasant",
+      "w-pleasure",
+      "w-plenty",
+      "w-plot",
+      "w-plus",
+      "w-podcast",
+      "w-poem",
+      "w-poet",
+      "w-poetry",
+      "w-policy",
+      "w-political",
+      "w-politician",
+      "w-politics",
+      "w-port"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-persuade",
+      "word": "persuade",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-22",
+      "sense": {
+        "vi": "thuyết phục",
+        "def_en": "to make someone agree to do something by giving reasons"
+      },
+      "phrase": {
+        "en": "persuade a friend",
+        "vi": "thuyết phục một người bạn"
+      },
+      "examples": [
+        {
+          "en": "She tried to persuade her brother to join the club.",
+          "vi": "Cô ấy cố thuyết phục anh trai tham gia câu lạc bộ."
+        },
+        {
+          "en": "The facts persuaded us that the plan was safe.",
+          "vi": "Những sự thật đã thuyết phục chúng tôi rằng kế hoạch an toàn."
+        }
+      ],
+      "distractors": [
+        "warn",
+        "refuse",
+        "remind"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "persuade",
+      "topics": [
+        "p4-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-photographer",
+      "word": "photographer",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-22",
+      "sense": {
+        "vi": "nhiếp ảnh gia",
+        "def_en": "a person whose job or hobby is taking photographs"
+      },
+      "phrase": {
+        "en": "professional photographer",
+        "vi": "nhiếp ảnh gia chuyên nghiệp"
+      },
+      "examples": [
+        {
+          "en": "The photographer took pictures of the school event.",
+          "vi": "Nhiếp ảnh gia chụp ảnh sự kiện của trường."
+        },
+        {
+          "en": "A local photographer showed us her work.",
+          "vi": "Một nhiếp ảnh gia địa phương cho chúng tôi xem tác phẩm của cô ấy."
+        }
+      ],
+      "distractors": [
+        "journalist",
+        "painter",
+        "musician"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "photographer",
+      "topics": [
+        "p4-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-photography",
+      "word": "photography",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-22",
+      "sense": {
+        "vi": "nhiếp ảnh",
+        "def_en": "the activity or art of taking and producing photographs"
+      },
+      "phrase": {
+        "en": "digital photography",
+        "vi": "nhiếp ảnh kỹ thuật số"
+      },
+      "examples": [
+        {
+          "en": "He became interested in photography at school.",
+          "vi": "Cậu ấy bắt đầu yêu thích nhiếp ảnh từ khi còn đi học."
+        },
+        {
+          "en": "Photography helps me notice small details.",
+          "vi": "Nhiếp ảnh giúp tôi chú ý đến những chi tiết nhỏ."
+        }
+      ],
+      "distractors": [
+        "painting",
+        "sculpture",
+        "architecture"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "photography",
+      "topics": [
+        "p4-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pin",
+      "word": "pin",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-22",
+      "sense": {
+        "vi": "ghim; đinh ghim",
+        "def_en": "a small thin piece of metal used to fasten things"
+      },
+      "phrase": {
+        "en": "safety pin",
+        "vi": "kim băng"
+      },
+      "examples": [
+        {
+          "en": "She used a pin to attach the note to the board.",
+          "vi": "Cô ấy dùng ghim để gắn tờ ghi chú lên bảng."
+        },
+        {
+          "en": "There was a small pin on the map.",
+          "vi": "Có một chiếc ghim nhỏ trên bản đồ."
+        },
+        {
+          "en": "Pin the notice to the board.",
+          "vi": "Ghim thông báo lên bảng."
+        }
+      ],
+      "distractors": [
+        "rope",
+        "button",
+        "brush"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pin",
+      "topics": [
+        "p4-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pipe",
+      "word": "pipe",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-22",
+      "sense": {
+        "vi": "đường ống",
+        "def_en": "a tube used for carrying water, gas or other liquids"
+      },
+      "phrase": {
+        "en": "water pipe",
+        "vi": "đường ống nước"
+      },
+      "examples": [
+        {
+          "en": "A broken pipe caused water to leak into the kitchen.",
+          "vi": "Một đường ống bị vỡ khiến nước rò rỉ vào bếp."
+        },
+        {
+          "en": "The workers replaced the old pipe.",
+          "vi": "Các công nhân thay đường ống cũ."
+        }
+      ],
+      "distractors": [
+        "wire",
+        "shelf",
+        "fence"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pipe",
+      "topics": [
+        "p4-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-planning",
+      "word": "planning",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-22",
+      "sense": {
+        "vi": "việc lập kế hoạch",
+        "def_en": "the process of deciding what you will do and how you will do it"
+      },
+      "phrase": {
+        "en": "careful planning",
+        "vi": "sự lên kế hoạch cẩn thận"
+      },
+      "examples": [
+        {
+          "en": "Good planning can make a group project easier.",
+          "vi": "Lập kế hoạch tốt có thể giúp dự án nhóm dễ dàng hơn."
+        },
+        {
+          "en": "The trip needs some careful planning.",
+          "vi": "Chuyến đi cần được lên kế hoạch cẩn thận."
+        }
+      ],
+      "distractors": [
+        "guessing",
+        "celebrating",
+        "complaining"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "planning",
+      "topics": [
+        "p4-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pleasant",
+      "word": "pleasant",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-22",
+      "sense": {
+        "vi": "dễ chịu; thú vị",
+        "def_en": "making you feel happy, comfortable or relaxed"
+      },
+      "phrase": {
+        "en": "pleasant surprise",
+        "vi": "bất ngờ thú vị"
+      },
+      "examples": [
+        {
+          "en": "We had a pleasant afternoon in the park.",
+          "vi": "Chúng tôi có một buổi chiều dễ chịu trong công viên."
+        },
+        {
+          "en": "The room has a pleasant smell.",
+          "vi": "Căn phòng có mùi hương dễ chịu."
+        }
+      ],
+      "distractors": [
+        "uncomfortable",
+        "dangerous",
+        "ordinary"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pleasant",
+      "topics": [
+        "p4-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pleasure",
+      "word": "pleasure",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-22",
+      "sense": {
+        "vi": "niềm vui; sự hài lòng",
+        "def_en": "a feeling of happiness or enjoyment"
+      },
+      "phrase": {
+        "en": "take pleasure in",
+        "vi": "tìm thấy niềm vui trong"
+      },
+      "examples": [
+        {
+          "en": "She takes pleasure in helping younger students.",
+          "vi": "Cô ấy tìm thấy niềm vui khi giúp các học sinh nhỏ tuổi hơn."
+        },
+        {
+          "en": "It was a pleasure to meet your family.",
+          "vi": "Rất vui được gặp gia đình bạn."
+        }
+      ],
+      "distractors": [
+        "pressure",
+        "trouble",
+        "fear"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pleasure",
+      "topics": [
+        "p4-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-plenty",
+      "word": "plenty",
+      "pos": "pron.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-22",
+      "sense": {
+        "vi": "nhiều; dư dả",
+        "def_en": "a large amount or number of something"
+      },
+      "phrase": {
+        "en": "plenty of time",
+        "vi": "nhiều thời gian"
+      },
+      "examples": [
+        {
+          "en": "We have plenty of time before the train leaves.",
+          "vi": "Chúng ta còn nhiều thời gian trước khi tàu khởi hành."
+        },
+        {
+          "en": "There are plenty of books for everyone.",
+          "vi": "Có rất nhiều sách cho mọi người."
+        }
+      ],
+      "distractors": [
+        "almost none",
+        "a little",
+        "a single one"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "plenty",
+      "topics": [
+        "p4-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-plot",
+      "word": "plot",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-22",
+      "sense": {
+        "vi": "cốt truyện",
+        "def_en": "the events that form the story of a book, film or play"
+      },
+      "phrase": {
+        "en": "the plot of a novel",
+        "vi": "cốt truyện của một tiểu thuyết"
+      },
+      "examples": [
+        {
+          "en": "The plot becomes more interesting near the end.",
+          "vi": "Cốt truyện trở nên thú vị hơn ở gần cuối."
+        },
+        {
+          "en": "I understood the plot after reading the final chapter.",
+          "vi": "Tôi hiểu cốt truyện sau khi đọc chương cuối."
+        },
+        {
+          "en": "They plotted a route on the map.",
+          "vi": "Họ vạch một lộ trình trên bản đồ."
+        }
+      ],
+      "distractors": [
+        "setting",
+        "title",
+        "cover"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "plot",
+      "topics": [
+        "p4-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-plus",
+      "word": "plus",
+      "pos": "prep.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-22",
+      "sense": {
+        "vi": "cộng với; thêm vào",
+        "def_en": "used to show that one number or thing is added to another"
+      },
+      "phrase": {
+        "en": "five plus three",
+        "vi": "năm cộng ba"
+      },
+      "examples": [
+        {
+          "en": "The room costs fifty dollars a night, plus tax.",
+          "vi": "Căn phòng có giá năm mươi đô la một đêm, chưa kể thuế."
+        },
+        {
+          "en": "Two plus four equals six.",
+          "vi": "Hai cộng bốn bằng sáu."
+        }
+      ],
+      "distractors": [
+        "minus",
+        "divided by",
+        "instead of"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "plus",
+      "topics": [
+        "p4-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-podcast",
+      "word": "podcast",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-22",
+      "sense": {
+        "vi": "chương trình phát thanh trực tuyến",
+        "def_en": "a digital audio programme that you can listen to online"
+      },
+      "phrase": {
+        "en": "listen to a podcast",
+        "vi": "nghe một chương trình podcast"
+      },
+      "examples": [
+        {
+          "en": "I listen to an English podcast on my way to school.",
+          "vi": "Tôi nghe podcast tiếng Anh trên đường đến trường."
+        },
+        {
+          "en": "The podcast has a new episode every Friday.",
+          "vi": "Podcast có tập mới vào mỗi thứ Sáu."
+        }
+      ],
+      "distractors": [
+        "newspaper",
+        "textbook",
+        "poster"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "podcast",
+      "topics": [
+        "p4-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-poem",
+      "word": "poem",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-22",
+      "sense": {
+        "vi": "bài thơ",
+        "def_en": "a piece of writing that uses rhythm and often rhyme to express ideas or feelings"
+      },
+      "phrase": {
+        "en": "write a poem",
+        "vi": "viết một bài thơ"
+      },
+      "examples": [
+        {
+          "en": "Our class wrote a poem about the seasons.",
+          "vi": "Lớp chúng tôi viết một bài thơ về các mùa."
+        },
+        {
+          "en": "She read a short poem aloud.",
+          "vi": "Cô ấy đọc to một bài thơ ngắn."
+        }
+      ],
+      "distractors": [
+        "recipe",
+        "report",
+        "letter"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "poem",
+      "topics": [
+        "p4-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-poet",
+      "word": "poet",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-22",
+      "sense": {
+        "vi": "nhà thơ",
+        "def_en": "a person who writes poems"
+      },
+      "phrase": {
+        "en": "famous poet",
+        "vi": "nhà thơ nổi tiếng"
+      },
+      "examples": [
+        {
+          "en": "The poet often wrote about nature.",
+          "vi": "Nhà thơ thường viết về thiên nhiên."
+        },
+        {
+          "en": "We studied the life of a Vietnamese poet.",
+          "vi": "Chúng tôi học về cuộc đời của một nhà thơ Việt Nam."
+        }
+      ],
+      "distractors": [
+        "novelist",
+        "actor",
+        "scientist"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "poet",
+      "topics": [
+        "p4-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-poetry",
+      "word": "poetry",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-22",
+      "sense": {
+        "vi": "thơ ca",
+        "def_en": "poems as a form of literature or writing"
+      },
+      "phrase": {
+        "en": "modern poetry",
+        "vi": "thơ ca hiện đại"
+      },
+      "examples": [
+        {
+          "en": "She enjoys reading poetry in her free time.",
+          "vi": "Cô ấy thích đọc thơ vào thời gian rảnh."
+        },
+        {
+          "en": "The lesson introduced us to traditional poetry.",
+          "vi": "Bài học giới thiệu cho chúng tôi về thơ ca truyền thống."
+        }
+      ],
+      "distractors": [
+        "journalism",
+        "drama",
+        "fiction"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "poetry",
+      "topics": [
+        "p4-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-policy",
+      "word": "policy",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-22",
+      "sense": {
+        "vi": "chính sách; quy định",
+        "def_en": "an official plan or set of rules used by an organization"
+      },
+      "phrase": {
+        "en": "school policy",
+        "vi": "quy định của trường"
+      },
+      "examples": [
+        {
+          "en": "The school has a clear policy on using phones in class.",
+          "vi": "Trường có quy định rõ ràng về việc sử dụng điện thoại trong lớp."
+        },
+        {
+          "en": "Please read the return policy before buying.",
+          "vi": "Vui lòng đọc chính sách đổi trả trước khi mua."
+        }
+      ],
+      "distractors": [
+        "opinion",
+        "promise",
+        "schedule"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "policy",
+      "topics": [
+        "p4-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-political",
+      "word": "political",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-22",
+      "sense": {
+        "vi": "thuộc về chính trị",
+        "def_en": "connected with the government or the way a country is run"
+      },
+      "phrase": {
+        "en": "political party",
+        "vi": "đảng phái chính trị"
+      },
+      "examples": [
+        {
+          "en": "They discussed a political issue in class.",
+          "vi": "Họ thảo luận một vấn đề chính trị trong lớp."
+        },
+        {
+          "en": "The newspaper published a political article.",
+          "vi": "Tờ báo đăng một bài viết về chính trị."
+        }
+      ],
+      "distractors": [
+        "personal",
+        "musical",
+        "physical"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "political",
+      "topics": [
+        "p4-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-politician",
+      "word": "politician",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-22",
+      "sense": {
+        "vi": "chính trị gia",
+        "def_en": "a person who works in politics, especially as an elected representative"
+      },
+      "phrase": {
+        "en": "local politician",
+        "vi": "chính trị gia địa phương"
+      },
+      "examples": [
+        {
+          "en": "The politician spoke to people in the town square.",
+          "vi": "Chính trị gia phát biểu với người dân ở quảng trường thị trấn."
+        },
+        {
+          "en": "A good politician should listen to different opinions.",
+          "vi": "Một chính trị gia tốt nên lắng nghe những ý kiến khác nhau."
+        }
+      ],
+      "distractors": [
+        "artist",
+        "athlete",
+        "engineer"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "politician",
+      "topics": [
+        "p4-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-politics",
+      "word": "politics",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-22",
+      "sense": {
+        "vi": "chính trị",
+        "def_en": "the activities and ideas involved in governing a country or area"
+      },
+      "phrase": {
+        "en": "talk about politics",
+        "vi": "nói chuyện về chính trị"
+      },
+      "examples": [
+        {
+          "en": "We learned how politics can affect everyday life.",
+          "vi": "Chúng tôi tìm hiểu cách chính trị có thể ảnh hưởng đến đời sống hằng ngày."
+        },
+        {
+          "en": "She is interested in local politics.",
+          "vi": "Cô ấy quan tâm đến chính trị địa phương."
+        }
+      ],
+      "distractors": [
+        "geography",
+        "chemistry",
+        "literature"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "politics",
+      "topics": [
+        "p4-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-port",
+      "word": "port",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-22",
+      "sense": {
+        "vi": "cảng",
+        "def_en": "a place where ships load and unload people or goods"
+      },
+      "phrase": {
+        "en": "busy port",
+        "vi": "cảng nhộn nhịp"
+      },
+      "examples": [
+        {
+          "en": "The ship arrived at the port early in the morning.",
+          "vi": "Con tàu đến cảng vào sáng sớm."
+        },
+        {
+          "en": "The city grew around an important trading port.",
+          "vi": "Thành phố phát triển quanh một cảng thương mại quan trọng."
+        }
+      ],
+      "distractors": [
+        "airport",
+        "station",
+        "stadium"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "port",
+      "topics": [
+        "p4-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

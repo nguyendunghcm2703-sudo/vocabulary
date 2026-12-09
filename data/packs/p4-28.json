@@ -1,0 +1,848 @@
+{
+  "pack": {
+    "id": "p4-28",
+    "dot": 4,
+    "title_vi": "Đặc điểm, tín hiệu và công nghệ",
+    "title_en": "Features, signals & technology",
+    "words": [
+      "w-sharp",
+      "w-shelf",
+      "w-shell",
+      "w-shift",
+      "w-shine",
+      "w-shiny",
+      "w-shy",
+      "w-sight",
+      "w-signal",
+      "w-silent",
+      "w-silly",
+      "w-similarity",
+      "w-similarly",
+      "w-simply",
+      "w-sink",
+      "w-slice",
+      "w-slightly",
+      "w-smart",
+      "w-smooth",
+      "w-software"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-sharp",
+      "word": "sharp",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-28",
+      "sense": {
+        "vi": "sắc; rõ nét",
+        "def_en": "having a thin edge or point that can cut, or producing a clear and strong effect"
+      },
+      "phrase": {
+        "en": "a sharp knife",
+        "vi": "một con dao sắc"
+      },
+      "examples": [
+        {
+          "en": "Be careful with the sharp edge of the paper.",
+          "vi": "Hãy cẩn thận với mép giấy sắc."
+        },
+        {
+          "en": "There was a sharp change in the weather.",
+          "vi": "Thời tiết đã thay đổi đột ngột."
+        }
+      ],
+      "distractors": [
+        "blunt",
+        "smooth",
+        "weak"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sharp",
+      "topics": [
+        "p4-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shelf",
+      "word": "shelf",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-28",
+      "sense": {
+        "vi": "kệ; giá",
+        "def_en": "a flat board or surface fixed to a wall or inside a cupboard for storing things"
+      },
+      "phrase": {
+        "en": "put something on a shelf",
+        "vi": "đặt thứ gì lên kệ"
+      },
+      "examples": [
+        {
+          "en": "Please put the books back on the shelf.",
+          "vi": "Vui lòng đặt sách lại lên kệ."
+        },
+        {
+          "en": "The top shelf is too high for the child to reach.",
+          "vi": "Cái kệ trên cùng quá cao để đứa trẻ với tới."
+        }
+      ],
+      "distractors": [
+        "drawer",
+        "ceiling",
+        "carpet"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "shelf",
+      "topics": [
+        "p4-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shell",
+      "word": "shell",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-28",
+      "sense": {
+        "vi": "vỏ cứng; mai",
+        "def_en": "the hard outer covering of some animals, eggs, or nuts"
+      },
+      "phrase": {
+        "en": "a sea shell",
+        "vi": "vỏ sò"
+      },
+      "examples": [
+        {
+          "en": "We found a beautiful shell on the beach.",
+          "vi": "Chúng tôi tìm thấy một chiếc vỏ sò đẹp trên bãi biển."
+        },
+        {
+          "en": "The turtle pulled its head inside its shell.",
+          "vi": "Con rùa rụt đầu vào trong mai."
+        }
+      ],
+      "distractors": [
+        "feather",
+        "branch",
+        "petal"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "shell",
+      "topics": [
+        "p4-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shift",
+      "word": "shift",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-28",
+      "sense": {
+        "vi": "ca làm việc",
+        "def_en": "a period of time when a person is at work"
+      },
+      "phrase": {
+        "en": "work a night shift",
+        "vi": "làm ca đêm"
+      },
+      "examples": [
+        {
+          "en": "My sister works the early shift at the hospital.",
+          "vi": "Chị tôi làm ca sớm ở bệnh viện."
+        },
+        {
+          "en": "The shop needs more staff for the evening shift.",
+          "vi": "Cửa hàng cần thêm nhân viên cho ca tối."
+        },
+        {
+          "en": "The workers shifted the boxes to another room.",
+          "vi": "Các công nhân chuyển những chiếc hộp sang phòng khác."
+        }
+      ],
+      "distractors": [
+        "holiday",
+        "break",
+        "journey"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "shift",
+      "topics": [
+        "p4-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shine",
+      "word": "shine",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-28",
+      "sense": {
+        "vi": "chiếu sáng; tỏa sáng",
+        "def_en": "to produce or reflect bright light"
+      },
+      "phrase": {
+        "en": "shine brightly",
+        "vi": "tỏa sáng rực rỡ"
+      },
+      "examples": [
+        {
+          "en": "The stars shine brightly on a clear night.",
+          "vi": "Những ngôi sao tỏa sáng rực rỡ trong đêm trời quang."
+        },
+        {
+          "en": "Polish your shoes to make them shine.",
+          "vi": "Hãy đánh bóng giày để chúng sáng lên."
+        }
+      ],
+      "distractors": [
+        "fade",
+        "darken",
+        "disappear"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "shine",
+      "topics": [
+        "p4-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shiny",
+      "word": "shiny",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-28",
+      "sense": {
+        "vi": "bóng; sáng bóng",
+        "def_en": "bright and smooth because it reflects light"
+      },
+      "phrase": {
+        "en": "shiny shoes",
+        "vi": "đôi giày sáng bóng"
+      },
+      "examples": [
+        {
+          "en": "He wore a pair of shiny black shoes.",
+          "vi": "Anh ấy đi một đôi giày đen bóng."
+        },
+        {
+          "en": "The new kitchen has shiny metal surfaces.",
+          "vi": "Căn bếp mới có những bề mặt kim loại sáng bóng."
+        }
+      ],
+      "distractors": [
+        "dusty",
+        "rough",
+        "dull"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "shiny",
+      "topics": [
+        "p4-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shy",
+      "word": "shy",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-28",
+      "sense": {
+        "vi": "nhút nhát; e dè",
+        "def_en": "nervous or uncomfortable with other people, especially people you do not know"
+      },
+      "phrase": {
+        "en": "feel shy",
+        "vi": "cảm thấy ngại ngùng"
+      },
+      "examples": [
+        {
+          "en": "I was shy when I first joined the club.",
+          "vi": "Tôi đã rất ngại ngùng khi mới tham gia câu lạc bộ."
+        },
+        {
+          "en": "The shy child slowly began talking to the other students.",
+          "vi": "Đứa trẻ nhút nhát dần bắt đầu trò chuyện với các học sinh khác."
+        }
+      ],
+      "distractors": [
+        "confident",
+        "rude",
+        "careless"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "shy",
+      "topics": [
+        "p4-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sight",
+      "word": "sight",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-28",
+      "sense": {
+        "vi": "thị lực; cảnh tượng",
+        "def_en": "the ability to see, or something that you see"
+      },
+      "phrase": {
+        "en": "lose your sight",
+        "vi": "mất thị lực"
+      },
+      "examples": [
+        {
+          "en": "The eye test checks your sight.",
+          "vi": "Bài kiểm tra mắt đánh giá thị lực của bạn."
+        },
+        {
+          "en": "The mountains were a wonderful sight from the train.",
+          "vi": "Những ngọn núi là một cảnh tượng tuyệt đẹp nhìn từ tàu."
+        }
+      ],
+      "distractors": [
+        "sound",
+        "taste",
+        "smell"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sight",
+      "topics": [
+        "p4-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-signal",
+      "word": "signal",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-28",
+      "sense": {
+        "vi": "tín hiệu; dấu hiệu",
+        "def_en": "a sound, action, or sign that gives information or tells someone to do something"
+      },
+      "phrase": {
+        "en": "send a signal",
+        "vi": "gửi tín hiệu"
+      },
+      "examples": [
+        {
+          "en": "The traffic light gives a signal when it is safe to cross.",
+          "vi": "Đèn giao thông phát tín hiệu khi bạn có thể sang đường an toàn."
+        },
+        {
+          "en": "She raised her hand as a signal to the teacher.",
+          "vi": "Cô ấy giơ tay làm tín hiệu cho giáo viên."
+        },
+        {
+          "en": "The driver signalled before turning left.",
+          "vi": "Người lái xe bật tín hiệu trước khi rẽ trái."
+        }
+      ],
+      "distractors": [
+        "message",
+        "mistake",
+        "secret"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "signal",
+      "topics": [
+        "p4-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-silent",
+      "word": "silent",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-28",
+      "sense": {
+        "vi": "im lặng; yên tĩnh",
+        "def_en": "making no sound; quiet"
+      },
+      "phrase": {
+        "en": "remain silent",
+        "vi": "giữ im lặng"
+      },
+      "examples": [
+        {
+          "en": "The room became silent when the speaker arrived.",
+          "vi": "Căn phòng trở nên im lặng khi diễn giả đến."
+        },
+        {
+          "en": "Please keep your phone silent during the performance.",
+          "vi": "Vui lòng để điện thoại ở chế độ im lặng trong buổi biểu diễn."
+        }
+      ],
+      "distractors": [
+        "noisy",
+        "crowded",
+        "bright"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "silent",
+      "topics": [
+        "p4-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-silly",
+      "word": "silly",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-28",
+      "sense": {
+        "vi": "ngớ ngẩn; ngốc nghếch",
+        "def_en": "showing a lack of good sense or being funny in an unwise way"
+      },
+      "phrase": {
+        "en": "a silly mistake",
+        "vi": "một lỗi ngớ ngẩn"
+      },
+      "examples": [
+        {
+          "en": "I made a silly mistake because I was in a hurry.",
+          "vi": "Tôi mắc một lỗi ngớ ngẩn vì đã vội vàng."
+        },
+        {
+          "en": "They laughed at a silly joke in the film.",
+          "vi": "Họ cười trước một câu đùa ngớ ngẩn trong phim."
+        }
+      ],
+      "distractors": [
+        "serious",
+        "careful",
+        "useful"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "silly",
+      "topics": [
+        "p4-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-similarity",
+      "word": "similarity",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-28",
+      "sense": {
+        "vi": "sự tương đồng",
+        "def_en": "a quality or feature that two or more things have in common"
+      },
+      "phrase": {
+        "en": "notice a similarity",
+        "vi": "nhận thấy sự tương đồng"
+      },
+      "examples": [
+        {
+          "en": "There is a clear similarity between the two designs.",
+          "vi": "Có sự tương đồng rõ rệt giữa hai thiết kế."
+        },
+        {
+          "en": "The teacher asked us to find similarities in the stories.",
+          "vi": "Giáo viên yêu cầu chúng tôi tìm những điểm tương đồng trong các câu chuyện."
+        }
+      ],
+      "distractors": [
+        "difference",
+        "distance",
+        "difficulty"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "similarity",
+      "topics": [
+        "p4-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-similarly",
+      "word": "similarly",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-28",
+      "sense": {
+        "vi": "tương tự; cũng như vậy",
+        "def_en": "in almost the same way"
+      },
+      "phrase": {
+        "en": "similarly important",
+        "vi": "quan trọng tương tự"
+      },
+      "examples": [
+        {
+          "en": "The two teams trained similarly before the competition.",
+          "vi": "Hai đội tập luyện theo cách tương tự trước cuộc thi."
+        },
+        {
+          "en": "The second team performed similarly to the first.",
+          "vi": "Đội thứ hai thi đấu tương tự đội thứ nhất."
+        }
+      ],
+      "distractors": [
+        "differently",
+        "rarely",
+        "suddenly"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "similarly",
+      "topics": [
+        "p4-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-simply",
+      "word": "simply",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-28",
+      "sense": {
+        "vi": "một cách đơn giản; chỉ",
+        "def_en": "in a way that is easy to understand or do; only"
+      },
+      "phrase": {
+        "en": "explain something simply",
+        "vi": "giải thích điều gì một cách đơn giản"
+      },
+      "examples": [
+        {
+          "en": "Could you explain the rule more simply?",
+          "vi": "Bạn có thể giải thích quy tắc đơn giản hơn không?"
+        },
+        {
+          "en": "The answer is simply a matter of practice.",
+          "vi": "Câu trả lời đơn giản chỉ là vấn đề luyện tập."
+        }
+      ],
+      "distractors": [
+        "complexly",
+        "carelessly",
+        "quietly"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "simply",
+      "topics": [
+        "p4-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sink",
+      "word": "sink",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-28",
+      "sense": {
+        "vi": "chìm; lún xuống",
+        "def_en": "to go down below the surface of water or another liquid"
+      },
+      "phrase": {
+        "en": "sink to the bottom",
+        "vi": "chìm xuống đáy"
+      },
+      "examples": [
+        {
+          "en": "The stone sank to the bottom of the lake.",
+          "vi": "Viên đá chìm xuống đáy hồ."
+        },
+        {
+          "en": "If the boat takes in too much water, it may sink.",
+          "vi": "Nếu thuyền bị nước tràn vào quá nhiều, nó có thể chìm."
+        }
+      ],
+      "distractors": [
+        "float",
+        "rise",
+        "climb"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sink",
+      "topics": [
+        "p4-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-slice",
+      "word": "slice",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-28",
+      "sense": {
+        "vi": "lát; miếng mỏng",
+        "def_en": "a thin, flat piece cut from something"
+      },
+      "phrase": {
+        "en": "a slice of bread",
+        "vi": "một lát bánh mì"
+      },
+      "examples": [
+        {
+          "en": "Would you like a slice of cheese?",
+          "vi": "Bạn có muốn một lát phô mai không?"
+        },
+        {
+          "en": "She cut the cake into eight slices.",
+          "vi": "Cô ấy cắt chiếc bánh thành tám miếng."
+        },
+        {
+          "en": "Could you slice the bread, please?",
+          "vi": "Bạn có thể cắt lát bánh mì giúp tôi không?"
+        }
+      ],
+      "distractors": [
+        "block",
+        "bowl",
+        "drop"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "slice",
+      "topics": [
+        "p4-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-slightly",
+      "word": "slightly",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-28",
+      "sense": {
+        "vi": "hơi; một chút",
+        "def_en": "a little; not very much"
+      },
+      "phrase": {
+        "en": "slightly different",
+        "vi": "hơi khác biệt"
+      },
+      "examples": [
+        {
+          "en": "The second exercise is slightly more difficult.",
+          "vi": "Bài tập thứ hai khó hơn một chút."
+        },
+        {
+          "en": "The meeting started slightly later than planned.",
+          "vi": "Cuộc họp bắt đầu muộn hơn dự kiến một chút."
+        }
+      ],
+      "distractors": [
+        "completely",
+        "extremely",
+        "exactly"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "slightly",
+      "topics": [
+        "p4-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-smart",
+      "word": "smart",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-28",
+      "sense": {
+        "vi": "thông minh",
+        "def_en": "clever and able to learn or understand things quickly"
+      },
+      "phrase": {
+        "en": "a smart solution",
+        "vi": "một giải pháp thông minh"
+      },
+      "examples": [
+        {
+          "en": "That was a smart way to solve the problem.",
+          "vi": "Đó là một cách thông minh để giải quyết vấn đề."
+        },
+        {
+          "en": "Smart students also ask questions when they do not understand.",
+          "vi": "Những học sinh thông minh cũng đặt câu hỏi khi chưa hiểu."
+        }
+      ],
+      "distractors": [
+        "foolish",
+        "lazy",
+        "weak"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "smart",
+      "topics": [
+        "p4-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-smooth",
+      "word": "smooth",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-28",
+      "sense": {
+        "vi": "nhẵn; mịn; êm",
+        "def_en": "having an even surface with no rough parts"
+      },
+      "phrase": {
+        "en": "a smooth surface",
+        "vi": "một bề mặt nhẵn"
+      },
+      "examples": [
+        {
+          "en": "The table has a smooth wooden surface.",
+          "vi": "Chiếc bàn có bề mặt gỗ nhẵn."
+        },
+        {
+          "en": "The road becomes smooth after the bridge.",
+          "vi": "Con đường trở nên bằng phẳng sau cây cầu."
+        }
+      ],
+      "distractors": [
+        "rough",
+        "sharp",
+        "uneven"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "smooth",
+      "topics": [
+        "p4-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-software",
+      "word": "software",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-28",
+      "sense": {
+        "vi": "phần mềm",
+        "def_en": "the programs and instructions used by a computer"
+      },
+      "phrase": {
+        "en": "install software",
+        "vi": "cài đặt phần mềm"
+      },
+      "examples": [
+        {
+          "en": "You need special software to edit the video.",
+          "vi": "Bạn cần phần mềm chuyên dụng để chỉnh sửa video."
+        },
+        {
+          "en": "The company develops software for small businesses.",
+          "vi": "Công ty phát triển phần mềm cho các doanh nghiệp nhỏ."
+        }
+      ],
+      "distractors": [
+        "hardware",
+        "keyboard",
+        "screen"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "software",
+      "topics": [
+        "p4-28"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

@@ -1,0 +1,876 @@
+{
+  "pack": {
+    "id": "p4-01",
+    "dot": 4,
+    "title_vi": "Học tập, kỹ năng và mục tiêu",
+    "title_en": "Learning, Skills & Goals",
+    "words": [
+      "w-absolutely",
+      "w-academic",
+      "w-access",
+      "w-accommodation",
+      "w-account",
+      "w-achievement",
+      "w-ad",
+      "w-addition",
+      "w-admire",
+      "w-admit",
+      "w-advanced",
+      "w-advise",
+      "w-afford",
+      "w-aged",
+      "w-agent",
+      "w-agreement",
+      "w-ahead",
+      "w-ai",
+      "w-aim",
+      "w-alarm"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-absolutely",
+      "word": "absolutely",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-01",
+      "sense": {
+        "vi": "hoàn toàn; chắc chắn",
+        "def_en": "completely, or used to strongly agree with someone"
+      },
+      "phrase": {
+        "en": "absolutely right",
+        "vi": "hoàn toàn đúng"
+      },
+      "examples": [
+        {
+          "en": "You are absolutely right about the answer.",
+          "vi": "Bạn hoàn toàn đúng về câu trả lời."
+        },
+        {
+          "en": "I absolutely agree with your suggestion.",
+          "vi": "Tôi hoàn toàn đồng ý với đề xuất của bạn."
+        }
+      ],
+      "distractors": [
+        "partly",
+        "rarely",
+        "possibly"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "absolutely",
+      "topics": [
+        "p4-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-academic",
+      "word": "academic",
+      "pos": "adj./n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-01",
+      "sense": {
+        "vi": "thuộc học thuật; liên quan đến việc học",
+        "def_en": "connected with education, schools, universities or studying"
+      },
+      "phrase": {
+        "en": "academic year",
+        "vi": "năm học"
+      },
+      "examples": [
+        {
+          "en": "She is interested in academic research.",
+          "vi": "Cô ấy quan tâm đến nghiên cứu học thuật."
+        },
+        {
+          "en": "The academic year begins in September.",
+          "vi": "Năm học bắt đầu vào tháng Chín."
+        },
+        {
+          "en": "The academic gave a talk about language learning.",
+          "vi": "Nhà nghiên cứu đã có một buổi nói chuyện về việc học ngôn ngữ."
+        },
+        {
+          "en": "She has an academic background in linguistics.",
+          "vi": "Cô ấy có nền tảng học thuật về ngôn ngữ học."
+        }
+      ],
+      "distractors": [
+        "physical",
+        "domestic",
+        "personal"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "academic",
+      "topics": [
+        "p4-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-access",
+      "word": "access",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-01",
+      "sense": {
+        "vi": "quyền hoặc khả năng tiếp cận",
+        "def_en": "the opportunity or right to use or reach something"
+      },
+      "phrase": {
+        "en": "have access to",
+        "vi": "có quyền tiếp cận"
+      },
+      "examples": [
+        {
+          "en": "All students have access to the library.",
+          "vi": "Tất cả học sinh đều được sử dụng thư viện."
+        },
+        {
+          "en": "The website gives users access to useful lessons.",
+          "vi": "Trang web giúp người dùng tiếp cận những bài học hữu ích."
+        },
+        {
+          "en": "Students can access the library online.",
+          "vi": "Học sinh có thể truy cập thư viện trực tuyến."
+        },
+        {
+          "en": "You can access your course materials at any time.",
+          "vi": "Bạn có thể truy cập tài liệu khóa học bất cứ lúc nào."
+        }
+      ],
+      "distractors": [
+        "distance",
+        "refusal",
+        "departure"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "access",
+      "topics": [
+        "p4-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-accommodation",
+      "word": "accommodation",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-01",
+      "sense": {
+        "vi": "chỗ ở; nơi lưu trú",
+        "def_en": "a place where someone can stay, live or sleep"
+      },
+      "phrase": {
+        "en": "find accommodation",
+        "vi": "tìm chỗ ở"
+      },
+      "examples": [
+        {
+          "en": "We need to find accommodation near the station.",
+          "vi": "Chúng tôi cần tìm chỗ ở gần nhà ga."
+        },
+        {
+          "en": "The hotel provides accommodation for visiting students.",
+          "vi": "Khách sạn cung cấp chỗ ở cho các sinh viên đến thăm."
+        }
+      ],
+      "distractors": [
+        "transport",
+        "equipment",
+        "entertainment"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "accommodation",
+      "topics": [
+        "p4-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-account",
+      "word": "account",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-01",
+      "sense": {
+        "vi": "tài khoản; bản tường thuật",
+        "def_en": "an arrangement that lets someone use a service, a description of an event, or an explanation of why something happens; to explain or form a particular part of something"
+      },
+      "phrase": {
+        "en": "open an account",
+        "vi": "mở tài khoản"
+      },
+      "examples": [
+        {
+          "en": "I created an account on the learning website.",
+          "vi": "Tôi đã tạo tài khoản trên trang web học tập."
+        },
+        {
+          "en": "She gave an account of what happened.",
+          "vi": "Cô ấy kể lại những gì đã xảy ra."
+        },
+        {
+          "en": "The report accounts for the rise in costs.",
+          "vi": "Báo cáo giải thích nguyên nhân chi phí tăng."
+        },
+        {
+          "en": "Online sales account for half of the company's income.",
+          "vi": "Doanh số bán hàng trực tuyến chiếm một nửa thu nhập của công ty."
+        }
+      ],
+      "distractors": [
+        "password",
+        "device",
+        "address"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "account",
+      "topics": [
+        "p4-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-achievement",
+      "word": "achievement",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-01",
+      "sense": {
+        "vi": "thành tựu; thành tích",
+        "def_en": "something important that someone succeeds in doing"
+      },
+      "phrase": {
+        "en": "a great achievement",
+        "vi": "một thành tựu lớn"
+      },
+      "examples": [
+        {
+          "en": "Passing the exam was a great achievement.",
+          "vi": "Vượt qua kỳ thi là một thành tựu lớn."
+        },
+        {
+          "en": "The award recognizes her achievements in science.",
+          "vi": "Giải thưởng ghi nhận những thành tựu của cô ấy trong khoa học."
+        }
+      ],
+      "distractors": [
+        "failure",
+        "attempt",
+        "difficulty"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "achievement",
+      "topics": [
+        "p4-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ad",
+      "word": "ad",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-01",
+      "sense": {
+        "vi": "quảng cáo",
+        "def_en": "a short notice that tells people about a product, service or event"
+      },
+      "phrase": {
+        "en": "an online ad",
+        "vi": "quảng cáo trực tuyến"
+      },
+      "examples": [
+        {
+          "en": "I saw an ad for a new language course.",
+          "vi": "Tôi thấy quảng cáo về một khóa học ngôn ngữ mới."
+        },
+        {
+          "en": "The company put an ad in the local newspaper.",
+          "vi": "Công ty đăng một quảng cáo trên báo địa phương."
+        }
+      ],
+      "distractors": [
+        "review",
+        "receipt",
+        "instruction"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "ad",
+      "topics": [
+        "p4-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-addition",
+      "word": "addition",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-01",
+      "sense": {
+        "vi": "sự thêm vào; phần bổ sung",
+        "def_en": "the act of adding something, or something that is added"
+      },
+      "phrase": {
+        "en": "in addition to",
+        "vi": "ngoài ra; thêm vào đó"
+      },
+      "examples": [
+        {
+          "en": "The new room is a useful addition to the house.",
+          "vi": "Căn phòng mới là phần bổ sung hữu ích cho ngôi nhà."
+        },
+        {
+          "en": "In addition to English, he studies Japanese.",
+          "vi": "Ngoài tiếng Anh, anh ấy còn học tiếng Nhật."
+        }
+      ],
+      "distractors": [
+        "removal",
+        "division",
+        "subtraction"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "addition",
+      "topics": [
+        "p4-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-admire",
+      "word": "admire",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-01",
+      "sense": {
+        "vi": "ngưỡng mộ; khâm phục",
+        "def_en": "to respect someone or something because of their qualities or achievements"
+      },
+      "phrase": {
+        "en": "admire someone for",
+        "vi": "ngưỡng mộ ai vì"
+      },
+      "examples": [
+        {
+          "en": "I admire her patience and hard work.",
+          "vi": "Tôi ngưỡng mộ sự kiên nhẫn và chăm chỉ của cô ấy."
+        },
+        {
+          "en": "Many young players admire the team captain.",
+          "vi": "Nhiều cầu thủ trẻ ngưỡng mộ đội trưởng."
+        }
+      ],
+      "distractors": [
+        "criticize",
+        "ignore",
+        "avoid"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "admire",
+      "topics": [
+        "p4-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-admit",
+      "word": "admit",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-01",
+      "sense": {
+        "vi": "thừa nhận; thú nhận",
+        "def_en": "to agree that something is true, especially when it is difficult to say"
+      },
+      "phrase": {
+        "en": "admit a mistake",
+        "vi": "thừa nhận lỗi"
+      },
+      "examples": [
+        {
+          "en": "He admitted that he had made a mistake.",
+          "vi": "Anh ấy thừa nhận mình đã mắc lỗi."
+        },
+        {
+          "en": "I must admit that the task was difficult.",
+          "vi": "Tôi phải thừa nhận rằng nhiệm vụ đó khó."
+        }
+      ],
+      "distractors": [
+        "deny",
+        "hide",
+        "prevent"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "admit",
+      "topics": [
+        "p4-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-advanced",
+      "word": "advanced",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-01",
+      "sense": {
+        "vi": "nâng cao; tiên tiến",
+        "def_en": "at a high level of development, knowledge or skill"
+      },
+      "phrase": {
+        "en": "advanced English",
+        "vi": "tiếng Anh nâng cao"
+      },
+      "examples": [
+        {
+          "en": "This course is for advanced learners.",
+          "vi": "Khóa học này dành cho người học trình độ nâng cao."
+        },
+        {
+          "en": "The hospital uses advanced medical equipment.",
+          "vi": "Bệnh viện sử dụng thiết bị y tế tiên tiến."
+        }
+      ],
+      "distractors": [
+        "basic",
+        "simple",
+        "beginner"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "advanced",
+      "topics": [
+        "p4-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-advise",
+      "word": "advise",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-01",
+      "sense": {
+        "vi": "khuyên; tư vấn",
+        "def_en": "to tell someone what you think they should do"
+      },
+      "phrase": {
+        "en": "advise someone to do something",
+        "vi": "khuyên ai làm gì"
+      },
+      "examples": [
+        {
+          "en": "The teacher advised me to practise every day.",
+          "vi": "Giáo viên khuyên tôi luyện tập mỗi ngày."
+        },
+        {
+          "en": "Doctors advise people to get enough sleep.",
+          "vi": "Các bác sĩ khuyên mọi người ngủ đủ giấc."
+        }
+      ],
+      "distractors": [
+        "order",
+        "blame",
+        "force"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "advise",
+      "topics": [
+        "p4-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-afford",
+      "word": "afford",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-01",
+      "sense": {
+        "vi": "có đủ khả năng chi trả hoặc dành thời gian",
+        "def_en": "to have enough money or time to do or buy something"
+      },
+      "phrase": {
+        "en": "can't afford to",
+        "vi": "không đủ khả năng để"
+      },
+      "examples": [
+        {
+          "en": "We can't afford a bigger apartment.",
+          "vi": "Chúng tôi không đủ khả năng mua một căn hộ lớn hơn."
+        },
+        {
+          "en": "I can't afford to waste time today.",
+          "vi": "Hôm nay tôi không thể lãng phí thời gian."
+        }
+      ],
+      "distractors": [
+        "borrow",
+        "owe",
+        "lend"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "afford",
+      "topics": [
+        "p4-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-aged",
+      "word": "aged",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-01",
+      "sense": {
+        "vi": "ở độ tuổi; ... tuổi",
+        "def_en": "having lived for a particular number of years"
+      },
+      "phrase": {
+        "en": "aged ten",
+        "vi": "mười tuổi"
+      },
+      "examples": [
+        {
+          "en": "The programme is for children aged eight to twelve.",
+          "vi": "Chương trình dành cho trẻ em từ tám đến mười hai tuổi."
+        },
+        {
+          "en": "He started playing tennis at the age of six.",
+          "vi": "Anh ấy bắt đầu chơi quần vợt khi sáu tuổi."
+        }
+      ],
+      "distractors": [
+        "young",
+        "recent",
+        "modern"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "aged",
+      "topics": [
+        "p4-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-agent",
+      "word": "agent",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-01",
+      "sense": {
+        "vi": "đại lý; người đại diện",
+        "def_en": "a person or company that represents another person or helps arrange a service"
+      },
+      "phrase": {
+        "en": "travel agent",
+        "vi": "đại lý du lịch"
+      },
+      "examples": [
+        {
+          "en": "The travel agent helped us plan the trip.",
+          "vi": "Đại lý du lịch giúp chúng tôi lên kế hoạch chuyến đi."
+        },
+        {
+          "en": "Her agent arranged the meeting.",
+          "vi": "Người đại diện của cô ấy đã sắp xếp cuộc gặp."
+        }
+      ],
+      "distractors": [
+        "customer",
+        "passenger",
+        "visitor"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "agent",
+      "topics": [
+        "p4-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-agreement",
+      "word": "agreement",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-01",
+      "sense": {
+        "vi": "thỏa thuận; sự đồng ý",
+        "def_en": "an arrangement or decision made by two or more people or groups"
+      },
+      "phrase": {
+        "en": "reach an agreement",
+        "vi": "đạt được thỏa thuận"
+      },
+      "examples": [
+        {
+          "en": "Both sides reached an agreement.",
+          "vi": "Hai bên đã đạt được thỏa thuận."
+        },
+        {
+          "en": "We have an agreement to meet every Friday.",
+          "vi": "Chúng tôi có thỏa thuận gặp nhau vào mỗi thứ Sáu."
+        }
+      ],
+      "distractors": [
+        "argument",
+        "refusal",
+        "question"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "agreement",
+      "topics": [
+        "p4-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ahead",
+      "word": "ahead",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-01",
+      "sense": {
+        "vi": "phía trước; trước thời điểm",
+        "def_en": "in front, or earlier than a particular time"
+      },
+      "phrase": {
+        "en": "plan ahead",
+        "vi": "lên kế hoạch trước"
+      },
+      "examples": [
+        {
+          "en": "There is a long road ahead of us.",
+          "vi": "Có một con đường dài ở phía trước chúng ta."
+        },
+        {
+          "en": "Please book your tickets well ahead.",
+          "vi": "Vui lòng đặt vé trước từ sớm."
+        }
+      ],
+      "distractors": [
+        "behind",
+        "below",
+        "outside"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "ahead",
+      "topics": [
+        "p4-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ai",
+      "word": "AI",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-01",
+      "sense": {
+        "vi": "trí tuệ nhân tạo",
+        "def_en": "computer technology that performs tasks which normally require human intelligence"
+      },
+      "phrase": {
+        "en": "AI tools",
+        "vi": "các công cụ trí tuệ nhân tạo"
+      },
+      "examples": [
+        {
+          "en": "AI can help people organize information.",
+          "vi": "Trí tuệ nhân tạo có thể giúp mọi người sắp xếp thông tin."
+        },
+        {
+          "en": "Our class discussed how AI is used in education.",
+          "vi": "Lớp chúng tôi thảo luận về cách AI được sử dụng trong giáo dục."
+        }
+      ],
+      "distractors": [
+        "biology",
+        "geography",
+        "chemistry"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "ai",
+      "topics": [
+        "p4-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-aim",
+      "word": "aim",
+      "pos": "v./n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-01",
+      "sense": {
+        "vi": "nhắm đến; đặt mục tiêu",
+        "def_en": "to intend or plan to achieve something"
+      },
+      "phrase": {
+        "en": "aim to improve",
+        "vi": "nhằm cải thiện"
+      },
+      "examples": [
+        {
+          "en": "I aim to improve my listening skills this year.",
+          "vi": "Tôi đặt mục tiêu cải thiện kỹ năng nghe trong năm nay."
+        },
+        {
+          "en": "The project aims to help local students.",
+          "vi": "Dự án nhằm hỗ trợ học sinh địa phương."
+        },
+        {
+          "en": "Our main aim is to improve communication.",
+          "vi": "Mục tiêu chính của chúng tôi là cải thiện giao tiếp."
+        },
+        {
+          "en": "The course aims to develop students' speaking skills.",
+          "vi": "Khóa học nhằm phát triển kỹ năng nói của học viên."
+        }
+      ],
+      "distractors": [
+        "avoid",
+        "forget",
+        "refuse"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "aim",
+      "topics": [
+        "p4-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-alarm",
+      "word": "alarm",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-01",
+      "sense": {
+        "vi": "chuông báo động; báo thức",
+        "def_en": "a device or sound that warns people of danger or wakes them up; to make someone worried or frightened"
+      },
+      "phrase": {
+        "en": "set an alarm",
+        "vi": "đặt báo thức"
+      },
+      "examples": [
+        {
+          "en": "I set an alarm for six thirty.",
+          "vi": "Tôi đặt báo thức lúc sáu giờ rưỡi."
+        },
+        {
+          "en": "The fire alarm rang during the exercise.",
+          "vi": "Chuông báo cháy reo trong buổi diễn tập."
+        },
+        {
+          "en": "The smoke alarm went off.",
+          "vi": "Chuông báo khói đã reo."
+        },
+        {
+          "en": "The sudden noise alarmed the children.",
+          "vi": "Tiếng động bất ngờ làm bọn trẻ hoảng sợ."
+        }
+      ],
+      "distractors": [
+        "calendar",
+        "mirror",
+        "speaker"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "alarm",
+      "topics": [
+        "p4-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-16",
+    "dot": 3,
+    "title_vi": "Công nghệ, giao tiếp và cộng đồng",
+    "title_en": "Technology, Communication & Community",
+    "words": [
+      "w-code",
+      "w-colleague",
+      "w-collect",
+      "w-column",
+      "w-comedy",
+      "w-comfortable",
+      "w-comment",
+      "w-communicate",
+      "w-community",
+      "w-compete",
+      "w-competition",
+      "w-complain",
+      "w-completely",
+      "w-condition",
+      "w-conference",
+      "w-connect",
+      "w-connected",
+      "w-consider",
+      "w-contain",
+      "w-context"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-code",
+      "word": "code",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-16",
+      "sense": {
+        "vi": "mã; mật mã; bộ quy tắc",
+        "def_en": "a system of words, letters or numbers used to communicate or identify something, or instructions written for a computer"
+      },
+      "phrase": {
+        "en": "computer code",
+        "vi": "mã máy tính"
+      },
+      "examples": [
+        {
+          "en": "The programmer wrote some code for the website.",
+          "vi": "Lập trình viên đã viết một đoạn mã cho trang web."
+        },
+        {
+          "en": "You need a code to open the door.",
+          "vi": "Bạn cần một mã để mở cửa."
+        }
+      ],
+      "distractors": [
+        "password",
+        "address",
+        "label"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "code",
+      "topics": [
+        "p3-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-colleague",
+      "word": "colleague",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-16",
+      "sense": {
+        "vi": "đồng nghiệp",
+        "def_en": "a person that you work with"
+      },
+      "phrase": {
+        "en": "a close colleague",
+        "vi": "một đồng nghiệp thân thiết"
+      },
+      "examples": [
+        {
+          "en": "I had lunch with a colleague from work.",
+          "vi": "Tôi ăn trưa với một đồng nghiệp ở chỗ làm."
+        },
+        {
+          "en": "My colleagues are very helpful.",
+          "vi": "Các đồng nghiệp của tôi rất nhiệt tình giúp đỡ."
+        }
+      ],
+      "distractors": [
+        "customer",
+        "manager",
+        "competitor"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "colleague",
+      "topics": [
+        "p3-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-collect",
+      "word": "collect",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-16",
+      "sense": {
+        "vi": "thu thập; sưu tầm; gom lại",
+        "def_en": "to bring things together or receive things from different places"
+      },
+      "phrase": {
+        "en": "collect information",
+        "vi": "thu thập thông tin"
+      },
+      "examples": [
+        {
+          "en": "We need to collect more information before deciding.",
+          "vi": "Chúng ta cần thu thập thêm thông tin trước khi quyết định."
+        },
+        {
+          "en": "He collects old coins.",
+          "vi": "Anh ấy sưu tầm tiền xu cổ."
+        }
+      ],
+      "distractors": [
+        "scatter",
+        "lose",
+        "remove"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "collect",
+      "topics": [
+        "p3-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-column",
+      "word": "column",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-16",
+      "sense": {
+        "vi": "cột; mục trên báo",
+        "def_en": "a vertical section of a table or a regular article in a newspaper"
+      },
+      "phrase": {
+        "en": "a column of figures",
+        "vi": "một cột số liệu"
+      },
+      "examples": [
+        {
+          "en": "Write your answers in the right-hand column.",
+          "vi": "Hãy viết câu trả lời vào cột bên phải."
+        },
+        {
+          "en": "She writes a weekly newspaper column.",
+          "vi": "Cô ấy viết một chuyên mục báo hàng tuần."
+        }
+      ],
+      "distractors": [
+        "row",
+        "page",
+        "chapter"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "column",
+      "topics": [
+        "p3-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-comedy",
+      "word": "comedy",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-16",
+      "sense": {
+        "vi": "hài kịch; phim hài",
+        "def_en": "a play, film or programme that is intended to make people laugh"
+      },
+      "phrase": {
+        "en": "a comedy show",
+        "vi": "chương trình hài"
+      },
+      "examples": [
+        {
+          "en": "We watched a comedy at the cinema.",
+          "vi": "Chúng tôi xem một bộ phim hài ở rạp."
+        },
+        {
+          "en": "The new television comedy is very funny.",
+          "vi": "Bộ phim hài truyền hình mới rất vui nhộn."
+        }
+      ],
+      "distractors": [
+        "tragedy",
+        "documentary",
+        "horror"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "comedy",
+      "topics": [
+        "p3-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-comfortable",
+      "word": "comfortable",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-16",
+      "sense": {
+        "vi": "thoải mái; dễ chịu",
+        "def_en": "making you feel relaxed and physically at ease"
+      },
+      "phrase": {
+        "en": "comfortable shoes",
+        "vi": "giày thoải mái"
+      },
+      "examples": [
+        {
+          "en": "These shoes are comfortable for walking.",
+          "vi": "Đôi giày này rất thoải mái để đi bộ."
+        },
+        {
+          "en": "I feel comfortable speaking English with her.",
+          "vi": "Tôi cảm thấy thoải mái khi nói tiếng Anh với cô ấy."
+        }
+      ],
+      "distractors": [
+        "uncomfortable",
+        "tight",
+        "painful"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "comfortable",
+      "topics": [
+        "p3-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-comment",
+      "word": "comment",
+      "pos": "n./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-16",
+      "sense": {
+        "vi": "lời bình luận; nhận xét",
+        "def_en": "something that you say or write that expresses an opinion"
+      },
+      "phrase": {
+        "en": "make a comment",
+        "vi": "đưa ra nhận xét"
+      },
+      "examples": [
+        {
+          "en": "He made a useful comment about my presentation.",
+          "vi": "Anh ấy đưa ra một nhận xét hữu ích về bài thuyết trình của tôi."
+        },
+        {
+          "en": "Please leave a comment below the article.",
+          "vi": "Vui lòng để lại bình luận bên dưới bài viết."
+        }
+      ],
+      "distractors": [
+        "question",
+        "command",
+        "promise"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "comment",
+      "topics": [
+        "p3-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-communicate",
+      "word": "communicate",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-16",
+      "sense": {
+        "vi": "giao tiếp; truyền đạt",
+        "def_en": "to share information, ideas or feelings with someone"
+      },
+      "phrase": {
+        "en": "communicate clearly",
+        "vi": "giao tiếp rõ ràng"
+      },
+      "examples": [
+        {
+          "en": "It's important to communicate clearly at work.",
+          "vi": "Giao tiếp rõ ràng ở nơi làm việc rất quan trọng."
+        },
+        {
+          "en": "We communicate by email and phone.",
+          "vi": "Chúng tôi liên lạc qua email và điện thoại."
+        }
+      ],
+      "distractors": [
+        "hide",
+        "ignore",
+        "separate"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "communicate",
+      "topics": [
+        "p3-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-community",
+      "word": "community",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-16",
+      "sense": {
+        "vi": "cộng đồng",
+        "def_en": "the people who live in a particular area or share an interest"
+      },
+      "phrase": {
+        "en": "local community",
+        "vi": "cộng đồng địa phương"
+      },
+      "examples": [
+        {
+          "en": "The school is an important part of the community.",
+          "vi": "Trường học là một phần quan trọng của cộng đồng."
+        },
+        {
+          "en": "Our community organizes a clean-up day every month.",
+          "vi": "Cộng đồng chúng tôi tổ chức ngày dọn dẹp mỗi tháng."
+        }
+      ],
+      "distractors": [
+        "individual",
+        "visitor",
+        "company"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "community",
+      "topics": [
+        "p3-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-compete",
+      "word": "compete",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-16",
+      "sense": {
+        "vi": "thi đấu; cạnh tranh",
+        "def_en": "to try to be more successful than someone else in a game or activity"
+      },
+      "phrase": {
+        "en": "compete in a race",
+        "vi": "thi đấu trong một cuộc đua"
+      },
+      "examples": [
+        {
+          "en": "Several teams will compete in the tournament.",
+          "vi": "Một số đội sẽ thi đấu trong giải đấu."
+        },
+        {
+          "en": "She enjoys competing against strong players.",
+          "vi": "Cô ấy thích thi đấu với những người chơi giỏi."
+        }
+      ],
+      "distractors": [
+        "cooperate",
+        "retire",
+        "relax"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "compete",
+      "topics": [
+        "p3-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-competition",
+      "word": "competition",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-16",
+      "sense": {
+        "vi": "cuộc thi; sự cạnh tranh",
+        "def_en": "an event in which people try to win, or a situation where people try to do better than others"
+      },
+      "phrase": {
+        "en": "a singing competition",
+        "vi": "cuộc thi hát"
+      },
+      "examples": [
+        {
+          "en": "He won first prize in the competition.",
+          "vi": "Anh ấy giành giải nhất trong cuộc thi."
+        },
+        {
+          "en": "There is a lot of competition between the two shops.",
+          "vi": "Có sự cạnh tranh lớn giữa hai cửa hàng."
+        }
+      ],
+      "distractors": [
+        "cooperation",
+        "holiday",
+        "practice"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "competition",
+      "topics": [
+        "p3-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-complain",
+      "word": "complain",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-16",
+      "sense": {
+        "vi": "phàn nàn; than phiền",
+        "def_en": "to say that you are unhappy or dissatisfied about something"
+      },
+      "phrase": {
+        "en": "complain about the service",
+        "vi": "phàn nàn về dịch vụ"
+      },
+      "examples": [
+        {
+          "en": "Customers complained about the long wait.",
+          "vi": "Khách hàng phàn nàn về thời gian chờ lâu."
+        },
+        {
+          "en": "If the food is cold, you should complain politely.",
+          "vi": "Nếu thức ăn nguội, bạn nên lịch sự phản ánh."
+        }
+      ],
+      "distractors": [
+        "praise",
+        "agree",
+        "recommend"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "complain",
+      "topics": [
+        "p3-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-completely",
+      "word": "completely",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-16",
+      "sense": {
+        "vi": "hoàn toàn",
+        "def_en": "in every way or to the greatest possible degree"
+      },
+      "phrase": {
+        "en": "completely different",
+        "vi": "hoàn toàn khác"
+      },
+      "examples": [
+        {
+          "en": "The two answers are completely different.",
+          "vi": "Hai câu trả lời hoàn toàn khác nhau."
+        },
+        {
+          "en": "I completely forgot about the meeting.",
+          "vi": "Tôi hoàn toàn quên mất cuộc họp."
+        }
+      ],
+      "distractors": [
+        "partly",
+        "slightly",
+        "rarely"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "completely",
+      "topics": [
+        "p3-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-condition",
+      "word": "condition",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-16",
+      "sense": {
+        "vi": "tình trạng; điều kiện",
+        "def_en": "the state that something is in, or something that must happen first"
+      },
+      "phrase": {
+        "en": "in good condition",
+        "vi": "trong tình trạng tốt"
+      },
+      "examples": [
+        {
+          "en": "The bike is still in good condition.",
+          "vi": "Chiếc xe đạp vẫn còn trong tình trạng tốt."
+        },
+        {
+          "en": "You can borrow the book on one condition: return it tomorrow.",
+          "vi": "Bạn có thể mượn sách với một điều kiện: trả lại vào ngày mai."
+        }
+      ],
+      "distractors": [
+        "location",
+        "direction",
+        "purpose"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "condition",
+      "topics": [
+        "p3-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-conference",
+      "word": "conference",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-16",
+      "sense": {
+        "vi": "hội nghị; hội thảo",
+        "def_en": "a large formal meeting where people discuss a particular subject"
+      },
+      "phrase": {
+        "en": "attend a conference",
+        "vi": "tham dự hội nghị"
+      },
+      "examples": [
+        {
+          "en": "She is attending a technology conference in Singapore.",
+          "vi": "Cô ấy đang tham dự một hội nghị công nghệ ở Singapore."
+        },
+        {
+          "en": "The conference begins at nine tomorrow.",
+          "vi": "Hội nghị bắt đầu lúc chín giờ ngày mai."
+        }
+      ],
+      "distractors": [
+        "holiday",
+        "concert",
+        "lesson"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "conference",
+      "topics": [
+        "p3-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-connect",
+      "word": "connect",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-16",
+      "sense": {
+        "vi": "kết nối; nối",
+        "def_en": "to join two or more things together, or to form a relationship"
+      },
+      "phrase": {
+        "en": "connect to the internet",
+        "vi": "kết nối internet"
+      },
+      "examples": [
+        {
+          "en": "Can you connect your phone to the speaker?",
+          "vi": "Bạn có thể kết nối điện thoại với loa không?"
+        },
+        {
+          "en": "This road connects the two villages.",
+          "vi": "Con đường này nối hai ngôi làng."
+        }
+      ],
+      "distractors": [
+        "disconnect",
+        "divide",
+        "remove"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "connect",
+      "topics": [
+        "p3-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-connected",
+      "word": "connected",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-16",
+      "sense": {
+        "vi": "được kết nối; có liên quan",
+        "def_en": "joined to something else or having a relationship with it"
+      },
+      "phrase": {
+        "en": "stay connected",
+        "vi": "giữ liên lạc"
+      },
+      "examples": [
+        {
+          "en": "My computer is connected to the printer.",
+          "vi": "Máy tính của tôi được kết nối với máy in."
+        },
+        {
+          "en": "The two problems are connected.",
+          "vi": "Hai vấn đề có liên quan với nhau."
+        }
+      ],
+      "distractors": [
+        "separate",
+        "unrelated",
+        "independent"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "connected",
+      "topics": [
+        "p3-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-consider",
+      "word": "consider",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-16",
+      "sense": {
+        "vi": "cân nhắc; xem xét",
+        "def_en": "to think carefully about something before making a decision"
+      },
+      "phrase": {
+        "en": "consider an offer",
+        "vi": "cân nhắc một lời đề nghị"
+      },
+      "examples": [
+        {
+          "en": "We should consider all the options.",
+          "vi": "Chúng ta nên xem xét tất cả các lựa chọn."
+        },
+        {
+          "en": "She is considering changing her job.",
+          "vi": "Cô ấy đang cân nhắc thay đổi công việc."
+        }
+      ],
+      "distractors": [
+        "ignore",
+        "decide",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "consider",
+      "topics": [
+        "p3-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-contain",
+      "word": "contain",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-16",
+      "sense": {
+        "vi": "chứa; bao gồm",
+        "def_en": "to have something inside or as a part"
+      },
+      "phrase": {
+        "en": "contain information",
+        "vi": "chứa thông tin"
+      },
+      "examples": [
+        {
+          "en": "This bottle contains fresh water.",
+          "vi": "Chai này chứa nước sạch."
+        },
+        {
+          "en": "The report contains several useful examples.",
+          "vi": "Báo cáo bao gồm một số ví dụ hữu ích."
+        }
+      ],
+      "distractors": [
+        "exclude",
+        "empty",
+        "lack"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "contain",
+      "topics": [
+        "p3-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-context",
+      "word": "context",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-16",
+      "sense": {
+        "vi": "ngữ cảnh; bối cảnh",
+        "def_en": "the situation in which something happens or the words around a particular word"
+      },
+      "phrase": {
+        "en": "in context",
+        "vi": "trong ngữ cảnh"
+      },
+      "examples": [
+        {
+          "en": "It's easier to understand a new word in context.",
+          "vi": "Sẽ dễ hiểu một từ mới hơn khi đặt nó trong ngữ cảnh."
+        },
+        {
+          "en": "The meaning of the sentence depends on its context.",
+          "vi": "Ý nghĩa của câu phụ thuộc vào ngữ cảnh của nó."
+        }
+      ],
+      "distractors": [
+        "isolation",
+        "detail",
+        "translation"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "context",
+      "topics": [
+        "p3-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

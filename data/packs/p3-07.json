@@ -1,0 +1,225 @@
+{
+  "pack": {
+    "id": "p3-07",
+    "dot": 3,
+    "title_vi": "Chỗ đi lại trong thành phố",
+    "words": [
+      "w-park",
+      "w-hotel",
+      "w-bank",
+      "w-airport",
+      "w-office"
+    ],
+    "title_en": "Places in the city",
+    "theme": {
+      "h": 190,
+      "e": "🏨"
+    }
+  },
+  "words": [
+    {
+      "id": "w-park",
+      "word": "park",
+      "pos": "n./v.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-07",
+      "sense": {
+        "vi": "công viên",
+        "def_en": "a public area with grass and trees where people can walk, play, or relax"
+      },
+      "phrase": {
+        "en": "in the park",
+        "vi": "trong công viên"
+      },
+      "examples": [
+        {
+          "en": "We walk in the park.",
+          "vi": "Chúng tôi đi bộ trong công viên."
+        },
+        {
+          "en": "The children are in the park.",
+          "vi": "Bọn trẻ ở trong công viên."
+        },
+        {
+          "en": "You can park your bicycle beside the entrance.",
+          "vi": "Bạn có thể đỗ xe đạp bên cạnh lối vào."
+        }
+      ],
+      "distractors": [
+        "garden",
+        "playground",
+        "field"
+      ],
+      "status": "draft",
+      "icon": "🌳",
+      "normalized_word": "park",
+      "topics": [
+        "p3-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hotel",
+      "word": "hotel",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-07",
+      "sense": {
+        "vi": "khách sạn",
+        "def_en": "a place where you pay to sleep when you travel"
+      },
+      "phrase": {
+        "en": "a big hotel",
+        "vi": "một khách sạn lớn"
+      },
+      "examples": [
+        {
+          "en": "We stay at a hotel.",
+          "vi": "Chúng tôi ở khách sạn."
+        },
+        {
+          "en": "The hotel has a restaurant.",
+          "vi": "Khách sạn có một nhà hàng."
+        }
+      ],
+      "distractors": [
+        "hostel",
+        "guesthouse",
+        "resort"
+      ],
+      "status": "draft",
+      "icon": "🏨",
+      "normalized_word": "hotel",
+      "topics": [
+        "p3-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bank",
+      "word": "bank",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-07",
+      "sense": {
+        "vi": "ngân hàng",
+        "def_en": "a place where people keep their money"
+      },
+      "phrase": {
+        "en": "the bank",
+        "vi": "ngân hàng"
+      },
+      "examples": [
+        {
+          "en": "The bank is on this street.",
+          "vi": "Ngân hàng ở trên con phố này."
+        },
+        {
+          "en": "I have money in the bank.",
+          "vi": "Tôi có tiền trong ngân hàng."
+        }
+      ],
+      "distractors": [
+        "office",
+        "building",
+        "shop"
+      ],
+      "status": "draft",
+      "icon": "🏦",
+      "normalized_word": "bank",
+      "topics": [
+        "p3-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-airport",
+      "word": "airport",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-07",
+      "sense": {
+        "vi": "sân bay",
+        "def_en": "a place where planes come and go"
+      },
+      "phrase": {
+        "en": "the airport",
+        "vi": "sân bay"
+      },
+      "examples": [
+        {
+          "en": "The airport is far from here.",
+          "vi": "Sân bay xa chỗ này."
+        },
+        {
+          "en": "We go to the airport by taxi.",
+          "vi": "Chúng tôi đến sân bay bằng taxi."
+        }
+      ],
+      "distractors": [
+        "station",
+        "terminal",
+        "port"
+      ],
+      "status": "draft",
+      "icon": "✈️",
+      "normalized_word": "airport",
+      "topics": [
+        "p3-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-office",
+      "word": "office",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-07",
+      "sense": {
+        "vi": "văn phòng",
+        "def_en": "a room or building where people work"
+      },
+      "phrase": {
+        "en": "in the office",
+        "vi": "trong văn phòng"
+      },
+      "examples": [
+        {
+          "en": "My father is at the office.",
+          "vi": "Bố tôi ở văn phòng."
+        },
+        {
+          "en": "I go to the office by bus.",
+          "vi": "Tôi đến văn phòng bằng xe buýt."
+        }
+      ],
+      "distractors": [
+        "workplace",
+        "factory",
+        "studio"
+      ],
+      "status": "draft",
+      "icon": "🏢",
+      "normalized_word": "office",
+      "topics": [
+        "p3-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

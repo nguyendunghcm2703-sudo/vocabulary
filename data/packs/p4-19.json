@@ -1,0 +1,856 @@
+{
+  "pack": {
+    "id": "p4-19",
+    "dot": 4,
+    "title_vi": "Đời sống, suy nghĩ và hoạt động",
+    "title_en": "Life, Ideas & Activities",
+    "words": [
+      "w-luxury",
+      "w-mad",
+      "w-magic",
+      "w-mainly",
+      "w-mall",
+      "w-management",
+      "w-marketing",
+      "w-marriage",
+      "w-meanwhile",
+      "w-measure",
+      "w-medium",
+      "w-mental",
+      "w-mess",
+      "w-mild",
+      "w-mix",
+      "w-mixture",
+      "w-mood",
+      "w-mud",
+      "w-muscle",
+      "w-mystery"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-luxury",
+      "word": "luxury",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-19",
+      "sense": {
+        "vi": "sự xa xỉ; thứ sang trọng",
+        "def_en": "something expensive that is pleasant to have but not necessary"
+      },
+      "phrase": {
+        "en": "a life of luxury",
+        "vi": "cuộc sống xa hoa"
+      },
+      "examples": [
+        {
+          "en": "For many families, a large house is a luxury.",
+          "vi": "Đối với nhiều gia đình, một ngôi nhà lớn là điều xa xỉ."
+        },
+        {
+          "en": "We cannot afford the luxury of taking a long holiday this year.",
+          "vi": "Năm nay chúng tôi không đủ khả năng tận hưởng một kỳ nghỉ dài xa xỉ."
+        }
+      ],
+      "distractors": [
+        "necessity",
+        "duty",
+        "problem"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "luxury",
+      "topics": [
+        "p4-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mad",
+      "word": "mad",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-19",
+      "sense": {
+        "vi": "điên; rất tức giận",
+        "def_en": "very angry; in informal language, not sensible or reasonable"
+      },
+      "phrase": {
+        "en": "be mad at someone",
+        "vi": "giận ai đó"
+      },
+      "examples": [
+        {
+          "en": "My brother was mad at me for using his computer.",
+          "vi": "Anh trai tôi rất giận vì tôi dùng máy tính của anh ấy."
+        },
+        {
+          "en": "She gets mad when people are late.",
+          "vi": "Cô ấy tức giận khi mọi người đến muộn."
+        }
+      ],
+      "distractors": [
+        "calm",
+        "pleased",
+        "patient"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "mad",
+      "topics": [
+        "p4-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-magic",
+      "word": "magic",
+      "pos": "n./adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-19",
+      "sense": {
+        "vi": "phép thuật; điều kỳ diệu",
+        "def_en": "the use of special powers that seem impossible to explain"
+      },
+      "phrase": {
+        "en": "a magic trick",
+        "vi": "một trò ảo thuật"
+      },
+      "examples": [
+        {
+          "en": "The magician showed us a simple magic trick.",
+          "vi": "Nhà ảo thuật biểu diễn cho chúng tôi một trò ảo thuật đơn giản."
+        },
+        {
+          "en": "The children believed the old story was full of magic.",
+          "vi": "Bọn trẻ tin rằng câu chuyện cổ đầy phép màu."
+        },
+        {
+          "en": "It was a magic moment for the team.",
+          "vi": "Đó là một khoảnh khắc kỳ diệu đối với đội."
+        }
+      ],
+      "distractors": [
+        "science",
+        "routine",
+        "evidence"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "magic",
+      "topics": [
+        "p4-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mainly",
+      "word": "mainly",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-19",
+      "sense": {
+        "vi": "chủ yếu; phần lớn",
+        "def_en": "more than anything else; mostly"
+      },
+      "phrase": {
+        "en": "mainly because",
+        "vi": "chủ yếu là vì"
+      },
+      "examples": [
+        {
+          "en": "The event is mainly for local students.",
+          "vi": "Sự kiện chủ yếu dành cho học sinh địa phương."
+        },
+        {
+          "en": "I listen to podcasts mainly to improve my English.",
+          "vi": "Tôi nghe podcast chủ yếu để cải thiện tiếng Anh."
+        }
+      ],
+      "distractors": [
+        "rarely",
+        "exactly",
+        "suddenly"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "mainly",
+      "topics": [
+        "p4-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mall",
+      "word": "mall",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-19",
+      "sense": {
+        "vi": "trung tâm thương mại",
+        "def_en": "a large building with many shops and sometimes restaurants"
+      },
+      "phrase": {
+        "en": "a shopping mall",
+        "vi": "trung tâm mua sắm"
+      },
+      "examples": [
+        {
+          "en": "We met at the shopping mall after class.",
+          "vi": "Chúng tôi gặp nhau ở trung tâm thương mại sau giờ học."
+        },
+        {
+          "en": "The new mall has a cinema and a food court.",
+          "vi": "Trung tâm thương mại mới có rạp chiếu phim và khu ăn uống."
+        }
+      ],
+      "distractors": [
+        "stadium",
+        "factory",
+        "museum"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "mall",
+      "topics": [
+        "p4-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-management",
+      "word": "management",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-19",
+      "sense": {
+        "vi": "sự quản lý; ban quản lý",
+        "def_en": "the process of organizing and controlling a business or activity"
+      },
+      "phrase": {
+        "en": "time management",
+        "vi": "quản lý thời gian"
+      },
+      "examples": [
+        {
+          "en": "Good time management helps students finish their work.",
+          "vi": "Quản lý thời gian tốt giúp học sinh hoàn thành công việc."
+        },
+        {
+          "en": "The hotel is under new management.",
+          "vi": "Khách sạn đang được điều hành bởi ban quản lý mới."
+        }
+      ],
+      "distractors": [
+        "entertainment",
+        "equipment",
+        "movement"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "management",
+      "topics": [
+        "p4-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-marketing",
+      "word": "marketing",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-19",
+      "sense": {
+        "vi": "tiếp thị; hoạt động quảng bá",
+        "def_en": "the activity of promoting and selling products or services"
+      },
+      "phrase": {
+        "en": "a marketing campaign",
+        "vi": "chiến dịch tiếp thị"
+      },
+      "examples": [
+        {
+          "en": "The company uses social media for marketing.",
+          "vi": "Công ty sử dụng mạng xã hội để tiếp thị."
+        },
+        {
+          "en": "She is studying marketing at college.",
+          "vi": "Cô ấy đang học ngành tiếp thị ở trường cao đẳng."
+        }
+      ],
+      "distractors": [
+        "engineering",
+        "farming",
+        "cooking"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "marketing",
+      "topics": [
+        "p4-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-marriage",
+      "word": "marriage",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-19",
+      "sense": {
+        "vi": "hôn nhân; cuộc hôn nhân",
+        "def_en": "the relationship between two people who are legally married"
+      },
+      "phrase": {
+        "en": "a happy marriage",
+        "vi": "một cuộc hôn nhân hạnh phúc"
+      },
+      "examples": [
+        {
+          "en": "Their marriage lasted for many years.",
+          "vi": "Cuộc hôn nhân của họ kéo dài nhiều năm."
+        },
+        {
+          "en": "The book explores how marriage has changed over time.",
+          "vi": "Cuốn sách tìm hiểu sự thay đổi của hôn nhân theo thời gian."
+        }
+      ],
+      "distractors": [
+        "friendship",
+        "partnership",
+        "childhood"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "marriage",
+      "topics": [
+        "p4-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-meanwhile",
+      "word": "meanwhile",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-19",
+      "sense": {
+        "vi": "trong khi đó; cùng lúc ấy",
+        "def_en": "during the time that something else is happening"
+      },
+      "phrase": {
+        "en": "in the meanwhile",
+        "vi": "trong thời gian đó"
+      },
+      "examples": [
+        {
+          "en": "I prepared dinner; meanwhile, my sister set the table.",
+          "vi": "Tôi chuẩn bị bữa tối; trong khi đó, chị tôi dọn bàn."
+        },
+        {
+          "en": "The bus was delayed. Meanwhile, we waited inside the station.",
+          "vi": "Xe buýt bị trễ. Trong lúc chờ, chúng tôi ở bên trong nhà ga."
+        }
+      ],
+      "distractors": [
+        "afterwards",
+        "instead",
+        "therefore"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "meanwhile",
+      "topics": [
+        "p4-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-measure",
+      "word": "measure",
+      "pos": "v./n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-19",
+      "sense": {
+        "vi": "đo; đo lường",
+        "def_en": "to find the size, amount or degree of something"
+      },
+      "phrase": {
+        "en": "measure the distance",
+        "vi": "đo khoảng cách"
+      },
+      "examples": [
+        {
+          "en": "Use a ruler to measure the width of the page.",
+          "vi": "Dùng thước để đo chiều rộng của trang giấy."
+        },
+        {
+          "en": "The teacher asked us to measure the temperature.",
+          "vi": "Giáo viên yêu cầu chúng tôi đo nhiệt độ."
+        },
+        {
+          "en": "Take a measure of the room before buying furniture.",
+          "vi": "Hãy đo căn phòng trước khi mua đồ nội thất."
+        }
+      ],
+      "distractors": [
+        "guess",
+        "compare",
+        "describe"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "measure",
+      "topics": [
+        "p4-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-medium",
+      "word": "medium",
+      "pos": "adj./n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-19",
+      "sense": {
+        "vi": "trung bình; cỡ vừa",
+        "def_en": "between small and large in size, amount or degree"
+      },
+      "phrase": {
+        "en": "a medium size",
+        "vi": "kích cỡ vừa"
+      },
+      "examples": [
+        {
+          "en": "I would like a medium coffee, please.",
+          "vi": "Làm ơn cho tôi một ly cà phê cỡ vừa."
+        },
+        {
+          "en": "The shop sells small, medium and large bags.",
+          "vi": "Cửa hàng bán túi cỡ nhỏ, vừa và lớn."
+        },
+        {
+          "en": "The message was sent through a digital medium.",
+          "vi": "Thông điệp được gửi qua một phương tiện kỹ thuật số."
+        }
+      ],
+      "distractors": [
+        "tiny",
+        "huge",
+        "maximum"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "medium",
+      "topics": [
+        "p4-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mental",
+      "word": "mental",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-19",
+      "sense": {
+        "vi": "thuộc tinh thần; liên quan đến trí óc",
+        "def_en": "connected with the mind rather than the body"
+      },
+      "phrase": {
+        "en": "mental health",
+        "vi": "sức khỏe tinh thần"
+      },
+      "examples": [
+        {
+          "en": "Regular breaks can support your mental health.",
+          "vi": "Nghỉ giải lao thường xuyên có thể hỗ trợ sức khỏe tinh thần."
+        },
+        {
+          "en": "The puzzle requires a lot of mental effort.",
+          "vi": "Câu đố đòi hỏi nhiều nỗ lực trí óc."
+        }
+      ],
+      "distractors": [
+        "physical",
+        "natural",
+        "social"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "mental",
+      "topics": [
+        "p4-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mess",
+      "word": "mess",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-19",
+      "sense": {
+        "vi": "sự bừa bộn; tình trạng lộn xộn",
+        "def_en": "a situation in which things are untidy or not well organized"
+      },
+      "phrase": {
+        "en": "make a mess",
+        "vi": "làm bừa bộn"
+      },
+      "examples": [
+        {
+          "en": "The children made a mess in the kitchen.",
+          "vi": "Bọn trẻ làm căn bếp trở nên bừa bộn."
+        },
+        {
+          "en": "My desk is a mess because I have too many papers.",
+          "vi": "Bàn làm việc của tôi rất lộn xộn vì có quá nhiều giấy tờ."
+        },
+        {
+          "en": "The children messed up the room.",
+          "vi": "Bọn trẻ làm căn phòng trở nên bừa bộn."
+        }
+      ],
+      "distractors": [
+        "order",
+        "silence",
+        "success"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "mess",
+      "topics": [
+        "p4-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mild",
+      "word": "mild",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-19",
+      "sense": {
+        "vi": "nhẹ; ôn hòa; không quá nghiêm trọng",
+        "def_en": "not strong, severe or extreme"
+      },
+      "phrase": {
+        "en": "mild weather",
+        "vi": "thời tiết ôn hòa"
+      },
+      "examples": [
+        {
+          "en": "We had a mild winter this year.",
+          "vi": "Năm nay chúng tôi có một mùa đông ôn hòa."
+        },
+        {
+          "en": "He only has mild symptoms and is resting at home.",
+          "vi": "Anh ấy chỉ có triệu chứng nhẹ và đang nghỉ ngơi ở nhà."
+        }
+      ],
+      "distractors": [
+        "severe",
+        "violent",
+        "freezing"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "mild",
+      "topics": [
+        "p4-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mix",
+      "word": "mix",
+      "pos": "v./n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-19",
+      "sense": {
+        "vi": "trộn; pha",
+        "def_en": "to combine two or more things together"
+      },
+      "phrase": {
+        "en": "mix the ingredients",
+        "vi": "trộn các nguyên liệu"
+      },
+      "examples": [
+        {
+          "en": "Mix the flour and water in a large bowl.",
+          "vi": "Trộn bột mì và nước trong một chiếc bát lớn."
+        },
+        {
+          "en": "You can mix these colours to make green.",
+          "vi": "Bạn có thể trộn những màu này để tạo ra màu xanh lá."
+        },
+        {
+          "en": "Add the eggs and give the mixture a good mix.",
+          "vi": "Thêm trứng và trộn đều hỗn hợp."
+        }
+      ],
+      "distractors": [
+        "separate",
+        "divide",
+        "remove"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "mix",
+      "topics": [
+        "p4-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mixture",
+      "word": "mixture",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-19",
+      "sense": {
+        "vi": "hỗn hợp; sự pha trộn",
+        "def_en": "a combination of two or more different things"
+      },
+      "phrase": {
+        "en": "a mixture of colours",
+        "vi": "sự pha trộn nhiều màu sắc"
+      },
+      "examples": [
+        {
+          "en": "The drink is a mixture of fruit juice and water.",
+          "vi": "Thức uống là hỗn hợp nước ép trái cây và nước lọc."
+        },
+        {
+          "en": "The class is a mixture of beginners and advanced students.",
+          "vi": "Lớp học gồm cả học viên mới bắt đầu và học viên nâng cao."
+        }
+      ],
+      "distractors": [
+        "single",
+        "sample",
+        "container"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "mixture",
+      "topics": [
+        "p4-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mood",
+      "word": "mood",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-19",
+      "sense": {
+        "vi": "tâm trạng; cảm xúc nhất thời",
+        "def_en": "the way someone feels at a particular time"
+      },
+      "phrase": {
+        "en": "be in a good mood",
+        "vi": "có tâm trạng tốt"
+      },
+      "examples": [
+        {
+          "en": "She was in a good mood after hearing the news.",
+          "vi": "Cô ấy có tâm trạng tốt sau khi nghe tin."
+        },
+        {
+          "en": "Music can sometimes change my mood.",
+          "vi": "Âm nhạc đôi khi có thể thay đổi tâm trạng của tôi."
+        }
+      ],
+      "distractors": [
+        "habit",
+        "health",
+        "memory"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "mood",
+      "topics": [
+        "p4-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mud",
+      "word": "mud",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-19",
+      "sense": {
+        "vi": "bùn; đất bùn",
+        "def_en": "wet, soft earth"
+      },
+      "phrase": {
+        "en": "covered in mud",
+        "vi": "lấm đầy bùn"
+      },
+      "examples": [
+        {
+          "en": "Our shoes were covered in mud after the walk.",
+          "vi": "Giày của chúng tôi lấm đầy bùn sau chuyến đi bộ."
+        },
+        {
+          "en": "The children enjoyed playing in the mud.",
+          "vi": "Bọn trẻ thích chơi với bùn."
+        }
+      ],
+      "distractors": [
+        "dust",
+        "sand",
+        "stone"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "mud",
+      "topics": [
+        "p4-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-muscle",
+      "word": "muscle",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-19",
+      "sense": {
+        "vi": "cơ bắp; cơ",
+        "def_en": "one of the parts of the body that produces movement"
+      },
+      "phrase": {
+        "en": "build muscle",
+        "vi": "phát triển cơ bắp"
+      },
+      "examples": [
+        {
+          "en": "Swimming helps strengthen your muscles.",
+          "vi": "Bơi lội giúp tăng cường cơ bắp."
+        },
+        {
+          "en": "The doctor explained how this muscle works.",
+          "vi": "Bác sĩ giải thích cơ này hoạt động như thế nào."
+        }
+      ],
+      "distractors": [
+        "bone",
+        "skin",
+        "joint"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "muscle",
+      "topics": [
+        "p4-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mystery",
+      "word": "mystery",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-19",
+      "sense": {
+        "vi": "điều bí ẩn; bí mật khó giải thích",
+        "def_en": "something that is difficult to understand or explain"
+      },
+      "phrase": {
+        "en": "solve a mystery",
+        "vi": "giải đáp một điều bí ẩn"
+      },
+      "examples": [
+        {
+          "en": "The story is about a mystery in a small village.",
+          "vi": "Câu chuyện nói về một điều bí ẩn trong ngôi làng nhỏ."
+        },
+        {
+          "en": "How the old clock stopped remains a mystery.",
+          "vi": "Việc chiếc đồng hồ cũ ngừng chạy như thế nào vẫn là điều bí ẩn."
+        }
+      ],
+      "distractors": [
+        "fact",
+        "answer",
+        "routine"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "mystery",
+      "topics": [
+        "p4-19"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

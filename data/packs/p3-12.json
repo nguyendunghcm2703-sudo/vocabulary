@@ -1,0 +1,848 @@
+{
+  "pack": {
+    "id": "p3-12",
+    "dot": 3,
+    "title_vi": "Con người, thể thao và đời sống",
+    "title_en": "People, Sport & Everyday Life",
+    "words": [
+      "w-author",
+      "w-available",
+      "w-average",
+      "w-avoid",
+      "w-award",
+      "w-awful",
+      "w-background",
+      "w-badly",
+      "w-baseball",
+      "w-based",
+      "w-basketball",
+      "w-bean",
+      "w-bear",
+      "w-beef",
+      "w-behave",
+      "w-behaviour",
+      "w-belong",
+      "w-belt",
+      "w-benefit",
+      "w-billion"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-author",
+      "word": "author",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-12",
+      "sense": {
+        "vi": "tác giả",
+        "def_en": "a person who writes a book, story or other written work"
+      },
+      "phrase": {
+        "en": "the author of a book",
+        "vi": "tác giả của một cuốn sách"
+      },
+      "examples": [
+        {
+          "en": "The author will speak at our school tomorrow.",
+          "vi": "Tác giả sẽ nói chuyện tại trường chúng tôi vào ngày mai."
+        },
+        {
+          "en": "I like this author's books.",
+          "vi": "Tôi thích sách của tác giả này."
+        }
+      ],
+      "distractors": [
+        "editor",
+        "reader",
+        "publisher"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "author",
+      "topics": [
+        "p3-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-available",
+      "word": "available",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-12",
+      "sense": {
+        "vi": "có sẵn; có thể sử dụng",
+        "def_en": "able to be used, obtained or reached"
+      },
+      "phrase": {
+        "en": "tickets available online",
+        "vi": "vé có bán trực tuyến"
+      },
+      "examples": [
+        {
+          "en": "Is this room available tonight?",
+          "vi": "Tối nay phòng này còn trống không?"
+        },
+        {
+          "en": "The information is available on our website.",
+          "vi": "Thông tin có sẵn trên trang web của chúng tôi."
+        }
+      ],
+      "distractors": [
+        "unavailable",
+        "busy",
+        "broken"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "available",
+      "topics": [
+        "p3-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-average",
+      "word": "average",
+      "pos": "adj./n./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-12",
+      "sense": {
+        "vi": "trung bình; mức trung bình",
+        "def_en": "usual or typical when compared with other amounts or people"
+      },
+      "phrase": {
+        "en": "an average temperature",
+        "vi": "nhiệt độ trung bình"
+      },
+      "examples": [
+        {
+          "en": "The average age in the group is twenty.",
+          "vi": "Độ tuổi trung bình của nhóm là hai mươi."
+        },
+        {
+          "en": "His results are above average.",
+          "vi": "Kết quả của anh ấy cao hơn mức trung bình."
+        },
+        {
+          "en": "The numbers average twenty.",
+          "vi": "Các con số có mức trung bình là hai mươi."
+        }
+      ],
+      "distractors": [
+        "maximum",
+        "minimum",
+        "exceptional"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "average",
+      "topics": [
+        "p3-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-avoid",
+      "word": "avoid",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-12",
+      "sense": {
+        "vi": "tránh; né tránh",
+        "def_en": "to stay away from someone or something, or prevent something from happening"
+      },
+      "phrase": {
+        "en": "avoid making mistakes",
+        "vi": "tránh mắc lỗi"
+      },
+      "examples": [
+        {
+          "en": "I try to avoid driving during rush hour.",
+          "vi": "Tôi cố tránh lái xe vào giờ cao điểm."
+        },
+        {
+          "en": "You should avoid eating too quickly.",
+          "vi": "Bạn nên tránh ăn quá nhanh."
+        }
+      ],
+      "distractors": [
+        "approach",
+        "choose",
+        "invite"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "avoid",
+      "topics": [
+        "p3-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-award",
+      "word": "award",
+      "pos": "n./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-12",
+      "sense": {
+        "vi": "giải thưởng",
+        "def_en": "a prize given to someone for doing something well"
+      },
+      "phrase": {
+        "en": "win an award",
+        "vi": "giành giải thưởng"
+      },
+      "examples": [
+        {
+          "en": "She received an award for her work.",
+          "vi": "Cô ấy nhận được một giải thưởng cho công việc của mình."
+        },
+        {
+          "en": "The film won several awards.",
+          "vi": "Bộ phim đã giành được một số giải thưởng."
+        },
+        {
+          "en": "The judges awarded her first prize.",
+          "vi": "Ban giám khảo trao cho cô ấy giải nhất."
+        }
+      ],
+      "distractors": [
+        "fine",
+        "ticket",
+        "salary"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "award",
+      "topics": [
+        "p3-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-awful",
+      "word": "awful",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-12",
+      "sense": {
+        "vi": "tồi tệ; kinh khủng",
+        "def_en": "very bad or unpleasant"
+      },
+      "phrase": {
+        "en": "awful weather",
+        "vi": "thời tiết rất tệ"
+      },
+      "examples": [
+        {
+          "en": "The traffic was awful this morning.",
+          "vi": "Giao thông sáng nay thật tồi tệ."
+        },
+        {
+          "en": "I felt awful after staying up all night.",
+          "vi": "Tôi cảm thấy rất mệt sau khi thức cả đêm."
+        }
+      ],
+      "distractors": [
+        "wonderful",
+        "pleasant",
+        "excellent"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "awful",
+      "topics": [
+        "p3-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-background",
+      "word": "background",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-12",
+      "sense": {
+        "vi": "nền; xuất thân; bối cảnh",
+        "def_en": "the experiences, education or family that help explain who someone is"
+      },
+      "phrase": {
+        "en": "a family background",
+        "vi": "hoàn cảnh gia đình"
+      },
+      "examples": [
+        {
+          "en": "She has a background in science.",
+          "vi": "Cô ấy có nền tảng về khoa học."
+        },
+        {
+          "en": "Tell me a little about your background.",
+          "vi": "Hãy kể cho tôi đôi điều về xuất thân của bạn."
+        }
+      ],
+      "distractors": [
+        "future",
+        "foreground",
+        "destination"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "background",
+      "topics": [
+        "p3-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-badly",
+      "word": "badly",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-12",
+      "sense": {
+        "vi": "tồi tệ; nghiêm trọng; rất",
+        "def_en": "in a way that is not good, or very much"
+      },
+      "phrase": {
+        "en": "badly damaged",
+        "vi": "bị hư hại nghiêm trọng"
+      },
+      "examples": [
+        {
+          "en": "The team played badly in the first half.",
+          "vi": "Đội đã chơi không tốt trong hiệp một."
+        },
+        {
+          "en": "He badly needs a holiday.",
+          "vi": "Anh ấy rất cần một kỳ nghỉ."
+        }
+      ],
+      "distractors": [
+        "well",
+        "carefully",
+        "slightly"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "badly",
+      "topics": [
+        "p3-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-baseball",
+      "word": "baseball",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-12",
+      "sense": {
+        "vi": "bóng chày",
+        "def_en": "a game played by two teams who hit and catch a small ball with a bat"
+      },
+      "phrase": {
+        "en": "play baseball",
+        "vi": "chơi bóng chày"
+      },
+      "examples": [
+        {
+          "en": "They play baseball every Saturday.",
+          "vi": "Họ chơi bóng chày vào mỗi thứ Bảy."
+        },
+        {
+          "en": "Baseball is popular in the United States.",
+          "vi": "Bóng chày phổ biến ở Hoa Kỳ."
+        }
+      ],
+      "distractors": [
+        "basketball",
+        "tennis",
+        "volleyball"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "baseball",
+      "topics": [
+        "p3-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-based",
+      "word": "based",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-12",
+      "sense": {
+        "vi": "dựa trên; có trụ sở tại",
+        "def_en": "using something as the main idea or located in a particular place"
+      },
+      "phrase": {
+        "en": "based on a true story",
+        "vi": "dựa trên một câu chuyện có thật"
+      },
+      "examples": [
+        {
+          "en": "The film is based on a famous novel.",
+          "vi": "Bộ phim dựa trên một cuốn tiểu thuyết nổi tiếng."
+        },
+        {
+          "en": "Our company is based in Hanoi.",
+          "vi": "Công ty chúng tôi có trụ sở tại Hà Nội."
+        }
+      ],
+      "distractors": [
+        "unrelated",
+        "imaginary",
+        "temporary"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "based",
+      "topics": [
+        "p3-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-basketball",
+      "word": "basketball",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-12",
+      "sense": {
+        "vi": "bóng rổ",
+        "def_en": "a game in which players try to throw a ball through a high net"
+      },
+      "phrase": {
+        "en": "play basketball",
+        "vi": "chơi bóng rổ"
+      },
+      "examples": [
+        {
+          "en": "We play basketball after school.",
+          "vi": "Chúng tôi chơi bóng rổ sau giờ học."
+        },
+        {
+          "en": "She is the tallest player on the basketball team.",
+          "vi": "Cô ấy là cầu thủ cao nhất trong đội bóng rổ."
+        }
+      ],
+      "distractors": [
+        "baseball",
+        "football",
+        "badminton"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "basketball",
+      "topics": [
+        "p3-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bean",
+      "word": "bean",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-12",
+      "sense": {
+        "vi": "đậu; hạt đậu",
+        "def_en": "a small seed or the plant that produces it, often eaten as food"
+      },
+      "phrase": {
+        "en": "green beans",
+        "vi": "đậu que"
+      },
+      "examples": [
+        {
+          "en": "Would you like some beans with your rice?",
+          "vi": "Bạn có muốn ăn thêm đậu với cơm không?"
+        },
+        {
+          "en": "These beans need to cook for ten minutes.",
+          "vi": "Những hạt đậu này cần được nấu trong mười phút."
+        }
+      ],
+      "distractors": [
+        "grain",
+        "berry",
+        "leaf"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "bean",
+      "topics": [
+        "p3-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bear",
+      "word": "bear (animal)",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-12",
+      "sense": {
+        "vi": "con gấu",
+        "def_en": "a large, strong wild animal with thick fur and a short tail"
+      },
+      "phrase": {
+        "en": "a brown bear",
+        "vi": "một con gấu nâu"
+      },
+      "examples": [
+        {
+          "en": "We saw a bear at the wildlife park.",
+          "vi": "Chúng tôi nhìn thấy một con gấu ở công viên động vật hoang dã."
+        },
+        {
+          "en": "A bear was looking for food in the forest.",
+          "vi": "Một con gấu đang tìm thức ăn trong rừng."
+        }
+      ],
+      "distractors": [
+        "wolf",
+        "deer",
+        "monkey"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "bear",
+      "topics": [
+        "p3-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-beef",
+      "word": "beef",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-12",
+      "sense": {
+        "vi": "thịt bò",
+        "def_en": "meat that comes from a cow"
+      },
+      "phrase": {
+        "en": "beef soup",
+        "vi": "súp thịt bò"
+      },
+      "examples": [
+        {
+          "en": "We are having beef for dinner.",
+          "vi": "Chúng tôi ăn thịt bò vào bữa tối."
+        },
+        {
+          "en": "This restaurant serves excellent beef noodles.",
+          "vi": "Nhà hàng này phục vụ món mì bò rất ngon."
+        }
+      ],
+      "distractors": [
+        "pork",
+        "chicken",
+        "lamb"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "beef",
+      "topics": [
+        "p3-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-behave",
+      "word": "behave",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-12",
+      "sense": {
+        "vi": "cư xử; hành xử",
+        "def_en": "to act in a particular way, especially towards other people"
+      },
+      "phrase": {
+        "en": "behave well",
+        "vi": "cư xử tốt"
+      },
+      "examples": [
+        {
+          "en": "The children behaved well during the trip.",
+          "vi": "Bọn trẻ đã cư xử tốt trong chuyến đi."
+        },
+        {
+          "en": "Please behave politely when you meet the guests.",
+          "vi": "Hãy cư xử lịch sự khi gặp khách."
+        }
+      ],
+      "distractors": [
+        "misbehave",
+        "arrive",
+        "belong"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "behave",
+      "topics": [
+        "p3-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-behaviour",
+      "word": "behaviour",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-12",
+      "sense": {
+        "vi": "hành vi; cách cư xử",
+        "def_en": "the way that someone acts, especially towards other people"
+      },
+      "phrase": {
+        "en": "good behaviour",
+        "vi": "hành vi tốt; cách cư xử tốt"
+      },
+      "examples": [
+        {
+          "en": "The teacher praised his good behaviour.",
+          "vi": "Giáo viên khen ngợi cách cư xử tốt của cậu ấy."
+        },
+        {
+          "en": "Parents can influence a child's behaviour.",
+          "vi": "Cha mẹ có thể ảnh hưởng đến hành vi của trẻ."
+        }
+      ],
+      "distractors": [
+        "appearance",
+        "attitude",
+        "weather"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "behaviour",
+      "topics": [
+        "p3-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-belong",
+      "word": "belong",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-12",
+      "sense": {
+        "vi": "thuộc về; là thành viên của",
+        "def_en": "to be the property of someone or to be a member of a group"
+      },
+      "phrase": {
+        "en": "belong to me",
+        "vi": "thuộc về tôi"
+      },
+      "examples": [
+        {
+          "en": "This bag belongs to my sister.",
+          "vi": "Chiếc túi này thuộc về chị gái tôi."
+        },
+        {
+          "en": "I feel that I belong to this team.",
+          "vi": "Tôi cảm thấy mình là một thành viên của đội này."
+        }
+      ],
+      "distractors": [
+        "own",
+        "borrow",
+        "leave"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "belong",
+      "topics": [
+        "p3-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-belt",
+      "word": "belt",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-12",
+      "sense": {
+        "vi": "thắt lưng; dây đai",
+        "def_en": "a strip of leather or other material worn around the waist"
+      },
+      "phrase": {
+        "en": "wear a belt",
+        "vi": "đeo thắt lưng"
+      },
+      "examples": [
+        {
+          "en": "He wore a black belt with his trousers.",
+          "vi": "Anh ấy đeo một chiếc thắt lưng đen cùng quần dài."
+        },
+        {
+          "en": "I need a new belt because this one is too small.",
+          "vi": "Tôi cần một chiếc thắt lưng mới vì chiếc này quá nhỏ."
+        }
+      ],
+      "distractors": [
+        "scarf",
+        "glove",
+        "button"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "belt",
+      "topics": [
+        "p3-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-benefit",
+      "word": "benefit",
+      "pos": "n./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-12",
+      "sense": {
+        "vi": "lợi ích; ích lợi",
+        "def_en": "an advantage or helpful result that you get from something"
+      },
+      "phrase": {
+        "en": "the benefits of exercise",
+        "vi": "lợi ích của việc tập thể dục"
+      },
+      "examples": [
+        {
+          "en": "One benefit of walking is that it costs nothing.",
+          "vi": "Một lợi ích của việc đi bộ là không tốn tiền."
+        },
+        {
+          "en": "The new system brings benefits to everyone.",
+          "vi": "Hệ thống mới mang lại lợi ích cho mọi người."
+        },
+        {
+          "en": "Regular exercise benefits both body and mind.",
+          "vi": "Tập thể dục thường xuyên có lợi cho cả thể chất lẫn tinh thần."
+        }
+      ],
+      "distractors": [
+        "disadvantage",
+        "problem",
+        "risk"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "benefit",
+      "topics": [
+        "p3-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-billion",
+      "word": "billion",
+      "pos": "number",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-12",
+      "sense": {
+        "vi": "một tỷ",
+        "def_en": "the number 1,000,000,000"
+      },
+      "phrase": {
+        "en": "two billion people",
+        "vi": "hai tỷ người"
+      },
+      "examples": [
+        {
+          "en": "The company made over a billion dollars last year.",
+          "vi": "Công ty đã kiếm được hơn một tỷ đô la vào năm ngoái."
+        },
+        {
+          "en": "The country has a population of about one billion.",
+          "vi": "Quốc gia này có dân số khoảng một tỷ người."
+        }
+      ],
+      "distractors": [
+        "million",
+        "thousand",
+        "hundred"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "billion",
+      "topics": [
+        "p3-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

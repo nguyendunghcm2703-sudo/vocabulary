@@ -1,0 +1,848 @@
+{
+  "pack": {
+    "id": "p5-12",
+    "dot": 5,
+    "title_vi": "Tài chính, ý tưởng và sáng tạo",
+    "title_en": "Finance, ideas & creativity",
+    "words": [
+      "w-finance",
+      "w-finding",
+      "w-firm",
+      "w-flash",
+      "w-float",
+      "w-folding",
+      "w-fortune",
+      "w-found",
+      "w-fund",
+      "w-fundamental",
+      "w-funding",
+      "w-grand",
+      "w-hearing",
+      "w-illustrate",
+      "w-illustration",
+      "w-imagination",
+      "w-imply",
+      "w-impress",
+      "w-impressed",
+      "w-income"
+    ],
+    "theme": {
+      "h": 225,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-finance",
+      "word": "finance",
+      "pos": "n./v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-12",
+      "sense": {
+        "vi": "tài chính; lĩnh vực tài chính",
+        "def_en": "the management of money, especially by a government, company, or organization"
+      },
+      "phrase": {
+        "en": "personal finance",
+        "vi": "tài chính cá nhân"
+      },
+      "examples": [
+        {
+          "en": "She reads books to learn more about personal finance.",
+          "vi": "Cô ấy đọc sách để tìm hiểu thêm về tài chính cá nhân."
+        },
+        {
+          "en": "The course covers finance and basic business planning.",
+          "vi": "Khóa học đề cập đến tài chính và việc lập kế hoạch kinh doanh cơ bản."
+        },
+        {
+          "en": "The bank financed the building project.",
+          "vi": "Ngân hàng tài trợ cho dự án xây dựng."
+        }
+      ],
+      "distractors": [
+        "medicine",
+        "architecture",
+        "agriculture"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "finance",
+      "topics": [
+        "p5-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-finding",
+      "word": "finding",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-12",
+      "sense": {
+        "vi": "phát hiện; kết quả tìm được",
+        "def_en": "a piece of information discovered during research or an investigation"
+      },
+      "phrase": {
+        "en": "research findings",
+        "vi": "các phát hiện nghiên cứu"
+      },
+      "examples": [
+        {
+          "en": "The team presented its findings at the conference.",
+          "vi": "Nhóm đã trình bày những phát hiện của mình tại hội nghị."
+        },
+        {
+          "en": "Our findings suggest that the new method is effective.",
+          "vi": "Những phát hiện của chúng tôi cho thấy phương pháp mới có hiệu quả."
+        }
+      ],
+      "distractors": [
+        "instructions",
+        "permissions",
+        "arrangements"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "finding",
+      "topics": [
+        "p5-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-firm",
+      "word": "firm",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-12",
+      "sense": {
+        "vi": "công ty; doanh nghiệp",
+        "def_en": "a business organization, especially one that provides a service or makes goods"
+      },
+      "phrase": {
+        "en": "a law firm",
+        "vi": "một công ty luật"
+      },
+      "examples": [
+        {
+          "en": "She works for a small firm in the city centre.",
+          "vi": "Cô ấy làm việc cho một công ty nhỏ ở trung tâm thành phố."
+        },
+        {
+          "en": "The firm plans to open an office overseas.",
+          "vi": "Công ty dự định mở một văn phòng ở nước ngoài."
+        }
+      ],
+      "distractors": [
+        "audience",
+        "household",
+        "journey"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "firm",
+      "topics": [
+        "p5-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-flash",
+      "word": "flash",
+      "pos": "n./v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-12",
+      "sense": {
+        "vi": "tia lóe; ánh chớp; sự lóe sáng",
+        "def_en": "a sudden brief burst of light"
+      },
+      "phrase": {
+        "en": "a flash of light",
+        "vi": "một tia sáng lóe lên"
+      },
+      "examples": [
+        {
+          "en": "A flash of lightning lit up the evening sky.",
+          "vi": "Một tia chớp làm sáng bầu trời buổi tối."
+        },
+        {
+          "en": "I saw a flash from the camera.",
+          "vi": "Tôi nhìn thấy ánh lóe từ máy ảnh."
+        },
+        {
+          "en": "A flash of lightning lit up the sky.",
+          "vi": "Một tia chớp làm sáng bầu trời."
+        }
+      ],
+      "distractors": [
+        "shadow",
+        "surface",
+        "pattern"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "flash",
+      "topics": [
+        "p5-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-float",
+      "word": "float",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-12",
+      "sense": {
+        "vi": "nổi; trôi nổi",
+        "def_en": "to rest or move slowly on the surface of a liquid or in the air"
+      },
+      "phrase": {
+        "en": "float on water",
+        "vi": "nổi trên mặt nước"
+      },
+      "examples": [
+        {
+          "en": "Some types of wood float on water.",
+          "vi": "Một số loại gỗ nổi trên mặt nước."
+        },
+        {
+          "en": "The small boat continued to float near the shore.",
+          "vi": "Chiếc thuyền nhỏ tiếp tục nổi gần bờ."
+        }
+      ],
+      "distractors": [
+        "sink",
+        "freeze",
+        "settle"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "float",
+      "topics": [
+        "p5-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-folding",
+      "word": "folding",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-12",
+      "sense": {
+        "vi": "có thể gấp lại; dạng gấp",
+        "def_en": "designed so that it can be folded into a smaller shape"
+      },
+      "phrase": {
+        "en": "a folding chair",
+        "vi": "một chiếc ghế gấp"
+      },
+      "examples": [
+        {
+          "en": "We keep a folding table in the storage room.",
+          "vi": "Chúng tôi cất một chiếc bàn gấp trong phòng kho."
+        },
+        {
+          "en": "The café provides folding chairs for outdoor events.",
+          "vi": "Quán cà phê chuẩn bị ghế gấp cho các sự kiện ngoài trời."
+        }
+      ],
+      "distractors": [
+        "wooden",
+        "electric",
+        "circular"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "folding",
+      "topics": [
+        "p5-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fortune",
+      "word": "fortune",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-12",
+      "sense": {
+        "vi": "vận may; tài sản lớn",
+        "def_en": "luck, especially when it brings success or money"
+      },
+      "phrase": {
+        "en": "make a fortune",
+        "vi": "kiếm được một gia tài"
+      },
+      "examples": [
+        {
+          "en": "He made a small fortune by building useful software.",
+          "vi": "Anh ấy kiếm được một gia tài nhỏ nhờ phát triển phần mềm hữu ích."
+        },
+        {
+          "en": "Good fortune played a part, but careful planning mattered too.",
+          "vi": "May mắn góp một phần, nhưng việc lên kế hoạch cẩn thận cũng rất quan trọng."
+        }
+      ],
+      "distractors": [
+        "failure",
+        "expense",
+        "damage"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fortune",
+      "topics": [
+        "p5-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-found",
+      "word": "found",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-12",
+      "sense": {
+        "vi": "thành lập; sáng lập",
+        "def_en": "to start an organization, company, or institution"
+      },
+      "phrase": {
+        "en": "found a company",
+        "vi": "thành lập một công ty"
+      },
+      "examples": [
+        {
+          "en": "They founded the organization to support local artists.",
+          "vi": "Họ thành lập tổ chức để hỗ trợ các nghệ sĩ địa phương."
+        },
+        {
+          "en": "The university was founded in the nineteenth century.",
+          "vi": "Trường đại học được thành lập vào thế kỷ 19."
+        }
+      ],
+      "distractors": [
+        "dissolve",
+        "borrow",
+        "replace"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "found",
+      "topics": [
+        "p5-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fund",
+      "word": "fund",
+      "pos": "n./v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-12",
+      "sense": {
+        "vi": "quỹ; nguồn vốn",
+        "def_en": "an amount of money saved or provided for a particular purpose"
+      },
+      "phrase": {
+        "en": "a research fund",
+        "vi": "quỹ nghiên cứu"
+      },
+      "examples": [
+        {
+          "en": "The school created a fund for new library books.",
+          "vi": "Trường học lập một quỹ để mua sách mới cho thư viện."
+        },
+        {
+          "en": "The charity uses the fund to support community projects.",
+          "vi": "Tổ chức từ thiện sử dụng quỹ để hỗ trợ các dự án cộng đồng."
+        },
+        {
+          "en": "The charity funds education projects.",
+          "vi": "Tổ chức từ thiện tài trợ các dự án giáo dục."
+        }
+      ],
+      "distractors": [
+        "debt",
+        "salary",
+        "receipt"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fund",
+      "topics": [
+        "p5-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fundamental",
+      "word": "fundamental",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-12",
+      "sense": {
+        "vi": "cơ bản; nền tảng; thiết yếu",
+        "def_en": "forming the necessary basis of something"
+      },
+      "phrase": {
+        "en": "fundamental principles",
+        "vi": "những nguyên tắc nền tảng"
+      },
+      "examples": [
+        {
+          "en": "Clear communication is fundamental to good teamwork.",
+          "vi": "Giao tiếp rõ ràng là nền tảng của làm việc nhóm hiệu quả."
+        },
+        {
+          "en": "The course teaches fundamental skills in programming.",
+          "vi": "Khóa học dạy những kỹ năng lập trình cơ bản."
+        }
+      ],
+      "distractors": [
+        "temporary",
+        "optional",
+        "unusual"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fundamental",
+      "topics": [
+        "p5-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-funding",
+      "word": "funding",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-12",
+      "sense": {
+        "vi": "nguồn tài trợ; việc cấp vốn",
+        "def_en": "money provided for a particular purpose, especially by an organization or government"
+      },
+      "phrase": {
+        "en": "government funding",
+        "vi": "nguồn tài trợ của chính phủ"
+      },
+      "examples": [
+        {
+          "en": "The project received funding from a local foundation.",
+          "vi": "Dự án nhận được tài trợ từ một quỹ địa phương."
+        },
+        {
+          "en": "More funding is needed to improve public transport.",
+          "vi": "Cần thêm kinh phí để cải thiện giao thông công cộng."
+        }
+      ],
+      "distractors": [
+        "competition",
+        "permission",
+        "equipment"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "funding",
+      "topics": [
+        "p5-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-grand",
+      "word": "grand",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-12",
+      "sense": {
+        "vi": "hoành tráng; to lớn; uy nghi",
+        "def_en": "impressive because of its size, appearance, or importance"
+      },
+      "phrase": {
+        "en": "a grand building",
+        "vi": "một tòa nhà nguy nga"
+      },
+      "examples": [
+        {
+          "en": "They held the event in a grand old hotel.",
+          "vi": "Họ tổ chức sự kiện tại một khách sạn cổ nguy nga."
+        },
+        {
+          "en": "The city is planning a grand celebration for its anniversary.",
+          "vi": "Thành phố đang lên kế hoạch cho một lễ kỷ niệm lớn nhân dịp ngày thành lập."
+        }
+      ],
+      "distractors": [
+        "narrow",
+        "ordinary",
+        "minor"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "grand",
+      "topics": [
+        "p5-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hearing",
+      "word": "hearing",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-12",
+      "sense": {
+        "vi": "thính giác; buổi điều trần",
+        "def_en": "the ability to hear; or an official meeting where evidence is heard"
+      },
+      "phrase": {
+        "en": "a hearing test",
+        "vi": "kiểm tra thính lực"
+      },
+      "examples": [
+        {
+          "en": "He went to the clinic for a hearing test.",
+          "vi": "Anh ấy đến phòng khám để kiểm tra thính lực."
+        },
+        {
+          "en": "The committee held a public hearing about the proposal.",
+          "vi": "Ủy ban tổ chức một buổi điều trần công khai về đề xuất."
+        }
+      ],
+      "distractors": [
+        "vision",
+        "balance",
+        "memory"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "hearing",
+      "topics": [
+        "p5-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-illustrate",
+      "word": "illustrate",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-12",
+      "sense": {
+        "vi": "minh họa; làm rõ bằng ví dụ",
+        "def_en": "to explain or make something clear by using examples, pictures, or diagrams"
+      },
+      "phrase": {
+        "en": "illustrate a point",
+        "vi": "minh họa một luận điểm"
+      },
+      "examples": [
+        {
+          "en": "The teacher used a simple chart to illustrate the idea.",
+          "vi": "Giáo viên dùng một biểu đồ đơn giản để minh họa ý tưởng."
+        },
+        {
+          "en": "This example illustrates how the system works.",
+          "vi": "Ví dụ này minh họa cách hệ thống hoạt động."
+        }
+      ],
+      "distractors": [
+        "confuse",
+        "interrupt",
+        "remove"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "illustrate",
+      "topics": [
+        "p5-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-illustration",
+      "word": "illustration",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-12",
+      "sense": {
+        "vi": "hình minh họa; ví dụ minh họa",
+        "def_en": "a picture or example that helps explain something"
+      },
+      "phrase": {
+        "en": "a book illustration",
+        "vi": "hình minh họa trong sách"
+      },
+      "examples": [
+        {
+          "en": "The children's book has beautiful illustrations.",
+          "vi": "Cuốn sách thiếu nhi có những hình minh họa đẹp."
+        },
+        {
+          "en": "The report includes an illustration of the process.",
+          "vi": "Báo cáo có hình minh họa về quy trình."
+        }
+      ],
+      "distractors": [
+        "instruction",
+        "permission",
+        "conclusion"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "illustration",
+      "topics": [
+        "p5-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-imagination",
+      "word": "imagination",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-12",
+      "sense": {
+        "vi": "trí tưởng tượng; khả năng tưởng tượng",
+        "def_en": "the ability to form pictures or ideas in your mind"
+      },
+      "phrase": {
+        "en": "use your imagination",
+        "vi": "sử dụng trí tưởng tượng"
+      },
+      "examples": [
+        {
+          "en": "Children often use their imagination when they play.",
+          "vi": "Trẻ em thường sử dụng trí tưởng tượng khi chơi."
+        },
+        {
+          "en": "Writing stories is a good way to develop your imagination.",
+          "vi": "Viết truyện là một cách tốt để phát triển trí tưởng tượng."
+        }
+      ],
+      "distractors": [
+        "attention",
+        "knowledge",
+        "experience"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "imagination",
+      "topics": [
+        "p5-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-imply",
+      "word": "imply",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-12",
+      "sense": {
+        "vi": "ngụ ý; hàm ý",
+        "def_en": "to suggest that something is true without saying it directly"
+      },
+      "phrase": {
+        "en": "imply that",
+        "vi": "ngụ ý rằng"
+      },
+      "examples": [
+        {
+          "en": "Are you implying that I made a mistake?",
+          "vi": "Ý bạn đang ngụ ý rằng tôi đã mắc lỗi phải không?"
+        },
+        {
+          "en": "His silence seemed to imply agreement.",
+          "vi": "Sự im lặng của anh ấy dường như ngụ ý sự đồng ý."
+        }
+      ],
+      "distractors": [
+        "announce",
+        "confirm",
+        "describe"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "imply",
+      "topics": [
+        "p5-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-impress",
+      "word": "impress",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-12",
+      "sense": {
+        "vi": "gây ấn tượng; làm ai cảm thấy ngưỡng mộ",
+        "def_en": "to make someone admire or respect you"
+      },
+      "phrase": {
+        "en": "impress the audience",
+        "vi": "gây ấn tượng với khán giả"
+      },
+      "examples": [
+        {
+          "en": "Her clear explanation impressed everyone in the room.",
+          "vi": "Lời giải thích rõ ràng của cô ấy gây ấn tượng với mọi người trong phòng."
+        },
+        {
+          "en": "You don't need expensive equipment to impress your guests.",
+          "vi": "Bạn không cần thiết bị đắt tiền để gây ấn tượng với khách."
+        }
+      ],
+      "distractors": [
+        "disappoint",
+        "bother",
+        "confuse"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "impress",
+      "topics": [
+        "p5-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-impressed",
+      "word": "impressed",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-12",
+      "sense": {
+        "vi": "ấn tượng; cảm thấy khâm phục",
+        "def_en": "admiring someone or something because they are very good, skilled, or successful"
+      },
+      "phrase": {
+        "en": "be impressed by",
+        "vi": "ấn tượng bởi"
+      },
+      "examples": [
+        {
+          "en": "I was impressed by how calmly she handled the situation.",
+          "vi": "Tôi ấn tượng với cách cô ấy bình tĩnh xử lý tình huống."
+        },
+        {
+          "en": "The visitors were impressed with the new library.",
+          "vi": "Những vị khách rất ấn tượng với thư viện mới."
+        }
+      ],
+      "distractors": [
+        "bored",
+        "confused",
+        "disappointed"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "impressed",
+      "topics": [
+        "p5-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-income",
+      "word": "income",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-12",
+      "sense": {
+        "vi": "thu nhập",
+        "def_en": "money that a person or organization receives regularly"
+      },
+      "phrase": {
+        "en": "monthly income",
+        "vi": "thu nhập hằng tháng"
+      },
+      "examples": [
+        {
+          "en": "You should keep a record of your monthly income and expenses.",
+          "vi": "Bạn nên ghi lại thu nhập và chi tiêu hằng tháng."
+        },
+        {
+          "en": "Her income increased after she changed jobs.",
+          "vi": "Thu nhập của cô ấy tăng lên sau khi đổi việc."
+        }
+      ],
+      "distractors": [
+        "debt",
+        "discount",
+        "investment"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "income",
+      "topics": [
+        "p5-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

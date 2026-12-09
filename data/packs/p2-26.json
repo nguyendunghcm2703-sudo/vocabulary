@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-26",
+    "dot": 2,
+    "title_vi": "Gia đình, sức khỏe và giao tiếp",
+    "title_en": "Family, Health & Everyday Communication",
+    "words": [
+      "w-grandmother",
+      "w-grandparent",
+      "w-grey",
+      "w-gym",
+      "w-hate",
+      "w-have-to",
+      "w-healthy",
+      "w-hey",
+      "w-hi",
+      "w-his",
+      "w-hobby",
+      "w-homework",
+      "w-hope",
+      "w-hospital",
+      "w-hot",
+      "w-how",
+      "w-however",
+      "w-hundred",
+      "w-ice",
+      "w-ice-cream"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-grandmother",
+      "word": "grandmother",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-26",
+      "sense": {
+        "vi": "bà; bà ngoại/nội",
+        "def_en": "the mother of your father or mother"
+      },
+      "phrase": {
+        "en": "visit my grandmother",
+        "vi": "thăm bà của tôi"
+      },
+      "examples": [
+        {
+          "en": "My grandmother lives near the sea.",
+          "vi": "Bà tôi sống gần biển."
+        },
+        {
+          "en": "I call my grandmother every Sunday.",
+          "vi": "Tôi gọi điện cho bà mỗi Chủ nhật."
+        }
+      ],
+      "distractors": [
+        "grandfather",
+        "grandparent",
+        "aunt"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "grandmother",
+      "topics": [
+        "p2-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-grandparent",
+      "word": "grandparent",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-26",
+      "sense": {
+        "vi": "ông hoặc bà",
+        "def_en": "the parent of your mother or father"
+      },
+      "phrase": {
+        "en": "a loving grandparent",
+        "vi": "một người ông/bà đầy yêu thương"
+      },
+      "examples": [
+        {
+          "en": "The children spend the weekend with a grandparent.",
+          "vi": "Bọn trẻ dành cuối tuần với ông hoặc bà."
+        },
+        {
+          "en": "Every grandparent has a story to tell.",
+          "vi": "Ông bà nào cũng có một câu chuyện để kể."
+        }
+      ],
+      "distractors": [
+        "grandchild",
+        "cousin",
+        "neighbour"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "grandparent",
+      "topics": [
+        "p2-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-grey",
+      "word": "grey",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-26",
+      "sense": {
+        "vi": "màu xám",
+        "def_en": "having a colour between black and white"
+      },
+      "phrase": {
+        "en": "a grey shirt",
+        "vi": "một chiếc áo màu xám"
+      },
+      "examples": [
+        {
+          "en": "He wore a grey jacket to work.",
+          "vi": "Anh ấy mặc áo khoác xám đi làm."
+        },
+        {
+          "en": "The sky looks grey today.",
+          "vi": "Hôm nay bầu trời trông xám xịt."
+        }
+      ],
+      "distractors": [
+        "green",
+        "gold",
+        "bright"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "grey",
+      "topics": [
+        "p2-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-gym",
+      "word": "gym",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-26",
+      "sense": {
+        "vi": "phòng tập thể dục",
+        "def_en": "a place where people exercise"
+      },
+      "phrase": {
+        "en": "go to the gym",
+        "vi": "đi tập thể dục"
+      },
+      "examples": [
+        {
+          "en": "I go to the gym after work.",
+          "vi": "Tôi đến phòng tập sau giờ làm."
+        },
+        {
+          "en": "The hotel has a small gym.",
+          "vi": "Khách sạn có một phòng tập nhỏ."
+        }
+      ],
+      "distractors": [
+        "library",
+        "station",
+        "museum"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "gym",
+      "topics": [
+        "p2-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hate",
+      "word": "hate",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-26",
+      "sense": {
+        "vi": "ghét",
+        "def_en": "to dislike someone or something very much"
+      },
+      "phrase": {
+        "en": "hate waiting",
+        "vi": "ghét phải chờ đợi"
+      },
+      "examples": [
+        {
+          "en": "I hate getting up late on busy days.",
+          "vi": "Tôi ghét dậy muộn vào những ngày bận rộn."
+        },
+        {
+          "en": "She hates cold coffee.",
+          "vi": "Cô ấy ghét cà phê nguội."
+        }
+      ],
+      "distractors": [
+        "enjoy",
+        "prefer",
+        "admire"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "hate",
+      "topics": [
+        "p2-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-have-to",
+      "word": "have to",
+      "pos": "modal v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-26",
+      "sense": {
+        "vi": "phải; cần phải",
+        "def_en": "to need to do something because it is necessary"
+      },
+      "phrase": {
+        "en": "have to work",
+        "vi": "phải làm việc"
+      },
+      "examples": [
+        {
+          "en": "I have to leave early today.",
+          "vi": "Hôm nay tôi phải rời đi sớm."
+        },
+        {
+          "en": "Do we have to pay now?",
+          "vi": "Chúng ta có phải trả tiền ngay bây giờ không?"
+        }
+      ],
+      "distractors": [
+        "can",
+        "might",
+        "would like"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "have to",
+      "topics": [
+        "p2-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-healthy",
+      "word": "healthy",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-26",
+      "sense": {
+        "vi": "khỏe mạnh; có lợi cho sức khỏe",
+        "def_en": "well and not ill, or good for your health"
+      },
+      "phrase": {
+        "en": "a healthy breakfast",
+        "vi": "bữa sáng lành mạnh"
+      },
+      "examples": [
+        {
+          "en": "Walking every day is a healthy habit.",
+          "vi": "Đi bộ mỗi ngày là một thói quen tốt cho sức khỏe."
+        },
+        {
+          "en": "He tries to eat healthy food.",
+          "vi": "Anh ấy cố gắng ăn thực phẩm lành mạnh."
+        }
+      ],
+      "distractors": [
+        "ill",
+        "weak",
+        "unwell"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "healthy",
+      "topics": [
+        "p2-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hey",
+      "word": "hey",
+      "pos": "exclam.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-26",
+      "sense": {
+        "vi": "này; chào",
+        "def_en": "a word used to attract attention or greet someone"
+      },
+      "phrase": {
+        "en": "Hey, look!",
+        "vi": "Này, nhìn kìa!"
+      },
+      "examples": [
+        {
+          "en": "Hey, are you coming with us?",
+          "vi": "Này, bạn có đi cùng chúng tôi không?"
+        },
+        {
+          "en": "Hey, I think this is your bag.",
+          "vi": "Này, tôi nghĩ đây là túi của bạn."
+        }
+      ],
+      "distractors": [
+        "goodbye",
+        "please",
+        "thanks"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "hey",
+      "topics": [
+        "p2-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hi",
+      "word": "hi",
+      "pos": "exclam.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-26",
+      "sense": {
+        "vi": "xin chào",
+        "def_en": "an informal way to say hello"
+      },
+      "phrase": {
+        "en": "say hi to someone",
+        "vi": "chào ai đó"
+      },
+      "examples": [
+        {
+          "en": "I said hi to my new neighbour.",
+          "vi": "Tôi đã chào người hàng xóm mới."
+        },
+        {
+          "en": "Hi, my name is Alex.",
+          "vi": "Xin chào, tôi tên là Alex."
+        }
+      ],
+      "distractors": [
+        "sorry",
+        "welcome",
+        "goodbye"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "hi",
+      "topics": [
+        "p2-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-his",
+      "word": "his",
+      "pos": "det.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-26",
+      "sense": {
+        "vi": "của anh ấy; của ông ấy",
+        "def_en": "belonging to or connected with a man or boy already mentioned"
+      },
+      "phrase": {
+        "en": "his name",
+        "vi": "tên của anh ấy"
+      },
+      "examples": [
+        {
+          "en": "His office is near the station.",
+          "vi": "Văn phòng của anh ấy gần nhà ga."
+        },
+        {
+          "en": "I like his new idea.",
+          "vi": "Tôi thích ý tưởng mới của anh ấy."
+        }
+      ],
+      "distractors": [
+        "her",
+        "their",
+        "our"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "his",
+      "topics": [
+        "p2-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hobby",
+      "word": "hobby",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-26",
+      "sense": {
+        "vi": "sở thích",
+        "def_en": "an activity you enjoy doing in your free time"
+      },
+      "phrase": {
+        "en": "take up a hobby",
+        "vi": "bắt đầu một sở thích"
+      },
+      "examples": [
+        {
+          "en": "Reading is my favourite hobby.",
+          "vi": "Đọc sách là sở thích yêu thích của tôi."
+        },
+        {
+          "en": "Her hobby is collecting postcards.",
+          "vi": "Sở thích của cô ấy là sưu tầm bưu thiếp."
+        }
+      ],
+      "distractors": [
+        "job",
+        "task",
+        "exam"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "hobby",
+      "topics": [
+        "p2-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-homework",
+      "word": "homework",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-26",
+      "sense": {
+        "vi": "bài tập về nhà",
+        "def_en": "school work that a student must do at home"
+      },
+      "phrase": {
+        "en": "do homework",
+        "vi": "làm bài tập về nhà"
+      },
+      "examples": [
+        {
+          "en": "I usually do my homework after dinner.",
+          "vi": "Tôi thường làm bài tập về nhà sau bữa tối."
+        },
+        {
+          "en": "The teacher gave us a lot of homework.",
+          "vi": "Giáo viên giao cho chúng tôi nhiều bài tập về nhà."
+        }
+      ],
+      "distractors": [
+        "housework",
+        "holiday",
+        "lesson"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "homework",
+      "topics": [
+        "p2-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hope",
+      "word": "hope",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-26",
+      "sense": {
+        "vi": "hy vọng",
+        "def_en": "to want something good to happen and believe it may happen"
+      },
+      "phrase": {
+        "en": "hope for the best",
+        "vi": "hy vọng điều tốt đẹp nhất"
+      },
+      "examples": [
+        {
+          "en": "I hope you enjoy your visit.",
+          "vi": "Tôi hy vọng bạn sẽ thích chuyến thăm."
+        },
+        {
+          "en": "We hope to see you soon.",
+          "vi": "Chúng tôi hy vọng sớm gặp lại bạn."
+        }
+      ],
+      "distractors": [
+        "fear",
+        "doubt",
+        "regret"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "hope",
+      "topics": [
+        "p2-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hospital",
+      "word": "hospital",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-26",
+      "sense": {
+        "vi": "bệnh viện",
+        "def_en": "a place where people receive medical care"
+      },
+      "phrase": {
+        "en": "go to hospital",
+        "vi": "đến bệnh viện"
+      },
+      "examples": [
+        {
+          "en": "He works at the local hospital.",
+          "vi": "Anh ấy làm việc tại bệnh viện địa phương."
+        },
+        {
+          "en": "She went to hospital for a check-up.",
+          "vi": "Cô ấy đến bệnh viện để kiểm tra sức khỏe."
+        }
+      ],
+      "distractors": [
+        "hotel",
+        "school",
+        "office"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "hospital",
+      "topics": [
+        "p2-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hot",
+      "word": "hot",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-26",
+      "sense": {
+        "vi": "nóng",
+        "def_en": "having a high temperature"
+      },
+      "phrase": {
+        "en": "hot weather",
+        "vi": "thời tiết nóng"
+      },
+      "examples": [
+        {
+          "en": "It's very hot outside today.",
+          "vi": "Hôm nay bên ngoài rất nóng."
+        },
+        {
+          "en": "Would you like a hot drink?",
+          "vi": "Bạn có muốn uống đồ nóng không?"
+        }
+      ],
+      "distractors": [
+        "cold",
+        "cool",
+        "warm"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "hot",
+      "topics": [
+        "p2-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-how",
+      "word": "how",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-26",
+      "sense": {
+        "vi": "như thế nào; bằng cách nào",
+        "def_en": "in what way or manner"
+      },
+      "phrase": {
+        "en": "How are you?",
+        "vi": "Bạn khỏe không?"
+      },
+      "examples": [
+        {
+          "en": "How do you spell your name?",
+          "vi": "Bạn đánh vần tên mình như thế nào?"
+        },
+        {
+          "en": "How did you get here?",
+          "vi": "Bạn đến đây bằng cách nào?"
+        }
+      ],
+      "distractors": [
+        "where",
+        "when",
+        "why"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "how",
+      "topics": [
+        "p2-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-however",
+      "word": "however",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-26",
+      "sense": {
+        "vi": "tuy nhiên",
+        "def_en": "used to introduce a statement that contrasts with what came before"
+      },
+      "phrase": {
+        "en": "however, I disagree",
+        "vi": "nhỏ; tuy nhiên, hữu ích"
+      },
+      "examples": [
+        {
+          "en": "The room is small. However, it is comfortable.",
+          "vi": "Căn phòng nhỏ. Tuy nhiên, nó rất thoải mái."
+        },
+        {
+          "en": "I was tired; however, I finished the work.",
+          "vi": "Tôi đã mệt; tuy nhiên, tôi vẫn hoàn thành công việc."
+        }
+      ],
+      "distractors": [
+        "therefore",
+        "because",
+        "also"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "however",
+      "topics": [
+        "p2-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hundred",
+      "word": "hundred",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-26",
+      "sense": {
+        "vi": "một trăm",
+        "def_en": "the number 100"
+      },
+      "phrase": {
+        "en": "one hundred people",
+        "vi": "một trăm người"
+      },
+      "examples": [
+        {
+          "en": "There are a hundred pages in this book.",
+          "vi": "Cuốn sách này có một trăm trang."
+        },
+        {
+          "en": "The ticket costs one hundred dollars.",
+          "vi": "Vé có giá một trăm đô la."
+        }
+      ],
+      "distractors": [
+        "thousand",
+        "dozen",
+        "million"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "hundred",
+      "topics": [
+        "p2-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ice",
+      "word": "ice",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-26",
+      "sense": {
+        "vi": "nước đá; băng",
+        "def_en": "water that has frozen and become solid"
+      },
+      "phrase": {
+        "en": "ice cubes",
+        "vi": "những viên đá"
+      },
+      "examples": [
+        {
+          "en": "Put some ice in the water.",
+          "vi": "Cho một ít đá vào nước."
+        },
+        {
+          "en": "The lake is covered with ice in winter.",
+          "vi": "Hồ được phủ băng vào mùa đông."
+        }
+      ],
+      "distractors": [
+        "steam",
+        "fire",
+        "sand"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "ice",
+      "topics": [
+        "p2-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ice-cream",
+      "word": "ice cream",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-26",
+      "sense": {
+        "vi": "kem",
+        "def_en": "a sweet frozen food made from milk or cream"
+      },
+      "phrase": {
+        "en": "a scoop of ice cream",
+        "vi": "một viên kem"
+      },
+      "examples": [
+        {
+          "en": "We had ice cream after lunch.",
+          "vi": "Chúng tôi ăn kem sau bữa trưa."
+        },
+        {
+          "en": "Would you like chocolate ice cream?",
+          "vi": "Bạn có muốn kem sô-cô-la không?"
+        }
+      ],
+      "distractors": [
+        "soup",
+        "bread",
+        "salad"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "ice cream",
+      "topics": [
+        "p2-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

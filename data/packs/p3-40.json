@@ -1,0 +1,840 @@
+{
+  "pack": {
+    "id": "p3-40",
+    "dot": 3,
+    "title_vi": "Giao tiếp, công việc và cuộc sống",
+    "title_en": "Communication, Work & Everyday Life",
+    "words": [
+      "w-secret",
+      "w-secretary",
+      "w-seem",
+      "w-sense",
+      "w-separate",
+      "w-series",
+      "w-serious",
+      "w-serve",
+      "w-service",
+      "w-several",
+      "w-shake",
+      "w-shall",
+      "w-shape",
+      "w-sheet",
+      "w-ship",
+      "w-shoulder",
+      "w-shout",
+      "w-shut",
+      "w-side",
+      "w-sign"
+    ],
+    "theme": {
+      "h": 155,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-secret",
+      "word": "secret",
+      "pos": "adj./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-40",
+      "sense": {
+        "vi": "bí mật; kín đáo",
+        "def_en": "not known or meant to be known by other people"
+      },
+      "phrase": {
+        "en": "a secret plan",
+        "vi": "một kế hoạch bí mật"
+      },
+      "examples": [
+        {
+          "en": "Please keep this information secret.",
+          "vi": "Vui lòng giữ kín thông tin này."
+        },
+        {
+          "en": "The secret of good bread is fresh ingredients.",
+          "vi": "Bí quyết để làm bánh mì ngon là dùng nguyên liệu tươi."
+        }
+      ],
+      "distractors": [
+        "private",
+        "confidential",
+        "hidden"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "secret",
+      "topics": [
+        "p3-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-secretary",
+      "word": "secretary",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-40",
+      "sense": {
+        "vi": "thư ký",
+        "def_en": "a person who does office work, such as writing letters and arranging meetings"
+      },
+      "phrase": {
+        "en": "company secretary",
+        "vi": "thư ký công ty"
+      },
+      "examples": [
+        {
+          "en": "The secretary will send you the meeting details.",
+          "vi": "Thư ký sẽ gửi cho bạn thông tin cuộc họp."
+        },
+        {
+          "en": "I asked the secretary to print the document.",
+          "vi": "Tôi nhờ thư ký in tài liệu."
+        }
+      ],
+      "distractors": [
+        "administrator",
+        "clerk",
+        "assistant"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "secretary",
+      "topics": [
+        "p3-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-seem",
+      "word": "seem",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-40",
+      "sense": {
+        "vi": "có vẻ; dường như",
+        "def_en": "to give the impression of being or doing something"
+      },
+      "phrase": {
+        "en": "seem happy",
+        "vi": "có vẻ vui"
+      },
+      "examples": [
+        {
+          "en": "You seem tired today.",
+          "vi": "Hôm nay bạn có vẻ mệt."
+        },
+        {
+          "en": "It seems difficult, but we can try.",
+          "vi": "Việc đó có vẻ khó, nhưng chúng ta có thể thử."
+        }
+      ],
+      "distractors": [
+        "appear",
+        "belong",
+        "become"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "seem",
+      "topics": [
+        "p3-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sense",
+      "word": "sense",
+      "pos": "n./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-40",
+      "sense": {
+        "vi": "giác quan; cảm giác; ý nghĩa",
+        "def_en": "a way of understanding or noticing something, or the meaning of something"
+      },
+      "phrase": {
+        "en": "a sense of humour",
+        "vi": "khiếu hài hước"
+      },
+      "examples": [
+        {
+          "en": "This sentence makes no sense to me.",
+          "vi": "Câu này không có ý nghĩa với tôi."
+        },
+        {
+          "en": "I sensed that something was wrong.",
+          "vi": "Tôi cảm nhận được có điều gì đó không ổn."
+        }
+      ],
+      "distractors": [
+        "feeling",
+        "awareness",
+        "meaning"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "sense",
+      "topics": [
+        "p3-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-separate",
+      "word": "separate",
+      "pos": "adj./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-40",
+      "sense": {
+        "vi": "riêng biệt; tách rời",
+        "def_en": "not joined to or shared with something else"
+      },
+      "phrase": {
+        "en": "separate rooms",
+        "vi": "các phòng riêng biệt"
+      },
+      "examples": [
+        {
+          "en": "The children have separate bedrooms.",
+          "vi": "Bọn trẻ có phòng ngủ riêng."
+        },
+        {
+          "en": "Please separate the white clothes from the dark ones.",
+          "vi": "Hãy tách quần áo trắng ra khỏi quần áo tối màu."
+        }
+      ],
+      "distractors": [
+        "similar",
+        "together",
+        "common"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "separate",
+      "topics": [
+        "p3-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-series",
+      "word": "series",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-40",
+      "sense": {
+        "vi": "loạt; bộ; chuỗi",
+        "def_en": "a set of things or events that follow one another"
+      },
+      "phrase": {
+        "en": "a TV series",
+        "vi": "một bộ phim truyền hình"
+      },
+      "examples": [
+        {
+          "en": "We watched a new series last weekend.",
+          "vi": "Cuối tuần trước chúng tôi xem một bộ phim mới."
+        },
+        {
+          "en": "The school is holding a series of talks.",
+          "vi": "Trường đang tổ chức một loạt buổi nói chuyện."
+        }
+      ],
+      "distractors": [
+        "sequence",
+        "collection",
+        "set"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "series",
+      "topics": [
+        "p3-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-serious",
+      "word": "serious",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-40",
+      "sense": {
+        "vi": "nghiêm trọng; nghiêm túc",
+        "def_en": "important or worrying, and not something to treat as a joke"
+      },
+      "phrase": {
+        "en": "a serious problem",
+        "vi": "một vấn đề nghiêm trọng"
+      },
+      "examples": [
+        {
+          "en": "We need to talk about a serious problem.",
+          "vi": "Chúng ta cần nói về một vấn đề nghiêm trọng."
+        },
+        {
+          "en": "He is serious about learning English.",
+          "vi": "Anh ấy rất nghiêm túc trong việc học tiếng Anh."
+        }
+      ],
+      "distractors": [
+        "funny",
+        "simple",
+        "careless"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "serious",
+      "topics": [
+        "p3-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-serve",
+      "word": "serve",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-40",
+      "sense": {
+        "vi": "phục vụ; đưa món ăn",
+        "def_en": "to give someone food or drink, or provide a service"
+      },
+      "phrase": {
+        "en": "serve breakfast",
+        "vi": "phục vụ bữa sáng"
+      },
+      "examples": [
+        {
+          "en": "Breakfast is served from seven to ten.",
+          "vi": "Bữa sáng được phục vụ từ bảy giờ đến mười giờ."
+        },
+        {
+          "en": "This desk serves students and teachers.",
+          "vi": "Quầy này phục vụ học sinh và giáo viên."
+        }
+      ],
+      "distractors": [
+        "receive",
+        "borrow",
+        "refuse"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "serve",
+      "topics": [
+        "p3-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-service",
+      "word": "service",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-40",
+      "sense": {
+        "vi": "dịch vụ; sự phục vụ",
+        "def_en": "work that someone does for people or an organization"
+      },
+      "phrase": {
+        "en": "customer service",
+        "vi": "dịch vụ khách hàng"
+      },
+      "examples": [
+        {
+          "en": "The hotel offers excellent service.",
+          "vi": "Khách sạn cung cấp dịch vụ rất tốt."
+        },
+        {
+          "en": "You can contact customer service by email.",
+          "vi": "Bạn có thể liên hệ bộ phận chăm sóc khách hàng qua email."
+        }
+      ],
+      "distractors": [
+        "assistance",
+        "support",
+        "maintenance"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "service",
+      "topics": [
+        "p3-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-several",
+      "word": "several",
+      "pos": "det./pron.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-40",
+      "sense": {
+        "vi": "một vài; một số",
+        "def_en": "more than two but not many"
+      },
+      "phrase": {
+        "en": "several times",
+        "vi": "vài lần"
+      },
+      "examples": [
+        {
+          "en": "I have visited that city several times.",
+          "vi": "Tôi đã đến thành phố đó vài lần."
+        },
+        {
+          "en": "Several people asked the same question.",
+          "vi": "Một vài người đã hỏi cùng một câu."
+        }
+      ],
+      "distractors": [
+        "every",
+        "neither",
+        "enough"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "several",
+      "topics": [
+        "p3-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shake",
+      "word": "shake",
+      "pos": "v./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-40",
+      "sense": {
+        "vi": "lắc; rung",
+        "def_en": "to move something quickly from side to side or up and down"
+      },
+      "phrase": {
+        "en": "shake your head",
+        "vi": "lắc đầu"
+      },
+      "examples": [
+        {
+          "en": "Shake the bottle before you open it.",
+          "vi": "Lắc chai trước khi mở."
+        },
+        {
+          "en": "She shook her head and said no.",
+          "vi": "Cô ấy lắc đầu và nói không."
+        },
+        {
+          "en": "Give the bottle a good shake before opening it.",
+          "vi": "Lắc kỹ chai trước khi mở."
+        }
+      ],
+      "distractors": [
+        "hold",
+        "push",
+        "drop"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "shake",
+      "topics": [
+        "p3-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shall",
+      "word": "shall",
+      "pos": "modal v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-40",
+      "sense": {
+        "vi": "sẽ; dùng để đề nghị hoặc hỏi ý kiến",
+        "def_en": "used with I or we to make suggestions or ask what someone wants to do"
+      },
+      "phrase": {
+        "en": "Shall we go?",
+        "vi": "Chúng ta đi nhé?"
+      },
+      "examples": [
+        {
+          "en": "Shall we take a short break?",
+          "vi": "Chúng ta nghỉ giải lao một chút nhé?"
+        },
+        {
+          "en": "What shall I bring to the meeting?",
+          "vi": "Tôi nên mang gì đến cuộc họp?"
+        }
+      ],
+      "distractors": [
+        "must",
+        "might",
+        "could"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "shall",
+      "topics": [
+        "p3-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shape",
+      "word": "shape",
+      "pos": "n./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-40",
+      "sense": {
+        "vi": "hình dạng; hình dáng",
+        "def_en": "the form or outline of something"
+      },
+      "phrase": {
+        "en": "a round shape",
+        "vi": "hình tròn"
+      },
+      "examples": [
+        {
+          "en": "The table has an unusual shape.",
+          "vi": "Chiếc bàn có hình dáng khác thường."
+        },
+        {
+          "en": "You can shape the dough into small balls.",
+          "vi": "Bạn có thể nặn bột thành những viên nhỏ."
+        }
+      ],
+      "distractors": [
+        "size",
+        "colour",
+        "weight"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "shape",
+      "topics": [
+        "p3-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sheet",
+      "word": "sheet",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-40",
+      "sense": {
+        "vi": "tờ; tấm; ga trải giường",
+        "def_en": "a large thin piece of paper, cloth or another material"
+      },
+      "phrase": {
+        "en": "a sheet of paper",
+        "vi": "một tờ giấy"
+      },
+      "examples": [
+        {
+          "en": "Please write your name on this sheet of paper.",
+          "vi": "Vui lòng viết tên bạn lên tờ giấy này."
+        },
+        {
+          "en": "I need a clean sheet for the bed.",
+          "vi": "Tôi cần một tấm ga sạch cho giường."
+        }
+      ],
+      "distractors": [
+        "page",
+        "layer",
+        "leaf"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "sheet",
+      "topics": [
+        "p3-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ship",
+      "word": "ship",
+      "pos": "n./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-40",
+      "sense": {
+        "vi": "tàu thủy",
+        "def_en": "a large boat that travels on the sea"
+      },
+      "phrase": {
+        "en": "by ship",
+        "vi": "bằng tàu thủy"
+      },
+      "examples": [
+        {
+          "en": "The ship arrived at the port this morning.",
+          "vi": "Con tàu đến cảng sáng nay."
+        },
+        {
+          "en": "The company ships orders within two days.",
+          "vi": "Công ty vận chuyển đơn hàng trong vòng hai ngày."
+        }
+      ],
+      "distractors": [
+        "vessel",
+        "boat",
+        "ferry"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "ship",
+      "topics": [
+        "p3-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shoulder",
+      "word": "shoulder",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-40",
+      "sense": {
+        "vi": "vai",
+        "def_en": "one of the two parts of your body between your neck and your arms"
+      },
+      "phrase": {
+        "en": "shoulder pain",
+        "vi": "đau vai"
+      },
+      "examples": [
+        {
+          "en": "He carried the bag over his shoulder.",
+          "vi": "Anh ấy đeo túi trên vai."
+        },
+        {
+          "en": "She put a hand on my shoulder.",
+          "vi": "Cô ấy đặt tay lên vai tôi."
+        }
+      ],
+      "distractors": [
+        "elbow",
+        "knee",
+        "ankle"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "shoulder",
+      "topics": [
+        "p3-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shout",
+      "word": "shout",
+      "pos": "v./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-40",
+      "sense": {
+        "vi": "la hét; hét to",
+        "def_en": "to say something in a very loud voice"
+      },
+      "phrase": {
+        "en": "shout for help",
+        "vi": "kêu cứu"
+      },
+      "examples": [
+        {
+          "en": "Please don't shout in the library.",
+          "vi": "Làm ơn đừng hét trong thư viện."
+        },
+        {
+          "en": "We heard a shout from the next room.",
+          "vi": "Chúng tôi nghe thấy một tiếng hét từ phòng bên cạnh."
+        }
+      ],
+      "distractors": [
+        "whisper",
+        "listen",
+        "smile"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "shout",
+      "topics": [
+        "p3-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shut",
+      "word": "shut",
+      "pos": "v./adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-40",
+      "sense": {
+        "vi": "đóng; khép",
+        "def_en": "to close something"
+      },
+      "phrase": {
+        "en": "shut the door",
+        "vi": "đóng cửa"
+      },
+      "examples": [
+        {
+          "en": "Please shut the window before you leave.",
+          "vi": "Vui lòng đóng cửa sổ trước khi rời đi."
+        },
+        {
+          "en": "The shop is shut on Sundays.",
+          "vi": "Cửa hàng đóng cửa vào Chủ nhật."
+        }
+      ],
+      "distractors": [
+        "open",
+        "break",
+        "move"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "shut",
+      "topics": [
+        "p3-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-side",
+      "word": "side",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-40",
+      "sense": {
+        "vi": "bên; phía; mặt",
+        "def_en": "a position to the left or right of something, or one part of something"
+      },
+      "phrase": {
+        "en": "on the other side",
+        "vi": "ở phía bên kia"
+      },
+      "examples": [
+        {
+          "en": "The bank is on the other side of the street.",
+          "vi": "Ngân hàng ở phía bên kia đường."
+        },
+        {
+          "en": "Write your answer on the other side of the page.",
+          "vi": "Hãy viết câu trả lời ở mặt còn lại của trang giấy."
+        }
+      ],
+      "distractors": [
+        "edge",
+        "part",
+        "end"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "side",
+      "topics": [
+        "p3-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sign",
+      "word": "sign",
+      "pos": "n./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-40",
+      "sense": {
+        "vi": "biển báo; dấu hiệu",
+        "def_en": "a notice or mark that gives information or instructions"
+      },
+      "phrase": {
+        "en": "a road sign",
+        "vi": "biển báo giao thông"
+      },
+      "examples": [
+        {
+          "en": "There is a sign outside the station.",
+          "vi": "Có một biển báo bên ngoài nhà ga."
+        },
+        {
+          "en": "Please sign your name at the bottom of the form.",
+          "vi": "Vui lòng ký tên ở cuối biểu mẫu."
+        }
+      ],
+      "distractors": [
+        "symbol",
+        "signal",
+        "notice"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "sign",
+      "topics": [
+        "p3-40"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

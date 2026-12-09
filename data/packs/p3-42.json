@@ -1,0 +1,852 @@
+{
+  "pack": {
+    "id": "p3-42",
+    "dot": 3,
+    "title_vi": "Xã hội, giao tiếp và sự vật",
+    "title_en": "Society, Communication & Things",
+    "words": [
+      "w-social",
+      "w-society",
+      "w-sock",
+      "w-soft",
+      "w-soldier",
+      "w-solution",
+      "w-solve",
+      "w-somewhere",
+      "w-sort",
+      "w-source",
+      "w-speaker",
+      "w-specific",
+      "w-speech",
+      "w-speed",
+      "w-spider",
+      "w-spoon",
+      "w-square",
+      "w-stage",
+      "w-stair",
+      "w-stamp"
+    ],
+    "theme": {
+      "h": 155,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-social",
+      "word": "social",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-42",
+      "sense": {
+        "vi": "thuộc xã hội; có tính giao tiếp",
+        "def_en": "relating to people living together or enjoying time with other people"
+      },
+      "phrase": {
+        "en": "social activities",
+        "vi": "các hoạt động xã hội"
+      },
+      "examples": [
+        {
+          "en": "The club organizes social activities for its members.",
+          "vi": "Câu lạc bộ tổ chức các hoạt động giao lưu cho thành viên."
+        },
+        {
+          "en": "Some people find social situations difficult.",
+          "vi": "Một số người thấy những tình huống giao tiếp xã hội khá khó khăn."
+        }
+      ],
+      "distractors": [
+        "personal",
+        "private",
+        "natural"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "social",
+      "topics": [
+        "p3-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-society",
+      "word": "society",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-42",
+      "sense": {
+        "vi": "xã hội",
+        "def_en": "people in general, considered as a group living together"
+      },
+      "phrase": {
+        "en": "modern society",
+        "vi": "xã hội hiện đại"
+      },
+      "examples": [
+        {
+          "en": "Technology has changed modern society.",
+          "vi": "Công nghệ đã làm thay đổi xã hội hiện đại."
+        },
+        {
+          "en": "Everyone has a role in society.",
+          "vi": "Mỗi người đều có một vai trò trong xã hội."
+        }
+      ],
+      "distractors": [
+        "community",
+        "individual",
+        "family"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "society",
+      "topics": [
+        "p3-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sock",
+      "word": "sock",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-42",
+      "sense": {
+        "vi": "tất",
+        "def_en": "a piece of clothing worn on the foot"
+      },
+      "phrase": {
+        "en": "a pair of socks",
+        "vi": "một đôi tất"
+      },
+      "examples": [
+        {
+          "en": "I need a clean pair of socks.",
+          "vi": "Tôi cần một đôi tất sạch."
+        },
+        {
+          "en": "He took off his shoes and socks.",
+          "vi": "Anh ấy cởi giày và tất."
+        }
+      ],
+      "distractors": [
+        "glove",
+        "shoe",
+        "shirt"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "sock",
+      "topics": [
+        "p3-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-soft",
+      "word": "soft",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-42",
+      "sense": {
+        "vi": "mềm; êm; nhẹ",
+        "def_en": "easy to press or bend, or pleasant and not loud"
+      },
+      "phrase": {
+        "en": "soft material",
+        "vi": "chất liệu mềm"
+      },
+      "examples": [
+        {
+          "en": "This pillow is very soft.",
+          "vi": "Chiếc gối này rất mềm."
+        },
+        {
+          "en": "Please speak in a soft voice.",
+          "vi": "Vui lòng nói bằng giọng nhẹ nhàng."
+        }
+      ],
+      "distractors": [
+        "hard",
+        "rough",
+        "loud"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "soft",
+      "topics": [
+        "p3-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-soldier",
+      "word": "soldier",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-42",
+      "sense": {
+        "vi": "người lính",
+        "def_en": "a member of an army"
+      },
+      "phrase": {
+        "en": "a young soldier",
+        "vi": "một người lính trẻ"
+      },
+      "examples": [
+        {
+          "en": "The soldier wrote a letter to his family.",
+          "vi": "Người lính viết thư cho gia đình."
+        },
+        {
+          "en": "A group of soldiers stood near the entrance.",
+          "vi": "Một nhóm binh sĩ đứng gần lối vào."
+        }
+      ],
+      "distractors": [
+        "pilot",
+        "farmer",
+        "guard"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "soldier",
+      "topics": [
+        "p3-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-solution",
+      "word": "solution",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-42",
+      "sense": {
+        "vi": "giải pháp; lời giải",
+        "def_en": "a way of solving a problem"
+      },
+      "phrase": {
+        "en": "find a solution",
+        "vi": "tìm ra giải pháp"
+      },
+      "examples": [
+        {
+          "en": "We need a simple solution to this problem.",
+          "vi": "Chúng ta cần một giải pháp đơn giản cho vấn đề này."
+        },
+        {
+          "en": "The team discussed several possible solutions.",
+          "vi": "Nhóm đã thảo luận một số giải pháp khả thi."
+        }
+      ],
+      "distractors": [
+        "answer",
+        "resolution",
+        "remedy"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "solution",
+      "topics": [
+        "p3-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-solve",
+      "word": "solve",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-42",
+      "sense": {
+        "vi": "giải quyết; tìm lời giải",
+        "def_en": "to find an answer to a problem or question"
+      },
+      "phrase": {
+        "en": "solve a problem",
+        "vi": "giải quyết một vấn đề"
+      },
+      "examples": [
+        {
+          "en": "Can you help me solve this problem?",
+          "vi": "Bạn có thể giúp tôi giải quyết vấn đề này không?"
+        },
+        {
+          "en": "She solved the puzzle in five minutes.",
+          "vi": "Cô ấy giải câu đố trong năm phút."
+        }
+      ],
+      "distractors": [
+        "create",
+        "avoid",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "solve",
+      "topics": [
+        "p3-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-somewhere",
+      "word": "somewhere",
+      "pos": "adv./pron.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-42",
+      "sense": {
+        "vi": "ở đâu đó; một nơi nào đó",
+        "def_en": "in or to a place that is not known or not stated"
+      },
+      "phrase": {
+        "en": "somewhere nearby",
+        "vi": "ở đâu đó gần đây"
+      },
+      "examples": [
+        {
+          "en": "I left my keys somewhere in the house.",
+          "vi": "Tôi để chìa khóa ở đâu đó trong nhà."
+        },
+        {
+          "en": "Let's find somewhere quiet to talk.",
+          "vi": "Hãy tìm một nơi yên tĩnh nào đó để nói chuyện."
+        }
+      ],
+      "distractors": [
+        "nowhere",
+        "everywhere",
+        "outside"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "somewhere",
+      "topics": [
+        "p3-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sort",
+      "word": "sort",
+      "pos": "n./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-42",
+      "sense": {
+        "vi": "loại; kiểu",
+        "def_en": "a type or kind of something"
+      },
+      "phrase": {
+        "en": "this sort of thing",
+        "vi": "loại việc như thế này"
+      },
+      "examples": [
+        {
+          "en": "What sort of music do you enjoy?",
+          "vi": "Bạn thích loại nhạc nào?"
+        },
+        {
+          "en": "I have never seen this sort of flower before.",
+          "vi": "Tôi chưa từng thấy loại hoa này trước đây."
+        },
+        {
+          "en": "We need to sort the books by subject.",
+          "vi": "Chúng ta cần phân loại sách theo chủ đề."
+        }
+      ],
+      "distractors": [
+        "kind",
+        "type",
+        "category"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "sort",
+      "topics": [
+        "p3-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-source",
+      "word": "source",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-42",
+      "sense": {
+        "vi": "nguồn; xuất xứ",
+        "def_en": "the place, person or thing that something comes from"
+      },
+      "phrase": {
+        "en": "a reliable source",
+        "vi": "một nguồn đáng tin cậy"
+      },
+      "examples": [
+        {
+          "en": "Where did you get this information? What's your source?",
+          "vi": "Bạn lấy thông tin này ở đâu? Nguồn của bạn là gì?"
+        },
+        {
+          "en": "The river is the main source of water for the village.",
+          "vi": "Con sông là nguồn nước chính của ngôi làng."
+        }
+      ],
+      "distractors": [
+        "origin",
+        "cause",
+        "reference"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "source",
+      "topics": [
+        "p3-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-speaker",
+      "word": "speaker",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-42",
+      "sense": {
+        "vi": "người nói; diễn giả; loa",
+        "def_en": "a person who is speaking, or a device that produces sound"
+      },
+      "phrase": {
+        "en": "a guest speaker",
+        "vi": "diễn giả khách mời"
+      },
+      "examples": [
+        {
+          "en": "The speaker answered questions after the talk.",
+          "vi": "Diễn giả trả lời câu hỏi sau buổi nói chuyện."
+        },
+        {
+          "en": "Please turn down the volume on the speaker.",
+          "vi": "Vui lòng giảm âm lượng loa."
+        }
+      ],
+      "distractors": [
+        "listener",
+        "writer",
+        "audience"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "speaker",
+      "topics": [
+        "p3-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-specific",
+      "word": "specific",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-42",
+      "sense": {
+        "vi": "cụ thể; riêng biệt",
+        "def_en": "particular and clearly stated"
+      },
+      "phrase": {
+        "en": "a specific reason",
+        "vi": "một lý do cụ thể"
+      },
+      "examples": [
+        {
+          "en": "Could you give me a specific example?",
+          "vi": "Bạn có thể cho tôi một ví dụ cụ thể không?"
+        },
+        {
+          "en": "We need specific information about the meeting.",
+          "vi": "Chúng tôi cần thông tin cụ thể về cuộc họp."
+        }
+      ],
+      "distractors": [
+        "general",
+        "usual",
+        "similar"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "specific",
+      "topics": [
+        "p3-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-speech",
+      "word": "speech",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-42",
+      "sense": {
+        "vi": "bài phát biểu; lời nói",
+        "def_en": "a formal talk given to a group, or the ability to speak"
+      },
+      "phrase": {
+        "en": "give a speech",
+        "vi": "đọc bài phát biểu"
+      },
+      "examples": [
+        {
+          "en": "She gave a short speech at the event.",
+          "vi": "Cô ấy có bài phát biểu ngắn tại sự kiện."
+        },
+        {
+          "en": "His speech was clear and easy to understand.",
+          "vi": "Bài phát biểu của anh ấy rõ ràng và dễ hiểu."
+        }
+      ],
+      "distractors": [
+        "letter",
+        "conversation",
+        "message"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "speech",
+      "topics": [
+        "p3-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-speed",
+      "word": "speed",
+      "pos": "n./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-42",
+      "sense": {
+        "vi": "tốc độ",
+        "def_en": "how fast someone or something moves or works"
+      },
+      "phrase": {
+        "en": "at high speed",
+        "vi": "với tốc độ cao"
+      },
+      "examples": [
+        {
+          "en": "The train travels at a speed of 100 kilometres an hour.",
+          "vi": "Con tàu chạy với tốc độ 100 km một giờ."
+        },
+        {
+          "en": "Please reduce your speed near the school.",
+          "vi": "Vui lòng giảm tốc độ khi đến gần trường học."
+        },
+        {
+          "en": "The new train can speed up the journey.",
+          "vi": "Chuyến tàu mới có thể rút ngắn thời gian di chuyển."
+        }
+      ],
+      "distractors": [
+        "pace",
+        "velocity",
+        "rate"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "speed",
+      "topics": [
+        "p3-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-spider",
+      "word": "spider",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-42",
+      "sense": {
+        "vi": "con nhện",
+        "def_en": "a small animal with eight legs that makes webs"
+      },
+      "phrase": {
+        "en": "a small spider",
+        "vi": "một con nhện nhỏ"
+      },
+      "examples": [
+        {
+          "en": "There is a spider in the corner of the room.",
+          "vi": "Có một con nhện ở góc phòng."
+        },
+        {
+          "en": "The spider made a web between two branches.",
+          "vi": "Con nhện giăng tơ giữa hai cành cây."
+        }
+      ],
+      "distractors": [
+        "insect",
+        "arachnid",
+        "butterfly"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "spider",
+      "topics": [
+        "p3-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-spoon",
+      "word": "spoon",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-42",
+      "sense": {
+        "vi": "cái thìa; muỗng",
+        "def_en": "a tool with a small bowl-shaped end used for eating or serving food"
+      },
+      "phrase": {
+        "en": "a teaspoon of sugar",
+        "vi": "một thìa cà phê đường"
+      },
+      "examples": [
+        {
+          "en": "Could I have a spoon for my soup?",
+          "vi": "Cho tôi xin một cái thìa để ăn súp được không?"
+        },
+        {
+          "en": "Use a spoon to stir the tea.",
+          "vi": "Hãy dùng thìa để khuấy trà."
+        }
+      ],
+      "distractors": [
+        "fork",
+        "plate",
+        "knife"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "spoon",
+      "topics": [
+        "p3-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-square",
+      "word": "square",
+      "pos": "adj./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-42",
+      "sense": {
+        "vi": "hình vuông; quảng trường",
+        "def_en": "a shape with four equal straight sides and four right angles, or an open public area"
+      },
+      "phrase": {
+        "en": "a square table",
+        "vi": "một chiếc bàn hình vuông"
+      },
+      "examples": [
+        {
+          "en": "Draw a square around the correct answer.",
+          "vi": "Hãy vẽ một hình vuông quanh đáp án đúng."
+        },
+        {
+          "en": "We met in the town square.",
+          "vi": "Chúng tôi gặp nhau ở quảng trường thị trấn."
+        },
+        {
+          "en": "The room has a square window.",
+          "vi": "Căn phòng có một cửa sổ hình vuông."
+        }
+      ],
+      "distractors": [
+        "circle",
+        "triangle",
+        "line"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "square",
+      "topics": [
+        "p3-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-stage",
+      "word": "stage",
+      "pos": "n./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-42",
+      "sense": {
+        "vi": "giai đoạn; sân khấu",
+        "def_en": "one part of a process, or the raised area where performers appear"
+      },
+      "phrase": {
+        "en": "an early stage",
+        "vi": "giai đoạn đầu"
+      },
+      "examples": [
+        {
+          "en": "The project is still at an early stage.",
+          "vi": "Dự án vẫn đang ở giai đoạn đầu."
+        },
+        {
+          "en": "The band walked onto the stage.",
+          "vi": "Ban nhạc bước lên sân khấu."
+        },
+        {
+          "en": "The company staged a public event in the town centre.",
+          "vi": "Công ty tổ chức một sự kiện công cộng ở trung tâm thị trấn."
+        }
+      ],
+      "distractors": [
+        "result",
+        "ending",
+        "audience"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "stage",
+      "topics": [
+        "p3-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-stair",
+      "word": "stair",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-42",
+      "sense": {
+        "vi": "bậc cầu thang",
+        "def_en": "one of the steps in a set of stairs"
+      },
+      "phrase": {
+        "en": "a flight of stairs",
+        "vi": "một đoạn cầu thang"
+      },
+      "examples": [
+        {
+          "en": "Be careful on the last stair.",
+          "vi": "Hãy cẩn thận ở bậc cầu thang cuối cùng."
+        },
+        {
+          "en": "She put one foot on the first stair.",
+          "vi": "Cô ấy đặt một chân lên bậc cầu thang đầu tiên."
+        }
+      ],
+      "distractors": [
+        "door",
+        "floor",
+        "roof"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "stair",
+      "topics": [
+        "p3-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-stamp",
+      "word": "stamp",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-42",
+      "sense": {
+        "vi": "tem; con tem",
+        "def_en": "a small piece of paper put on a letter to show that postage has been paid"
+      },
+      "phrase": {
+        "en": "a postage stamp",
+        "vi": "một con tem bưu chính"
+      },
+      "examples": [
+        {
+          "en": "I need a stamp to send this postcard.",
+          "vi": "Tôi cần một con tem để gửi tấm bưu thiếp này."
+        },
+        {
+          "en": "She collects stamps from different countries.",
+          "vi": "Cô ấy sưu tầm tem từ nhiều quốc gia."
+        }
+      ],
+      "distractors": [
+        "ticket",
+        "label",
+        "envelope"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "stamp",
+      "topics": [
+        "p3-42"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

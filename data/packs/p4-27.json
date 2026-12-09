@@ -1,0 +1,889 @@
+{
+  "pack": {
+    "id": "p4-27",
+    "dot": 4,
+    "title_vi": "Mô tả, khoa học và môi trường",
+    "title_en": "Description, science & surroundings",
+    "words": [
+      "w-risk",
+      "w-robot",
+      "w-roll",
+      "w-rough",
+      "w-row",
+      "w-royal",
+      "w-rugby",
+      "w-safety",
+      "w-sailor",
+      "w-sample",
+      "w-sand",
+      "w-scan",
+      "w-scientific",
+      "w-script",
+      "w-secondary",
+      "w-security",
+      "w-seed",
+      "w-sensible",
+      "w-seriously",
+      "w-setting",
+      "w-nuclear"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-risk",
+      "word": "risk",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-27",
+      "sense": {
+        "vi": "nguy cơ; rủi ro",
+        "def_en": "the possibility that something bad or unpleasant may happen"
+      },
+      "phrase": {
+        "en": "reduce the risk",
+        "vi": "giảm nguy cơ"
+      },
+      "examples": [
+        {
+          "en": "Wearing a helmet can reduce the risk of injury.",
+          "vi": "Đội mũ bảo hiểm có thể giảm nguy cơ bị thương."
+        },
+        {
+          "en": "There is a risk of rain this afternoon.",
+          "vi": "Chiều nay có khả năng trời mưa."
+        },
+        {
+          "en": "Some people risk losing their savings.",
+          "vi": "Một số người có nguy cơ mất khoản tiền tiết kiệm."
+        }
+      ],
+      "distractors": [
+        "benefit",
+        "reward",
+        "success"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "risk",
+      "topics": [
+        "p4-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-robot",
+      "word": "robot",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-27",
+      "sense": {
+        "vi": "rô-bốt",
+        "def_en": "a machine that can carry out tasks automatically"
+      },
+      "phrase": {
+        "en": "a robot assistant",
+        "vi": "trợ lý rô-bốt"
+      },
+      "examples": [
+        {
+          "en": "The factory uses a robot to move heavy boxes.",
+          "vi": "Nhà máy sử dụng rô-bốt để di chuyển những chiếc hộp nặng."
+        },
+        {
+          "en": "The children watched a small robot follow a line.",
+          "vi": "Bọn trẻ xem một rô-bốt nhỏ đi theo một đường kẻ."
+        }
+      ],
+      "distractors": [
+        "engine",
+        "vehicle",
+        "device"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "robot",
+      "topics": [
+        "p4-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-roll",
+      "word": "roll",
+      "pos": "v./n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-27",
+      "sense": {
+        "vi": "lăn; cuộn",
+        "def_en": "to move by turning over and over"
+      },
+      "phrase": {
+        "en": "roll down a hill",
+        "vi": "lăn xuống đồi"
+      },
+      "examples": [
+        {
+          "en": "The ball began to roll across the floor.",
+          "vi": "Quả bóng bắt đầu lăn qua sàn nhà."
+        },
+        {
+          "en": "Roll the paper into a tube.",
+          "vi": "Cuộn tờ giấy thành hình ống."
+        },
+        {
+          "en": "He ordered a cheese roll for lunch.",
+          "vi": "Anh ấy gọi một chiếc bánh mì cuộn phô mai cho bữa trưa."
+        }
+      ],
+      "distractors": [
+        "float",
+        "freeze",
+        "stand"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "roll",
+      "topics": [
+        "p4-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rough",
+      "word": "rough",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-27",
+      "sense": {
+        "vi": "gồ ghề; thô ráp",
+        "def_en": "not smooth, even, or gentle"
+      },
+      "phrase": {
+        "en": "a rough surface",
+        "vi": "bề mặt gồ ghề"
+      },
+      "examples": [
+        {
+          "en": "The path was rough after the heavy rain.",
+          "vi": "Con đường trở nên gồ ghề sau trận mưa lớn."
+        },
+        {
+          "en": "This fabric feels rough against the skin.",
+          "vi": "Loại vải này có cảm giác thô ráp khi chạm vào da."
+        }
+      ],
+      "distractors": [
+        "smooth",
+        "soft",
+        "polished"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "rough",
+      "topics": [
+        "p4-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-row",
+      "word": "row",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-27",
+      "sense": {
+        "vi": "hàng; dãy",
+        "def_en": "a line of people or things arranged next to each other"
+      },
+      "phrase": {
+        "en": "sit in the front row",
+        "vi": "ngồi ở hàng ghế đầu"
+      },
+      "examples": [
+        {
+          "en": "We sat in the second row of the classroom.",
+          "vi": "Chúng tôi ngồi ở hàng thứ hai trong lớp học."
+        },
+        {
+          "en": "A row of trees grows beside the road.",
+          "vi": "Một hàng cây mọc bên đường."
+        }
+      ],
+      "distractors": [
+        "circle",
+        "corner",
+        "pair"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "row",
+      "topics": [
+        "p4-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-royal",
+      "word": "royal",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-27",
+      "sense": {
+        "vi": "thuộc hoàng gia",
+        "def_en": "connected with a king, queen, or their family"
+      },
+      "phrase": {
+        "en": "the royal family",
+        "vi": "gia đình hoàng gia"
+      },
+      "examples": [
+        {
+          "en": "The museum has a room about the royal family.",
+          "vi": "Bảo tàng có một căn phòng nói về hoàng gia."
+        },
+        {
+          "en": "The town held a celebration for the royal visit.",
+          "vi": "Thị trấn tổ chức lễ kỷ niệm nhân chuyến thăm của hoàng gia."
+        }
+      ],
+      "distractors": [
+        "local",
+        "private",
+        "modern"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "royal",
+      "topics": [
+        "p4-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rugby",
+      "word": "rugby",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-27",
+      "sense": {
+        "vi": "môn bóng bầu dục",
+        "def_en": "a team sport in which players carry or kick an oval ball"
+      },
+      "phrase": {
+        "en": "play rugby",
+        "vi": "chơi bóng bầu dục"
+      },
+      "examples": [
+        {
+          "en": "Rugby is popular in several countries.",
+          "vi": "Bóng bầu dục phổ biến ở một số quốc gia."
+        },
+        {
+          "en": "Our school offers rugby as an after-school activity.",
+          "vi": "Trường chúng tôi có hoạt động bóng bầu dục sau giờ học."
+        }
+      ],
+      "distractors": [
+        "cricket",
+        "cycling",
+        "swimming"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "rugby",
+      "topics": [
+        "p4-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-safety",
+      "word": "safety",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-27",
+      "sense": {
+        "vi": "sự an toàn",
+        "def_en": "the condition of being protected from danger or harm"
+      },
+      "phrase": {
+        "en": "for your safety",
+        "vi": "vì sự an toàn của bạn"
+      },
+      "examples": [
+        {
+          "en": "For your safety, please stay behind the line.",
+          "vi": "Vì sự an toàn của bạn, vui lòng đứng sau vạch."
+        },
+        {
+          "en": "The guide explained the safety rules before the trip.",
+          "vi": "Hướng dẫn viên giải thích các quy tắc an toàn trước chuyến đi."
+        }
+      ],
+      "distractors": [
+        "freedom",
+        "comfort",
+        "privacy"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "safety",
+      "topics": [
+        "p4-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sailor",
+      "word": "sailor",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-27",
+      "sense": {
+        "vi": "thủy thủ",
+        "def_en": "a person who works or travels on a ship"
+      },
+      "phrase": {
+        "en": "a skilled sailor",
+        "vi": "một thủy thủ lành nghề"
+      },
+      "examples": [
+        {
+          "en": "The sailor told us stories about life at sea.",
+          "vi": "Người thủy thủ kể cho chúng tôi nghe những câu chuyện về cuộc sống trên biển."
+        },
+        {
+          "en": "Her grandfather was a sailor for many years.",
+          "vi": "Ông của cô ấy từng là thủy thủ trong nhiều năm."
+        }
+      ],
+      "distractors": [
+        "pilot",
+        "farmer",
+        "passenger"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sailor",
+      "topics": [
+        "p4-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sample",
+      "word": "sample",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-27",
+      "sense": {
+        "vi": "mẫu; vật mẫu",
+        "def_en": "a small amount or example used to show what something is like"
+      },
+      "phrase": {
+        "en": "a free sample",
+        "vi": "mẫu dùng thử miễn phí"
+      },
+      "examples": [
+        {
+          "en": "The shop gave us a free sample of the new tea.",
+          "vi": "Cửa hàng cho chúng tôi một mẫu trà mới dùng thử miễn phí."
+        },
+        {
+          "en": "The scientist tested a sample of the water.",
+          "vi": "Nhà khoa học kiểm tra một mẫu nước."
+        },
+        {
+          "en": "The teacher sampled the students' work.",
+          "vi": "Giáo viên xem thử một số bài làm của học sinh."
+        }
+      ],
+      "distractors": [
+        "result",
+        "method",
+        "reason"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sample",
+      "topics": [
+        "p4-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sand",
+      "word": "sand",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-27",
+      "sense": {
+        "vi": "cát",
+        "def_en": "a substance made of very small grains of rock, often found on beaches"
+      },
+      "phrase": {
+        "en": "a beach covered with sand",
+        "vi": "bãi biển phủ đầy cát"
+      },
+      "examples": [
+        {
+          "en": "The children built a castle in the sand.",
+          "vi": "Bọn trẻ xây một lâu đài trên cát."
+        },
+        {
+          "en": "Sand covered the path after the storm.",
+          "vi": "Cát phủ kín con đường sau cơn bão."
+        }
+      ],
+      "distractors": [
+        "stone",
+        "wood",
+        "metal"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sand",
+      "topics": [
+        "p4-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-scan",
+      "word": "scan",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-27",
+      "sense": {
+        "vi": "quét; xem lướt để tìm thông tin",
+        "def_en": "to look at or examine something carefully or quickly"
+      },
+      "phrase": {
+        "en": "scan a document",
+        "vi": "quét tài liệu"
+      },
+      "examples": [
+        {
+          "en": "Please scan the document and send it by email.",
+          "vi": "Vui lòng quét tài liệu và gửi qua email."
+        },
+        {
+          "en": "She scanned the timetable to find her train.",
+          "vi": "Cô ấy xem lướt bảng giờ để tìm chuyến tàu của mình."
+        }
+      ],
+      "distractors": [
+        "fold",
+        "tear",
+        "hide"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "scan",
+      "topics": [
+        "p4-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-scientific",
+      "word": "scientific",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-27",
+      "sense": {
+        "vi": "thuộc khoa học; có tính khoa học",
+        "def_en": "based on the methods and knowledge of science"
+      },
+      "phrase": {
+        "en": "scientific research",
+        "vi": "nghiên cứu khoa học"
+      },
+      "examples": [
+        {
+          "en": "The article explains the scientific reasons for the change.",
+          "vi": "Bài viết giải thích những lý do khoa học đằng sau sự thay đổi."
+        },
+        {
+          "en": "Students learned how to record scientific observations.",
+          "vi": "Học sinh học cách ghi lại các quan sát khoa học."
+        }
+      ],
+      "distractors": [
+        "artistic",
+        "historic",
+        "personal"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "scientific",
+      "topics": [
+        "p4-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-script",
+      "word": "script",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-27",
+      "sense": {
+        "vi": "kịch bản; bản thảo lời thoại",
+        "def_en": "the written words of a play, film, or broadcast"
+      },
+      "phrase": {
+        "en": "write a script",
+        "vi": "viết kịch bản"
+      },
+      "examples": [
+        {
+          "en": "The actors read the script before the first rehearsal.",
+          "vi": "Các diễn viên đọc kịch bản trước buổi tập đầu tiên."
+        },
+        {
+          "en": "She wrote a short script for the school video.",
+          "vi": "Cô ấy viết một kịch bản ngắn cho video của trường."
+        }
+      ],
+      "distractors": [
+        "poster",
+        "review",
+        "chapter"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "script",
+      "topics": [
+        "p4-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-secondary",
+      "word": "secondary",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-27",
+      "sense": {
+        "vi": "thứ yếu; thứ cấp",
+        "def_en": "less important than something else, or coming after the first"
+      },
+      "phrase": {
+        "en": "a secondary reason",
+        "vi": "một lý do thứ yếu"
+      },
+      "examples": [
+        {
+          "en": "Cost was a secondary concern when we chose the school.",
+          "vi": "Chi phí là mối quan tâm thứ yếu khi chúng tôi chọn trường."
+        },
+        {
+          "en": "The report includes both primary and secondary information.",
+          "vi": "Báo cáo bao gồm cả thông tin chính và thông tin thứ cấp."
+        }
+      ],
+      "distractors": [
+        "primary",
+        "central",
+        "main"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "secondary",
+      "topics": [
+        "p4-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-security",
+      "word": "security",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-27",
+      "sense": {
+        "vi": "sự an ninh; bảo mật",
+        "def_en": "protection against danger, loss, or unwanted access"
+      },
+      "phrase": {
+        "en": "airport security",
+        "vi": "an ninh sân bay"
+      },
+      "examples": [
+        {
+          "en": "Airport security checked our bags before the flight.",
+          "vi": "Bộ phận an ninh sân bay kiểm tra hành lý của chúng tôi trước chuyến bay."
+        },
+        {
+          "en": "Use a strong password to improve online security.",
+          "vi": "Hãy dùng mật khẩu mạnh để tăng cường bảo mật trực tuyến."
+        }
+      ],
+      "distractors": [
+        "fashion",
+        "pollution",
+        "transport"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "security",
+      "topics": [
+        "p4-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-seed",
+      "word": "seed",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-27",
+      "sense": {
+        "vi": "hạt giống",
+        "def_en": "the part of a plant from which a new plant can grow"
+      },
+      "phrase": {
+        "en": "plant a seed",
+        "vi": "gieo một hạt giống"
+      },
+      "examples": [
+        {
+          "en": "We planted a seed in a small pot.",
+          "vi": "Chúng tôi gieo một hạt giống vào chiếc chậu nhỏ."
+        },
+        {
+          "en": "Each seed needs water and enough light to grow.",
+          "vi": "Mỗi hạt giống cần nước và đủ ánh sáng để phát triển."
+        }
+      ],
+      "distractors": [
+        "root",
+        "branch",
+        "leaf"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "seed",
+      "topics": [
+        "p4-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sensible",
+      "word": "sensible",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-27",
+      "sense": {
+        "vi": "biết suy xét; hợp lý",
+        "def_en": "showing good judgement and making practical decisions"
+      },
+      "phrase": {
+        "en": "a sensible decision",
+        "vi": "một quyết định hợp lý"
+      },
+      "examples": [
+        {
+          "en": "Taking an umbrella is a sensible idea today.",
+          "vi": "Mang theo ô hôm nay là một ý kiến hợp lý."
+        },
+        {
+          "en": "She made a sensible choice about how to spend her time.",
+          "vi": "Cô ấy đã có lựa chọn sáng suốt về cách sử dụng thời gian."
+        }
+      ],
+      "distractors": [
+        "careless",
+        "impossible",
+        "unusual"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sensible",
+      "topics": [
+        "p4-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-seriously",
+      "word": "seriously",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-27",
+      "sense": {
+        "vi": "một cách nghiêm túc",
+        "def_en": "in a way that shows something is important or not a joke"
+      },
+      "phrase": {
+        "en": "take something seriously",
+        "vi": "coi điều gì đó một cách nghiêm túc"
+      },
+      "examples": [
+        {
+          "en": "You should take the teacher's advice seriously.",
+          "vi": "Bạn nên nghiêm túc tiếp thu lời khuyên của giáo viên."
+        },
+        {
+          "en": "He is seriously interested in learning languages.",
+          "vi": "Anh ấy thực sự nghiêm túc với việc học ngôn ngữ."
+        }
+      ],
+      "distractors": [
+        "briefly",
+        "quietly",
+        "rarely"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "seriously",
+      "topics": [
+        "p4-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-setting",
+      "word": "setting",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-27",
+      "sense": {
+        "vi": "bối cảnh; địa điểm",
+        "def_en": "the place or situation in which something happens"
+      },
+      "phrase": {
+        "en": "the setting of a story",
+        "vi": "bối cảnh của một câu chuyện"
+      },
+      "examples": [
+        {
+          "en": "The setting of the novel is a small coastal town.",
+          "vi": "Bối cảnh của cuốn tiểu thuyết là một thị trấn nhỏ ven biển."
+        },
+        {
+          "en": "A quiet setting can help students concentrate.",
+          "vi": "Một môi trường yên tĩnh có thể giúp học sinh tập trung."
+        }
+      ],
+      "distractors": [
+        "character",
+        "ending",
+        "title"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "setting",
+      "topics": [
+        "p4-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-nuclear",
+      "word": "nuclear",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-27",
+      "sense": {
+        "vi": "thuộc hạt nhân; liên quan đến năng lượng hạt nhân",
+        "def_en": "relating to the nucleus of an atom or to energy produced by nuclear reactions"
+      },
+      "phrase": {
+        "en": "nuclear power",
+        "vi": "năng lượng hạt nhân"
+      },
+      "examples": [
+        {
+          "en": "The country is debating whether to build a nuclear power station.",
+          "vi": "Quốc gia này đang tranh luận về việc có nên xây dựng nhà máy điện hạt nhân hay không."
+        },
+        {
+          "en": "Nuclear energy can produce large amounts of electricity.",
+          "vi": "Năng lượng hạt nhân có thể tạo ra lượng điện lớn."
+        }
+      ],
+      "distractors": [
+        "solar",
+        "wind",
+        "hydroelectric"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "nuclear",
+      "topics": [
+        "p4-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

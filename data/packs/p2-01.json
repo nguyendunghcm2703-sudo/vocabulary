@@ -1,0 +1,221 @@
+{
+  "pack": {
+    "id": "p2-01",
+    "dot": 2,
+    "title_vi": "Đếm 1–5",
+    "words": [
+      "w-one",
+      "w-two",
+      "w-three",
+      "w-four",
+      "w-five"
+    ],
+    "title_en": "Counting 1–5",
+    "theme": {
+      "h": 45,
+      "e": "1️⃣"
+    }
+  },
+  "words": [
+    {
+      "id": "w-one",
+      "word": "one",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-01",
+      "sense": {
+        "vi": "một",
+        "def_en": "the number 1"
+      },
+      "phrase": {
+        "en": "one apple",
+        "vi": "một quả táo"
+      },
+      "examples": [
+        {
+          "en": "I have one brother.",
+          "vi": "Tôi có một anh hoặc em trai."
+        },
+        {
+          "en": "One cup of tea, please.",
+          "vi": "Làm ơn cho một tách trà."
+        }
+      ],
+      "distractors": [
+        "two",
+        "three",
+        "six"
+      ],
+      "status": "draft",
+      "icon": "1️⃣",
+      "normalized_word": "one",
+      "topics": [
+        "p2-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-two",
+      "word": "two",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-01",
+      "sense": {
+        "vi": "hai",
+        "def_en": "the number 2"
+      },
+      "phrase": {
+        "en": "two eggs",
+        "vi": "hai quả trứng"
+      },
+      "examples": [
+        {
+          "en": "I have two sisters.",
+          "vi": "Tôi có hai chị hoặc em gái."
+        },
+        {
+          "en": "We have two children.",
+          "vi": "Chúng tôi có hai đứa con."
+        }
+      ],
+      "distractors": [
+        "one",
+        "three",
+        "five"
+      ],
+      "status": "draft",
+      "icon": "2️⃣",
+      "normalized_word": "two",
+      "topics": [
+        "p2-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-three",
+      "word": "three",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-01",
+      "sense": {
+        "vi": "ba",
+        "def_en": "the number 3"
+      },
+      "phrase": {
+        "en": "three days",
+        "vi": "ba ngày"
+      },
+      "examples": [
+        {
+          "en": "I eat three apples a day.",
+          "vi": "Tôi ăn ba quả táo mỗi ngày."
+        },
+        {
+          "en": "She has three bags.",
+          "vi": "Cô ấy có ba cái túi."
+        }
+      ],
+      "distractors": [
+        "one",
+        "two",
+        "seven"
+      ],
+      "status": "draft",
+      "icon": "3️⃣",
+      "normalized_word": "three",
+      "topics": [
+        "p2-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-four",
+      "word": "four",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-01",
+      "sense": {
+        "vi": "bốn",
+        "def_en": "the number 4"
+      },
+      "phrase": {
+        "en": "four people",
+        "vi": "bốn người"
+      },
+      "examples": [
+        {
+          "en": "There are four people in my family.",
+          "vi": "Gia đình tôi có bốn người."
+        },
+        {
+          "en": "The table has four chairs.",
+          "vi": "Cái bàn có bốn cái ghế."
+        }
+      ],
+      "distractors": [
+        "one",
+        "two",
+        "nine"
+      ],
+      "status": "draft",
+      "icon": "4️⃣",
+      "normalized_word": "four",
+      "topics": [
+        "p2-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-five",
+      "word": "five",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-01",
+      "sense": {
+        "vi": "năm",
+        "def_en": "the number 5"
+      },
+      "phrase": {
+        "en": "five minutes",
+        "vi": "năm phút"
+      },
+      "examples": [
+        {
+          "en": "Wait five minutes, please.",
+          "vi": "Làm ơn đợi năm phút."
+        },
+        {
+          "en": "I have five books.",
+          "vi": "Tôi có năm quyển sách."
+        }
+      ],
+      "distractors": [
+        "one",
+        "two",
+        "three"
+      ],
+      "status": "draft",
+      "icon": "5️⃣",
+      "normalized_word": "five",
+      "topics": [
+        "p2-01"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

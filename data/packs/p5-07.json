@@ -1,0 +1,868 @@
+{
+  "pack": {
+    "id": "p5-07",
+    "dot": 5,
+    "title_vi": "Lựa chọn, thay đổi và cảm xúc",
+    "title_en": "Choices, change & feelings",
+    "words": [
+      "w-complicated",
+      "w-contest",
+      "w-contract",
+      "w-core",
+      "w-debt",
+      "w-decline",
+      "w-decoration",
+      "w-decrease",
+      "w-deeply",
+      "w-delay",
+      "w-deliberate",
+      "w-deliberately",
+      "w-delight",
+      "w-delighted",
+      "w-delivery",
+      "w-demand",
+      "w-demonstrate",
+      "w-deny",
+      "w-depth",
+      "w-deserve"
+    ],
+    "theme": {
+      "h": 250,
+      "e": "🧭"
+    }
+  },
+  "words": [
+    {
+      "id": "w-complicated",
+      "word": "complicated",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-07",
+      "sense": {
+        "vi": "phức tạp",
+        "def_en": "having many parts or details that make something difficult to understand"
+      },
+      "phrase": {
+        "en": "a complicated problem",
+        "vi": "một vấn đề phức tạp"
+      },
+      "examples": [
+        {
+          "en": "The instructions look complicated, but the process is quite simple.",
+          "vi": "Hướng dẫn trông có vẻ phức tạp, nhưng quy trình khá đơn giản."
+        },
+        {
+          "en": "This is a complicated issue with no easy answer.",
+          "vi": "Đây là một vấn đề phức tạp và không có câu trả lời dễ dàng."
+        }
+      ],
+      "distractors": [
+        "simple",
+        "clear",
+        "basic"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "complicated",
+      "topics": [
+        "p5-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-contest",
+      "word": "contest",
+      "pos": "n./v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-07",
+      "sense": {
+        "vi": "cuộc thi; cuộc tranh tài",
+        "def_en": "a competition in which people try to win"
+      },
+      "phrase": {
+        "en": "enter a contest",
+        "vi": "tham gia một cuộc thi"
+      },
+      "examples": [
+        {
+          "en": "She entered a photography contest at the weekend.",
+          "vi": "Cô ấy tham gia một cuộc thi nhiếp ảnh vào cuối tuần."
+        },
+        {
+          "en": "The contest attracted students from several schools.",
+          "vi": "Cuộc thi thu hút học sinh từ một số trường."
+        },
+        {
+          "en": "Several teams will contest the title.",
+          "vi": "Một số đội sẽ tranh tài để giành danh hiệu."
+        }
+      ],
+      "distractors": [
+        "lesson",
+        "meeting",
+        "journey"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "contest",
+      "topics": [
+        "p5-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-contract",
+      "word": "contract",
+      "pos": "n./v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-07",
+      "sense": {
+        "vi": "hợp đồng",
+        "def_en": "an official written agreement between two or more people or organisations"
+      },
+      "phrase": {
+        "en": "sign a contract",
+        "vi": "ký hợp đồng"
+      },
+      "examples": [
+        {
+          "en": "Please read the contract carefully before you sign it.",
+          "vi": "Vui lòng đọc kỹ hợp đồng trước khi ký."
+        },
+        {
+          "en": "The contract lasts for two years.",
+          "vi": "Hợp đồng có thời hạn hai năm."
+        },
+        {
+          "en": "The company contracted a local firm to do the work.",
+          "vi": "Công ty thuê một doanh nghiệp địa phương thực hiện công việc."
+        }
+      ],
+      "distractors": [
+        "conversation",
+        "invitation",
+        "schedule"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "contract",
+      "topics": [
+        "p5-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-core",
+      "word": "core",
+      "pos": "n./adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-07",
+      "sense": {
+        "vi": "phần cốt lõi; phần trung tâm",
+        "def_en": "the most important or central part of something"
+      },
+      "phrase": {
+        "en": "the core of the problem",
+        "vi": "trọng tâm của vấn đề"
+      },
+      "examples": [
+        {
+          "en": "Trust is at the core of a good working relationship.",
+          "vi": "Niềm tin là nền tảng cốt lõi của một mối quan hệ công việc tốt."
+        },
+        {
+          "en": "We need to understand the core idea before discussing details.",
+          "vi": "Chúng ta cần hiểu ý tưởng cốt lõi trước khi thảo luận chi tiết."
+        },
+        {
+          "en": "Trust is a core value of the organization.",
+          "vi": "Niềm tin là một giá trị cốt lõi của tổ chức."
+        }
+      ],
+      "distractors": [
+        "surface",
+        "detail",
+        "border"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "core",
+      "topics": [
+        "p5-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-debt",
+      "word": "debt",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-07",
+      "sense": {
+        "vi": "khoản nợ; tình trạng mắc nợ",
+        "def_en": "money that you owe to a person, bank, or organisation"
+      },
+      "phrase": {
+        "en": "pay off a debt",
+        "vi": "trả hết một khoản nợ"
+      },
+      "examples": [
+        {
+          "en": "He hopes to pay off his student debt within five years.",
+          "vi": "Anh ấy hy vọng trả hết khoản nợ sinh viên trong vòng năm năm."
+        },
+        {
+          "en": "The company is trying to reduce its debt.",
+          "vi": "Công ty đang cố gắng giảm khoản nợ của mình."
+        }
+      ],
+      "distractors": [
+        "income",
+        "profit",
+        "salary"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "debt",
+      "topics": [
+        "p5-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-decline",
+      "word": "decline",
+      "pos": "v./n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-07",
+      "sense": {
+        "vi": "giảm; suy giảm",
+        "def_en": "to become smaller, weaker, or less important"
+      },
+      "phrase": {
+        "en": "sales decline",
+        "vi": "doanh số giảm"
+      },
+      "examples": [
+        {
+          "en": "Sales began to decline after the price increase.",
+          "vi": "Doanh số bắt đầu giảm sau khi tăng giá."
+        },
+        {
+          "en": "The number of visitors declined slightly last month.",
+          "vi": "Số lượng khách tham quan giảm nhẹ vào tháng trước."
+        },
+        {
+          "en": "There was a decline in the number of visitors.",
+          "vi": "Số lượng khách tham quan đã giảm."
+        }
+      ],
+      "distractors": [
+        "increase",
+        "improve",
+        "expand"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "decline",
+      "topics": [
+        "p5-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-decoration",
+      "word": "decoration",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-07",
+      "sense": {
+        "vi": "đồ trang trí; sự trang trí",
+        "def_en": "something used to make a place look more attractive"
+      },
+      "phrase": {
+        "en": "Christmas decorations",
+        "vi": "đồ trang trí Giáng sinh"
+      },
+      "examples": [
+        {
+          "en": "We put up simple decorations for the family party.",
+          "vi": "Chúng tôi treo vài món đồ trang trí đơn giản cho bữa tiệc gia đình."
+        },
+        {
+          "en": "The room needs a little decoration.",
+          "vi": "Căn phòng cần được trang trí thêm một chút."
+        }
+      ],
+      "distractors": [
+        "equipment",
+        "furniture",
+        "uniform"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "decoration",
+      "topics": [
+        "p5-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-decrease",
+      "word": "decrease",
+      "pos": "v./n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-07",
+      "sense": {
+        "vi": "giảm; làm giảm",
+        "def_en": "to become or make something smaller in amount, size, or number"
+      },
+      "phrase": {
+        "en": "decrease the cost",
+        "vi": "giảm chi phí"
+      },
+      "examples": [
+        {
+          "en": "We should decrease unnecessary spending.",
+          "vi": "Chúng ta nên giảm những khoản chi không cần thiết."
+        },
+        {
+          "en": "The temperature will decrease overnight.",
+          "vi": "Nhiệt độ sẽ giảm trong đêm."
+        },
+        {
+          "en": "The new system decreased waiting times.",
+          "vi": "Hệ thống mới làm giảm thời gian chờ."
+        }
+      ],
+      "distractors": [
+        "raise",
+        "add",
+        "increase"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "decrease",
+      "topics": [
+        "p5-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-deeply",
+      "word": "deeply",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-07",
+      "sense": {
+        "vi": "sâu sắc; rất",
+        "def_en": "very much or in a way that affects feelings strongly"
+      },
+      "phrase": {
+        "en": "deeply grateful",
+        "vi": "vô cùng biết ơn"
+      },
+      "examples": [
+        {
+          "en": "I am deeply grateful for your support.",
+          "vi": "Tôi vô cùng biết ơn sự hỗ trợ của bạn."
+        },
+        {
+          "en": "The story moved everyone deeply.",
+          "vi": "Câu chuyện khiến mọi người xúc động sâu sắc."
+        }
+      ],
+      "distractors": [
+        "slightly",
+        "hardly",
+        "partly"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "deeply",
+      "topics": [
+        "p5-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-delay",
+      "word": "delay",
+      "pos": "v./n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-07",
+      "sense": {
+        "vi": "trì hoãn; làm chậm",
+        "def_en": "to make something happen later than expected"
+      },
+      "phrase": {
+        "en": "delay a meeting",
+        "vi": "hoãn một cuộc họp"
+      },
+      "examples": [
+        {
+          "en": "Bad weather may delay our flight.",
+          "vi": "Thời tiết xấu có thể làm chuyến bay của chúng tôi bị hoãn."
+        },
+        {
+          "en": "We decided to delay the launch until Monday.",
+          "vi": "Chúng tôi quyết định hoãn buổi ra mắt đến thứ Hai."
+        },
+        {
+          "en": "The heavy rain caused a delay.",
+          "vi": "Mưa lớn gây ra sự chậm trễ."
+        }
+      ],
+      "distractors": [
+        "hurry",
+        "advance",
+        "complete"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "delay",
+      "topics": [
+        "p5-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-deliberate",
+      "word": "deliberate",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-07",
+      "sense": {
+        "vi": "có chủ ý; được cân nhắc kỹ",
+        "def_en": "done intentionally or after careful thought"
+      },
+      "phrase": {
+        "en": "a deliberate decision",
+        "vi": "một quyết định có cân nhắc"
+      },
+      "examples": [
+        {
+          "en": "The change was a deliberate choice, not a mistake.",
+          "vi": "Sự thay đổi đó là lựa chọn có chủ ý, không phải sai sót."
+        },
+        {
+          "en": "She made a deliberate effort to speak more clearly.",
+          "vi": "Cô ấy cố ý nỗ lực nói rõ ràng hơn."
+        }
+      ],
+      "distractors": [
+        "accidental",
+        "random",
+        "careless"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "deliberate",
+      "topics": [
+        "p5-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-deliberately",
+      "word": "deliberately",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-07",
+      "sense": {
+        "vi": "cố ý; có chủ đích",
+        "def_en": "intentionally, rather than by accident"
+      },
+      "phrase": {
+        "en": "do something deliberately",
+        "vi": "cố ý làm điều gì"
+      },
+      "examples": [
+        {
+          "en": "He deliberately arrived early to prepare the room.",
+          "vi": "Anh ấy cố ý đến sớm để chuẩn bị căn phòng."
+        },
+        {
+          "en": "I didn't ignore your message deliberately.",
+          "vi": "Tôi không cố ý phớt lờ tin nhắn của bạn."
+        }
+      ],
+      "distractors": [
+        "accidentally",
+        "rarely",
+        "quietly"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "deliberately",
+      "topics": [
+        "p5-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-delight",
+      "word": "delight",
+      "pos": "v./n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-07",
+      "sense": {
+        "vi": "niềm vui lớn; sự thích thú",
+        "def_en": "a strong feeling of happiness or pleasure"
+      },
+      "phrase": {
+        "en": "to someone's delight",
+        "vi": "khiến ai đó rất vui"
+      },
+      "examples": [
+        {
+          "en": "To our delight, the event was a great success.",
+          "vi": "Thật vui cho chúng tôi, sự kiện đã thành công rực rỡ."
+        },
+        {
+          "en": "The children shouted with delight when they saw the animals.",
+          "vi": "Bọn trẻ reo lên thích thú khi nhìn thấy các con vật."
+        },
+        {
+          "en": "The news delighted her parents.",
+          "vi": "Tin tức khiến bố mẹ cô ấy rất vui."
+        }
+      ],
+      "distractors": [
+        "disappointment",
+        "worry",
+        "boredom"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "delight",
+      "topics": [
+        "p5-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-delighted",
+      "word": "delighted",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-07",
+      "sense": {
+        "vi": "rất vui; vô cùng hài lòng",
+        "def_en": "very pleased and happy about something"
+      },
+      "phrase": {
+        "en": "be delighted to hear",
+        "vi": "rất vui khi nghe tin"
+      },
+      "examples": [
+        {
+          "en": "I was delighted to hear that you got the job.",
+          "vi": "Tôi rất vui khi nghe tin bạn đã nhận được công việc."
+        },
+        {
+          "en": "They were delighted with the final result.",
+          "vi": "Họ rất hài lòng với kết quả cuối cùng."
+        }
+      ],
+      "distractors": [
+        "disappointed",
+        "annoyed",
+        "uncertain"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "delighted",
+      "topics": [
+        "p5-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-delivery",
+      "word": "delivery",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-07",
+      "sense": {
+        "vi": "việc giao hàng; sự giao nhận",
+        "def_en": "the act of taking goods, letters, or messages to a person or place"
+      },
+      "phrase": {
+        "en": "free delivery",
+        "vi": "giao hàng miễn phí"
+      },
+      "examples": [
+        {
+          "en": "The shop offers free delivery on orders over a certain amount.",
+          "vi": "Cửa hàng miễn phí giao hàng cho đơn trên một mức nhất định."
+        },
+        {
+          "en": "Your delivery should arrive tomorrow afternoon.",
+          "vi": "Đơn hàng của bạn dự kiến sẽ đến vào chiều mai."
+        }
+      ],
+      "distractors": [
+        "collection",
+        "payment",
+        "booking"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "delivery",
+      "topics": [
+        "p5-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-demand",
+      "word": "demand",
+      "pos": "n./v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-07",
+      "sense": {
+        "vi": "nhu cầu; sự yêu cầu",
+        "def_en": "the need or desire for something, or a strong request"
+      },
+      "phrase": {
+        "en": "high demand",
+        "vi": "nhu cầu cao"
+      },
+      "examples": [
+        {
+          "en": "There is high demand for affordable housing.",
+          "vi": "Nhu cầu về nhà ở giá phải chăng đang rất cao."
+        },
+        {
+          "en": "The course is popular because demand for these skills is growing.",
+          "vi": "Khóa học phổ biến vì nhu cầu về những kỹ năng này đang tăng."
+        },
+        {
+          "en": "Customers demand better service.",
+          "vi": "Khách hàng yêu cầu dịch vụ tốt hơn."
+        }
+      ],
+      "distractors": [
+        "supply",
+        "offer",
+        "permission"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "demand",
+      "topics": [
+        "p5-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-demonstrate",
+      "word": "demonstrate",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-07",
+      "sense": {
+        "vi": "chứng minh; trình bày cách làm",
+        "def_en": "to show clearly that something is true or how something works"
+      },
+      "phrase": {
+        "en": "demonstrate how to use",
+        "vi": "hướng dẫn cách sử dụng"
+      },
+      "examples": [
+        {
+          "en": "The trainer will demonstrate how to use the new system.",
+          "vi": "Người hướng dẫn sẽ trình bày cách sử dụng hệ thống mới."
+        },
+        {
+          "en": "This example demonstrates the value of regular practice.",
+          "vi": "Ví dụ này chứng minh giá trị của việc luyện tập thường xuyên."
+        }
+      ],
+      "distractors": [
+        "hide",
+        "confuse",
+        "prevent"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "demonstrate",
+      "topics": [
+        "p5-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-deny",
+      "word": "deny",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-07",
+      "sense": {
+        "vi": "phủ nhận; không thừa nhận",
+        "def_en": "to say that something is not true or that you did not do it"
+      },
+      "phrase": {
+        "en": "deny a claim",
+        "vi": "bác bỏ một lời khẳng định"
+      },
+      "examples": [
+        {
+          "en": "He denied that he had received the email.",
+          "vi": "Anh ấy phủ nhận việc đã nhận được email."
+        },
+        {
+          "en": "The company denied the report's main claims.",
+          "vi": "Công ty bác bỏ những tuyên bố chính trong bản báo cáo."
+        }
+      ],
+      "distractors": [
+        "admit",
+        "confirm",
+        "accept"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "deny",
+      "topics": [
+        "p5-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-depth",
+      "word": "depth",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-07",
+      "sense": {
+        "vi": "độ sâu; chiều sâu",
+        "def_en": "the distance from the top or surface to the bottom"
+      },
+      "phrase": {
+        "en": "the depth of the water",
+        "vi": "độ sâu của nước"
+      },
+      "examples": [
+        {
+          "en": "The map shows the depth of the lake in different areas.",
+          "vi": "Bản đồ cho thấy độ sâu của hồ ở các khu vực khác nhau."
+        },
+        {
+          "en": "We were surprised by the depth of her knowledge.",
+          "vi": "Chúng tôi ngạc nhiên trước chiều sâu kiến thức của cô ấy."
+        }
+      ],
+      "distractors": [
+        "height",
+        "width",
+        "length"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "depth",
+      "topics": [
+        "p5-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-deserve",
+      "word": "deserve",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-07",
+      "sense": {
+        "vi": "xứng đáng",
+        "def_en": "to have earned something through your actions or qualities"
+      },
+      "phrase": {
+        "en": "deserve a chance",
+        "vi": "xứng đáng có một cơ hội"
+      },
+      "examples": [
+        {
+          "en": "Everyone deserves a chance to explain their ideas.",
+          "vi": "Mọi người đều xứng đáng có cơ hội giải thích ý tưởng của mình."
+        },
+        {
+          "en": "You deserve a break after working so hard.",
+          "vi": "Bạn xứng đáng được nghỉ ngơi sau khi làm việc chăm chỉ."
+        }
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "deserve",
+      "topics": [
+        "p5-07"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null,
+      "distractors": [
+        "receive",
+        "avoid",
+        "refuse"
+      ]
+    }
+  ]
+}

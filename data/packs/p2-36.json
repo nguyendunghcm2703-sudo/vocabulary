@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-36",
+    "dot": 2,
+    "title_vi": "Hành động, câu hỏi và trạng thái",
+    "title_en": "Actions, Questions & States",
+    "words": [
+      "w-put",
+      "w-quarter",
+      "w-question",
+      "w-quick",
+      "w-quickly",
+      "w-quiet",
+      "w-quite",
+      "w-radio",
+      "w-rain",
+      "w-ready",
+      "w-real",
+      "w-really",
+      "w-reason",
+      "w-relax",
+      "w-remember",
+      "w-repeat",
+      "w-report",
+      "w-result",
+      "w-return",
+      "w-rich"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-put",
+      "word": "put",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-36",
+      "sense": {
+        "vi": "đặt; để",
+        "def_en": "to move something to a particular place or position"
+      },
+      "phrase": {
+        "en": "put it here",
+        "vi": "đặt nó ở đây"
+      },
+      "examples": [
+        {
+          "en": "Please put your bag on the chair.",
+          "vi": "Vui lòng đặt túi lên ghế."
+        },
+        {
+          "en": "I put the keys in my pocket.",
+          "vi": "Tôi bỏ chìa khóa vào túi."
+        }
+      ],
+      "distractors": [
+        "take",
+        "remove",
+        "carry"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "put",
+      "topics": [
+        "p2-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-quarter",
+      "word": "quarter",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-36",
+      "sense": {
+        "vi": "một phần tư; 15 phút",
+        "def_en": "one of four equal parts of something, or a period of fifteen minutes"
+      },
+      "phrase": {
+        "en": "a quarter past three",
+        "vi": "ba giờ mười lăm"
+      },
+      "examples": [
+        {
+          "en": "A quarter of the cake is left.",
+          "vi": "Còn lại một phần tư chiếc bánh."
+        },
+        {
+          "en": "The train leaves at a quarter past eight.",
+          "vi": "Tàu khởi hành lúc tám giờ mười lăm."
+        }
+      ],
+      "distractors": [
+        "half",
+        "third",
+        "whole"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "quarter",
+      "topics": [
+        "p2-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-question",
+      "word": "question",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-36",
+      "sense": {
+        "vi": "câu hỏi",
+        "def_en": "a sentence or phrase used to ask for information"
+      },
+      "phrase": {
+        "en": "ask a question",
+        "vi": "đặt câu hỏi"
+      },
+      "examples": [
+        {
+          "en": "Can I ask you a question?",
+          "vi": "Tôi có thể hỏi bạn một câu không?"
+        },
+        {
+          "en": "The final question was difficult.",
+          "vi": "Câu hỏi cuối cùng khá khó."
+        }
+      ],
+      "distractors": [
+        "answer",
+        "statement",
+        "reply"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "question",
+      "topics": [
+        "p2-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-quick",
+      "word": "quick",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-36",
+      "sense": {
+        "vi": "nhanh; mau",
+        "def_en": "doing something or happening in a short time"
+      },
+      "phrase": {
+        "en": "a quick look",
+        "vi": "nhìn nhanh"
+      },
+      "examples": [
+        {
+          "en": "Let's have a quick lunch.",
+          "vi": "Chúng ta ăn trưa nhanh nhé."
+        },
+        {
+          "en": "She gave me a quick answer.",
+          "vi": "Cô ấy trả lời tôi rất nhanh."
+        }
+      ],
+      "distractors": [
+        "slow",
+        "late",
+        "careful"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "quick",
+      "topics": [
+        "p2-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-quickly",
+      "word": "quickly",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-36",
+      "sense": {
+        "vi": "nhanh chóng",
+        "def_en": "at a fast speed or in a short time"
+      },
+      "phrase": {
+        "en": "move quickly",
+        "vi": "di chuyển nhanh"
+      },
+      "examples": [
+        {
+          "en": "He quickly understood the problem.",
+          "vi": "Anh ấy nhanh chóng hiểu vấn đề."
+        },
+        {
+          "en": "Please come back quickly.",
+          "vi": "Vui lòng quay lại nhanh nhé."
+        }
+      ],
+      "distractors": [
+        "slowly",
+        "quietly",
+        "carefully"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "quickly",
+      "topics": [
+        "p2-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-quiet",
+      "word": "quiet",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-36",
+      "sense": {
+        "vi": "yên tĩnh; ít ồn ào",
+        "def_en": "making little or no noise"
+      },
+      "phrase": {
+        "en": "a quiet place",
+        "vi": "một nơi yên tĩnh"
+      },
+      "examples": [
+        {
+          "en": "I need a quiet room to study.",
+          "vi": "Tôi cần một căn phòng yên tĩnh để học."
+        },
+        {
+          "en": "The streets are quiet at night.",
+          "vi": "Đường phố yên tĩnh vào ban đêm."
+        }
+      ],
+      "distractors": [
+        "noisy",
+        "busy",
+        "crowded"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "quiet",
+      "topics": [
+        "p2-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-quite",
+      "word": "quite",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-36",
+      "sense": {
+        "vi": "khá; tương đối",
+        "def_en": "to a fairly large degree, but not completely"
+      },
+      "phrase": {
+        "en": "quite difficult",
+        "vi": "khá khó"
+      },
+      "examples": [
+        {
+          "en": "The film was quite interesting.",
+          "vi": "Bộ phim khá thú vị."
+        },
+        {
+          "en": "It's quite cold this morning.",
+          "vi": "Sáng nay trời khá lạnh."
+        }
+      ],
+      "distractors": [
+        "never",
+        "hardly",
+        "almost"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "quite",
+      "topics": [
+        "p2-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-radio",
+      "word": "radio",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-36",
+      "sense": {
+        "vi": "đài phát thanh; radio",
+        "def_en": "a piece of equipment used for listening to programmes and music"
+      },
+      "phrase": {
+        "en": "listen to the radio",
+        "vi": "nghe đài"
+      },
+      "examples": [
+        {
+          "en": "My father listens to the radio every morning.",
+          "vi": "Bố tôi nghe đài mỗi sáng."
+        },
+        {
+          "en": "The news is on the radio now.",
+          "vi": "Tin tức đang phát trên radio."
+        }
+      ],
+      "distractors": [
+        "television",
+        "camera",
+        "speaker"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "radio",
+      "topics": [
+        "p2-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rain",
+      "word": "rain",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-36",
+      "sense": {
+        "vi": "mưa",
+        "def_en": "water that falls from clouds"
+      },
+      "phrase": {
+        "en": "heavy rain",
+        "vi": "mưa lớn"
+      },
+      "examples": [
+        {
+          "en": "The rain stopped in the afternoon.",
+          "vi": "Mưa đã tạnh vào buổi chiều."
+        },
+        {
+          "en": "We stayed inside because of the rain.",
+          "vi": "Chúng tôi ở trong nhà vì trời mưa."
+        }
+      ],
+      "distractors": [
+        "snow",
+        "wind",
+        "sunshine"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "rain",
+      "topics": [
+        "p2-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ready",
+      "word": "ready",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-36",
+      "sense": {
+        "vi": "sẵn sàng",
+        "def_en": "prepared for something or able to do something"
+      },
+      "phrase": {
+        "en": "get ready",
+        "vi": "chuẩn bị sẵn sàng"
+      },
+      "examples": [
+        {
+          "en": "Are you ready to leave?",
+          "vi": "Bạn sẵn sàng đi chưa?"
+        },
+        {
+          "en": "Dinner is ready.",
+          "vi": "Bữa tối đã sẵn sàng."
+        }
+      ],
+      "distractors": [
+        "busy",
+        "afraid",
+        "late"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "ready",
+      "topics": [
+        "p2-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-real",
+      "word": "real",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-36",
+      "sense": {
+        "vi": "thật; có thật",
+        "def_en": "actually existing and not imagined or copied"
+      },
+      "phrase": {
+        "en": "a real story",
+        "vi": "một câu chuyện có thật"
+      },
+      "examples": [
+        {
+          "en": "Is this a real diamond?",
+          "vi": "Đây có phải kim cương thật không?"
+        },
+        {
+          "en": "The story is based on real events.",
+          "vi": "Câu chuyện dựa trên những sự kiện có thật."
+        }
+      ],
+      "distractors": [
+        "false",
+        "imaginary",
+        "usual"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "real",
+      "topics": [
+        "p2-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-really",
+      "word": "really",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-36",
+      "sense": {
+        "vi": "thực sự; thật sự; rất",
+        "def_en": "used to emphasize that something is true or important"
+      },
+      "phrase": {
+        "en": "really enjoy",
+        "vi": "thực sự yêu thích"
+      },
+      "examples": [
+        {
+          "en": "I really enjoy this class.",
+          "vi": "Tôi thực sự thích lớp học này."
+        },
+        {
+          "en": "Do you really want to go?",
+          "vi": "Bạn thực sự muốn đi à?"
+        }
+      ],
+      "distractors": [
+        "perhaps",
+        "rarely",
+        "almost"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "really",
+      "topics": [
+        "p2-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-reason",
+      "word": "reason",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-36",
+      "sense": {
+        "vi": "lý do; nguyên nhân",
+        "def_en": "the explanation for why something happens or why someone does something"
+      },
+      "phrase": {
+        "en": "the main reason",
+        "vi": "lý do chính"
+      },
+      "examples": [
+        {
+          "en": "What's the reason for the delay?",
+          "vi": "Lý do của sự chậm trễ là gì?"
+        },
+        {
+          "en": "There is no reason to worry.",
+          "vi": "Không có lý do gì phải lo lắng."
+        }
+      ],
+      "distractors": [
+        "result",
+        "example",
+        "purpose"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "reason",
+      "topics": [
+        "p2-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-relax",
+      "word": "relax",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-36",
+      "sense": {
+        "vi": "thư giãn; nghỉ ngơi",
+        "def_en": "to rest and become less worried or tired"
+      },
+      "phrase": {
+        "en": "relax after work",
+        "vi": "thư giãn sau giờ làm"
+      },
+      "examples": [
+        {
+          "en": "I like to relax with a book.",
+          "vi": "Tôi thích thư giãn với một cuốn sách."
+        },
+        {
+          "en": "Take a moment to relax.",
+          "vi": "Hãy dành một chút thời gian để thư giãn."
+        }
+      ],
+      "distractors": [
+        "hurry",
+        "worry",
+        "work"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "relax",
+      "topics": [
+        "p2-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-remember",
+      "word": "remember",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-36",
+      "sense": {
+        "vi": "nhớ; ghi nhớ",
+        "def_en": "to have something in your mind or bring it back into your mind"
+      },
+      "phrase": {
+        "en": "remember a name",
+        "vi": "nhớ một cái tên"
+      },
+      "examples": [
+        {
+          "en": "I can't remember his address.",
+          "vi": "Tôi không thể nhớ địa chỉ của anh ấy."
+        },
+        {
+          "en": "Remember to lock the door.",
+          "vi": "Nhớ khóa cửa nhé."
+        }
+      ],
+      "distractors": [
+        "forget",
+        "ignore",
+        "lose"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "remember",
+      "topics": [
+        "p2-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-repeat",
+      "word": "repeat",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-36",
+      "sense": {
+        "vi": "lặp lại; nhắc lại",
+        "def_en": "to say or do something again"
+      },
+      "phrase": {
+        "en": "repeat the question",
+        "vi": "nhắc lại câu hỏi"
+      },
+      "examples": [
+        {
+          "en": "Could you repeat that, please?",
+          "vi": "Bạn có thể nhắc lại điều đó được không?"
+        },
+        {
+          "en": "The teacher asked us to repeat the sentence.",
+          "vi": "Giáo viên yêu cầu chúng tôi lặp lại câu đó."
+        }
+      ],
+      "distractors": [
+        "stop",
+        "change",
+        "hide"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "repeat",
+      "topics": [
+        "p2-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-report",
+      "word": "report",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-36",
+      "sense": {
+        "vi": "bản báo cáo; tin tường thuật",
+        "def_en": "a spoken or written description of something that has happened"
+      },
+      "phrase": {
+        "en": "write a report",
+        "vi": "viết báo cáo"
+      },
+      "examples": [
+        {
+          "en": "I have to write a report for work.",
+          "vi": "Tôi phải viết một bản báo cáo cho công việc."
+        },
+        {
+          "en": "The weather report says it will rain.",
+          "vi": "Bản tin thời tiết nói rằng trời sẽ mưa."
+        }
+      ],
+      "distractors": [
+        "poem",
+        "invitation",
+        "recipe"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "report",
+      "topics": [
+        "p2-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-result",
+      "word": "result",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-36",
+      "sense": {
+        "vi": "kết quả",
+        "def_en": "something that happens because of an action or situation"
+      },
+      "phrase": {
+        "en": "the final result",
+        "vi": "kết quả cuối cùng"
+      },
+      "examples": [
+        {
+          "en": "The result was better than expected.",
+          "vi": "Kết quả tốt hơn mong đợi."
+        },
+        {
+          "en": "Hard work often brings good results.",
+          "vi": "Làm việc chăm chỉ thường mang lại kết quả tốt."
+        }
+      ],
+      "distractors": [
+        "reason",
+        "question",
+        "method"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "result",
+      "topics": [
+        "p2-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-return",
+      "word": "return",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-36",
+      "sense": {
+        "vi": "trở về; trả lại",
+        "def_en": "to come or go back to a place, or give something back"
+      },
+      "phrase": {
+        "en": "return home",
+        "vi": "trở về nhà"
+      },
+      "examples": [
+        {
+          "en": "What time will you return home?",
+          "vi": "Mấy giờ bạn sẽ về nhà?"
+        },
+        {
+          "en": "Please return the book tomorrow.",
+          "vi": "Vui lòng trả lại cuốn sách vào ngày mai."
+        }
+      ],
+      "distractors": [
+        "arrive",
+        "borrow",
+        "leave"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "return",
+      "topics": [
+        "p2-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rich",
+      "word": "rich",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-36",
+      "sense": {
+        "vi": "giàu; phong phú",
+        "def_en": "having a lot of money, or containing a lot of something valuable"
+      },
+      "phrase": {
+        "en": "a rich country",
+        "vi": "một quốc gia giàu có"
+      },
+      "examples": [
+        {
+          "en": "He comes from a rich family.",
+          "vi": "Anh ấy xuất thân từ một gia đình giàu có."
+        },
+        {
+          "en": "The region has rich natural resources.",
+          "vi": "Khu vực này có nguồn tài nguyên thiên nhiên phong phú."
+        }
+      ],
+      "distractors": [
+        "poor",
+        "empty",
+        "weak"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "rich",
+      "topics": [
+        "p2-36"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

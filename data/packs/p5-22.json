@@ -1,0 +1,856 @@
+{
+  "pack": {
+    "id": "p5-22",
+    "dot": 5,
+    "title_vi": "Đặc điểm, trạng thái và chuyển động",
+    "title_en": "Qualities, states & movement",
+    "words": [
+      "w-sincere",
+      "w-slide",
+      "w-slight",
+      "w-slip",
+      "w-slope",
+      "w-solar",
+      "w-somewhat",
+      "w-specialist",
+      "w-species",
+      "w-stable",
+      "w-status",
+      "w-steady",
+      "w-steep",
+      "w-sticky",
+      "w-stock",
+      "w-stream",
+      "w-stretch",
+      "w-strict",
+      "w-submit",
+      "w-sum"
+    ],
+    "theme": {
+      "h": 230,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-sincere",
+      "word": "sincere",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-22",
+      "sense": {
+        "vi": "chân thành; thật lòng",
+        "def_en": "showing that you really mean what you say or feel"
+      },
+      "phrase": {
+        "en": "a sincere apology",
+        "vi": "một lời xin lỗi chân thành"
+      },
+      "examples": [
+        {
+          "en": "He gave a sincere apology for arriving late.",
+          "vi": "Anh ấy chân thành xin lỗi vì đã đến muộn."
+        },
+        {
+          "en": "Her interest in the project is sincere.",
+          "vi": "Sự quan tâm của cô ấy đối với dự án là thật lòng."
+        }
+      ],
+      "distractors": [
+        "polite",
+        "honest",
+        "careful"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sincere",
+      "topics": [
+        "p5-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-slide",
+      "word": "slide",
+      "pos": "v./n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-22",
+      "sense": {
+        "vi": "trượt; lướt; trình chiếu",
+        "def_en": "to move smoothly across a surface, or to show information on a screen"
+      },
+      "phrase": {
+        "en": "slide across the floor",
+        "vi": "trượt ngang qua sàn"
+      },
+      "examples": [
+        {
+          "en": "The child watched the toy slide across the floor.",
+          "vi": "Đứa trẻ nhìn món đồ chơi trượt ngang qua sàn."
+        },
+        {
+          "en": "Please slide the next page onto the screen.",
+          "vi": "Vui lòng chuyển trang tiếp theo lên màn hình."
+        },
+        {
+          "en": "The children went down the slide one by one.",
+          "vi": "Bọn trẻ lần lượt trượt xuống cầu trượt."
+        }
+      ],
+      "distractors": [
+        "jump",
+        "lift",
+        "stop"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "slide",
+      "topics": [
+        "p5-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-slight",
+      "word": "slight",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-22",
+      "sense": {
+        "vi": "nhẹ; nhỏ; không đáng kể",
+        "def_en": "small in amount, degree, or importance"
+      },
+      "phrase": {
+        "en": "a slight difference",
+        "vi": "một sự khác biệt nhỏ"
+      },
+      "examples": [
+        {
+          "en": "There is a slight difference between the two versions.",
+          "vi": "Có một chút khác biệt giữa hai phiên bản."
+        },
+        {
+          "en": "I felt a slight improvement after a few days.",
+          "vi": "Tôi cảm thấy có sự cải thiện nhẹ sau vài ngày."
+        }
+      ],
+      "distractors": [
+        "major",
+        "obvious",
+        "complete"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "slight",
+      "topics": [
+        "p5-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-slip",
+      "word": "slip",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-22",
+      "sense": {
+        "vi": "trượt; tuột; sơ suất",
+        "def_en": "to move accidentally and briefly out of position"
+      },
+      "phrase": {
+        "en": "slip on the floor",
+        "vi": "trượt chân trên sàn"
+      },
+      "examples": [
+        {
+          "en": "Be careful not to slip on the wet floor.",
+          "vi": "Hãy cẩn thận để không bị trượt trên sàn ướt."
+        },
+        {
+          "en": "The paper slipped out of my notebook.",
+          "vi": "Tờ giấy tuột ra khỏi quyển sổ của tôi."
+        }
+      ],
+      "distractors": [
+        "balance",
+        "remain",
+        "climb"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "slip",
+      "topics": [
+        "p5-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-slope",
+      "word": "slope",
+      "pos": "n./v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-22",
+      "sense": {
+        "vi": "con dốc; độ nghiêng",
+        "def_en": "a surface that rises or falls at an angle"
+      },
+      "phrase": {
+        "en": "a steep slope",
+        "vi": "một con dốc đứng"
+      },
+      "examples": [
+        {
+          "en": "We walked slowly up the slope.",
+          "vi": "Chúng tôi đi chậm lên con dốc."
+        },
+        {
+          "en": "The house is built on a gentle slope.",
+          "vi": "Ngôi nhà được xây trên một sườn dốc thoai thoải."
+        },
+        {
+          "en": "The path slopes gently towards the river.",
+          "vi": "Con đường dốc thoai thoải về phía dòng sông."
+        }
+      ],
+      "distractors": [
+        "valley",
+        "surface",
+        "distance"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "slope",
+      "topics": [
+        "p5-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-solar",
+      "word": "solar",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-22",
+      "sense": {
+        "vi": "thuộc về mặt trời; sử dụng năng lượng mặt trời",
+        "def_en": "connected with the sun"
+      },
+      "phrase": {
+        "en": "solar energy",
+        "vi": "năng lượng mặt trời"
+      },
+      "examples": [
+        {
+          "en": "The school uses solar energy to heat water.",
+          "vi": "Trường học sử dụng năng lượng mặt trời để làm nóng nước."
+        },
+        {
+          "en": "Solar panels can produce electricity for homes.",
+          "vi": "Các tấm pin mặt trời có thể tạo điện cho các hộ gia đình."
+        }
+      ],
+      "distractors": [
+        "lunar",
+        "electric",
+        "natural"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "solar",
+      "topics": [
+        "p5-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-somewhat",
+      "word": "somewhat",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-22",
+      "sense": {
+        "vi": "hơi; phần nào; tương đối",
+        "def_en": "to some degree, but not completely"
+      },
+      "phrase": {
+        "en": "somewhat different",
+        "vi": "hơi khác biệt"
+      },
+      "examples": [
+        {
+          "en": "The new system is somewhat easier to use.",
+          "vi": "Hệ thống mới dễ sử dụng hơn một chút."
+        },
+        {
+          "en": "I was somewhat surprised by the result.",
+          "vi": "Tôi hơi ngạc nhiên trước kết quả."
+        }
+      ],
+      "distractors": [
+        "completely",
+        "rarely",
+        "exactly"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "somewhat",
+      "topics": [
+        "p5-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-specialist",
+      "word": "specialist",
+      "pos": "n./adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-22",
+      "sense": {
+        "vi": "chuyên gia; người có chuyên môn",
+        "def_en": "a person who has special knowledge or skill in a particular subject"
+      },
+      "phrase": {
+        "en": "a medical specialist",
+        "vi": "một chuyên gia y tế"
+      },
+      "examples": [
+        {
+          "en": "You may need to speak to a specialist about the issue.",
+          "vi": "Bạn có thể cần trao đổi với một chuyên gia về vấn đề này."
+        },
+        {
+          "en": "The company hired a specialist in digital learning.",
+          "vi": "Công ty tuyển một chuyên gia về học tập số."
+        },
+        {
+          "en": "She is a specialist doctor in children's health.",
+          "vi": "Cô ấy là bác sĩ chuyên khoa sức khỏe trẻ em."
+        }
+      ],
+      "distractors": [
+        "beginner",
+        "visitor",
+        "customer"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "specialist",
+      "topics": [
+        "p5-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-species",
+      "word": "species",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-22",
+      "sense": {
+        "vi": "loài; chủng loại sinh vật",
+        "def_en": "a group of animals or plants that are similar and can reproduce"
+      },
+      "phrase": {
+        "en": "an endangered species",
+        "vi": "một loài có nguy cơ tuyệt chủng"
+      },
+      "examples": [
+        {
+          "en": "This island is home to several rare species.",
+          "vi": "Hòn đảo này là nơi sinh sống của một số loài quý hiếm."
+        },
+        {
+          "en": "Scientists are studying how the species adapts to its environment.",
+          "vi": "Các nhà khoa học đang nghiên cứu cách loài này thích nghi với môi trường."
+        }
+      ],
+      "distractors": [
+        "habitat",
+        "population",
+        "individual"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "species",
+      "topics": [
+        "p5-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-stable",
+      "word": "stable",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-22",
+      "sense": {
+        "vi": "ổn định; vững chắc; không dễ thay đổi",
+        "def_en": "not likely to move, change, or fail"
+      },
+      "phrase": {
+        "en": "a stable situation",
+        "vi": "một tình hình ổn định"
+      },
+      "examples": [
+        {
+          "en": "The company is now in a stable financial position.",
+          "vi": "Hiện công ty đang ở vị thế tài chính ổn định."
+        },
+        {
+          "en": "Plants grow best when the temperature remains stable.",
+          "vi": "Cây phát triển tốt nhất khi nhiệt độ duy trì ổn định."
+        }
+      ],
+      "distractors": [
+        "temporary",
+        "uncertain",
+        "flexible"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "stable",
+      "topics": [
+        "p5-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-status",
+      "word": "status",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-22",
+      "sense": {
+        "vi": "tình trạng; địa vị; trạng thái",
+        "def_en": "the position or condition of someone or something in relation to others"
+      },
+      "phrase": {
+        "en": "social status",
+        "vi": "địa vị xã hội"
+      },
+      "examples": [
+        {
+          "en": "The report explains the current status of the project.",
+          "vi": "Báo cáo giải thích tình trạng hiện tại của dự án."
+        },
+        {
+          "en": "You can check your application status online.",
+          "vi": "Bạn có thể kiểm tra tình trạng hồ sơ trực tuyến."
+        }
+      ],
+      "distractors": [
+        "position",
+        "progress",
+        "quality"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "status",
+      "topics": [
+        "p5-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-steady",
+      "word": "steady",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-22",
+      "sense": {
+        "vi": "đều đặn; ổn định; vững vàng",
+        "def_en": "firm and not changing or moving suddenly"
+      },
+      "phrase": {
+        "en": "a steady pace",
+        "vi": "một nhịp độ đều đặn"
+      },
+      "examples": [
+        {
+          "en": "She made steady progress in learning English.",
+          "vi": "Cô ấy tiến bộ đều đặn trong việc học tiếng Anh."
+        },
+        {
+          "en": "Keep a steady pace during the walk.",
+          "vi": "Hãy duy trì nhịp độ ổn định trong lúc đi bộ."
+        }
+      ],
+      "distractors": [
+        "rapid",
+        "uneven",
+        "temporary"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "steady",
+      "topics": [
+        "p5-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-steep",
+      "word": "steep",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-22",
+      "sense": {
+        "vi": "dốc; có độ nghiêng lớn",
+        "def_en": "rising or falling at a sharp angle"
+      },
+      "phrase": {
+        "en": "a steep hill",
+        "vi": "một ngọn đồi dốc"
+      },
+      "examples": [
+        {
+          "en": "The road becomes steep near the top.",
+          "vi": "Con đường trở nên dốc khi gần lên đến đỉnh."
+        },
+        {
+          "en": "They climbed a steep path to reach the village.",
+          "vi": "Họ leo một con đường dốc để đến ngôi làng."
+        }
+      ],
+      "distractors": [
+        "flat",
+        "wide",
+        "smooth"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "steep",
+      "topics": [
+        "p5-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sticky",
+      "word": "sticky",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-22",
+      "sense": {
+        "vi": "dính; nhớt; khó chịu khi chạm vào",
+        "def_en": "covered with a substance that makes things stick to it"
+      },
+      "phrase": {
+        "en": "sticky hands",
+        "vi": "đôi tay dính"
+      },
+      "examples": [
+        {
+          "en": "The children had sticky hands after eating fruit.",
+          "vi": "Tay bọn trẻ bị dính sau khi ăn trái cây."
+        },
+        {
+          "en": "The label left a sticky mark on the glass.",
+          "vi": "Nhãn dán để lại một vết dính trên kính."
+        }
+      ],
+      "distractors": [
+        "dry",
+        "smooth",
+        "loose"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sticky",
+      "topics": [
+        "p5-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-stock",
+      "word": "stock",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-22",
+      "sense": {
+        "vi": "hàng hóa dự trữ; cổ phiếu; nguồn cung",
+        "def_en": "goods kept for sale or use, or shares in a company"
+      },
+      "phrase": {
+        "en": "keep something in stock",
+        "vi": "có sẵn hàng trong kho"
+      },
+      "examples": [
+        {
+          "en": "The shop keeps basic supplies in stock.",
+          "vi": "Cửa hàng luôn có sẵn các vật dụng cơ bản trong kho."
+        },
+        {
+          "en": "The value of the company's stock changed this week.",
+          "vi": "Giá trị cổ phiếu của công ty đã thay đổi trong tuần này."
+        }
+      ],
+      "distractors": [
+        "service",
+        "debt",
+        "profit"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "stock",
+      "topics": [
+        "p5-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-stream",
+      "word": "stream",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-22",
+      "sense": {
+        "vi": "dòng suối; dòng chảy liên tục",
+        "def_en": "a small river, or a continuous flow of something"
+      },
+      "phrase": {
+        "en": "a mountain stream",
+        "vi": "một con suối trên núi"
+      },
+      "examples": [
+        {
+          "en": "We sat beside a clear stream in the forest.",
+          "vi": "Chúng tôi ngồi bên một con suối trong vắt trong rừng."
+        },
+        {
+          "en": "A steady stream of visitors arrived throughout the day.",
+          "vi": "Một dòng khách tham quan liên tục đến trong suốt cả ngày."
+        }
+      ],
+      "distractors": [
+        "lake",
+        "shore",
+        "waterfall"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "stream",
+      "topics": [
+        "p5-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-stretch",
+      "word": "stretch",
+      "pos": "v./n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-22",
+      "sense": {
+        "vi": "kéo giãn; duỗi; mở rộng",
+        "def_en": "to make something longer or wider, or to extend your body"
+      },
+      "phrase": {
+        "en": "stretch your legs",
+        "vi": "duỗi chân"
+      },
+      "examples": [
+        {
+          "en": "Let's stop for a moment and stretch our legs.",
+          "vi": "Chúng ta hãy dừng lại một lát và duỗi chân."
+        },
+        {
+          "en": "The road stretches along the coast for several kilometres.",
+          "vi": "Con đường kéo dài dọc bờ biển vài cây số."
+        },
+        {
+          "en": "The road stretches along the coast.",
+          "vi": "Con đường kéo dài dọc theo bờ biển."
+        }
+      ],
+      "distractors": [
+        "bend",
+        "fold",
+        "shorten"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "stretch",
+      "topics": [
+        "p5-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-strict",
+      "word": "strict",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-22",
+      "sense": {
+        "vi": "nghiêm khắc; chặt chẽ; nghiêm ngặt",
+        "def_en": "expecting people to obey rules or behaving in a very controlled way"
+      },
+      "phrase": {
+        "en": "strict rules",
+        "vi": "những quy định nghiêm ngặt"
+      },
+      "examples": [
+        {
+          "en": "The school has strict rules about attendance.",
+          "vi": "Trường có những quy định nghiêm ngặt về việc đi học đầy đủ."
+        },
+        {
+          "en": "Our teacher is strict but fair.",
+          "vi": "Giáo viên của chúng tôi nghiêm khắc nhưng công bằng."
+        }
+      ],
+      "distractors": [
+        "relaxed",
+        "careless",
+        "flexible"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "strict",
+      "topics": [
+        "p5-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-submit",
+      "word": "submit",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-22",
+      "sense": {
+        "vi": "nộp; trình; đệ trình",
+        "def_en": "to give a document, application, or piece of work to someone for consideration"
+      },
+      "phrase": {
+        "en": "submit an application",
+        "vi": "nộp đơn đăng ký"
+      },
+      "examples": [
+        {
+          "en": "Please submit your application before Friday.",
+          "vi": "Vui lòng nộp đơn đăng ký trước thứ Sáu."
+        },
+        {
+          "en": "Students must submit their assignments online.",
+          "vi": "Học sinh phải nộp bài tập trực tuyến."
+        }
+      ],
+      "distractors": [
+        "receive",
+        "withdraw",
+        "borrow"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "submit",
+      "topics": [
+        "p5-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sum",
+      "word": "sum",
+      "pos": "n./v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-22",
+      "sense": {
+        "vi": "tổng; số tiền; khoản tiền",
+        "def_en": "the total amount of money or a number reached by adding things together"
+      },
+      "phrase": {
+        "en": "the sum of money",
+        "vi": "tổng số tiền"
+      },
+      "examples": [
+        {
+          "en": "The sum of the two figures is fifty.",
+          "vi": "Tổng của hai con số là năm mươi."
+        },
+        {
+          "en": "They raised a large sum for the community project.",
+          "vi": "Họ quyên góp được một khoản tiền lớn cho dự án cộng đồng."
+        },
+        {
+          "en": "The figures sum to one hundred.",
+          "vi": "Các con số cộng lại thành một trăm."
+        }
+      ],
+      "distractors": [
+        "average",
+        "difference",
+        "percentage"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sum",
+      "topics": [
+        "p5-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

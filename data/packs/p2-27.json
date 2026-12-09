@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-27",
+    "dot": 2,
+    "title_vi": "Học tập, công việc và cuộc sống",
+    "title_en": "Learning, Work & Everyday Life",
+    "words": [
+      "w-game",
+      "w-geography",
+      "w-girlfriend",
+      "w-grandfather",
+      "w-imagine",
+      "w-important",
+      "w-improve",
+      "w-include",
+      "w-information",
+      "w-interested",
+      "w-interesting",
+      "w-internet",
+      "w-interview",
+      "w-introduce",
+      "w-jacket",
+      "w-jeans",
+      "w-job",
+      "w-join",
+      "w-journey",
+      "w-juice"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-game",
+      "word": "game",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-27",
+      "sense": {
+        "vi": "trò chơi; trận đấu",
+        "def_en": "an activity or sport that people play for enjoyment or competition"
+      },
+      "phrase": {
+        "en": "play a game",
+        "vi": "chơi một trò chơi"
+      },
+      "examples": [
+        {
+          "en": "We played a game after dinner.",
+          "vi": "Chúng tôi chơi một trò chơi sau bữa tối."
+        },
+        {
+          "en": "The children are watching a football game.",
+          "vi": "Bọn trẻ đang xem một trận bóng đá."
+        }
+      ],
+      "distractors": [
+        "lesson",
+        "work",
+        "meeting"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "game",
+      "topics": [
+        "p2-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-geography",
+      "word": "geography",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-27",
+      "sense": {
+        "vi": "địa lý",
+        "def_en": "the study of places, countries, people and the Earth's features"
+      },
+      "phrase": {
+        "en": "geography lesson",
+        "vi": "tiết học địa lý"
+      },
+      "examples": [
+        {
+          "en": "Geography was my favourite subject at school.",
+          "vi": "Địa lý là môn học yêu thích của tôi ở trường."
+        },
+        {
+          "en": "We learned about rivers in geography class.",
+          "vi": "Chúng tôi học về các con sông trong giờ địa lý."
+        }
+      ],
+      "distractors": [
+        "history",
+        "biology",
+        "chemistry"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "geography",
+      "topics": [
+        "p2-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-girlfriend",
+      "word": "girlfriend",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-27",
+      "sense": {
+        "vi": "bạn gái",
+        "def_en": "a girl or woman that someone is having a romantic relationship with"
+      },
+      "phrase": {
+        "en": "my girlfriend",
+        "vi": "bạn gái của tôi"
+      },
+      "examples": [
+        {
+          "en": "His girlfriend works in a hospital.",
+          "vi": "Bạn gái anh ấy làm việc ở bệnh viện."
+        },
+        {
+          "en": "I'm meeting my girlfriend after work.",
+          "vi": "Tôi sẽ gặp bạn gái sau giờ làm."
+        }
+      ],
+      "distractors": [
+        "colleague",
+        "neighbour",
+        "classmate"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "girlfriend",
+      "topics": [
+        "p2-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-grandfather",
+      "word": "grandfather",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-27",
+      "sense": {
+        "vi": "ông; ông nội/ngoại",
+        "def_en": "the father of your father or mother"
+      },
+      "phrase": {
+        "en": "visit my grandfather",
+        "vi": "thăm ông của tôi"
+      },
+      "examples": [
+        {
+          "en": "My grandfather tells wonderful stories.",
+          "vi": "Ông tôi kể những câu chuyện tuyệt vời."
+        },
+        {
+          "en": "We visit our grandfather every month.",
+          "vi": "Chúng tôi thăm ông mỗi tháng."
+        }
+      ],
+      "distractors": [
+        "grandmother",
+        "grandparent",
+        "grandchild"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "grandfather",
+      "topics": [
+        "p2-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-imagine",
+      "word": "imagine",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-27",
+      "sense": {
+        "vi": "tưởng tượng",
+        "def_en": "to form a picture or idea in your mind"
+      },
+      "phrase": {
+        "en": "imagine a better future",
+        "vi": "tưởng tượng một tương lai tốt đẹp hơn"
+      },
+      "examples": [
+        {
+          "en": "Imagine living near the beach.",
+          "vi": "Hãy tưởng tượng sống gần bãi biển."
+        },
+        {
+          "en": "I can't imagine life without music.",
+          "vi": "Tôi không thể tưởng tượng cuộc sống thiếu âm nhạc."
+        }
+      ],
+      "distractors": [
+        "remember",
+        "forget",
+        "notice"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "imagine",
+      "topics": [
+        "p2-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-important",
+      "word": "important",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-27",
+      "sense": {
+        "vi": "quan trọng",
+        "def_en": "having a great effect or value"
+      },
+      "phrase": {
+        "en": "an important meeting",
+        "vi": "một cuộc họp quan trọng"
+      },
+      "examples": [
+        {
+          "en": "It's important to listen carefully.",
+          "vi": "Lắng nghe cẩn thận là điều quan trọng."
+        },
+        {
+          "en": "Family is very important to her.",
+          "vi": "Gia đình rất quan trọng với cô ấy."
+        }
+      ],
+      "distractors": [
+        "ordinary",
+        "unnecessary",
+        "minor"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "important",
+      "topics": [
+        "p2-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-improve",
+      "word": "improve",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-27",
+      "sense": {
+        "vi": "cải thiện; tiến bộ",
+        "def_en": "to become better or make something better"
+      },
+      "phrase": {
+        "en": "improve your English",
+        "vi": "cải thiện tiếng Anh của bạn"
+      },
+      "examples": [
+        {
+          "en": "I want to improve my listening skills.",
+          "vi": "Tôi muốn cải thiện kỹ năng nghe."
+        },
+        {
+          "en": "Your English will improve with practice.",
+          "vi": "Tiếng Anh của bạn sẽ tiến bộ nhờ luyện tập."
+        }
+      ],
+      "distractors": [
+        "damage",
+        "reduce",
+        "lose"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "improve",
+      "topics": [
+        "p2-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-include",
+      "word": "include",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-27",
+      "sense": {
+        "vi": "bao gồm; kể cả",
+        "def_en": "to have someone or something as part of a group or whole"
+      },
+      "phrase": {
+        "en": "include your name",
+        "vi": "ghi cả tên của bạn"
+      },
+      "examples": [
+        {
+          "en": "The price includes breakfast.",
+          "vi": "Giá đã bao gồm bữa sáng."
+        },
+        {
+          "en": "Please include your phone number.",
+          "vi": "Vui lòng ghi cả số điện thoại của bạn."
+        }
+      ],
+      "distractors": [
+        "exclude",
+        "remove",
+        "avoid"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "include",
+      "topics": [
+        "p2-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-information",
+      "word": "information",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-27",
+      "sense": {
+        "vi": "thông tin",
+        "def_en": "facts or details about someone or something"
+      },
+      "phrase": {
+        "en": "useful information",
+        "vi": "thông tin hữu ích"
+      },
+      "examples": [
+        {
+          "en": "Can you give me more information?",
+          "vi": "Bạn có thể cho tôi thêm thông tin không?"
+        },
+        {
+          "en": "We need information about the train times.",
+          "vi": "Chúng tôi cần thông tin về giờ tàu chạy."
+        }
+      ],
+      "distractors": [
+        "opinion",
+        "question",
+        "invitation"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "information",
+      "topics": [
+        "p2-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-interested",
+      "word": "interested",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-27",
+      "sense": {
+        "vi": "quan tâm; hứng thú",
+        "def_en": "wanting to know more about something or someone"
+      },
+      "phrase": {
+        "en": "be interested in music",
+        "vi": "quan tâm đến âm nhạc"
+      },
+      "examples": [
+        {
+          "en": "Are you interested in learning English?",
+          "vi": "Bạn có hứng thú học tiếng Anh không?"
+        },
+        {
+          "en": "She's interested in art and music.",
+          "vi": "Cô ấy quan tâm đến nghệ thuật và âm nhạc."
+        }
+      ],
+      "distractors": [
+        "bored",
+        "afraid",
+        "angry"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "interested",
+      "topics": [
+        "p2-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-interesting",
+      "word": "interesting",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-27",
+      "sense": {
+        "vi": "thú vị",
+        "def_en": "making you want to know more or pay attention"
+      },
+      "phrase": {
+        "en": "an interesting book",
+        "vi": "một cuốn sách thú vị"
+      },
+      "examples": [
+        {
+          "en": "That sounds like an interesting idea.",
+          "vi": "Nghe có vẻ là một ý tưởng thú vị."
+        },
+        {
+          "en": "I read an interesting article this morning.",
+          "vi": "Sáng nay tôi đọc một bài báo thú vị."
+        }
+      ],
+      "distractors": [
+        "boring",
+        "ordinary",
+        "simple"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "interesting",
+      "topics": [
+        "p2-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-internet",
+      "word": "internet",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-27",
+      "sense": {
+        "vi": "mạng Internet",
+        "def_en": "the worldwide system that connects computers and devices"
+      },
+      "phrase": {
+        "en": "search the internet",
+        "vi": "tìm kiếm trên Internet"
+      },
+      "examples": [
+        {
+          "en": "I use the internet to study English.",
+          "vi": "Tôi dùng Internet để học tiếng Anh."
+        },
+        {
+          "en": "The hotel offers free internet access.",
+          "vi": "Khách sạn cung cấp truy cập Internet miễn phí."
+        }
+      ],
+      "distractors": [
+        "radio",
+        "newspaper",
+        "television"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "internet",
+      "topics": [
+        "p2-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-interview",
+      "word": "interview",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-27",
+      "sense": {
+        "vi": "cuộc phỏng vấn; phỏng vấn",
+        "def_en": "a meeting where someone asks questions to find out about a person"
+      },
+      "phrase": {
+        "en": "a job interview",
+        "vi": "một buổi phỏng vấn xin việc"
+      },
+      "examples": [
+        {
+          "en": "She has a job interview tomorrow.",
+          "vi": "Ngày mai cô ấy có buổi phỏng vấn xin việc."
+        },
+        {
+          "en": "The interview was on television last night.",
+          "vi": "Cuộc phỏng vấn được phát trên truyền hình tối qua."
+        }
+      ],
+      "distractors": [
+        "lesson",
+        "holiday",
+        "journey"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "interview",
+      "topics": [
+        "p2-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-introduce",
+      "word": "introduce",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-27",
+      "sense": {
+        "vi": "giới thiệu",
+        "def_en": "to tell someone another person's name or give basic information about something"
+      },
+      "phrase": {
+        "en": "introduce yourself",
+        "vi": "tự giới thiệu bản thân"
+      },
+      "examples": [
+        {
+          "en": "Let me introduce my colleague.",
+          "vi": "Để tôi giới thiệu đồng nghiệp của mình."
+        },
+        {
+          "en": "Please introduce yourself to the group.",
+          "vi": "Hãy tự giới thiệu với cả nhóm."
+        }
+      ],
+      "distractors": [
+        "hide",
+        "remove",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "introduce",
+      "topics": [
+        "p2-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-jacket",
+      "word": "jacket",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-27",
+      "sense": {
+        "vi": "áo khoác",
+        "def_en": "a short coat worn on the upper part of the body"
+      },
+      "phrase": {
+        "en": "wear a jacket",
+        "vi": "mặc áo khoác"
+      },
+      "examples": [
+        {
+          "en": "Take your jacket; it's cold outside.",
+          "vi": "Mang áo khoác theo nhé; bên ngoài trời lạnh."
+        },
+        {
+          "en": "He bought a new jacket yesterday.",
+          "vi": "Hôm qua anh ấy mua một chiếc áo khoác mới."
+        }
+      ],
+      "distractors": [
+        "shirt",
+        "skirt",
+        "scarf"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "jacket",
+      "topics": [
+        "p2-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-jeans",
+      "word": "jeans",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-27",
+      "sense": {
+        "vi": "quần bò; quần jean",
+        "def_en": "trousers made from strong cotton cloth called denim"
+      },
+      "phrase": {
+        "en": "a pair of jeans",
+        "vi": "một chiếc quần jean"
+      },
+      "examples": [
+        {
+          "en": "I usually wear jeans at the weekend.",
+          "vi": "Tôi thường mặc quần jean vào cuối tuần."
+        },
+        {
+          "en": "These jeans are too long for me.",
+          "vi": "Chiếc quần jean này quá dài với tôi."
+        }
+      ],
+      "distractors": [
+        "shorts",
+        "socks",
+        "shoes"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "jeans",
+      "topics": [
+        "p2-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-job",
+      "word": "job",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-27",
+      "sense": {
+        "vi": "công việc; nghề nghiệp",
+        "def_en": "the work that someone does to earn money"
+      },
+      "phrase": {
+        "en": "look for a job",
+        "vi": "tìm việc"
+      },
+      "examples": [
+        {
+          "en": "She found a new job in the city.",
+          "vi": "Cô ấy tìm được công việc mới trong thành phố."
+        },
+        {
+          "en": "What's your job?",
+          "vi": "Bạn làm nghề gì?"
+        }
+      ],
+      "distractors": [
+        "hobby",
+        "holiday",
+        "game"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "job",
+      "topics": [
+        "p2-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-join",
+      "word": "join",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-27",
+      "sense": {
+        "vi": "tham gia; gia nhập",
+        "def_en": "to become a member of a group or take part in an activity"
+      },
+      "phrase": {
+        "en": "join a club",
+        "vi": "tham gia một câu lạc bộ"
+      },
+      "examples": [
+        {
+          "en": "Would you like to join our team?",
+          "vi": "Bạn có muốn tham gia đội của chúng tôi không?"
+        },
+        {
+          "en": "I joined a local running club.",
+          "vi": "Tôi đã tham gia một câu lạc bộ chạy bộ địa phương."
+        }
+      ],
+      "distractors": [
+        "leave",
+        "avoid",
+        "refuse"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "join",
+      "topics": [
+        "p2-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-journey",
+      "word": "journey",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-27",
+      "sense": {
+        "vi": "chuyến đi; hành trình",
+        "def_en": "the act of travelling from one place to another"
+      },
+      "phrase": {
+        "en": "a long journey",
+        "vi": "một chuyến đi dài"
+      },
+      "examples": [
+        {
+          "en": "The journey takes about two hours.",
+          "vi": "Chuyến đi mất khoảng hai tiếng."
+        },
+        {
+          "en": "Have a safe journey home.",
+          "vi": "Chúc bạn về nhà an toàn."
+        }
+      ],
+      "distractors": [
+        "meeting",
+        "lesson",
+        "party"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "journey",
+      "topics": [
+        "p2-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-juice",
+      "word": "juice",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-27",
+      "sense": {
+        "vi": "nước ép",
+        "def_en": "the liquid from fruit or vegetables"
+      },
+      "phrase": {
+        "en": "a glass of juice",
+        "vi": "một ly nước ép"
+      },
+      "examples": [
+        {
+          "en": "Would you like a glass of orange juice?",
+          "vi": "Bạn có muốn một ly nước cam không?"
+        },
+        {
+          "en": "This juice is made from fresh fruit.",
+          "vi": "Nước ép này được làm từ trái cây tươi."
+        }
+      ],
+      "distractors": [
+        "water",
+        "coffee",
+        "soup"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "juice",
+      "topics": [
+        "p2-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

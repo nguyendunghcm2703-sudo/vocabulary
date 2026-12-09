@@ -1,0 +1,856 @@
+{
+  "pack": {
+    "id": "p4-12",
+    "dot": 4,
+    "title_vi": "Khám phá, trải nghiệm và đời sống",
+    "title_en": "Exploration, Experience & Everyday Life",
+    "words": [
+      "w-exchange",
+      "w-excitement",
+      "w-exhibition",
+      "w-expand",
+      "w-expected",
+      "w-expedition",
+      "w-experienced",
+      "w-explore",
+      "w-export",
+      "w-fairly",
+      "w-familiar",
+      "w-fancy",
+      "w-fascinating",
+      "w-fashionable",
+      "w-fasten",
+      "w-favour",
+      "w-fence",
+      "w-file",
+      "w-financial",
+      "w-fitness"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-exchange",
+      "word": "exchange",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-12",
+      "sense": {
+        "vi": "sự trao đổi; việc đổi",
+        "def_en": "the act of giving something and receiving something else"
+      },
+      "phrase": {
+        "en": "an exchange of ideas",
+        "vi": "một sự trao đổi ý tưởng"
+      },
+      "examples": [
+        {
+          "en": "We had a useful exchange of ideas during the meeting.",
+          "vi": "Chúng tôi đã có một cuộc trao đổi ý tưởng hữu ích trong buổi họp."
+        },
+        {
+          "en": "You can exchange this shirt for a larger size.",
+          "vi": "Bạn có thể đổi chiếc áo này lấy cỡ lớn hơn."
+        },
+        {
+          "en": "We exchanged phone numbers after the meeting.",
+          "vi": "Chúng tôi trao đổi số điện thoại sau cuộc họp."
+        }
+      ],
+      "distractors": [
+        "argument",
+        "journey",
+        "silence"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "exchange",
+      "topics": [
+        "p4-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-excitement",
+      "word": "excitement",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-12",
+      "sense": {
+        "vi": "sự hào hứng; phấn khích",
+        "def_en": "a feeling of being very happy and interested about something"
+      },
+      "phrase": {
+        "en": "with great excitement",
+        "vi": "với sự hào hứng lớn"
+      },
+      "examples": [
+        {
+          "en": "The children waited with excitement for the school trip.",
+          "vi": "Các em nhỏ háo hức chờ chuyến đi của trường."
+        },
+        {
+          "en": "There was a lot of excitement when the team arrived.",
+          "vi": "Mọi người rất phấn khích khi đội đến."
+        }
+      ],
+      "distractors": [
+        "boredom",
+        "disappointment",
+        "worry"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "excitement",
+      "topics": [
+        "p4-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-exhibition",
+      "word": "exhibition",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-12",
+      "sense": {
+        "vi": "cuộc triển lãm",
+        "def_en": "an event where objects or works of art are shown to the public"
+      },
+      "phrase": {
+        "en": "an art exhibition",
+        "vi": "một cuộc triển lãm nghệ thuật"
+      },
+      "examples": [
+        {
+          "en": "Our class visited an exhibition of modern paintings.",
+          "vi": "Lớp chúng tôi đã tham quan một cuộc triển lãm tranh hiện đại."
+        },
+        {
+          "en": "The exhibition is open to visitors until Friday.",
+          "vi": "Triển lãm mở cửa đón khách đến hết thứ Sáu."
+        }
+      ],
+      "distractors": [
+        "competition",
+        "lecture",
+        "appointment"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "exhibition",
+      "topics": [
+        "p4-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-expand",
+      "word": "expand",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-12",
+      "sense": {
+        "vi": "mở rộng; phát triển",
+        "def_en": "to become larger or make something larger"
+      },
+      "phrase": {
+        "en": "expand a business",
+        "vi": "mở rộng một doanh nghiệp"
+      },
+      "examples": [
+        {
+          "en": "The company plans to expand its services next year.",
+          "vi": "Công ty dự định mở rộng các dịch vụ vào năm tới."
+        },
+        {
+          "en": "You can expand the paragraph by adding an example.",
+          "vi": "Bạn có thể phát triển đoạn văn bằng cách thêm một ví dụ."
+        }
+      ],
+      "distractors": [
+        "reduce",
+        "hide",
+        "repair"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "expand",
+      "topics": [
+        "p4-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-expected",
+      "word": "expected",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-12",
+      "sense": {
+        "vi": "được mong đợi; theo dự kiến",
+        "def_en": "thought likely to happen or arrive"
+      },
+      "phrase": {
+        "en": "the expected result",
+        "vi": "kết quả được mong đợi"
+      },
+      "examples": [
+        {
+          "en": "The bus arrived later than the expected time.",
+          "vi": "Xe buýt đến muộn hơn thời gian dự kiến."
+        },
+        {
+          "en": "Her answer was different from what we expected.",
+          "vi": "Câu trả lời của cô ấy khác với điều chúng tôi mong đợi."
+        }
+      ],
+      "distractors": [
+        "surprising",
+        "impossible",
+        "unusual"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "expected",
+      "topics": [
+        "p4-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-expedition",
+      "word": "expedition",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-12",
+      "sense": {
+        "vi": "chuyến thám hiểm; chuyến đi có mục đích",
+        "def_en": "an organized journey made for a particular purpose"
+      },
+      "phrase": {
+        "en": "a scientific expedition",
+        "vi": "một chuyến thám hiểm khoa học"
+      },
+      "examples": [
+        {
+          "en": "The team prepared carefully for their expedition to the mountains.",
+          "vi": "Nhóm đã chuẩn bị kỹ cho chuyến thám hiểm vùng núi."
+        },
+        {
+          "en": "He wrote a book about an expedition across the desert.",
+          "vi": "Anh ấy viết một cuốn sách về chuyến thám hiểm băng qua sa mạc."
+        }
+      ],
+      "distractors": [
+        "holiday",
+        "commute",
+        "ceremony"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "expedition",
+      "topics": [
+        "p4-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-experienced",
+      "word": "experienced",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-12",
+      "sense": {
+        "vi": "có kinh nghiệm",
+        "def_en": "having knowledge or skill from doing something for a long time"
+      },
+      "phrase": {
+        "en": "an experienced teacher",
+        "vi": "một giáo viên giàu kinh nghiệm"
+      },
+      "examples": [
+        {
+          "en": "We asked an experienced guide to lead the group.",
+          "vi": "Chúng tôi nhờ một hướng dẫn viên giàu kinh nghiệm dẫn đoàn."
+        },
+        {
+          "en": "Experienced workers can often solve problems quickly.",
+          "vi": "Những nhân viên có kinh nghiệm thường có thể giải quyết vấn đề nhanh chóng."
+        }
+      ],
+      "distractors": [
+        "careless",
+        "new",
+        "uncertain"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "experienced",
+      "topics": [
+        "p4-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-explore",
+      "word": "explore",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-12",
+      "sense": {
+        "vi": "khám phá; tìm hiểu",
+        "def_en": "to travel around a place or examine something to learn more about it"
+      },
+      "phrase": {
+        "en": "explore the city",
+        "vi": "khám phá thành phố"
+      },
+      "examples": [
+        {
+          "en": "We spent the afternoon exploring the old part of the city.",
+          "vi": "Chúng tôi dành cả buổi chiều khám phá khu phố cổ."
+        },
+        {
+          "en": "The course helps students explore different career options.",
+          "vi": "Khóa học giúp học viên tìm hiểu những lựa chọn nghề nghiệp khác nhau."
+        }
+      ],
+      "distractors": [
+        "ignore",
+        "avoid",
+        "copy"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "explore",
+      "topics": [
+        "p4-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-export",
+      "word": "export",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-12",
+      "sense": {
+        "vi": "xuất khẩu",
+        "def_en": "to sell goods or services to another country"
+      },
+      "phrase": {
+        "en": "export products",
+        "vi": "xuất khẩu sản phẩm"
+      },
+      "examples": [
+        {
+          "en": "The country exports coffee to many parts of the world.",
+          "vi": "Quốc gia này xuất khẩu cà phê đến nhiều nơi trên thế giới."
+        },
+        {
+          "en": "The company hopes to export its products next year.",
+          "vi": "Công ty hy vọng sẽ xuất khẩu sản phẩm vào năm tới."
+        },
+        {
+          "en": "The country exports coffee to many markets.",
+          "vi": "Quốc gia này xuất khẩu cà phê sang nhiều thị trường."
+        }
+      ],
+      "distractors": [
+        "borrow",
+        "import",
+        "store"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "export",
+      "topics": [
+        "p4-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fairly",
+      "word": "fairly",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-12",
+      "sense": {
+        "vi": "khá; tương đối",
+        "def_en": "to some degree, but not extremely"
+      },
+      "phrase": {
+        "en": "fairly easy",
+        "vi": "khá dễ"
+      },
+      "examples": [
+        {
+          "en": "The instructions were fairly easy to understand.",
+          "vi": "Những hướng dẫn khá dễ hiểu."
+        },
+        {
+          "en": "It was a fairly quiet evening at home.",
+          "vi": "Đó là một buổi tối khá yên tĩnh ở nhà."
+        }
+      ],
+      "distractors": [
+        "completely",
+        "rarely",
+        "suddenly"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fairly",
+      "topics": [
+        "p4-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-familiar",
+      "word": "familiar",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-12",
+      "sense": {
+        "vi": "quen thuộc; thân thuộc",
+        "def_en": "known to you because you have seen or experienced it before"
+      },
+      "phrase": {
+        "en": "a familiar face",
+        "vi": "một gương mặt quen thuộc"
+      },
+      "examples": [
+        {
+          "en": "Her voice sounded familiar, but I could not remember her name.",
+          "vi": "Giọng cô ấy nghe quen thuộc, nhưng tôi không thể nhớ tên cô ấy."
+        },
+        {
+          "en": "This street looks familiar to me.",
+          "vi": "Con phố này trông khá quen thuộc với tôi."
+        }
+      ],
+      "distractors": [
+        "strange",
+        "distant",
+        "complicated"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "familiar",
+      "topics": [
+        "p4-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fancy",
+      "word": "fancy",
+      "pos": "v./adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-12",
+      "sense": {
+        "vi": "muốn; thích",
+        "def_en": "to want or feel like having or doing something"
+      },
+      "phrase": {
+        "en": "fancy a cup of tea",
+        "vi": "muốn uống một tách trà"
+      },
+      "examples": [
+        {
+          "en": "Do you fancy going for a walk after dinner?",
+          "vi": "Bạn có muốn đi dạo sau bữa tối không?"
+        },
+        {
+          "en": "I don't fancy eating out tonight.",
+          "vi": "Tối nay tôi không muốn đi ăn ngoài."
+        },
+        {
+          "en": "They stayed in a fancy hotel near the beach.",
+          "vi": "Họ ở trong một khách sạn sang trọng gần bãi biển."
+        }
+      ],
+      "distractors": [
+        "refuse",
+        "need",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fancy",
+      "topics": [
+        "p4-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fascinating",
+      "word": "fascinating",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-12",
+      "sense": {
+        "vi": "rất thú vị; hấp dẫn",
+        "def_en": "extremely interesting and making you want to know more"
+      },
+      "phrase": {
+        "en": "a fascinating story",
+        "vi": "một câu chuyện rất hấp dẫn"
+      },
+      "examples": [
+        {
+          "en": "She told us a fascinating story about life at sea.",
+          "vi": "Cô ấy kể cho chúng tôi một câu chuyện rất thú vị về cuộc sống trên biển."
+        },
+        {
+          "en": "I find the history of this town fascinating.",
+          "vi": "Tôi thấy lịch sử của thị trấn này rất hấp dẫn."
+        }
+      ],
+      "distractors": [
+        "boring",
+        "simple",
+        "ordinary"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fascinating",
+      "topics": [
+        "p4-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fashionable",
+      "word": "fashionable",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-12",
+      "sense": {
+        "vi": "hợp thời trang; thịnh hành",
+        "def_en": "popular at a particular time because it is considered stylish"
+      },
+      "phrase": {
+        "en": "a fashionable design",
+        "vi": "một thiết kế hợp thời trang"
+      },
+      "examples": [
+        {
+          "en": "That style of jacket is fashionable this season.",
+          "vi": "Kiểu áo khoác đó đang thịnh hành trong mùa này."
+        },
+        {
+          "en": "The café is in a fashionable part of town.",
+          "vi": "Quán cà phê nằm ở một khu vực sành điệu của thị trấn."
+        }
+      ],
+      "distractors": [
+        "outdated",
+        "formal",
+        "cheap"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fashionable",
+      "topics": [
+        "p4-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fasten",
+      "word": "fasten",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-12",
+      "sense": {
+        "vi": "buộc; cài; thắt chặt",
+        "def_en": "to close or join something securely"
+      },
+      "phrase": {
+        "en": "fasten your seat belt",
+        "vi": "thắt dây an toàn"
+      },
+      "examples": [
+        {
+          "en": "Please fasten your seat belt before the bus moves.",
+          "vi": "Vui lòng thắt dây an toàn trước khi xe buýt chạy."
+        },
+        {
+          "en": "She used a clip to fasten the papers together.",
+          "vi": "Cô ấy dùng một chiếc kẹp để ghim các tờ giấy lại với nhau."
+        }
+      ],
+      "distractors": [
+        "loosen",
+        "remove",
+        "fold"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fasten",
+      "topics": [
+        "p4-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-favour",
+      "word": "favour",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-12",
+      "sense": {
+        "vi": "sự giúp đỡ; việc tốt",
+        "def_en": "an act of kindness or help that you do for someone"
+      },
+      "phrase": {
+        "en": "do someone a favour",
+        "vi": "giúp ai một việc"
+      },
+      "examples": [
+        {
+          "en": "Could you do me a favour and check this message?",
+          "vi": "Bạn có thể giúp tôi một việc là kiểm tra tin nhắn này không?"
+        },
+        {
+          "en": "He asked his neighbour for a small favour.",
+          "vi": "Anh ấy nhờ người hàng xóm giúp một việc nhỏ."
+        },
+        {
+          "en": "Could you favour me with an answer?",
+          "vi": "Bạn có thể vui lòng trả lời tôi không?"
+        }
+      ],
+      "distractors": [
+        "promise",
+        "complaint",
+        "mistake"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "favour",
+      "topics": [
+        "p4-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fence",
+      "word": "fence",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-12",
+      "sense": {
+        "vi": "hàng rào",
+        "def_en": "a structure around an area of land to separate or protect it"
+      },
+      "phrase": {
+        "en": "a wooden fence",
+        "vi": "một hàng rào gỗ"
+      },
+      "examples": [
+        {
+          "en": "They painted the fence around the garden.",
+          "vi": "Họ sơn hàng rào xung quanh khu vườn."
+        },
+        {
+          "en": "A small gate was built into the fence.",
+          "vi": "Một cánh cổng nhỏ được làm ngay trên hàng rào."
+        }
+      ],
+      "distractors": [
+        "roof",
+        "path",
+        "wallpaper"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fence",
+      "topics": [
+        "p4-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-file",
+      "word": "file",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-12",
+      "sense": {
+        "vi": "tệp; hồ sơ",
+        "def_en": "a collection of information stored together on a computer or in a folder"
+      },
+      "phrase": {
+        "en": "a computer file",
+        "vi": "một tệp máy tính"
+      },
+      "examples": [
+        {
+          "en": "Please save the file before you close the program.",
+          "vi": "Vui lòng lưu tệp trước khi đóng chương trình."
+        },
+        {
+          "en": "I keep each student's work in a separate file.",
+          "vi": "Tôi lưu bài làm của mỗi học sinh trong một hồ sơ riêng."
+        },
+        {
+          "en": "Please file these documents by date.",
+          "vi": "Vui lòng sắp xếp những tài liệu này theo ngày."
+        }
+      ],
+      "distractors": [
+        "screen",
+        "keyboard",
+        "website"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "file",
+      "topics": [
+        "p4-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-financial",
+      "word": "financial",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-12",
+      "sense": {
+        "vi": "thuộc về tài chính",
+        "def_en": "connected with money or the management of money"
+      },
+      "phrase": {
+        "en": "financial support",
+        "vi": "sự hỗ trợ tài chính"
+      },
+      "examples": [
+        {
+          "en": "The school received financial support from local businesses.",
+          "vi": "Trường nhận được hỗ trợ tài chính từ các doanh nghiệp địa phương."
+        },
+        {
+          "en": "They discussed the company's financial plans.",
+          "vi": "Họ thảo luận về các kế hoạch tài chính của công ty."
+        }
+      ],
+      "distractors": [
+        "medical",
+        "cultural",
+        "physical"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "financial",
+      "topics": [
+        "p4-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fitness",
+      "word": "fitness",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-12",
+      "sense": {
+        "vi": "thể lực; tình trạng khỏe mạnh",
+        "def_en": "the state of being healthy and strong enough to do physical activity"
+      },
+      "phrase": {
+        "en": "physical fitness",
+        "vi": "thể lực"
+      },
+      "examples": [
+        {
+          "en": "Walking every day can improve your fitness.",
+          "vi": "Đi bộ mỗi ngày có thể cải thiện thể lực của bạn."
+        },
+        {
+          "en": "The sports centre offers classes for all levels of fitness.",
+          "vi": "Trung tâm thể thao có các lớp học dành cho mọi mức thể lực."
+        }
+      ],
+      "distractors": [
+        "illness",
+        "weakness",
+        "height"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fitness",
+      "topics": [
+        "p4-12"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

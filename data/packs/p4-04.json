@@ -1,0 +1,868 @@
+{
+  "pack": {
+    "id": "p4-04",
+    "dot": 4,
+    "title_vi": "Niềm tin và cuộc sống",
+    "title_en": "Beliefs & everyday life",
+    "words": [
+      "w-beauty",
+      "w-bee",
+      "w-belief",
+      "w-bell",
+      "w-bend",
+      "w-bite",
+      "w-block",
+      "w-bomb",
+      "w-border",
+      "w-bother",
+      "w-branch",
+      "w-brand",
+      "w-brave",
+      "w-breathe",
+      "w-breathing",
+      "w-bride",
+      "w-bubble",
+      "w-bury",
+      "w-calm",
+      "w-campaign"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-beauty",
+      "word": "beauty",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-04",
+      "sense": {
+        "vi": "vẻ đẹp; điều đẹp đẽ",
+        "def_en": "the quality of being attractive or giving pleasure"
+      },
+      "phrase": {
+        "en": "natural beauty",
+        "vi": "vẻ đẹp tự nhiên"
+      },
+      "examples": [
+        {
+          "en": "The beauty of the mountains surprised us.",
+          "vi": "Vẻ đẹp của những ngọn núi khiến chúng tôi ngạc nhiên."
+        },
+        {
+          "en": "She finds beauty in everyday things.",
+          "vi": "Cô ấy tìm thấy vẻ đẹp trong những điều bình dị hằng ngày."
+        }
+      ],
+      "distractors": [
+        "danger",
+        "noise",
+        "weight"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "beauty",
+      "topics": [
+        "p4-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bee",
+      "word": "bee",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-04",
+      "sense": {
+        "vi": "con ong",
+        "def_en": "a small flying insect that collects nectar and can make honey"
+      },
+      "phrase": {
+        "en": "a bee sting",
+        "vi": "vết ong đốt"
+      },
+      "examples": [
+        {
+          "en": "A bee landed on the flower.",
+          "vi": "Một con ong đậu trên bông hoa."
+        },
+        {
+          "en": "Bees help many plants grow by carrying pollen.",
+          "vi": "Ong giúp nhiều loài cây phát triển bằng cách mang phấn hoa."
+        }
+      ],
+      "distractors": [
+        "butterfly",
+        "spider",
+        "beetle"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "bee",
+      "topics": [
+        "p4-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-belief",
+      "word": "belief",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-04",
+      "sense": {
+        "vi": "niềm tin; sự tin tưởng",
+        "def_en": "a feeling that something is true or that something exists"
+      },
+      "phrase": {
+        "en": "strong belief",
+        "vi": "niềm tin mạnh mẽ"
+      },
+      "examples": [
+        {
+          "en": "Her belief in herself grew over time.",
+          "vi": "Niềm tin vào bản thân của cô ấy lớn dần theo thời gian."
+        },
+        {
+          "en": "Different cultures have different beliefs.",
+          "vi": "Các nền văn hóa khác nhau có những niềm tin khác nhau."
+        }
+      ],
+      "distractors": [
+        "decision",
+        "habit",
+        "promise"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "belief",
+      "topics": [
+        "p4-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bell",
+      "word": "bell",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-04",
+      "sense": {
+        "vi": "chuông",
+        "def_en": "a hollow metal object that makes a ringing sound when struck"
+      },
+      "phrase": {
+        "en": "ring a bell",
+        "vi": "rung chuông"
+      },
+      "examples": [
+        {
+          "en": "The school bell rang at noon.",
+          "vi": "Chuông trường reo vào buổi trưa."
+        },
+        {
+          "en": "I heard the doorbell while I was cooking.",
+          "vi": "Tôi nghe tiếng chuông cửa khi đang nấu ăn."
+        }
+      ],
+      "distractors": [
+        "whistle",
+        "engine",
+        "drum"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "bell",
+      "topics": [
+        "p4-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bend",
+      "word": "bend",
+      "pos": "v./n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-04",
+      "sense": {
+        "vi": "uốn cong; cúi xuống",
+        "def_en": "to make something curved or move your body forwards or downwards"
+      },
+      "phrase": {
+        "en": "bend your knees",
+        "vi": "khuỵu đầu gối"
+      },
+      "examples": [
+        {
+          "en": "Bend your knees when you lift the box.",
+          "vi": "Hãy khuỵu đầu gối khi nâng chiếc hộp."
+        },
+        {
+          "en": "The road bends to the left after the bridge.",
+          "vi": "Con đường uốn cong sang trái sau cây cầu."
+        },
+        {
+          "en": "There is a sharp bend in the road.",
+          "vi": "Có một khúc cua gấp trên con đường."
+        }
+      ],
+      "distractors": [
+        "stretch",
+        "shake",
+        "climb"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "bend",
+      "topics": [
+        "p4-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bite",
+      "word": "bite",
+      "pos": "v./n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-04",
+      "sense": {
+        "vi": "cắn",
+        "def_en": "to use your teeth to cut or hold something"
+      },
+      "phrase": {
+        "en": "bite into an apple",
+        "vi": "cắn một quả táo"
+      },
+      "examples": [
+        {
+          "en": "Be careful not to bite your tongue.",
+          "vi": "Hãy cẩn thận đừng cắn vào lưỡi."
+        },
+        {
+          "en": "The puppy tried to bite my shoe.",
+          "vi": "Chú chó con cố cắn chiếc giày của tôi."
+        },
+        {
+          "en": "The dog gave the toy a gentle bite.",
+          "vi": "Con chó cắn nhẹ món đồ chơi."
+        }
+      ],
+      "distractors": [
+        "chew",
+        "swallow",
+        "lick"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "bite",
+      "topics": [
+        "p4-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-block",
+      "word": "block",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-04",
+      "sense": {
+        "vi": "khối; dãy nhà; vật cản",
+        "def_en": "a solid piece of material, or a group of buildings between streets"
+      },
+      "phrase": {
+        "en": "a block of flats",
+        "vi": "một tòa nhà chung cư"
+      },
+      "examples": [
+        {
+          "en": "Our office is one block from the station.",
+          "vi": "Văn phòng chúng tôi cách nhà ga một dãy phố."
+        },
+        {
+          "en": "A large block of ice floated in the water.",
+          "vi": "Một khối băng lớn nổi trên mặt nước."
+        },
+        {
+          "en": "A fallen tree blocked the road.",
+          "vi": "Một cái cây đổ chắn ngang con đường."
+        }
+      ],
+      "distractors": [
+        "corner",
+        "village",
+        "bridge"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "block",
+      "topics": [
+        "p4-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bomb",
+      "word": "bomb",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-04",
+      "sense": {
+        "vi": "bom; thiết bị nổ",
+        "def_en": "an explosive weapon"
+      },
+      "phrase": {
+        "en": "a bomb threat",
+        "vi": "lời đe dọa đánh bom"
+      },
+      "examples": [
+        {
+          "en": "The airport was closed after a bomb threat.",
+          "vi": "Sân bay đã đóng cửa sau một lời đe dọa đánh bom."
+        },
+        {
+          "en": "The history book describes how the city recovered after the bombing.",
+          "vi": "Cuốn sách lịch sử mô tả thành phố phục hồi như thế nào sau vụ ném bom."
+        },
+        {
+          "en": "The film was a box-office bomb.",
+          "vi": "Bộ phim thất bại về doanh thu phòng vé."
+        }
+      ],
+      "distractors": [
+        "helmet",
+        "shield",
+        "engine"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "bomb",
+      "topics": [
+        "p4-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-border",
+      "word": "border",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-04",
+      "sense": {
+        "vi": "biên giới; ranh giới",
+        "def_en": "the official line that separates one country or area from another"
+      },
+      "phrase": {
+        "en": "cross the border",
+        "vi": "qua biên giới"
+      },
+      "examples": [
+        {
+          "en": "We crossed the border by train.",
+          "vi": "Chúng tôi qua biên giới bằng tàu hỏa."
+        },
+        {
+          "en": "A river forms the border between the two regions.",
+          "vi": "Một con sông tạo thành ranh giới giữa hai vùng."
+        },
+        {
+          "en": "The two countries share a long border.",
+          "vi": "Hai quốc gia có chung đường biên giới dài."
+        }
+      ],
+      "distractors": [
+        "centre",
+        "coast",
+        "surface"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "border",
+      "topics": [
+        "p4-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bother",
+      "word": "bother",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-04",
+      "sense": {
+        "vi": "làm phiền; khiến bận tâm",
+        "def_en": "to annoy someone or make them feel worried"
+      },
+      "phrase": {
+        "en": "bother someone",
+        "vi": "làm phiền ai đó"
+      },
+      "examples": [
+        {
+          "en": "Sorry to bother you, but could I ask a question?",
+          "vi": "Xin lỗi đã làm phiền bạn, nhưng tôi có thể hỏi một câu không?"
+        },
+        {
+          "en": "It doesn't bother me if we have to wait.",
+          "vi": "Tôi không thấy phiền nếu chúng ta phải chờ."
+        }
+      ],
+      "distractors": [
+        "please",
+        "invite",
+        "protect"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "bother",
+      "topics": [
+        "p4-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-branch",
+      "word": "branch",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-04",
+      "sense": {
+        "vi": "cành cây; chi nhánh",
+        "def_en": "a part of a tree that grows out from its trunk, or a local office of an organization"
+      },
+      "phrase": {
+        "en": "a bank branch",
+        "vi": "chi nhánh ngân hàng"
+      },
+      "examples": [
+        {
+          "en": "There is a small bank branch near my house.",
+          "vi": "Có một chi nhánh ngân hàng nhỏ gần nhà tôi."
+        },
+        {
+          "en": "A bird was sitting on a branch.",
+          "vi": "Một con chim đang đậu trên cành cây."
+        }
+      ],
+      "distractors": [
+        "root",
+        "leaf",
+        "seed"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "branch",
+      "topics": [
+        "p4-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-brand",
+      "word": "brand",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-04",
+      "sense": {
+        "vi": "thương hiệu; nhãn hiệu",
+        "def_en": "the name of a product or company that makes it recognizable"
+      },
+      "phrase": {
+        "en": "a well-known brand",
+        "vi": "một thương hiệu nổi tiếng"
+      },
+      "examples": [
+        {
+          "en": "This brand is popular with young people.",
+          "vi": "Thương hiệu này phổ biến với giới trẻ."
+        },
+        {
+          "en": "I usually compare prices before choosing a brand.",
+          "vi": "Tôi thường so sánh giá trước khi chọn một thương hiệu."
+        },
+        {
+          "en": "The company is trying to brand itself as environmentally friendly.",
+          "vi": "Công ty đang xây dựng hình ảnh thương hiệu thân thiện với môi trường."
+        }
+      ],
+      "distractors": [
+        "customer",
+        "factory",
+        "package"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "brand",
+      "topics": [
+        "p4-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-brave",
+      "word": "brave",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-04",
+      "sense": {
+        "vi": "can đảm; dũng cảm",
+        "def_en": "showing courage when facing danger or a difficult situation"
+      },
+      "phrase": {
+        "en": "a brave decision",
+        "vi": "một quyết định can đảm"
+      },
+      "examples": [
+        {
+          "en": "It was brave of her to speak in front of everyone.",
+          "vi": "Cô ấy thật can đảm khi phát biểu trước mọi người."
+        },
+        {
+          "en": "The brave firefighter helped the family leave the building.",
+          "vi": "Người lính cứu hỏa dũng cảm đã giúp gia đình rời khỏi tòa nhà."
+        }
+      ],
+      "distractors": [
+        "afraid",
+        "careless",
+        "polite"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "brave",
+      "topics": [
+        "p4-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-breathe",
+      "word": "breathe",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-04",
+      "sense": {
+        "vi": "thở",
+        "def_en": "to take air into and out of your lungs"
+      },
+      "phrase": {
+        "en": "breathe deeply",
+        "vi": "hít thở sâu"
+      },
+      "examples": [
+        {
+          "en": "Take a moment to breathe slowly.",
+          "vi": "Hãy dành một chút thời gian để thở chậm."
+        },
+        {
+          "en": "It was difficult to breathe in the cold air.",
+          "vi": "Thật khó thở trong không khí lạnh."
+        }
+      ],
+      "distractors": [
+        "blink",
+        "swim",
+        "sweat"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "breathe",
+      "topics": [
+        "p4-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-breathing",
+      "word": "breathing",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-04",
+      "sense": {
+        "vi": "sự hô hấp; việc thở",
+        "def_en": "the process of taking air into and out of your lungs"
+      },
+      "phrase": {
+        "en": "steady breathing",
+        "vi": "nhịp thở đều"
+      },
+      "examples": [
+        {
+          "en": "Slow breathing can help you feel calmer.",
+          "vi": "Thở chậm có thể giúp bạn cảm thấy bình tĩnh hơn."
+        },
+        {
+          "en": "The doctor checked his breathing.",
+          "vi": "Bác sĩ kiểm tra nhịp thở của anh ấy."
+        }
+      ],
+      "distractors": [
+        "hearing",
+        "movement",
+        "sleeping"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "breathing",
+      "topics": [
+        "p4-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bride",
+      "word": "bride",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-04",
+      "sense": {
+        "vi": "cô dâu",
+        "def_en": "a woman on her wedding day or shortly before or after it"
+      },
+      "phrase": {
+        "en": "the bride and groom",
+        "vi": "cô dâu và chú rể"
+      },
+      "examples": [
+        {
+          "en": "The bride wore a simple white dress.",
+          "vi": "Cô dâu mặc một chiếc váy trắng giản dị."
+        },
+        {
+          "en": "Everyone waited for the bride to arrive.",
+          "vi": "Mọi người chờ cô dâu đến."
+        }
+      ],
+      "distractors": [
+        "guest",
+        "neighbour",
+        "relative"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "bride",
+      "topics": [
+        "p4-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bubble",
+      "word": "bubble",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-04",
+      "sense": {
+        "vi": "bong bóng; bọt khí",
+        "def_en": "a small ball of air or gas inside a liquid or a thin layer of liquid"
+      },
+      "phrase": {
+        "en": "soap bubbles",
+        "vi": "bong bóng xà phòng"
+      },
+      "examples": [
+        {
+          "en": "The children blew bubbles in the garden.",
+          "vi": "Bọn trẻ thổi bong bóng trong vườn."
+        },
+        {
+          "en": "A bubble appeared on the surface of the soup.",
+          "vi": "Một bọt khí xuất hiện trên bề mặt món súp."
+        }
+      ],
+      "distractors": [
+        "shadow",
+        "spot",
+        "drop"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "bubble",
+      "topics": [
+        "p4-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bury",
+      "word": "bury",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-04",
+      "sense": {
+        "vi": "chôn; vùi lấp",
+        "def_en": "to put something into the ground and cover it with earth"
+      },
+      "phrase": {
+        "en": "bury a treasure",
+        "vi": "chôn giấu kho báu"
+      },
+      "examples": [
+        {
+          "en": "They buried the old box in the garden.",
+          "vi": "Họ chôn chiếc hộp cũ trong vườn."
+        },
+        {
+          "en": "The dog tried to bury its bone in the sand.",
+          "vi": "Con chó cố vùi khúc xương xuống cát."
+        }
+      ],
+      "distractors": [
+        "discover",
+        "collect",
+        "repair"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "bury",
+      "topics": [
+        "p4-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-calm",
+      "word": "calm",
+      "pos": "adj./v./n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-04",
+      "sense": {
+        "vi": "bình tĩnh; yên tĩnh",
+        "def_en": "not excited, nervous, or disturbed"
+      },
+      "phrase": {
+        "en": "stay calm",
+        "vi": "giữ bình tĩnh"
+      },
+      "examples": [
+        {
+          "en": "Try to stay calm during the interview.",
+          "vi": "Cố gắng giữ bình tĩnh trong buổi phỏng vấn."
+        },
+        {
+          "en": "The sea was calm early this morning.",
+          "vi": "Biển yên ả vào sáng sớm nay."
+        },
+        {
+          "en": "She tried to calm the children.",
+          "vi": "Cô ấy cố trấn an bọn trẻ."
+        }
+      ],
+      "distractors": [
+        "angry",
+        "nervous",
+        "noisy"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "calm",
+      "topics": [
+        "p4-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-campaign",
+      "word": "campaign",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-04",
+      "sense": {
+        "vi": "chiến dịch; đợt vận động",
+        "def_en": "a planned series of activities intended to achieve a particular result"
+      },
+      "phrase": {
+        "en": "an advertising campaign",
+        "vi": "chiến dịch quảng cáo"
+      },
+      "examples": [
+        {
+          "en": "The school started a campaign to reduce plastic waste.",
+          "vi": "Trường bắt đầu một chiến dịch giảm rác thải nhựa."
+        },
+        {
+          "en": "The company launched a campaign for its new service.",
+          "vi": "Công ty phát động chiến dịch cho dịch vụ mới."
+        },
+        {
+          "en": "They campaigned for cleaner beaches.",
+          "vi": "Họ vận động để có những bãi biển sạch hơn."
+        }
+      ],
+      "distractors": [
+        "holiday",
+        "lecture",
+        "journey"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "campaign",
+      "topics": [
+        "p4-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

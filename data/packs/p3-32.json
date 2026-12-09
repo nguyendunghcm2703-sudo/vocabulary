@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-32",
+    "dot": 3,
+    "title_vi": "Giao tiếp và thế giới xung quanh",
+    "title_en": "Communication & The World Around Us",
+    "words": [
+      "w-neck",
+      "w-neither",
+      "w-nervous",
+      "w-network",
+      "w-noise",
+      "w-noisy",
+      "w-none",
+      "w-normal",
+      "w-normally",
+      "w-notice",
+      "w-novel",
+      "w-nowhere",
+      "w-nut",
+      "w-ocean",
+      "w-offer",
+      "w-officer",
+      "w-oil",
+      "w-onto",
+      "w-opportunity",
+      "w-option"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-neck",
+      "word": "neck",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-32",
+      "sense": {
+        "vi": "cổ; phần nối đầu với thân",
+        "def_en": "the part of the body that connects the head to the rest of the body"
+      },
+      "phrase": {
+        "en": "around your neck",
+        "vi": "quanh cổ bạn"
+      },
+      "examples": [
+        {
+          "en": "He wore a warm scarf around his neck.",
+          "vi": "Anh ấy quàng một chiếc khăn ấm quanh cổ."
+        },
+        {
+          "en": "He stretched his neck after sitting at the computer.",
+          "vi": "Anh ấy vươn cổ sau khi ngồi trước máy tính."
+        }
+      ],
+      "distractors": [
+        "shoulder",
+        "knee",
+        "wrist"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "neck",
+      "topics": [
+        "p3-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-neither",
+      "word": "neither",
+      "pos": "det./pron./adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-32",
+      "sense": {
+        "vi": "không cái nào trong hai; không người nào trong hai",
+        "def_en": "not one and not the other of two people or things"
+      },
+      "phrase": {
+        "en": "neither answer",
+        "vi": "cả hai câu trả lời đều không"
+      },
+      "examples": [
+        {
+          "en": "Neither answer is correct.",
+          "vi": "Cả hai câu trả lời đều không đúng."
+        },
+        {
+          "en": "Neither student was late.",
+          "vi": "Không học sinh nào trong hai em đến muộn."
+        }
+      ],
+      "distractors": [
+        "both",
+        "either",
+        "each"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "neither",
+      "topics": [
+        "p3-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-nervous",
+      "word": "nervous",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-32",
+      "sense": {
+        "vi": "lo lắng; hồi hộp",
+        "def_en": "worried or slightly afraid about something that may happen"
+      },
+      "phrase": {
+        "en": "feel nervous",
+        "vi": "cảm thấy hồi hộp"
+      },
+      "examples": [
+        {
+          "en": "I always feel nervous before an interview.",
+          "vi": "Tôi luôn cảm thấy hồi hộp trước một buổi phỏng vấn."
+        },
+        {
+          "en": "She was nervous about speaking in public.",
+          "vi": "Cô ấy lo lắng về việc nói trước đám đông."
+        }
+      ],
+      "distractors": [
+        "calm",
+        "confident",
+        "relaxed"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "nervous",
+      "topics": [
+        "p3-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-network",
+      "word": "network",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-32",
+      "sense": {
+        "vi": "mạng lưới; hệ thống kết nối",
+        "def_en": "a group of connected people, computers, or organizations"
+      },
+      "phrase": {
+        "en": "a computer network",
+        "vi": "mạng máy tính"
+      },
+      "examples": [
+        {
+          "en": "The school has a fast computer network.",
+          "vi": "Trường có một mạng máy tính tốc độ cao."
+        },
+        {
+          "en": "He has a large network of professional contacts.",
+          "vi": "Anh ấy có mạng lưới quan hệ nghề nghiệp rộng."
+        }
+      ],
+      "distractors": [
+        "connection",
+        "system",
+        "web"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "network",
+      "topics": [
+        "p3-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-noise",
+      "word": "noise",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-32",
+      "sense": {
+        "vi": "tiếng ồn; âm thanh gây khó chịu",
+        "def_en": "a sound, especially one that is loud or unpleasant"
+      },
+      "phrase": {
+        "en": "make a noise",
+        "vi": "gây ra tiếng động"
+      },
+      "examples": [
+        {
+          "en": "The noise from the road kept me awake.",
+          "vi": "Tiếng ồn từ con đường khiến tôi không ngủ được."
+        },
+        {
+          "en": "I heard a strange noise outside.",
+          "vi": "Tôi nghe thấy một âm thanh lạ ở bên ngoài."
+        }
+      ],
+      "distractors": [
+        "silence",
+        "quiet",
+        "peace"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "noise",
+      "topics": [
+        "p3-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-noisy",
+      "word": "noisy",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-32",
+      "sense": {
+        "vi": "ồn ào; nhiều tiếng động",
+        "def_en": "full of loud or unpleasant sounds"
+      },
+      "phrase": {
+        "en": "a noisy street",
+        "vi": "con phố ồn ào"
+      },
+      "examples": [
+        {
+          "en": "The restaurant gets noisy at lunchtime.",
+          "vi": "Nhà hàng trở nên ồn ào vào giờ ăn trưa."
+        },
+        {
+          "en": "We moved to a quieter room because this one was noisy.",
+          "vi": "Chúng tôi chuyển sang phòng yên tĩnh hơn vì phòng này quá ồn."
+        }
+      ],
+      "distractors": [
+        "quiet",
+        "silent",
+        "peaceful"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "noisy",
+      "topics": [
+        "p3-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-none",
+      "word": "none",
+      "pos": "pron.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-32",
+      "sense": {
+        "vi": "không ai; không cái nào; không chút nào",
+        "def_en": "not any of a group of people or things"
+      },
+      "phrase": {
+        "en": "none of them",
+        "vi": "không ai trong số họ"
+      },
+      "examples": [
+        {
+          "en": "None of my friends live nearby.",
+          "vi": "Không người bạn nào của tôi sống gần đây."
+        },
+        {
+          "en": "I asked for biscuits, but there were none left.",
+          "vi": "Tôi hỏi xin bánh quy nhưng không còn chiếc nào."
+        }
+      ],
+      "distractors": [
+        "all",
+        "everyone",
+        "some"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "none",
+      "topics": [
+        "p3-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-normal",
+      "word": "normal",
+      "pos": "adj./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-32",
+      "sense": {
+        "vi": "bình thường; thông thường",
+        "def_en": "usual or expected in a particular situation"
+      },
+      "phrase": {
+        "en": "back to normal",
+        "vi": "trở lại trạng thái bình thường"
+      },
+      "examples": [
+        {
+          "en": "The weather is normal for this time of year.",
+          "vi": "Thời tiết bình thường đối với thời điểm này trong năm."
+        },
+        {
+          "en": "After a few days, things were back to normal.",
+          "vi": "Sau vài ngày, mọi thứ đã trở lại bình thường."
+        }
+      ],
+      "distractors": [
+        "strange",
+        "unusual",
+        "abnormal"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "normal",
+      "topics": [
+        "p3-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-normally",
+      "word": "normally",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-32",
+      "sense": {
+        "vi": "thông thường; thường lệ",
+        "def_en": "in the usual way or in most situations"
+      },
+      "phrase": {
+        "en": "normally open",
+        "vi": "thường mở cửa"
+      },
+      "examples": [
+        {
+          "en": "I normally walk to work.",
+          "vi": "Tôi thường đi bộ đến chỗ làm."
+        },
+        {
+          "en": "The shop is normally closed on Sundays.",
+          "vi": "Cửa hàng thường đóng cửa vào Chủ nhật."
+        }
+      ],
+      "distractors": [
+        "rarely",
+        "never",
+        "unusually"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "normally",
+      "topics": [
+        "p3-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-notice",
+      "word": "notice",
+      "pos": "v./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-32",
+      "sense": {
+        "vi": "nhận thấy; chú ý thấy",
+        "def_en": "to see or become aware of someone or something"
+      },
+      "phrase": {
+        "en": "put up a notice",
+        "vi": "treo một thông báo"
+      },
+      "examples": [
+        {
+          "en": "Did you notice the new sign outside?",
+          "vi": "Bạn có để ý tấm biển mới ở bên ngoài không?"
+        },
+        {
+          "en": "The school put up a notice about the meeting.",
+          "vi": "Nhà trường đã dán thông báo về cuộc họp."
+        }
+      ],
+      "distractors": [
+        "ignore",
+        "miss",
+        "overlook"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "notice",
+      "topics": [
+        "p3-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-novel",
+      "word": "novel",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-32",
+      "sense": {
+        "vi": "tiểu thuyết",
+        "def_en": "a long written story about imaginary people and events"
+      },
+      "phrase": {
+        "en": "read a novel",
+        "vi": "đọc tiểu thuyết"
+      },
+      "examples": [
+        {
+          "en": "She is reading a novel about a family in India.",
+          "vi": "Cô ấy đang đọc một cuốn tiểu thuyết về một gia đình ở Ấn Độ."
+        },
+        {
+          "en": "His first novel became very popular.",
+          "vi": "Cuốn tiểu thuyết đầu tay của anh ấy trở nên rất nổi tiếng."
+        }
+      ],
+      "distractors": [
+        "poem",
+        "dictionary",
+        "manual"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "novel",
+      "topics": [
+        "p3-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-nowhere",
+      "word": "nowhere",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-32",
+      "sense": {
+        "vi": "không nơi nào; chẳng đi đến đâu",
+        "def_en": "not in or to any place"
+      },
+      "phrase": {
+        "en": "go nowhere",
+        "vi": "không đi đâu cả"
+      },
+      "examples": [
+        {
+          "en": "There was nowhere to sit on the bus.",
+          "vi": "Không có chỗ nào để ngồi trên xe buýt."
+        },
+        {
+          "en": "We looked everywhere, but the keys were nowhere to be found.",
+          "vi": "Chúng tôi tìm khắp nơi nhưng không thấy chìa khóa đâu cả."
+        }
+      ],
+      "distractors": [
+        "everywhere",
+        "somewhere",
+        "anywhere"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "nowhere",
+      "topics": [
+        "p3-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-nut",
+      "word": "nut",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-32",
+      "sense": {
+        "vi": "hạt có vỏ cứng; quả hạch",
+        "def_en": "a small hard-shelled fruit that can be eaten"
+      },
+      "phrase": {
+        "en": "a packet of nuts",
+        "vi": "một gói hạt"
+      },
+      "examples": [
+        {
+          "en": "He added some nuts to the salad.",
+          "vi": "Anh ấy thêm một ít hạt vào món salad."
+        },
+        {
+          "en": "These nuts are grown in the north of the country.",
+          "vi": "Những loại hạt này được trồng ở miền bắc đất nước."
+        }
+      ],
+      "distractors": [
+        "seed",
+        "kernel",
+        "bean"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "nut",
+      "topics": [
+        "p3-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ocean",
+      "word": "ocean",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-32",
+      "sense": {
+        "vi": "đại dương",
+        "def_en": "one of the very large areas of salt water that cover much of the Earth"
+      },
+      "phrase": {
+        "en": "across the ocean",
+        "vi": "băng qua đại dương"
+      },
+      "examples": [
+        {
+          "en": "The ship travelled across the ocean.",
+          "vi": "Con tàu đi qua đại dương."
+        },
+        {
+          "en": "Many different animals live in the ocean.",
+          "vi": "Nhiều loài động vật khác nhau sống trong đại dương."
+        }
+      ],
+      "distractors": [
+        "desert",
+        "forest",
+        "valley"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "ocean",
+      "topics": [
+        "p3-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-offer",
+      "word": "offer",
+      "pos": "v./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-32",
+      "sense": {
+        "vi": "đề nghị; đưa ra; cung cấp",
+        "def_en": "to say that you are willing to give or do something for someone"
+      },
+      "phrase": {
+        "en": "a special offer",
+        "vi": "một ưu đãi đặc biệt"
+      },
+      "examples": [
+        {
+          "en": "My neighbour offered to carry the boxes.",
+          "vi": "Người hàng xóm đề nghị mang giúp những chiếc hộp."
+        },
+        {
+          "en": "The shop has a special offer this week.",
+          "vi": "Cửa hàng có ưu đãi đặc biệt trong tuần này."
+        }
+      ],
+      "distractors": [
+        "refuse",
+        "take",
+        "withdraw"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "offer",
+      "topics": [
+        "p3-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-officer",
+      "word": "officer",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-32",
+      "sense": {
+        "vi": "viên chức; sĩ quan; nhân viên có chức vụ",
+        "def_en": "a person who has a position of authority in an organization or public service"
+      },
+      "phrase": {
+        "en": "a police officer",
+        "vi": "cảnh sát"
+      },
+      "examples": [
+        {
+          "en": "A police officer spoke to the driver.",
+          "vi": "Một cảnh sát đã nói chuyện với người lái xe."
+        },
+        {
+          "en": "The officer explained the rules to everyone.",
+          "vi": "Viên chức giải thích các quy định cho mọi người."
+        }
+      ],
+      "distractors": [
+        "visitor",
+        "customer",
+        "passenger"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "officer",
+      "topics": [
+        "p3-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-oil",
+      "word": "oil",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-32",
+      "sense": {
+        "vi": "dầu; chất lỏng béo từ thực vật hoặc khoáng chất",
+        "def_en": "a thick liquid from plants or underground that is used in cooking, machines, or fuel"
+      },
+      "phrase": {
+        "en": "olive oil",
+        "vi": "dầu ô liu"
+      },
+      "examples": [
+        {
+          "en": "Add a little oil to the pan.",
+          "vi": "Cho một ít dầu vào chảo."
+        },
+        {
+          "en": "The machine needs oil to work smoothly.",
+          "vi": "Máy cần dầu để hoạt động trơn tru."
+        }
+      ],
+      "distractors": [
+        "water",
+        "flour",
+        "salt"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "oil",
+      "topics": [
+        "p3-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-onto",
+      "word": "onto",
+      "pos": "prep.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-32",
+      "sense": {
+        "vi": "lên trên và tiếp xúc với bề mặt",
+        "def_en": "to a position on the surface of something"
+      },
+      "phrase": {
+        "en": "step onto the platform",
+        "vi": "bước lên sân ga"
+      },
+      "examples": [
+        {
+          "en": "She put the books onto the table.",
+          "vi": "Cô ấy đặt những quyển sách lên bàn."
+        },
+        {
+          "en": "The child climbed onto the chair.",
+          "vi": "Đứa trẻ trèo lên ghế."
+        }
+      ],
+      "distractors": [
+        "under",
+        "beneath",
+        "off"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "onto",
+      "topics": [
+        "p3-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-opportunity",
+      "word": "opportunity",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-32",
+      "sense": {
+        "vi": "cơ hội; dịp thuận lợi",
+        "def_en": "a situation in which it is possible to do or achieve something"
+      },
+      "phrase": {
+        "en": "a great opportunity",
+        "vi": "một cơ hội tuyệt vời"
+      },
+      "examples": [
+        {
+          "en": "This course is a good opportunity to practise English.",
+          "vi": "Khóa học này là cơ hội tốt để luyện tiếng Anh."
+        },
+        {
+          "en": "He took the opportunity to thank his teachers.",
+          "vi": "Anh ấy nhân cơ hội cảm ơn các thầy cô."
+        }
+      ],
+      "distractors": [
+        "chance",
+        "possibility",
+        "occasion"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "opportunity",
+      "topics": [
+        "p3-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-option",
+      "word": "option",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-32",
+      "sense": {
+        "vi": "sự lựa chọn; phương án",
+        "def_en": "one of the choices that are available"
+      },
+      "phrase": {
+        "en": "the best option",
+        "vi": "lựa chọn tốt nhất"
+      },
+      "examples": [
+        {
+          "en": "Taking the train is the easiest option.",
+          "vi": "Đi tàu là lựa chọn dễ dàng nhất."
+        },
+        {
+          "en": "You have the option of studying online.",
+          "vi": "Bạn có lựa chọn học trực tuyến."
+        }
+      ],
+      "distractors": [
+        "choice",
+        "alternative",
+        "possibility"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "option",
+      "topics": [
+        "p3-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

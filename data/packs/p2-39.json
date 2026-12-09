@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-39",
+    "dot": 2,
+    "title_vi": "Học tập, xã hội và đời sống",
+    "title_en": "Learning, Society & Everyday Life",
+    "words": [
+      "w-salt",
+      "w-same",
+      "w-sandwich",
+      "w-saturday",
+      "w-school",
+      "w-science",
+      "w-scientist",
+      "w-second",
+      "w-section",
+      "w-sell",
+      "w-send",
+      "w-sentence",
+      "w-september",
+      "w-seventeen",
+      "w-seventy",
+      "w-she",
+      "w-snake",
+      "w-snow",
+      "w-so",
+      "w-some"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-salt",
+      "word": "salt",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-39",
+      "sense": {
+        "vi": "muối",
+        "def_en": "a white substance used to add flavour to food"
+      },
+      "phrase": {
+        "en": "salt and pepper",
+        "vi": "muối và tiêu"
+      },
+      "examples": [
+        {
+          "en": "Could you pass the salt?",
+          "vi": "Bạn đưa giúp tôi lọ muối được không?"
+        },
+        {
+          "en": "This soup needs a little more salt.",
+          "vi": "Món súp này cần thêm một chút muối."
+        }
+      ],
+      "distractors": [
+        "sugar",
+        "flour",
+        "oil"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "salt",
+      "topics": [
+        "p2-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-same",
+      "word": "same",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-39",
+      "sense": {
+        "vi": "giống nhau; cùng một",
+        "def_en": "not different from something or someone else"
+      },
+      "phrase": {
+        "en": "the same as before",
+        "vi": "giống như trước"
+      },
+      "examples": [
+        {
+          "en": "We went to the same school.",
+          "vi": "Chúng tôi học cùng một trường."
+        },
+        {
+          "en": "They are wearing the same colour.",
+          "vi": "Họ đang mặc cùng một màu."
+        }
+      ],
+      "distractors": [
+        "different",
+        "another",
+        "opposite"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "same",
+      "topics": [
+        "p2-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sandwich",
+      "word": "sandwich",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-39",
+      "sense": {
+        "vi": "bánh mì kẹp",
+        "def_en": "two pieces of bread with food between them"
+      },
+      "phrase": {
+        "en": "a cheese sandwich",
+        "vi": "bánh mì kẹp phô mai"
+      },
+      "examples": [
+        {
+          "en": "I had a sandwich for lunch.",
+          "vi": "Tôi ăn bánh mì kẹp vào bữa trưa."
+        },
+        {
+          "en": "Would you like a chicken sandwich?",
+          "vi": "Bạn có muốn bánh mì kẹp thịt gà không?"
+        }
+      ],
+      "distractors": [
+        "salad",
+        "soup",
+        "omelette"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sandwich",
+      "topics": [
+        "p2-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-saturday",
+      "word": "Saturday",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-39",
+      "sense": {
+        "vi": "thứ Bảy",
+        "def_en": "the day of the week after Friday and before Sunday"
+      },
+      "phrase": {
+        "en": "on Saturday",
+        "vi": "vào thứ Bảy"
+      },
+      "examples": [
+        {
+          "en": "We play football every Saturday.",
+          "vi": "Chúng tôi chơi bóng đá vào mỗi thứ Bảy."
+        },
+        {
+          "en": "Are you free this Saturday?",
+          "vi": "Thứ Bảy này bạn có rảnh không?"
+        }
+      ],
+      "distractors": [
+        "Monday",
+        "Thursday",
+        "Sunday"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "saturday",
+      "topics": [
+        "p2-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-school",
+      "word": "school",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-39",
+      "sense": {
+        "vi": "trường học; trường",
+        "def_en": "a place where children go to learn"
+      },
+      "phrase": {
+        "en": "go to school",
+        "vi": "đi học"
+      },
+      "examples": [
+        {
+          "en": "The children walk to school.",
+          "vi": "Bọn trẻ đi bộ đến trường."
+        },
+        {
+          "en": "Our school has a large library.",
+          "vi": "Trường chúng tôi có một thư viện lớn."
+        }
+      ],
+      "distractors": [
+        "hospital",
+        "station",
+        "factory"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "school",
+      "topics": [
+        "p2-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-science",
+      "word": "science",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-39",
+      "sense": {
+        "vi": "khoa học",
+        "def_en": "the study of the natural world through observation and experiments"
+      },
+      "phrase": {
+        "en": "science lesson",
+        "vi": "tiết học khoa học"
+      },
+      "examples": [
+        {
+          "en": "I enjoyed science at school.",
+          "vi": "Tôi thích môn khoa học ở trường."
+        },
+        {
+          "en": "Science helps us understand the world.",
+          "vi": "Khoa học giúp chúng ta hiểu thế giới."
+        }
+      ],
+      "distractors": [
+        "history",
+        "music",
+        "language"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "science",
+      "topics": [
+        "p2-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-scientist",
+      "word": "scientist",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-39",
+      "sense": {
+        "vi": "nhà khoa học",
+        "def_en": "a person who studies or works in science"
+      },
+      "phrase": {
+        "en": "a research scientist",
+        "vi": "nhà khoa học nghiên cứu"
+      },
+      "examples": [
+        {
+          "en": "The scientist explained the results.",
+          "vi": "Nhà khoa học giải thích các kết quả."
+        },
+        {
+          "en": "She wants to become a scientist.",
+          "vi": "Cô ấy muốn trở thành nhà khoa học."
+        }
+      ],
+      "distractors": [
+        "artist",
+        "lawyer",
+        "pilot"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "scientist",
+      "topics": [
+        "p2-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-second",
+      "word": "second",
+      "pos": "det./number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-39",
+      "sense": {
+        "vi": "thứ hai; thứ nhì",
+        "def_en": "coming immediately after the first in a series"
+      },
+      "phrase": {
+        "en": "the second floor",
+        "vi": "tầng thứ hai"
+      },
+      "examples": [
+        {
+          "en": "This is my second visit to Hanoi.",
+          "vi": "Đây là lần thứ hai tôi đến Hà Nội."
+        },
+        {
+          "en": "Her office is on the second floor.",
+          "vi": "Văn phòng của cô ấy ở tầng hai."
+        }
+      ],
+      "distractors": [
+        "first",
+        "third",
+        "last"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "second",
+      "topics": [
+        "p2-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-section",
+      "word": "section",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-39",
+      "sense": {
+        "vi": "phần; mục; khu vực",
+        "def_en": "one of the parts into which something is divided"
+      },
+      "phrase": {
+        "en": "the sports section",
+        "vi": "mục thể thao"
+      },
+      "examples": [
+        {
+          "en": "Read the final section of the report.",
+          "vi": "Hãy đọc phần cuối của bản báo cáo."
+        },
+        {
+          "en": "The children sat in a separate section.",
+          "vi": "Bọn trẻ ngồi ở một khu vực riêng."
+        }
+      ],
+      "distractors": [
+        "whole",
+        "cover",
+        "title"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "section",
+      "topics": [
+        "p2-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sell",
+      "word": "sell",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-39",
+      "sense": {
+        "vi": "bán",
+        "def_en": "to give something to someone in exchange for money"
+      },
+      "phrase": {
+        "en": "sell online",
+        "vi": "bán trực tuyến"
+      },
+      "examples": [
+        {
+          "en": "They sell fresh fruit at the market.",
+          "vi": "Họ bán trái cây tươi ở chợ."
+        },
+        {
+          "en": "I want to sell my old bicycle.",
+          "vi": "Tôi muốn bán chiếc xe đạp cũ."
+        }
+      ],
+      "distractors": [
+        "buy",
+        "borrow",
+        "keep"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sell",
+      "topics": [
+        "p2-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-send",
+      "word": "send",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-39",
+      "sense": {
+        "vi": "gửi; chuyển",
+        "def_en": "to make something go to a person or place"
+      },
+      "phrase": {
+        "en": "send an email",
+        "vi": "gửi email"
+      },
+      "examples": [
+        {
+          "en": "I'll send you the address.",
+          "vi": "Tôi sẽ gửi bạn địa chỉ."
+        },
+        {
+          "en": "She sent a message this morning.",
+          "vi": "Cô ấy đã gửi một tin nhắn sáng nay."
+        }
+      ],
+      "distractors": [
+        "receive",
+        "keep",
+        "delete"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "send",
+      "topics": [
+        "p2-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sentence",
+      "word": "sentence",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-39",
+      "sense": {
+        "vi": "câu văn; câu",
+        "def_en": "a group of words that expresses a complete idea"
+      },
+      "phrase": {
+        "en": "write a sentence",
+        "vi": "viết một câu"
+      },
+      "examples": [
+        {
+          "en": "Please make a sentence with this word.",
+          "vi": "Vui lòng đặt một câu với từ này."
+        },
+        {
+          "en": "The sentence is easy to understand.",
+          "vi": "Câu này dễ hiểu."
+        }
+      ],
+      "distractors": [
+        "paragraph",
+        "letter",
+        "chapter"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sentence",
+      "topics": [
+        "p2-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-september",
+      "word": "September",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-39",
+      "sense": {
+        "vi": "tháng Chín",
+        "def_en": "the ninth month of the year"
+      },
+      "phrase": {
+        "en": "in September",
+        "vi": "vào tháng Chín"
+      },
+      "examples": [
+        {
+          "en": "The new course starts in September.",
+          "vi": "Khóa học mới bắt đầu vào tháng Chín."
+        },
+        {
+          "en": "September is usually warm here.",
+          "vi": "Tháng Chín thường ấm áp ở đây."
+        }
+      ],
+      "distractors": [
+        "August",
+        "October",
+        "December"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "september",
+      "topics": [
+        "p2-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-seventeen",
+      "word": "seventeen",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-39",
+      "sense": {
+        "vi": "mười bảy",
+        "def_en": "the number 17"
+      },
+      "phrase": {
+        "en": "seventeen years old",
+        "vi": "mười bảy tuổi"
+      },
+      "examples": [
+        {
+          "en": "My sister is seventeen.",
+          "vi": "Em gái tôi mười bảy tuổi."
+        },
+        {
+          "en": "There are seventeen students in the class.",
+          "vi": "Có mười bảy học sinh trong lớp."
+        }
+      ],
+      "distractors": [
+        "fifteen",
+        "sixteen",
+        "nineteen"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "seventeen",
+      "topics": [
+        "p2-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-seventy",
+      "word": "seventy",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-39",
+      "sense": {
+        "vi": "bảy mươi",
+        "def_en": "the number 70"
+      },
+      "phrase": {
+        "en": "seventy years old",
+        "vi": "bảy mươi tuổi"
+      },
+      "examples": [
+        {
+          "en": "My grandfather is seventy years old.",
+          "vi": "Ông tôi bảy mươi tuổi."
+        },
+        {
+          "en": "The village is about seventy kilometres away.",
+          "vi": "Ngôi làng cách đây khoảng bảy mươi ki-lô-mét."
+        }
+      ],
+      "distractors": [
+        "seventeen",
+        "sixty",
+        "eighty"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "seventy",
+      "topics": [
+        "p2-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-she",
+      "word": "she",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-39",
+      "sense": {
+        "vi": "cô ấy; bà ấy; chị ấy",
+        "def_en": "used to refer to a female person or animal already mentioned"
+      },
+      "phrase": {
+        "en": "she is ready",
+        "vi": "cô ấy đã sẵn sàng"
+      },
+      "examples": [
+        {
+          "en": "She works in a hospital.",
+          "vi": "Cô ấy làm việc ở bệnh viện."
+        },
+        {
+          "en": "I called Anna, but she was busy.",
+          "vi": "Tôi đã gọi Anna nhưng cô ấy bận."
+        }
+      ],
+      "distractors": [
+        "he",
+        "they",
+        "we"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "she",
+      "topics": [
+        "p2-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-snake",
+      "word": "snake",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-39",
+      "sense": {
+        "vi": "con rắn",
+        "def_en": "a long, thin animal with no legs"
+      },
+      "phrase": {
+        "en": "a small snake",
+        "vi": "một con rắn nhỏ"
+      },
+      "examples": [
+        {
+          "en": "We saw a snake near the river.",
+          "vi": "Chúng tôi thấy một con rắn gần con sông."
+        },
+        {
+          "en": "Some snakes are not dangerous.",
+          "vi": "Một số loài rắn không nguy hiểm."
+        }
+      ],
+      "distractors": [
+        "lizard",
+        "frog",
+        "worm"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "snake",
+      "topics": [
+        "p2-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-snow",
+      "word": "snow",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-39",
+      "sense": {
+        "vi": "tuyết",
+        "def_en": "soft white pieces of frozen water that fall from the sky"
+      },
+      "phrase": {
+        "en": "heavy snow",
+        "vi": "tuyết rơi dày"
+      },
+      "examples": [
+        {
+          "en": "The children played in the snow.",
+          "vi": "Bọn trẻ chơi đùa trên tuyết."
+        },
+        {
+          "en": "We don't often get snow here.",
+          "vi": "Ở đây chúng tôi không thường có tuyết."
+        }
+      ],
+      "distractors": [
+        "rain",
+        "wind",
+        "fog"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "snow",
+      "topics": [
+        "p2-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-so",
+      "word": "so",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-39",
+      "sense": {
+        "vi": "rất; như vậy; đến mức",
+        "def_en": "to such a great degree, or in the way just mentioned"
+      },
+      "phrase": {
+        "en": "so happy",
+        "vi": "rất vui"
+      },
+      "examples": [
+        {
+          "en": "I'm so glad you came.",
+          "vi": "Tôi rất vui vì bạn đã đến."
+        },
+        {
+          "en": "The test was so difficult.",
+          "vi": "Bài kiểm tra khó đến mức đó."
+        }
+      ],
+      "distractors": [
+        "slightly",
+        "hardly",
+        "never"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "so",
+      "topics": [
+        "p2-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-some",
+      "word": "some",
+      "pos": "det.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-39",
+      "sense": {
+        "vi": "một vài; một ít; một số",
+        "def_en": "an amount or number of something that is not stated exactly"
+      },
+      "phrase": {
+        "en": "some water",
+        "vi": "một ít nước"
+      },
+      "examples": [
+        {
+          "en": "Would you like some tea?",
+          "vi": "Bạn có muốn uống chút trà không?"
+        },
+        {
+          "en": "I bought some apples at the market.",
+          "vi": "Tôi mua vài quả táo ở chợ."
+        }
+      ],
+      "distractors": [
+        "all",
+        "none",
+        "every"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "some",
+      "topics": [
+        "p2-39"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

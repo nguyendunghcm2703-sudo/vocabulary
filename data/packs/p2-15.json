@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-15",
+    "dot": 2,
+    "title_vi": "Hành động, con người và giao tiếp",
+    "title_en": "Actions, people and communication",
+    "words": [
+      "w-above",
+      "w-across",
+      "w-action",
+      "w-activity",
+      "w-actor",
+      "w-actress",
+      "w-address",
+      "w-advice",
+      "w-age",
+      "w-ago",
+      "w-agree",
+      "w-air",
+      "w-all",
+      "w-also",
+      "w-always",
+      "w-amazing",
+      "w-another",
+      "w-anyone",
+      "w-anything",
+      "w-apartment"
+    ],
+    "theme": {
+      "h": 190,
+      "e": "🗣️"
+    }
+  },
+  "words": [
+    {
+      "id": "w-above",
+      "word": "above",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-15",
+      "sense": {
+        "vi": "ở phía trên",
+        "def_en": "at a higher level than something"
+      },
+      "phrase": {
+        "en": "above the door",
+        "vi": "phía trên cánh cửa"
+      },
+      "examples": [
+        {
+          "en": "The picture is above the sofa.",
+          "vi": "Bức tranh ở phía trên ghế sofa."
+        },
+        {
+          "en": "The temperature is above zero.",
+          "vi": "Nhiệt độ cao hơn không độ."
+        }
+      ],
+      "distractors": [
+        "below",
+        "behind",
+        "under"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "above",
+      "topics": [
+        "p2-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-across",
+      "word": "across",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-15",
+      "sense": {
+        "vi": "băng qua; ở phía bên kia",
+        "def_en": "from one side to the other side of something"
+      },
+      "phrase": {
+        "en": "across the street",
+        "vi": "băng qua đường"
+      },
+      "examples": [
+        {
+          "en": "The bank is across the street.",
+          "vi": "Ngân hàng ở bên kia đường."
+        },
+        {
+          "en": "We walked across the bridge.",
+          "vi": "Chúng tôi đi bộ qua cây cầu."
+        }
+      ],
+      "distractors": [
+        "along",
+        "through",
+        "around"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "across",
+      "topics": [
+        "p2-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-action",
+      "word": "action",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-15",
+      "sense": {
+        "vi": "hành động; việc làm",
+        "def_en": "something that someone does"
+      },
+      "phrase": {
+        "en": "take action",
+        "vi": "hành động"
+      },
+      "examples": [
+        {
+          "en": "We need to take action now.",
+          "vi": "Chúng ta cần hành động ngay bây giờ."
+        },
+        {
+          "en": "His words and actions are different.",
+          "vi": "Lời nói và hành động của anh ấy khác nhau."
+        }
+      ],
+      "distractors": [
+        "idea",
+        "feeling",
+        "reason"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "action",
+      "topics": [
+        "p2-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-activity",
+      "word": "activity",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-15",
+      "sense": {
+        "vi": "hoạt động",
+        "def_en": "something that you do for enjoyment or as part of a job"
+      },
+      "phrase": {
+        "en": "outdoor activity",
+        "vi": "hoạt động ngoài trời"
+      },
+      "examples": [
+        {
+          "en": "Swimming is my favourite activity.",
+          "vi": "Bơi lội là hoạt động yêu thích của tôi."
+        },
+        {
+          "en": "The school has many after-class activities.",
+          "vi": "Trường có nhiều hoạt động sau giờ học."
+        }
+      ],
+      "distractors": [
+        "place",
+        "person",
+        "thing"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "activity",
+      "topics": [
+        "p2-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-actor",
+      "word": "actor",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-15",
+      "sense": {
+        "vi": "nam diễn viên",
+        "def_en": "a person who performs in films, plays or television programmes"
+      },
+      "phrase": {
+        "en": "film actor",
+        "vi": "diễn viên điện ảnh"
+      },
+      "examples": [
+        {
+          "en": "He wants to become an actor.",
+          "vi": "Anh ấy muốn trở thành diễn viên."
+        },
+        {
+          "en": "My favourite actor is in this film.",
+          "vi": "Diễn viên yêu thích của tôi đóng trong bộ phim này."
+        }
+      ],
+      "distractors": [
+        "singer",
+        "writer",
+        "teacher"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "actor",
+      "topics": [
+        "p2-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-actress",
+      "word": "actress",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-15",
+      "sense": {
+        "vi": "nữ diễn viên",
+        "def_en": "a woman who performs in films, plays or television programmes"
+      },
+      "phrase": {
+        "en": "famous actress",
+        "vi": "nữ diễn viên nổi tiếng"
+      },
+      "examples": [
+        {
+          "en": "She is a well-known actress.",
+          "vi": "Cô ấy là một nữ diễn viên nổi tiếng."
+        },
+        {
+          "en": "The actress spoke to the reporters.",
+          "vi": "Nữ diễn viên nói chuyện với các phóng viên."
+        }
+      ],
+      "distractors": [
+        "singer",
+        "dancer",
+        "director"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "actress",
+      "topics": [
+        "p2-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-address",
+      "word": "address",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-15",
+      "sense": {
+        "vi": "địa chỉ",
+        "def_en": "the details of where someone lives or where a place is"
+      },
+      "phrase": {
+        "en": "home address",
+        "vi": "địa chỉ nhà"
+      },
+      "examples": [
+        {
+          "en": "Please write your address here.",
+          "vi": "Vui lòng viết địa chỉ của bạn ở đây."
+        },
+        {
+          "en": "I don't know his new address.",
+          "vi": "Tôi không biết địa chỉ mới của anh ấy."
+        }
+      ],
+      "distractors": [
+        "name",
+        "phone number",
+        "email"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "address",
+      "topics": [
+        "p2-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-advice",
+      "word": "advice",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-15",
+      "sense": {
+        "vi": "lời khuyên",
+        "def_en": "an opinion about what someone should do"
+      },
+      "phrase": {
+        "en": "give advice",
+        "vi": "đưa ra lời khuyên"
+      },
+      "examples": [
+        {
+          "en": "My teacher gave me some good advice.",
+          "vi": "Giáo viên đã cho tôi vài lời khuyên hữu ích."
+        },
+        {
+          "en": "Can I ask you for advice?",
+          "vi": "Tôi có thể xin bạn lời khuyên không?"
+        }
+      ],
+      "distractors": [
+        "question",
+        "answer",
+        "news"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "advice",
+      "topics": [
+        "p2-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-age",
+      "word": "age",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-15",
+      "sense": {
+        "vi": "tuổi",
+        "def_en": "the number of years that someone has lived"
+      },
+      "phrase": {
+        "en": "at the age of ten",
+        "vi": "lúc mười tuổi"
+      },
+      "examples": [
+        {
+          "en": "She started school at the age of five.",
+          "vi": "Cô ấy bắt đầu đi học lúc năm tuổi."
+        },
+        {
+          "en": "What is the age of this building?",
+          "vi": "Tòa nhà này bao nhiêu tuổi?"
+        }
+      ],
+      "distractors": [
+        "height",
+        "weight",
+        "price"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "age",
+      "topics": [
+        "p2-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ago",
+      "word": "ago",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-15",
+      "sense": {
+        "vi": "trước đây; cách đây",
+        "def_en": "before now"
+      },
+      "phrase": {
+        "en": "two days ago",
+        "vi": "hai ngày trước"
+      },
+      "examples": [
+        {
+          "en": "I saw him two days ago.",
+          "vi": "Tôi gặp anh ấy cách đây hai ngày."
+        },
+        {
+          "en": "We moved here a year ago.",
+          "vi": "Chúng tôi chuyển đến đây một năm trước."
+        }
+      ],
+      "distractors": [
+        "later",
+        "soon",
+        "now"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "ago",
+      "topics": [
+        "p2-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-agree",
+      "word": "agree",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-15",
+      "sense": {
+        "vi": "đồng ý",
+        "def_en": "to have the same opinion as someone"
+      },
+      "phrase": {
+        "en": "agree with someone",
+        "vi": "đồng ý với ai"
+      },
+      "examples": [
+        {
+          "en": "I agree with your idea.",
+          "vi": "Tôi đồng ý với ý kiến của bạn."
+        },
+        {
+          "en": "They agreed to help us.",
+          "vi": "Họ đồng ý giúp chúng tôi."
+        }
+      ],
+      "distractors": [
+        "refuse",
+        "forget",
+        "disagree"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "agree",
+      "topics": [
+        "p2-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-air",
+      "word": "air",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-15",
+      "sense": {
+        "vi": "không khí",
+        "def_en": "the mixture of gases that we breathe"
+      },
+      "phrase": {
+        "en": "fresh air",
+        "vi": "không khí trong lành"
+      },
+      "examples": [
+        {
+          "en": "Let's go outside and get some fresh air.",
+          "vi": "Chúng ta ra ngoài hít thở không khí trong lành nhé."
+        },
+        {
+          "en": "Open the window to let some air in.",
+          "vi": "Mở cửa sổ để không khí vào nhé."
+        }
+      ],
+      "distractors": [
+        "water",
+        "fire",
+        "earth"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "air",
+      "topics": [
+        "p2-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-all",
+      "word": "all",
+      "pos": "det.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-15",
+      "sense": {
+        "vi": "tất cả; mọi",
+        "def_en": "the whole number or amount of something"
+      },
+      "phrase": {
+        "en": "all day",
+        "vi": "suốt cả ngày"
+      },
+      "examples": [
+        {
+          "en": "I worked all day yesterday.",
+          "vi": "Hôm qua tôi làm việc cả ngày."
+        },
+        {
+          "en": "All the students are here.",
+          "vi": "Tất cả học sinh đều có mặt."
+        }
+      ],
+      "distractors": [
+        "some",
+        "few",
+        "none"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "all",
+      "topics": [
+        "p2-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-also",
+      "word": "also",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-15",
+      "sense": {
+        "vi": "cũng; ngoài ra",
+        "def_en": "in addition to someone or something"
+      },
+      "phrase": {
+        "en": "also want to",
+        "vi": "cũng muốn"
+      },
+      "examples": [
+        {
+          "en": "She speaks French and also speaks English.",
+          "vi": "Cô ấy nói tiếng Pháp và cũng nói tiếng Anh."
+        },
+        {
+          "en": "I also need a new notebook.",
+          "vi": "Tôi cũng cần một quyển vở mới."
+        }
+      ],
+      "distractors": [
+        "only",
+        "never",
+        "instead"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "also",
+      "topics": [
+        "p2-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-always",
+      "word": "always",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-15",
+      "sense": {
+        "vi": "luôn luôn",
+        "def_en": "at all times or on every occasion"
+      },
+      "phrase": {
+        "en": "always remember",
+        "vi": "luôn ghi nhớ"
+      },
+      "examples": [
+        {
+          "en": "He always arrives on time.",
+          "vi": "Anh ấy luôn đến đúng giờ."
+        },
+        {
+          "en": "I always drink water after running.",
+          "vi": "Tôi luôn uống nước sau khi chạy."
+        }
+      ],
+      "distractors": [
+        "never",
+        "sometimes",
+        "rarely"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "always",
+      "topics": [
+        "p2-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-amazing",
+      "word": "amazing",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-15",
+      "sense": {
+        "vi": "đáng kinh ngạc; tuyệt vời",
+        "def_en": "very surprising or impressive"
+      },
+      "phrase": {
+        "en": "amazing view",
+        "vi": "khung cảnh tuyệt đẹp"
+      },
+      "examples": [
+        {
+          "en": "The view from the mountain is amazing.",
+          "vi": "Khung cảnh từ trên núi thật tuyệt đẹp."
+        },
+        {
+          "en": "She did an amazing job.",
+          "vi": "Cô ấy đã làm một việc thật tuyệt vời."
+        }
+      ],
+      "distractors": [
+        "ordinary",
+        "boring",
+        "terrible"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "amazing",
+      "topics": [
+        "p2-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-another",
+      "word": "another",
+      "pos": "det.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-15",
+      "sense": {
+        "vi": "một cái/người khác; thêm một",
+        "def_en": "one more person or thing of the same type"
+      },
+      "phrase": {
+        "en": "another cup of tea",
+        "vi": "thêm một tách trà nữa"
+      },
+      "examples": [
+        {
+          "en": "Would you like another cup of tea?",
+          "vi": "Bạn có muốn thêm một tách trà nữa không?"
+        },
+        {
+          "en": "Let's try another way.",
+          "vi": "Chúng ta hãy thử một cách khác."
+        }
+      ],
+      "distractors": [
+        "same",
+        "first",
+        "every"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "another",
+      "topics": [
+        "p2-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-anyone",
+      "word": "anyone",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-15",
+      "sense": {
+        "vi": "bất kỳ ai; có ai",
+        "def_en": "any person, whoever they are"
+      },
+      "phrase": {
+        "en": "anyone else",
+        "vi": "bất kỳ ai khác"
+      },
+      "examples": [
+        {
+          "en": "Does anyone know the answer?",
+          "vi": "Có ai biết câu trả lời không?"
+        },
+        {
+          "en": "I don't know anyone here.",
+          "vi": "Tôi không quen ai ở đây cả."
+        }
+      ],
+      "distractors": [
+        "someone",
+        "no one",
+        "everyone"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "anyone",
+      "topics": [
+        "p2-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-anything",
+      "word": "anything",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-15",
+      "sense": {
+        "vi": "bất cứ thứ gì; điều gì",
+        "def_en": "any thing, no matter what it is"
+      },
+      "phrase": {
+        "en": "anything else",
+        "vi": "bất cứ thứ gì khác"
+      },
+      "examples": [
+        {
+          "en": "Would you like anything to eat?",
+          "vi": "Bạn có muốn ăn gì không?"
+        },
+        {
+          "en": "You can ask me anything.",
+          "vi": "Bạn có thể hỏi tôi bất cứ điều gì."
+        }
+      ],
+      "distractors": [
+        "someone",
+        "nothing",
+        "everywhere"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "anything",
+      "topics": [
+        "p2-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-apartment",
+      "word": "apartment",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-15",
+      "sense": {
+        "vi": "căn hộ",
+        "def_en": "a set of rooms for living in, usually on one floor"
+      },
+      "phrase": {
+        "en": "apartment building",
+        "vi": "tòa nhà căn hộ"
+      },
+      "examples": [
+        {
+          "en": "They live in a small apartment.",
+          "vi": "Họ sống trong một căn hộ nhỏ."
+        },
+        {
+          "en": "Our apartment is near the station.",
+          "vi": "Căn hộ của chúng tôi gần nhà ga."
+        }
+      ],
+      "distractors": [
+        "office",
+        "hotel",
+        "garden"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "apartment",
+      "topics": [
+        "p2-15"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-46",
+    "dot": 2,
+    "title_vi": "Đồ vật, gia đình và sinh hoạt",
+    "title_en": "Objects, Family & Everyday Life",
+    "words": [
+      "w-tv",
+      "w-twelve",
+      "w-twenty",
+      "w-twice",
+      "w-type",
+      "w-umbrella",
+      "w-uncle",
+      "w-under",
+      "w-understand",
+      "w-university",
+      "w-until",
+      "w-up",
+      "w-upstairs",
+      "w-us",
+      "w-use",
+      "w-useful",
+      "w-usually",
+      "w-vacation",
+      "w-vegetable",
+      "w-very"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-tv",
+      "word": "TV",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-46",
+      "sense": {
+        "vi": "ti vi; truyền hình",
+        "def_en": "a machine used for watching television programmes"
+      },
+      "phrase": {
+        "en": "watch TV",
+        "vi": "xem ti vi"
+      },
+      "examples": [
+        {
+          "en": "We usually watch TV after dinner.",
+          "vi": "Chúng tôi thường xem ti vi sau bữa tối."
+        },
+        {
+          "en": "Turn off the TV before you go to bed.",
+          "vi": "Hãy tắt ti vi trước khi đi ngủ."
+        }
+      ],
+      "distractors": [
+        "radio",
+        "camera",
+        "computer"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "tv",
+      "topics": [
+        "p2-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-twelve",
+      "word": "twelve",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-46",
+      "sense": {
+        "vi": "mười hai",
+        "def_en": "the number 12"
+      },
+      "phrase": {
+        "en": "twelve months",
+        "vi": "mười hai tháng"
+      },
+      "examples": [
+        {
+          "en": "There are twelve months in a year.",
+          "vi": "Một năm có mười hai tháng."
+        },
+        {
+          "en": "The meeting starts at twelve.",
+          "vi": "Cuộc họp bắt đầu lúc mười hai giờ."
+        }
+      ],
+      "distractors": [
+        "eleven",
+        "twenty",
+        "thirteen"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "twelve",
+      "topics": [
+        "p2-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-twenty",
+      "word": "twenty",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-46",
+      "sense": {
+        "vi": "hai mươi",
+        "def_en": "the number 20"
+      },
+      "phrase": {
+        "en": "twenty minutes",
+        "vi": "hai mươi phút"
+      },
+      "examples": [
+        {
+          "en": "The bus comes in twenty minutes.",
+          "vi": "Xe buýt sẽ đến sau hai mươi phút."
+        },
+        {
+          "en": "She is twenty years old.",
+          "vi": "Cô ấy hai mươi tuổi."
+        }
+      ],
+      "distractors": [
+        "twelve",
+        "thirty",
+        "two"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "twenty",
+      "topics": [
+        "p2-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-twice",
+      "word": "twice",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-46",
+      "sense": {
+        "vi": "hai lần",
+        "def_en": "two times"
+      },
+      "phrase": {
+        "en": "twice a week",
+        "vi": "hai lần một tuần"
+      },
+      "examples": [
+        {
+          "en": "I go running twice a week.",
+          "vi": "Tôi chạy bộ hai lần một tuần."
+        },
+        {
+          "en": "Read the instructions twice before you start.",
+          "vi": "Hãy đọc hướng dẫn hai lần trước khi bắt đầu."
+        }
+      ],
+      "distractors": [
+        "once",
+        "daily",
+        "never"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "twice",
+      "topics": [
+        "p2-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-type",
+      "word": "type",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-46",
+      "sense": {
+        "vi": "loại; kiểu",
+        "def_en": "a group of people or things that share similar features"
+      },
+      "phrase": {
+        "en": "this type of music",
+        "vi": "loại nhạc này"
+      },
+      "examples": [
+        {
+          "en": "What type of food do you like?",
+          "vi": "Bạn thích loại thức ăn nào?"
+        },
+        {
+          "en": "This type of phone is very popular.",
+          "vi": "Loại điện thoại này rất phổ biến."
+        }
+      ],
+      "distractors": [
+        "size",
+        "colour",
+        "price"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "type",
+      "topics": [
+        "p2-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-umbrella",
+      "word": "umbrella",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-46",
+      "sense": {
+        "vi": "ô; dù",
+        "def_en": "an object that you hold over your head to keep rain off"
+      },
+      "phrase": {
+        "en": "take an umbrella",
+        "vi": "mang theo ô"
+      },
+      "examples": [
+        {
+          "en": "Take an umbrella because it may rain.",
+          "vi": "Hãy mang theo ô vì trời có thể mưa."
+        },
+        {
+          "en": "I left my umbrella on the bus.",
+          "vi": "Tôi để quên ô trên xe buýt."
+        }
+      ],
+      "distractors": [
+        "sunglasses",
+        "hat",
+        "coat"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "umbrella",
+      "topics": [
+        "p2-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-uncle",
+      "word": "uncle",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-46",
+      "sense": {
+        "vi": "chú; bác; cậu",
+        "def_en": "the brother of your mother or father, or the husband of your aunt"
+      },
+      "phrase": {
+        "en": "my uncle",
+        "vi": "chú/bác/cậu của tôi"
+      },
+      "examples": [
+        {
+          "en": "My uncle lives near the beach.",
+          "vi": "Chú tôi sống gần bãi biển."
+        },
+        {
+          "en": "We're visiting our uncle this weekend.",
+          "vi": "Cuối tuần này chúng tôi sẽ đến thăm chú."
+        }
+      ],
+      "distractors": [
+        "aunt",
+        "cousin",
+        "nephew"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "uncle",
+      "topics": [
+        "p2-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-under",
+      "word": "under",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-46",
+      "sense": {
+        "vi": "ở dưới; bên dưới",
+        "def_en": "in or to a position below something"
+      },
+      "phrase": {
+        "en": "under the table",
+        "vi": "ở dưới bàn"
+      },
+      "examples": [
+        {
+          "en": "The cat is sleeping under the chair.",
+          "vi": "Con mèo đang ngủ dưới ghế."
+        },
+        {
+          "en": "Put your bag under the desk.",
+          "vi": "Hãy đặt túi dưới bàn."
+        }
+      ],
+      "distractors": [
+        "above",
+        "behind",
+        "between"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "under",
+      "topics": [
+        "p2-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-understand",
+      "word": "understand",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-46",
+      "sense": {
+        "vi": "hiểu",
+        "def_en": "to know the meaning of something or how someone feels"
+      },
+      "phrase": {
+        "en": "understand a question",
+        "vi": "hiểu một câu hỏi"
+      },
+      "examples": [
+        {
+          "en": "I understand what you mean.",
+          "vi": "Tôi hiểu ý bạn."
+        },
+        {
+          "en": "Do you understand the instructions?",
+          "vi": "Bạn có hiểu hướng dẫn không?"
+        }
+      ],
+      "distractors": [
+        "forget",
+        "explain",
+        "repeat"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "understand",
+      "topics": [
+        "p2-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-university",
+      "word": "university",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-46",
+      "sense": {
+        "vi": "trường đại học",
+        "def_en": "a place where students study for a degree"
+      },
+      "phrase": {
+        "en": "go to university",
+        "vi": "học đại học"
+      },
+      "examples": [
+        {
+          "en": "My sister studies medicine at university.",
+          "vi": "Chị gái tôi học y khoa ở trường đại học."
+        },
+        {
+          "en": "He wants to go to university next year.",
+          "vi": "Anh ấy muốn vào đại học vào năm tới."
+        }
+      ],
+      "distractors": [
+        "primary school",
+        "factory",
+        "museum"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "university",
+      "topics": [
+        "p2-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-until",
+      "word": "until",
+      "pos": "conj./prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-46",
+      "sense": {
+        "vi": "cho đến; tới khi",
+        "def_en": "up to the time when something happens"
+      },
+      "phrase": {
+        "en": "until Friday",
+        "vi": "cho đến thứ Sáu"
+      },
+      "examples": [
+        {
+          "en": "The shop is open until nine.",
+          "vi": "Cửa hàng mở cửa đến chín giờ."
+        },
+        {
+          "en": "Wait here until I come back.",
+          "vi": "Hãy đợi ở đây cho đến khi tôi quay lại."
+        }
+      ],
+      "distractors": [
+        "since",
+        "during",
+        "before"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "until",
+      "topics": [
+        "p2-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-up",
+      "word": "up",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-46",
+      "sense": {
+        "vi": "lên; ở phía trên",
+        "def_en": "towards or in a higher position"
+      },
+      "phrase": {
+        "en": "stand up",
+        "vi": "đứng lên"
+      },
+      "examples": [
+        {
+          "en": "Please stand up and say your name.",
+          "vi": "Vui lòng đứng lên và nói tên của bạn."
+        },
+        {
+          "en": "The price has gone up.",
+          "vi": "Giá đã tăng lên."
+        }
+      ],
+      "distractors": [
+        "down",
+        "away",
+        "outside"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "up",
+      "topics": [
+        "p2-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-upstairs",
+      "word": "upstairs",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-46",
+      "sense": {
+        "vi": "ở trên lầu; lên tầng trên",
+        "def_en": "on or to an upper floor of a building"
+      },
+      "phrase": {
+        "en": "go upstairs",
+        "vi": "đi lên lầu"
+      },
+      "examples": [
+        {
+          "en": "The bedrooms are upstairs.",
+          "vi": "Các phòng ngủ ở trên lầu."
+        },
+        {
+          "en": "I'll leave your bag upstairs.",
+          "vi": "Tôi sẽ để túi của bạn ở trên lầu."
+        }
+      ],
+      "distractors": [
+        "downstairs",
+        "outside",
+        "below"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "upstairs",
+      "topics": [
+        "p2-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-us",
+      "word": "us",
+      "pos": "pron.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-46",
+      "sense": {
+        "vi": "chúng tôi; chúng ta",
+        "def_en": "the object form of the pronoun we"
+      },
+      "phrase": {
+        "en": "come with us",
+        "vi": "đi cùng chúng tôi"
+      },
+      "examples": [
+        {
+          "en": "Can you help us with this box?",
+          "vi": "Bạn có thể giúp chúng tôi với chiếc hộp này không?"
+        },
+        {
+          "en": "They invited us to dinner.",
+          "vi": "Họ mời chúng tôi ăn tối."
+        }
+      ],
+      "distractors": [
+        "we",
+        "they",
+        "them"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "us",
+      "topics": [
+        "p2-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-use",
+      "word": "use",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-46",
+      "sense": {
+        "vi": "sử dụng; dùng",
+        "def_en": "to do something with a tool, object or skill for a purpose"
+      },
+      "phrase": {
+        "en": "use a computer",
+        "vi": "sử dụng máy tính"
+      },
+      "examples": [
+        {
+          "en": "Can I use your phone?",
+          "vi": "Tôi có thể dùng điện thoại của bạn không?"
+        },
+        {
+          "en": "We use this room for meetings.",
+          "vi": "Chúng tôi sử dụng căn phòng này để họp."
+        }
+      ],
+      "distractors": [
+        "borrow",
+        "break",
+        "lose"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "use",
+      "topics": [
+        "p2-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-useful",
+      "word": "useful",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-46",
+      "sense": {
+        "vi": "hữu ích; có ích",
+        "def_en": "helping you to do or understand something"
+      },
+      "phrase": {
+        "en": "useful information",
+        "vi": "thông tin hữu ích"
+      },
+      "examples": [
+        {
+          "en": "This website is useful for learning English.",
+          "vi": "Trang web này hữu ích cho việc học tiếng Anh."
+        },
+        {
+          "en": "Thank you for the useful advice.",
+          "vi": "Cảm ơn bạn vì lời khuyên hữu ích."
+        }
+      ],
+      "distractors": [
+        "useless",
+        "dangerous",
+        "expensive"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "useful",
+      "topics": [
+        "p2-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-usually",
+      "word": "usually",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-46",
+      "sense": {
+        "vi": "thường thường; thường xuyên",
+        "def_en": "in the way that happens most of the time"
+      },
+      "phrase": {
+        "en": "usually get up early",
+        "vi": "thường thức dậy sớm"
+      },
+      "examples": [
+        {
+          "en": "I usually have breakfast at seven.",
+          "vi": "Tôi thường ăn sáng lúc bảy giờ."
+        },
+        {
+          "en": "She usually walks to work.",
+          "vi": "Cô ấy thường đi bộ đến chỗ làm."
+        }
+      ],
+      "distractors": [
+        "rarely",
+        "never",
+        "suddenly"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "usually",
+      "topics": [
+        "p2-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-vacation",
+      "word": "vacation",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-46",
+      "sense": {
+        "vi": "kỳ nghỉ",
+        "def_en": "a period of time when you do not work or study and can relax or travel"
+      },
+      "phrase": {
+        "en": "go on vacation",
+        "vi": "đi nghỉ"
+      },
+      "examples": [
+        {
+          "en": "We're going on vacation in July.",
+          "vi": "Chúng tôi sẽ đi nghỉ vào tháng Bảy."
+        },
+        {
+          "en": "He took a week of vacation.",
+          "vi": "Anh ấy nghỉ phép một tuần."
+        }
+      ],
+      "distractors": [
+        "meeting",
+        "exam",
+        "shift"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "vacation",
+      "topics": [
+        "p2-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-vegetable",
+      "word": "vegetable",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-46",
+      "sense": {
+        "vi": "rau; củ",
+        "def_en": "a plant or part of a plant that people eat as food"
+      },
+      "phrase": {
+        "en": "fresh vegetables",
+        "vi": "rau củ tươi"
+      },
+      "examples": [
+        {
+          "en": "You should eat more vegetables.",
+          "vi": "Bạn nên ăn nhiều rau hơn."
+        },
+        {
+          "en": "We grow vegetables in our garden.",
+          "vi": "Chúng tôi trồng rau trong vườn."
+        }
+      ],
+      "distractors": [
+        "fruit",
+        "meat",
+        "bread"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "vegetable",
+      "topics": [
+        "p2-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-very",
+      "word": "very",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-46",
+      "sense": {
+        "vi": "rất; vô cùng",
+        "def_en": "used to make an adjective or adverb stronger"
+      },
+      "phrase": {
+        "en": "very happy",
+        "vi": "rất vui"
+      },
+      "examples": [
+        {
+          "en": "I'm very happy to see you.",
+          "vi": "Tôi rất vui khi gặp bạn."
+        },
+        {
+          "en": "The test was very difficult.",
+          "vi": "Bài kiểm tra rất khó."
+        }
+      ],
+      "distractors": [
+        "slightly",
+        "hardly",
+        "never"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "very",
+      "topics": [
+        "p2-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

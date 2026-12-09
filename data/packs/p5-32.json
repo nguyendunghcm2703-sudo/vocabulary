@@ -1,0 +1,352 @@
+{
+  "pack": {
+    "id": "p5-32",
+    "dot": 5,
+    "title_vi": "Sức khỏe, an toàn và xã hội",
+    "title_en": "Health, safety & society",
+    "words": [
+      "w-killing",
+      "w-murder",
+      "w-poison",
+      "w-poisonous",
+      "w-sex",
+      "w-sexual",
+      "w-underwear",
+      "w-weapon"
+    ],
+    "theme": {
+      "h": 290,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-killing",
+      "word": "killing",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-32",
+      "sense": {
+        "vi": "việc giết người; hành vi làm chết",
+        "def_en": "the act of causing a person or animal to die"
+      },
+      "phrase": {
+        "en": "prevent the killing of wildlife",
+        "vi": "ngăn chặn việc giết hại động vật hoang dã"
+      },
+      "examples": [
+        {
+          "en": "The new rules aim to prevent the illegal killing of wild animals.",
+          "vi": "Các quy định mới nhằm ngăn chặn việc giết hại động vật hoang dã trái phép."
+        },
+        {
+          "en": "The report examines the causes of violence and killing in society.",
+          "vi": "Báo cáo xem xét nguyên nhân của bạo lực và việc giết người trong xã hội."
+        }
+      ],
+      "distractors": [
+        "rescue",
+        "protection",
+        "recovery"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "killing",
+      "topics": [
+        "p5-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-murder",
+      "word": "murder",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-32",
+      "sense": {
+        "vi": "tội giết người; hành vi sát hại",
+        "def_en": "the crime of deliberately killing another person"
+      },
+      "phrase": {
+        "en": "a murder investigation",
+        "vi": "cuộc điều tra án mạng"
+      },
+      "examples": [
+        {
+          "en": "The police opened a murder investigation after the incident.",
+          "vi": "Cảnh sát mở cuộc điều tra án mạng sau sự việc."
+        },
+        {
+          "en": "The novel is about a detective trying to solve a murder.",
+          "vi": "Cuốn tiểu thuyết kể về một thám tử đang cố phá một vụ án mạng."
+        },
+        {
+          "en": "The novel is about a murder mystery.",
+          "vi": "Cuốn tiểu thuyết kể về một bí ẩn xoay quanh vụ án mạng."
+        }
+      ],
+      "distractors": [
+        "theft",
+        "fraud",
+        "robbery"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "murder",
+      "topics": [
+        "p5-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-poison",
+      "word": "poison",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-32",
+      "sense": {
+        "vi": "chất độc; thuốc độc",
+        "def_en": "a substance that can cause illness or death if it enters a living body"
+      },
+      "phrase": {
+        "en": "a poisonous substance",
+        "vi": "một chất độc"
+      },
+      "examples": [
+        {
+          "en": "The label warns that the liquid contains poison.",
+          "vi": "Nhãn cảnh báo rằng chất lỏng có chứa chất độc."
+        },
+        {
+          "en": "The museum explains how people identified poison in the past.",
+          "vi": "Bảo tàng giải thích cách con người nhận biết chất độc trong quá khứ."
+        },
+        {
+          "en": "The label says the substance is a poison.",
+          "vi": "Nhãn ghi rõ chất này là chất độc."
+        }
+      ],
+      "distractors": [
+        "vitamin",
+        "nutrient",
+        "medicine"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "poison",
+      "topics": [
+        "p5-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-poisonous",
+      "word": "poisonous",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-32",
+      "sense": {
+        "vi": "có độc; chứa chất độc",
+        "def_en": "containing poison or able to cause harm when eaten, touched or breathed in"
+      },
+      "phrase": {
+        "en": "a poisonous plant",
+        "vi": "một loài cây có độc"
+      },
+      "examples": [
+        {
+          "en": "Some mushrooms are poisonous and should not be eaten.",
+          "vi": "Một số loại nấm có độc và không nên ăn."
+        },
+        {
+          "en": "The guide showed us how to recognise poisonous plants.",
+          "vi": "Người hướng dẫn chỉ cho chúng tôi cách nhận biết các loài cây có độc."
+        }
+      ],
+      "distractors": [
+        "edible",
+        "harmless",
+        "nutritious"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "poisonous",
+      "topics": [
+        "p5-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sex",
+      "word": "sex",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-32",
+      "sense": {
+        "vi": "giới tính; tình dục",
+        "def_en": "the state of being male or female; physical activity between adults"
+      },
+      "phrase": {
+        "en": "sex differences",
+        "vi": "sự khác biệt về giới tính"
+      },
+      "examples": [
+        {
+          "en": "The study examines differences between the sexes in access to education.",
+          "vi": "Nghiên cứu xem xét sự khác biệt giữa các giới trong cơ hội tiếp cận giáo dục."
+        },
+        {
+          "en": "The form asks for basic information such as age and sex.",
+          "vi": "Biểu mẫu yêu cầu thông tin cơ bản như tuổi và giới tính."
+        }
+      ],
+      "distractors": [
+        "age",
+        "height",
+        "nationality"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sex",
+      "topics": [
+        "p5-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sexual",
+      "word": "sexual",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-32",
+      "sense": {
+        "vi": "thuộc giới tính hoặc tình dục",
+        "def_en": "connected with sex, sexual activity, or the reproductive system"
+      },
+      "phrase": {
+        "en": "sexual health",
+        "vi": "sức khỏe tình dục"
+      },
+      "examples": [
+        {
+          "en": "The course provides age-appropriate information about sexual health.",
+          "vi": "Khóa học cung cấp thông tin phù hợp với độ tuổi về sức khỏe tình dục."
+        },
+        {
+          "en": "The law protects people from sexual harassment at work.",
+          "vi": "Pháp luật bảo vệ mọi người khỏi hành vi quấy rối tình dục tại nơi làm việc."
+        }
+      ],
+      "distractors": [
+        "financial",
+        "physical",
+        "emotional"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sexual",
+      "topics": [
+        "p5-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-underwear",
+      "word": "underwear",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-32",
+      "sense": {
+        "vi": "đồ lót",
+        "def_en": "clothes worn next to the skin under other clothes"
+      },
+      "phrase": {
+        "en": "cotton underwear",
+        "vi": "đồ lót bằng vải cotton"
+      },
+      "examples": [
+        {
+          "en": "The shop sells comfortable cotton underwear.",
+          "vi": "Cửa hàng bán đồ lót cotton thoải mái."
+        },
+        {
+          "en": "Pack enough underwear for the week-long trip.",
+          "vi": "Hãy mang đủ đồ lót cho chuyến đi kéo dài một tuần."
+        }
+      ],
+      "distractors": [
+        "outerwear",
+        "uniform",
+        "footwear"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "underwear",
+      "topics": [
+        "p5-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-weapon",
+      "word": "weapon",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 5,
+      "pack": "p5-32",
+      "sense": {
+        "vi": "vũ khí",
+        "def_en": "an object designed or used to hurt or threaten someone"
+      },
+      "phrase": {
+        "en": "a dangerous weapon",
+        "vi": "một vũ khí nguy hiểm"
+      },
+      "examples": [
+        {
+          "en": "The museum displays historical weapons in a secure exhibition.",
+          "vi": "Bảo tàng trưng bày các vũ khí lịch sử trong khu triển lãm an toàn."
+        },
+        {
+          "en": "The law places strict limits on carrying weapons in public places.",
+          "vi": "Pháp luật đặt ra những giới hạn nghiêm ngặt đối với việc mang vũ khí ở nơi công cộng."
+        }
+      ],
+      "distractors": [
+        "tool",
+        "instrument",
+        "device"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "weapon",
+      "topics": [
+        "p5-32"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

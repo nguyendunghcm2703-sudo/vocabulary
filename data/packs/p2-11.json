@@ -1,0 +1,385 @@
+{
+  "pack": {
+    "id": "p2-11",
+    "dot": 2,
+    "title_vi": "Đồ uống và trái cây",
+    "words": [
+      "w-drink",
+      "w-water",
+      "w-glass",
+      "w-bottle",
+      "w-fruit",
+      "w-apple",
+      "w-banana",
+      "w-orange",
+      "w-food"
+    ],
+    "title_en": "Drinks and fruit",
+    "theme": {
+      "h": 140,
+      "e": "🥤"
+    }
+  },
+  "words": [
+    {
+      "id": "w-drink",
+      "word": "drink",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-11",
+      "sense": {
+        "vi": "uống",
+        "def_en": "to take water, tea or other liquid into your mouth"
+      },
+      "phrase": {
+        "en": "drink water",
+        "vi": "uống nước"
+      },
+      "examples": [
+        {
+          "en": "I drink water every day.",
+          "vi": "Tôi uống nước mỗi ngày."
+        },
+        {
+          "en": "Do you want to drink tea?",
+          "vi": "Bạn có muốn uống trà không?"
+        }
+      ],
+      "distractors": [
+        "eat",
+        "cook",
+        "wear"
+      ],
+      "status": "draft",
+      "icon": "🥤",
+      "normalized_word": "drink",
+      "topics": [
+        "p2-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-water",
+      "word": "water",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-11",
+      "sense": {
+        "vi": "nước",
+        "def_en": "the clear liquid you drink"
+      },
+      "phrase": {
+        "en": "a glass of water",
+        "vi": "một ly nước"
+      },
+      "examples": [
+        {
+          "en": "I drink water every day.",
+          "vi": "Tôi uống nước mỗi ngày."
+        },
+        {
+          "en": "Water is good for you.",
+          "vi": "Nước tốt cho bạn."
+        }
+      ],
+      "distractors": [
+        "glass",
+        "bottle",
+        "month"
+      ],
+      "status": "draft",
+      "icon": "💧",
+      "normalized_word": "water",
+      "topics": [
+        "p2-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-glass",
+      "word": "glass",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-11",
+      "sense": {
+        "vi": "cái ly",
+        "def_en": "a container for drinks, made of glass"
+      },
+      "phrase": {
+        "en": "a glass of water",
+        "vi": "một ly nước"
+      },
+      "examples": [
+        {
+          "en": "I want a glass of milk.",
+          "vi": "Tôi muốn một ly sữa."
+        },
+        {
+          "en": "She has a glass in her hand.",
+          "vi": "Cô ấy cầm một cái ly trong tay."
+        }
+      ],
+      "distractors": [
+        "water",
+        "fruit",
+        "window"
+      ],
+      "status": "draft",
+      "icon": "🥛",
+      "normalized_word": "glass",
+      "topics": [
+        "p2-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bottle",
+      "word": "bottle",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-11",
+      "sense": {
+        "vi": "cái chai",
+        "def_en": "a container, usually made of glass or plastic, for holding liquids"
+      },
+      "phrase": {
+        "en": "a bottle of water",
+        "vi": "một chai nước"
+      },
+      "examples": [
+        {
+          "en": "I have a bottle of water.",
+          "vi": "Tôi có một chai nước."
+        },
+        {
+          "en": "The baby has a bottle of milk.",
+          "vi": "Em bé có một bình sữa."
+        }
+      ],
+      "distractors": [
+        "water",
+        "fruit",
+        "ear"
+      ],
+      "status": "draft",
+      "icon": "🍼",
+      "normalized_word": "bottle",
+      "topics": [
+        "p2-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fruit",
+      "word": "fruit",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-11",
+      "sense": {
+        "vi": "trái cây",
+        "def_en": "a part of a plant that contains seeds and can be eaten"
+      },
+      "phrase": {
+        "en": "I like fruit",
+        "vi": "tôi thích trái cây"
+      },
+      "examples": [
+        {
+          "en": "I eat fruit every day.",
+          "vi": "Tôi ăn trái cây mỗi ngày."
+        },
+        {
+          "en": "An apple is a fruit.",
+          "vi": "Quả táo là một loại trái cây."
+        }
+      ],
+      "distractors": [
+        "water",
+        "glass",
+        "kitchen"
+      ],
+      "status": "draft",
+      "icon": "🍇",
+      "normalized_word": "fruit",
+      "topics": [
+        "p2-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-apple",
+      "word": "apple",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-11",
+      "sense": {
+        "vi": "quả táo",
+        "def_en": "a round fruit, red or green"
+      },
+      "phrase": {
+        "en": "an apple a day",
+        "vi": "mỗi ngày một quả táo"
+      },
+      "examples": [
+        {
+          "en": "I eat an apple every morning.",
+          "vi": "Tôi ăn một quả táo mỗi sáng."
+        },
+        {
+          "en": "The apple is red.",
+          "vi": "Quả táo màu đỏ."
+        }
+      ],
+      "distractors": [
+        "water",
+        "glass",
+        "bottle"
+      ],
+      "status": "draft",
+      "icon": "🍎",
+      "normalized_word": "apple",
+      "topics": [
+        "p2-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-banana",
+      "word": "banana",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-11",
+      "sense": {
+        "vi": "quả chuối",
+        "def_en": "a long yellow fruit"
+      },
+      "phrase": {
+        "en": "a banana",
+        "vi": "một quả chuối"
+      },
+      "examples": [
+        {
+          "en": "A banana is yellow.",
+          "vi": "Quả chuối màu vàng."
+        },
+        {
+          "en": "I have a banana for breakfast.",
+          "vi": "Tôi ăn một quả chuối vào bữa sáng."
+        }
+      ],
+      "distractors": [
+        "water",
+        "glass",
+        "farm"
+      ],
+      "status": "draft",
+      "icon": "🍌",
+      "normalized_word": "banana",
+      "topics": [
+        "p2-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-orange",
+      "word": "orange",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-11",
+      "sense": {
+        "vi": "quả cam",
+        "def_en": "a round fruit with an orange skin"
+      },
+      "phrase": {
+        "en": "an orange",
+        "vi": "một quả cam"
+      },
+      "examples": [
+        {
+          "en": "She eats an orange.",
+          "vi": "Cô ấy ăn một quả cam."
+        },
+        {
+          "en": "Do you want an orange?",
+          "vi": "Bạn có muốn một quả cam không?"
+        }
+      ],
+      "distractors": [
+        "water",
+        "glass",
+        "arm"
+      ],
+      "status": "draft",
+      "icon": "🍊",
+      "normalized_word": "orange",
+      "topics": [
+        "p2-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-food",
+      "word": "food",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-11",
+      "sense": {
+        "vi": "đồ ăn; thức ăn",
+        "def_en": "things people eat"
+      },
+      "phrase": {
+        "en": "good food",
+        "vi": "đồ ăn ngon"
+      },
+      "examples": [
+        {
+          "en": "I like Vietnamese food.",
+          "vi": "Tôi thích món ăn Việt Nam."
+        },
+        {
+          "en": "The food is good here.",
+          "vi": "Đồ ăn ở đây ngon."
+        }
+      ],
+      "distractors": [
+        "water",
+        "glass",
+        "street"
+      ],
+      "status": "draft",
+      "icon": "🍔",
+      "normalized_word": "food",
+      "topics": [
+        "p2-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

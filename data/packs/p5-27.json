@@ -1,0 +1,901 @@
+{
+  "pack": {
+    "id": "p5-27",
+    "dot": 5,
+    "title_vi": "Hành động, cấu trúc và thay đổi",
+    "title_en": "Actions, structures & change",
+    "words": [
+      "w-capture",
+      "w-conflict",
+      "w-defeat",
+      "w-defend",
+      "w-drag",
+      "w-flame",
+      "w-grab",
+      "w-heel",
+      "w-hollow",
+      "w-mass",
+      "w-organ",
+      "w-revolution",
+      "w-strike",
+      "w-transfer",
+      "w-trial",
+      "w-tune",
+      "w-tunnel",
+      "w-unknown",
+      "w-vast",
+      "w-zone",
+      "w-victory"
+    ],
+    "theme": {
+      "h": 290,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-capture",
+      "word": "capture",
+      "pos": "v./n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-27",
+      "sense": {
+        "vi": "ghi lại; chụp lại",
+        "def_en": "to record or represent something, such as an image, moment or detail"
+      },
+      "phrase": {
+        "en": "capture a moment",
+        "vi": "ghi lại một khoảnh khắc"
+      },
+      "examples": [
+        {
+          "en": "The photographer captured the colours of the sunset.",
+          "vi": "Nhiếp ảnh gia đã ghi lại màu sắc của hoàng hôn."
+        },
+        {
+          "en": "This report captures the main points of the discussion.",
+          "vi": "Bản báo cáo này ghi lại những điểm chính của cuộc thảo luận."
+        },
+        {
+          "en": "The camera captured the beautiful view.",
+          "vi": "Máy ảnh ghi lại khung cảnh tuyệt đẹp."
+        }
+      ],
+      "distractors": [
+        "miss",
+        "erase",
+        "release"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "capture",
+      "topics": [
+        "p5-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-conflict",
+      "word": "conflict",
+      "pos": "n./v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-27",
+      "sense": {
+        "vi": "sự xung đột; mâu thuẫn",
+        "def_en": "a serious disagreement or a situation in which ideas or interests are opposed"
+      },
+      "phrase": {
+        "en": "a conflict of interest",
+        "vi": "xung đột lợi ích"
+      },
+      "examples": [
+        {
+          "en": "There is a conflict between the two departments over the budget.",
+          "vi": "Có sự bất đồng giữa hai phòng ban về ngân sách."
+        },
+        {
+          "en": "The story explores the conflict between tradition and change.",
+          "vi": "Câu chuyện khám phá mâu thuẫn giữa truyền thống và sự thay đổi."
+        },
+        {
+          "en": "The two groups conflicted over the proposed changes.",
+          "vi": "Hai nhóm bất đồng gay gắt về những thay đổi được đề xuất."
+        }
+      ],
+      "distractors": [
+        "agreement",
+        "harmony",
+        "similarity"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "conflict",
+      "topics": [
+        "p5-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-defeat",
+      "word": "defeat",
+      "pos": "v./n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-27",
+      "sense": {
+        "vi": "đánh bại; vượt qua",
+        "def_en": "to win against someone or something in a competition"
+      },
+      "phrase": {
+        "en": "defeat an opponent",
+        "vi": "đánh bại đối thủ"
+      },
+      "examples": [
+        {
+          "en": "Our team managed to defeat the champions.",
+          "vi": "Đội chúng tôi đã đánh bại được nhà vô địch."
+        },
+        {
+          "en": "She defeated several strong players to reach the final.",
+          "vi": "Cô ấy vượt qua nhiều đối thủ mạnh để vào chung kết."
+        },
+        {
+          "en": "Our team suffered a narrow defeat.",
+          "vi": "Đội chúng tôi chịu một thất bại sít sao."
+        }
+      ],
+      "distractors": [
+        "support",
+        "join",
+        "follow"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "defeat",
+      "topics": [
+        "p5-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-defend",
+      "word": "defend",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-27",
+      "sense": {
+        "vi": "bảo vệ; biện hộ",
+        "def_en": "to protect someone or something from attack or criticism"
+      },
+      "phrase": {
+        "en": "defend an idea",
+        "vi": "bảo vệ một ý tưởng"
+      },
+      "examples": [
+        {
+          "en": "He defended his decision with clear evidence.",
+          "vi": "Anh ấy bảo vệ quyết định của mình bằng bằng chứng rõ ràng."
+        },
+        {
+          "en": "The walls were built to defend the town.",
+          "vi": "Những bức tường được xây dựng để bảo vệ thị trấn."
+        }
+      ],
+      "distractors": [
+        "attack",
+        "blame",
+        "abandon"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "defend",
+      "topics": [
+        "p5-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-drag",
+      "word": "drag",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-27",
+      "sense": {
+        "vi": "kéo lê; kéo",
+        "def_en": "to pull something along a surface, usually with difficulty"
+      },
+      "phrase": {
+        "en": "drag a chair",
+        "vi": "kéo một chiếc ghế"
+      },
+      "examples": [
+        {
+          "en": "She had to drag the heavy suitcase upstairs.",
+          "vi": "Cô ấy phải kéo chiếc va-li nặng lên cầu thang."
+        },
+        {
+          "en": "You can drag the file into this folder.",
+          "vi": "Bạn có thể kéo tệp vào thư mục này."
+        }
+      ],
+      "distractors": [
+        "lift",
+        "push",
+        "drop"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "drag",
+      "topics": [
+        "p5-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-flame",
+      "word": "flame",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-27",
+      "sense": {
+        "vi": "ngọn lửa",
+        "def_en": "the bright, hot part of a fire"
+      },
+      "phrase": {
+        "en": "a candle flame",
+        "vi": "ngọn lửa nến"
+      },
+      "examples": [
+        {
+          "en": "A small flame appeared at the end of the candle.",
+          "vi": "Một ngọn lửa nhỏ xuất hiện ở đầu cây nến."
+        },
+        {
+          "en": "The blue flame was easy to see in the dark.",
+          "vi": "Ngọn lửa xanh dễ nhìn thấy trong bóng tối."
+        }
+      ],
+      "distractors": [
+        "smoke",
+        "ash",
+        "steam"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "flame",
+      "topics": [
+        "p5-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-grab",
+      "word": "grab",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-27",
+      "sense": {
+        "vi": "chộp lấy; nắm lấy",
+        "def_en": "to take or hold something suddenly or quickly"
+      },
+      "phrase": {
+        "en": "grab a handle",
+        "vi": "nắm lấy tay cầm"
+      },
+      "examples": [
+        {
+          "en": "He grabbed his coat and left the room.",
+          "vi": "Anh ấy chộp lấy áo khoác rồi rời khỏi phòng."
+        },
+        {
+          "en": "Grab the rail when you get on the bus.",
+          "vi": "Hãy nắm tay vịn khi lên xe buýt."
+        }
+      ],
+      "distractors": [
+        "release",
+        "return",
+        "lend"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "grab",
+      "topics": [
+        "p5-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-heel",
+      "word": "heel",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-27",
+      "sense": {
+        "vi": "gót chân; gót giày",
+        "def_en": "the back part of your foot or the raised back part of a shoe"
+      },
+      "phrase": {
+        "en": "high heel",
+        "vi": "giày gót cao"
+      },
+      "examples": [
+        {
+          "en": "The back of my shoe rubbed against my heel.",
+          "vi": "Phần sau giày cọ vào gót chân tôi."
+        },
+        {
+          "en": "These boots have a low heel.",
+          "vi": "Đôi bốt này có phần gót thấp."
+        }
+      ],
+      "distractors": [
+        "toe",
+        "sole",
+        "ankle"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "heel",
+      "topics": [
+        "p5-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hollow",
+      "word": "hollow",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-27",
+      "sense": {
+        "vi": "rỗng; rỗng bên trong",
+        "def_en": "having an empty space inside"
+      },
+      "phrase": {
+        "en": "a hollow tree",
+        "vi": "một thân cây rỗng"
+      },
+      "examples": [
+        {
+          "en": "An owl had made a nest inside the hollow tree.",
+          "vi": "Một con cú đã làm tổ bên trong thân cây rỗng."
+        },
+        {
+          "en": "The metal tube is hollow.",
+          "vi": "Ống kim loại này rỗng bên trong."
+        }
+      ],
+      "distractors": [
+        "solid",
+        "thick",
+        "heavy"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "hollow",
+      "topics": [
+        "p5-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mass",
+      "word": "mass",
+      "pos": "n./adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-27",
+      "sense": {
+        "vi": "khối lượng lớn; số lượng lớn",
+        "def_en": "a large amount or quantity of something"
+      },
+      "phrase": {
+        "en": "a mass of information",
+        "vi": "một lượng thông tin lớn"
+      },
+      "examples": [
+        {
+          "en": "We collected a mass of information for the report.",
+          "vi": "Chúng tôi đã thu thập một lượng lớn thông tin cho báo cáo."
+        },
+        {
+          "en": "A mass of clouds covered the sky.",
+          "vi": "Một khối mây lớn bao phủ bầu trời."
+        },
+        {
+          "en": "The building has a mass of about 500 tonnes.",
+          "vi": "Tòa nhà có khối lượng khoảng 500 tấn."
+        }
+      ],
+      "distractors": [
+        "shortage",
+        "piece",
+        "sample"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "mass",
+      "topics": [
+        "p5-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-organ",
+      "word": "organ",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-27",
+      "sense": {
+        "vi": "cơ quan (trong cơ thể)",
+        "def_en": "a part of the body that has a particular function"
+      },
+      "phrase": {
+        "en": "an internal organ",
+        "vi": "một cơ quan nội tạng"
+      },
+      "examples": [
+        {
+          "en": "The heart is an important organ in the human body.",
+          "vi": "Tim là một cơ quan quan trọng trong cơ thể người."
+        },
+        {
+          "en": "Each organ has a different role.",
+          "vi": "Mỗi cơ quan có một vai trò khác nhau."
+        }
+      ],
+      "distractors": [
+        "limb",
+        "surface",
+        "joint"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "organ",
+      "topics": [
+        "p5-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-revolution",
+      "word": "revolution",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-27",
+      "sense": {
+        "vi": "cuộc cách mạng; sự thay đổi lớn",
+        "def_en": "a complete change in ways of thinking or doing something"
+      },
+      "phrase": {
+        "en": "a technological revolution",
+        "vi": "một cuộc cách mạng công nghệ"
+      },
+      "examples": [
+        {
+          "en": "The internet caused a revolution in communication.",
+          "vi": "Internet đã tạo ra một cuộc cách mạng trong giao tiếp."
+        },
+        {
+          "en": "The invention marked a revolution in farming methods.",
+          "vi": "Phát minh này đánh dấu một cuộc cách mạng trong phương pháp canh tác."
+        }
+      ],
+      "distractors": [
+        "routine",
+        "pause",
+        "tradition"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "revolution",
+      "topics": [
+        "p5-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-strike",
+      "word": "strike",
+      "pos": "v./n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-27",
+      "sense": {
+        "vi": "cuộc đình công",
+        "def_en": "a period when workers stop working to protest about pay or conditions"
+      },
+      "phrase": {
+        "en": "go on strike",
+        "vi": "đình công"
+      },
+      "examples": [
+        {
+          "en": "Rail workers voted to go on strike next week.",
+          "vi": "Nhân viên đường sắt đã bỏ phiếu đình công vào tuần tới."
+        },
+        {
+          "en": "The strike caused delays across the transport network.",
+          "vi": "Cuộc đình công gây ra tình trạng chậm trễ trên toàn mạng lưới giao thông."
+        },
+        {
+          "en": "The workers voted to strike.",
+          "vi": "Các công nhân bỏ phiếu quyết định đình công."
+        }
+      ],
+      "distractors": [
+        "promotion",
+        "holiday",
+        "recruitment"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "strike",
+      "topics": [
+        "p5-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-transfer",
+      "word": "transfer",
+      "pos": "v./n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-27",
+      "sense": {
+        "vi": "chuyển; chuyển giao",
+        "def_en": "to move someone or something from one place, person or situation to another"
+      },
+      "phrase": {
+        "en": "transfer money",
+        "vi": "chuyển tiền"
+      },
+      "examples": [
+        {
+          "en": "You can transfer the photos to your computer.",
+          "vi": "Bạn có thể chuyển ảnh sang máy tính."
+        },
+        {
+          "en": "The company transferred her to its Singapore office.",
+          "vi": "Công ty chuyển cô ấy đến văn phòng ở Singapore."
+        },
+        {
+          "en": "The club completed the transfer of the player.",
+          "vi": "Câu lạc bộ đã hoàn tất việc chuyển nhượng cầu thủ."
+        }
+      ],
+      "distractors": [
+        "borrow",
+        "destroy",
+        "remain"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "transfer",
+      "topics": [
+        "p5-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-trial",
+      "word": "trial",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-27",
+      "sense": {
+        "vi": "thử nghiệm; cuộc thử",
+        "def_en": "a test of something to discover how well it works"
+      },
+      "phrase": {
+        "en": "a free trial",
+        "vi": "bản dùng thử miễn phí"
+      },
+      "examples": [
+        {
+          "en": "The app offers a seven-day free trial.",
+          "vi": "Ứng dụng cung cấp bản dùng thử miễn phí trong bảy ngày."
+        },
+        {
+          "en": "The new system is currently on trial in three schools.",
+          "vi": "Hệ thống mới hiện đang được thử nghiệm tại ba trường học."
+        }
+      ],
+      "distractors": [
+        "guarantee",
+        "reward",
+        "failure"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "trial",
+      "topics": [
+        "p5-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tune",
+      "word": "tune",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-27",
+      "sense": {
+        "vi": "giai điệu",
+        "def_en": "a series of musical notes that form a recognizable piece of music"
+      },
+      "phrase": {
+        "en": "a catchy tune",
+        "vi": "một giai điệu bắt tai"
+      },
+      "examples": [
+        {
+          "en": "I recognized the tune but could not remember its name.",
+          "vi": "Tôi nhận ra giai điệu nhưng không nhớ tên của nó."
+        },
+        {
+          "en": "She hummed a familiar tune while cooking.",
+          "vi": "Cô ấy ngân nga một giai điệu quen thuộc khi nấu ăn."
+        }
+      ],
+      "distractors": [
+        "rhythm",
+        "silence",
+        "noise"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "tune",
+      "topics": [
+        "p5-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tunnel",
+      "word": "tunnel",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-27",
+      "sense": {
+        "vi": "đường hầm",
+        "def_en": "a passage built underground or through a mountain"
+      },
+      "phrase": {
+        "en": "a railway tunnel",
+        "vi": "đường hầm đường sắt"
+      },
+      "examples": [
+        {
+          "en": "The train disappeared into a long tunnel.",
+          "vi": "Con tàu biến mất trong một đường hầm dài."
+        },
+        {
+          "en": "They are building a tunnel under the river.",
+          "vi": "Họ đang xây dựng một đường hầm bên dưới con sông."
+        }
+      ],
+      "distractors": [
+        "bridge",
+        "platform",
+        "crossing"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "tunnel",
+      "topics": [
+        "p5-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-unknown",
+      "word": "unknown",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-27",
+      "sense": {
+        "vi": "chưa được biết đến; không rõ",
+        "def_en": "not known or familiar"
+      },
+      "phrase": {
+        "en": "an unknown artist",
+        "vi": "một nghệ sĩ chưa được biết đến"
+      },
+      "examples": [
+        {
+          "en": "The painting was created by an unknown artist.",
+          "vi": "Bức tranh được sáng tác bởi một nghệ sĩ chưa được biết đến."
+        },
+        {
+          "en": "The cause of the problem remains unknown.",
+          "vi": "Nguyên nhân của vấn đề vẫn chưa được xác định."
+        }
+      ],
+      "distractors": [
+        "famous",
+        "certain",
+        "familiar"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "unknown",
+      "topics": [
+        "p5-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-vast",
+      "word": "vast",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-27",
+      "sense": {
+        "vi": "rộng lớn; bao la",
+        "def_en": "extremely large in area, size or amount"
+      },
+      "phrase": {
+        "en": "a vast area",
+        "vi": "một khu vực rộng lớn"
+      },
+      "examples": [
+        {
+          "en": "The park covers a vast area of the city.",
+          "vi": "Công viên chiếm một khu vực rộng lớn của thành phố."
+        },
+        {
+          "en": "Researchers have access to a vast amount of data.",
+          "vi": "Các nhà nghiên cứu có quyền truy cập vào một lượng dữ liệu khổng lồ."
+        }
+      ],
+      "distractors": [
+        "narrow",
+        "tiny",
+        "limited"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "vast",
+      "topics": [
+        "p5-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-zone",
+      "word": "zone",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-27",
+      "sense": {
+        "vi": "khu vực; vùng",
+        "def_en": "an area with a particular purpose or feature"
+      },
+      "phrase": {
+        "en": "a quiet zone",
+        "vi": "khu vực yên tĩnh"
+      },
+      "examples": [
+        {
+          "en": "Please keep your phone silent in this zone.",
+          "vi": "Vui lòng để điện thoại ở chế độ im lặng trong khu vực này."
+        },
+        {
+          "en": "The city has created a new pedestrian zone.",
+          "vi": "Thành phố đã tạo ra một khu vực dành riêng cho người đi bộ."
+        }
+      ],
+      "distractors": [
+        "border",
+        "route",
+        "distance"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "zone",
+      "topics": [
+        "p5-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-victory",
+      "word": "victory",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-27",
+      "sense": {
+        "vi": "chiến thắng",
+        "def_en": "success in a game, competition or struggle"
+      },
+      "phrase": {
+        "en": "a narrow victory",
+        "vi": "chiến thắng sít sao"
+      },
+      "examples": [
+        {
+          "en": "The team celebrated its victory after the final match.",
+          "vi": "Đội đã ăn mừng chiến thắng sau trận đấu cuối cùng."
+        },
+        {
+          "en": "It was a major victory for the research team.",
+          "vi": "Đó là một thành công lớn đối với nhóm nghiên cứu."
+        }
+      ],
+      "distractors": [
+        "defeat",
+        "draw",
+        "delay"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "victory",
+      "topics": [
+        "p5-27"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p3-26",
+    "dot": 3,
+    "title_vi": "Con người, sức khỏe và xã hội",
+    "title_en": "People, Health & Society",
+    "words": [
+      "w-huge",
+      "w-human",
+      "w-hurt",
+      "w-ideal",
+      "w-identify",
+      "w-ill",
+      "w-illness",
+      "w-image",
+      "w-immediately",
+      "w-impossible",
+      "w-included",
+      "w-including",
+      "w-increase",
+      "w-incredible",
+      "w-independent",
+      "w-individual",
+      "w-industry",
+      "w-informal",
+      "w-injury",
+      "w-insect"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-huge",
+      "word": "huge",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-26",
+      "sense": {
+        "vi": "khổng lồ; rất lớn",
+        "def_en": "extremely large in size or amount"
+      },
+      "phrase": {
+        "en": "a huge difference",
+        "vi": "một sự khác biệt rất lớn"
+      },
+      "examples": [
+        {
+          "en": "There was a huge crowd at the festival.",
+          "vi": "Có một đám đông khổng lồ tại lễ hội."
+        },
+        {
+          "en": "Their new house has a huge garden.",
+          "vi": "Ngôi nhà mới của họ có một khu vườn rất rộng."
+        }
+      ],
+      "distractors": [
+        "tiny",
+        "narrow",
+        "short"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "huge",
+      "topics": [
+        "p3-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-human",
+      "word": "human",
+      "pos": "adj./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-26",
+      "sense": {
+        "vi": "thuộc về con người",
+        "def_en": "relating to people rather than animals or machines"
+      },
+      "phrase": {
+        "en": "human life",
+        "vi": "cuộc sống con người"
+      },
+      "examples": [
+        {
+          "en": "Making mistakes is part of being human.",
+          "vi": "Mắc lỗi là một phần của việc làm người."
+        },
+        {
+          "en": "The museum explores human history.",
+          "vi": "Bảo tàng tìm hiểu lịch sử loài người."
+        }
+      ],
+      "distractors": [
+        "person",
+        "animal",
+        "machine"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "human",
+      "topics": [
+        "p3-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hurt",
+      "word": "hurt",
+      "pos": "v./adj./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-26",
+      "sense": {
+        "vi": "làm đau; bị đau; làm tổn thương",
+        "def_en": "to cause physical pain or emotional sadness"
+      },
+      "phrase": {
+        "en": "hurt your arm",
+        "vi": "làm đau cánh tay"
+      },
+      "examples": [
+        {
+          "en": "I hurt my foot while playing football.",
+          "vi": "Tôi bị đau chân khi chơi bóng đá."
+        },
+        {
+          "en": "His words hurt her feelings.",
+          "vi": "Những lời nói của anh ấy làm cô ấy tổn thương."
+        }
+      ],
+      "distractors": [
+        "help",
+        "comfort",
+        "protect"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "hurt",
+      "topics": [
+        "p3-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ideal",
+      "word": "ideal",
+      "pos": "adj./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-26",
+      "sense": {
+        "vi": "lý tưởng; hoàn hảo cho mục đích nào đó",
+        "def_en": "perfect or most suitable for a particular purpose"
+      },
+      "phrase": {
+        "en": "an ideal place",
+        "vi": "một nơi lý tưởng"
+      },
+      "examples": [
+        {
+          "en": "This small café is an ideal place to study.",
+          "vi": "Quán cà phê nhỏ này là nơi lý tưởng để học."
+        },
+        {
+          "en": "Spring is the ideal time to visit the city.",
+          "vi": "Mùa xuân là thời điểm lý tưởng để thăm thành phố."
+        }
+      ],
+      "distractors": [
+        "awful",
+        "ordinary",
+        "unsuitable"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "ideal",
+      "topics": [
+        "p3-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-identify",
+      "word": "identify",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-26",
+      "sense": {
+        "vi": "nhận dạng; xác định; nhận ra",
+        "def_en": "to recognize someone or something and say who or what they are"
+      },
+      "phrase": {
+        "en": "identify a problem",
+        "vi": "xác định một vấn đề"
+      },
+      "examples": [
+        {
+          "en": "Can you identify the person in this photo?",
+          "vi": "Bạn có nhận ra người trong bức ảnh này không?"
+        },
+        {
+          "en": "We need to identify the main reason for the delay.",
+          "vi": "Chúng ta cần xác định nguyên nhân chính của sự chậm trễ."
+        }
+      ],
+      "distractors": [
+        "forget",
+        "ignore",
+        "confuse"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "identify",
+      "topics": [
+        "p3-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ill",
+      "word": "ill",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-26",
+      "sense": {
+        "vi": "ốm; bị bệnh",
+        "def_en": "not feeling well because of a disease or other health problem"
+      },
+      "phrase": {
+        "en": "feel ill",
+        "vi": "cảm thấy không khỏe"
+      },
+      "examples": [
+        {
+          "en": "She stayed at home because she was ill.",
+          "vi": "Cô ấy ở nhà vì bị ốm."
+        },
+        {
+          "en": "I felt ill after the long journey.",
+          "vi": "Tôi cảm thấy không khỏe sau chuyến đi dài."
+        }
+      ],
+      "distractors": [
+        "healthy",
+        "well",
+        "strong"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "ill",
+      "topics": [
+        "p3-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-illness",
+      "word": "illness",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-26",
+      "sense": {
+        "vi": "bệnh tật; căn bệnh",
+        "def_en": "a condition in which a person is not healthy"
+      },
+      "phrase": {
+        "en": "a serious illness",
+        "vi": "một căn bệnh nghiêm trọng"
+      },
+      "examples": [
+        {
+          "en": "He missed work because of an illness.",
+          "vi": "Anh ấy nghỉ làm vì bị bệnh."
+        },
+        {
+          "en": "The doctor explained how to prevent the illness.",
+          "vi": "Bác sĩ giải thích cách phòng ngừa căn bệnh."
+        }
+      ],
+      "distractors": [
+        "disease",
+        "condition",
+        "health"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "illness",
+      "topics": [
+        "p3-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-image",
+      "word": "image",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-26",
+      "sense": {
+        "vi": "hình ảnh; bức ảnh; hình tượng",
+        "def_en": "a picture or visual representation of someone or something"
+      },
+      "phrase": {
+        "en": "a clear image",
+        "vi": "một hình ảnh rõ nét"
+      },
+      "examples": [
+        {
+          "en": "The image on the screen was very clear.",
+          "vi": "Hình ảnh trên màn hình rất rõ."
+        },
+        {
+          "en": "The company wants to improve its public image.",
+          "vi": "Công ty muốn cải thiện hình ảnh trước công chúng."
+        }
+      ],
+      "distractors": [
+        "picture",
+        "photograph",
+        "photo"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "image",
+      "topics": [
+        "p3-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-immediately",
+      "word": "immediately",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-26",
+      "sense": {
+        "vi": "ngay lập tức",
+        "def_en": "without waiting or delay"
+      },
+      "phrase": {
+        "en": "reply immediately",
+        "vi": "trả lời ngay lập tức"
+      },
+      "examples": [
+        {
+          "en": "Please call me immediately if plans change.",
+          "vi": "Vui lòng gọi cho tôi ngay nếu kế hoạch thay đổi."
+        },
+        {
+          "en": "The teacher immediately noticed the mistake.",
+          "vi": "Giáo viên lập tức nhận ra lỗi sai."
+        }
+      ],
+      "distractors": [
+        "eventually",
+        "later",
+        "rarely"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "immediately",
+      "topics": [
+        "p3-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-impossible",
+      "word": "impossible",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-26",
+      "sense": {
+        "vi": "không thể; bất khả thi",
+        "def_en": "not able to happen or be done"
+      },
+      "phrase": {
+        "en": "almost impossible",
+        "vi": "gần như không thể"
+      },
+      "examples": [
+        {
+          "en": "It is impossible to finish everything in five minutes.",
+          "vi": "Không thể hoàn thành mọi thứ trong năm phút."
+        },
+        {
+          "en": "The task seemed impossible at first.",
+          "vi": "Lúc đầu nhiệm vụ có vẻ bất khả thi."
+        }
+      ],
+      "distractors": [
+        "possible",
+        "easy",
+        "likely"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "impossible",
+      "topics": [
+        "p3-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-included",
+      "word": "included",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-26",
+      "sense": {
+        "vi": "được bao gồm; đã tính trong giá",
+        "def_en": "contained as part of a whole or a total"
+      },
+      "phrase": {
+        "en": "breakfast included",
+        "vi": "đã bao gồm bữa sáng"
+      },
+      "examples": [
+        {
+          "en": "The price is included in your monthly bill.",
+          "vi": "Khoản phí đã được tính trong hóa đơn hằng tháng của bạn."
+        },
+        {
+          "en": "A map is included with the guidebook.",
+          "vi": "Một tấm bản đồ được kèm theo sách hướng dẫn."
+        }
+      ],
+      "distractors": [
+        "separate",
+        "extra",
+        "missing"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "included",
+      "topics": [
+        "p3-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-including",
+      "word": "including",
+      "pos": "prep.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-26",
+      "sense": {
+        "vi": "bao gồm cả; kể cả",
+        "def_en": "used to show that someone or something is part of a group or total"
+      },
+      "phrase": {
+        "en": "including tax",
+        "vi": "bao gồm thuế"
+      },
+      "examples": [
+        {
+          "en": "Everyone is coming, including my neighbours.",
+          "vi": "Mọi người đều sẽ đến, kể cả hàng xóm của tôi."
+        },
+        {
+          "en": "The ticket costs ten dollars, including lunch.",
+          "vi": "Vé có giá mười đô la, bao gồm cả bữa trưa."
+        }
+      ],
+      "distractors": [
+        "except",
+        "without",
+        "despite"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "including",
+      "topics": [
+        "p3-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-increase",
+      "word": "increase",
+      "pos": "v./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-26",
+      "sense": {
+        "vi": "tăng; gia tăng",
+        "def_en": "to become or make something greater in number, size, amount or degree"
+      },
+      "phrase": {
+        "en": "increase the price",
+        "vi": "tăng giá"
+      },
+      "examples": [
+        {
+          "en": "The number of visitors may increase next year.",
+          "vi": "Số lượng khách tham quan có thể tăng vào năm tới."
+        },
+        {
+          "en": "We need to increase the amount of time for practice.",
+          "vi": "Chúng ta cần tăng thời gian luyện tập."
+        }
+      ],
+      "distractors": [
+        "reduce",
+        "lower",
+        "decrease"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "increase",
+      "topics": [
+        "p3-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-incredible",
+      "word": "incredible",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-26",
+      "sense": {
+        "vi": "khó tin; tuyệt vời",
+        "def_en": "very surprising or difficult to believe; extremely good"
+      },
+      "phrase": {
+        "en": "an incredible view",
+        "vi": "một khung cảnh tuyệt đẹp"
+      },
+      "examples": [
+        {
+          "en": "We had an incredible view from the hotel room.",
+          "vi": "Chúng tôi có một khung cảnh tuyệt đẹp từ phòng khách sạn."
+        },
+        {
+          "en": "It is incredible how quickly the children learn.",
+          "vi": "Thật đáng kinh ngạc khi bọn trẻ học nhanh đến vậy."
+        }
+      ],
+      "distractors": [
+        "ordinary",
+        "believable",
+        "boring"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "incredible",
+      "topics": [
+        "p3-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-independent",
+      "word": "independent",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-26",
+      "sense": {
+        "vi": "độc lập; tự chủ",
+        "def_en": "able to do things or make decisions without help from others"
+      },
+      "phrase": {
+        "en": "an independent person",
+        "vi": "một người độc lập"
+      },
+      "examples": [
+        {
+          "en": "She became more independent after moving away.",
+          "vi": "Cô ấy trở nên tự lập hơn sau khi chuyển đi."
+        },
+        {
+          "en": "The organization is independent of the government.",
+          "vi": "Tổ chức này độc lập với chính phủ."
+        }
+      ],
+      "distractors": [
+        "dependent",
+        "controlled",
+        "similar"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "independent",
+      "topics": [
+        "p3-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-individual",
+      "word": "individual",
+      "pos": "n./adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-26",
+      "sense": {
+        "vi": "cá nhân; từng người",
+        "def_en": "one person considered separately from a group"
+      },
+      "phrase": {
+        "en": "each individual",
+        "vi": "mỗi cá nhân"
+      },
+      "examples": [
+        {
+          "en": "Each individual has a different learning style.",
+          "vi": "Mỗi cá nhân có một cách học khác nhau."
+        },
+        {
+          "en": "The course is designed for the needs of each individual.",
+          "vi": "Khóa học được thiết kế theo nhu cầu của từng người."
+        }
+      ],
+      "distractors": [
+        "crowd",
+        "team",
+        "group"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "individual",
+      "topics": [
+        "p3-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-industry",
+      "word": "industry",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-26",
+      "sense": {
+        "vi": "ngành công nghiệp; ngành nghề",
+        "def_en": "the production of goods or services in a particular area of business"
+      },
+      "phrase": {
+        "en": "the tourist industry",
+        "vi": "ngành du lịch"
+      },
+      "examples": [
+        {
+          "en": "Tourism is an important industry in this region.",
+          "vi": "Du lịch là một ngành quan trọng ở khu vực này."
+        },
+        {
+          "en": "The city has a long history in the car industry.",
+          "vi": "Thành phố có lịch sử lâu đời trong ngành công nghiệp ô tô."
+        }
+      ],
+      "distractors": [
+        "business",
+        "manufacturing",
+        "commerce"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "industry",
+      "topics": [
+        "p3-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-informal",
+      "word": "informal",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-26",
+      "sense": {
+        "vi": "không trang trọng; thân mật",
+        "def_en": "relaxed and friendly, rather than following formal rules or styles"
+      },
+      "phrase": {
+        "en": "informal language",
+        "vi": "ngôn ngữ thân mật"
+      },
+      "examples": [
+        {
+          "en": "The meeting was informal and friendly.",
+          "vi": "Cuộc họp diễn ra thân mật và vui vẻ."
+        },
+        {
+          "en": "You can wear informal clothes to the event.",
+          "vi": "Bạn có thể mặc trang phục thoải mái đến sự kiện."
+        }
+      ],
+      "distractors": [
+        "formal",
+        "official",
+        "serious"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "informal",
+      "topics": [
+        "p3-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-injury",
+      "word": "injury",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-26",
+      "sense": {
+        "vi": "chấn thương; thương tích",
+        "def_en": "physical damage to a part of the body"
+      },
+      "phrase": {
+        "en": "a minor injury",
+        "vi": "một chấn thương nhẹ"
+      },
+      "examples": [
+        {
+          "en": "He took a short break after a minor sports injury.",
+          "vi": "Anh ấy nghỉ một thời gian ngắn sau một chấn thương thể thao nhẹ."
+        },
+        {
+          "en": "The player returned after his injury had healed.",
+          "vi": "Cầu thủ trở lại sau khi chấn thương lành."
+        }
+      ],
+      "distractors": [
+        "health",
+        "comfort",
+        "energy"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "injury",
+      "topics": [
+        "p3-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-insect",
+      "word": "insect",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-26",
+      "sense": {
+        "vi": "côn trùng",
+        "def_en": "a small animal with six legs and usually one or two pairs of wings"
+      },
+      "phrase": {
+        "en": "a flying insect",
+        "vi": "một loài côn trùng biết bay"
+      },
+      "examples": [
+        {
+          "en": "A butterfly is a beautiful insect.",
+          "vi": "Bướm là một loài côn trùng đẹp."
+        },
+        {
+          "en": "We saw several insects near the flowers.",
+          "vi": "Chúng tôi nhìn thấy vài con côn trùng gần những bông hoa."
+        }
+      ],
+      "distractors": [
+        "bird",
+        "fish",
+        "mammal"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "insect",
+      "topics": [
+        "p3-26"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

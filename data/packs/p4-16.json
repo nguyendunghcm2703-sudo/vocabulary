@@ -1,0 +1,848 @@
+{
+  "pack": {
+    "id": "p4-16",
+    "dot": 4,
+    "title_vi": "Xã hội, tác động và quan điểm",
+    "title_en": "Society, Impact & Perspectives",
+    "words": [
+      "w-hurricane",
+      "w-hurry",
+      "w-identity",
+      "w-ignore",
+      "w-illegal",
+      "w-imaginary",
+      "w-immediate",
+      "w-immigrant",
+      "w-impact",
+      "w-import",
+      "w-importance",
+      "w-impression",
+      "w-impressive",
+      "w-improvement",
+      "w-incredibly",
+      "w-indeed",
+      "w-indicate",
+      "w-indirect",
+      "w-indoor",
+      "w-indoors"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-hurricane",
+      "word": "hurricane",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-16",
+      "sense": {
+        "vi": "bão lớn; cuồng phong",
+        "def_en": "a very strong storm with powerful winds and heavy rain"
+      },
+      "phrase": {
+        "en": "a powerful hurricane",
+        "vi": "một cơn bão rất mạnh"
+      },
+      "examples": [
+        {
+          "en": "The hurricane forced many families to leave their homes.",
+          "vi": "Cơn bão buộc nhiều gia đình phải rời khỏi nhà."
+        },
+        {
+          "en": "Weather experts are tracking the hurricane across the ocean.",
+          "vi": "Các chuyên gia thời tiết đang theo dõi cơn bão trên đại dương."
+        }
+      ],
+      "distractors": [
+        "drought",
+        "breeze",
+        "heatwave"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "hurricane",
+      "topics": [
+        "p4-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-hurry",
+      "word": "hurry",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-16",
+      "sense": {
+        "vi": "vội vàng; nhanh lên",
+        "def_en": "to move or do something more quickly than usual"
+      },
+      "phrase": {
+        "en": "hurry up",
+        "vi": "nhanh lên"
+      },
+      "examples": [
+        {
+          "en": "We need to hurry or we will miss the train.",
+          "vi": "Chúng ta cần nhanh lên nếu không sẽ lỡ chuyến tàu."
+        },
+        {
+          "en": "She hurried home to prepare dinner.",
+          "vi": "Cô ấy vội vã về nhà để chuẩn bị bữa tối."
+        },
+        {
+          "en": "There is no hurry; we have plenty of time.",
+          "vi": "Không cần vội; chúng ta còn nhiều thời gian."
+        }
+      ],
+      "distractors": [
+        "relax",
+        "wait",
+        "remain"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "hurry",
+      "topics": [
+        "p4-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-identity",
+      "word": "identity",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-16",
+      "sense": {
+        "vi": "danh tính; bản sắc",
+        "def_en": "who a person is, or the qualities that make a person or group different"
+      },
+      "phrase": {
+        "en": "prove your identity",
+        "vi": "chứng minh danh tính"
+      },
+      "examples": [
+        {
+          "en": "You may need to prove your identity before collecting the document.",
+          "vi": "Bạn có thể cần chứng minh danh tính trước khi nhận tài liệu."
+        },
+        {
+          "en": "Language is an important part of cultural identity.",
+          "vi": "Ngôn ngữ là một phần quan trọng của bản sắc văn hóa."
+        }
+      ],
+      "distractors": [
+        "location",
+        "appearance",
+        "schedule"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "identity",
+      "topics": [
+        "p4-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ignore",
+      "word": "ignore",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-16",
+      "sense": {
+        "vi": "phớt lờ; không chú ý đến",
+        "def_en": "to pay no attention to someone or something"
+      },
+      "phrase": {
+        "en": "ignore a warning",
+        "vi": "phớt lờ lời cảnh báo"
+      },
+      "examples": [
+        {
+          "en": "You should not ignore the instructions on the form.",
+          "vi": "Bạn không nên bỏ qua hướng dẫn trên biểu mẫu."
+        },
+        {
+          "en": "He ignored the message because he was busy.",
+          "vi": "Anh ấy không để ý đến tin nhắn vì đang bận."
+        }
+      ],
+      "distractors": [
+        "notice",
+        "follow",
+        "answer"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "ignore",
+      "topics": [
+        "p4-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-illegal",
+      "word": "illegal",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-16",
+      "sense": {
+        "vi": "bất hợp pháp; trái luật",
+        "def_en": "not allowed by the law"
+      },
+      "phrase": {
+        "en": "illegal activity",
+        "vi": "hoạt động bất hợp pháp"
+      },
+      "examples": [
+        {
+          "en": "It is illegal to park in front of this entrance.",
+          "vi": "Đỗ xe trước lối vào này là trái luật."
+        },
+        {
+          "en": "The website was closed because it was selling illegal products.",
+          "vi": "Trang web bị đóng vì bán các sản phẩm bất hợp pháp."
+        }
+      ],
+      "distractors": [
+        "legal",
+        "official",
+        "normal"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "illegal",
+      "topics": [
+        "p4-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-imaginary",
+      "word": "imaginary",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-16",
+      "sense": {
+        "vi": "tưởng tượng; không có thật",
+        "def_en": "existing only in the mind and not in real life"
+      },
+      "phrase": {
+        "en": "an imaginary friend",
+        "vi": "một người bạn tưởng tượng"
+      },
+      "examples": [
+        {
+          "en": "The story is about an imaginary world under the sea.",
+          "vi": "Câu chuyện kể về một thế giới tưởng tượng dưới đáy biển."
+        },
+        {
+          "en": "The children invented an imaginary game with their toys.",
+          "vi": "Bọn trẻ nghĩ ra một trò chơi tưởng tượng với đồ chơi của mình."
+        }
+      ],
+      "distractors": [
+        "real",
+        "visible",
+        "ordinary"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "imaginary",
+      "topics": [
+        "p4-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-immediate",
+      "word": "immediate",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-16",
+      "sense": {
+        "vi": "ngay lập tức; tức thời",
+        "def_en": "happening or done without delay"
+      },
+      "phrase": {
+        "en": "immediate action",
+        "vi": "hành động ngay lập tức"
+      },
+      "examples": [
+        {
+          "en": "The problem needs immediate attention.",
+          "vi": "Vấn đề cần được chú ý giải quyết ngay lập tức."
+        },
+        {
+          "en": "There was no immediate answer to the question.",
+          "vi": "Không có câu trả lời tức thì cho câu hỏi đó."
+        }
+      ],
+      "distractors": [
+        "distant",
+        "delayed",
+        "gradual"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "immediate",
+      "topics": [
+        "p4-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-immigrant",
+      "word": "immigrant",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-16",
+      "sense": {
+        "vi": "người nhập cư",
+        "def_en": "a person who comes to live permanently in a country different from the one they were born in"
+      },
+      "phrase": {
+        "en": "an immigrant family",
+        "vi": "một gia đình nhập cư"
+      },
+      "examples": [
+        {
+          "en": "The city has welcomed immigrant families from many countries.",
+          "vi": "Thành phố đã chào đón các gia đình nhập cư từ nhiều quốc gia."
+        },
+        {
+          "en": "His grandparents came here as immigrants many years ago.",
+          "vi": "Ông bà của anh ấy đến đây với tư cách người nhập cư từ nhiều năm trước."
+        }
+      ],
+      "distractors": [
+        "tourist",
+        "visitor",
+        "employer"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "immigrant",
+      "topics": [
+        "p4-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-impact",
+      "word": "impact",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-16",
+      "sense": {
+        "vi": "tác động; ảnh hưởng",
+        "def_en": "the effect that one person or thing has on another"
+      },
+      "phrase": {
+        "en": "have an impact on",
+        "vi": "có tác động đến"
+      },
+      "examples": [
+        {
+          "en": "The new timetable had a positive impact on students.",
+          "vi": "Thời khóa biểu mới có tác động tích cực đến học sinh."
+        },
+        {
+          "en": "We discussed the impact of technology on everyday life.",
+          "vi": "Chúng tôi thảo luận về ảnh hưởng của công nghệ đối với cuộc sống hằng ngày."
+        },
+        {
+          "en": "The new law will impact small businesses.",
+          "vi": "Luật mới sẽ ảnh hưởng đến các doanh nghiệp nhỏ."
+        }
+      ],
+      "distractors": [
+        "absence",
+        "distance",
+        "permission"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "impact",
+      "topics": [
+        "p4-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-import",
+      "word": "import",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-16",
+      "sense": {
+        "vi": "nhập khẩu",
+        "def_en": "to bring goods or services into a country from another country"
+      },
+      "phrase": {
+        "en": "import food",
+        "vi": "nhập khẩu thực phẩm"
+      },
+      "examples": [
+        {
+          "en": "The country imports much of its fruit during winter.",
+          "vi": "Quốc gia này nhập khẩu phần lớn trái cây vào mùa đông."
+        },
+        {
+          "en": "This company imports machines from Germany.",
+          "vi": "Công ty này nhập khẩu máy móc từ Đức."
+        },
+        {
+          "en": "The country imports most of its oil.",
+          "vi": "Quốc gia này nhập khẩu phần lớn dầu mỏ."
+        }
+      ],
+      "distractors": [
+        "export",
+        "produce",
+        "consume"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "import",
+      "topics": [
+        "p4-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-importance",
+      "word": "importance",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-16",
+      "sense": {
+        "vi": "tầm quan trọng",
+        "def_en": "the quality of being valuable or necessary"
+      },
+      "phrase": {
+        "en": "the importance of education",
+        "vi": "tầm quan trọng của giáo dục"
+      },
+      "examples": [
+        {
+          "en": "The teacher explained the importance of regular practice.",
+          "vi": "Giáo viên giải thích tầm quan trọng của việc luyện tập thường xuyên."
+        },
+        {
+          "en": "We should understand the importance of protecting nature.",
+          "vi": "Chúng ta nên hiểu tầm quan trọng của việc bảo vệ thiên nhiên."
+        }
+      ],
+      "distractors": [
+        "difficulty",
+        "possibility",
+        "similarity"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "importance",
+      "topics": [
+        "p4-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-impression",
+      "word": "impression",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-16",
+      "sense": {
+        "vi": "ấn tượng; cảm nhận",
+        "def_en": "an opinion or feeling that you get about someone or something"
+      },
+      "phrase": {
+        "en": "make a good impression",
+        "vi": "tạo ấn tượng tốt"
+      },
+      "examples": [
+        {
+          "en": "He made a good impression at his first interview.",
+          "vi": "Anh ấy đã tạo ấn tượng tốt trong buổi phỏng vấn đầu tiên."
+        },
+        {
+          "en": "My first impression of the town was very positive.",
+          "vi": "Ấn tượng đầu tiên của tôi về thị trấn rất tích cực."
+        }
+      ],
+      "distractors": [
+        "decision",
+        "invitation",
+        "instruction"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "impression",
+      "topics": [
+        "p4-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-impressive",
+      "word": "impressive",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-16",
+      "sense": {
+        "vi": "ấn tượng; đáng ngưỡng mộ",
+        "def_en": "making you admire something because it is very good, large, or skilful"
+      },
+      "phrase": {
+        "en": "an impressive performance",
+        "vi": "một màn trình diễn ấn tượng"
+      },
+      "examples": [
+        {
+          "en": "The young musician gave an impressive performance.",
+          "vi": "Nhạc sĩ trẻ đã có một màn trình diễn ấn tượng."
+        },
+        {
+          "en": "The building is impressive because of its size and design.",
+          "vi": "Tòa nhà gây ấn tượng bởi quy mô và thiết kế."
+        }
+      ],
+      "distractors": [
+        "ordinary",
+        "disappointing",
+        "weak"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "impressive",
+      "topics": [
+        "p4-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-improvement",
+      "word": "improvement",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-16",
+      "sense": {
+        "vi": "sự cải thiện; tiến bộ",
+        "def_en": "a change that makes something better"
+      },
+      "phrase": {
+        "en": "show improvement",
+        "vi": "cho thấy sự tiến bộ"
+      },
+      "examples": [
+        {
+          "en": "There has been a clear improvement in her English.",
+          "vi": "Tiếng Anh của cô ấy đã có sự tiến bộ rõ rệt."
+        },
+        {
+          "en": "The school is planning improvements to its library.",
+          "vi": "Nhà trường đang lên kế hoạch cải thiện thư viện."
+        }
+      ],
+      "distractors": [
+        "decline",
+        "failure",
+        "damage"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "improvement",
+      "topics": [
+        "p4-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-incredibly",
+      "word": "incredibly",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-16",
+      "sense": {
+        "vi": "vô cùng; cực kỳ",
+        "def_en": "to an unusual or surprising degree"
+      },
+      "phrase": {
+        "en": "incredibly useful",
+        "vi": "cực kỳ hữu ích"
+      },
+      "examples": [
+        {
+          "en": "The online course was incredibly useful for beginners.",
+          "vi": "Khóa học trực tuyến cực kỳ hữu ích cho người mới bắt đầu."
+        },
+        {
+          "en": "It was incredibly kind of you to help us.",
+          "vi": "Bạn thật tốt bụng khi giúp chúng tôi."
+        }
+      ],
+      "distractors": [
+        "slightly",
+        "hardly",
+        "normally"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "incredibly",
+      "topics": [
+        "p4-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-indeed",
+      "word": "indeed",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-16",
+      "sense": {
+        "vi": "thật vậy; quả thực",
+        "def_en": "used to emphasize that something is true or to add information"
+      },
+      "phrase": {
+        "en": "very useful indeed",
+        "vi": "thực sự rất hữu ích"
+      },
+      "examples": [
+        {
+          "en": "The task was indeed difficult but interesting.",
+          "vi": "Nhiệm vụ này quả thực khó nhưng thú vị."
+        },
+        {
+          "en": "She is indeed one of the most helpful people here.",
+          "vi": "Cô ấy quả thực là một trong những người nhiệt tình giúp đỡ nhất ở đây."
+        }
+      ],
+      "distractors": [
+        "perhaps",
+        "instead",
+        "otherwise"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "indeed",
+      "topics": [
+        "p4-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-indicate",
+      "word": "indicate",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-16",
+      "sense": {
+        "vi": "cho biết; chỉ ra",
+        "def_en": "to show or suggest that something is true or exists"
+      },
+      "phrase": {
+        "en": "indicate a problem",
+        "vi": "cho thấy một vấn đề"
+      },
+      "examples": [
+        {
+          "en": "The sign indicates the direction of the station.",
+          "vi": "Biển báo chỉ hướng đến nhà ga."
+        },
+        {
+          "en": "Dark clouds may indicate that rain is coming.",
+          "vi": "Mây đen có thể cho thấy trời sắp mưa."
+        }
+      ],
+      "distractors": [
+        "hide",
+        "deny",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "indicate",
+      "topics": [
+        "p4-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-indirect",
+      "word": "indirect",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-16",
+      "sense": {
+        "vi": "gián tiếp",
+        "def_en": "not happening or being done in a direct way"
+      },
+      "phrase": {
+        "en": "indirect contact",
+        "vi": "sự tiếp xúc gián tiếp"
+      },
+      "examples": [
+        {
+          "en": "The news reached us through an indirect source.",
+          "vi": "Tin tức đến với chúng tôi qua một nguồn gián tiếp."
+        },
+        {
+          "en": "There is no direct bus, so we need to take an indirect route.",
+          "vi": "Không có xe buýt chạy thẳng nên chúng ta cần đi tuyến vòng."
+        }
+      ],
+      "distractors": [
+        "direct",
+        "clear",
+        "immediate"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "indirect",
+      "topics": [
+        "p4-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-indoor",
+      "word": "indoor",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-16",
+      "sense": {
+        "vi": "trong nhà; diễn ra trong nhà",
+        "def_en": "happening or used inside a building"
+      },
+      "phrase": {
+        "en": "indoor activities",
+        "vi": "các hoạt động trong nhà"
+      },
+      "examples": [
+        {
+          "en": "The sports centre has an indoor swimming pool.",
+          "vi": "Trung tâm thể thao có một bể bơi trong nhà."
+        },
+        {
+          "en": "We need an indoor space for the meeting.",
+          "vi": "Chúng ta cần một không gian trong nhà cho cuộc họp."
+        }
+      ],
+      "distractors": [
+        "outdoor",
+        "open-air",
+        "external"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "indoor",
+      "topics": [
+        "p4-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-indoors",
+      "word": "indoors",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-16",
+      "sense": {
+        "vi": "ở trong nhà",
+        "def_en": "inside a building rather than outside"
+      },
+      "phrase": {
+        "en": "stay indoors",
+        "vi": "ở trong nhà"
+      },
+      "examples": [
+        {
+          "en": "It was raining, so we stayed indoors all afternoon.",
+          "vi": "Trời đang mưa nên chúng tôi ở trong nhà suốt buổi chiều."
+        },
+        {
+          "en": "The children played indoors because it was too cold outside.",
+          "vi": "Bọn trẻ chơi trong nhà vì bên ngoài quá lạnh."
+        }
+      ],
+      "distractors": [
+        "outside",
+        "upstairs",
+        "abroad"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "indoors",
+      "topics": [
+        "p4-16"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

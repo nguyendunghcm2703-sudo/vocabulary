@@ -1,0 +1,270 @@
+{
+  "pack": {
+    "id": "p3-04",
+    "dot": 3,
+    "title_vi": "Mặc gì hôm nay",
+    "words": [
+      "w-clothes",
+      "w-shirt",
+      "w-shoe",
+      "w-wear",
+      "w-red",
+      "w-white"
+    ],
+    "title_en": "What to wear today",
+    "theme": {
+      "h": 320,
+      "e": "👕"
+    }
+  },
+  "words": [
+    {
+      "id": "w-clothes",
+      "word": "clothes",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-04",
+      "sense": {
+        "vi": "quần áo",
+        "def_en": "things you wear, like shirts and coats"
+      },
+      "phrase": {
+        "en": "new clothes",
+        "vi": "quần áo mới"
+      },
+      "examples": [
+        {
+          "en": "I wash my clothes on Sunday.",
+          "vi": "Tôi giặt quần áo vào Chủ nhật."
+        },
+        {
+          "en": "She has a lot of clothes.",
+          "vi": "Cô ấy có rất nhiều quần áo."
+        }
+      ],
+      "distractors": [
+        "shirt",
+        "coat",
+        "trousers"
+      ],
+      "status": "draft",
+      "icon": "👚",
+      "normalized_word": "clothes",
+      "topics": [
+        "p3-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shirt",
+      "word": "shirt",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-04",
+      "sense": {
+        "vi": "áo sơ mi",
+        "def_en": "a piece of clothing for the upper body, usually with a collar and sleeves"
+      },
+      "phrase": {
+        "en": "a white shirt",
+        "vi": "áo sơ mi trắng"
+      },
+      "examples": [
+        {
+          "en": "He wears a white shirt.",
+          "vi": "Anh ấy mặc áo sơ mi trắng."
+        },
+        {
+          "en": "My shirt is blue.",
+          "vi": "Áo sơ mi của tôi màu xanh dương."
+        }
+      ],
+      "distractors": [
+        "blouse",
+        "jacket",
+        "sweater"
+      ],
+      "status": "draft",
+      "icon": "👕",
+      "normalized_word": "shirt",
+      "topics": [
+        "p3-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shoe",
+      "word": "shoe",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-04",
+      "sense": {
+        "vi": "chiếc giày",
+        "def_en": "one of a pair of items that you wear on your feet"
+      },
+      "phrase": {
+        "en": "a pair of shoes",
+        "vi": "một đôi giày"
+      },
+      "examples": [
+        {
+          "en": "I have new shoes.",
+          "vi": "Tôi có đôi giày mới."
+        },
+        {
+          "en": "My shoes are old.",
+          "vi": "Giày của tôi cũ rồi."
+        }
+      ],
+      "distractors": [
+        "boot",
+        "sandal",
+        "sock"
+      ],
+      "status": "draft",
+      "icon": "👟",
+      "normalized_word": "shoe",
+      "topics": [
+        "p3-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wear",
+      "word": "wear",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-04",
+      "sense": {
+        "vi": "mặc; mang; đội",
+        "def_en": "to have clothes, shoes or other things on your body"
+      },
+      "phrase": {
+        "en": "wear a hat",
+        "vi": "đội mũ"
+      },
+      "examples": [
+        {
+          "en": "She wears a red shirt.",
+          "vi": "Cô ấy mặc áo sơ mi đỏ."
+        },
+        {
+          "en": "What do you wear to school?",
+          "vi": "Bạn mặc gì đến trường?"
+        }
+      ],
+      "distractors": [
+        "eat",
+        "cook",
+        "drink"
+      ],
+      "status": "draft",
+      "icon": "🧥",
+      "normalized_word": "wear",
+      "topics": [
+        "p3-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-red",
+      "word": "red",
+      "pos": "adj./n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-04",
+      "sense": {
+        "vi": "màu đỏ",
+        "def_en": "the colour of a ripe tomato"
+      },
+      "phrase": {
+        "en": "a red shirt",
+        "vi": "áo màu đỏ"
+      },
+      "examples": [
+        {
+          "en": "The apple is red.",
+          "vi": "Quả táo màu đỏ."
+        },
+        {
+          "en": "She has a red bag.",
+          "vi": "Cô ấy có một cái túi màu đỏ."
+        },
+        {
+          "en": "Red is my favourite colour.",
+          "vi": "Màu đỏ là màu tôi yêu thích nhất."
+        }
+      ],
+      "distractors": [
+        "white",
+        "hungry",
+        "yellow"
+      ],
+      "status": "draft",
+      "icon": "🔴",
+      "normalized_word": "red",
+      "topics": [
+        "p3-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-white",
+      "word": "white",
+      "pos": "adj./n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-04",
+      "sense": {
+        "vi": "màu trắng",
+        "def_en": "the colour of milk"
+      },
+      "phrase": {
+        "en": "a white shirt",
+        "vi": "áo màu trắng"
+      },
+      "examples": [
+        {
+          "en": "The wall is white.",
+          "vi": "Bức tường màu trắng."
+        },
+        {
+          "en": "My shoes are white.",
+          "vi": "Giày của tôi màu trắng."
+        },
+        {
+          "en": "The flag is red, white and blue.",
+          "vi": "Lá cờ có màu đỏ, trắng và xanh dương."
+        }
+      ],
+      "distractors": [
+        "red",
+        "hungry",
+        "yellow"
+      ],
+      "status": "draft",
+      "icon": "⚪",
+      "normalized_word": "white",
+      "topics": [
+        "p3-04"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

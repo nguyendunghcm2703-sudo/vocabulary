@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p5-25",
+    "dot": 5,
+    "title_vi": "Quan sát, kết quả và sự thay đổi",
+    "title_en": "Observation, outcomes & change",
+    "words": [
+      "w-observation",
+      "w-observe",
+      "w-obtain",
+      "w-occasionally",
+      "w-opening",
+      "w-operate",
+      "w-origin",
+      "w-otherwise",
+      "w-outcome",
+      "w-protection",
+      "w-resort",
+      "w-ultimately",
+      "w-unexpected",
+      "w-unique",
+      "w-universe",
+      "w-upper",
+      "w-upwards",
+      "w-urban",
+      "w-urge",
+      "w-vary"
+    ],
+    "theme": {
+      "h": 275,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-observation",
+      "word": "observation",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-25",
+      "sense": {
+        "vi": "sự quan sát; nhận xét",
+        "def_en": "the act of watching something carefully or a comment based on what you notice"
+      },
+      "phrase": {
+        "en": "make an observation",
+        "vi": "đưa ra một nhận xét"
+      },
+      "examples": [
+        {
+          "en": "Her observation helped us understand the problem.",
+          "vi": "Nhận xét của cô ấy giúp chúng tôi hiểu vấn đề."
+        },
+        {
+          "en": "The report is based on careful observation.",
+          "vi": "Báo cáo dựa trên sự quan sát cẩn thận."
+        }
+      ],
+      "distractors": [
+        "experiment",
+        "prediction",
+        "instruction"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "observation",
+      "topics": [
+        "p5-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-observe",
+      "word": "observe",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-25",
+      "sense": {
+        "vi": "quan sát; nhận thấy",
+        "def_en": "to watch someone or something carefully"
+      },
+      "phrase": {
+        "en": "observe carefully",
+        "vi": "quan sát cẩn thận"
+      },
+      "examples": [
+        {
+          "en": "Scientists observe how plants respond to light.",
+          "vi": "Các nhà khoa học quan sát cách thực vật phản ứng với ánh sáng."
+        },
+        {
+          "en": "I observed a change in his attitude.",
+          "vi": "Tôi nhận thấy sự thay đổi trong thái độ của anh ấy."
+        }
+      ],
+      "distractors": [
+        "ignore",
+        "invent",
+        "interrupt"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "observe",
+      "topics": [
+        "p5-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-obtain",
+      "word": "obtain",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-25",
+      "sense": {
+        "vi": "đạt được; có được",
+        "def_en": "to get something, especially by making an effort"
+      },
+      "phrase": {
+        "en": "obtain permission",
+        "vi": "xin được sự cho phép"
+      },
+      "examples": [
+        {
+          "en": "You need to obtain permission before using the room.",
+          "vi": "Bạn cần xin phép trước khi sử dụng căn phòng."
+        },
+        {
+          "en": "She obtained a qualification in design.",
+          "vi": "Cô ấy đã đạt được một bằng cấp về thiết kế."
+        }
+      ],
+      "distractors": [
+        "lose",
+        "offer",
+        "refuse"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "obtain",
+      "topics": [
+        "p5-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-occasionally",
+      "word": "occasionally",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-25",
+      "sense": {
+        "vi": "thỉnh thoảng",
+        "def_en": "sometimes, but not often"
+      },
+      "phrase": {
+        "en": "visit occasionally",
+        "vi": "thỉnh thoảng ghé thăm"
+      },
+      "examples": [
+        {
+          "en": "We occasionally eat at that small restaurant.",
+          "vi": "Thỉnh thoảng chúng tôi ăn ở nhà hàng nhỏ đó."
+        },
+        {
+          "en": "He occasionally works from home.",
+          "vi": "Thỉnh thoảng anh ấy làm việc tại nhà."
+        }
+      ],
+      "distractors": [
+        "always",
+        "frequently",
+        "immediately"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "occasionally",
+      "topics": [
+        "p5-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-opening",
+      "word": "opening",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-25",
+      "sense": {
+        "vi": "lễ khai mạc; sự mở đầu; vị trí tuyển dụng",
+        "def_en": "an event or moment when something begins, or an available job"
+      },
+      "phrase": {
+        "en": "the official opening",
+        "vi": "lễ khai trương chính thức"
+      },
+      "examples": [
+        {
+          "en": "The official opening will take place on Friday.",
+          "vi": "Lễ khai trương chính thức sẽ diễn ra vào thứ Sáu."
+        },
+        {
+          "en": "There is an opening for a software developer.",
+          "vi": "Có một vị trí tuyển dụng dành cho lập trình viên phần mềm."
+        }
+      ],
+      "distractors": [
+        "ending",
+        "closure",
+        "conclusion"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "opening",
+      "topics": [
+        "p5-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-operate",
+      "word": "operate",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-25",
+      "sense": {
+        "vi": "vận hành; hoạt động",
+        "def_en": "to control or use a machine, or to work in a particular way"
+      },
+      "phrase": {
+        "en": "operate a machine",
+        "vi": "vận hành máy móc"
+      },
+      "examples": [
+        {
+          "en": "Only trained staff can operate this equipment.",
+          "vi": "Chỉ nhân viên đã qua đào tạo mới có thể vận hành thiết bị này."
+        },
+        {
+          "en": "The system operates automatically at night.",
+          "vi": "Hệ thống hoạt động tự động vào ban đêm."
+        }
+      ],
+      "distractors": [
+        "repair",
+        "decorate",
+        "purchase"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "operate",
+      "topics": [
+        "p5-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-origin",
+      "word": "origin",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-25",
+      "sense": {
+        "vi": "nguồn gốc; xuất xứ",
+        "def_en": "the place or situation in which something begins"
+      },
+      "phrase": {
+        "en": "country of origin",
+        "vi": "nước xuất xứ"
+      },
+      "examples": [
+        {
+          "en": "The label shows the country of origin.",
+          "vi": "Nhãn ghi rõ nước xuất xứ."
+        },
+        {
+          "en": "The word has its origin in Latin.",
+          "vi": "Từ này có nguồn gốc từ tiếng Latin."
+        }
+      ],
+      "distractors": [
+        "destination",
+        "result",
+        "purpose"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "origin",
+      "topics": [
+        "p5-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-otherwise",
+      "word": "otherwise",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-25",
+      "sense": {
+        "vi": "nếu không thì; ngoài ra",
+        "def_en": "used to say what would happen if something were different, or to introduce a different fact"
+      },
+      "phrase": {
+        "en": "unless otherwise stated",
+        "vi": "trừ khi có ghi chú khác"
+      },
+      "examples": [
+        {
+          "en": "Please arrive early; otherwise, you may miss the introduction.",
+          "vi": "Vui lòng đến sớm; nếu không, bạn có thể bỏ lỡ phần giới thiệu."
+        },
+        {
+          "en": "The room was small but otherwise comfortable.",
+          "vi": "Căn phòng nhỏ nhưng ngoài ra khá thoải mái."
+        }
+      ],
+      "distractors": [
+        "therefore",
+        "similarly",
+        "instead"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "otherwise",
+      "topics": [
+        "p5-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-outcome",
+      "word": "outcome",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-25",
+      "sense": {
+        "vi": "kết quả; kết cục",
+        "def_en": "the final result of an activity, process or situation"
+      },
+      "phrase": {
+        "en": "a positive outcome",
+        "vi": "một kết quả tích cực"
+      },
+      "examples": [
+        {
+          "en": "We are pleased with the outcome of the project.",
+          "vi": "Chúng tôi hài lòng với kết quả của dự án."
+        },
+        {
+          "en": "The outcome depends on how carefully we prepare.",
+          "vi": "Kết quả phụ thuộc vào việc chúng ta chuẩn bị cẩn thận đến đâu."
+        }
+      ],
+      "distractors": [
+        "method",
+        "schedule",
+        "resource"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "outcome",
+      "topics": [
+        "p5-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-protection",
+      "word": "protection",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-25",
+      "sense": {
+        "vi": "sự bảo vệ; sự che chở",
+        "def_en": "the act of keeping someone or something safe from harm or damage"
+      },
+      "phrase": {
+        "en": "data protection",
+        "vi": "bảo vệ dữ liệu"
+      },
+      "examples": [
+        {
+          "en": "The company has improved its data protection policies.",
+          "vi": "Công ty đã cải thiện các chính sách bảo vệ dữ liệu."
+        },
+        {
+          "en": "Sunglasses provide protection from strong sunlight.",
+          "vi": "Kính râm giúp bảo vệ mắt khỏi ánh nắng mạnh."
+        }
+      ],
+      "distractors": [
+        "exposure",
+        "damage",
+        "risk"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "protection",
+      "topics": [
+        "p5-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-resort",
+      "word": "resort",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-25",
+      "sense": {
+        "vi": "khu nghỉ dưỡng",
+        "def_en": "a place where people go for holidays, often with hotels and activities"
+      },
+      "phrase": {
+        "en": "a seaside resort",
+        "vi": "khu nghỉ dưỡng ven biển"
+      },
+      "examples": [
+        {
+          "en": "They spent a week at a seaside resort.",
+          "vi": "Họ đã dành một tuần tại khu nghỉ dưỡng ven biển."
+        },
+        {
+          "en": "The resort offers activities for families.",
+          "vi": "Khu nghỉ dưỡng cung cấp các hoạt động dành cho gia đình."
+        }
+      ],
+      "distractors": [
+        "factory",
+        "warehouse",
+        "office"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "resort",
+      "topics": [
+        "p5-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ultimately",
+      "word": "ultimately",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-25",
+      "sense": {
+        "vi": "cuối cùng; xét cho cùng",
+        "def_en": "finally, after everything has been considered"
+      },
+      "phrase": {
+        "en": "ultimately responsible",
+        "vi": "chịu trách nhiệm cuối cùng"
+      },
+      "examples": [
+        {
+          "en": "Ultimately, the decision is yours.",
+          "vi": "Cuối cùng, quyết định là của bạn."
+        },
+        {
+          "en": "The changes will ultimately benefit everyone.",
+          "vi": "Những thay đổi cuối cùng sẽ mang lại lợi ích cho tất cả mọi người."
+        }
+      ],
+      "distractors": [
+        "initially",
+        "temporarily",
+        "rarely"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "ultimately",
+      "topics": [
+        "p5-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-unexpected",
+      "word": "unexpected",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-25",
+      "sense": {
+        "vi": "không ngờ tới; bất ngờ",
+        "def_en": "not expected or planned"
+      },
+      "phrase": {
+        "en": "an unexpected result",
+        "vi": "một kết quả bất ngờ"
+      },
+      "examples": [
+        {
+          "en": "We had an unexpected visitor this morning.",
+          "vi": "Sáng nay chúng tôi có một vị khách bất ngờ."
+        },
+        {
+          "en": "The delay was caused by an unexpected problem.",
+          "vi": "Sự chậm trễ do một vấn đề không lường trước gây ra."
+        }
+      ],
+      "distractors": [
+        "predictable",
+        "planned",
+        "usual"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "unexpected",
+      "topics": [
+        "p5-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-unique",
+      "word": "unique",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-25",
+      "sense": {
+        "vi": "độc đáo; duy nhất",
+        "def_en": "being the only one of its kind or unlike anything else"
+      },
+      "phrase": {
+        "en": "a unique opportunity",
+        "vi": "một cơ hội có một không hai"
+      },
+      "examples": [
+        {
+          "en": "This course offers a unique opportunity to practise speaking.",
+          "vi": "Khóa học này mang đến cơ hội đặc biệt để luyện nói."
+        },
+        {
+          "en": "Each village has its own unique character.",
+          "vi": "Mỗi ngôi làng có nét đặc trưng riêng."
+        }
+      ],
+      "distractors": [
+        "common",
+        "ordinary",
+        "similar"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "unique",
+      "topics": [
+        "p5-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-universe",
+      "word": "universe",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-25",
+      "sense": {
+        "vi": "vũ trụ",
+        "def_en": "all space, time, matter and energy, including all the stars and planets"
+      },
+      "phrase": {
+        "en": "the expanding universe",
+        "vi": "vũ trụ đang giãn nở"
+      },
+      "examples": [
+        {
+          "en": "Scientists continue to study the size of the universe.",
+          "vi": "Các nhà khoa học tiếp tục nghiên cứu quy mô của vũ trụ."
+        },
+        {
+          "en": "The universe contains billions of galaxies.",
+          "vi": "Vũ trụ chứa hàng tỷ thiên hà."
+        }
+      ],
+      "distractors": [
+        "planet",
+        "continent",
+        "atmosphere"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "universe",
+      "topics": [
+        "p5-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-upper",
+      "word": "upper",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-25",
+      "sense": {
+        "vi": "phía trên; cao hơn",
+        "def_en": "located above something else or nearer the top"
+      },
+      "phrase": {
+        "en": "the upper floor",
+        "vi": "tầng trên"
+      },
+      "examples": [
+        {
+          "en": "Our office is on the upper floor.",
+          "vi": "Văn phòng của chúng tôi ở tầng trên."
+        },
+        {
+          "en": "Store the boxes on the upper shelf.",
+          "vi": "Cất các hộp trên ngăn kệ phía trên."
+        }
+      ],
+      "distractors": [
+        "lower",
+        "central",
+        "distant"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "upper",
+      "topics": [
+        "p5-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-upwards",
+      "word": "upwards",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-25",
+      "sense": {
+        "vi": "lên trên; hướng lên",
+        "def_en": "towards a higher position or level"
+      },
+      "phrase": {
+        "en": "look upwards",
+        "vi": "nhìn lên trên"
+      },
+      "examples": [
+        {
+          "en": "The path continues upwards through the forest.",
+          "vi": "Con đường tiếp tục đi lên qua khu rừng."
+        },
+        {
+          "en": "Prices have moved upwards slightly this month.",
+          "vi": "Giá đã tăng nhẹ trong tháng này."
+        }
+      ],
+      "distractors": [
+        "downwards",
+        "sideways",
+        "backwards"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "upwards",
+      "topics": [
+        "p5-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-urban",
+      "word": "urban",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-25",
+      "sense": {
+        "vi": "thuộc đô thị; thành thị",
+        "def_en": "relating to a town or city"
+      },
+      "phrase": {
+        "en": "urban development",
+        "vi": "sự phát triển đô thị"
+      },
+      "examples": [
+        {
+          "en": "Urban development has changed the area considerably.",
+          "vi": "Sự phát triển đô thị đã làm thay đổi khu vực đáng kể."
+        },
+        {
+          "en": "Many young people move to urban areas for work.",
+          "vi": "Nhiều người trẻ chuyển đến khu vực thành thị để làm việc."
+        }
+      ],
+      "distractors": [
+        "rural",
+        "coastal",
+        "agricultural"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "urban",
+      "topics": [
+        "p5-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-urge",
+      "word": "urge",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-25",
+      "sense": {
+        "vi": "thúc giục; khuyến khích mạnh mẽ",
+        "def_en": "to strongly advise or encourage someone to do something"
+      },
+      "phrase": {
+        "en": "urge someone to act",
+        "vi": "thúc giục ai đó hành động"
+      },
+      "examples": [
+        {
+          "en": "Doctors urge people to stay active.",
+          "vi": "Các bác sĩ khuyến khích mọi người duy trì vận động."
+        },
+        {
+          "en": "I would urge you to check the information first.",
+          "vi": "Tôi khuyên bạn nên kiểm tra thông tin trước."
+        }
+      ],
+      "distractors": [
+        "discourage",
+        "prevent",
+        "delay"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "urge",
+      "topics": [
+        "p5-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-vary",
+      "word": "vary",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-25",
+      "sense": {
+        "vi": "thay đổi; khác nhau",
+        "def_en": "to be different or to change according to the situation"
+      },
+      "phrase": {
+        "en": "prices vary",
+        "vi": "giá cả thay đổi"
+      },
+      "examples": [
+        {
+          "en": "Prices vary depending on the season.",
+          "vi": "Giá cả thay đổi tùy theo mùa."
+        },
+        {
+          "en": "The length of each lesson may vary.",
+          "vi": "Thời lượng mỗi bài học có thể khác nhau."
+        }
+      ],
+      "distractors": [
+        "remain",
+        "match",
+        "settle"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "vary",
+      "topics": [
+        "p5-25"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

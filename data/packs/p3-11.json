@@ -1,0 +1,852 @@
+{
+  "pack": {
+    "id": "p3-11",
+    "dot": 3,
+    "title_vi": "Công nghệ, công việc và giao tiếp",
+    "title_en": "Technology, Work & Communication",
+    "words": [
+      "w-app",
+      "w-appear",
+      "w-appearance",
+      "w-apply",
+      "w-architect",
+      "w-architecture",
+      "w-argue",
+      "w-argument",
+      "w-army",
+      "w-arrange",
+      "w-arrangement",
+      "w-asleep",
+      "w-assistant",
+      "w-athlete",
+      "w-attack",
+      "w-attend",
+      "w-attention",
+      "w-attractive",
+      "w-audience",
+      "w-audio"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-app",
+      "word": "app",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-11",
+      "sense": {
+        "vi": "ứng dụng (trên điện thoại/máy tính)",
+        "def_en": "a program that you use on a phone, tablet or computer"
+      },
+      "phrase": {
+        "en": "download an app",
+        "vi": "tải một ứng dụng"
+      },
+      "examples": [
+        {
+          "en": "I use an app to practise English every day.",
+          "vi": "Tôi dùng một ứng dụng để luyện tiếng Anh mỗi ngày."
+        },
+        {
+          "en": "This app is easy to use.",
+          "vi": "Ứng dụng này dễ sử dụng."
+        }
+      ],
+      "distractors": [
+        "website",
+        "device",
+        "keyboard"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "app",
+      "topics": [
+        "p3-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-appear",
+      "word": "appear",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-11",
+      "sense": {
+        "vi": "xuất hiện; có vẻ",
+        "def_en": "to become visible or start to be seen, or to seem to have a particular quality"
+      },
+      "phrase": {
+        "en": "appear on the screen",
+        "vi": "xuất hiện trên màn hình"
+      },
+      "examples": [
+        {
+          "en": "A message appeared on my phone.",
+          "vi": "Một tin nhắn xuất hiện trên điện thoại của tôi."
+        },
+        {
+          "en": "She appeared happy with the result.",
+          "vi": "Cô ấy có vẻ hài lòng với kết quả."
+        }
+      ],
+      "distractors": [
+        "disappear",
+        "hide",
+        "leave"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "appear",
+      "topics": [
+        "p3-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-appearance",
+      "word": "appearance",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-11",
+      "sense": {
+        "vi": "diện mạo; vẻ ngoài; sự xuất hiện",
+        "def_en": "the way that someone or something looks"
+      },
+      "phrase": {
+        "en": "physical appearance",
+        "vi": "diện mạo bên ngoài"
+      },
+      "examples": [
+        {
+          "en": "The building has changed its appearance.",
+          "vi": "Tòa nhà đã thay đổi diện mạo."
+        },
+        {
+          "en": "First impressions are often based on appearance.",
+          "vi": "Ấn tượng ban đầu thường dựa trên vẻ ngoài."
+        }
+      ],
+      "distractors": [
+        "character",
+        "behaviour",
+        "ability"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "appearance",
+      "topics": [
+        "p3-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-apply",
+      "word": "apply",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-11",
+      "sense": {
+        "vi": "nộp đơn; đăng ký; áp dụng",
+        "def_en": "to make a formal request for something, such as a job or place at a school"
+      },
+      "phrase": {
+        "en": "apply for a job",
+        "vi": "nộp đơn xin việc"
+      },
+      "examples": [
+        {
+          "en": "She plans to apply for a new job.",
+          "vi": "Cô ấy dự định nộp đơn xin một công việc mới."
+        },
+        {
+          "en": "You can apply online.",
+          "vi": "Bạn có thể đăng ký trực tuyến."
+        }
+      ],
+      "distractors": [
+        "cancel",
+        "refuse",
+        "leave"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "apply",
+      "topics": [
+        "p3-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-architect",
+      "word": "architect",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-11",
+      "sense": {
+        "vi": "kiến trúc sư",
+        "def_en": "a person whose job is to design buildings"
+      },
+      "phrase": {
+        "en": "a famous architect",
+        "vi": "một kiến trúc sư nổi tiếng"
+      },
+      "examples": [
+        {
+          "en": "The architect designed a modern library.",
+          "vi": "Kiến trúc sư đã thiết kế một thư viện hiện đại."
+        },
+        {
+          "en": "My brother wants to become an architect.",
+          "vi": "Anh trai tôi muốn trở thành kiến trúc sư."
+        }
+      ],
+      "distractors": [
+        "engineer",
+        "builder",
+        "artist"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "architect",
+      "topics": [
+        "p3-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-architecture",
+      "word": "architecture",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-11",
+      "sense": {
+        "vi": "kiến trúc",
+        "def_en": "the design and style of buildings"
+      },
+      "phrase": {
+        "en": "modern architecture",
+        "vi": "kiến trúc hiện đại"
+      },
+      "examples": [
+        {
+          "en": "I love the architecture of this old city.",
+          "vi": "Tôi yêu kiến trúc của thành phố cổ này."
+        },
+        {
+          "en": "The course includes art and architecture.",
+          "vi": "Khóa học bao gồm nghệ thuật và kiến trúc."
+        }
+      ],
+      "distractors": [
+        "agriculture",
+        "painting",
+        "engineering"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "architecture",
+      "topics": [
+        "p3-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-argue",
+      "word": "argue",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-11",
+      "sense": {
+        "vi": "tranh luận; cãi nhau",
+        "def_en": "to speak angrily because you disagree with someone"
+      },
+      "phrase": {
+        "en": "argue with someone",
+        "vi": "tranh cãi với ai"
+      },
+      "examples": [
+        {
+          "en": "They often argue about money.",
+          "vi": "Họ thường tranh cãi về tiền bạc."
+        },
+        {
+          "en": "We can disagree without arguing.",
+          "vi": "Chúng ta có thể bất đồng mà không cần cãi nhau."
+        }
+      ],
+      "distractors": [
+        "agree",
+        "discuss",
+        "explain"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "argue",
+      "topics": [
+        "p3-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-argument",
+      "word": "argument",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-11",
+      "sense": {
+        "vi": "cuộc tranh luận; cuộc cãi vã; lý lẽ",
+        "def_en": "a conversation in which people disagree, or a reason given to support an idea"
+      },
+      "phrase": {
+        "en": "have an argument",
+        "vi": "có một cuộc cãi vã"
+      },
+      "examples": [
+        {
+          "en": "They had an argument yesterday.",
+          "vi": "Họ đã có một cuộc cãi vã hôm qua."
+        },
+        {
+          "en": "Her main argument is easy to understand.",
+          "vi": "Lý lẽ chính của cô ấy rất dễ hiểu."
+        }
+      ],
+      "distractors": [
+        "agreement",
+        "invitation",
+        "decision"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "argument",
+      "topics": [
+        "p3-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-army",
+      "word": "army",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-11",
+      "sense": {
+        "vi": "quân đội",
+        "def_en": "a country's organized military force"
+      },
+      "phrase": {
+        "en": "join the army",
+        "vi": "gia nhập quân đội"
+      },
+      "examples": [
+        {
+          "en": "His grandfather was in the army.",
+          "vi": "Ông của anh ấy từng phục vụ trong quân đội."
+        },
+        {
+          "en": "The army helped people after the storm.",
+          "vi": "Quân đội đã giúp người dân sau cơn bão."
+        }
+      ],
+      "distractors": [
+        "police",
+        "government",
+        "team"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "army",
+      "topics": [
+        "p3-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-arrange",
+      "word": "arrange",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-11",
+      "sense": {
+        "vi": "sắp xếp; thu xếp",
+        "def_en": "to plan or organize something, or put things in a particular order"
+      },
+      "phrase": {
+        "en": "arrange a meeting",
+        "vi": "sắp xếp một cuộc họp"
+      },
+      "examples": [
+        {
+          "en": "I'll arrange a taxi for you.",
+          "vi": "Tôi sẽ thu xếp taxi cho bạn."
+        },
+        {
+          "en": "We need to arrange the chairs before the meeting.",
+          "vi": "Chúng ta cần sắp xếp ghế trước cuộc họp."
+        }
+      ],
+      "distractors": [
+        "cancel",
+        "forget",
+        "disturb"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "arrange",
+      "topics": [
+        "p3-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-arrangement",
+      "word": "arrangement",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-11",
+      "sense": {
+        "vi": "sự sắp xếp; sự thu xếp",
+        "def_en": "a plan or organization made for something to happen"
+      },
+      "phrase": {
+        "en": "make arrangements",
+        "vi": "thu xếp; chuẩn bị"
+      },
+      "examples": [
+        {
+          "en": "Have you made arrangements for the trip?",
+          "vi": "Bạn đã thu xếp cho chuyến đi chưa?"
+        },
+        {
+          "en": "The seating arrangement was simple.",
+          "vi": "Cách sắp xếp chỗ ngồi khá đơn giản."
+        }
+      ],
+      "distractors": [
+        "accident",
+        "argument",
+        "surprise"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "arrangement",
+      "topics": [
+        "p3-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-asleep",
+      "word": "asleep",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-11",
+      "sense": {
+        "vi": "đang ngủ",
+        "def_en": "sleeping"
+      },
+      "phrase": {
+        "en": "fast asleep",
+        "vi": "ngủ say"
+      },
+      "examples": [
+        {
+          "en": "The baby is asleep.",
+          "vi": "Em bé đang ngủ."
+        },
+        {
+          "en": "I was still asleep when the phone rang.",
+          "vi": "Tôi vẫn đang ngủ khi điện thoại reo."
+        }
+      ],
+      "distractors": [
+        "awake",
+        "tired",
+        "hungry"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "asleep",
+      "topics": [
+        "p3-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-assistant",
+      "word": "assistant",
+      "pos": "n./adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-11",
+      "sense": {
+        "vi": "trợ lý; nhân viên phụ tá",
+        "def_en": "a person who helps someone in their work"
+      },
+      "phrase": {
+        "en": "shop assistant",
+        "vi": "nhân viên bán hàng"
+      },
+      "examples": [
+        {
+          "en": "The shop assistant helped me find the right size.",
+          "vi": "Nhân viên cửa hàng giúp tôi tìm đúng kích cỡ."
+        },
+        {
+          "en": "She works as a teaching assistant.",
+          "vi": "Cô ấy làm trợ giảng."
+        },
+        {
+          "en": "The assistant manager will lead the meeting.",
+          "vi": "Trợ lý quản lý sẽ chủ trì cuộc họp."
+        }
+      ],
+      "distractors": [
+        "customer",
+        "manager",
+        "visitor"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "assistant",
+      "topics": [
+        "p3-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-athlete",
+      "word": "athlete",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-11",
+      "sense": {
+        "vi": "vận động viên",
+        "def_en": "a person who is very good at sports and takes part in competitions"
+      },
+      "phrase": {
+        "en": "professional athlete",
+        "vi": "vận động viên chuyên nghiệp"
+      },
+      "examples": [
+        {
+          "en": "The athlete trains every morning.",
+          "vi": "Vận động viên tập luyện mỗi sáng."
+        },
+        {
+          "en": "She hopes to become a professional athlete.",
+          "vi": "Cô ấy hy vọng trở thành vận động viên chuyên nghiệp."
+        }
+      ],
+      "distractors": [
+        "spectator",
+        "coach",
+        "musician"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "athlete",
+      "topics": [
+        "p3-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-attack",
+      "word": "attack",
+      "pos": "n./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-11",
+      "sense": {
+        "vi": "cuộc tấn công; sự công kích",
+        "def_en": "an act of using force against a person or place; strong criticism"
+      },
+      "phrase": {
+        "en": "a verbal attack",
+        "vi": "lời công kích"
+      },
+      "examples": [
+        {
+          "en": "The report described an attack on the town.",
+          "vi": "Bản báo cáo mô tả một cuộc tấn công vào thị trấn."
+        },
+        {
+          "en": "The company came under attack for its decision.",
+          "vi": "Công ty bị chỉ trích gay gắt vì quyết định của mình."
+        },
+        {
+          "en": "The disease can attack the body's immune system.",
+          "vi": "Căn bệnh có thể tấn công hệ miễn dịch của cơ thể."
+        }
+      ],
+      "distractors": [
+        "defence",
+        "agreement",
+        "celebration"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "attack",
+      "topics": [
+        "p3-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-attend",
+      "word": "attend",
+      "pos": "v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-11",
+      "sense": {
+        "vi": "tham dự; có mặt",
+        "def_en": "to be present at an event, meeting or class"
+      },
+      "phrase": {
+        "en": "attend a meeting",
+        "vi": "tham dự một cuộc họp"
+      },
+      "examples": [
+        {
+          "en": "I have to attend a meeting this afternoon.",
+          "vi": "Chiều nay tôi phải tham dự một cuộc họp."
+        },
+        {
+          "en": "All students must attend the first lesson.",
+          "vi": "Tất cả học sinh phải có mặt ở buổi học đầu tiên."
+        }
+      ],
+      "distractors": [
+        "miss",
+        "organize",
+        "cancel"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "attend",
+      "topics": [
+        "p3-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-attention",
+      "word": "attention",
+      "pos": "n./exclam.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-11",
+      "sense": {
+        "vi": "sự chú ý",
+        "def_en": "the act of listening to, watching or thinking about something carefully"
+      },
+      "phrase": {
+        "en": "pay attention",
+        "vi": "chú ý"
+      },
+      "examples": [
+        {
+          "en": "Please pay attention to the instructions.",
+          "vi": "Vui lòng chú ý đến hướng dẫn."
+        },
+        {
+          "en": "The teacher's story caught everyone's attention.",
+          "vi": "Câu chuyện của giáo viên thu hút sự chú ý của mọi người."
+        },
+        {
+          "en": "Attention, please! The train is arriving.",
+          "vi": "Xin chú ý! Tàu đang đi vào ga."
+        }
+      ],
+      "distractors": [
+        "interest",
+        "silence",
+        "memory"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "attention",
+      "topics": [
+        "p3-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-attractive",
+      "word": "attractive",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-11",
+      "sense": {
+        "vi": "hấp dẫn; thu hút",
+        "def_en": "pleasant to look at or interesting"
+      },
+      "phrase": {
+        "en": "an attractive design",
+        "vi": "một thiết kế hấp dẫn"
+      },
+      "examples": [
+        {
+          "en": "The website has an attractive design.",
+          "vi": "Trang web có thiết kế bắt mắt."
+        },
+        {
+          "en": "The town is attractive to visitors.",
+          "vi": "Thị trấn này hấp dẫn du khách."
+        }
+      ],
+      "distractors": [
+        "unattractive",
+        "boring",
+        "ordinary"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "attractive",
+      "topics": [
+        "p3-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-audience",
+      "word": "audience",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-11",
+      "sense": {
+        "vi": "khán giả; người nghe",
+        "def_en": "a group of people who watch or listen to a performance, speech or programme"
+      },
+      "phrase": {
+        "en": "a large audience",
+        "vi": "một lượng khán giả đông"
+      },
+      "examples": [
+        {
+          "en": "The audience enjoyed the concert.",
+          "vi": "Khán giả rất thích buổi hòa nhạc."
+        },
+        {
+          "en": "She spoke clearly to the audience.",
+          "vi": "Cô ấy nói rõ ràng với người nghe."
+        }
+      ],
+      "distractors": [
+        "performer",
+        "speaker",
+        "organizer"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "audience",
+      "topics": [
+        "p3-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-audio",
+      "word": "audio",
+      "pos": "n./adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-11",
+      "sense": {
+        "vi": "âm thanh; bản ghi âm",
+        "def_en": "sound, especially when recorded or played by a device"
+      },
+      "phrase": {
+        "en": "audio file",
+        "vi": "tệp âm thanh"
+      },
+      "examples": [
+        {
+          "en": "The lesson includes audio and pictures.",
+          "vi": "Bài học có âm thanh và hình ảnh."
+        },
+        {
+          "en": "Please check the audio before you start.",
+          "vi": "Vui lòng kiểm tra âm thanh trước khi bắt đầu."
+        },
+        {
+          "en": "The app supports audio files in several formats.",
+          "vi": "Ứng dụng hỗ trợ các tệp âm thanh ở nhiều định dạng."
+        }
+      ],
+      "distractors": [
+        "video",
+        "image",
+        "text"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "audio",
+      "topics": [
+        "p3-11"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

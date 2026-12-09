@@ -1,0 +1,868 @@
+{
+  "pack": {
+    "id": "p3-43",
+    "dot": 3,
+    "title_vi": "Tình huống, kế hoạch và thành công",
+    "title_en": "Situations, Plans & Success",
+    "words": [
+      "w-state",
+      "w-steal",
+      "w-step",
+      "w-stomach",
+      "w-stone",
+      "w-store",
+      "w-storm",
+      "w-straight",
+      "w-strange",
+      "w-strategy",
+      "w-stress",
+      "w-structure",
+      "w-stupid",
+      "w-succeed",
+      "w-successful",
+      "w-such",
+      "w-suddenly",
+      "w-suggest",
+      "w-suggestion",
+      "w-suit"
+    ],
+    "theme": {
+      "h": 165,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-state",
+      "word": "state",
+      "pos": "n./adj./v.",
+      "level": "A2",
+      "sense": {
+        "vi": "tình trạng; trạng thái",
+        "def_en": "the condition that someone or something is in at a particular time"
+      },
+      "phrase": {
+        "en": "in a good state",
+        "vi": "ở trong tình trạng tốt"
+      },
+      "examples": [
+        {
+          "en": "The house is still in a good state.",
+          "vi": "Ngôi nhà vẫn còn trong tình trạng tốt."
+        },
+        {
+          "en": "I was surprised by the state of the garden.",
+          "vi": "Tôi ngạc nhiên về tình trạng của khu vườn."
+        },
+        {
+          "en": "The report clearly states the main problem.",
+          "vi": "Báo cáo nêu rõ vấn đề chính."
+        }
+      ],
+      "distractors": [
+        "condition",
+        "situation",
+        "circumstance"
+      ],
+      "dot": 3,
+      "pack": "p3-43",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "state",
+      "topics": [
+        "p3-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-steal",
+      "word": "steal",
+      "pos": "v.",
+      "level": "A2",
+      "sense": {
+        "vi": "ăn cắp; lấy trộm",
+        "def_en": "to take something that belongs to someone else without permission"
+      },
+      "phrase": {
+        "en": "steal a bicycle",
+        "vi": "ăn cắp một chiếc xe đạp"
+      },
+      "examples": [
+        {
+          "en": "Someone tried to steal my bicycle.",
+          "vi": "Có người đã cố lấy trộm xe đạp của tôi."
+        },
+        {
+          "en": "It is wrong to steal from other people.",
+          "vi": "Lấy trộm đồ của người khác là sai."
+        }
+      ],
+      "distractors": [
+        "borrow",
+        "lend",
+        "return"
+      ],
+      "dot": 3,
+      "pack": "p3-43",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "steal",
+      "topics": [
+        "p3-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-step",
+      "word": "step",
+      "pos": "n./v.",
+      "level": "A2",
+      "sense": {
+        "vi": "bước chân; bước",
+        "def_en": "the movement you make when you lift one foot and put it down in another place"
+      },
+      "phrase": {
+        "en": "take a step forward",
+        "vi": "bước lên phía trước"
+      },
+      "examples": [
+        {
+          "en": "She took a step towards the door.",
+          "vi": "Cô ấy bước về phía cửa."
+        },
+        {
+          "en": "Be careful on the last step.",
+          "vi": "Hãy cẩn thận ở bậc cuối cùng."
+        },
+        {
+          "en": "Please step inside and take a seat.",
+          "vi": "Mời bước vào trong và ngồi xuống."
+        }
+      ],
+      "distractors": [
+        "jump",
+        "turn",
+        "fall"
+      ],
+      "dot": 3,
+      "pack": "p3-43",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "step",
+      "topics": [
+        "p3-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-stomach",
+      "word": "stomach",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "dạ dày; bụng",
+        "def_en": "the part of your body where food goes after you eat"
+      },
+      "phrase": {
+        "en": "stomach ache",
+        "vi": "đau bụng"
+      },
+      "examples": [
+        {
+          "en": "I have a pain in my stomach.",
+          "vi": "Tôi bị đau bụng."
+        },
+        {
+          "en": "My stomach feels better now.",
+          "vi": "Bây giờ bụng tôi đã dễ chịu hơn."
+        }
+      ],
+      "distractors": [
+        "shoulder",
+        "knee",
+        "throat"
+      ],
+      "dot": 3,
+      "pack": "p3-43",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "stomach",
+      "topics": [
+        "p3-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-stone",
+      "word": "stone",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "đá; hòn đá",
+        "def_en": "a small piece of rock"
+      },
+      "phrase": {
+        "en": "a small stone",
+        "vi": "một hòn đá nhỏ"
+      },
+      "examples": [
+        {
+          "en": "There is a stone in my shoe.",
+          "vi": "Có một hòn đá trong giày tôi."
+        },
+        {
+          "en": "The children collected stones on the beach.",
+          "vi": "Bọn trẻ nhặt đá trên bãi biển."
+        }
+      ],
+      "distractors": [
+        "leaf",
+        "shell",
+        "stick"
+      ],
+      "dot": 3,
+      "pack": "p3-43",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "stone",
+      "topics": [
+        "p3-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-store",
+      "word": "store",
+      "pos": "n./v.",
+      "level": "A2",
+      "sense": {
+        "vi": "cửa hàng",
+        "def_en": "a place where people can buy things"
+      },
+      "phrase": {
+        "en": "a clothes store",
+        "vi": "cửa hàng quần áo"
+      },
+      "examples": [
+        {
+          "en": "I bought this jacket at a local store.",
+          "vi": "Tôi mua chiếc áo khoác này ở một cửa hàng gần nhà."
+        },
+        {
+          "en": "The store closes at nine.",
+          "vi": "Cửa hàng đóng cửa lúc chín giờ."
+        },
+        {
+          "en": "You can store your files in the cloud.",
+          "vi": "Bạn có thể lưu trữ các tệp của mình trên đám mây."
+        }
+      ],
+      "distractors": [
+        "office",
+        "factory",
+        "station"
+      ],
+      "dot": 3,
+      "pack": "p3-43",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "store",
+      "topics": [
+        "p3-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-storm",
+      "word": "storm",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "cơn bão; giông bão",
+        "def_en": "a period of very bad weather with strong winds and often heavy rain"
+      },
+      "phrase": {
+        "en": "a heavy storm",
+        "vi": "một cơn bão lớn"
+      },
+      "examples": [
+        {
+          "en": "The storm kept us inside all evening.",
+          "vi": "Cơn bão khiến chúng tôi phải ở trong nhà suốt buổi tối."
+        },
+        {
+          "en": "A storm is coming, so take an umbrella.",
+          "vi": "Một cơn bão đang đến, vì vậy hãy mang theo ô."
+        }
+      ],
+      "distractors": [
+        "drought",
+        "breeze",
+        "sunshine"
+      ],
+      "dot": 3,
+      "pack": "p3-43",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "storm",
+      "topics": [
+        "p3-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-straight",
+      "word": "straight",
+      "pos": "adv./adj.",
+      "level": "A2",
+      "sense": {
+        "vi": "thẳng; không cong",
+        "def_en": "not curved or bent"
+      },
+      "phrase": {
+        "en": "a straight line",
+        "vi": "một đường thẳng"
+      },
+      "examples": [
+        {
+          "en": "Draw a straight line across the page.",
+          "vi": "Hãy kẻ một đường thẳng ngang trang giấy."
+        },
+        {
+          "en": "Keep your back straight when you sit.",
+          "vi": "Hãy giữ lưng thẳng khi ngồi."
+        },
+        {
+          "en": "Go straight ahead for two blocks.",
+          "vi": "Đi thẳng về phía trước hai dãy phố."
+        }
+      ],
+      "distractors": [
+        "curved",
+        "round",
+        "flat"
+      ],
+      "dot": 3,
+      "pack": "p3-43",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "straight",
+      "topics": [
+        "p3-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-strange",
+      "word": "strange",
+      "pos": "adj.",
+      "level": "A2",
+      "sense": {
+        "vi": "lạ; kỳ lạ",
+        "def_en": "unusual or surprising, especially in a way that is difficult to understand"
+      },
+      "phrase": {
+        "en": "a strange noise",
+        "vi": "một âm thanh lạ"
+      },
+      "examples": [
+        {
+          "en": "I heard a strange noise outside.",
+          "vi": "Tôi nghe thấy một âm thanh lạ ở bên ngoài."
+        },
+        {
+          "en": "It feels strange to be here again.",
+          "vi": "Thật lạ khi lại ở đây."
+        }
+      ],
+      "distractors": [
+        "ordinary",
+        "familiar",
+        "simple"
+      ],
+      "dot": 3,
+      "pack": "p3-43",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "strange",
+      "topics": [
+        "p3-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-strategy",
+      "word": "strategy",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "chiến lược; cách thức",
+        "def_en": "a plan or method for achieving something"
+      },
+      "phrase": {
+        "en": "a winning strategy",
+        "vi": "một chiến lược hiệu quả"
+      },
+      "examples": [
+        {
+          "en": "We need a better strategy for the project.",
+          "vi": "Chúng ta cần một chiến lược tốt hơn cho dự án."
+        },
+        {
+          "en": "Her strategy is to practise a little every day.",
+          "vi": "Chiến lược của cô ấy là luyện tập một chút mỗi ngày."
+        }
+      ],
+      "distractors": [
+        "plan",
+        "approach",
+        "tactic"
+      ],
+      "dot": 3,
+      "pack": "p3-43",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "strategy",
+      "topics": [
+        "p3-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-stress",
+      "word": "stress",
+      "pos": "n./v.",
+      "level": "A2",
+      "sense": {
+        "vi": "sự căng thẳng; áp lực",
+        "def_en": "worry or pressure caused by difficult situations"
+      },
+      "phrase": {
+        "en": "feel under stress",
+        "vi": "cảm thấy căng thẳng"
+      },
+      "examples": [
+        {
+          "en": "Too much work can cause stress.",
+          "vi": "Quá nhiều công việc có thể gây căng thẳng."
+        },
+        {
+          "en": "Walking helps me deal with stress.",
+          "vi": "Đi bộ giúp tôi đối phó với căng thẳng."
+        },
+        {
+          "en": "The teacher stressed the importance of regular practice.",
+          "vi": "Giáo viên nhấn mạnh tầm quan trọng của việc luyện tập thường xuyên."
+        }
+      ],
+      "distractors": [
+        "pressure",
+        "tension",
+        "anxiety"
+      ],
+      "dot": 3,
+      "pack": "p3-43",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "stress",
+      "topics": [
+        "p3-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-structure",
+      "word": "structure",
+      "pos": "n./v.",
+      "level": "A2",
+      "sense": {
+        "vi": "cấu trúc; kết cấu",
+        "def_en": "the way in which the parts of something are arranged or organized"
+      },
+      "phrase": {
+        "en": "the structure of a sentence",
+        "vi": "cấu trúc của một câu"
+      },
+      "examples": [
+        {
+          "en": "The structure of this building is very strong.",
+          "vi": "Kết cấu của tòa nhà này rất chắc chắn."
+        },
+        {
+          "en": "I understand the basic structure of the lesson.",
+          "vi": "Tôi hiểu cấu trúc cơ bản của bài học."
+        },
+        {
+          "en": "The course is structured around practical tasks.",
+          "vi": "Khóa học được xây dựng xoay quanh các nhiệm vụ thực tế."
+        }
+      ],
+      "distractors": [
+        "framework",
+        "organization",
+        "arrangement"
+      ],
+      "dot": 3,
+      "pack": "p3-43",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "structure",
+      "topics": [
+        "p3-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-stupid",
+      "word": "stupid",
+      "pos": "adj.",
+      "level": "A2",
+      "sense": {
+        "vi": "ngốc; thiếu suy nghĩ",
+        "def_en": "showing a lack of good sense or careful thought"
+      },
+      "phrase": {
+        "en": "a stupid mistake",
+        "vi": "một lỗi ngớ ngẩn"
+      },
+      "examples": [
+        {
+          "en": "I made a stupid mistake in the test.",
+          "vi": "Tôi đã mắc một lỗi ngớ ngẩn trong bài kiểm tra."
+        },
+        {
+          "en": "It was stupid to leave the door open.",
+          "vi": "Để cửa mở là một việc thiếu suy nghĩ."
+        }
+      ],
+      "distractors": [
+        "clever",
+        "careful",
+        "wise"
+      ],
+      "dot": 3,
+      "pack": "p3-43",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "stupid",
+      "topics": [
+        "p3-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-succeed",
+      "word": "succeed",
+      "pos": "v.",
+      "level": "A2",
+      "sense": {
+        "vi": "thành công; đạt được mục tiêu",
+        "def_en": "to achieve what you want to do"
+      },
+      "phrase": {
+        "en": "succeed in doing something",
+        "vi": "thành công trong việc làm gì"
+      },
+      "examples": [
+        {
+          "en": "If you keep practising, you can succeed.",
+          "vi": "Nếu tiếp tục luyện tập, bạn có thể thành công."
+        },
+        {
+          "en": "She succeeded in finding a new job.",
+          "vi": "Cô ấy đã thành công trong việc tìm được công việc mới."
+        }
+      ],
+      "distractors": [
+        "fail",
+        "refuse",
+        "forget"
+      ],
+      "dot": 3,
+      "pack": "p3-43",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "succeed",
+      "topics": [
+        "p3-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-successful",
+      "word": "successful",
+      "pos": "adj.",
+      "level": "A2",
+      "sense": {
+        "vi": "thành công; đạt kết quả tốt",
+        "def_en": "achieving what you wanted or hoped to achieve"
+      },
+      "phrase": {
+        "en": "a successful business",
+        "vi": "một doanh nghiệp thành công"
+      },
+      "examples": [
+        {
+          "en": "The event was very successful.",
+          "vi": "Sự kiện đã diễn ra rất thành công."
+        },
+        {
+          "en": "He became a successful writer.",
+          "vi": "Anh ấy đã trở thành một nhà văn thành công."
+        }
+      ],
+      "distractors": [
+        "unsuccessful",
+        "ordinary",
+        "careless"
+      ],
+      "dot": 3,
+      "pack": "p3-43",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "successful",
+      "topics": [
+        "p3-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-such",
+      "word": "such",
+      "pos": "det./pron.",
+      "level": "A2",
+      "sense": {
+        "vi": "như vậy; đến mức như thế",
+        "def_en": "used to emphasize the type or degree of something"
+      },
+      "phrase": {
+        "en": "such a good idea",
+        "vi": "một ý tưởng hay đến thế"
+      },
+      "examples": [
+        {
+          "en": "It was such a beautiful day.",
+          "vi": "Đó là một ngày đẹp trời biết bao."
+        },
+        {
+          "en": "I have never heard such a strange story.",
+          "vi": "Tôi chưa bao giờ nghe một câu chuyện kỳ lạ đến thế."
+        },
+        {
+          "en": "Such was the excitement that nobody wanted to leave.",
+          "vi": "Sự hào hứng lớn đến mức không ai muốn rời đi."
+        }
+      ],
+      "distractors": [
+        "that kind of",
+        "similar",
+        "same"
+      ],
+      "dot": 3,
+      "pack": "p3-43",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "such",
+      "topics": [
+        "p3-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-suddenly",
+      "word": "suddenly",
+      "pos": "adv.",
+      "level": "A2",
+      "sense": {
+        "vi": "đột nhiên; bất ngờ",
+        "def_en": "quickly and unexpectedly"
+      },
+      "phrase": {
+        "en": "happen suddenly",
+        "vi": "xảy ra đột ngột"
+      },
+      "examples": [
+        {
+          "en": "Suddenly, the lights went out.",
+          "vi": "Đột nhiên, đèn tắt."
+        },
+        {
+          "en": "He suddenly remembered her name.",
+          "vi": "Anh ấy chợt nhớ ra tên cô ấy."
+        }
+      ],
+      "distractors": [
+        "slowly",
+        "quietly",
+        "regularly"
+      ],
+      "dot": 3,
+      "pack": "p3-43",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "suddenly",
+      "topics": [
+        "p3-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-suggest",
+      "word": "suggest",
+      "pos": "v.",
+      "level": "A2",
+      "sense": {
+        "vi": "đề nghị; gợi ý",
+        "def_en": "to mention an idea or plan for someone to consider"
+      },
+      "phrase": {
+        "en": "suggest an idea",
+        "vi": "đề xuất một ý tưởng"
+      },
+      "examples": [
+        {
+          "en": "Can you suggest a good place for lunch?",
+          "vi": "Bạn có thể gợi ý một nơi ăn trưa ngon không?"
+        },
+        {
+          "en": "I suggest taking the bus.",
+          "vi": "Tôi đề nghị đi xe buýt."
+        }
+      ],
+      "distractors": [
+        "demand",
+        "avoid",
+        "promise"
+      ],
+      "dot": 3,
+      "pack": "p3-43",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "suggest",
+      "topics": [
+        "p3-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-suggestion",
+      "word": "suggestion",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "lời đề nghị; gợi ý",
+        "def_en": "an idea or plan that someone mentions for others to consider"
+      },
+      "phrase": {
+        "en": "make a suggestion",
+        "vi": "đưa ra một lời gợi ý"
+      },
+      "examples": [
+        {
+          "en": "Thank you for your helpful suggestion.",
+          "vi": "Cảm ơn bạn vì lời gợi ý hữu ích."
+        },
+        {
+          "en": "Do you have any suggestions for our trip?",
+          "vi": "Bạn có gợi ý nào cho chuyến đi của chúng ta không?"
+        }
+      ],
+      "distractors": [
+        "instruction",
+        "complaint",
+        "warning"
+      ],
+      "dot": 3,
+      "pack": "p3-43",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "suggestion",
+      "topics": [
+        "p3-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-suit",
+      "word": "suit",
+      "pos": "n./v.",
+      "level": "A2",
+      "sense": {
+        "vi": "bộ com-lê; bộ vest",
+        "def_en": "a set of formal clothes consisting of a jacket and trousers or a skirt"
+      },
+      "phrase": {
+        "en": "wear a dark suit",
+        "vi": "mặc một bộ vest tối màu"
+      },
+      "examples": [
+        {
+          "en": "He wore a dark suit to the meeting.",
+          "vi": "Anh ấy mặc một bộ vest tối màu đến cuộc họp."
+        },
+        {
+          "en": "I need a suit for the wedding.",
+          "vi": "Tôi cần một bộ vest cho đám cưới."
+        },
+        {
+          "en": "This time would suit me better.",
+          "vi": "Thời gian này sẽ phù hợp với tôi hơn."
+        }
+      ],
+      "distractors": [
+        "uniform",
+        "costume",
+        "coat"
+      ],
+      "dot": 3,
+      "pack": "p3-43",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "suit",
+      "topics": [
+        "p3-43"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

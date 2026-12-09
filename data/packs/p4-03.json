@@ -1,0 +1,876 @@
+{
+  "pack": {
+    "id": "p4-03",
+    "dot": 4,
+    "title_vi": "Nhận biết và ứng dụng",
+    "title_en": "Awareness & action",
+    "words": [
+      "w-arrival",
+      "w-assignment",
+      "w-assist",
+      "w-atmosphere",
+      "w-attach",
+      "w-attitude",
+      "w-attract",
+      "w-attraction",
+      "w-authority",
+      "w-aware",
+      "w-backwards",
+      "w-bake",
+      "w-balance",
+      "w-ban",
+      "w-base",
+      "w-basic",
+      "w-basis",
+      "w-battery",
+      "w-battle",
+      "w-beat"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-arrival",
+      "word": "arrival",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-03",
+      "sense": {
+        "vi": "sự đến nơi; thời điểm đến",
+        "def_en": "the moment when someone or something reaches a place"
+      },
+      "phrase": {
+        "en": "arrival time",
+        "vi": "thời gian đến nơi"
+      },
+      "examples": [
+        {
+          "en": "Our arrival was later than expected.",
+          "vi": "Chúng tôi đến muộn hơn dự kiến."
+        },
+        {
+          "en": "Please tell me your arrival time.",
+          "vi": "Vui lòng cho tôi biết giờ bạn đến."
+        }
+      ],
+      "distractors": [
+        "departure",
+        "journey",
+        "entrance"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "arrival",
+      "topics": [
+        "p4-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-assignment",
+      "word": "assignment",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-03",
+      "sense": {
+        "vi": "bài tập hoặc nhiệm vụ được giao",
+        "def_en": "a piece of work that someone is asked to complete"
+      },
+      "phrase": {
+        "en": "finish an assignment",
+        "vi": "hoàn thành bài tập"
+      },
+      "examples": [
+        {
+          "en": "I have to finish my English assignment tonight.",
+          "vi": "Tối nay tôi phải hoàn thành bài tập tiếng Anh."
+        },
+        {
+          "en": "The teacher gave us a short writing assignment.",
+          "vi": "Giáo viên giao cho chúng tôi một bài viết ngắn."
+        }
+      ],
+      "distractors": [
+        "holiday",
+        "reward",
+        "permission"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "assignment",
+      "topics": [
+        "p4-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-assist",
+      "word": "assist",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-03",
+      "sense": {
+        "vi": "giúp đỡ; hỗ trợ",
+        "def_en": "to help someone do something"
+      },
+      "phrase": {
+        "en": "assist a customer",
+        "vi": "hỗ trợ khách hàng"
+      },
+      "examples": [
+        {
+          "en": "A staff member will assist you with the form.",
+          "vi": "Một nhân viên sẽ hỗ trợ bạn điền biểu mẫu."
+        },
+        {
+          "en": "Can you assist me with this task?",
+          "vi": "Bạn có thể giúp tôi việc này không?"
+        }
+      ],
+      "distractors": [
+        "refuse",
+        "avoid",
+        "belong"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "assist",
+      "topics": [
+        "p4-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-atmosphere",
+      "word": "atmosphere",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-03",
+      "sense": {
+        "vi": "bầu không khí; không khí của một nơi",
+        "def_en": "the feeling or mood of a place or situation"
+      },
+      "phrase": {
+        "en": "a friendly atmosphere",
+        "vi": "bầu không khí thân thiện"
+      },
+      "examples": [
+        {
+          "en": "The café has a relaxed atmosphere.",
+          "vi": "Quán cà phê có không khí thư giãn."
+        },
+        {
+          "en": "Good music can change the atmosphere of a room.",
+          "vi": "Âm nhạc hay có thể thay đổi bầu không khí của căn phòng."
+        }
+      ],
+      "distractors": [
+        "distance",
+        "surface",
+        "schedule"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "atmosphere",
+      "topics": [
+        "p4-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-attach",
+      "word": "attach",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-03",
+      "sense": {
+        "vi": "đính kèm; gắn vào",
+        "def_en": "to join one thing to another, or include a file with a message"
+      },
+      "phrase": {
+        "en": "attach a file",
+        "vi": "đính kèm một tệp"
+      },
+      "examples": [
+        {
+          "en": "Please attach your CV to the email.",
+          "vi": "Vui lòng đính kèm CV vào email."
+        },
+        {
+          "en": "I attached a photo to the message.",
+          "vi": "Tôi đã đính kèm một bức ảnh vào tin nhắn."
+        }
+      ],
+      "distractors": [
+        "remove",
+        "divide",
+        "borrow"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "attach",
+      "topics": [
+        "p4-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-attitude",
+      "word": "attitude",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-03",
+      "sense": {
+        "vi": "thái độ; cách suy nghĩ hoặc ứng xử",
+        "def_en": "the way someone thinks or behaves towards something"
+      },
+      "phrase": {
+        "en": "a positive attitude",
+        "vi": "thái độ tích cực"
+      },
+      "examples": [
+        {
+          "en": "Her positive attitude helps the whole team.",
+          "vi": "Thái độ tích cực của cô ấy giúp ích cho cả nhóm."
+        },
+        {
+          "en": "You need a different attitude towards learning.",
+          "vi": "Bạn cần có thái độ khác đối với việc học."
+        }
+      ],
+      "distractors": [
+        "ability",
+        "temperature",
+        "location"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "attitude",
+      "topics": [
+        "p4-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-attract",
+      "word": "attract",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-03",
+      "sense": {
+        "vi": "thu hút; hấp dẫn",
+        "def_en": "to make someone interested in something or want to go somewhere"
+      },
+      "phrase": {
+        "en": "attract attention",
+        "vi": "thu hút sự chú ý"
+      },
+      "examples": [
+        {
+          "en": "Bright colours attract children's attention.",
+          "vi": "Màu sắc tươi sáng thu hút sự chú ý của trẻ em."
+        },
+        {
+          "en": "The festival attracts visitors from many countries.",
+          "vi": "Lễ hội thu hút du khách từ nhiều quốc gia."
+        }
+      ],
+      "distractors": [
+        "disappear",
+        "protect",
+        "measure"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "attract",
+      "topics": [
+        "p4-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-attraction",
+      "word": "attraction",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-03",
+      "sense": {
+        "vi": "điểm thu hút; sự hấp dẫn",
+        "def_en": "a place or feature that people want to visit or experience"
+      },
+      "phrase": {
+        "en": "tourist attraction",
+        "vi": "điểm tham quan du lịch"
+      },
+      "examples": [
+        {
+          "en": "The old bridge is a popular tourist attraction.",
+          "vi": "Cây cầu cổ là một điểm tham quan nổi tiếng."
+        },
+        {
+          "en": "The city has several family attractions.",
+          "vi": "Thành phố có một số điểm vui chơi dành cho gia đình."
+        }
+      ],
+      "distractors": [
+        "instruction",
+        "competition",
+        "decision"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "attraction",
+      "topics": [
+        "p4-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-authority",
+      "word": "authority",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-03",
+      "sense": {
+        "vi": "nhà chức trách; quyền hạn",
+        "def_en": "an official organization or a person with the power to make decisions"
+      },
+      "phrase": {
+        "en": "local authority",
+        "vi": "chính quyền địa phương"
+      },
+      "examples": [
+        {
+          "en": "The local authority is improving the park.",
+          "vi": "Chính quyền địa phương đang cải tạo công viên."
+        },
+        {
+          "en": "You should ask someone in authority for advice.",
+          "vi": "Bạn nên hỏi ý kiến người có thẩm quyền."
+        }
+      ],
+      "distractors": [
+        "audience",
+        "neighbour",
+        "passenger"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "authority",
+      "topics": [
+        "p4-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-aware",
+      "word": "aware",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-03",
+      "sense": {
+        "vi": "nhận thức được; biết rõ",
+        "def_en": "knowing that something exists or is happening"
+      },
+      "phrase": {
+        "en": "be aware of",
+        "vi": "nhận thức được"
+      },
+      "examples": [
+        {
+          "en": "Are you aware of the new rule?",
+          "vi": "Bạn có biết quy định mới không?"
+        },
+        {
+          "en": "I wasn't aware that the meeting had changed.",
+          "vi": "Tôi không biết cuộc họp đã thay đổi."
+        }
+      ],
+      "distractors": [
+        "asleep",
+        "ordinary",
+        "similar"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "aware",
+      "topics": [
+        "p4-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-backwards",
+      "word": "backwards",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-03",
+      "sense": {
+        "vi": "về phía sau; ngược lại",
+        "def_en": "in the direction behind you or towards the beginning"
+      },
+      "phrase": {
+        "en": "walk backwards",
+        "vi": "đi lùi"
+      },
+      "examples": [
+        {
+          "en": "He took two steps backwards.",
+          "vi": "Anh ấy lùi lại hai bước."
+        },
+        {
+          "en": "Read the sentence backwards to check the spelling.",
+          "vi": "Đọc câu theo chiều ngược lại để kiểm tra chính tả."
+        }
+      ],
+      "distractors": [
+        "upstairs",
+        "nearby",
+        "forward"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "backwards",
+      "topics": [
+        "p4-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bake",
+      "word": "bake",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-03",
+      "sense": {
+        "vi": "nướng bằng lò",
+        "def_en": "to cook food using dry heat in an oven"
+      },
+      "phrase": {
+        "en": "bake a cake",
+        "vi": "nướng bánh"
+      },
+      "examples": [
+        {
+          "en": "We often bake bread at home.",
+          "vi": "Chúng tôi thường nướng bánh mì ở nhà."
+        },
+        {
+          "en": "She baked a cake for her friend's birthday.",
+          "vi": "Cô ấy nướng một chiếc bánh cho sinh nhật bạn."
+        }
+      ],
+      "distractors": [
+        "boil",
+        "freeze",
+        "stir"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "bake",
+      "topics": [
+        "p4-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-balance",
+      "word": "balance",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-03",
+      "sense": {
+        "vi": "sự cân bằng",
+        "def_en": "a state in which things are equal or in the right proportions; to keep something steady or put it in an equal position"
+      },
+      "phrase": {
+        "en": "work-life balance",
+        "vi": "sự cân bằng giữa công việc và cuộc sống"
+      },
+      "examples": [
+        {
+          "en": "It's important to keep a balance between work and rest.",
+          "vi": "Điều quan trọng là giữ cân bằng giữa công việc và nghỉ ngơi."
+        },
+        {
+          "en": "The team needs a better balance of skills.",
+          "vi": "Đội cần có sự cân bằng kỹ năng tốt hơn."
+        },
+        {
+          "en": "She balanced the book on her head.",
+          "vi": "Cô ấy giữ quyển sách thăng bằng trên đầu."
+        },
+        {
+          "en": "She balanced the book carefully on her head.",
+          "vi": "Cô ấy cẩn thận giữ quyển sách thăng bằng trên đầu."
+        }
+      ],
+      "distractors": [
+        "boundary",
+        "benefit",
+        "budget"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "balance",
+      "topics": [
+        "p4-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ban",
+      "word": "ban",
+      "pos": "v./n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-03",
+      "sense": {
+        "vi": "cấm; không cho phép",
+        "def_en": "to officially say that something is not allowed; an official rule that says something is not allowed"
+      },
+      "phrase": {
+        "en": "ban plastic bags",
+        "vi": "cấm túi nhựa"
+      },
+      "examples": [
+        {
+          "en": "The school may ban phones during lessons.",
+          "vi": "Trường có thể cấm điện thoại trong giờ học."
+        },
+        {
+          "en": "The city decided to ban parking on this street.",
+          "vi": "Thành phố quyết định cấm đỗ xe trên con phố này."
+        },
+        {
+          "en": "The city introduced a ban on plastic bags.",
+          "vi": "Thành phố ban hành lệnh cấm túi nhựa."
+        },
+        {
+          "en": "There is a ban on smoking inside the building.",
+          "vi": "Có lệnh cấm hút thuốc bên trong tòa nhà."
+        }
+      ],
+      "distractors": [
+        "allow",
+        "invite",
+        "encourage"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "ban",
+      "topics": [
+        "p4-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-base",
+      "word": "base",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-03",
+      "sense": {
+        "vi": "cơ sở; nền tảng",
+        "def_en": "the main part or starting point on which something is built; to use something as the main support or starting point for an idea or decision"
+      },
+      "phrase": {
+        "en": "a solid base",
+        "vi": "một nền tảng vững chắc"
+      },
+      "examples": [
+        {
+          "en": "Trust is the base of a good friendship.",
+          "vi": "Sự tin tưởng là nền tảng của một tình bạn tốt."
+        },
+        {
+          "en": "The report is based on recent research.",
+          "vi": "Báo cáo dựa trên nghiên cứu gần đây."
+        },
+        {
+          "en": "The film is based on a true story.",
+          "vi": "Bộ phim dựa trên một câu chuyện có thật."
+        },
+        {
+          "en": "The company is based in Ho Chi Minh City.",
+          "vi": "Công ty đặt trụ sở tại Thành phố Hồ Chí Minh."
+        }
+      ],
+      "distractors": [
+        "surface",
+        "result",
+        "detail"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "base",
+      "topics": [
+        "p4-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-basic",
+      "word": "basic",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-03",
+      "sense": {
+        "vi": "cơ bản; thiết yếu",
+        "def_en": "simple and necessary, forming the starting level"
+      },
+      "phrase": {
+        "en": "basic information",
+        "vi": "thông tin cơ bản"
+      },
+      "examples": [
+        {
+          "en": "This course teaches basic computer skills.",
+          "vi": "Khóa học này dạy các kỹ năng máy tính cơ bản."
+        },
+        {
+          "en": "Could you give me some basic information?",
+          "vi": "Bạn có thể cho tôi một vài thông tin cơ bản không?"
+        }
+      ],
+      "distractors": [
+        "advanced",
+        "private",
+        "rare"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "basic",
+      "topics": [
+        "p4-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-basis",
+      "word": "basis",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-03",
+      "sense": {
+        "vi": "cơ sở; căn cứ",
+        "def_en": "the main idea, fact, or reason used to support something"
+      },
+      "phrase": {
+        "en": "on a daily basis",
+        "vi": "hằng ngày"
+      },
+      "examples": [
+        {
+          "en": "We meet on a weekly basis.",
+          "vi": "Chúng tôi gặp nhau hằng tuần."
+        },
+        {
+          "en": "There is no basis for that conclusion.",
+          "vi": "Không có căn cứ cho kết luận đó."
+        }
+      ],
+      "distractors": [
+        "occasion",
+        "purpose",
+        "method"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "basis",
+      "topics": [
+        "p4-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-battery",
+      "word": "battery",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-03",
+      "sense": {
+        "vi": "pin; ắc quy",
+        "def_en": "a device that stores electricity for a machine or electronic item"
+      },
+      "phrase": {
+        "en": "charge the battery",
+        "vi": "sạc pin"
+      },
+      "examples": [
+        {
+          "en": "My phone battery is almost empty.",
+          "vi": "Pin điện thoại của tôi gần hết."
+        },
+        {
+          "en": "The camera needs a new battery.",
+          "vi": "Máy ảnh cần một viên pin mới."
+        }
+      ],
+      "distractors": [
+        "screen",
+        "keyboard",
+        "signal"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "battery",
+      "topics": [
+        "p4-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-battle",
+      "word": "battle",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-03",
+      "sense": {
+        "vi": "trận chiến; cuộc đấu tranh",
+        "def_en": "a fight between opposing groups, or a difficult struggle; to try hard to deal with a problem"
+      },
+      "phrase": {
+        "en": "a long battle",
+        "vi": "một cuộc đấu tranh dài"
+      },
+      "examples": [
+        {
+          "en": "The two teams prepared for a tough battle.",
+          "vi": "Hai đội chuẩn bị cho một cuộc cạnh tranh khó khăn."
+        },
+        {
+          "en": "Learning a new language can be a daily battle with old habits.",
+          "vi": "Học một ngôn ngữ mới có thể là cuộc đấu tranh hằng ngày với thói quen cũ."
+        },
+        {
+          "en": "The two teams battled for first place.",
+          "vi": "Hai đội cạnh tranh quyết liệt để giành vị trí đầu tiên."
+        },
+        {
+          "en": "The two countries fought a long battle over the border.",
+          "vi": "Hai quốc gia đã trải qua một cuộc chiến kéo dài vì vấn đề biên giới."
+        }
+      ],
+      "distractors": [
+        "celebration",
+        "conversation",
+        "journey"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "battle",
+      "topics": [
+        "p4-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-beat",
+      "word": "beat",
+      "pos": "v./n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-03",
+      "sense": {
+        "vi": "đánh bại; thắng",
+        "def_en": "to defeat someone in a game or competition; a regular sound or movement, especially in music or the heart"
+      },
+      "phrase": {
+        "en": "beat a team",
+        "vi": "đánh bại một đội"
+      },
+      "examples": [
+        {
+          "en": "Our team hopes to beat the champions.",
+          "vi": "Đội chúng tôi hy vọng đánh bại nhà vô địch."
+        },
+        {
+          "en": "She beat her personal record in the race.",
+          "vi": "Cô ấy vượt qua thành tích cá nhân của mình trong cuộc đua."
+        },
+        {
+          "en": "The song has a strong beat that makes people want to dance.",
+          "vi": "Bài hát có nhịp điệu mạnh mẽ khiến mọi người muốn nhảy."
+        },
+        {
+          "en": "They beat their rivals in the final.",
+          "vi": "Họ đánh bại đối thủ trong trận chung kết."
+        }
+      ],
+      "distractors": [
+        "join",
+        "follow",
+        "lose"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "beat",
+      "topics": [
+        "p4-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

@@ -1,0 +1,385 @@
+{
+  "pack": {
+    "id": "p2-10",
+    "dot": 2,
+    "title_vi": "Bữa trưa và bữa tối",
+    "words": [
+      "w-lunch",
+      "w-dinner",
+      "w-meal",
+      "w-rice",
+      "w-meat",
+      "w-fish",
+      "w-chicken",
+      "w-cook",
+      "w-restaurant"
+    ],
+    "title_en": "Lunch and dinner",
+    "theme": {
+      "h": 18,
+      "e": "🍚"
+    }
+  },
+  "words": [
+    {
+      "id": "w-lunch",
+      "word": "lunch",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-10",
+      "sense": {
+        "vi": "bữa trưa",
+        "def_en": "the meal in the middle of the day"
+      },
+      "phrase": {
+        "en": "have lunch",
+        "vi": "ăn trưa"
+      },
+      "examples": [
+        {
+          "en": "We have lunch at twelve.",
+          "vi": "Chúng tôi ăn trưa lúc mười hai giờ."
+        },
+        {
+          "en": "I eat rice for lunch.",
+          "vi": "Tôi ăn cơm vào bữa trưa."
+        }
+      ],
+      "distractors": [
+        "rice",
+        "meat",
+        "mouth"
+      ],
+      "status": "draft",
+      "icon": "🍱",
+      "normalized_word": "lunch",
+      "topics": [
+        "p2-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dinner",
+      "word": "dinner",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-10",
+      "sense": {
+        "vi": "bữa tối",
+        "def_en": "the main meal in the evening"
+      },
+      "phrase": {
+        "en": "have dinner",
+        "vi": "ăn tối"
+      },
+      "examples": [
+        {
+          "en": "We have dinner together.",
+          "vi": "Chúng tôi ăn tối cùng nhau."
+        },
+        {
+          "en": "Dinner is at seven.",
+          "vi": "Bữa tối lúc bảy giờ."
+        }
+      ],
+      "distractors": [
+        "rice",
+        "meat",
+        "bottle"
+      ],
+      "status": "draft",
+      "icon": "🍲",
+      "normalized_word": "dinner",
+      "topics": [
+        "p2-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-meal",
+      "word": "meal",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-10",
+      "sense": {
+        "vi": "bữa ăn",
+        "def_en": "food that you eat at one time"
+      },
+      "phrase": {
+        "en": "a good meal",
+        "vi": "một bữa ăn ngon"
+      },
+      "examples": [
+        {
+          "en": "Breakfast is a meal.",
+          "vi": "Bữa sáng là một bữa ăn."
+        },
+        {
+          "en": "We have three meals a day.",
+          "vi": "Chúng tôi ăn ba bữa một ngày."
+        }
+      ],
+      "distractors": [
+        "restaurant",
+        "day",
+        "key"
+      ],
+      "status": "draft",
+      "icon": "🍽️",
+      "normalized_word": "meal",
+      "topics": [
+        "p2-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-rice",
+      "word": "rice",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-10",
+      "sense": {
+        "vi": "cơm; gạo",
+        "def_en": "small grains that are cooked and eaten as food"
+      },
+      "phrase": {
+        "en": "eat rice",
+        "vi": "ăn cơm"
+      },
+      "examples": [
+        {
+          "en": "We eat rice every day.",
+          "vi": "Chúng tôi ăn cơm mỗi ngày."
+        },
+        {
+          "en": "I like chicken with rice.",
+          "vi": "Tôi thích gà ăn với cơm."
+        }
+      ],
+      "distractors": [
+        "lunch",
+        "dinner",
+        "bottle"
+      ],
+      "status": "draft",
+      "icon": "🍚",
+      "normalized_word": "rice",
+      "topics": [
+        "p2-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-meat",
+      "word": "meat",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-10",
+      "sense": {
+        "vi": "thịt",
+        "def_en": "food from animals"
+      },
+      "phrase": {
+        "en": "no meat",
+        "vi": "không có thịt"
+      },
+      "examples": [
+        {
+          "en": "I do not eat meat.",
+          "vi": "Tôi không ăn thịt."
+        },
+        {
+          "en": "We have meat and rice for lunch.",
+          "vi": "Chúng tôi ăn thịt và cơm vào bữa trưa."
+        }
+      ],
+      "distractors": [
+        "lunch",
+        "dinner",
+        "body"
+      ],
+      "status": "draft",
+      "icon": "🥩",
+      "normalized_word": "meat",
+      "topics": [
+        "p2-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fish",
+      "word": "fish",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-10",
+      "sense": {
+        "vi": "con cá; thịt cá",
+        "def_en": "an animal that lives in water; its meat as food"
+      },
+      "phrase": {
+        "en": "fish and rice",
+        "vi": "cá và cơm"
+      },
+      "examples": [
+        {
+          "en": "My father likes fish.",
+          "vi": "Bố tôi thích ăn cá."
+        },
+        {
+          "en": "There are fish in the river.",
+          "vi": "Có cá trong sông."
+        }
+      ],
+      "distractors": [
+        "lunch",
+        "dinner",
+        "ear"
+      ],
+      "status": "draft",
+      "icon": "🐟",
+      "normalized_word": "fish",
+      "topics": [
+        "p2-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-chicken",
+      "word": "chicken",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-10",
+      "sense": {
+        "vi": "con gà; thịt gà",
+        "def_en": "a bird that people keep for eggs and meat"
+      },
+      "phrase": {
+        "en": "chicken and rice",
+        "vi": "cơm gà"
+      },
+      "examples": [
+        {
+          "en": "We have chicken for dinner.",
+          "vi": "Chúng tôi ăn gà vào bữa tối."
+        },
+        {
+          "en": "She cooks chicken and rice.",
+          "vi": "Cô ấy nấu cơm gà."
+        }
+      ],
+      "distractors": [
+        "lunch",
+        "dinner",
+        "woman"
+      ],
+      "status": "draft",
+      "icon": "🍗",
+      "normalized_word": "chicken",
+      "topics": [
+        "p2-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cook",
+      "word": "cook",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-10",
+      "sense": {
+        "vi": "nấu ăn",
+        "def_en": "to make food hot and ready to eat"
+      },
+      "phrase": {
+        "en": "cook dinner",
+        "vi": "nấu bữa tối"
+      },
+      "examples": [
+        {
+          "en": "My father cooks rice.",
+          "vi": "Bố tôi nấu cơm."
+        },
+        {
+          "en": "I cook for my family.",
+          "vi": "Tôi nấu ăn cho gia đình."
+        }
+      ],
+      "distractors": [
+        "eat",
+        "drink",
+        "wear"
+      ],
+      "status": "draft",
+      "icon": "👨‍🍳",
+      "normalized_word": "cook",
+      "topics": [
+        "p2-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-restaurant",
+      "word": "restaurant",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-10",
+      "sense": {
+        "vi": "nhà hàng",
+        "def_en": "a place where you pay to eat a meal"
+      },
+      "phrase": {
+        "en": "a good restaurant",
+        "vi": "một nhà hàng ngon"
+      },
+      "examples": [
+        {
+          "en": "We have dinner at a restaurant.",
+          "vi": "Chúng tôi ăn tối ở một nhà hàng."
+        },
+        {
+          "en": "The restaurant is near here.",
+          "vi": "Nhà hàng ở gần đây."
+        }
+      ],
+      "distractors": [
+        "lunch",
+        "dinner",
+        "shirt"
+      ],
+      "status": "draft",
+      "icon": "🍴",
+      "normalized_word": "restaurant",
+      "topics": [
+        "p2-10"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

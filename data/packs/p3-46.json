@@ -1,0 +1,856 @@
+{
+  "pack": {
+    "id": "p3-46",
+    "dot": 3,
+    "title_vi": "Di chuyển, con người và cuộc sống",
+    "title_en": "Travel, People & Everyday Life",
+    "words": [
+      "w-trainer",
+      "w-training",
+      "w-transport",
+      "w-traveller",
+      "w-trouble",
+      "w-truck",
+      "w-twin",
+      "w-typical",
+      "w-underground",
+      "w-understanding",
+      "w-unfortunately",
+      "w-unhappy",
+      "w-uniform",
+      "w-unit",
+      "w-united",
+      "w-unusual",
+      "w-used-to",
+      "w-user",
+      "w-usual",
+      "w-valley"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-trainer",
+      "word": "trainer",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "huấn luyện viên; người hướng dẫn",
+        "def_en": "a person who teaches people a sport or a particular skill"
+      },
+      "phrase": {
+        "en": "a personal trainer",
+        "vi": "huấn luyện viên cá nhân"
+      },
+      "examples": [
+        {
+          "en": "The trainer showed us how to use the equipment safely.",
+          "vi": "Huấn luyện viên chỉ cho chúng tôi cách sử dụng thiết bị an toàn."
+        },
+        {
+          "en": "Our new trainer has a lot of experience.",
+          "vi": "Huấn luyện viên mới của chúng tôi có nhiều kinh nghiệm."
+        }
+      ],
+      "distractors": [
+        "coach",
+        "instructor",
+        "teacher"
+      ],
+      "dot": 3,
+      "pack": "p3-46",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "trainer",
+      "topics": [
+        "p3-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-training",
+      "word": "training",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "sự đào tạo; việc huấn luyện",
+        "def_en": "the process of learning the skills needed for a job or activity"
+      },
+      "phrase": {
+        "en": "receive training",
+        "vi": "được đào tạo"
+      },
+      "examples": [
+        {
+          "en": "All new staff receive training.",
+          "vi": "Tất cả nhân viên mới đều được đào tạo."
+        },
+        {
+          "en": "The team has training twice a week.",
+          "vi": "Đội tập luyện hai lần mỗi tuần."
+        }
+      ],
+      "distractors": [
+        "practice",
+        "instruction",
+        "education"
+      ],
+      "dot": 3,
+      "pack": "p3-46",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "training",
+      "topics": [
+        "p3-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-transport",
+      "word": "transport",
+      "pos": "n./v.",
+      "level": "A2",
+      "sense": {
+        "vi": "giao thông; phương tiện vận chuyển",
+        "def_en": "a system or method for moving people or goods from one place to another"
+      },
+      "phrase": {
+        "en": "public transport",
+        "vi": "phương tiện giao thông công cộng"
+      },
+      "examples": [
+        {
+          "en": "Public transport is convenient in this city.",
+          "vi": "Giao thông công cộng ở thành phố này rất thuận tiện."
+        },
+        {
+          "en": "The cost of transport has increased.",
+          "vi": "Chi phí đi lại đã tăng."
+        },
+        {
+          "en": "The company transports fresh food to local shops.",
+          "vi": "Công ty vận chuyển thực phẩm tươi đến các cửa hàng địa phương."
+        }
+      ],
+      "distractors": [
+        "transportation",
+        "travel",
+        "transit"
+      ],
+      "dot": 3,
+      "pack": "p3-46",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "transport",
+      "topics": [
+        "p3-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-traveller",
+      "word": "traveller",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "du khách; người đi du lịch",
+        "def_en": "a person who is travelling or often travels"
+      },
+      "phrase": {
+        "en": "a frequent traveller",
+        "vi": "người thường xuyên đi lại"
+      },
+      "examples": [
+        {
+          "en": "The traveller asked for directions to the station.",
+          "vi": "Du khách hỏi đường đến nhà ga."
+        },
+        {
+          "en": "Every traveller needs a valid ticket.",
+          "vi": "Mỗi hành khách cần có vé hợp lệ."
+        }
+      ],
+      "distractors": [
+        "tourist",
+        "passenger",
+        "visitor"
+      ],
+      "dot": 3,
+      "pack": "p3-46",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "traveller",
+      "topics": [
+        "p3-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-trouble",
+      "word": "trouble",
+      "pos": "n./v.",
+      "level": "A2",
+      "sense": {
+        "vi": "rắc rối; khó khăn",
+        "def_en": "a problem or difficulty"
+      },
+      "phrase": {
+        "en": "have trouble doing something",
+        "vi": "gặp khó khăn khi làm gì"
+      },
+      "examples": [
+        {
+          "en": "I had trouble finding the right address.",
+          "vi": "Tôi gặp khó khăn khi tìm đúng địa chỉ."
+        },
+        {
+          "en": "Call me if you have any trouble.",
+          "vi": "Hãy gọi cho tôi nếu bạn gặp rắc rối."
+        },
+        {
+          "en": "I don't want to trouble you with another request.",
+          "vi": "Tôi không muốn làm phiền bạn bằng một yêu cầu nữa."
+        }
+      ],
+      "distractors": [
+        "success",
+        "comfort",
+        "progress"
+      ],
+      "dot": 3,
+      "pack": "p3-46",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "trouble",
+      "topics": [
+        "p3-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-truck",
+      "word": "truck",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "xe tải",
+        "def_en": "a large road vehicle used for carrying goods"
+      },
+      "phrase": {
+        "en": "a delivery truck",
+        "vi": "xe tải giao hàng"
+      },
+      "examples": [
+        {
+          "en": "A large truck was parked outside the shop.",
+          "vi": "Một chiếc xe tải lớn đỗ bên ngoài cửa hàng."
+        },
+        {
+          "en": "The truck carries food to small villages.",
+          "vi": "Chiếc xe tải chở thực phẩm đến các ngôi làng nhỏ."
+        }
+      ],
+      "distractors": [
+        "bicycle",
+        "scooter",
+        "train"
+      ],
+      "dot": 3,
+      "pack": "p3-46",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "truck",
+      "topics": [
+        "p3-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-twin",
+      "word": "twin",
+      "pos": "n./adj.",
+      "level": "A2",
+      "sense": {
+        "vi": "anh/chị/em sinh đôi",
+        "def_en": "one of two people or animals born at the same time to the same mother"
+      },
+      "phrase": {
+        "en": "identical twins",
+        "vi": "cặp song sinh cùng trứng"
+      },
+      "examples": [
+        {
+          "en": "My twin brother lives in another city.",
+          "vi": "Người anh em sinh đôi của tôi sống ở thành phố khác."
+        },
+        {
+          "en": "The twins started school this year.",
+          "vi": "Cặp song sinh bắt đầu đi học năm nay."
+        },
+        {
+          "en": "They booked a twin room at the hotel.",
+          "vi": "Họ đặt một phòng hai giường đơn ở khách sạn."
+        }
+      ],
+      "distractors": [
+        "cousin",
+        "nephew",
+        "grandparent"
+      ],
+      "dot": 3,
+      "pack": "p3-46",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "twin",
+      "topics": [
+        "p3-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-typical",
+      "word": "typical",
+      "pos": "adj.",
+      "level": "A2",
+      "sense": {
+        "vi": "điển hình; tiêu biểu",
+        "def_en": "having the usual features of a particular person, thing or group"
+      },
+      "phrase": {
+        "en": "a typical day",
+        "vi": "một ngày điển hình"
+      },
+      "examples": [
+        {
+          "en": "This is a typical example of local food.",
+          "vi": "Đây là một ví dụ điển hình về món ăn địa phương."
+        },
+        {
+          "en": "A typical working day starts at eight.",
+          "vi": "Một ngày làm việc thông thường bắt đầu lúc tám giờ."
+        }
+      ],
+      "distractors": [
+        "rare",
+        "special",
+        "strange"
+      ],
+      "dot": 3,
+      "pack": "p3-46",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "typical",
+      "topics": [
+        "p3-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-underground",
+      "word": "underground",
+      "pos": "adj./adv.",
+      "level": "A2",
+      "sense": {
+        "vi": "ngầm; dưới lòng đất",
+        "def_en": "below the surface of the ground"
+      },
+      "phrase": {
+        "en": "an underground station",
+        "vi": "ga tàu điện ngầm"
+      },
+      "examples": [
+        {
+          "en": "We took the underground train to the centre.",
+          "vi": "Chúng tôi đi tàu điện ngầm đến trung tâm."
+        },
+        {
+          "en": "The city has a large underground car park.",
+          "vi": "Thành phố có một bãi đỗ xe ngầm lớn."
+        },
+        {
+          "en": "The train travels underground through the city centre.",
+          "vi": "Tàu chạy ngầm qua trung tâm thành phố."
+        }
+      ],
+      "distractors": [
+        "outdoor",
+        "surface",
+        "open-air"
+      ],
+      "dot": 3,
+      "pack": "p3-46",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "underground",
+      "topics": [
+        "p3-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-understanding",
+      "word": "understanding",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "sự hiểu biết; sự thấu hiểu",
+        "def_en": "knowledge of how something works or why something happens"
+      },
+      "phrase": {
+        "en": "a clear understanding",
+        "vi": "sự hiểu biết rõ ràng"
+      },
+      "examples": [
+        {
+          "en": "The lesson gave me a better understanding of the topic.",
+          "vi": "Bài học giúp tôi hiểu chủ đề rõ hơn."
+        },
+        {
+          "en": "Good communication requires understanding.",
+          "vi": "Giao tiếp tốt đòi hỏi sự thấu hiểu."
+        }
+      ],
+      "distractors": [
+        "comprehension",
+        "awareness",
+        "knowledge"
+      ],
+      "dot": 3,
+      "pack": "p3-46",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "understanding",
+      "topics": [
+        "p3-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-unfortunately",
+      "word": "unfortunately",
+      "pos": "adv.",
+      "level": "A2",
+      "sense": {
+        "vi": "không may; đáng tiếc",
+        "def_en": "used when something happens that you do not want or expect"
+      },
+      "phrase": {
+        "en": "unfortunately for us",
+        "vi": "đáng tiếc cho chúng tôi"
+      },
+      "examples": [
+        {
+          "en": "Unfortunately, the train was late.",
+          "vi": "Không may, chuyến tàu đã bị trễ."
+        },
+        {
+          "en": "I wanted to join you, but unfortunately I was busy.",
+          "vi": "Tôi muốn tham gia cùng bạn, nhưng đáng tiếc là tôi bận."
+        }
+      ],
+      "distractors": [
+        "fortunately",
+        "usually",
+        "carefully"
+      ],
+      "dot": 3,
+      "pack": "p3-46",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "unfortunately",
+      "topics": [
+        "p3-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-unhappy",
+      "word": "unhappy",
+      "pos": "adj.",
+      "level": "A2",
+      "sense": {
+        "vi": "không vui; buồn",
+        "def_en": "feeling sad or not pleased about a situation"
+      },
+      "phrase": {
+        "en": "feel unhappy",
+        "vi": "cảm thấy không vui"
+      },
+      "examples": [
+        {
+          "en": "He felt unhappy about the decision.",
+          "vi": "Anh ấy cảm thấy không vui về quyết định đó."
+        },
+        {
+          "en": "The children were unhappy when the trip ended.",
+          "vi": "Bọn trẻ buồn khi chuyến đi kết thúc."
+        }
+      ],
+      "distractors": [
+        "cheerful",
+        "pleased",
+        "excited"
+      ],
+      "dot": 3,
+      "pack": "p3-46",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "unhappy",
+      "topics": [
+        "p3-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-uniform",
+      "word": "uniform",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "đồng phục",
+        "def_en": "a special set of clothes worn by members of a school or organization"
+      },
+      "phrase": {
+        "en": "school uniform",
+        "vi": "đồng phục học sinh"
+      },
+      "examples": [
+        {
+          "en": "Students must wear a uniform at this school.",
+          "vi": "Học sinh phải mặc đồng phục ở trường này."
+        },
+        {
+          "en": "Her new uniform is blue and white.",
+          "vi": "Bộ đồng phục mới của cô ấy có màu xanh và trắng."
+        }
+      ],
+      "distractors": [
+        "costume",
+        "pyjamas",
+        "jacket"
+      ],
+      "dot": 3,
+      "pack": "p3-46",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "uniform",
+      "topics": [
+        "p3-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-unit",
+      "word": "unit",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "đơn vị; bộ phận",
+        "def_en": "a single thing or group that is part of a larger whole"
+      },
+      "phrase": {
+        "en": "a unit of measurement",
+        "vi": "một đơn vị đo lường"
+      },
+      "examples": [
+        {
+          "en": "The metre is a unit of length.",
+          "vi": "Mét là một đơn vị đo chiều dài."
+        },
+        {
+          "en": "Our class is studying the next unit in the book.",
+          "vi": "Lớp chúng tôi đang học bài tiếp theo trong sách."
+        }
+      ],
+      "distractors": [
+        "section",
+        "module",
+        "part"
+      ],
+      "dot": 3,
+      "pack": "p3-46",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "unit",
+      "topics": [
+        "p3-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-united",
+      "word": "united",
+      "pos": "adj.",
+      "level": "A2",
+      "sense": {
+        "vi": "đoàn kết; thống nhất",
+        "def_en": "joined together and acting as one group"
+      },
+      "phrase": {
+        "en": "stay united",
+        "vi": "giữ vững đoàn kết"
+      },
+      "examples": [
+        {
+          "en": "The team stayed united after the difficult match.",
+          "vi": "Đội vẫn đoàn kết sau trận đấu khó khăn."
+        },
+        {
+          "en": "The two groups became united around a common goal.",
+          "vi": "Hai nhóm đã đoàn kết vì một mục tiêu chung."
+        }
+      ],
+      "distractors": [
+        "divided",
+        "separate",
+        "lonely"
+      ],
+      "dot": 3,
+      "pack": "p3-46",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "united",
+      "topics": [
+        "p3-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-unusual",
+      "word": "unusual",
+      "pos": "adj.",
+      "level": "A2",
+      "sense": {
+        "vi": "khác thường; bất thường",
+        "def_en": "different from what is normal or expected"
+      },
+      "phrase": {
+        "en": "an unusual experience",
+        "vi": "một trải nghiệm khác thường"
+      },
+      "examples": [
+        {
+          "en": "We heard an unusual sound in the garden.",
+          "vi": "Chúng tôi nghe thấy âm thanh khác thường trong vườn."
+        },
+        {
+          "en": "It is unusual to see snow here.",
+          "vi": "Thật hiếm khi thấy tuyết ở đây."
+        }
+      ],
+      "distractors": [
+        "common",
+        "normal",
+        "ordinary"
+      ],
+      "dot": 3,
+      "pack": "p3-46",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "unusual",
+      "topics": [
+        "p3-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-used-to",
+      "word": "used to",
+      "pos": "modal v./adj.",
+      "level": "A2",
+      "sense": {
+        "vi": "đã từng; thường đã làm trong quá khứ",
+        "def_en": "used to say that something happened regularly in the past but does not happen now"
+      },
+      "phrase": {
+        "en": "used to live",
+        "vi": "đã từng sống"
+      },
+      "examples": [
+        {
+          "en": "I used to walk to school every day.",
+          "vi": "Trước đây tôi thường đi bộ đến trường mỗi ngày."
+        },
+        {
+          "en": "She used to work in a small bookshop.",
+          "vi": "Cô ấy từng làm việc trong một hiệu sách nhỏ."
+        },
+        {
+          "en": "I am used to getting up early.",
+          "vi": "Tôi đã quen với việc thức dậy sớm."
+        }
+      ],
+      "distractors": [
+        "will",
+        "must",
+        "can"
+      ],
+      "dot": 3,
+      "pack": "p3-46",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "usedto",
+      "topics": [
+        "p3-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-user",
+      "word": "user",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "người dùng",
+        "def_en": "a person who uses a product, service or system"
+      },
+      "phrase": {
+        "en": "new user",
+        "vi": "người dùng mới"
+      },
+      "examples": [
+        {
+          "en": "Each user needs a password.",
+          "vi": "Mỗi người dùng cần một mật khẩu."
+        },
+        {
+          "en": "The app is simple for a first-time user.",
+          "vi": "Ứng dụng này đơn giản đối với người dùng lần đầu."
+        }
+      ],
+      "distractors": [
+        "customer",
+        "member",
+        "visitor"
+      ],
+      "dot": 3,
+      "pack": "p3-46",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "user",
+      "topics": [
+        "p3-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-usual",
+      "word": "usual",
+      "pos": "adj.",
+      "level": "A2",
+      "sense": {
+        "vi": "thường lệ; thông thường",
+        "def_en": "happening or done most of the time"
+      },
+      "phrase": {
+        "en": "as usual",
+        "vi": "như thường lệ"
+      },
+      "examples": [
+        {
+          "en": "I took my usual route to work.",
+          "vi": "Tôi đi tuyến đường quen thuộc đến chỗ làm."
+        },
+        {
+          "en": "She arrived at the usual time.",
+          "vi": "Cô ấy đến vào giờ thường lệ."
+        }
+      ],
+      "distractors": [
+        "rare",
+        "unexpected",
+        "different"
+      ],
+      "dot": 3,
+      "pack": "p3-46",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "usual",
+      "topics": [
+        "p3-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-valley",
+      "word": "valley",
+      "pos": "n.",
+      "level": "A2",
+      "sense": {
+        "vi": "thung lũng",
+        "def_en": "an area of low land between hills or mountains"
+      },
+      "phrase": {
+        "en": "a green valley",
+        "vi": "một thung lũng xanh"
+      },
+      "examples": [
+        {
+          "en": "A river runs through the valley.",
+          "vi": "Một con sông chảy qua thung lũng."
+        },
+        {
+          "en": "We stopped to enjoy the view of the valley.",
+          "vi": "Chúng tôi dừng lại để ngắm cảnh thung lũng."
+        }
+      ],
+      "distractors": [
+        "basin",
+        "gorge",
+        "lowland"
+      ],
+      "dot": 3,
+      "pack": "p3-46",
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "valley",
+      "topics": [
+        "p3-46"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

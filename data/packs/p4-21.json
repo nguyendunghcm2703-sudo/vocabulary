@@ -1,0 +1,840 @@
+{
+  "pack": {
+    "id": "p4-21",
+    "dot": 4,
+    "title_vi": "Tham gia, trải nghiệm và cuộc sống",
+    "title_en": "Participation, Experiences & Daily Life",
+    "words": [
+      "w-organizer",
+      "w-originally",
+      "w-ought",
+      "w-ours",
+      "w-outdoor",
+      "w-outdoors",
+      "w-package",
+      "w-painful",
+      "w-pale",
+      "w-pan",
+      "w-participate",
+      "w-particularly",
+      "w-passion",
+      "w-path",
+      "w-payment",
+      "w-peaceful",
+      "w-percentage",
+      "w-perfectly",
+      "w-performance",
+      "w-personally"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-organizer",
+      "word": "organizer",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-21",
+      "sense": {
+        "vi": "người tổ chức",
+        "def_en": "a person who plans and arranges an event or activity"
+      },
+      "phrase": {
+        "en": "the event organizer",
+        "vi": "người tổ chức sự kiện"
+      },
+      "examples": [
+        {
+          "en": "Ask the organizer where we should leave our bags.",
+          "vi": "Hãy hỏi người tổ chức xem chúng ta nên để túi ở đâu."
+        },
+        {
+          "en": "The organizer sent everyone a schedule.",
+          "vi": "Người tổ chức đã gửi lịch trình cho mọi người."
+        }
+      ],
+      "distractors": [
+        "participant",
+        "visitor",
+        "customer"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "organizer",
+      "topics": [
+        "p4-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-originally",
+      "word": "originally",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-21",
+      "sense": {
+        "vi": "ban đầu; lúc đầu",
+        "def_en": "at the beginning, before something changed"
+      },
+      "phrase": {
+        "en": "originally planned",
+        "vi": "được lên kế hoạch ban đầu"
+      },
+      "examples": [
+        {
+          "en": "The meeting was originally planned for Monday.",
+          "vi": "Cuộc họp ban đầu được lên kế hoạch vào thứ Hai."
+        },
+        {
+          "en": "This building was originally a school.",
+          "vi": "Tòa nhà này ban đầu là một trường học."
+        }
+      ],
+      "distractors": [
+        "finally",
+        "recently",
+        "usually"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "originally",
+      "topics": [
+        "p4-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ought",
+      "word": "ought",
+      "pos": "modal v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-21",
+      "sense": {
+        "vi": "nên; cần phải",
+        "def_en": "used to say what is the right or sensible thing to do"
+      },
+      "phrase": {
+        "en": "ought to do something",
+        "vi": "nên làm điều gì"
+      },
+      "examples": [
+        {
+          "en": "You ought to check your answers before you finish.",
+          "vi": "Bạn nên kiểm tra câu trả lời trước khi hoàn thành."
+        },
+        {
+          "en": "We ought to leave soon if we want to catch the bus.",
+          "vi": "Chúng ta nên đi sớm nếu muốn kịp xe buýt."
+        }
+      ],
+      "distractors": [
+        "might",
+        "would",
+        "can"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "ought",
+      "topics": [
+        "p4-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ours",
+      "word": "ours",
+      "pos": "pron.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-21",
+      "sense": {
+        "vi": "của chúng tôi; của chúng ta",
+        "def_en": "the form of our used when it is not followed by a noun"
+      },
+      "phrase": {
+        "en": "a friend of ours",
+        "vi": "một người bạn của chúng tôi"
+      },
+      "examples": [
+        {
+          "en": "That table is ours, not theirs.",
+          "vi": "Chiếc bàn đó là của chúng tôi, không phải của họ."
+        },
+        {
+          "en": "The blue house at the corner is ours.",
+          "vi": "Ngôi nhà màu xanh ở góc đường là của chúng tôi."
+        }
+      ],
+      "distractors": [
+        "theirs",
+        "their",
+        "our"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "ours",
+      "topics": [
+        "p4-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-outdoor",
+      "word": "outdoor",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-21",
+      "sense": {
+        "vi": "ngoài trời",
+        "def_en": "happening or used outside rather than inside a building"
+      },
+      "phrase": {
+        "en": "outdoor activities",
+        "vi": "các hoạt động ngoài trời"
+      },
+      "examples": [
+        {
+          "en": "The school has an outdoor swimming pool.",
+          "vi": "Trường có một hồ bơi ngoài trời."
+        },
+        {
+          "en": "We need outdoor furniture for the garden.",
+          "vi": "Chúng tôi cần đồ nội thất ngoài trời cho khu vườn."
+        }
+      ],
+      "distractors": [
+        "indoor",
+        "inside",
+        "underground"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "outdoor",
+      "topics": [
+        "p4-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-outdoors",
+      "word": "outdoors",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-21",
+      "sense": {
+        "vi": "ở ngoài trời; bên ngoài",
+        "def_en": "outside rather than inside a building"
+      },
+      "phrase": {
+        "en": "spend time outdoors",
+        "vi": "dành thời gian ngoài trời"
+      },
+      "examples": [
+        {
+          "en": "The children played outdoors after lunch.",
+          "vi": "Bọn trẻ chơi ngoài trời sau bữa trưa."
+        },
+        {
+          "en": "I prefer exercising outdoors when the weather is nice.",
+          "vi": "Tôi thích tập thể dục ngoài trời khi thời tiết đẹp."
+        }
+      ],
+      "distractors": [
+        "indoors",
+        "upstairs",
+        "away"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "outdoors",
+      "topics": [
+        "p4-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-package",
+      "word": "package",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-21",
+      "sense": {
+        "vi": "gói hàng; bưu kiện",
+        "def_en": "a box or parcel containing things that are sent or delivered"
+      },
+      "phrase": {
+        "en": "receive a package",
+        "vi": "nhận một bưu kiện"
+      },
+      "examples": [
+        {
+          "en": "A package arrived for you this morning.",
+          "vi": "Sáng nay có một bưu kiện gửi cho bạn."
+        },
+        {
+          "en": "Please write your address clearly on the package.",
+          "vi": "Vui lòng viết địa chỉ rõ ràng trên gói hàng."
+        },
+        {
+          "en": "The shop packages its products carefully.",
+          "vi": "Cửa hàng đóng gói sản phẩm cẩn thận."
+        }
+      ],
+      "distractors": [
+        "receipt",
+        "envelope",
+        "ticket"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "package",
+      "topics": [
+        "p4-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-painful",
+      "word": "painful",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-21",
+      "sense": {
+        "vi": "đau; gây đau đớn",
+        "def_en": "causing physical pain or emotional difficulty"
+      },
+      "phrase": {
+        "en": "a painful experience",
+        "vi": "một trải nghiệm đau đớn"
+      },
+      "examples": [
+        {
+          "en": "It was painful to walk after the long hike.",
+          "vi": "Đi bộ rất đau sau chuyến đi bộ đường dài."
+        },
+        {
+          "en": "Saying goodbye can be a painful experience.",
+          "vi": "Nói lời tạm biệt có thể là một trải nghiệm buồn đau."
+        }
+      ],
+      "distractors": [
+        "comfortable",
+        "pleasant",
+        "smooth"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "painful",
+      "topics": [
+        "p4-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pale",
+      "word": "pale",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-21",
+      "sense": {
+        "vi": "nhợt nhạt; tái",
+        "def_en": "having a lighter colour than usual, especially in the face"
+      },
+      "phrase": {
+        "en": "look pale",
+        "vi": "trông xanh xao"
+      },
+      "examples": [
+        {
+          "en": "You look a little pale; would you like to sit down?",
+          "vi": "Trông bạn hơi xanh xao; bạn có muốn ngồi xuống không?"
+        },
+        {
+          "en": "The walls were painted a pale yellow.",
+          "vi": "Những bức tường được sơn màu vàng nhạt."
+        }
+      ],
+      "distractors": [
+        "bright",
+        "dark",
+        "colourful"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pale",
+      "topics": [
+        "p4-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pan",
+      "word": "pan",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-21",
+      "sense": {
+        "vi": "cái chảo; cái nồi nông",
+        "def_en": "a round metal container with a long handle, used for cooking"
+      },
+      "phrase": {
+        "en": "a frying pan",
+        "vi": "chảo rán"
+      },
+      "examples": [
+        {
+          "en": "Heat some oil in a pan.",
+          "vi": "Đun nóng một ít dầu trong chảo."
+        },
+        {
+          "en": "She cooked the vegetables in a large pan.",
+          "vi": "Cô ấy nấu rau trong một chiếc chảo lớn."
+        }
+      ],
+      "distractors": [
+        "plate",
+        "bowl",
+        "kettle"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pan",
+      "topics": [
+        "p4-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-participate",
+      "word": "participate",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-21",
+      "sense": {
+        "vi": "tham gia",
+        "def_en": "to take part in an activity or event"
+      },
+      "phrase": {
+        "en": "participate in a competition",
+        "vi": "tham gia một cuộc thi"
+      },
+      "examples": [
+        {
+          "en": "All students can participate in the school festival.",
+          "vi": "Tất cả học sinh đều có thể tham gia lễ hội của trường."
+        },
+        {
+          "en": "He decided to participate in the running event.",
+          "vi": "Cậu ấy quyết định tham gia nội dung chạy."
+        }
+      ],
+      "distractors": [
+        "observe",
+        "refuse",
+        "cancel"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "participate",
+      "topics": [
+        "p4-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-particularly",
+      "word": "particularly",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-21",
+      "sense": {
+        "vi": "đặc biệt; nhất là",
+        "def_en": "more than usual or more than others"
+      },
+      "phrase": {
+        "en": "particularly useful",
+        "vi": "đặc biệt hữu ích"
+      },
+      "examples": [
+        {
+          "en": "This dictionary is particularly useful for beginners.",
+          "vi": "Cuốn từ điển này đặc biệt hữu ích cho người mới học."
+        },
+        {
+          "en": "I enjoy outdoor sports, particularly cycling.",
+          "vi": "Tôi thích các môn thể thao ngoài trời, đặc biệt là đạp xe."
+        }
+      ],
+      "distractors": [
+        "barely",
+        "equally",
+        "possibly"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "particularly",
+      "topics": [
+        "p4-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-passion",
+      "word": "passion",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-21",
+      "sense": {
+        "vi": "niềm đam mê",
+        "def_en": "a very strong feeling of interest or enthusiasm for something"
+      },
+      "phrase": {
+        "en": "a passion for music",
+        "vi": "niềm đam mê âm nhạc"
+      },
+      "examples": [
+        {
+          "en": "Her passion for science began at school.",
+          "vi": "Niềm đam mê khoa học của cô ấy bắt đầu từ thời đi học."
+        },
+        {
+          "en": "He has a real passion for learning languages.",
+          "vi": "Anh ấy thực sự đam mê học ngôn ngữ."
+        }
+      ],
+      "distractors": [
+        "fear",
+        "doubt",
+        "boredom"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "passion",
+      "topics": [
+        "p4-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-path",
+      "word": "path",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-21",
+      "sense": {
+        "vi": "con đường; lối đi",
+        "def_en": "a way or track that people can walk along"
+      },
+      "phrase": {
+        "en": "a narrow path",
+        "vi": "một lối đi hẹp"
+      },
+      "examples": [
+        {
+          "en": "Follow the path through the park to reach the lake.",
+          "vi": "Đi theo lối mòn xuyên công viên để đến hồ."
+        },
+        {
+          "en": "The path leads directly to the village.",
+          "vi": "Con đường dẫn thẳng đến ngôi làng."
+        }
+      ],
+      "distractors": [
+        "wall",
+        "roof",
+        "ceiling"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "path",
+      "topics": [
+        "p4-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-payment",
+      "word": "payment",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-21",
+      "sense": {
+        "vi": "sự thanh toán; khoản tiền trả",
+        "def_en": "the act of paying money or the amount paid"
+      },
+      "phrase": {
+        "en": "make a payment",
+        "vi": "thực hiện thanh toán"
+      },
+      "examples": [
+        {
+          "en": "You can make the payment online.",
+          "vi": "Bạn có thể thanh toán trực tuyến."
+        },
+        {
+          "en": "The shop accepts payment by card.",
+          "vi": "Cửa hàng chấp nhận thanh toán bằng thẻ."
+        }
+      ],
+      "distractors": [
+        "discount",
+        "salary",
+        "budget"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "payment",
+      "topics": [
+        "p4-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-peaceful",
+      "word": "peaceful",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-21",
+      "sense": {
+        "vi": "yên bình; thanh bình",
+        "def_en": "quiet and calm, without noise, trouble or violence"
+      },
+      "phrase": {
+        "en": "a peaceful place",
+        "vi": "một nơi yên bình"
+      },
+      "examples": [
+        {
+          "en": "We spent the weekend in a peaceful village.",
+          "vi": "Chúng tôi dành cuối tuần ở một ngôi làng yên bình."
+        },
+        {
+          "en": "The garden is a peaceful place to read.",
+          "vi": "Khu vườn là nơi yên tĩnh để đọc sách."
+        }
+      ],
+      "distractors": [
+        "noisy",
+        "crowded",
+        "stressful"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "peaceful",
+      "topics": [
+        "p4-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-percentage",
+      "word": "percentage",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-21",
+      "sense": {
+        "vi": "tỷ lệ phần trăm",
+        "def_en": "an amount expressed as a number out of one hundred"
+      },
+      "phrase": {
+        "en": "a high percentage",
+        "vi": "một tỷ lệ cao"
+      },
+      "examples": [
+        {
+          "en": "A large percentage of students walk to school.",
+          "vi": "Một tỷ lệ lớn học sinh đi bộ đến trường."
+        },
+        {
+          "en": "The percentage of people using the service has increased.",
+          "vi": "Tỷ lệ người sử dụng dịch vụ đã tăng lên."
+        }
+      ],
+      "distractors": [
+        "total",
+        "average",
+        "quantity"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "percentage",
+      "topics": [
+        "p4-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-perfectly",
+      "word": "perfectly",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-21",
+      "sense": {
+        "vi": "hoàn toàn; một cách hoàn hảo",
+        "def_en": "completely, or in a way that is as good as possible"
+      },
+      "phrase": {
+        "en": "perfectly clear",
+        "vi": "hoàn toàn rõ ràng"
+      },
+      "examples": [
+        {
+          "en": "Your explanation is perfectly clear.",
+          "vi": "Lời giải thích của bạn hoàn toàn rõ ràng."
+        },
+        {
+          "en": "The two colours go perfectly together.",
+          "vi": "Hai màu sắc kết hợp với nhau rất hài hòa."
+        }
+      ],
+      "distractors": [
+        "partly",
+        "hardly",
+        "roughly"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "perfectly",
+      "topics": [
+        "p4-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-performance",
+      "word": "performance",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-21",
+      "sense": {
+        "vi": "màn trình diễn; hiệu suất",
+        "def_en": "the act of entertaining an audience, or how well a person or thing works"
+      },
+      "phrase": {
+        "en": "give a performance",
+        "vi": "biểu diễn"
+      },
+      "examples": [
+        {
+          "en": "The band's performance was excellent.",
+          "vi": "Màn trình diễn của ban nhạc rất xuất sắc."
+        },
+        {
+          "en": "The new computer offers better performance.",
+          "vi": "Máy tính mới có hiệu suất tốt hơn."
+        }
+      ],
+      "distractors": [
+        "rehearsal",
+        "audience",
+        "permission"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "performance",
+      "topics": [
+        "p4-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-personally",
+      "word": "personally",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-21",
+      "sense": {
+        "vi": "cá nhân tôi; đích thân",
+        "def_en": "used to show that something is your own opinion or that you do something yourself"
+      },
+      "phrase": {
+        "en": "personally speaking",
+        "vi": "theo ý kiến cá nhân"
+      },
+      "examples": [
+        {
+          "en": "Personally, I prefer studying in the morning.",
+          "vi": "Cá nhân tôi thích học vào buổi sáng hơn."
+        },
+        {
+          "en": "The manager personally welcomed the visitors.",
+          "vi": "Người quản lý đích thân chào đón các vị khách."
+        }
+      ],
+      "distractors": [
+        "publicly",
+        "normally",
+        "together"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "personally",
+      "topics": [
+        "p4-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

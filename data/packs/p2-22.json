@@ -1,0 +1,877 @@
+{
+  "pack": {
+    "id": "p2-22",
+    "dot": 2,
+    "title_vi": "Cảm xúc, hoạt động và thời gian",
+    "title_en": "Feelings, actions and time",
+    "words": [
+      "w-feel",
+      "w-few",
+      "w-fifteen",
+      "w-fifth",
+      "w-fifty",
+      "w-fill",
+      "w-film",
+      "w-final",
+      "w-find",
+      "w-fine",
+      "w-finish",
+      "w-fire",
+      "w-first",
+      "w-fly",
+      "w-follow",
+      "w-football",
+      "w-forget",
+      "w-form",
+      "w-free",
+      "w-front",
+      "w-full"
+    ],
+    "theme": {
+      "h": 30,
+      "e": "⚽"
+    }
+  },
+  "words": [
+    {
+      "id": "w-feel",
+      "word": "feel",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-22",
+      "sense": {
+        "vi": "cảm thấy",
+        "def_en": "to experience a particular emotion or physical condition"
+      },
+      "phrase": {
+        "en": "feel happy",
+        "vi": "cảm thấy vui"
+      },
+      "examples": [
+        {
+          "en": "I feel much better today.",
+          "vi": "Hôm nay tôi cảm thấy khá hơn nhiều."
+        },
+        {
+          "en": "How do you feel about the new plan?",
+          "vi": "Bạn cảm thấy thế nào về kế hoạch mới?"
+        }
+      ],
+      "distractors": [
+        "think",
+        "know",
+        "seem"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "feel",
+      "topics": [
+        "p2-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-few",
+      "word": "few",
+      "pos": "det.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-22",
+      "sense": {
+        "vi": "một vài; ít",
+        "def_en": "a small number of people or things"
+      },
+      "phrase": {
+        "en": "a few minutes",
+        "vi": "vài phút"
+      },
+      "examples": [
+        {
+          "en": "I need a few minutes to finish this.",
+          "vi": "Tôi cần vài phút để hoàn thành việc này."
+        },
+        {
+          "en": "Only a few people came to the meeting.",
+          "vi": "Chỉ có một vài người đến cuộc họp."
+        }
+      ],
+      "distractors": [
+        "many",
+        "all",
+        "every"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "few",
+      "topics": [
+        "p2-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fifteen",
+      "word": "fifteen",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-22",
+      "sense": {
+        "vi": "mười lăm",
+        "def_en": "the number 15"
+      },
+      "phrase": {
+        "en": "fifteen minutes",
+        "vi": "mười lăm phút"
+      },
+      "examples": [
+        {
+          "en": "The bus leaves in fifteen minutes.",
+          "vi": "Xe buýt sẽ khởi hành sau mười lăm phút."
+        },
+        {
+          "en": "There are fifteen students in the class.",
+          "vi": "Có mười lăm học sinh trong lớp."
+        }
+      ],
+      "distractors": [
+        "fifty",
+        "five",
+        "fourteen"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fifteen",
+      "topics": [
+        "p2-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fifth",
+      "word": "fifth",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-22",
+      "sense": {
+        "vi": "thứ năm; ngày mùng năm",
+        "def_en": "number five in a series"
+      },
+      "phrase": {
+        "en": "the fifth floor",
+        "vi": "tầng thứ năm"
+      },
+      "examples": [
+        {
+          "en": "Her birthday is on the fifth of May.",
+          "vi": "Sinh nhật cô ấy vào ngày mùng năm tháng Năm."
+        },
+        {
+          "en": "Our office is on the fifth floor.",
+          "vi": "Văn phòng chúng tôi ở tầng năm."
+        }
+      ],
+      "distractors": [
+        "first",
+        "fourth",
+        "sixth"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fifth",
+      "topics": [
+        "p2-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fifty",
+      "word": "fifty",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-22",
+      "sense": {
+        "vi": "năm mươi",
+        "def_en": "the number 50"
+      },
+      "phrase": {
+        "en": "fifty years",
+        "vi": "năm mươi năm"
+      },
+      "examples": [
+        {
+          "en": "My parents have been married for fifty years.",
+          "vi": "Bố mẹ tôi đã kết hôn được năm mươi năm."
+        },
+        {
+          "en": "The ticket costs fifty dollars.",
+          "vi": "Vé có giá năm mươi đô la."
+        }
+      ],
+      "distractors": [
+        "fifteen",
+        "five",
+        "sixty"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fifty",
+      "topics": [
+        "p2-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fill",
+      "word": "fill",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-22",
+      "sense": {
+        "vi": "làm đầy; điền vào",
+        "def_en": "to make something full or put information into a space"
+      },
+      "phrase": {
+        "en": "fill in a form",
+        "vi": "điền vào mẫu đơn"
+      },
+      "examples": [
+        {
+          "en": "Please fill in this form.",
+          "vi": "Vui lòng điền vào mẫu đơn này."
+        },
+        {
+          "en": "She filled the bottle with water.",
+          "vi": "Cô ấy đổ đầy nước vào chai."
+        }
+      ],
+      "distractors": [
+        "empty",
+        "remove",
+        "break"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fill",
+      "topics": [
+        "p2-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-film",
+      "word": "film",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-22",
+      "sense": {
+        "vi": "phim; bộ phim",
+        "def_en": "a story shown on a screen, usually with moving pictures"
+      },
+      "phrase": {
+        "en": "watch a film",
+        "vi": "xem phim"
+      },
+      "examples": [
+        {
+          "en": "We watched a film together last night.",
+          "vi": "Tối qua chúng tôi đã cùng xem một bộ phim."
+        },
+        {
+          "en": "It's a very funny film.",
+          "vi": "Đó là một bộ phim rất hài hước."
+        }
+      ],
+      "distractors": [
+        "book",
+        "song",
+        "painting"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "film",
+      "topics": [
+        "p2-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-final",
+      "word": "final",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-22",
+      "sense": {
+        "vi": "cuối cùng; chung kết",
+        "def_en": "coming at the end of a series or process"
+      },
+      "phrase": {
+        "en": "final decision",
+        "vi": "quyết định cuối cùng"
+      },
+      "examples": [
+        {
+          "en": "This is my final answer.",
+          "vi": "Đây là câu trả lời cuối cùng của tôi."
+        },
+        {
+          "en": "The final exam is next week.",
+          "vi": "Kỳ thi cuối kỳ diễn ra vào tuần tới."
+        }
+      ],
+      "distractors": [
+        "first",
+        "early",
+        "middle"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "final",
+      "topics": [
+        "p2-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-find",
+      "word": "find",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-22",
+      "sense": {
+        "vi": "tìm thấy; tìm ra",
+        "def_en": "to discover where someone or something is"
+      },
+      "phrase": {
+        "en": "find a job",
+        "vi": "tìm được việc làm"
+      },
+      "examples": [
+        {
+          "en": "I can't find my keys.",
+          "vi": "Tôi không thể tìm thấy chìa khóa."
+        },
+        {
+          "en": "We found a good place for lunch.",
+          "vi": "Chúng tôi tìm được một nơi ăn trưa tốt."
+        }
+      ],
+      "distractors": [
+        "lose",
+        "hide",
+        "leave"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "find",
+      "topics": [
+        "p2-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fine",
+      "word": "fine",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-22",
+      "sense": {
+        "vi": "ổn; khỏe; tốt",
+        "def_en": "well or good enough"
+      },
+      "phrase": {
+        "en": "I'm fine",
+        "vi": "tôi ổn"
+      },
+      "examples": [
+        {
+          "en": "I'm fine, thank you. How are you?",
+          "vi": "Tôi khỏe, cảm ơn. Bạn thì sao?"
+        },
+        {
+          "en": "The weather is fine today.",
+          "vi": "Hôm nay thời tiết đẹp."
+        }
+      ],
+      "distractors": [
+        "ill",
+        "awful",
+        "broken"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fine",
+      "topics": [
+        "p2-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-finish",
+      "word": "finish",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-22",
+      "sense": {
+        "vi": "hoàn thành; kết thúc",
+        "def_en": "to complete something or come to the end of an activity"
+      },
+      "phrase": {
+        "en": "finish work",
+        "vi": "tan làm"
+      },
+      "examples": [
+        {
+          "en": "I usually finish work at six.",
+          "vi": "Tôi thường tan làm lúc sáu giờ."
+        },
+        {
+          "en": "Have you finished reading the book?",
+          "vi": "Bạn đã đọc xong cuốn sách chưa?"
+        }
+      ],
+      "distractors": [
+        "begin",
+        "start",
+        "open"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "finish",
+      "topics": [
+        "p2-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fire",
+      "word": "fire",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-22",
+      "sense": {
+        "vi": "lửa; đám cháy",
+        "def_en": "the heat and light produced when something burns"
+      },
+      "phrase": {
+        "en": "make a fire",
+        "vi": "nhóm lửa"
+      },
+      "examples": [
+        {
+          "en": "They sat around the fire.",
+          "vi": "Họ ngồi quanh đống lửa."
+        },
+        {
+          "en": "The firefighters put out the fire quickly.",
+          "vi": "Lính cứu hỏa nhanh chóng dập tắt đám cháy."
+        }
+      ],
+      "distractors": [
+        "ice",
+        "water",
+        "smoke"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fire",
+      "topics": [
+        "p2-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-first",
+      "word": "first",
+      "pos": "det.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-22",
+      "sense": {
+        "vi": "đầu tiên; thứ nhất",
+        "def_en": "coming before all others in time or order"
+      },
+      "phrase": {
+        "en": "first time",
+        "vi": "lần đầu tiên"
+      },
+      "examples": [
+        {
+          "en": "This is my first visit to London.",
+          "vi": "Đây là lần đầu tiên tôi đến London."
+        },
+        {
+          "en": "She was the first person to arrive.",
+          "vi": "Cô ấy là người đầu tiên đến."
+        }
+      ],
+      "distractors": [
+        "last",
+        "next",
+        "final"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "first",
+      "topics": [
+        "p2-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-fly",
+      "word": "fly",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-22",
+      "sense": {
+        "vi": "bay",
+        "def_en": "to travel through the air in an aircraft or by using wings"
+      },
+      "phrase": {
+        "en": "fly to London",
+        "vi": "bay đến London"
+      },
+      "examples": [
+        {
+          "en": "We're going to fly to Japan next month.",
+          "vi": "Tháng tới chúng tôi sẽ bay đến Nhật Bản."
+        },
+        {
+          "en": "Birds fly south in winter.",
+          "vi": "Chim bay về phía nam vào mùa đông."
+        }
+      ],
+      "distractors": [
+        "swim",
+        "walk",
+        "drive"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "fly",
+      "topics": [
+        "p2-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-follow",
+      "word": "follow",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-22",
+      "sense": {
+        "vi": "theo sau; làm theo",
+        "def_en": "to go or come after someone or something"
+      },
+      "phrase": {
+        "en": "follow the instructions",
+        "vi": "làm theo hướng dẫn"
+      },
+      "examples": [
+        {
+          "en": "Follow me, please.",
+          "vi": "Vui lòng đi theo tôi."
+        },
+        {
+          "en": "You should follow the instructions carefully.",
+          "vi": "Bạn nên làm theo hướng dẫn một cách cẩn thận."
+        }
+      ],
+      "distractors": [
+        "lead",
+        "leave",
+        "stop"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "follow",
+      "topics": [
+        "p2-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-football",
+      "word": "football",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-22",
+      "sense": {
+        "vi": "bóng đá",
+        "def_en": "a game played by two teams who try to kick a ball into a goal"
+      },
+      "phrase": {
+        "en": "play football",
+        "vi": "chơi bóng đá"
+      },
+      "examples": [
+        {
+          "en": "We play football every Sunday.",
+          "vi": "Chúng tôi chơi bóng đá vào mỗi Chủ nhật."
+        },
+        {
+          "en": "Arsenal are playing tonight.",
+          "vi": "Arsenal thi đấu tối nay."
+        }
+      ],
+      "distractors": [
+        "tennis",
+        "golf",
+        "basketball"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "football",
+      "topics": [
+        "p2-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-forget",
+      "word": "forget",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-22",
+      "sense": {
+        "vi": "quên",
+        "def_en": "to be unable to remember something"
+      },
+      "phrase": {
+        "en": "forget a name",
+        "vi": "quên một cái tên"
+      },
+      "examples": [
+        {
+          "en": "Don't forget to call your mother.",
+          "vi": "Đừng quên gọi cho mẹ bạn."
+        },
+        {
+          "en": "I forgot where I put my phone.",
+          "vi": "Tôi quên mất đã để điện thoại ở đâu."
+        }
+      ],
+      "distractors": [
+        "remember",
+        "notice",
+        "learn"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "forget",
+      "topics": [
+        "p2-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-form",
+      "word": "form",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-22",
+      "sense": {
+        "vi": "biểu mẫu; mẫu đơn",
+        "def_en": "a document with spaces for you to write information"
+      },
+      "phrase": {
+        "en": "fill out a form",
+        "vi": "điền vào mẫu đơn"
+      },
+      "examples": [
+        {
+          "en": "Please write your address on the form.",
+          "vi": "Vui lòng ghi địa chỉ của bạn vào biểu mẫu."
+        },
+        {
+          "en": "You need to complete this form before the interview.",
+          "vi": "Bạn cần hoàn thành mẫu đơn này trước buổi phỏng vấn."
+        }
+      ],
+      "distractors": [
+        "story",
+        "ticket",
+        "map"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "form",
+      "topics": [
+        "p2-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-free",
+      "word": "free",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-22",
+      "sense": {
+        "vi": "miễn phí; rảnh",
+        "def_en": "costing no money, or not busy"
+      },
+      "phrase": {
+        "en": "free time",
+        "vi": "thời gian rảnh"
+      },
+      "examples": [
+        {
+          "en": "The museum is free on Sundays.",
+          "vi": "Bảo tàng miễn phí vào Chủ nhật."
+        },
+        {
+          "en": "Are you free this afternoon?",
+          "vi": "Chiều nay bạn có rảnh không?"
+        }
+      ],
+      "distractors": [
+        "busy",
+        "expensive",
+        "full"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "free",
+      "topics": [
+        "p2-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-front",
+      "word": "front",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-22",
+      "sense": {
+        "vi": "phía trước; mặt trước",
+        "def_en": "the part or position that is at the forward end"
+      },
+      "phrase": {
+        "en": "in front of",
+        "vi": "ở phía trước"
+      },
+      "examples": [
+        {
+          "en": "I'll meet you in front of the station.",
+          "vi": "Tôi sẽ gặp bạn ở phía trước nhà ga."
+        },
+        {
+          "en": "There is a garden at the front of the house.",
+          "vi": "Có một khu vườn ở phía trước ngôi nhà."
+        }
+      ],
+      "distractors": [
+        "back",
+        "side",
+        "bottom"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "front",
+      "topics": [
+        "p2-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-full",
+      "word": "full",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-22",
+      "sense": {
+        "vi": "đầy; no",
+        "def_en": "containing as much or as many as possible"
+      },
+      "phrase": {
+        "en": "full of people",
+        "vi": "đầy người"
+      },
+      "examples": [
+        {
+          "en": "The bus is full.",
+          "vi": "Xe buýt đã chật kín."
+        },
+        {
+          "en": "I'm full, thank you. The food was delicious.",
+          "vi": "Tôi no rồi, cảm ơn. Món ăn rất ngon."
+        }
+      ],
+      "distractors": [
+        "empty",
+        "half",
+        "open"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "full",
+      "topics": [
+        "p2-22"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

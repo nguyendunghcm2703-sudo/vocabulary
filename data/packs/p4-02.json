@@ -1,0 +1,844 @@
+{
+  "pack": {
+    "id": "p4-02",
+    "dot": 4,
+    "title_vi": "Cảm xúc, phân tích và giao tiếp",
+    "title_en": "Feelings, Analysis & Communication",
+    "words": [
+      "w-album",
+      "w-alcohol",
+      "w-alcoholic",
+      "w-amazed",
+      "w-ambition",
+      "w-ambitious",
+      "w-analyse",
+      "w-analysis",
+      "w-announce",
+      "w-announcement",
+      "w-annoy",
+      "w-annoyed",
+      "w-annoying",
+      "w-apart",
+      "w-apologize",
+      "w-application",
+      "w-appointment",
+      "w-appreciate",
+      "w-approximately",
+      "w-arrest"
+    ],
+    "theme": {
+      "h": 275,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-album",
+      "word": "album",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-02",
+      "sense": {
+        "vi": "tập ảnh; album",
+        "def_en": "a collection of photographs, songs or other items kept together"
+      },
+      "phrase": {
+        "en": "photo album",
+        "vi": "album ảnh"
+      },
+      "examples": [
+        {
+          "en": "I keep old family photos in an album.",
+          "vi": "Tôi giữ những bức ảnh gia đình cũ trong một cuốn album."
+        },
+        {
+          "en": "The band's new album comes out next month.",
+          "vi": "Album mới của ban nhạc sẽ ra mắt vào tháng tới."
+        }
+      ],
+      "distractors": [
+        "diary",
+        "map",
+        "ticket"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "album",
+      "topics": [
+        "p4-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-alcohol",
+      "word": "alcohol",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-02",
+      "sense": {
+        "vi": "cồn; rượu",
+        "def_en": "a substance found in some drinks and also used in products such as cleaning liquids"
+      },
+      "phrase": {
+        "en": "alcohol content",
+        "vi": "nồng độ cồn"
+      },
+      "examples": [
+        {
+          "en": "This product contains alcohol.",
+          "vi": "Sản phẩm này có chứa cồn."
+        },
+        {
+          "en": "The label shows the alcohol content clearly.",
+          "vi": "Nhãn ghi rõ nồng độ cồn."
+        }
+      ],
+      "distractors": [
+        "sugar",
+        "salt",
+        "water"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "alcohol",
+      "topics": [
+        "p4-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-alcoholic",
+      "word": "alcoholic",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-02",
+      "sense": {
+        "vi": "có chứa cồn; liên quan đến rượu",
+        "def_en": "containing alcohol"
+      },
+      "phrase": {
+        "en": "alcoholic drink",
+        "vi": "đồ uống có cồn"
+      },
+      "examples": [
+        {
+          "en": "The shop has a separate area for alcoholic drinks.",
+          "vi": "Cửa hàng có khu vực riêng dành cho đồ uống có cồn."
+        },
+        {
+          "en": "The recipe does not need an alcoholic ingredient.",
+          "vi": "Công thức này không cần nguyên liệu có cồn."
+        }
+      ],
+      "distractors": [
+        "alcohol-free",
+        "wooden",
+        "electric"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "alcoholic",
+      "topics": [
+        "p4-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-amazed",
+      "word": "amazed",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-02",
+      "sense": {
+        "vi": "kinh ngạc; rất ngạc nhiên",
+        "def_en": "very surprised by something"
+      },
+      "phrase": {
+        "en": "be amazed at",
+        "vi": "kinh ngạc trước"
+      },
+      "examples": [
+        {
+          "en": "I was amazed at how quickly she learned.",
+          "vi": "Tôi rất ngạc nhiên trước tốc độ học của cô ấy."
+        },
+        {
+          "en": "They were amazed by the view from the top.",
+          "vi": "Họ kinh ngạc trước quang cảnh từ trên đỉnh."
+        }
+      ],
+      "distractors": [
+        "bored",
+        "certain",
+        "upset"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "amazed",
+      "topics": [
+        "p4-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ambition",
+      "word": "ambition",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-02",
+      "sense": {
+        "vi": "tham vọng; hoài bão",
+        "def_en": "a strong wish to achieve something"
+      },
+      "phrase": {
+        "en": "have an ambition",
+        "vi": "có hoài bão"
+      },
+      "examples": [
+        {
+          "en": "Her ambition is to become a teacher.",
+          "vi": "Hoài bão của cô ấy là trở thành giáo viên."
+        },
+        {
+          "en": "He has the ambition to start his own business.",
+          "vi": "Anh ấy có tham vọng tự mở doanh nghiệp."
+        }
+      ],
+      "distractors": [
+        "habit",
+        "fear",
+        "permission"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "ambition",
+      "topics": [
+        "p4-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ambitious",
+      "word": "ambitious",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-02",
+      "sense": {
+        "vi": "đầy tham vọng; có hoài bão",
+        "def_en": "having a strong desire to succeed or achieve something"
+      },
+      "phrase": {
+        "en": "an ambitious plan",
+        "vi": "một kế hoạch đầy tham vọng"
+      },
+      "examples": [
+        {
+          "en": "They have an ambitious plan for the new library.",
+          "vi": "Họ có một kế hoạch đầy tham vọng cho thư viện mới."
+        },
+        {
+          "en": "She is ambitious and works hard toward her goals.",
+          "vi": "Cô ấy có hoài bão và nỗ lực hướng tới mục tiêu."
+        }
+      ],
+      "distractors": [
+        "lazy",
+        "uncertain",
+        "ordinary"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "ambitious",
+      "topics": [
+        "p4-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-analyse",
+      "word": "analyse",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-02",
+      "sense": {
+        "vi": "phân tích",
+        "def_en": "to examine something carefully in order to understand it"
+      },
+      "phrase": {
+        "en": "analyse the results",
+        "vi": "phân tích kết quả"
+      },
+      "examples": [
+        {
+          "en": "We need to analyse the survey results.",
+          "vi": "Chúng ta cần phân tích kết quả khảo sát."
+        },
+        {
+          "en": "The students analysed the poem in class.",
+          "vi": "Các học sinh phân tích bài thơ trong lớp."
+        }
+      ],
+      "distractors": [
+        "ignore",
+        "combine",
+        "decorate"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "analyse",
+      "topics": [
+        "p4-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-analysis",
+      "word": "analysis",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-02",
+      "sense": {
+        "vi": "sự phân tích; bài phân tích",
+        "def_en": "a careful examination of something to understand it"
+      },
+      "phrase": {
+        "en": "a detailed analysis",
+        "vi": "một phân tích chi tiết"
+      },
+      "examples": [
+        {
+          "en": "The report includes an analysis of the data.",
+          "vi": "Báo cáo bao gồm phần phân tích dữ liệu."
+        },
+        {
+          "en": "Her analysis helped us understand the problem.",
+          "vi": "Phân tích của cô ấy giúp chúng tôi hiểu vấn đề."
+        }
+      ],
+      "distractors": [
+        "guess",
+        "celebration",
+        "instruction"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "analysis",
+      "topics": [
+        "p4-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-announce",
+      "word": "announce",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-02",
+      "sense": {
+        "vi": "thông báo; công bố",
+        "def_en": "to tell people about something officially or publicly"
+      },
+      "phrase": {
+        "en": "announce a decision",
+        "vi": "công bố quyết định"
+      },
+      "examples": [
+        {
+          "en": "The school will announce the results tomorrow.",
+          "vi": "Nhà trường sẽ công bố kết quả vào ngày mai."
+        },
+        {
+          "en": "They announced a change to the timetable.",
+          "vi": "Họ thông báo một thay đổi trong thời khóa biểu."
+        }
+      ],
+      "distractors": [
+        "hide",
+        "cancel",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "announce",
+      "topics": [
+        "p4-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-announcement",
+      "word": "announcement",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-02",
+      "sense": {
+        "vi": "thông báo",
+        "def_en": "a public or official statement that gives information"
+      },
+      "phrase": {
+        "en": "make an announcement",
+        "vi": "đưa ra thông báo"
+      },
+      "examples": [
+        {
+          "en": "We heard an announcement at the station.",
+          "vi": "Chúng tôi nghe một thông báo ở nhà ga."
+        },
+        {
+          "en": "The company made an announcement about its new office.",
+          "vi": "Công ty đưa ra thông báo về văn phòng mới."
+        }
+      ],
+      "distractors": [
+        "question",
+        "secret",
+        "invitation"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "announcement",
+      "topics": [
+        "p4-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-annoy",
+      "word": "annoy",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-02",
+      "sense": {
+        "vi": "làm phiền; khiến bực mình",
+        "def_en": "to make someone feel slightly angry"
+      },
+      "phrase": {
+        "en": "annoy someone",
+        "vi": "làm ai bực mình"
+      },
+      "examples": [
+        {
+          "en": "Loud music can annoy the neighbours.",
+          "vi": "Nhạc lớn có thể làm phiền hàng xóm."
+        },
+        {
+          "en": "It annoys me when people arrive late.",
+          "vi": "Tôi thấy bực mình khi mọi người đến muộn."
+        }
+      ],
+      "distractors": [
+        "please",
+        "relax",
+        "encourage"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "annoy",
+      "topics": [
+        "p4-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-annoyed",
+      "word": "annoyed",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-02",
+      "sense": {
+        "vi": "bực mình; khó chịu",
+        "def_en": "slightly angry because of something"
+      },
+      "phrase": {
+        "en": "feel annoyed",
+        "vi": "cảm thấy bực mình"
+      },
+      "examples": [
+        {
+          "en": "She was annoyed by the constant noise.",
+          "vi": "Cô ấy khó chịu vì tiếng ồn liên tục."
+        },
+        {
+          "en": "I felt annoyed when the bus did not arrive.",
+          "vi": "Tôi thấy bực mình khi xe buýt không đến."
+        }
+      ],
+      "distractors": [
+        "delighted",
+        "calm",
+        "amazed"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "annoyed",
+      "topics": [
+        "p4-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-annoying",
+      "word": "annoying",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-02",
+      "sense": {
+        "vi": "gây khó chịu; phiền toái",
+        "def_en": "making someone feel slightly angry"
+      },
+      "phrase": {
+        "en": "an annoying habit",
+        "vi": "một thói quen gây khó chịu"
+      },
+      "examples": [
+        {
+          "en": "That buzzing sound is really annoying.",
+          "vi": "Âm thanh vo ve đó thật sự gây khó chịu."
+        },
+        {
+          "en": "It is annoying to lose your keys.",
+          "vi": "Thật phiền khi làm mất chìa khóa."
+        }
+      ],
+      "distractors": [
+        "helpful",
+        "pleasant",
+        "useful"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "annoying",
+      "topics": [
+        "p4-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-apart",
+      "word": "apart",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-02",
+      "sense": {
+        "vi": "cách xa; riêng biệt",
+        "def_en": "separated by a distance or not together"
+      },
+      "phrase": {
+        "en": "far apart",
+        "vi": "cách xa nhau"
+      },
+      "examples": [
+        {
+          "en": "The two houses are quite far apart.",
+          "vi": "Hai ngôi nhà cách nhau khá xa."
+        },
+        {
+          "en": "Keep these papers apart from the others.",
+          "vi": "Hãy để những giấy tờ này riêng khỏi các giấy tờ khác."
+        }
+      ],
+      "distractors": [
+        "together",
+        "nearby",
+        "inside"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "apart",
+      "topics": [
+        "p4-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-apologize",
+      "word": "apologize",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-02",
+      "sense": {
+        "vi": "xin lỗi",
+        "def_en": "to tell someone that you are sorry for something you have done"
+      },
+      "phrase": {
+        "en": "apologize for something",
+        "vi": "xin lỗi về điều gì"
+      },
+      "examples": [
+        {
+          "en": "You should apologize for being late.",
+          "vi": "Bạn nên xin lỗi vì đã đến muộn."
+        },
+        {
+          "en": "He called to apologize for the mistake.",
+          "vi": "Anh ấy gọi điện để xin lỗi về sai sót."
+        }
+      ],
+      "distractors": [
+        "complain",
+        "promise",
+        "refuse"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "apologize",
+      "topics": [
+        "p4-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-application",
+      "word": "application",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-02",
+      "sense": {
+        "vi": "đơn đăng ký; ứng dụng",
+        "def_en": "a formal request for something, or a computer program"
+      },
+      "phrase": {
+        "en": "fill in an application",
+        "vi": "điền đơn đăng ký"
+      },
+      "examples": [
+        {
+          "en": "I sent an application for the course.",
+          "vi": "Tôi đã gửi đơn đăng ký khóa học."
+        },
+        {
+          "en": "This application helps me practise vocabulary.",
+          "vi": "Ứng dụng này giúp tôi luyện từ vựng."
+        }
+      ],
+      "distractors": [
+        "invitation",
+        "agreement",
+        "instruction"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "application",
+      "topics": [
+        "p4-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-appointment",
+      "word": "appointment",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-02",
+      "sense": {
+        "vi": "cuộc hẹn",
+        "def_en": "an arrangement to meet someone at a particular time"
+      },
+      "phrase": {
+        "en": "make an appointment",
+        "vi": "đặt lịch hẹn"
+      },
+      "examples": [
+        {
+          "en": "I have a doctor's appointment on Friday.",
+          "vi": "Tôi có lịch hẹn với bác sĩ vào thứ Sáu."
+        },
+        {
+          "en": "She made an appointment to see the manager.",
+          "vi": "Cô ấy đặt lịch gặp người quản lý."
+        }
+      ],
+      "distractors": [
+        "accident",
+        "journey",
+        "competition"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "appointment",
+      "topics": [
+        "p4-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-appreciate",
+      "word": "appreciate",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-02",
+      "sense": {
+        "vi": "trân trọng; đánh giá cao",
+        "def_en": "to recognize the value or importance of something"
+      },
+      "phrase": {
+        "en": "really appreciate",
+        "vi": "thực sự trân trọng"
+      },
+      "examples": [
+        {
+          "en": "I appreciate your help with this project.",
+          "vi": "Tôi trân trọng sự giúp đỡ của bạn trong dự án này."
+        },
+        {
+          "en": "We should appreciate the time people give us.",
+          "vi": "Chúng ta nên trân trọng thời gian mọi người dành cho mình."
+        }
+      ],
+      "distractors": [
+        "waste",
+        "damage",
+        "refuse"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "appreciate",
+      "topics": [
+        "p4-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-approximately",
+      "word": "approximately",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-02",
+      "sense": {
+        "vi": "xấp xỉ; khoảng",
+        "def_en": "used to show that a number or amount is not exact"
+      },
+      "phrase": {
+        "en": "approximately ten minutes",
+        "vi": "khoảng mười phút"
+      },
+      "examples": [
+        {
+          "en": "The journey takes approximately two hours.",
+          "vi": "Chuyến đi mất khoảng hai giờ."
+        },
+        {
+          "en": "Approximately fifty people attended the meeting.",
+          "vi": "Khoảng năm mươi người đã tham dự cuộc họp."
+        }
+      ],
+      "distractors": [
+        "exactly",
+        "rarely",
+        "immediately"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "approximately",
+      "topics": [
+        "p4-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-arrest",
+      "word": "arrest",
+      "pos": "v./n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-02",
+      "sense": {
+        "vi": "bắt giữ",
+        "def_en": "the act of taking someone away because the police believe they may have broken the law; to take someone away for this reason"
+      },
+      "phrase": {
+        "en": "arrest a suspect",
+        "vi": "bắt giữ nghi phạm"
+      },
+      "examples": [
+        {
+          "en": "The police arrested a man after the investigation.",
+          "vi": "Cảnh sát đã bắt giữ một người đàn ông sau cuộc điều tra."
+        },
+        {
+          "en": "Officers can arrest someone when there are legal grounds to do so.",
+          "vi": "Các sĩ quan có thể bắt giữ một người khi có căn cứ pháp lý để làm vậy."
+        },
+        {
+          "en": "The police made an arrest yesterday.",
+          "vi": "Cảnh sát đã bắt giữ một người vào hôm qua."
+        },
+        {
+          "en": "The police arrested two people in connection with the incident.",
+          "vi": "Cảnh sát đã bắt giữ hai người liên quan đến vụ việc."
+        }
+      ],
+      "distractors": [
+        "release",
+        "invite",
+        "employ"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "arrest",
+      "topics": [
+        "p4-02"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

@@ -1,0 +1,836 @@
+{
+  "pack": {
+    "id": "p2-20",
+    "dot": 2,
+    "title_vi": "Mô tả và sinh hoạt hằng ngày",
+    "title_en": "Descriptions and daily life",
+    "words": [
+      "w-describe",
+      "w-design",
+      "w-desk",
+      "w-detail",
+      "w-difficult",
+      "w-dirty",
+      "w-dog",
+      "w-dollar",
+      "w-down",
+      "w-draw",
+      "w-dress",
+      "w-drive",
+      "w-during",
+      "w-each",
+      "w-early",
+      "w-east",
+      "w-easy",
+      "w-eighteen",
+      "w-eighty",
+      "w-elephant"
+    ],
+    "theme": {
+      "h": 205,
+      "e": "📝"
+    }
+  },
+  "words": [
+    {
+      "id": "w-describe",
+      "word": "describe",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-20",
+      "sense": {
+        "vi": "mô tả",
+        "def_en": "to say or write what someone or something is like"
+      },
+      "phrase": {
+        "en": "describe your day",
+        "vi": "mô tả ngày của bạn"
+      },
+      "examples": [
+        {
+          "en": "Can you describe your new teacher?",
+          "vi": "Bạn có thể mô tả giáo viên mới của mình không?"
+        },
+        {
+          "en": "He described the place very clearly.",
+          "vi": "Anh ấy mô tả nơi đó rất rõ ràng."
+        }
+      ],
+      "distractors": [
+        "forget",
+        "hide",
+        "borrow"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "describe",
+      "topics": [
+        "p2-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-design",
+      "word": "design",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-20",
+      "sense": {
+        "vi": "thiết kế; bản thiết kế",
+        "def_en": "the way something is planned or made"
+      },
+      "phrase": {
+        "en": "a simple design",
+        "vi": "một thiết kế đơn giản"
+      },
+      "examples": [
+        {
+          "en": "I like the design of this website.",
+          "vi": "Tôi thích thiết kế của trang web này."
+        },
+        {
+          "en": "The room has a modern design.",
+          "vi": "Căn phòng có thiết kế hiện đại."
+        }
+      ],
+      "distractors": [
+        "price",
+        "noise",
+        "weather"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "design",
+      "topics": [
+        "p2-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-desk",
+      "word": "desk",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-20",
+      "sense": {
+        "vi": "bàn làm việc; bàn học",
+        "def_en": "a table that you use for writing or working"
+      },
+      "phrase": {
+        "en": "at my desk",
+        "vi": "ở bàn làm việc của tôi"
+      },
+      "examples": [
+        {
+          "en": "My keys are on the desk.",
+          "vi": "Chìa khóa của tôi ở trên bàn."
+        },
+        {
+          "en": "She sits at the desk near the window.",
+          "vi": "Cô ấy ngồi ở chiếc bàn gần cửa sổ."
+        }
+      ],
+      "distractors": [
+        "sofa",
+        "shelf",
+        "door"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "desk",
+      "topics": [
+        "p2-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-detail",
+      "word": "detail",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-20",
+      "sense": {
+        "vi": "chi tiết",
+        "def_en": "a small piece of information about something"
+      },
+      "phrase": {
+        "en": "in detail",
+        "vi": "một cách chi tiết"
+      },
+      "examples": [
+        {
+          "en": "Could you explain that detail again?",
+          "vi": "Bạn có thể giải thích lại chi tiết đó không?"
+        },
+        {
+          "en": "I don't remember every detail of the meeting.",
+          "vi": "Tôi không nhớ mọi chi tiết của cuộc họp."
+        }
+      ],
+      "distractors": [
+        "reason",
+        "feeling",
+        "direction"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "detail",
+      "topics": [
+        "p2-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-difficult",
+      "word": "difficult",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-20",
+      "sense": {
+        "vi": "khó; khó khăn",
+        "def_en": "not easy to do, understand or deal with"
+      },
+      "phrase": {
+        "en": "a difficult question",
+        "vi": "một câu hỏi khó"
+      },
+      "examples": [
+        {
+          "en": "This question is difficult for me.",
+          "vi": "Câu hỏi này khó đối với tôi."
+        },
+        {
+          "en": "Learning a language takes time, but it is not impossible.",
+          "vi": "Học một ngôn ngữ cần thời gian, nhưng không phải là điều không thể."
+        }
+      ],
+      "distractors": [
+        "easy",
+        "simple",
+        "clear"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "difficult",
+      "topics": [
+        "p2-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dirty",
+      "word": "dirty",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-20",
+      "sense": {
+        "vi": "bẩn",
+        "def_en": "not clean"
+      },
+      "phrase": {
+        "en": "dirty shoes",
+        "vi": "giày bẩn"
+      },
+      "examples": [
+        {
+          "en": "Your hands are dirty.",
+          "vi": "Tay bạn bị bẩn rồi."
+        },
+        {
+          "en": "The children got dirty after playing outside.",
+          "vi": "Bọn trẻ bị lấm bẩn sau khi chơi bên ngoài."
+        }
+      ],
+      "distractors": [
+        "clean",
+        "dry",
+        "empty"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "dirty",
+      "topics": [
+        "p2-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dog",
+      "word": "dog",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-20",
+      "sense": {
+        "vi": "con chó",
+        "def_en": "an animal that people often keep as a pet"
+      },
+      "phrase": {
+        "en": "walk the dog",
+        "vi": "dắt chó đi dạo"
+      },
+      "examples": [
+        {
+          "en": "I take my dog for a walk every morning.",
+          "vi": "Tôi dắt chó đi dạo mỗi sáng."
+        },
+        {
+          "en": "Their dog is very friendly.",
+          "vi": "Con chó của họ rất thân thiện."
+        }
+      ],
+      "distractors": [
+        "cat",
+        "bird",
+        "horse"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "dog",
+      "topics": [
+        "p2-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dollar",
+      "word": "dollar",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-20",
+      "sense": {
+        "vi": "đô la",
+        "def_en": "a unit of money used in the United States and some other countries"
+      },
+      "phrase": {
+        "en": "ten dollars",
+        "vi": "mười đô la"
+      },
+      "examples": [
+        {
+          "en": "This book costs ten dollars.",
+          "vi": "Cuốn sách này giá mười đô la."
+        },
+        {
+          "en": "I changed some dollars at the airport.",
+          "vi": "Tôi đổi một ít đô la ở sân bay."
+        }
+      ],
+      "distractors": [
+        "centimetre",
+        "kilogram",
+        "minute"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "dollar",
+      "topics": [
+        "p2-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-down",
+      "word": "down",
+      "pos": "adv.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-20",
+      "sense": {
+        "vi": "xuống; ở phía dưới",
+        "def_en": "towards a lower place or position"
+      },
+      "phrase": {
+        "en": "sit down",
+        "vi": "ngồi xuống"
+      },
+      "examples": [
+        {
+          "en": "Please sit down and wait here.",
+          "vi": "Vui lòng ngồi xuống và chờ ở đây."
+        },
+        {
+          "en": "The ball rolled down the hill.",
+          "vi": "Quả bóng lăn xuống ngọn đồi."
+        }
+      ],
+      "distractors": [
+        "up",
+        "inside",
+        "away"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "down",
+      "topics": [
+        "p2-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-draw",
+      "word": "draw",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-20",
+      "sense": {
+        "vi": "vẽ",
+        "def_en": "to make a picture with a pen, pencil or similar tool"
+      },
+      "phrase": {
+        "en": "draw a picture",
+        "vi": "vẽ một bức tranh"
+      },
+      "examples": [
+        {
+          "en": "My niece likes to draw animals.",
+          "vi": "Cháu gái tôi thích vẽ động vật."
+        },
+        {
+          "en": "He drew a map for us.",
+          "vi": "Anh ấy đã vẽ một tấm bản đồ cho chúng tôi."
+        }
+      ],
+      "distractors": [
+        "sing",
+        "build",
+        "cook"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "draw",
+      "topics": [
+        "p2-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-dress",
+      "word": "dress",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-20",
+      "sense": {
+        "vi": "váy; đầm",
+        "def_en": "a piece of clothing for a woman or girl, covering the body and legs"
+      },
+      "phrase": {
+        "en": "a summer dress",
+        "vi": "váy mùa hè"
+      },
+      "examples": [
+        {
+          "en": "She wore a blue dress to the party.",
+          "vi": "Cô ấy mặc một chiếc váy xanh đến bữa tiệc."
+        },
+        {
+          "en": "This dress is too long for me.",
+          "vi": "Chiếc váy này quá dài đối với tôi."
+        }
+      ],
+      "distractors": [
+        "shirt",
+        "coat",
+        "shoe"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "dress",
+      "topics": [
+        "p2-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-drive",
+      "word": "drive",
+      "pos": "v.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-20",
+      "sense": {
+        "vi": "lái xe",
+        "def_en": "to control a car or other vehicle"
+      },
+      "phrase": {
+        "en": "drive to work",
+        "vi": "lái xe đi làm"
+      },
+      "examples": [
+        {
+          "en": "I drive to work every day.",
+          "vi": "Tôi lái xe đi làm mỗi ngày."
+        },
+        {
+          "en": "Can you drive me to the station?",
+          "vi": "Bạn có thể chở tôi đến nhà ga không?"
+        }
+      ],
+      "distractors": [
+        "walk",
+        "fly",
+        "swim"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "drive",
+      "topics": [
+        "p2-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-during",
+      "word": "during",
+      "pos": "prep.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-20",
+      "sense": {
+        "vi": "trong suốt; trong khi",
+        "def_en": "from the beginning to the end of a period of time"
+      },
+      "phrase": {
+        "en": "during the meeting",
+        "vi": "trong cuộc họp"
+      },
+      "examples": [
+        {
+          "en": "Please turn off your phone during the film.",
+          "vi": "Vui lòng tắt điện thoại trong lúc xem phim."
+        },
+        {
+          "en": "It rained during the night.",
+          "vi": "Trời đã mưa suốt đêm."
+        }
+      ],
+      "distractors": [
+        "before",
+        "after",
+        "until"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "during",
+      "topics": [
+        "p2-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-each",
+      "word": "each",
+      "pos": "det.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-20",
+      "sense": {
+        "vi": "mỗi; từng",
+        "def_en": "every one of two or more people or things considered separately"
+      },
+      "phrase": {
+        "en": "each person",
+        "vi": "mỗi người"
+      },
+      "examples": [
+        {
+          "en": "Each student has a book.",
+          "vi": "Mỗi học sinh đều có một cuốn sách."
+        },
+        {
+          "en": "I visit my parents each week.",
+          "vi": "Tôi thăm bố mẹ mỗi tuần."
+        }
+      ],
+      "distractors": [
+        "both",
+        "some",
+        "many"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "each",
+      "topics": [
+        "p2-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-early",
+      "word": "early",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-20",
+      "sense": {
+        "vi": "sớm",
+        "def_en": "happening or arriving before the usual or expected time"
+      },
+      "phrase": {
+        "en": "early morning",
+        "vi": "sáng sớm"
+      },
+      "examples": [
+        {
+          "en": "I got up early this morning.",
+          "vi": "Sáng nay tôi đã thức dậy sớm."
+        },
+        {
+          "en": "We arrived early for the meeting.",
+          "vi": "Chúng tôi đến sớm trước cuộc họp."
+        }
+      ],
+      "distractors": [
+        "late",
+        "slow",
+        "last"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "early",
+      "topics": [
+        "p2-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-east",
+      "word": "east",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-20",
+      "sense": {
+        "vi": "phía đông",
+        "def_en": "the direction where the sun rises"
+      },
+      "phrase": {
+        "en": "in the east",
+        "vi": "ở phía đông"
+      },
+      "examples": [
+        {
+          "en": "The sun rises in the east.",
+          "vi": "Mặt trời mọc ở phía đông."
+        },
+        {
+          "en": "They live in the east of the city.",
+          "vi": "Họ sống ở phía đông thành phố."
+        }
+      ],
+      "distractors": [
+        "west",
+        "north",
+        "south"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "east",
+      "topics": [
+        "p2-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-easy",
+      "word": "easy",
+      "pos": "adj.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-20",
+      "sense": {
+        "vi": "dễ; dễ dàng",
+        "def_en": "not difficult to do or understand"
+      },
+      "phrase": {
+        "en": "easy to use",
+        "vi": "dễ sử dụng"
+      },
+      "examples": [
+        {
+          "en": "This app is easy to use.",
+          "vi": "Ứng dụng này dễ sử dụng."
+        },
+        {
+          "en": "The first question was quite easy.",
+          "vi": "Câu hỏi đầu tiên khá dễ."
+        }
+      ],
+      "distractors": [
+        "difficult",
+        "dangerous",
+        "expensive"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "easy",
+      "topics": [
+        "p2-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-eighteen",
+      "word": "eighteen",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-20",
+      "sense": {
+        "vi": "mười tám",
+        "def_en": "the number 18"
+      },
+      "phrase": {
+        "en": "eighteen years old",
+        "vi": "mười tám tuổi"
+      },
+      "examples": [
+        {
+          "en": "My cousin is eighteen years old.",
+          "vi": "Em họ tôi mười tám tuổi."
+        },
+        {
+          "en": "There are eighteen people in the room.",
+          "vi": "Có mười tám người trong phòng."
+        }
+      ],
+      "distractors": [
+        "eighty",
+        "eight",
+        "thirteen"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "eighteen",
+      "topics": [
+        "p2-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-eighty",
+      "word": "eighty",
+      "pos": "number",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-20",
+      "sense": {
+        "vi": "tám mươi",
+        "def_en": "the number 80"
+      },
+      "phrase": {
+        "en": "eighty kilometres",
+        "vi": "tám mươi ki-lô-mét"
+      },
+      "examples": [
+        {
+          "en": "The town is eighty kilometres away.",
+          "vi": "Thị trấn cách đây tám mươi ki-lô-mét."
+        },
+        {
+          "en": "My grandfather is eighty this year.",
+          "vi": "Năm nay ông tôi tám mươi tuổi."
+        }
+      ],
+      "distractors": [
+        "eighteen",
+        "eight",
+        "ninety"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "eighty",
+      "topics": [
+        "p2-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-elephant",
+      "word": "elephant",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-20",
+      "sense": {
+        "vi": "con voi",
+        "def_en": "a very large animal with a long nose called a trunk"
+      },
+      "phrase": {
+        "en": "a baby elephant",
+        "vi": "voi con"
+      },
+      "examples": [
+        {
+          "en": "We saw an elephant at the zoo.",
+          "vi": "Chúng tôi nhìn thấy một con voi ở sở thú."
+        },
+        {
+          "en": "An elephant uses its trunk to pick things up.",
+          "vi": "Con voi dùng vòi để nhấc đồ vật."
+        }
+      ],
+      "distractors": [
+        "giraffe",
+        "horse",
+        "monkey"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "elephant",
+      "topics": [
+        "p2-20"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

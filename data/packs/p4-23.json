@@ -1,0 +1,840 @@
+{
+  "pack": {
+    "id": "p4-23",
+    "dot": 4,
+    "title_vi": "Lựa chọn, chuẩn bị và đời sống",
+    "title_en": "Choices, Preparation & Life",
+    "words": [
+      "w-portrait",
+      "w-possibly",
+      "w-pot",
+      "w-pour",
+      "w-poverty",
+      "w-powder",
+      "w-powerful",
+      "w-practical",
+      "w-pray",
+      "w-prayer",
+      "w-prediction",
+      "w-prepared",
+      "w-presentation",
+      "w-press",
+      "w-pressure",
+      "w-pretend",
+      "w-previous",
+      "w-previously",
+      "w-priest",
+      "w-primary"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-portrait",
+      "word": "portrait",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-23",
+      "sense": {
+        "vi": "chân dung",
+        "def_en": "a painting, drawing or photograph of a person"
+      },
+      "phrase": {
+        "en": "family portrait",
+        "vi": "ảnh chân dung gia đình"
+      },
+      "examples": [
+        {
+          "en": "The artist painted a portrait of her grandfather.",
+          "vi": "Nghệ sĩ vẽ chân dung ông của cô ấy."
+        },
+        {
+          "en": "We took a family portrait during the holiday.",
+          "vi": "Chúng tôi chụp ảnh chân dung gia đình trong kỳ nghỉ."
+        }
+      ],
+      "distractors": [
+        "landscape",
+        "map",
+        "diagram"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "portrait",
+      "topics": [
+        "p4-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-possibly",
+      "word": "possibly",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-23",
+      "sense": {
+        "vi": "có thể; có lẽ",
+        "def_en": "used to say that something may happen or be true"
+      },
+      "phrase": {
+        "en": "possibly the best",
+        "vi": "có thể là tốt nhất"
+      },
+      "examples": [
+        {
+          "en": "We could possibly finish the project today.",
+          "vi": "Có lẽ chúng ta có thể hoàn thành dự án hôm nay."
+        },
+        {
+          "en": "This is possibly the oldest building in the town.",
+          "vi": "Đây có thể là tòa nhà lâu đời nhất trong thị trấn."
+        }
+      ],
+      "distractors": [
+        "certainly",
+        "never",
+        "exactly"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "possibly",
+      "topics": [
+        "p4-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pot",
+      "word": "pot",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-23",
+      "sense": {
+        "vi": "cái nồi; chậu",
+        "def_en": "a deep round container used for cooking or holding plants"
+      },
+      "phrase": {
+        "en": "a pot of soup",
+        "vi": "một nồi súp"
+      },
+      "examples": [
+        {
+          "en": "She left the soup in a pot on the stove.",
+          "vi": "Cô ấy để súp trong nồi trên bếp."
+        },
+        {
+          "en": "There is a small plant in that pot.",
+          "vi": "Có một cây nhỏ trong chậu đó."
+        }
+      ],
+      "distractors": [
+        "plate",
+        "cup",
+        "knife"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pot",
+      "topics": [
+        "p4-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pour",
+      "word": "pour",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-23",
+      "sense": {
+        "vi": "rót; đổ",
+        "def_en": "to make a liquid flow from one container into another"
+      },
+      "phrase": {
+        "en": "pour a glass of water",
+        "vi": "rót một cốc nước"
+      },
+      "examples": [
+        {
+          "en": "Could you pour some juice into my glass?",
+          "vi": "Bạn có thể rót một ít nước ép vào cốc của tôi không?"
+        },
+        {
+          "en": "He poured the sauce over the pasta.",
+          "vi": "Anh ấy rưới nước sốt lên mì."
+        }
+      ],
+      "distractors": [
+        "freeze",
+        "boil",
+        "stir"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pour",
+      "topics": [
+        "p4-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-poverty",
+      "word": "poverty",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-23",
+      "sense": {
+        "vi": "sự nghèo đói",
+        "def_en": "the state of being very poor and lacking basic things"
+      },
+      "phrase": {
+        "en": "live in poverty",
+        "vi": "sống trong cảnh nghèo đói"
+      },
+      "examples": [
+        {
+          "en": "The charity works to reduce poverty in the region.",
+          "vi": "Tổ chức từ thiện hoạt động để giảm nghèo trong khu vực."
+        },
+        {
+          "en": "Education can help families move out of poverty.",
+          "vi": "Giáo dục có thể giúp các gia đình thoát nghèo."
+        }
+      ],
+      "distractors": [
+        "wealth",
+        "comfort",
+        "success"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "poverty",
+      "topics": [
+        "p4-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-powder",
+      "word": "powder",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-23",
+      "sense": {
+        "vi": "bột",
+        "def_en": "a dry substance made of very small pieces"
+      },
+      "phrase": {
+        "en": "washing powder",
+        "vi": "bột giặt"
+      },
+      "examples": [
+        {
+          "en": "Add a little baking powder to the mixture.",
+          "vi": "Thêm một ít bột nở vào hỗn hợp."
+        },
+        {
+          "en": "The cleaner comes as a white powder.",
+          "vi": "Chất tẩy rửa có dạng bột màu trắng."
+        }
+      ],
+      "distractors": [
+        "liquid",
+        "metal",
+        "fabric"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "powder",
+      "topics": [
+        "p4-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-powerful",
+      "word": "powerful",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-23",
+      "sense": {
+        "vi": "mạnh mẽ; có sức ảnh hưởng",
+        "def_en": "having a lot of strength, influence or control"
+      },
+      "phrase": {
+        "en": "powerful engine",
+        "vi": "động cơ mạnh mẽ"
+      },
+      "examples": [
+        {
+          "en": "The boat has a powerful engine.",
+          "vi": "Con thuyền có động cơ mạnh mẽ."
+        },
+        {
+          "en": "Her speech had a powerful effect on the audience.",
+          "vi": "Bài phát biểu của cô ấy tạo ảnh hưởng mạnh mẽ đến khán giả."
+        }
+      ],
+      "distractors": [
+        "weak",
+        "tiny",
+        "gentle"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "powerful",
+      "topics": [
+        "p4-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-practical",
+      "word": "practical",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-23",
+      "sense": {
+        "vi": "thiết thực; thực tế",
+        "def_en": "useful and suitable for a particular situation"
+      },
+      "phrase": {
+        "en": "practical advice",
+        "vi": "lời khuyên thiết thực"
+      },
+      "examples": [
+        {
+          "en": "The teacher gave us some practical advice for studying.",
+          "vi": "Giáo viên cho chúng tôi vài lời khuyên thiết thực về việc học."
+        },
+        {
+          "en": "This bag is practical for everyday use.",
+          "vi": "Chiếc túi này rất tiện dụng cho việc hằng ngày."
+        }
+      ],
+      "distractors": [
+        "impossible",
+        "decorative",
+        "theoretical"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "practical",
+      "topics": [
+        "p4-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pray",
+      "word": "pray",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-23",
+      "sense": {
+        "vi": "cầu nguyện",
+        "def_en": "to speak to God or a higher power, especially to ask for help or give thanks"
+      },
+      "phrase": {
+        "en": "pray for peace",
+        "vi": "cầu nguyện cho hòa bình"
+      },
+      "examples": [
+        {
+          "en": "Some people pray quietly before a meal.",
+          "vi": "Một số người cầu nguyện thầm trước bữa ăn."
+        },
+        {
+          "en": "They came together to pray for peace.",
+          "vi": "Họ cùng nhau cầu nguyện cho hòa bình."
+        }
+      ],
+      "distractors": [
+        "argue",
+        "complain",
+        "promise"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pray",
+      "topics": [
+        "p4-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-prayer",
+      "word": "prayer",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-23",
+      "sense": {
+        "vi": "lời cầu nguyện; sự cầu nguyện",
+        "def_en": "words spoken to God or a higher power"
+      },
+      "phrase": {
+        "en": "say a prayer",
+        "vi": "đọc lời cầu nguyện"
+      },
+      "examples": [
+        {
+          "en": "She said a short prayer before the journey.",
+          "vi": "Cô ấy đọc một lời cầu nguyện ngắn trước chuyến đi."
+        },
+        {
+          "en": "The service began with a prayer.",
+          "vi": "Buổi lễ bắt đầu bằng lời cầu nguyện."
+        }
+      ],
+      "distractors": [
+        "lecture",
+        "conversation",
+        "announcement"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "prayer",
+      "topics": [
+        "p4-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-prediction",
+      "word": "prediction",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-23",
+      "sense": {
+        "vi": "lời dự đoán",
+        "def_en": "a statement about what you think will happen in the future"
+      },
+      "phrase": {
+        "en": "make a prediction",
+        "vi": "đưa ra dự đoán"
+      },
+      "examples": [
+        {
+          "en": "His prediction about the weather was correct.",
+          "vi": "Dự đoán của anh ấy về thời tiết đã chính xác."
+        },
+        {
+          "en": "The report includes a prediction for next year.",
+          "vi": "Bản báo cáo có một dự đoán cho năm tới."
+        }
+      ],
+      "distractors": [
+        "memory",
+        "explanation",
+        "instruction"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "prediction",
+      "topics": [
+        "p4-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-prepared",
+      "word": "prepared",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-23",
+      "sense": {
+        "vi": "đã chuẩn bị; sẵn sàng",
+        "def_en": "ready for something that is going to happen"
+      },
+      "phrase": {
+        "en": "be well prepared",
+        "vi": "được chuẩn bị kỹ"
+      },
+      "examples": [
+        {
+          "en": "The students were well prepared for the test.",
+          "vi": "Các học sinh đã chuẩn bị kỹ cho bài kiểm tra."
+        },
+        {
+          "en": "We arrived early and felt prepared for the meeting.",
+          "vi": "Chúng tôi đến sớm và cảm thấy sẵn sàng cho cuộc họp."
+        }
+      ],
+      "distractors": [
+        "surprised",
+        "unready",
+        "confused"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "prepared",
+      "topics": [
+        "p4-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-presentation",
+      "word": "presentation",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-23",
+      "sense": {
+        "vi": "bài thuyết trình",
+        "def_en": "a talk in which information is given to a group of people"
+      },
+      "phrase": {
+        "en": "give a presentation",
+        "vi": "thuyết trình"
+      },
+      "examples": [
+        {
+          "en": "Mai gave a presentation about renewable energy.",
+          "vi": "Mai thuyết trình về năng lượng tái tạo."
+        },
+        {
+          "en": "Please prepare a short presentation for Friday.",
+          "vi": "Hãy chuẩn bị một bài thuyết trình ngắn cho thứ Sáu."
+        }
+      ],
+      "distractors": [
+        "conversation",
+        "holiday",
+        "translation"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "presentation",
+      "topics": [
+        "p4-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-press",
+      "word": "press",
+      "pos": "v./n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-23",
+      "sense": {
+        "vi": "ấn; nhấn",
+        "def_en": "to push something firmly, especially with your finger or hand"
+      },
+      "phrase": {
+        "en": "press a button",
+        "vi": "nhấn một nút"
+      },
+      "examples": [
+        {
+          "en": "Press this button to start the machine.",
+          "vi": "Nhấn nút này để khởi động máy."
+        },
+        {
+          "en": "He pressed the doorbell twice.",
+          "vi": "Anh ấy nhấn chuông cửa hai lần."
+        },
+        {
+          "en": "The press asked questions after the match.",
+          "vi": "Báo chí đặt câu hỏi sau trận đấu."
+        }
+      ],
+      "distractors": [
+        "release",
+        "lift",
+        "avoid"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "press",
+      "topics": [
+        "p4-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pressure",
+      "word": "pressure",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-23",
+      "sense": {
+        "vi": "áp lực; sức ép",
+        "def_en": "the force or influence that makes someone do something"
+      },
+      "phrase": {
+        "en": "under pressure",
+        "vi": "chịu áp lực"
+      },
+      "examples": [
+        {
+          "en": "She works well under pressure.",
+          "vi": "Cô ấy làm việc tốt khi chịu áp lực."
+        },
+        {
+          "en": "There is pressure to finish the work on time.",
+          "vi": "Có áp lực phải hoàn thành công việc đúng hạn."
+        }
+      ],
+      "distractors": [
+        "freedom",
+        "comfort",
+        "leisure"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pressure",
+      "topics": [
+        "p4-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pretend",
+      "word": "pretend",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-23",
+      "sense": {
+        "vi": "giả vờ",
+        "def_en": "to behave as if something is true when it is not"
+      },
+      "phrase": {
+        "en": "pretend to be asleep",
+        "vi": "giả vờ đang ngủ"
+      },
+      "examples": [
+        {
+          "en": "The children pretended to be explorers.",
+          "vi": "Bọn trẻ giả vờ làm những nhà thám hiểm."
+        },
+        {
+          "en": "He pretended not to hear the question.",
+          "vi": "Anh ấy giả vờ không nghe thấy câu hỏi."
+        }
+      ],
+      "distractors": [
+        "admit",
+        "discover",
+        "explain"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "pretend",
+      "topics": [
+        "p4-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-previous",
+      "word": "previous",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-23",
+      "sense": {
+        "vi": "trước đó; lần trước",
+        "def_en": "happening or existing before the one you are talking about"
+      },
+      "phrase": {
+        "en": "previous experience",
+        "vi": "kinh nghiệm trước đây"
+      },
+      "examples": [
+        {
+          "en": "I had met her at a previous meeting.",
+          "vi": "Tôi đã gặp cô ấy trong một cuộc họp trước đó."
+        },
+        {
+          "en": "Please read the previous page first.",
+          "vi": "Vui lòng đọc trang trước trước tiên."
+        }
+      ],
+      "distractors": [
+        "future",
+        "current",
+        "following"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "previous",
+      "topics": [
+        "p4-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-previously",
+      "word": "previously",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-23",
+      "sense": {
+        "vi": "trước đây; trước đó",
+        "def_en": "at a time before the present or before a particular event"
+      },
+      "phrase": {
+        "en": "previously known as",
+        "vi": "trước đây được biết đến với tên"
+      },
+      "examples": [
+        {
+          "en": "The building was previously used as a library.",
+          "vi": "Tòa nhà trước đây được sử dụng làm thư viện."
+        },
+        {
+          "en": "I had previously visited the city with my family.",
+          "vi": "Trước đây tôi đã từng đến thành phố này cùng gia đình."
+        }
+      ],
+      "distractors": [
+        "recently",
+        "currently",
+        "soon"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "previously",
+      "topics": [
+        "p4-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-priest",
+      "word": "priest",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-23",
+      "sense": {
+        "vi": "linh mục; thầy tế",
+        "def_en": "a person who has a special role in some religious ceremonies"
+      },
+      "phrase": {
+        "en": "local priest",
+        "vi": "linh mục địa phương"
+      },
+      "examples": [
+        {
+          "en": "The priest welcomed visitors to the church.",
+          "vi": "Vị linh mục chào đón khách đến nhà thờ."
+        },
+        {
+          "en": "A local priest spoke at the community event.",
+          "vi": "Một linh mục địa phương phát biểu tại sự kiện cộng đồng."
+        }
+      ],
+      "distractors": [
+        "teacher",
+        "doctor",
+        "judge"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "priest",
+      "topics": [
+        "p4-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-primary",
+      "word": "primary",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-23",
+      "sense": {
+        "vi": "chính; chủ yếu; tiểu học",
+        "def_en": "most important, or relating to the first stage of education"
+      },
+      "phrase": {
+        "en": "primary school",
+        "vi": "trường tiểu học"
+      },
+      "examples": [
+        {
+          "en": "Our primary goal is to help every student learn.",
+          "vi": "Mục tiêu chính của chúng tôi là giúp mọi học sinh học tập."
+        },
+        {
+          "en": "She teaches at a primary school nearby.",
+          "vi": "Cô ấy dạy ở một trường tiểu học gần đây."
+        }
+      ],
+      "distractors": [
+        "secondary",
+        "optional",
+        "minor"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "primary",
+      "topics": [
+        "p4-23"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

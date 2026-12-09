@@ -1,0 +1,860 @@
+{
+  "pack": {
+    "id": "p3-41",
+    "dot": 3,
+    "title_vi": "Đời sống, thể thao và cảm giác",
+    "title_en": "Daily Life, Sport & Senses",
+    "words": [
+      "w-silver",
+      "w-simple",
+      "w-since",
+      "w-singing",
+      "w-single",
+      "w-sir",
+      "w-site",
+      "w-size",
+      "w-ski",
+      "w-skiing",
+      "w-skin",
+      "w-sky",
+      "w-slowly",
+      "w-smartphone",
+      "w-smell",
+      "w-smile",
+      "w-smoke",
+      "w-smoking",
+      "w-soap",
+      "w-soccer"
+    ],
+    "theme": {
+      "h": 145,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-silver",
+      "word": "silver",
+      "pos": "n./adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-41",
+      "sense": {
+        "vi": "bạc",
+        "def_en": "a valuable grey-white metal used for jewellery, coins and other objects"
+      },
+      "phrase": {
+        "en": "a silver ring",
+        "vi": "một chiếc nhẫn bạc"
+      },
+      "examples": [
+        {
+          "en": "She was wearing a silver necklace.",
+          "vi": "Cô ấy đang đeo một chiếc vòng cổ bằng bạc."
+        },
+        {
+          "en": "The medal is made of silver.",
+          "vi": "Chiếc huy chương được làm bằng bạc."
+        }
+      ],
+      "distractors": [
+        "gold",
+        "wood",
+        "glass"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "silver",
+      "topics": [
+        "p3-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-simple",
+      "word": "simple",
+      "pos": "adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-41",
+      "sense": {
+        "vi": "đơn giản; dễ hiểu",
+        "def_en": "easy to understand or do; not complicated"
+      },
+      "phrase": {
+        "en": "a simple question",
+        "vi": "một câu hỏi đơn giản"
+      },
+      "examples": [
+        {
+          "en": "The instructions are simple and clear.",
+          "vi": "Hướng dẫn rất đơn giản và rõ ràng."
+        },
+        {
+          "en": "Let's start with a simple example.",
+          "vi": "Hãy bắt đầu bằng một ví dụ đơn giản."
+        }
+      ],
+      "distractors": [
+        "difficult",
+        "expensive",
+        "crowded"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "simple",
+      "topics": [
+        "p3-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-since",
+      "word": "since",
+      "pos": "prep./conj./adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-41",
+      "sense": {
+        "vi": "kể từ; từ khi",
+        "def_en": "from a particular time in the past until now"
+      },
+      "phrase": {
+        "en": "since Monday",
+        "vi": "từ thứ Hai đến nay"
+      },
+      "examples": [
+        {
+          "en": "I haven't seen him since last year.",
+          "vi": "Tôi chưa gặp anh ấy kể từ năm ngoái."
+        },
+        {
+          "en": "Since it was raining, we stayed at home.",
+          "vi": "Vì trời đang mưa nên chúng tôi ở nhà."
+        },
+        {
+          "en": "The house has since been sold.",
+          "vi": "Ngôi nhà đó kể từ đó đã được bán."
+        }
+      ],
+      "distractors": [
+        "during",
+        "until",
+        "before"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "since",
+      "topics": [
+        "p3-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-singing",
+      "word": "singing",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-41",
+      "sense": {
+        "vi": "việc ca hát",
+        "def_en": "the activity of making music with your voice"
+      },
+      "phrase": {
+        "en": "singing lessons",
+        "vi": "các buổi học hát"
+      },
+      "examples": [
+        {
+          "en": "Singing makes her happy.",
+          "vi": "Ca hát khiến cô ấy vui."
+        },
+        {
+          "en": "We could hear singing from the next room.",
+          "vi": "Chúng tôi có thể nghe tiếng hát từ phòng bên cạnh."
+        }
+      ],
+      "distractors": [
+        "painting",
+        "cooking",
+        "driving"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "singing",
+      "topics": [
+        "p3-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-single",
+      "word": "single",
+      "pos": "adj./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-41",
+      "sense": {
+        "vi": "độc thân; đơn; duy nhất",
+        "def_en": "not married, or only one"
+      },
+      "phrase": {
+        "en": "a single room",
+        "vi": "phòng đơn"
+      },
+      "examples": [
+        {
+          "en": "He is still single.",
+          "vi": "Anh ấy vẫn còn độc thân."
+        },
+        {
+          "en": "I didn't make a single mistake.",
+          "vi": "Tôi không mắc một lỗi nào."
+        },
+        {
+          "en": "The band's new single is very popular.",
+          "vi": "Đĩa đơn mới của ban nhạc rất được yêu thích."
+        }
+      ],
+      "distractors": [
+        "married",
+        "double",
+        "several"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "single",
+      "topics": [
+        "p3-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sir",
+      "word": "sir",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-41",
+      "sense": {
+        "vi": "ngài; thưa ông",
+        "def_en": "a polite way of addressing a man"
+      },
+      "phrase": {
+        "en": "Yes, sir.",
+        "vi": "Vâng, thưa ông."
+      },
+      "examples": [
+        {
+          "en": "The teacher asked, 'Can I help you, sir?'",
+          "vi": "Thầy giáo hỏi: 'Tôi có thể giúp gì cho ông không ạ?'"
+        },
+        {
+          "en": "Excuse me, sir. You dropped your wallet.",
+          "vi": "Xin lỗi ông. Ông đánh rơi ví rồi."
+        }
+      ],
+      "distractors": [
+        "madam",
+        "neighbour",
+        "cousin"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "sir",
+      "topics": [
+        "p3-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-site",
+      "word": "site",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-41",
+      "sense": {
+        "vi": "địa điểm; trang web",
+        "def_en": "a place where something is built or an area used for a particular purpose; also a website"
+      },
+      "phrase": {
+        "en": "a building site",
+        "vi": "công trường xây dựng"
+      },
+      "examples": [
+        {
+          "en": "The new school site is near the park.",
+          "vi": "Địa điểm xây trường mới ở gần công viên."
+        },
+        {
+          "en": "I found the information on a travel site.",
+          "vi": "Tôi tìm thấy thông tin trên một trang web du lịch."
+        }
+      ],
+      "distractors": [
+        "location",
+        "place",
+        "building"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "site",
+      "topics": [
+        "p3-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-size",
+      "word": "size",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-41",
+      "sense": {
+        "vi": "kích cỡ",
+        "def_en": "how large or small something is"
+      },
+      "phrase": {
+        "en": "the right size",
+        "vi": "kích cỡ phù hợp"
+      },
+      "examples": [
+        {
+          "en": "What size shoes do you wear?",
+          "vi": "Bạn đi giày cỡ nào?"
+        },
+        {
+          "en": "This shirt is available in every size.",
+          "vi": "Chiếc áo này có đủ mọi kích cỡ."
+        }
+      ],
+      "distractors": [
+        "shape",
+        "weight",
+        "colour"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "size",
+      "topics": [
+        "p3-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-ski",
+      "word": "ski",
+      "pos": "v./n./adj.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-41",
+      "sense": {
+        "vi": "trượt tuyết",
+        "def_en": "to move over snow on long narrow pieces of equipment attached to your feet"
+      },
+      "phrase": {
+        "en": "learn to ski",
+        "vi": "học trượt tuyết"
+      },
+      "examples": [
+        {
+          "en": "They want to ski in the mountains.",
+          "vi": "Họ muốn đi trượt tuyết trên núi."
+        },
+        {
+          "en": "I learned to ski when I was young.",
+          "vi": "Tôi học trượt tuyết khi còn nhỏ."
+        },
+        {
+          "en": "We rented skis at the ski resort.",
+          "vi": "Chúng tôi thuê ván trượt tại khu nghỉ dưỡng trượt tuyết."
+        }
+      ],
+      "distractors": [
+        "swim",
+        "skate",
+        "surf"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "ski",
+      "topics": [
+        "p3-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-skiing",
+      "word": "skiing",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-41",
+      "sense": {
+        "vi": "môn trượt tuyết",
+        "def_en": "the sport or activity of moving over snow on skis"
+      },
+      "phrase": {
+        "en": "go skiing",
+        "vi": "đi trượt tuyết"
+      },
+      "examples": [
+        {
+          "en": "We go skiing every winter.",
+          "vi": "Chúng tôi đi trượt tuyết mỗi mùa đông."
+        },
+        {
+          "en": "Skiing can be difficult for beginners.",
+          "vi": "Trượt tuyết có thể khó đối với người mới bắt đầu."
+        }
+      ],
+      "distractors": [
+        "sailing",
+        "cycling",
+        "hiking"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "skiing",
+      "topics": [
+        "p3-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-skin",
+      "word": "skin",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-41",
+      "sense": {
+        "vi": "da",
+        "def_en": "the natural outer covering of a person's or animal's body"
+      },
+      "phrase": {
+        "en": "dry skin",
+        "vi": "da khô"
+      },
+      "examples": [
+        {
+          "en": "This cream is good for dry skin.",
+          "vi": "Loại kem này tốt cho da khô."
+        },
+        {
+          "en": "The sun can make your skin warm.",
+          "vi": "Ánh nắng có thể làm da bạn ấm lên."
+        }
+      ],
+      "distractors": [
+        "hair",
+        "bone",
+        "blood"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "skin",
+      "topics": [
+        "p3-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sky",
+      "word": "sky",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-41",
+      "sense": {
+        "vi": "bầu trời",
+        "def_en": "the space above the earth that you can see when you look up"
+      },
+      "phrase": {
+        "en": "the night sky",
+        "vi": "bầu trời đêm"
+      },
+      "examples": [
+        {
+          "en": "There were no clouds in the sky.",
+          "vi": "Trên bầu trời không có đám mây nào."
+        },
+        {
+          "en": "The sky turned orange at sunset.",
+          "vi": "Bầu trời chuyển sang màu cam lúc hoàng hôn."
+        }
+      ],
+      "distractors": [
+        "ground",
+        "forest",
+        "ocean"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "sky",
+      "topics": [
+        "p3-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-slowly",
+      "word": "slowly",
+      "pos": "adv.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-41",
+      "sense": {
+        "vi": "một cách chậm rãi",
+        "def_en": "at a low speed; not quickly"
+      },
+      "phrase": {
+        "en": "walk slowly",
+        "vi": "đi bộ chậm rãi"
+      },
+      "examples": [
+        {
+          "en": "Please speak slowly.",
+          "vi": "Làm ơn nói chậm lại."
+        },
+        {
+          "en": "The bus moved slowly through the traffic.",
+          "vi": "Xe buýt di chuyển chậm qua dòng xe cộ."
+        }
+      ],
+      "distractors": [
+        "quickly",
+        "quietly",
+        "carefully"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "slowly",
+      "topics": [
+        "p3-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-smartphone",
+      "word": "smartphone",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-41",
+      "sense": {
+        "vi": "điện thoại thông minh",
+        "def_en": "a mobile phone that can use the internet and run computer applications"
+      },
+      "phrase": {
+        "en": "use a smartphone",
+        "vi": "sử dụng điện thoại thông minh"
+      },
+      "examples": [
+        {
+          "en": "I use my smartphone to check the bus times.",
+          "vi": "Tôi dùng điện thoại để kiểm tra giờ xe buýt."
+        },
+        {
+          "en": "Her smartphone has a large screen.",
+          "vi": "Điện thoại thông minh của cô ấy có màn hình lớn."
+        }
+      ],
+      "distractors": [
+        "keyboard",
+        "camera",
+        "printer"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "smartphone",
+      "topics": [
+        "p3-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-smell",
+      "word": "smell",
+      "pos": "v./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-41",
+      "sense": {
+        "vi": "ngửi; có mùi",
+        "def_en": "to notice a particular quality using your nose, or to have a particular smell"
+      },
+      "phrase": {
+        "en": "smell fresh bread",
+        "vi": "ngửi thấy bánh mì mới"
+      },
+      "examples": [
+        {
+          "en": "I can smell coffee in the kitchen.",
+          "vi": "Tôi có thể ngửi thấy mùi cà phê trong bếp."
+        },
+        {
+          "en": "These flowers smell wonderful.",
+          "vi": "Những bông hoa này có mùi rất dễ chịu."
+        },
+        {
+          "en": "There was a strange smell in the kitchen.",
+          "vi": "Có một mùi lạ trong bếp."
+        }
+      ],
+      "distractors": [
+        "taste",
+        "touch",
+        "hear"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "smell",
+      "topics": [
+        "p3-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-smile",
+      "word": "smile",
+      "pos": "v./n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-41",
+      "sense": {
+        "vi": "mỉm cười",
+        "def_en": "to make a happy expression by turning up the corners of your mouth"
+      },
+      "phrase": {
+        "en": "smile at someone",
+        "vi": "mỉm cười với ai"
+      },
+      "examples": [
+        {
+          "en": "She smiled when she saw her friend.",
+          "vi": "Cô ấy mỉm cười khi nhìn thấy bạn."
+        },
+        {
+          "en": "He always smiles in photographs.",
+          "vi": "Anh ấy luôn mỉm cười trong ảnh."
+        },
+        {
+          "en": "She gave me a warm smile.",
+          "vi": "Cô ấy dành cho tôi một nụ cười thân thiện."
+        }
+      ],
+      "distractors": [
+        "shout",
+        "whisper",
+        "frown"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "smile",
+      "topics": [
+        "p3-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-smoke",
+      "word": "smoke",
+      "pos": "n./v.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-41",
+      "sense": {
+        "vi": "khói",
+        "def_en": "the grey or black gas that comes from something burning"
+      },
+      "phrase": {
+        "en": "a cloud of smoke",
+        "vi": "một đám khói"
+      },
+      "examples": [
+        {
+          "en": "Smoke was coming from the chimney.",
+          "vi": "Khói đang bay ra từ ống khói."
+        },
+        {
+          "en": "The room was full of smoke after the cooking accident.",
+          "vi": "Căn phòng đầy khói sau sự cố nấu ăn."
+        },
+        {
+          "en": "The workers were told not to smoke inside.",
+          "vi": "Các công nhân được yêu cầu không hút thuốc bên trong."
+        }
+      ],
+      "distractors": [
+        "steam",
+        "fumes",
+        "dust"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "smoke",
+      "topics": [
+        "p3-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-smoking",
+      "word": "smoking",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-41",
+      "sense": {
+        "vi": "việc hút thuốc",
+        "def_en": "the activity of using cigarettes or other tobacco products"
+      },
+      "phrase": {
+        "en": "smoking is prohibited",
+        "vi": "cấm hút thuốc"
+      },
+      "examples": [
+        {
+          "en": "Smoking is not allowed inside this building.",
+          "vi": "Không được hút thuốc bên trong tòa nhà này."
+        },
+        {
+          "en": "The sign says smoking is prohibited.",
+          "vi": "Biển báo ghi rằng hút thuốc bị cấm."
+        }
+      ],
+      "distractors": [
+        "cycling",
+        "parking",
+        "swimming"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "smoking",
+      "topics": [
+        "p3-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-soap",
+      "word": "soap",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-41",
+      "sense": {
+        "vi": "xà phòng",
+        "def_en": "a substance used with water for washing your body or things"
+      },
+      "phrase": {
+        "en": "a bar of soap",
+        "vi": "một bánh xà phòng"
+      },
+      "examples": [
+        {
+          "en": "Wash your hands with soap and water.",
+          "vi": "Hãy rửa tay bằng xà phòng và nước."
+        },
+        {
+          "en": "I need to buy some soap.",
+          "vi": "Tôi cần mua một ít xà phòng."
+        }
+      ],
+      "distractors": [
+        "shampoo",
+        "detergent",
+        "cleanser"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "soap",
+      "topics": [
+        "p3-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-soccer",
+      "word": "soccer",
+      "pos": "n.",
+      "level": "A2",
+      "dot": 3,
+      "pack": "p3-41",
+      "sense": {
+        "vi": "bóng đá",
+        "def_en": "a game played by two teams who try to kick a ball into the other team's goal"
+      },
+      "phrase": {
+        "en": "play soccer",
+        "vi": "chơi bóng đá"
+      },
+      "examples": [
+        {
+          "en": "The children play soccer after school.",
+          "vi": "Bọn trẻ chơi bóng đá sau giờ học."
+        },
+        {
+          "en": "Soccer is popular in many countries.",
+          "vi": "Bóng đá phổ biến ở nhiều quốc gia."
+        }
+      ],
+      "distractors": [
+        "tennis",
+        "volleyball",
+        "golf"
+      ],
+      "status": "draft",
+      "icon": "📗",
+      "normalized_word": "soccer",
+      "topics": [
+        "p3-41"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

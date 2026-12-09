@@ -1,0 +1,844 @@
+{
+  "pack": {
+    "id": "p5-05",
+    "dot": 5,
+    "title_vi": "Tư duy, tập trung và đóng góp",
+    "title_en": "Thinking, focus & contribution",
+    "words": [
+      "w-component",
+      "w-concentration",
+      "w-concept",
+      "w-concern",
+      "w-concerned",
+      "w-conduct",
+      "w-confidence",
+      "w-confusing",
+      "w-conscious",
+      "w-consideration",
+      "w-consistent",
+      "w-constant",
+      "w-constantly",
+      "w-construct",
+      "w-construction",
+      "w-contemporary",
+      "w-contribute",
+      "w-contribution",
+      "w-convert",
+      "w-convinced"
+    ],
+    "theme": {
+      "h": 250,
+      "e": "🧭"
+    }
+  },
+  "words": [
+    {
+      "id": "w-component",
+      "word": "component",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-05",
+      "sense": {
+        "vi": "thành phần; bộ phận",
+        "def_en": "one of the parts that make up a larger whole"
+      },
+      "phrase": {
+        "en": "a key component",
+        "vi": "thành phần quan trọng"
+      },
+      "examples": [
+        {
+          "en": "Trust is a key component of a strong team.",
+          "vi": "Niềm tin là thành phần quan trọng của một đội ngũ vững mạnh."
+        },
+        {
+          "en": "The software has several useful components.",
+          "vi": "Phần mềm có một số thành phần hữu ích."
+        }
+      ],
+      "distractors": [
+        "whole",
+        "result",
+        "purpose"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "component",
+      "topics": [
+        "p5-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-concentration",
+      "word": "concentration",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-05",
+      "sense": {
+        "vi": "sự tập trung",
+        "def_en": "the ability to give all your attention to something"
+      },
+      "phrase": {
+        "en": "improve concentration",
+        "vi": "cải thiện sự tập trung"
+      },
+      "examples": [
+        {
+          "en": "A short break can help improve your concentration.",
+          "vi": "Một quãng nghỉ ngắn có thể giúp cải thiện khả năng tập trung."
+        },
+        {
+          "en": "Noise makes it difficult for me to maintain concentration.",
+          "vi": "Tiếng ồn khiến tôi khó duy trì sự tập trung."
+        }
+      ],
+      "distractors": [
+        "distraction",
+        "movement",
+        "confusion"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "concentration",
+      "topics": [
+        "p5-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-concept",
+      "word": "concept",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-05",
+      "sense": {
+        "vi": "khái niệm; ý tưởng",
+        "def_en": "an idea or principle"
+      },
+      "phrase": {
+        "en": "a basic concept",
+        "vi": "khái niệm cơ bản"
+      },
+      "examples": [
+        {
+          "en": "The teacher explained the basic concept with a simple example.",
+          "vi": "Giáo viên giải thích khái niệm cơ bản bằng một ví dụ đơn giản."
+        },
+        {
+          "en": "The concept is easy to understand once you see it in practice.",
+          "vi": "Khái niệm này dễ hiểu khi bạn thấy nó được áp dụng thực tế."
+        }
+      ],
+      "distractors": [
+        "object",
+        "detail",
+        "example"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "concept",
+      "topics": [
+        "p5-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-concern",
+      "word": "concern",
+      "pos": "n./v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-05",
+      "sense": {
+        "vi": "mối quan tâm; điều lo ngại",
+        "def_en": "a feeling of worry or something that is important to someone"
+      },
+      "phrase": {
+        "en": "a major concern",
+        "vi": "mối quan tâm lớn"
+      },
+      "examples": [
+        {
+          "en": "Safety is our major concern during the trip.",
+          "vi": "An toàn là mối quan tâm lớn nhất của chúng tôi trong chuyến đi."
+        },
+        {
+          "en": "One concern is that the project may take longer than expected.",
+          "vi": "Một điều đáng lo là dự án có thể kéo dài hơn dự kiến."
+        },
+        {
+          "en": "The news concerns everyone in the community.",
+          "vi": "Tin tức này liên quan đến mọi người trong cộng đồng."
+        }
+      ],
+      "distractors": [
+        "solution",
+        "advantage",
+        "celebration"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "concern",
+      "topics": [
+        "p5-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-concerned",
+      "word": "concerned",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-05",
+      "sense": {
+        "vi": "lo lắng; quan tâm",
+        "def_en": "worried about something or interested in its effects"
+      },
+      "phrase": {
+        "en": "be concerned about",
+        "vi": "lo lắng về"
+      },
+      "examples": [
+        {
+          "en": "Many parents are concerned about their children's online safety.",
+          "vi": "Nhiều phụ huynh lo lắng về sự an toàn trực tuyến của con mình."
+        },
+        {
+          "en": "I am concerned that we do not have enough time.",
+          "vi": "Tôi lo rằng chúng ta không có đủ thời gian."
+        }
+      ],
+      "distractors": [
+        "relaxed",
+        "uninterested",
+        "certain"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "concerned",
+      "topics": [
+        "p5-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-conduct",
+      "word": "conduct",
+      "pos": "v./n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-05",
+      "sense": {
+        "vi": "tiến hành; thực hiện",
+        "def_en": "to organize and carry out a particular activity"
+      },
+      "phrase": {
+        "en": "conduct research",
+        "vi": "tiến hành nghiên cứu"
+      },
+      "examples": [
+        {
+          "en": "The university will conduct research into local transport.",
+          "vi": "Trường đại học sẽ tiến hành nghiên cứu về giao thông địa phương."
+        },
+        {
+          "en": "They conducted a survey among 500 students.",
+          "vi": "Họ đã thực hiện một cuộc khảo sát với 500 sinh viên."
+        },
+        {
+          "en": "The school conducted a survey among parents.",
+          "vi": "Nhà trường tiến hành một cuộc khảo sát phụ huynh."
+        }
+      ],
+      "distractors": [
+        "cancel",
+        "avoid",
+        "observe"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "conduct",
+      "topics": [
+        "p5-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-confidence",
+      "word": "confidence",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-05",
+      "sense": {
+        "vi": "sự tự tin; niềm tin",
+        "def_en": "the feeling that you can do something well or that someone is reliable"
+      },
+      "phrase": {
+        "en": "build confidence",
+        "vi": "xây dựng sự tự tin"
+      },
+      "examples": [
+        {
+          "en": "Speaking regularly can help you build confidence.",
+          "vi": "Nói thường xuyên có thể giúp bạn xây dựng sự tự tin."
+        },
+        {
+          "en": "She answered the questions with confidence.",
+          "vi": "Cô ấy trả lời các câu hỏi một cách tự tin."
+        }
+      ],
+      "distractors": [
+        "doubt",
+        "fear",
+        "uncertainty"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "confidence",
+      "topics": [
+        "p5-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-confusing",
+      "word": "confusing",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-05",
+      "sense": {
+        "vi": "gây bối rối; khó hiểu",
+        "def_en": "difficult to understand because it is not clear"
+      },
+      "phrase": {
+        "en": "a confusing explanation",
+        "vi": "lời giải thích khó hiểu"
+      },
+      "examples": [
+        {
+          "en": "The instructions were confusing, so I asked for help.",
+          "vi": "Hướng dẫn khó hiểu nên tôi đã nhờ trợ giúp."
+        },
+        {
+          "en": "Some English expressions can be confusing at first.",
+          "vi": "Một số cách diễn đạt tiếng Anh ban đầu có thể gây bối rối."
+        }
+      ],
+      "distractors": [
+        "clear",
+        "simple",
+        "obvious"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "confusing",
+      "topics": [
+        "p5-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-conscious",
+      "word": "conscious",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-05",
+      "sense": {
+        "vi": "nhận thức được; có ý thức",
+        "def_en": "aware of something"
+      },
+      "phrase": {
+        "en": "be conscious of",
+        "vi": "nhận thức được"
+      },
+      "examples": [
+        {
+          "en": "We should be conscious of how much time we spend online.",
+          "vi": "Chúng ta nên ý thức về lượng thời gian mình dành cho mạng."
+        },
+        {
+          "en": "He was conscious of the people waiting outside.",
+          "vi": "Anh ấy nhận thức được rằng có người đang đợi bên ngoài."
+        }
+      ],
+      "distractors": [
+        "unaware",
+        "asleep",
+        "careless"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "conscious",
+      "topics": [
+        "p5-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-consideration",
+      "word": "consideration",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-05",
+      "sense": {
+        "vi": "sự cân nhắc; xem xét",
+        "def_en": "the act of thinking carefully about something before deciding"
+      },
+      "phrase": {
+        "en": "take something into consideration",
+        "vi": "cân nhắc điều gì"
+      },
+      "examples": [
+        {
+          "en": "We must take the cost into consideration before making a decision.",
+          "vi": "Chúng ta phải cân nhắc chi phí trước khi quyết định."
+        },
+        {
+          "en": "Thank you for your time and consideration.",
+          "vi": "Cảm ơn bạn đã dành thời gian xem xét."
+        }
+      ],
+      "distractors": [
+        "neglect",
+        "decision",
+        "rejection"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "consideration",
+      "topics": [
+        "p5-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-consistent",
+      "word": "consistent",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-05",
+      "sense": {
+        "vi": "nhất quán; đều đặn",
+        "def_en": "always behaving or happening in the same way"
+      },
+      "phrase": {
+        "en": "be consistent",
+        "vi": "nỗ lực đều đặn"
+      },
+      "examples": [
+        {
+          "en": "Small, consistent efforts often lead to progress.",
+          "vi": "Những nỗ lực nhỏ và đều đặn thường mang lại tiến bộ."
+        },
+        {
+          "en": "Her work has been consistent throughout the year.",
+          "vi": "Công việc của cô ấy luôn ổn định suốt cả năm."
+        }
+      ],
+      "distractors": [
+        "irregular",
+        "uncertain",
+        "changing"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "consistent",
+      "topics": [
+        "p5-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-constant",
+      "word": "constant",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-05",
+      "sense": {
+        "vi": "liên tục; không ngừng",
+        "def_en": "happening all the time or repeatedly"
+      },
+      "phrase": {
+        "en": "constant change",
+        "vi": "sự thay đổi liên tục"
+      },
+      "examples": [
+        {
+          "en": "The team has to adapt to constant change.",
+          "vi": "Đội phải thích nghi với sự thay đổi liên tục."
+        },
+        {
+          "en": "Constant interruptions make it hard to focus.",
+          "vi": "Những gián đoạn liên tục khiến việc tập trung trở nên khó khăn."
+        }
+      ],
+      "distractors": [
+        "occasional",
+        "temporary",
+        "rare"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "constant",
+      "topics": [
+        "p5-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-constantly",
+      "word": "constantly",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-05",
+      "sense": {
+        "vi": "liên tục; thường xuyên",
+        "def_en": "all the time or very often"
+      },
+      "phrase": {
+        "en": "change constantly",
+        "vi": "liên tục thay đổi"
+      },
+      "examples": [
+        {
+          "en": "Technology is constantly changing.",
+          "vi": "Công nghệ liên tục thay đổi."
+        },
+        {
+          "en": "He constantly checks his messages during the day.",
+          "vi": "Anh ấy liên tục kiểm tra tin nhắn trong ngày."
+        }
+      ],
+      "distractors": [
+        "occasionally",
+        "never",
+        "once"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "constantly",
+      "topics": [
+        "p5-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-construct",
+      "word": "construct",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-05",
+      "sense": {
+        "vi": "xây dựng; tạo dựng",
+        "def_en": "to build something physical or put parts together to form something"
+      },
+      "phrase": {
+        "en": "construct a building",
+        "vi": "xây dựng cây cầu"
+      },
+      "examples": [
+        {
+          "en": "The workers will construct a new bridge across the river.",
+          "vi": "Công nhân sẽ xây một cây cầu mới bắc qua sông."
+        },
+        {
+          "en": "The students constructed a model of the solar system.",
+          "vi": "Các học sinh đã tạo một mô hình hệ Mặt Trời."
+        }
+      ],
+      "distractors": [
+        "destroy",
+        "remove",
+        "separate"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "construct",
+      "topics": [
+        "p5-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-construction",
+      "word": "construction",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-05",
+      "sense": {
+        "vi": "sự xây dựng; công trình",
+        "def_en": "the process of building something"
+      },
+      "phrase": {
+        "en": "under construction",
+        "vi": "đang trong quá trình xây dựng"
+      },
+      "examples": [
+        {
+          "en": "The road is closed because of construction work.",
+          "vi": "Con đường bị đóng do công trình xây dựng."
+        },
+        {
+          "en": "The construction of the new library took two years.",
+          "vi": "Việc xây dựng thư viện mới mất hai năm."
+        }
+      ],
+      "distractors": [
+        "demolition",
+        "discovery",
+        "discussion"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "construction",
+      "topics": [
+        "p5-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-contemporary",
+      "word": "contemporary",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-05",
+      "sense": {
+        "vi": "đương đại; cùng thời",
+        "def_en": "belonging to the present time"
+      },
+      "phrase": {
+        "en": "contemporary art",
+        "vi": "nghệ thuật đương đại"
+      },
+      "examples": [
+        {
+          "en": "The gallery displays contemporary art from across Asia.",
+          "vi": "Phòng trưng bày giới thiệu nghệ thuật đương đại từ khắp châu Á."
+        },
+        {
+          "en": "She is interested in contemporary literature.",
+          "vi": "Cô ấy quan tâm đến văn học đương đại."
+        }
+      ],
+      "distractors": [
+        "ancient",
+        "historic",
+        "outdated"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "contemporary",
+      "topics": [
+        "p5-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-contribute",
+      "word": "contribute",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-05",
+      "sense": {
+        "vi": "đóng góp; góp phần",
+        "def_en": "to give something, such as time, money, or ideas, to help achieve something"
+      },
+      "phrase": {
+        "en": "contribute to a project",
+        "vi": "đóng góp cho dự án"
+      },
+      "examples": [
+        {
+          "en": "Everyone can contribute to making the workplace better.",
+          "vi": "Mọi người đều có thể góp phần làm nơi làm việc tốt hơn."
+        },
+        {
+          "en": "Several factors contributed to the team's success.",
+          "vi": "Một số yếu tố đã góp phần tạo nên thành công của đội."
+        }
+      ],
+      "distractors": [
+        "withdraw",
+        "prevent",
+        "refuse"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "contribute",
+      "topics": [
+        "p5-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-contribution",
+      "word": "contribution",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-05",
+      "sense": {
+        "vi": "sự đóng góp",
+        "def_en": "something that you give or do to help achieve something"
+      },
+      "phrase": {
+        "en": "make a contribution",
+        "vi": "đóng góp có giá trị"
+      },
+      "examples": [
+        {
+          "en": "Her contribution made the project possible.",
+          "vi": "Sự đóng góp của cô ấy đã giúp dự án thành hiện thực."
+        },
+        {
+          "en": "Thank you for your valuable contribution to the discussion.",
+          "vi": "Cảm ơn bạn đã đóng góp ý kiến quý báu cho cuộc thảo luận."
+        }
+      ],
+      "distractors": [
+        "obstacle",
+        "absence",
+        "withdrawal"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "contribution",
+      "topics": [
+        "p5-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-convert",
+      "word": "convert",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-05",
+      "sense": {
+        "vi": "chuyển đổi; biến đổi",
+        "def_en": "to change something into a different form or use"
+      },
+      "phrase": {
+        "en": "convert into",
+        "vi": "chuyển thành PDF"
+      },
+      "examples": [
+        {
+          "en": "You can convert the document into a PDF file.",
+          "vi": "Bạn có thể chuyển tài liệu thành tệp PDF."
+        },
+        {
+          "en": "The company plans to convert the old office into a training centre.",
+          "vi": "Công ty dự định chuyển văn phòng cũ thành trung tâm đào tạo."
+        }
+      ],
+      "distractors": [
+        "preserve",
+        "keep",
+        "maintain"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "convert",
+      "topics": [
+        "p5-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-convinced",
+      "word": "convinced",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-05",
+      "sense": {
+        "vi": "tin chắc; bị thuyết phục",
+        "def_en": "completely sure that something is true"
+      },
+      "phrase": {
+        "en": "be convinced that",
+        "vi": "tin chắc rằng"
+      },
+      "examples": [
+        {
+          "en": "I am convinced that regular practice makes a difference.",
+          "vi": "Tôi tin chắc rằng luyện tập thường xuyên tạo ra khác biệt."
+        },
+        {
+          "en": "She was not convinced by the explanation.",
+          "vi": "Cô ấy chưa bị thuyết phục bởi lời giải thích."
+        }
+      ],
+      "distractors": [
+        "uncertain",
+        "doubtful",
+        "unpersuaded"
+      ],
+      "status": "draft",
+      "icon": "🧭",
+      "normalized_word": "convinced",
+      "topics": [
+        "p5-05"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "pack": {
+    "id": "p3-08",
+    "dot": 3,
+    "title_vi": "Thiên nhiên",
+    "words": [
+      "w-beach",
+      "w-sea",
+      "w-river",
+      "w-mountain",
+      "w-village",
+      "w-island",
+      "w-farm"
+    ],
+    "title_en": "Nature",
+    "theme": {
+      "h": 150,
+      "e": "🏝️"
+    }
+  },
+  "words": [
+    {
+      "id": "w-beach",
+      "word": "beach",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-08",
+      "sense": {
+        "vi": "bãi biển",
+        "def_en": "an area of sand or small stones beside the sea or a lake"
+      },
+      "phrase": {
+        "en": "at the beach",
+        "vi": "ở bãi biển"
+      },
+      "examples": [
+        {
+          "en": "We go to the beach on Sunday.",
+          "vi": "Chúng tôi ra biển vào Chủ nhật."
+        },
+        {
+          "en": "The beach is near the hotel.",
+          "vi": "Bãi biển ở gần khách sạn."
+        }
+      ],
+      "distractors": [
+        "shore",
+        "coast",
+        "seaside"
+      ],
+      "status": "draft",
+      "icon": "🏖️",
+      "normalized_word": "beach",
+      "topics": [
+        "p3-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sea",
+      "word": "sea",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-08",
+      "sense": {
+        "vi": "biển",
+        "def_en": "a large area of salt water"
+      },
+      "phrase": {
+        "en": "the sea",
+        "vi": "biển"
+      },
+      "examples": [
+        {
+          "en": "I swim in the sea.",
+          "vi": "Tôi bơi ở biển."
+        },
+        {
+          "en": "The hotel is near the sea.",
+          "vi": "Khách sạn ở gần biển."
+        }
+      ],
+      "distractors": [
+        "ocean",
+        "lake",
+        "river"
+      ],
+      "status": "draft",
+      "icon": "🌊",
+      "normalized_word": "sea",
+      "topics": [
+        "p3-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-river",
+      "word": "river",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-08",
+      "sense": {
+        "vi": "con sông",
+        "def_en": "a natural flow of water that moves across land, usually towards a sea, lake, or another river"
+      },
+      "phrase": {
+        "en": "a long river",
+        "vi": "một con sông dài"
+      },
+      "examples": [
+        {
+          "en": "The river is long.",
+          "vi": "Con sông dài."
+        },
+        {
+          "en": "There is a town next to the river.",
+          "vi": "Có một thị trấn cạnh con sông."
+        }
+      ],
+      "distractors": [
+        "stream",
+        "canal",
+        "lake"
+      ],
+      "status": "draft",
+      "icon": "🏞️",
+      "normalized_word": "river",
+      "topics": [
+        "p3-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-mountain",
+      "word": "mountain",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-08",
+      "sense": {
+        "vi": "ngọn núi",
+        "def_en": "a very high area of land, higher than a hill"
+      },
+      "phrase": {
+        "en": "a high mountain",
+        "vi": "một ngọn núi cao"
+      },
+      "examples": [
+        {
+          "en": "The mountain is very high.",
+          "vi": "Ngọn núi rất cao."
+        },
+        {
+          "en": "We want to go to the mountains.",
+          "vi": "Chúng tôi muốn đi lên núi."
+        }
+      ],
+      "distractors": [
+        "hill",
+        "volcano",
+        "valley"
+      ],
+      "status": "draft",
+      "icon": "⛰️",
+      "normalized_word": "mountain",
+      "topics": [
+        "p3-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-village",
+      "word": "village",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-08",
+      "sense": {
+        "vi": "ngôi làng",
+        "def_en": "a very small town in the country"
+      },
+      "phrase": {
+        "en": "a small village",
+        "vi": "một ngôi làng nhỏ"
+      },
+      "examples": [
+        {
+          "en": "My mother lives in a small village.",
+          "vi": "Mẹ tôi sống ở một ngôi làng nhỏ."
+        },
+        {
+          "en": "The village is near the river.",
+          "vi": "Ngôi làng ở gần con sông."
+        }
+      ],
+      "distractors": [
+        "town",
+        "hamlet",
+        "city"
+      ],
+      "status": "draft",
+      "icon": "🛖",
+      "normalized_word": "village",
+      "topics": [
+        "p3-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-island",
+      "word": "island",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-08",
+      "sense": {
+        "vi": "hòn đảo",
+        "def_en": "land with water all around it"
+      },
+      "phrase": {
+        "en": "a small island",
+        "vi": "một hòn đảo nhỏ"
+      },
+      "examples": [
+        {
+          "en": "We go to an island by boat.",
+          "vi": "Chúng tôi ra đảo bằng thuyền."
+        },
+        {
+          "en": "The island is very small.",
+          "vi": "Hòn đảo rất nhỏ."
+        }
+      ],
+      "distractors": [
+        "peninsula",
+        "continent",
+        "coast"
+      ],
+      "status": "draft",
+      "icon": "🏝️",
+      "normalized_word": "island",
+      "topics": [
+        "p3-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-farm",
+      "word": "farm",
+      "pos": "n./v.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-08",
+      "sense": {
+        "vi": "nông trại",
+        "def_en": "an area of land and buildings where people grow crops or keep animals"
+      },
+      "phrase": {
+        "en": "a farm",
+        "vi": "một nông trại"
+      },
+      "examples": [
+        {
+          "en": "My uncle has a farm.",
+          "vi": "Chú tôi có một nông trại."
+        },
+        {
+          "en": "There are many animals on the farm.",
+          "vi": "Có nhiều con vật ở nông trại."
+        },
+        {
+          "en": "Many families farm this land.",
+          "vi": "Nhiều gia đình canh tác mảnh đất này."
+        }
+      ],
+      "distractors": [
+        "field",
+        "ranch",
+        "plantation"
+      ],
+      "status": "draft",
+      "icon": "🚜",
+      "normalized_word": "farm",
+      "topics": [
+        "p3-08"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

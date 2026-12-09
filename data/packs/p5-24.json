@@ -1,0 +1,844 @@
+{
+  "pack": {
+    "id": "p5-24",
+    "dot": 5,
+    "title_vi": "Tầm nhìn, giá trị và đời sống",
+    "title_en": "Vision, value & everyday life",
+    "words": [
+      "w-virtual",
+      "w-vision",
+      "w-visual",
+      "w-vital",
+      "w-volume",
+      "w-wage",
+      "w-weakness",
+      "w-wealth",
+      "w-wealthy",
+      "w-well-being",
+      "w-whereas",
+      "w-wherever",
+      "w-widely",
+      "w-wildlife",
+      "w-willing",
+      "w-wire",
+      "w-wise",
+      "w-witness",
+      "w-worth",
+      "w-wrap"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-virtual",
+      "word": "virtual",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-24",
+      "sense": {
+        "vi": "ảo; trực tuyến",
+        "def_en": "created or happening using computer technology rather than in the physical world"
+      },
+      "phrase": {
+        "en": "a virtual meeting",
+        "vi": "cuộc họp trực tuyến"
+      },
+      "examples": [
+        {
+          "en": "We held a virtual meeting with colleagues overseas.",
+          "vi": "Chúng tôi tổ chức một cuộc họp trực tuyến với đồng nghiệp ở nước ngoài."
+        },
+        {
+          "en": "The museum offers a virtual tour of its galleries.",
+          "vi": "Bảo tàng cung cấp chuyến tham quan ảo các phòng trưng bày."
+        }
+      ],
+      "distractors": [
+        "physical",
+        "traditional",
+        "outdoor"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "virtual",
+      "topics": [
+        "p5-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-vision",
+      "word": "vision",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-24",
+      "sense": {
+        "vi": "tầm nhìn; viễn cảnh",
+        "def_en": "the ability to imagine how something could develop in the future"
+      },
+      "phrase": {
+        "en": "a clear vision",
+        "vi": "tầm nhìn rõ ràng"
+      },
+      "examples": [
+        {
+          "en": "The company has a clear vision for the next five years.",
+          "vi": "Công ty có tầm nhìn rõ ràng cho năm năm tới."
+        },
+        {
+          "en": "Her vision is to make education available to everyone.",
+          "vi": "Tầm nhìn của cô ấy là giúp mọi người đều được tiếp cận giáo dục."
+        }
+      ],
+      "distractors": [
+        "memory",
+        "habit",
+        "detail"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "vision",
+      "topics": [
+        "p5-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-visual",
+      "word": "visual",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-24",
+      "sense": {
+        "vi": "bằng hình ảnh; trực quan",
+        "def_en": "relating to seeing or to things that can be seen"
+      },
+      "phrase": {
+        "en": "visual information",
+        "vi": "thông tin trực quan"
+      },
+      "examples": [
+        {
+          "en": "Visual information helps learners remember new ideas.",
+          "vi": "Thông tin trực quan giúp người học ghi nhớ ý tưởng mới."
+        },
+        {
+          "en": "The report includes visual examples and diagrams.",
+          "vi": "Báo cáo bao gồm các ví dụ và sơ đồ trực quan."
+        }
+      ],
+      "distractors": [
+        "audible",
+        "spoken",
+        "written"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "visual",
+      "topics": [
+        "p5-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-vital",
+      "word": "vital",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-24",
+      "sense": {
+        "vi": "thiết yếu; vô cùng quan trọng",
+        "def_en": "necessary or extremely important for the success or continued existence of something"
+      },
+      "phrase": {
+        "en": "a vital role",
+        "vi": "vai trò thiết yếu"
+      },
+      "examples": [
+        {
+          "en": "Clear communication plays a vital role in teamwork.",
+          "vi": "Giao tiếp rõ ràng đóng vai trò thiết yếu trong làm việc nhóm."
+        },
+        {
+          "en": "Regular practice is vital if you want to improve.",
+          "vi": "Luyện tập thường xuyên là điều vô cùng quan trọng nếu bạn muốn tiến bộ."
+        }
+      ],
+      "distractors": [
+        "optional",
+        "minor",
+        "ordinary"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "vital",
+      "topics": [
+        "p5-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-volume",
+      "word": "volume",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-24",
+      "sense": {
+        "vi": "khối lượng; dung lượng; tập sách",
+        "def_en": "the amount of space something occupies, the amount of something, or one book in a series"
+      },
+      "phrase": {
+        "en": "a large volume of data",
+        "vi": "một lượng dữ liệu lớn"
+      },
+      "examples": [
+        {
+          "en": "The system can process a large volume of information.",
+          "vi": "Hệ thống có thể xử lý một lượng lớn thông tin."
+        },
+        {
+          "en": "This library has a volume of poetry from the nineteenth century.",
+          "vi": "Thư viện này có một tập thơ từ thế kỷ mười chín."
+        }
+      ],
+      "distractors": [
+        "weight",
+        "length",
+        "height"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "volume",
+      "topics": [
+        "p5-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wage",
+      "word": "wage",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-24",
+      "sense": {
+        "vi": "tiền công; tiền lương",
+        "def_en": "money paid regularly to someone for the work they do, usually by the hour or day"
+      },
+      "phrase": {
+        "en": "minimum wage",
+        "vi": "mức lương tối thiểu"
+      },
+      "examples": [
+        {
+          "en": "The workers asked for a fair wage.",
+          "vi": "Người lao động yêu cầu mức lương công bằng."
+        },
+        {
+          "en": "Wages have increased in some industries.",
+          "vi": "Tiền lương đã tăng trong một số ngành."
+        }
+      ],
+      "distractors": [
+        "fee",
+        "price",
+        "profit"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "wage",
+      "topics": [
+        "p5-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-weakness",
+      "word": "weakness",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-24",
+      "sense": {
+        "vi": "điểm yếu; sự yếu kém",
+        "def_en": "a quality or feature that makes someone or something less effective"
+      },
+      "phrase": {
+        "en": "recognize a weakness",
+        "vi": "nhận ra một điểm yếu"
+      },
+      "examples": [
+        {
+          "en": "Knowing your weakness is the first step towards improving.",
+          "vi": "Biết điểm yếu của mình là bước đầu tiên để tiến bộ."
+        },
+        {
+          "en": "One weakness of the plan is its high cost.",
+          "vi": "Một điểm yếu của kế hoạch là chi phí cao."
+        }
+      ],
+      "distractors": [
+        "strength",
+        "advantage",
+        "success"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "weakness",
+      "topics": [
+        "p5-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wealth",
+      "word": "wealth",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-24",
+      "sense": {
+        "vi": "sự giàu có; tài sản",
+        "def_en": "a large amount of money, property or valuable possessions"
+      },
+      "phrase": {
+        "en": "create wealth",
+        "vi": "tạo ra của cải"
+      },
+      "examples": [
+        {
+          "en": "Education can help people create wealth over time.",
+          "vi": "Giáo dục có thể giúp mọi người tạo ra của cải theo thời gian."
+        },
+        {
+          "en": "The country has great natural wealth.",
+          "vi": "Đất nước có nguồn tài nguyên thiên nhiên phong phú."
+        }
+      ],
+      "distractors": [
+        "poverty",
+        "debt",
+        "expense"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "wealth",
+      "topics": [
+        "p5-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wealthy",
+      "word": "wealthy",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-24",
+      "sense": {
+        "vi": "giàu có",
+        "def_en": "having a lot of money, property or valuable possessions"
+      },
+      "phrase": {
+        "en": "a wealthy family",
+        "vi": "một gia đình giàu có"
+      },
+      "examples": [
+        {
+          "en": "The area is known for its wealthy residents.",
+          "vi": "Khu vực này nổi tiếng với những cư dân giàu có."
+        },
+        {
+          "en": "He grew up in a wealthy family.",
+          "vi": "Anh ấy lớn lên trong một gia đình giàu có."
+        }
+      ],
+      "distractors": [
+        "poor",
+        "needy",
+        "unemployed"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "wealthy",
+      "topics": [
+        "p5-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-well-being",
+      "word": "well-being",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-24",
+      "sense": {
+        "vi": "sức khỏe và trạng thái hạnh phúc",
+        "def_en": "the state of being comfortable, healthy and happy"
+      },
+      "phrase": {
+        "en": "mental well-being",
+        "vi": "sức khỏe tinh thần"
+      },
+      "examples": [
+        {
+          "en": "Regular exercise can improve your sense of well-being.",
+          "vi": "Tập thể dục thường xuyên có thể cải thiện cảm giác khỏe mạnh và hạnh phúc."
+        },
+        {
+          "en": "The school cares about the well-being of its students.",
+          "vi": "Nhà trường quan tâm đến sức khỏe và hạnh phúc của học sinh."
+        }
+      ],
+      "distractors": [
+        "illness",
+        "pressure",
+        "injury"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "well-being",
+      "topics": [
+        "p5-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-whereas",
+      "word": "whereas",
+      "pos": "conj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-24",
+      "sense": {
+        "vi": "trong khi; trái lại",
+        "def_en": "used to compare two facts or situations that are different"
+      },
+      "phrase": {
+        "en": "whereas others",
+        "vi": "trong khi những người khác"
+      },
+      "examples": [
+        {
+          "en": "Some people prefer working alone, whereas others enjoy teamwork.",
+          "vi": "Một số người thích làm việc một mình, trong khi những người khác thích làm việc nhóm."
+        },
+        {
+          "en": "The first plan is cheap, whereas the second is more reliable.",
+          "vi": "Kế hoạch đầu tiên rẻ, trong khi kế hoạch thứ hai đáng tin cậy hơn."
+        }
+      ],
+      "distractors": [
+        "because",
+        "although",
+        "therefore"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "whereas",
+      "topics": [
+        "p5-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wherever",
+      "word": "wherever",
+      "pos": "conj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-24",
+      "sense": {
+        "vi": "bất cứ nơi nào",
+        "def_en": "in or to any place that"
+      },
+      "phrase": {
+        "en": "wherever you go",
+        "vi": "bất cứ nơi nào bạn đến"
+      },
+      "examples": [
+        {
+          "en": "You can use this app wherever you have an internet connection.",
+          "vi": "Bạn có thể dùng ứng dụng này ở bất cứ nơi nào có kết nối internet."
+        },
+        {
+          "en": "Wherever she travels, she tries the local food.",
+          "vi": "Dù đi đâu, cô ấy cũng thử món ăn địa phương."
+        }
+      ],
+      "distractors": [
+        "whenever",
+        "whoever",
+        "whatever"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "wherever",
+      "topics": [
+        "p5-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-widely",
+      "word": "widely",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-24",
+      "sense": {
+        "vi": "rộng rãi; phổ biến",
+        "def_en": "by a large number of people or over a large area"
+      },
+      "phrase": {
+        "en": "widely available",
+        "vi": "có sẵn rộng rãi"
+      },
+      "examples": [
+        {
+          "en": "The service is widely available across the country.",
+          "vi": "Dịch vụ này có mặt rộng rãi trên khắp cả nước."
+        },
+        {
+          "en": "English is widely used in international business.",
+          "vi": "Tiếng Anh được sử dụng rộng rãi trong kinh doanh quốc tế."
+        }
+      ],
+      "distractors": [
+        "rarely",
+        "narrowly",
+        "privately"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "widely",
+      "topics": [
+        "p5-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wildlife",
+      "word": "wildlife",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-24",
+      "sense": {
+        "vi": "động vật hoang dã",
+        "def_en": "animals and plants that live and grow in natural conditions"
+      },
+      "phrase": {
+        "en": "protect wildlife",
+        "vi": "bảo vệ động vật hoang dã"
+      },
+      "examples": [
+        {
+          "en": "The national park was created to protect local wildlife.",
+          "vi": "Công viên quốc gia được thành lập để bảo vệ động vật hoang dã địa phương."
+        },
+        {
+          "en": "Tourism can affect wildlife if it is not managed carefully.",
+          "vi": "Du lịch có thể ảnh hưởng đến động vật hoang dã nếu không được quản lý cẩn thận."
+        }
+      ],
+      "distractors": [
+        "livestock",
+        "pets",
+        "crops"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "wildlife",
+      "topics": [
+        "p5-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-willing",
+      "word": "willing",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-24",
+      "sense": {
+        "vi": "sẵn lòng; tự nguyện",
+        "def_en": "ready or happy to do something"
+      },
+      "phrase": {
+        "en": "be willing to help",
+        "vi": "sẵn lòng giúp đỡ"
+      },
+      "examples": [
+        {
+          "en": "She is always willing to help new team members.",
+          "vi": "Cô ấy luôn sẵn lòng giúp đỡ các thành viên mới trong nhóm."
+        },
+        {
+          "en": "Are you willing to try a different approach?",
+          "vi": "Bạn có sẵn lòng thử một cách tiếp cận khác không?"
+        }
+      ],
+      "distractors": [
+        "reluctant",
+        "unable",
+        "unaware"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "willing",
+      "topics": [
+        "p5-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wire",
+      "word": "wire",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-24",
+      "sense": {
+        "vi": "dây kim loại; dây điện",
+        "def_en": "a long thin piece of metal used to carry electricity or to fasten things"
+      },
+      "phrase": {
+        "en": "a telephone wire",
+        "vi": "dây điện thoại"
+      },
+      "examples": [
+        {
+          "en": "A loose wire was causing problems with the connection.",
+          "vi": "Một sợi dây bị lỏng đang gây ra sự cố kết nối."
+        },
+        {
+          "en": "The sculpture is made from thin wire.",
+          "vi": "Tác phẩm điêu khắc được làm từ dây kim loại mảnh."
+        }
+      ],
+      "distractors": [
+        "rope",
+        "thread",
+        "pipe"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "wire",
+      "topics": [
+        "p5-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wise",
+      "word": "wise",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-24",
+      "sense": {
+        "vi": "khôn ngoan; sáng suốt",
+        "def_en": "able to make good decisions based on experience and knowledge"
+      },
+      "phrase": {
+        "en": "a wise decision",
+        "vi": "một quyết định sáng suốt"
+      },
+      "examples": [
+        {
+          "en": "It was wise to check the details before signing.",
+          "vi": "Kiểm tra các chi tiết trước khi ký là một quyết định sáng suốt."
+        },
+        {
+          "en": "My grandfather gave me some wise advice.",
+          "vi": "Ông tôi đã cho tôi vài lời khuyên sáng suốt."
+        }
+      ],
+      "distractors": [
+        "foolish",
+        "careless",
+        "impulsive"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "wise",
+      "topics": [
+        "p5-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-witness",
+      "word": "witness",
+      "pos": "n./v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-24",
+      "sense": {
+        "vi": "nhân chứng; người chứng kiến",
+        "def_en": "a person who sees an event happen, especially an accident or crime"
+      },
+      "phrase": {
+        "en": "an eyewitness",
+        "vi": "nhân chứng trực tiếp"
+      },
+      "examples": [
+        {
+          "en": "A witness described what happened to the police.",
+          "vi": "Một nhân chứng mô tả với cảnh sát những gì đã xảy ra."
+        },
+        {
+          "en": "Several witnesses were present at the meeting.",
+          "vi": "Một số người chứng kiến đã có mặt tại cuộc họp."
+        },
+        {
+          "en": "She witnessed the accident from her window.",
+          "vi": "Cô ấy chứng kiến vụ tai nạn từ cửa sổ."
+        }
+      ],
+      "distractors": [
+        "suspect",
+        "victim",
+        "visitor"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "witness",
+      "topics": [
+        "p5-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-worth",
+      "word": "worth",
+      "pos": "adj./n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-24",
+      "sense": {
+        "vi": "đáng giá; đáng để",
+        "def_en": "having a value or usefulness that makes something important or enjoyable"
+      },
+      "phrase": {
+        "en": "be worth doing",
+        "vi": "đáng để làm"
+      },
+      "examples": [
+        {
+          "en": "The book is worth reading more than once.",
+          "vi": "Cuốn sách đáng để đọc hơn một lần."
+        },
+        {
+          "en": "It's worth taking a short break before you continue.",
+          "vi": "Bạn nên nghỉ ngắn một chút trước khi tiếp tục."
+        },
+        {
+          "en": "The book is worth a careful read.",
+          "vi": "Cuốn sách đáng để đọc kỹ."
+        }
+      ],
+      "distractors": [
+        "pointless",
+        "useless",
+        "cheap"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "worth",
+      "topics": [
+        "p5-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wrap",
+      "word": "wrap",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-24",
+      "sense": {
+        "vi": "gói; bọc",
+        "def_en": "to cover something by putting paper or another material around it"
+      },
+      "phrase": {
+        "en": "wrap a present",
+        "vi": "gói một món quà"
+      },
+      "examples": [
+        {
+          "en": "I need to wrap this present before the party.",
+          "vi": "Tôi cần gói món quà này trước bữa tiệc."
+        },
+        {
+          "en": "She wrapped the sandwiches in paper.",
+          "vi": "Cô ấy gói những chiếc bánh mì kẹp bằng giấy."
+        }
+      ],
+      "distractors": [
+        "unwrap",
+        "open",
+        "expose"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "wrap",
+      "topics": [
+        "p5-24"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

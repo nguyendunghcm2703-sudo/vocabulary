@@ -1,0 +1,844 @@
+{
+  "pack": {
+    "id": "p5-21",
+    "dot": 5,
+    "title_vi": "Lựa chọn, tổ chức và môi trường",
+    "title_en": "Choices, organization & surroundings",
+    "words": [
+      "w-scale",
+      "w-scheme",
+      "w-sector",
+      "w-secure",
+      "w-seek",
+      "w-select",
+      "w-selection",
+      "w-senior",
+      "w-sensitive",
+      "w-sequence",
+      "w-session",
+      "w-settle",
+      "w-shade",
+      "w-shadow",
+      "w-shallow",
+      "w-shelter",
+      "w-significant",
+      "w-significantly",
+      "w-silence",
+      "w-silk"
+    ],
+    "theme": {
+      "h": 215,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-scale",
+      "word": "scale",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-21",
+      "sense": {
+        "vi": "quy mô; tỷ lệ; thang đo",
+        "def_en": "the size or level of something, or a system for measuring it"
+      },
+      "phrase": {
+        "en": "on a large scale",
+        "vi": "trên quy mô lớn"
+      },
+      "examples": [
+        {
+          "en": "The project will operate on a national scale.",
+          "vi": "Dự án sẽ hoạt động trên quy mô toàn quốc."
+        },
+        {
+          "en": "We need to understand the scale of the problem.",
+          "vi": "Chúng ta cần hiểu quy mô của vấn đề."
+        }
+      ],
+      "distractors": [
+        "amount",
+        "detail",
+        "weight"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "scale",
+      "topics": [
+        "p5-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-scheme",
+      "word": "scheme",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-21",
+      "sense": {
+        "vi": "kế hoạch; chương trình; hệ thống có tổ chức",
+        "def_en": "a plan or system for doing something, especially one run by an organization"
+      },
+      "phrase": {
+        "en": "a training scheme",
+        "vi": "một chương trình đào tạo"
+      },
+      "examples": [
+        {
+          "en": "The company introduced a scheme to support new employees.",
+          "vi": "Công ty đưa ra một chương trình hỗ trợ nhân viên mới."
+        },
+        {
+          "en": "The housing scheme aims to help local families.",
+          "vi": "Chương trình nhà ở nhằm hỗ trợ các gia đình địa phương."
+        }
+      ],
+      "distractors": [
+        "accident",
+        "custom",
+        "argument"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "scheme",
+      "topics": [
+        "p5-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sector",
+      "word": "sector",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-21",
+      "sense": {
+        "vi": "lĩnh vực; ngành; khu vực kinh tế",
+        "def_en": "a part of an economy or society"
+      },
+      "phrase": {
+        "en": "the public sector",
+        "vi": "khu vực công"
+      },
+      "examples": [
+        {
+          "en": "She works in the education sector.",
+          "vi": "Cô ấy làm việc trong lĩnh vực giáo dục."
+        },
+        {
+          "en": "The technology sector has changed rapidly.",
+          "vi": "Ngành công nghệ đã thay đổi nhanh chóng."
+        }
+      ],
+      "distractors": [
+        "audience",
+        "location",
+        "department"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sector",
+      "topics": [
+        "p5-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-secure",
+      "word": "secure",
+      "pos": "v./adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-21",
+      "sense": {
+        "vi": "an toàn; được bảo vệ; chắc chắn",
+        "def_en": "safe from danger or protected against attack or loss"
+      },
+      "phrase": {
+        "en": "a secure website",
+        "vi": "một trang web an toàn"
+      },
+      "examples": [
+        {
+          "en": "Use a secure password for your account.",
+          "vi": "Hãy sử dụng mật khẩu an toàn cho tài khoản của bạn."
+        },
+        {
+          "en": "The documents are kept in a secure place.",
+          "vi": "Các tài liệu được giữ ở một nơi an toàn."
+        },
+        {
+          "en": "Please secure the door before you leave.",
+          "vi": "Vui lòng khóa chắc cửa trước khi rời đi."
+        }
+      ],
+      "distractors": [
+        "unsafe",
+        "open",
+        "uncertain"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "secure",
+      "topics": [
+        "p5-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-seek",
+      "word": "seek",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-21",
+      "sense": {
+        "vi": "tìm kiếm; cố gắng đạt được",
+        "def_en": "to look for something or try to achieve something"
+      },
+      "phrase": {
+        "en": "seek advice",
+        "vi": "tìm kiếm lời khuyên"
+      },
+      "examples": [
+        {
+          "en": "You should seek professional advice before making a major decision.",
+          "vi": "Bạn nên tìm lời khuyên chuyên môn trước khi đưa ra quyết định lớn."
+        },
+        {
+          "en": "Many people seek opportunities to improve their skills.",
+          "vi": "Nhiều người tìm kiếm cơ hội để cải thiện kỹ năng."
+        }
+      ],
+      "distractors": [
+        "avoid",
+        "provide",
+        "ignore"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "seek",
+      "topics": [
+        "p5-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-select",
+      "word": "select",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-21",
+      "sense": {
+        "vi": "chọn; lựa chọn",
+        "def_en": "to choose someone or something from a group"
+      },
+      "phrase": {
+        "en": "select a topic",
+        "vi": "chọn một chủ đề"
+      },
+      "examples": [
+        {
+          "en": "Please select the language you want to study.",
+          "vi": "Vui lòng chọn ngôn ngữ bạn muốn học."
+        },
+        {
+          "en": "The teacher selected three examples for the lesson.",
+          "vi": "Giáo viên đã chọn ba ví dụ cho bài học."
+        }
+      ],
+      "distractors": [
+        "reject",
+        "remove",
+        "compare"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "select",
+      "topics": [
+        "p5-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-selection",
+      "word": "selection",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-21",
+      "sense": {
+        "vi": "sự lựa chọn; nhóm được chọn",
+        "def_en": "the act of choosing, or a group of things or people chosen"
+      },
+      "phrase": {
+        "en": "a wide selection",
+        "vi": "nhiều lựa chọn đa dạng"
+      },
+      "examples": [
+        {
+          "en": "The shop offers a wide selection of books.",
+          "vi": "Cửa hàng cung cấp nhiều loại sách để lựa chọn."
+        },
+        {
+          "en": "Our final selection will be announced tomorrow.",
+          "vi": "Lựa chọn cuối cùng của chúng tôi sẽ được công bố vào ngày mai."
+        }
+      ],
+      "distractors": [
+        "decision",
+        "instruction",
+        "collection"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "selection",
+      "topics": [
+        "p5-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-senior",
+      "word": "senior",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-21",
+      "sense": {
+        "vi": "cấp cao; lớn tuổi hơn; có thâm niên",
+        "def_en": "higher in rank or position, or older than someone else"
+      },
+      "phrase": {
+        "en": "a senior manager",
+        "vi": "một quản lý cấp cao"
+      },
+      "examples": [
+        {
+          "en": "She spoke to a senior member of the team.",
+          "vi": "Cô ấy nói chuyện với một thành viên cấp cao trong nhóm."
+        },
+        {
+          "en": "Senior students can help new learners.",
+          "vi": "Học sinh lớp trên có thể giúp đỡ những người mới học."
+        }
+      ],
+      "distractors": [
+        "junior",
+        "recent",
+        "temporary"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "senior",
+      "topics": [
+        "p5-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sensitive",
+      "word": "sensitive",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-21",
+      "sense": {
+        "vi": "nhạy cảm; dễ bị ảnh hưởng; tinh tế",
+        "def_en": "quick to notice or be affected by small changes or other people's feelings"
+      },
+      "phrase": {
+        "en": "sensitive information",
+        "vi": "thông tin nhạy cảm"
+      },
+      "examples": [
+        {
+          "en": "Please do not share sensitive information online.",
+          "vi": "Vui lòng không chia sẻ thông tin nhạy cảm trên mạng."
+        },
+        {
+          "en": "He is sensitive to changes in people's moods.",
+          "vi": "Anh ấy nhạy cảm với những thay đổi trong tâm trạng của mọi người."
+        }
+      ],
+      "distractors": [
+        "careless",
+        "unaware",
+        "rough"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sensitive",
+      "topics": [
+        "p5-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-sequence",
+      "word": "sequence",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-21",
+      "sense": {
+        "vi": "trình tự; chuỗi; thứ tự",
+        "def_en": "a set of events, numbers, or actions arranged in a particular order"
+      },
+      "phrase": {
+        "en": "in the correct sequence",
+        "vi": "theo đúng trình tự"
+      },
+      "examples": [
+        {
+          "en": "Put the pictures in the correct sequence.",
+          "vi": "Hãy sắp xếp các bức tranh theo đúng trình tự."
+        },
+        {
+          "en": "The steps must be completed in sequence.",
+          "vi": "Các bước phải được hoàn thành theo đúng thứ tự."
+        }
+      ],
+      "distractors": [
+        "mixture",
+        "collection",
+        "circle"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "sequence",
+      "topics": [
+        "p5-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-session",
+      "word": "session",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-21",
+      "sense": {
+        "vi": "buổi; phiên; khoảng thời gian dành cho hoạt động",
+        "def_en": "a period of time spent doing a particular activity"
+      },
+      "phrase": {
+        "en": "a training session",
+        "vi": "một buổi đào tạo"
+      },
+      "examples": [
+        {
+          "en": "We have a speaking session every Friday.",
+          "vi": "Chúng tôi có một buổi luyện nói vào mỗi thứ Sáu."
+        },
+        {
+          "en": "The first session will introduce the main ideas.",
+          "vi": "Buổi đầu tiên sẽ giới thiệu những ý tưởng chính."
+        }
+      ],
+      "distractors": [
+        "holiday",
+        "journey",
+        "breakfast"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "session",
+      "topics": [
+        "p5-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-settle",
+      "word": "settle",
+      "pos": "v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-21",
+      "sense": {
+        "vi": "giải quyết; ổn định; định cư",
+        "def_en": "to reach an agreement or make a situation calm, or to move to a place to live"
+      },
+      "phrase": {
+        "en": "settle a disagreement",
+        "vi": "giải quyết bất đồng"
+      },
+      "examples": [
+        {
+          "en": "They met to settle the disagreement peacefully.",
+          "vi": "Họ gặp nhau để giải quyết bất đồng một cách hòa bình."
+        },
+        {
+          "en": "After several years abroad, she decided to settle in the city.",
+          "vi": "Sau vài năm ở nước ngoài, cô quyết định định cư tại thành phố."
+        }
+      ],
+      "distractors": [
+        "create",
+        "increase",
+        "complicate"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "settle",
+      "topics": [
+        "p5-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shade",
+      "word": "shade",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-21",
+      "sense": {
+        "vi": "bóng râm; sắc thái; chụp đèn",
+        "def_en": "an area where direct sunlight is blocked, or a particular form of a colour"
+      },
+      "phrase": {
+        "en": "sit in the shade",
+        "vi": "ngồi trong bóng râm"
+      },
+      "examples": [
+        {
+          "en": "We stopped to rest in the shade of a tree.",
+          "vi": "Chúng tôi dừng lại nghỉ dưới bóng râm của một cái cây."
+        },
+        {
+          "en": "This shade of blue is popular for bedrooms.",
+          "vi": "Sắc xanh này được ưa chuộng cho phòng ngủ."
+        }
+      ],
+      "distractors": [
+        "sunlight",
+        "noise",
+        "shape"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "shade",
+      "topics": [
+        "p5-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shadow",
+      "word": "shadow",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-21",
+      "sense": {
+        "vi": "cái bóng; bóng tối",
+        "def_en": "a dark shape made when something blocks light"
+      },
+      "phrase": {
+        "en": "a long shadow",
+        "vi": "một cái bóng dài"
+      },
+      "examples": [
+        {
+          "en": "The tree cast a long shadow across the path.",
+          "vi": "Cái cây đổ một chiếc bóng dài ngang lối đi."
+        },
+        {
+          "en": "Her shadow moved across the wall.",
+          "vi": "Cái bóng của cô ấy di chuyển trên bức tường."
+        }
+      ],
+      "distractors": [
+        "reflection",
+        "surface",
+        "brightness"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "shadow",
+      "topics": [
+        "p5-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shallow",
+      "word": "shallow",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-21",
+      "sense": {
+        "vi": "nông; không sâu; hời hợt",
+        "def_en": "not deep, or lacking serious thought or detail"
+      },
+      "phrase": {
+        "en": "shallow water",
+        "vi": "nước nông"
+      },
+      "examples": [
+        {
+          "en": "The water is shallow near the shore.",
+          "vi": "Nước gần bờ khá nông."
+        },
+        {
+          "en": "The article gives only a shallow explanation of the issue.",
+          "vi": "Bài viết chỉ đưa ra lời giải thích hời hợt về vấn đề."
+        }
+      ],
+      "distractors": [
+        "deep",
+        "detailed",
+        "serious"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "shallow",
+      "topics": [
+        "p5-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-shelter",
+      "word": "shelter",
+      "pos": "n./v.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-21",
+      "sense": {
+        "vi": "nơi trú ẩn; chỗ che chở",
+        "def_en": "a place that protects people or animals from bad weather or danger"
+      },
+      "phrase": {
+        "en": "a temporary shelter",
+        "vi": "nơi trú ẩn tạm thời"
+      },
+      "examples": [
+        {
+          "en": "The community built a shelter for families in need.",
+          "vi": "Cộng đồng xây dựng nơi trú ẩn cho những gia đình cần giúp đỡ."
+        },
+        {
+          "en": "The hikers found shelter from the rain under a rocky ledge.",
+          "vi": "Những người đi bộ đường dài tìm được chỗ trú mưa dưới một mỏm đá."
+        },
+        {
+          "en": "The trees sheltered us from the rain.",
+          "vi": "Những cái cây che mưa cho chúng tôi."
+        }
+      ],
+      "distractors": [
+        "exposure",
+        "entrance",
+        "office"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "shelter",
+      "topics": [
+        "p5-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-significant",
+      "word": "significant",
+      "pos": "adj.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-21",
+      "sense": {
+        "vi": "quan trọng; đáng kể",
+        "def_en": "important or large enough to be noticed or have an effect"
+      },
+      "phrase": {
+        "en": "a significant change",
+        "vi": "một thay đổi đáng kể"
+      },
+      "examples": [
+        {
+          "en": "There has been a significant improvement in the service.",
+          "vi": "Dịch vụ đã có sự cải thiện đáng kể."
+        },
+        {
+          "en": "The study made a significant contribution to the field.",
+          "vi": "Nghiên cứu đã đóng góp đáng kể cho lĩnh vực này."
+        }
+      ],
+      "distractors": [
+        "minor",
+        "ordinary",
+        "unimportant"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "significant",
+      "topics": [
+        "p5-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-significantly",
+      "word": "significantly",
+      "pos": "adv.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-21",
+      "sense": {
+        "vi": "một cách đáng kể",
+        "def_en": "in a way that is large enough to be important or noticeable"
+      },
+      "phrase": {
+        "en": "increase significantly",
+        "vi": "tăng đáng kể"
+      },
+      "examples": [
+        {
+          "en": "The number of visitors increased significantly this year.",
+          "vi": "Số lượng khách tham quan tăng đáng kể trong năm nay."
+        },
+        {
+          "en": "The new method significantly reduces the time needed.",
+          "vi": "Phương pháp mới giảm đáng kể thời gian cần thiết."
+        }
+      ],
+      "distractors": [
+        "slightly",
+        "rarely",
+        "briefly"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "significantly",
+      "topics": [
+        "p5-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-silence",
+      "word": "silence",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-21",
+      "sense": {
+        "vi": "sự im lặng; yên lặng",
+        "def_en": "the absence of sound or speech"
+      },
+      "phrase": {
+        "en": "break the silence",
+        "vi": "phá vỡ sự im lặng"
+      },
+      "examples": [
+        {
+          "en": "After a moment of silence, the meeting began.",
+          "vi": "Sau một phút im lặng, cuộc họp bắt đầu."
+        },
+        {
+          "en": "She enjoyed the silence of the early morning.",
+          "vi": "Cô ấy thích sự yên tĩnh của buổi sáng sớm."
+        }
+      ],
+      "distractors": [
+        "noise",
+        "conversation",
+        "music"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "silence",
+      "topics": [
+        "p5-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-silk",
+      "word": "silk",
+      "pos": "n.",
+      "level": "B2",
+      "dot": 5,
+      "pack": "p5-21",
+      "sense": {
+        "vi": "lụa; bằng lụa",
+        "def_en": "a fine, soft material made from threads produced by silkworms"
+      },
+      "phrase": {
+        "en": "a silk scarf",
+        "vi": "một chiếc khăn lụa"
+      },
+      "examples": [
+        {
+          "en": "She wore a beautiful silk scarf.",
+          "vi": "Cô ấy quàng một chiếc khăn lụa đẹp."
+        },
+        {
+          "en": "Silk is often used to make light clothing.",
+          "vi": "Lụa thường được dùng để may quần áo nhẹ."
+        }
+      ],
+      "distractors": [
+        "wool",
+        "rubber",
+        "leather"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "silk",
+      "topics": [
+        "p5-21"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

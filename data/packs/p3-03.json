@@ -1,0 +1,270 @@
+{
+  "pack": {
+    "id": "p3-03",
+    "dot": 3,
+    "title_vi": "Đồ dùng nhỏ",
+    "words": [
+      "w-garden",
+      "w-key",
+      "w-bag",
+      "w-box",
+      "w-paper",
+      "w-pen"
+    ],
+    "title_en": "Small things",
+    "theme": {
+      "h": 260,
+      "e": "🔑"
+    }
+  },
+  "words": [
+    {
+      "id": "w-garden",
+      "word": "garden",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-03",
+      "sense": {
+        "vi": "khu vườn",
+        "def_en": "a place outside a house with grass and flowers"
+      },
+      "phrase": {
+        "en": "in the garden",
+        "vi": "trong vườn"
+      },
+      "examples": [
+        {
+          "en": "The children are in the garden.",
+          "vi": "Bọn trẻ ở trong vườn."
+        },
+        {
+          "en": "We have a small garden.",
+          "vi": "Chúng tôi có một khu vườn nhỏ."
+        }
+      ],
+      "distractors": [
+        "park",
+        "field",
+        "yard"
+      ],
+      "status": "draft",
+      "icon": "🌷",
+      "normalized_word": "garden",
+      "topics": [
+        "p3-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-key",
+      "word": "key",
+      "pos": "n./adj./v.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-03",
+      "sense": {
+        "vi": "chìa khoá",
+        "def_en": "a small metal thing for opening a door"
+      },
+      "phrase": {
+        "en": "the door key",
+        "vi": "chìa khoá cửa"
+      },
+      "examples": [
+        {
+          "en": "I have the key.",
+          "vi": "Tôi có chìa khoá."
+        },
+        {
+          "en": "Where is my key?",
+          "vi": "Chìa khoá của tôi đâu?"
+        },
+        {
+          "en": "Please key your details into the form.",
+          "vi": "Vui lòng nhập thông tin của bạn vào biểu mẫu."
+        },
+        {
+          "en": "Trust is a key part of a good friendship.",
+          "vi": "Sự tin tưởng là một phần then chốt của tình bạn tốt."
+        }
+      ],
+      "distractors": [
+        "lock",
+        "code",
+        "password"
+      ],
+      "status": "draft",
+      "icon": "🔑",
+      "normalized_word": "key",
+      "topics": [
+        "p3-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-bag",
+      "word": "bag",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-03",
+      "sense": {
+        "vi": "cái túi; cái cặp",
+        "def_en": "a container you carry with you"
+      },
+      "phrase": {
+        "en": "my bag",
+        "vi": "cái túi của tôi"
+      },
+      "examples": [
+        {
+          "en": "My bag is red.",
+          "vi": "Cái túi của tôi màu đỏ."
+        },
+        {
+          "en": "I have a book in my bag.",
+          "vi": "Tôi có một quyển sách trong túi."
+        }
+      ],
+      "distractors": [
+        "backpack",
+        "suitcase",
+        "box"
+      ],
+      "status": "draft",
+      "icon": "👜",
+      "normalized_word": "bag",
+      "topics": [
+        "p3-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-box",
+      "word": "box",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-03",
+      "sense": {
+        "vi": "cái hộp",
+        "def_en": "a container with flat sides, used for keeping or carrying things"
+      },
+      "phrase": {
+        "en": "a box",
+        "vi": "một cái hộp"
+      },
+      "examples": [
+        {
+          "en": "The box is on the floor.",
+          "vi": "Cái hộp ở trên sàn."
+        },
+        {
+          "en": "There are five eggs in the box.",
+          "vi": "Có năm quả trứng trong hộp."
+        }
+      ],
+      "distractors": [
+        "container",
+        "case",
+        "bag"
+      ],
+      "status": "draft",
+      "icon": "📦",
+      "normalized_word": "box",
+      "topics": [
+        "p3-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-paper",
+      "word": "paper",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-03",
+      "sense": {
+        "vi": "giấy; tờ giấy",
+        "def_en": "thin flat material for writing on"
+      },
+      "phrase": {
+        "en": "a piece of paper",
+        "vi": "một tờ giấy"
+      },
+      "examples": [
+        {
+          "en": "I write on paper.",
+          "vi": "Tôi viết lên giấy."
+        },
+        {
+          "en": "Give me a piece of paper, please.",
+          "vi": "Làm ơn đưa tôi một tờ giấy."
+        }
+      ],
+      "distractors": [
+        "card",
+        "document",
+        "notebook"
+      ],
+      "status": "draft",
+      "icon": "📄",
+      "normalized_word": "paper",
+      "topics": [
+        "p3-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-pen",
+      "word": "pen",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 3,
+      "pack": "p3-03",
+      "sense": {
+        "vi": "cây bút",
+        "def_en": "a thing you write with, with ink"
+      },
+      "phrase": {
+        "en": "a blue pen",
+        "vi": "một cây bút xanh"
+      },
+      "examples": [
+        {
+          "en": "I have a blue pen.",
+          "vi": "Tôi có một cây bút xanh."
+        },
+        {
+          "en": "Can I use your pen?",
+          "vi": "Tôi dùng bút của bạn được không?"
+        }
+      ],
+      "distractors": [
+        "pencil",
+        "marker",
+        "crayon"
+      ],
+      "status": "draft",
+      "icon": "🖊️",
+      "normalized_word": "pen",
+      "topics": [
+        "p3-03"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

@@ -1,0 +1,467 @@
+{
+  "pack": {
+    "id": "p2-06",
+    "dot": 2,
+    "title_vi": "Mọi người quanh tôi",
+    "words": [
+      "w-husband",
+      "w-wife",
+      "w-baby",
+      "w-child",
+      "w-boy",
+      "w-girl",
+      "w-man",
+      "w-woman",
+      "w-friend",
+      "w-people",
+      "w-person"
+    ],
+    "title_en": "People around me",
+    "theme": {
+      "h": 15,
+      "e": "🧑‍🤝‍🧑"
+    }
+  },
+  "words": [
+    {
+      "id": "w-husband",
+      "word": "husband",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-06",
+      "sense": {
+        "vi": "chồng",
+        "def_en": "the man a woman is married to"
+      },
+      "phrase": {
+        "en": "her husband",
+        "vi": "chồng cô ấy"
+      },
+      "examples": [
+        {
+          "en": "Her husband is a doctor.",
+          "vi": "Chồng cô ấy là bác sĩ."
+        },
+        {
+          "en": "My husband cooks dinner.",
+          "vi": "Chồng tôi nấu bữa tối."
+        }
+      ],
+      "distractors": [
+        "baby",
+        "child",
+        "hour"
+      ],
+      "status": "draft",
+      "icon": "🤵",
+      "normalized_word": "husband",
+      "topics": [
+        "p2-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-wife",
+      "word": "wife",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-06",
+      "sense": {
+        "vi": "vợ",
+        "def_en": "the woman a man is married to"
+      },
+      "phrase": {
+        "en": "his wife",
+        "vi": "vợ anh ấy"
+      },
+      "examples": [
+        {
+          "en": "His wife works in a hotel.",
+          "vi": "Vợ anh ấy làm việc ở khách sạn."
+        },
+        {
+          "en": "My wife is at home.",
+          "vi": "Vợ tôi ở nhà."
+        }
+      ],
+      "distractors": [
+        "baby",
+        "child",
+        "hair"
+      ],
+      "status": "draft",
+      "icon": "👰",
+      "normalized_word": "wife",
+      "topics": [
+        "p2-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-baby",
+      "word": "baby",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-06",
+      "sense": {
+        "vi": "em bé",
+        "def_en": "a very young child"
+      },
+      "phrase": {
+        "en": "a new baby",
+        "vi": "một em bé mới sinh"
+      },
+      "examples": [
+        {
+          "en": "The baby sleeps all day.",
+          "vi": "Em bé ngủ cả ngày."
+        },
+        {
+          "en": "They have a new baby.",
+          "vi": "Họ vừa có em bé."
+        }
+      ],
+      "distractors": [
+        "husband",
+        "wife",
+        "time"
+      ],
+      "status": "draft",
+      "icon": "👶",
+      "normalized_word": "baby",
+      "topics": [
+        "p2-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-child",
+      "word": "child",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-06",
+      "sense": {
+        "vi": "đứa trẻ; con",
+        "def_en": "a young person; a son or daughter"
+      },
+      "phrase": {
+        "en": "a child",
+        "vi": "một đứa trẻ"
+      },
+      "examples": [
+        {
+          "en": "The child is five years old.",
+          "vi": "Đứa trẻ đó năm tuổi."
+        },
+        {
+          "en": "They have one child.",
+          "vi": "Họ có một đứa con."
+        }
+      ],
+      "distractors": [
+        "husband",
+        "wife",
+        "bed"
+      ],
+      "status": "draft",
+      "icon": "🧒",
+      "normalized_word": "child",
+      "topics": [
+        "p2-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-boy",
+      "word": "boy",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-06",
+      "sense": {
+        "vi": "bé trai; cậu bé",
+        "def_en": "a young male person"
+      },
+      "phrase": {
+        "en": "a boy",
+        "vi": "một cậu bé"
+      },
+      "examples": [
+        {
+          "en": "The boy is in the garden.",
+          "vi": "Cậu bé ở trong vườn."
+        },
+        {
+          "en": "That boy is my son.",
+          "vi": "Cậu bé đó là con trai tôi."
+        }
+      ],
+      "distractors": [
+        "husband",
+        "wife",
+        "dad"
+      ],
+      "status": "draft",
+      "icon": "👦",
+      "normalized_word": "boy",
+      "topics": [
+        "p2-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-girl",
+      "word": "girl",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-06",
+      "sense": {
+        "vi": "bé gái; cô bé",
+        "def_en": "a young female person"
+      },
+      "phrase": {
+        "en": "a girl",
+        "vi": "một cô bé"
+      },
+      "examples": [
+        {
+          "en": "The girl has a red bag.",
+          "vi": "Cô bé có một cái túi đỏ."
+        },
+        {
+          "en": "That girl is my daughter.",
+          "vi": "Cô bé đó là con gái tôi."
+        }
+      ],
+      "distractors": [
+        "husband",
+        "wife",
+        "doctor"
+      ],
+      "status": "draft",
+      "icon": "👧",
+      "normalized_word": "girl",
+      "topics": [
+        "p2-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-man",
+      "word": "man",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-06",
+      "sense": {
+        "vi": "người đàn ông",
+        "def_en": "an adult male person"
+      },
+      "phrase": {
+        "en": "a tall man",
+        "vi": "một người đàn ông cao"
+      },
+      "examples": [
+        {
+          "en": "The man is my father.",
+          "vi": "Người đàn ông đó là bố tôi."
+        },
+        {
+          "en": "That man works here.",
+          "vi": "Người đàn ông đó làm việc ở đây."
+        }
+      ],
+      "distractors": [
+        "husband",
+        "wife",
+        "water"
+      ],
+      "status": "draft",
+      "icon": "👨",
+      "normalized_word": "man",
+      "topics": [
+        "p2-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-woman",
+      "word": "woman",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-06",
+      "sense": {
+        "vi": "người phụ nữ",
+        "def_en": "an adult female person"
+      },
+      "phrase": {
+        "en": "a young woman",
+        "vi": "một phụ nữ trẻ"
+      },
+      "examples": [
+        {
+          "en": "The woman is my mother.",
+          "vi": "Người phụ nữ đó là mẹ tôi."
+        },
+        {
+          "en": "A woman is at the door.",
+          "vi": "Có một người phụ nữ ở cửa."
+        }
+      ],
+      "distractors": [
+        "husband",
+        "wife",
+        "parent"
+      ],
+      "status": "draft",
+      "icon": "👩",
+      "normalized_word": "woman",
+      "topics": [
+        "p2-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-friend",
+      "word": "friend",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-06",
+      "sense": {
+        "vi": "bạn; bạn bè",
+        "def_en": "a person you know and like"
+      },
+      "phrase": {
+        "en": "my friend",
+        "vi": "bạn tôi"
+      },
+      "examples": [
+        {
+          "en": "My friend lives near here.",
+          "vi": "Bạn tôi sống gần đây."
+        },
+        {
+          "en": "I meet my friends on Sunday.",
+          "vi": "Tôi gặp bạn bè vào Chủ nhật."
+        }
+      ],
+      "distractors": [
+        "husband",
+        "wife",
+        "home"
+      ],
+      "status": "draft",
+      "icon": "🤝",
+      "normalized_word": "friend",
+      "topics": [
+        "p2-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-people",
+      "word": "people",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-06",
+      "sense": {
+        "vi": "mọi người; người ta",
+        "def_en": "human beings in general or considered as a group"
+      },
+      "phrase": {
+        "en": "many people",
+        "vi": "nhiều người"
+      },
+      "examples": [
+        {
+          "en": "There are many people in the park.",
+          "vi": "Có nhiều người trong công viên."
+        },
+        {
+          "en": "People like music.",
+          "vi": "Mọi người thích âm nhạc."
+        }
+      ],
+      "distractors": [
+        "husband",
+        "wife",
+        "father"
+      ],
+      "status": "draft",
+      "icon": "👥",
+      "normalized_word": "people",
+      "topics": [
+        "p2-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-person",
+      "word": "person",
+      "pos": "n.",
+      "level": "A1",
+      "dot": 2,
+      "pack": "p2-06",
+      "sense": {
+        "vi": "một người",
+        "def_en": "a human being"
+      },
+      "phrase": {
+        "en": "a nice person",
+        "vi": "một người tốt"
+      },
+      "examples": [
+        {
+          "en": "He is a nice person.",
+          "vi": "Anh ấy là một người tốt."
+        },
+        {
+          "en": "Every person has a name.",
+          "vi": "Mỗi người đều có một cái tên."
+        }
+      ],
+      "distractors": [
+        "husband",
+        "wife",
+        "wall"
+      ],
+      "status": "draft",
+      "icon": "🧍",
+      "normalized_word": "person",
+      "topics": [
+        "p2-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

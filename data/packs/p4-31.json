@@ -1,0 +1,856 @@
+{
+  "pack": {
+    "id": "p4-31",
+    "dot": 4,
+    "title_vi": "Kỹ năng, ý tưởng và mô tả",
+    "title_en": "Skills, ideas & descriptions",
+    "words": [
+      "w-technical",
+      "w-technique",
+      "w-tend",
+      "w-tent",
+      "w-theirs",
+      "w-theme",
+      "w-theory",
+      "w-therefore",
+      "w-though",
+      "w-throat",
+      "w-throughout",
+      "w-tight",
+      "w-till",
+      "w-tin",
+      "w-tiny",
+      "w-toe",
+      "w-tongue",
+      "w-total",
+      "w-totally",
+      "w-trade"
+    ],
+    "theme": {
+      "h": 210,
+      "e": "📗"
+    }
+  },
+  "words": [
+    {
+      "id": "w-technical",
+      "word": "technical",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-31",
+      "sense": {
+        "vi": "thuộc về kỹ thuật; đòi hỏi kiến thức chuyên môn",
+        "def_en": "relating to a particular subject, skill, or type of work that needs special knowledge"
+      },
+      "phrase": {
+        "en": "technical support",
+        "vi": "hỗ trợ kỹ thuật"
+      },
+      "examples": [
+        {
+          "en": "Contact technical support if the app does not open.",
+          "vi": "Hãy liên hệ bộ phận hỗ trợ kỹ thuật nếu ứng dụng không mở được."
+        },
+        {
+          "en": "The report contains some technical information about the system.",
+          "vi": "Báo cáo chứa một số thông tin kỹ thuật về hệ thống."
+        }
+      ],
+      "distractors": [
+        "emotional",
+        "personal",
+        "natural"
+      ],
+      "status": "draft",
+      "icon": "🛠️",
+      "normalized_word": "technical",
+      "topics": [
+        "p4-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-technique",
+      "word": "technique",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-31",
+      "sense": {
+        "vi": "kỹ thuật; phương pháp thực hiện một việc",
+        "def_en": "a particular way of doing something, especially one that needs skill"
+      },
+      "phrase": {
+        "en": "a useful technique",
+        "vi": "một kỹ thuật hữu ích"
+      },
+      "examples": [
+        {
+          "en": "The teacher showed us a technique for remembering new words.",
+          "vi": "Giáo viên chỉ cho chúng tôi một kỹ thuật ghi nhớ từ mới."
+        },
+        {
+          "en": "Good breathing technique is important when you swim.",
+          "vi": "Kỹ thuật thở tốt rất quan trọng khi bạn bơi."
+        }
+      ],
+      "distractors": [
+        "equipment",
+        "result",
+        "opinion"
+      ],
+      "status": "draft",
+      "icon": "🎯",
+      "normalized_word": "technique",
+      "topics": [
+        "p4-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tend",
+      "word": "tend",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-31",
+      "sense": {
+        "vi": "có xu hướng; thường có thói quen làm gì",
+        "def_en": "to be likely to behave or happen in a particular way"
+      },
+      "phrase": {
+        "en": "tend to forget",
+        "vi": "có xu hướng quên"
+      },
+      "examples": [
+        {
+          "en": "I tend to study better in the morning.",
+          "vi": "Tôi thường học tốt hơn vào buổi sáng."
+        },
+        {
+          "en": "People tend to check their phones when they have a free moment.",
+          "vi": "Mọi người thường có xu hướng kiểm tra điện thoại khi có chút thời gian rảnh."
+        }
+      ],
+      "distractors": [
+        "decide",
+        "refuse",
+        "promise"
+      ],
+      "status": "draft",
+      "icon": "📈",
+      "normalized_word": "tend",
+      "topics": [
+        "p4-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tent",
+      "word": "tent",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-31",
+      "sense": {
+        "vi": "lều",
+        "def_en": "a shelter made of cloth that people use when camping"
+      },
+      "phrase": {
+        "en": "put up a tent",
+        "vi": "dựng lều"
+      },
+      "examples": [
+        {
+          "en": "We put up a tent near the lake.",
+          "vi": "Chúng tôi dựng lều gần hồ."
+        },
+        {
+          "en": "The tent was large enough for four people.",
+          "vi": "Chiếc lều đủ rộng cho bốn người."
+        }
+      ],
+      "distractors": [
+        "cabin",
+        "bridge",
+        "fence"
+      ],
+      "status": "draft",
+      "icon": "⛺",
+      "normalized_word": "tent",
+      "topics": [
+        "p4-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-theirs",
+      "word": "theirs",
+      "pos": "pron.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-31",
+      "sense": {
+        "vi": "của họ; thuộc về họ",
+        "def_en": "used to refer to something that belongs to them"
+      },
+      "phrase": {
+        "en": "a friend of theirs",
+        "vi": "một người bạn của họ"
+      },
+      "examples": [
+        {
+          "en": "That blue bicycle is theirs.",
+          "vi": "Chiếc xe đạp màu xanh đó là của họ."
+        },
+        {
+          "en": "Our seats are near the front, and theirs are at the back.",
+          "vi": "Chỗ ngồi của chúng tôi ở gần phía trước, còn chỗ của họ ở phía sau."
+        }
+      ],
+      "distractors": [
+        "ours",
+        "yours",
+        "mine"
+      ],
+      "status": "draft",
+      "icon": "👥",
+      "normalized_word": "theirs",
+      "topics": [
+        "p4-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-theme",
+      "word": "theme",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-31",
+      "sense": {
+        "vi": "chủ đề; đề tài chính",
+        "def_en": "the main subject or idea of a piece of writing, a discussion, or an event"
+      },
+      "phrase": {
+        "en": "the main theme",
+        "vi": "chủ đề chính"
+      },
+      "examples": [
+        {
+          "en": "The main theme of the talk was learning through practice.",
+          "vi": "Chủ đề chính của buổi nói chuyện là học thông qua thực hành."
+        },
+        {
+          "en": "Each room in the exhibition has a different theme.",
+          "vi": "Mỗi phòng trong triển lãm có một chủ đề khác nhau."
+        }
+      ],
+      "distractors": [
+        "detail",
+        "schedule",
+        "method"
+      ],
+      "status": "draft",
+      "icon": "💡",
+      "normalized_word": "theme",
+      "topics": [
+        "p4-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-theory",
+      "word": "theory",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-31",
+      "sense": {
+        "vi": "lý thuyết; giả thuyết giải thích điều gì",
+        "def_en": "an idea or set of ideas that explains how or why something happens"
+      },
+      "phrase": {
+        "en": "in theory",
+        "vi": "về mặt lý thuyết"
+      },
+      "examples": [
+        {
+          "en": "In theory, the plan should save us time.",
+          "vi": "Về mặt lý thuyết, kế hoạch này sẽ giúp chúng ta tiết kiệm thời gian."
+        },
+        {
+          "en": "We discussed a scientific theory in class.",
+          "vi": "Chúng tôi thảo luận một lý thuyết khoa học trong lớp."
+        }
+      ],
+      "distractors": [
+        "practice",
+        "example",
+        "result"
+      ],
+      "status": "draft",
+      "icon": "📚",
+      "normalized_word": "theory",
+      "topics": [
+        "p4-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-therefore",
+      "word": "therefore",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-31",
+      "sense": {
+        "vi": "vì vậy; do đó",
+        "def_en": "for that reason; as a result of something"
+      },
+      "phrase": {
+        "en": "and therefore",
+        "vi": "và vì vậy"
+      },
+      "examples": [
+        {
+          "en": "The road was closed; therefore, we took another route.",
+          "vi": "Con đường bị đóng nên chúng tôi đã đi tuyến khác."
+        },
+        {
+          "en": "She had prepared carefully and therefore felt confident.",
+          "vi": "Cô ấy đã chuẩn bị kỹ lưỡng nên cảm thấy tự tin."
+        }
+      ],
+      "distractors": [
+        "however",
+        "instead",
+        "meanwhile"
+      ],
+      "status": "draft",
+      "icon": "➡️",
+      "normalized_word": "therefore",
+      "topics": [
+        "p4-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-though",
+      "word": "though",
+      "pos": "conj./adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-31",
+      "sense": {
+        "vi": "mặc dù; dù rằng",
+        "def_en": "used to introduce an idea that contrasts with what has just been said"
+      },
+      "phrase": {
+        "en": "even though",
+        "vi": "mặc dù"
+      },
+      "examples": [
+        {
+          "en": "Though it was raining, the match continued.",
+          "vi": "Mặc dù trời mưa, trận đấu vẫn tiếp tục."
+        },
+        {
+          "en": "The task was difficult, though everyone tried their best.",
+          "vi": "Nhiệm vụ rất khó, mặc dù mọi người đều cố gắng hết sức."
+        },
+        {
+          "en": "I enjoyed the film. It was rather long, though.",
+          "vi": "Tôi thích bộ phim. Tuy nhiên, phim hơi dài."
+        }
+      ],
+      "distractors": [
+        "because",
+        "unless",
+        "before"
+      ],
+      "status": "draft",
+      "icon": "🌦️",
+      "normalized_word": "though",
+      "topics": [
+        "p4-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-throat",
+      "word": "throat",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-31",
+      "sense": {
+        "vi": "cổ họng",
+        "def_en": "the passage inside the neck through which food and air pass"
+      },
+      "phrase": {
+        "en": "a sore throat",
+        "vi": "đau họng"
+      },
+      "examples": [
+        {
+          "en": "My throat feels dry after speaking for a long time.",
+          "vi": "Cổ họng tôi cảm thấy khô sau khi nói chuyện lâu."
+        },
+        {
+          "en": "Drink some water if your throat feels uncomfortable.",
+          "vi": "Hãy uống chút nước nếu cổ họng bạn cảm thấy khó chịu."
+        }
+      ],
+      "distractors": [
+        "shoulder",
+        "stomach",
+        "finger"
+      ],
+      "status": "draft",
+      "icon": "🩺",
+      "normalized_word": "throat",
+      "topics": [
+        "p4-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-throughout",
+      "word": "throughout",
+      "pos": "prep./adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-31",
+      "sense": {
+        "vi": "trong suốt; khắp toàn bộ một khoảng thời gian hoặc địa điểm",
+        "def_en": "during all of a period of time or in every part of a place"
+      },
+      "phrase": {
+        "en": "throughout the year",
+        "vi": "suốt cả năm"
+      },
+      "examples": [
+        {
+          "en": "The library stays busy throughout the year.",
+          "vi": "Thư viện luôn đông đúc suốt cả năm."
+        },
+        {
+          "en": "There are small parks throughout the city.",
+          "vi": "Có những công viên nhỏ khắp thành phố."
+        },
+        {
+          "en": "The exhibition is open throughout.",
+          "vi": "Triển lãm mở cửa ở tất cả các khu vực."
+        }
+      ],
+      "distractors": [
+        "beyond",
+        "between",
+        "outside"
+      ],
+      "status": "draft",
+      "icon": "🗺️",
+      "normalized_word": "throughout",
+      "topics": [
+        "p4-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tight",
+      "word": "tight",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-31",
+      "sense": {
+        "vi": "chật; chặt; được buộc hoặc đóng rất chắc",
+        "def_en": "fixed firmly, or fitting very closely"
+      },
+      "phrase": {
+        "en": "a tight schedule",
+        "vi": "lịch trình kín"
+      },
+      "examples": [
+        {
+          "en": "We have a tight schedule, so we should leave now.",
+          "vi": "Chúng ta có lịch trình khá kín nên nên đi ngay."
+        },
+        {
+          "en": "This lid is too tight for me to open.",
+          "vi": "Nắp này quá chặt nên tôi không mở được."
+        }
+      ],
+      "distractors": [
+        "loose",
+        "wide",
+        "gentle"
+      ],
+      "status": "draft",
+      "icon": "🔒",
+      "normalized_word": "tight",
+      "topics": [
+        "p4-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-till",
+      "word": "till",
+      "pos": "conj./prep.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-31",
+      "sense": {
+        "vi": "cho đến; đến một thời điểm",
+        "def_en": "until a particular time"
+      },
+      "phrase": {
+        "en": "from Monday till Friday",
+        "vi": "từ thứ Hai đến thứ Sáu"
+      },
+      "examples": [
+        {
+          "en": "The shop is open till nine tonight.",
+          "vi": "Cửa hàng mở cửa đến chín giờ tối nay."
+        },
+        {
+          "en": "We waited till the rain stopped.",
+          "vi": "Chúng tôi đợi cho đến khi mưa tạnh."
+        },
+        {
+          "en": "Wait here till I come back.",
+          "vi": "Hãy đợi ở đây cho đến khi tôi quay lại."
+        }
+      ],
+      "distractors": [
+        "since",
+        "during",
+        "across"
+      ],
+      "status": "draft",
+      "icon": "🕘",
+      "normalized_word": "till",
+      "topics": [
+        "p4-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tin",
+      "word": "tin",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-31",
+      "sense": {
+        "vi": "thiếc; hộp kim loại",
+        "def_en": "a light metal, or a closed metal container used for food"
+      },
+      "phrase": {
+        "en": "a tin of biscuits",
+        "vi": "một hộp bánh quy"
+      },
+      "examples": [
+        {
+          "en": "She opened a tin of soup for lunch.",
+          "vi": "Cô ấy mở một hộp súp cho bữa trưa."
+        },
+        {
+          "en": "The old roof was made of tin.",
+          "vi": "Mái nhà cũ được làm bằng thiếc."
+        }
+      ],
+      "distractors": [
+        "glass",
+        "paper",
+        "cotton"
+      ],
+      "status": "draft",
+      "icon": "🥫",
+      "normalized_word": "tin",
+      "topics": [
+        "p4-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tiny",
+      "word": "tiny",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-31",
+      "sense": {
+        "vi": "rất nhỏ; bé xíu",
+        "def_en": "extremely small"
+      },
+      "phrase": {
+        "en": "a tiny amount",
+        "vi": "một lượng rất nhỏ"
+      },
+      "examples": [
+        {
+          "en": "Only a tiny amount of salt is needed.",
+          "vi": "Chỉ cần một lượng muối rất nhỏ."
+        },
+        {
+          "en": "A tiny bird was sitting on the garden wall.",
+          "vi": "Một chú chim nhỏ xíu đang đậu trên bức tường vườn."
+        }
+      ],
+      "distractors": [
+        "huge",
+        "heavy",
+        "empty"
+      ],
+      "status": "draft",
+      "icon": "🐦",
+      "normalized_word": "tiny",
+      "topics": [
+        "p4-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-toe",
+      "word": "toe",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-31",
+      "sense": {
+        "vi": "ngón chân",
+        "def_en": "one of the five small parts at the end of your foot"
+      },
+      "phrase": {
+        "en": "big toe",
+        "vi": "ngón chân cái"
+      },
+      "examples": [
+        {
+          "en": "I hurt my toe while playing football.",
+          "vi": "Tôi bị đau ngón chân khi chơi bóng đá."
+        },
+        {
+          "en": "He wore shoes that were too small for his toes.",
+          "vi": "Anh ấy đi đôi giày quá chật so với các ngón chân."
+        }
+      ],
+      "distractors": [
+        "thumb",
+        "heel",
+        "knee"
+      ],
+      "status": "draft",
+      "icon": "🦶",
+      "normalized_word": "toe",
+      "topics": [
+        "p4-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-tongue",
+      "word": "tongue",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-31",
+      "sense": {
+        "vi": "lưỡi; cơ quan trong miệng dùng để nếm và nói",
+        "def_en": "the soft part inside your mouth that you use for tasting and speaking"
+      },
+      "phrase": {
+        "en": "mother tongue",
+        "vi": "tiếng mẹ đẻ"
+      },
+      "examples": [
+        {
+          "en": "Vietnamese is her mother tongue.",
+          "vi": "Tiếng Việt là tiếng mẹ đẻ của cô ấy."
+        },
+        {
+          "en": "The doctor asked me to open my mouth and show my tongue.",
+          "vi": "Bác sĩ yêu cầu tôi mở miệng và đưa lưỡi ra."
+        }
+      ],
+      "distractors": [
+        "tooth",
+        "lip",
+        "cheek"
+      ],
+      "status": "draft",
+      "icon": "👅",
+      "normalized_word": "tongue",
+      "topics": [
+        "p4-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-total",
+      "word": "total",
+      "pos": "adj./n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-31",
+      "sense": {
+        "vi": "tổng cộng; toàn bộ",
+        "def_en": "including everything or everyone in a group"
+      },
+      "phrase": {
+        "en": "the total cost",
+        "vi": "tổng chi phí"
+      },
+      "examples": [
+        {
+          "en": "The total cost of the trip was lower than we expected.",
+          "vi": "Tổng chi phí chuyến đi thấp hơn chúng tôi dự kiến."
+        },
+        {
+          "en": "We spent a total of three hours on the project.",
+          "vi": "Chúng tôi đã dành tổng cộng ba giờ cho dự án."
+        },
+        {
+          "en": "The total came to fifty dollars.",
+          "vi": "Tổng cộng là năm mươi đô la."
+        }
+      ],
+      "distractors": [
+        "partial",
+        "single",
+        "average"
+      ],
+      "status": "draft",
+      "icon": "🧮",
+      "normalized_word": "total",
+      "topics": [
+        "p4-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-totally",
+      "word": "totally",
+      "pos": "adv.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-31",
+      "sense": {
+        "vi": "hoàn toàn; tuyệt đối",
+        "def_en": "completely; in every way"
+      },
+      "phrase": {
+        "en": "totally different",
+        "vi": "hoàn toàn khác"
+      },
+      "examples": [
+        {
+          "en": "The two plans are totally different.",
+          "vi": "Hai kế hoạch hoàn toàn khác nhau."
+        },
+        {
+          "en": "I totally agree with your suggestion.",
+          "vi": "Tôi hoàn toàn đồng ý với đề xuất của bạn."
+        }
+      ],
+      "distractors": [
+        "partly",
+        "rarely",
+        "slightly"
+      ],
+      "status": "draft",
+      "icon": "💯",
+      "normalized_word": "totally",
+      "topics": [
+        "p4-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-trade",
+      "word": "trade",
+      "pos": "n./v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-31",
+      "sense": {
+        "vi": "thương mại; hoạt động mua bán hàng hóa và dịch vụ",
+        "def_en": "the activity of buying, selling, or exchanging goods and services"
+      },
+      "phrase": {
+        "en": "international trade",
+        "vi": "thương mại quốc tế"
+      },
+      "examples": [
+        {
+          "en": "International trade connects businesses in different countries.",
+          "vi": "Thương mại quốc tế kết nối các doanh nghiệp ở những quốc gia khác nhau."
+        },
+        {
+          "en": "The city has a long history of trade with its neighbours.",
+          "vi": "Thành phố có lịch sử lâu đời về giao thương với các khu vực lân cận."
+        },
+        {
+          "en": "The two countries trade with each other.",
+          "vi": "Hai quốc gia buôn bán với nhau."
+        }
+      ],
+      "distractors": [
+        "tourism",
+        "transport",
+        "education"
+      ],
+      "status": "draft",
+      "icon": "🌐",
+      "normalized_word": "trade",
+      "topics": [
+        "p4-31"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}

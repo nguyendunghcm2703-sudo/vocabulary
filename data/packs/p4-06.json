@@ -1,0 +1,852 @@
+{
+  "pack": {
+    "id": "p4-06",
+    "dot": 4,
+    "title_vi": "Giao tiếp và suy luận",
+    "title_en": "Communication & reasoning",
+    "words": [
+      "w-childhood",
+      "w-claim",
+      "w-clause",
+      "w-click",
+      "w-client",
+      "w-cloth",
+      "w-clue",
+      "w-coal",
+      "w-coin",
+      "w-collection",
+      "w-coloured",
+      "w-combine",
+      "w-commercial",
+      "w-commit",
+      "w-communication",
+      "w-comparison",
+      "w-competitive",
+      "w-competitor",
+      "w-complaint",
+      "w-complex"
+    ],
+    "theme": {
+      "h": 260,
+      "e": "📘"
+    }
+  },
+  "words": [
+    {
+      "id": "w-childhood",
+      "word": "childhood",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-06",
+      "sense": {
+        "vi": "tuổi thơ",
+        "def_en": "the period of someone's life when they are a child"
+      },
+      "phrase": {
+        "en": "during childhood",
+        "vi": "trong thời thơ ấu"
+      },
+      "examples": [
+        {
+          "en": "I spent most of my childhood in the countryside.",
+          "vi": "Tôi trải qua phần lớn tuổi thơ ở vùng quê."
+        },
+        {
+          "en": "She has happy memories of her childhood.",
+          "vi": "Cô ấy có những ký ức đẹp về tuổi thơ."
+        }
+      ],
+      "distractors": [
+        "adulthood",
+        "education",
+        "future"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "childhood",
+      "topics": [
+        "p4-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-claim",
+      "word": "claim",
+      "pos": "v./n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-06",
+      "sense": {
+        "vi": "khẳng định; tuyên bố",
+        "def_en": "to say that something is true, often without giving proof"
+      },
+      "phrase": {
+        "en": "claim that",
+        "vi": "khẳng định rằng"
+      },
+      "examples": [
+        {
+          "en": "He claims that he can finish the work today.",
+          "vi": "Anh ấy khẳng định có thể hoàn thành công việc hôm nay."
+        },
+        {
+          "en": "The company claims its new service is faster.",
+          "vi": "Công ty tuyên bố dịch vụ mới của họ nhanh hơn."
+        },
+        {
+          "en": "She made a claim for the damaged luggage.",
+          "vi": "Cô ấy gửi yêu cầu bồi thường cho hành lý bị hư hỏng."
+        }
+      ],
+      "distractors": [
+        "deny",
+        "whisper",
+        "wonder"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "claim",
+      "topics": [
+        "p4-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-clause",
+      "word": "clause",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-06",
+      "sense": {
+        "vi": "mệnh đề; điều khoản",
+        "def_en": "a group of words that forms part of a sentence, or a section of a legal document"
+      },
+      "phrase": {
+        "en": "a contract clause",
+        "vi": "một điều khoản hợp đồng"
+      },
+      "examples": [
+        {
+          "en": "Please read this clause before signing the contract.",
+          "vi": "Vui lòng đọc điều khoản này trước khi ký hợp đồng."
+        },
+        {
+          "en": "The final clause explains when the agreement ends.",
+          "vi": "Điều khoản cuối giải thích khi nào thỏa thuận kết thúc."
+        }
+      ],
+      "distractors": [
+        "paragraph",
+        "chapter",
+        "headline"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "clause",
+      "topics": [
+        "p4-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-click",
+      "word": "click",
+      "pos": "v./n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-06",
+      "sense": {
+        "vi": "nhấp chuột; bấm",
+        "def_en": "to press a button on a computer mouse or screen"
+      },
+      "phrase": {
+        "en": "click on a link",
+        "vi": "nhấp vào liên kết"
+      },
+      "examples": [
+        {
+          "en": "Click on the picture to open it.",
+          "vi": "Nhấp vào bức ảnh để mở nó."
+        },
+        {
+          "en": "You can click here to see the full list.",
+          "vi": "Bạn có thể nhấp vào đây để xem danh sách đầy đủ."
+        },
+        {
+          "en": "Give the link a click to open it.",
+          "vi": "Nhấp vào đường liên kết để mở."
+        }
+      ],
+      "distractors": [
+        "scroll",
+        "print",
+        "type"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "click",
+      "topics": [
+        "p4-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-client",
+      "word": "client",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-06",
+      "sense": {
+        "vi": "khách hàng; thân chủ",
+        "def_en": "a person or organization that pays for professional services"
+      },
+      "phrase": {
+        "en": "meet a client",
+        "vi": "gặp khách hàng"
+      },
+      "examples": [
+        {
+          "en": "I have a meeting with a new client this afternoon.",
+          "vi": "Chiều nay tôi có cuộc gặp với một khách hàng mới."
+        },
+        {
+          "en": "The designer asked the client about their needs.",
+          "vi": "Nhà thiết kế hỏi khách hàng về nhu cầu của họ."
+        }
+      ],
+      "distractors": [
+        "employee",
+        "supplier",
+        "passenger"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "client",
+      "topics": [
+        "p4-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-cloth",
+      "word": "cloth",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-06",
+      "sense": {
+        "vi": "vải; miếng vải",
+        "def_en": "material made by weaving cotton, wool, or other threads"
+      },
+      "phrase": {
+        "en": "a piece of cloth",
+        "vi": "một miếng vải"
+      },
+      "examples": [
+        {
+          "en": "She cleaned the table with a damp cloth.",
+          "vi": "Cô ấy lau bàn bằng một miếng vải ẩm."
+        },
+        {
+          "en": "This cloth is soft and easy to wash.",
+          "vi": "Loại vải này mềm và dễ giặt."
+        }
+      ],
+      "distractors": [
+        "plastic",
+        "metal",
+        "paper"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "cloth",
+      "topics": [
+        "p4-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-clue",
+      "word": "clue",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-06",
+      "sense": {
+        "vi": "manh mối; gợi ý",
+        "def_en": "a fact or object that helps you discover an answer or solve a problem"
+      },
+      "phrase": {
+        "en": "a useful clue",
+        "vi": "một manh mối hữu ích"
+      },
+      "examples": [
+        {
+          "en": "The police found a clue near the door.",
+          "vi": "Cảnh sát tìm thấy một manh mối gần cửa."
+        },
+        {
+          "en": "His answer gave me a clue about the problem.",
+          "vi": "Câu trả lời của anh ấy cho tôi một gợi ý về vấn đề."
+        }
+      ],
+      "distractors": [
+        "solution",
+        "mistake",
+        "secret"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "clue",
+      "topics": [
+        "p4-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-coal",
+      "word": "coal",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-06",
+      "sense": {
+        "vi": "than đá",
+        "def_en": "a hard black substance found underground and burned to produce heat"
+      },
+      "phrase": {
+        "en": "coal mine",
+        "vi": "mỏ than"
+      },
+      "examples": [
+        {
+          "en": "The region once depended on coal mining.",
+          "vi": "Khu vực này từng phụ thuộc vào khai thác than."
+        },
+        {
+          "en": "Some power stations still use coal to produce electricity.",
+          "vi": "Một số nhà máy điện vẫn dùng than để sản xuất điện."
+        }
+      ],
+      "distractors": [
+        "wood",
+        "oil",
+        "gas"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "coal",
+      "topics": [
+        "p4-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-coin",
+      "word": "coin",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-06",
+      "sense": {
+        "vi": "đồng xu; tiền kim loại",
+        "def_en": "a small flat piece of metal used as money"
+      },
+      "phrase": {
+        "en": "a ten-cent coin",
+        "vi": "đồng xu mười xu"
+      },
+      "examples": [
+        {
+          "en": "I found a coin under the sofa.",
+          "vi": "Tôi tìm thấy một đồng xu dưới ghế sofa."
+        },
+        {
+          "en": "He put a few coins into the machine.",
+          "vi": "Anh ấy bỏ vài đồng xu vào máy."
+        }
+      ],
+      "distractors": [
+        "note",
+        "ticket",
+        "card"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "coin",
+      "topics": [
+        "p4-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-collection",
+      "word": "collection",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-06",
+      "sense": {
+        "vi": "bộ sưu tập; sự thu gom",
+        "def_en": "a group of things gathered together, or the act of collecting them"
+      },
+      "phrase": {
+        "en": "a stamp collection",
+        "vi": "bộ sưu tập tem"
+      },
+      "examples": [
+        {
+          "en": "My grandfather has a collection of old maps.",
+          "vi": "Ông tôi có một bộ sưu tập bản đồ cũ."
+        },
+        {
+          "en": "The museum has a large collection of paintings.",
+          "vi": "Bảo tàng có một bộ sưu tập tranh lớn."
+        }
+      ],
+      "distractors": [
+        "direction",
+        "permission",
+        "distance"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "collection",
+      "topics": [
+        "p4-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-coloured",
+      "word": "coloured",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-06",
+      "sense": {
+        "vi": "có màu; được tô màu",
+        "def_en": "having a particular colour or colours"
+      },
+      "phrase": {
+        "en": "coloured paper",
+        "vi": "giấy màu"
+      },
+      "examples": [
+        {
+          "en": "The children used coloured pencils for the drawing.",
+          "vi": "Bọn trẻ dùng bút chì màu để vẽ."
+        },
+        {
+          "en": "She bought some coloured glass for the project.",
+          "vi": "Cô ấy mua một ít kính màu cho dự án."
+        }
+      ],
+      "distractors": [
+        "wooden",
+        "broken",
+        "empty"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "coloured",
+      "topics": [
+        "p4-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-combine",
+      "word": "combine",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-06",
+      "sense": {
+        "vi": "kết hợp; phối hợp",
+        "def_en": "to join two or more things together"
+      },
+      "phrase": {
+        "en": "combine work and study",
+        "vi": "kết hợp công việc và học tập"
+      },
+      "examples": [
+        {
+          "en": "This course combines online lessons with classroom practice.",
+          "vi": "Khóa học này kết hợp bài học trực tuyến với thực hành trên lớp."
+        },
+        {
+          "en": "You can combine these ingredients in a large bowl.",
+          "vi": "Bạn có thể trộn những nguyên liệu này trong một chiếc bát lớn."
+        }
+      ],
+      "distractors": [
+        "separate",
+        "remove",
+        "replace"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "combine",
+      "topics": [
+        "p4-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-commercial",
+      "word": "commercial",
+      "pos": "adj./n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-06",
+      "sense": {
+        "vi": "thuộc thương mại; mang tính kinh doanh",
+        "def_en": "connected with buying and selling goods or services"
+      },
+      "phrase": {
+        "en": "commercial success",
+        "vi": "thành công về mặt thương mại"
+      },
+      "examples": [
+        {
+          "en": "The film was a commercial success.",
+          "vi": "Bộ phim thành công về mặt thương mại."
+        },
+        {
+          "en": "This area has many commercial buildings.",
+          "vi": "Khu vực này có nhiều tòa nhà thương mại."
+        },
+        {
+          "en": "The channel showed a short commercial.",
+          "vi": "Kênh truyền hình phát một đoạn quảng cáo ngắn."
+        }
+      ],
+      "distractors": [
+        "personal",
+        "natural",
+        "medical"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "commercial",
+      "topics": [
+        "p4-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-commit",
+      "word": "commit",
+      "pos": "v.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-06",
+      "sense": {
+        "vi": "cam kết; phạm (lỗi hoặc tội)",
+        "def_en": "to promise to do something, or to carry out an action"
+      },
+      "phrase": {
+        "en": "commit to a plan",
+        "vi": "cam kết với một kế hoạch"
+      },
+      "examples": [
+        {
+          "en": "I can commit to meeting twice a week.",
+          "vi": "Tôi có thể cam kết gặp nhau hai lần mỗi tuần."
+        },
+        {
+          "en": "The team committed to improving its service.",
+          "vi": "Nhóm cam kết cải thiện dịch vụ của mình."
+        }
+      ],
+      "distractors": [
+        "cancel",
+        "hesitate",
+        "forget"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "commit",
+      "topics": [
+        "p4-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-communication",
+      "word": "communication",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-06",
+      "sense": {
+        "vi": "sự giao tiếp; truyền thông",
+        "def_en": "the process of sharing information, ideas, or feelings"
+      },
+      "phrase": {
+        "en": "good communication",
+        "vi": "sự giao tiếp tốt"
+      },
+      "examples": [
+        {
+          "en": "Good communication is important in every team.",
+          "vi": "Giao tiếp tốt rất quan trọng trong mọi đội nhóm."
+        },
+        {
+          "en": "We use several forms of communication at work.",
+          "vi": "Chúng tôi sử dụng nhiều hình thức giao tiếp tại nơi làm việc."
+        }
+      ],
+      "distractors": [
+        "competition",
+        "celebration",
+        "collection"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "communication",
+      "topics": [
+        "p4-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-comparison",
+      "word": "comparison",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-06",
+      "sense": {
+        "vi": "sự so sánh",
+        "def_en": "the act of examining two or more things to see how they are similar or different"
+      },
+      "phrase": {
+        "en": "by comparison",
+        "vi": "khi so sánh"
+      },
+      "examples": [
+        {
+          "en": "The comparison shows that both plans have advantages.",
+          "vi": "Sự so sánh cho thấy cả hai kế hoạch đều có ưu điểm."
+        },
+        {
+          "en": "There is no comparison between the two experiences.",
+          "vi": "Không thể so sánh hai trải nghiệm đó với nhau."
+        }
+      ],
+      "distractors": [
+        "connection",
+        "decision",
+        "permission"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "comparison",
+      "topics": [
+        "p4-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-competitive",
+      "word": "competitive",
+      "pos": "adj.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-06",
+      "sense": {
+        "vi": "có tính cạnh tranh; thích ganh đua",
+        "def_en": "trying hard to be more successful than others"
+      },
+      "phrase": {
+        "en": "a competitive market",
+        "vi": "thị trường cạnh tranh"
+      },
+      "examples": [
+        {
+          "en": "It is a very competitive job market.",
+          "vi": "Đó là một thị trường việc làm có tính cạnh tranh cao."
+        },
+        {
+          "en": "She is friendly but also very competitive in sports.",
+          "vi": "Cô ấy thân thiện nhưng cũng rất thích cạnh tranh trong thể thao."
+        }
+      ],
+      "distractors": [
+        "cooperative",
+        "relaxed",
+        "ordinary"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "competitive",
+      "topics": [
+        "p4-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-competitor",
+      "word": "competitor",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-06",
+      "sense": {
+        "vi": "đối thủ cạnh tranh; người dự thi",
+        "def_en": "a person or organization that takes part in a competition"
+      },
+      "phrase": {
+        "en": "a strong competitor",
+        "vi": "một đối thủ mạnh"
+      },
+      "examples": [
+        {
+          "en": "Our main competitor has opened a new store.",
+          "vi": "Đối thủ chính của chúng tôi đã mở một cửa hàng mới."
+        },
+        {
+          "en": "Each competitor must follow the same rules.",
+          "vi": "Mỗi thí sinh phải tuân theo cùng một bộ quy tắc."
+        }
+      ],
+      "distractors": [
+        "supporter",
+        "organizer",
+        "customer"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "competitor",
+      "topics": [
+        "p4-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-complaint",
+      "word": "complaint",
+      "pos": "n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-06",
+      "sense": {
+        "vi": "lời phàn nàn; khiếu nại",
+        "def_en": "a statement that something is wrong or not satisfactory"
+      },
+      "phrase": {
+        "en": "make a complaint",
+        "vi": "đưa ra lời khiếu nại"
+      },
+      "examples": [
+        {
+          "en": "The hotel received a complaint about the noise.",
+          "vi": "Khách sạn nhận được lời phàn nàn về tiếng ồn."
+        },
+        {
+          "en": "If you have a complaint, please contact the manager.",
+          "vi": "Nếu bạn có khiếu nại, vui lòng liên hệ quản lý."
+        }
+      ],
+      "distractors": [
+        "compliment",
+        "invitation",
+        "announcement"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "complaint",
+      "topics": [
+        "p4-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    },
+    {
+      "id": "w-complex",
+      "word": "complex",
+      "pos": "adj./n.",
+      "level": "B1",
+      "dot": 4,
+      "pack": "p4-06",
+      "sense": {
+        "vi": "phức tạp",
+        "def_en": "made of many connected parts and therefore difficult to understand"
+      },
+      "phrase": {
+        "en": "a complex problem",
+        "vi": "một vấn đề phức tạp"
+      },
+      "examples": [
+        {
+          "en": "This is a complex issue with no easy answer.",
+          "vi": "Đây là một vấn đề phức tạp không có câu trả lời dễ dàng."
+        },
+        {
+          "en": "The instructions look complex, but the process is simple.",
+          "vi": "Hướng dẫn trông phức tạp, nhưng quy trình lại đơn giản."
+        },
+        {
+          "en": "The problem has several complex parts.",
+          "vi": "Vấn đề có một số phần phức tạp."
+        }
+      ],
+      "distractors": [
+        "simple",
+        "clear",
+        "basic"
+      ],
+      "status": "draft",
+      "icon": "📘",
+      "normalized_word": "complex",
+      "topics": [
+        "p4-06"
+      ],
+      "phonetic": null,
+      "audio": null,
+      "frequency": null
+    }
+  ]
+}
