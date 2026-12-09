@@ -361,7 +361,7 @@ button,select,input,textarea{max-width:100%}
 .vocab-stats>div{display:flex;flex-direction:column;gap:2px;min-width:0}
 .vocab-stats>div+div{border-left:1px solid var(--line);padding-left:16px}
 .vocab-stats b{font:700 23px/1.15 var(--font-sans);font-variant-numeric:tabular-nums}
-.vocab-stats span{font-size:13px;line-height:1.35;color:var(--muted)}
+.vocab-stats span{font-size:13px;line-height:1.35;color:var(--mut)}
 @media(max-width:380px){
   .vocab-stats{padding:10px 12px;margin-bottom:10px}
   .vocab-stats>div+div{padding-left:12px}
