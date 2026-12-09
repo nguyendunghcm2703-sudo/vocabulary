@@ -13,7 +13,7 @@ const navh=$('#navh');
 const EN=()=>S.lm==='en';
 const PR=()=>S.lm!=='vi';
 const t=(vi,en)=>EN()?en:vi;
-const pageTitle=(vi,en)=>EN()?en:`<span>${en}</span><small style="display:block;font:500 13px/1.35 system-ui;color:var(--muted);margin-top:2px">${vi}</small>`;
+const pageTitle=(vi,en)=>EN()?en:vi;
 const fmt=n=>n.toLocaleString(EN()?'en-US':'vi-VN');
 const D={
 'Bắt đầu học từ mức này':'Start learning from this level',
