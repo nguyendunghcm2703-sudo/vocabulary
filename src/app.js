@@ -400,7 +400,7 @@ function homeBody(){
   <div class="top"><div class="sp"><div class="ser" style="font-size:26px;font-weight:700">${pageTitle('Hôm nay','Today')}</div><div class="note" style="margin-top:3px">${t('Hành trình chinh phục 3.000 từ tiếng Anh','Your journey through 3,000 English words')}</div></div></div>
   <div class="vocab-stats" aria-label="${t('Tiến độ từ vựng','Vocabulary progress')}">
     <div><b>${fmt(li.length)}</b><span>${t('Từ đã học','Words learned')}</span></div>
-    <div><b>${fmt(mastered)}</b><span>${t('Đã thuần thục','Mastered')}</span></div>
+    <div><b>${fmt(mastered)}</b><span>${t('Đã thuần thục','Fluent')}</span></div>
   </div>
   <!--cols-->${ring()}
   <div class="two" style="margin-top:12px">
@@ -506,7 +506,7 @@ function reviewBody(){
   <div class="top"><div class="ser sp" style="font-size:26px;font-weight:700">${pageTitle('Ôn tập','Review')}</div></div>
   <!--cols--><div class="big"><div class="ser" style="font-size:32px;font-weight:700">${due.length}</div><div style="font-size:15px">${due.length?t('từ cần ôn','words to review'):t('Không có thẻ nào cần ôn.','Nothing to review right now.')} ${due.length?'':nextDueText()}</div>
   <button class="btn w" data-a="pstart" data-k="review" data-v="mix" ${due.length?'':'disabled'} style="width:100%;margin-top:12px">${t('Bắt đầu ôn','Start review')}</button></div>
-  <p class="note" style="margin:8px 0 0">${t('Ôn tập dùng tiếng Anh trước. Gợi ý tiếng Việt hiện khi bạn bấm. Một lần đúng chưa đủ để coi là thuộc.','Review is English-first. Vietnamese hints appear when you ask. One correct answer is never enough to count as mastered.')}</p>
+  <p class="note" style="margin:8px 0 0">${t('Ôn tập dùng tiếng Anh trước. Gợi ý tiếng Việt hiện khi bạn bấm. Một lần đúng chưa đủ để coi là thuộc.','Review is English-first. Vietnamese hints appear when you ask. One correct answer is never enough to count as fluent.')}</p>
   <div class="card" style="margin-top:12px"><div class="lbl">${t('Ưu tiên ôn','Review priority')}</div>
   ${weak.length?weak.map(i=>`<button class="wrow" data-a="word" data-v="${i}"><b class="ser">${esc(W[i].word)}</b><span class="note">${esc(short(W[i]))}</span></button>`).join(''):`<p class="note" style="margin:6px 0 0">${t('Chưa có từ nào bị trả lời sai gần đây.','No recently missed words.')}</p>`}</div>
   <div class="card" style="margin-top:12px"><div class="lbl">${t('Độ chính xác theo kỹ năng','Accuracy by skill')}</div>
