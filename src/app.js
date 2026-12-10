@@ -907,13 +907,12 @@ function tanswer(v){
   else stat.wrong++;
   T.hist.push({bin:c.bin,outcome});
   T.n++;
-  // Mô hình Rasch giản lược có hiệu chỉnh xác suất đoán đúng 1/4:
-  // đúng = 1; không biết = 0.25; sai = 0.
-  // Vì vậy câu sai luôn kéo ước lượng xuống nhiều hơn câu bỏ qua.
-  const observed=ok?1:outcome==='skip'?0.25:0;
+  // Mô hình Rasch giản lược có hiệu chỉnh xác suất đoán đúng 1/4.
+  // Bỏ qua là trung tính; đúng cập nhật tăng, sai cập nhật giảm mạnh hơn.
   const expected=0.25+0.75/(1+Math.exp(-1.15*(T.theta-c.bin)));
   const gain=0.75/Math.sqrt(1+T.n/18);
-  T.theta=Math.max(0,Math.min(7.99,T.theta+gain*(observed-expected)));
+  const delta=outcome==='skip'?0:gain*((ok?1:0)-expected);
+  T.theta=Math.max(0,Math.min(7.99,T.theta+delta));
   T.cur=null;
   tnext();
 }
