@@ -1010,6 +1010,7 @@ document.addEventListener('click',e=>{
   else if(a==='lvlselect'){
     if(T&&T.res)S.placement={level:T.res.level,vocab:T.res.vocab,self:false};
     else if(!S.placement)S.placement={level:v,vocab:0,self:true};
+    else if(S.placement.self)S.placement.level=v;
     S.pref=v;S.onb=true;save();T=null;
     toast(t('Đã chọn mức học ','Study level selected: ')+v);home();
   }
