@@ -126,7 +126,7 @@ const LV=['A1','A1','A2','A2','B1','B1','B2','B2'];
 const BIN=[451,451,401,400,350,350,301,300];
 function placementChip(){
   const P=S.placement,level=S.pref||(P&&P.level)||'A1';
-  if(!P)return '<button class="btn g" data-a="tstart" style="width:100%;margin-bottom:8px">Xếp mức bằng bài kiểm tra 2 phút</button><button class="btn g" data-a="lvlchoose" style="width:100%;margin-bottom:8px">Tự chọn mức học</button>';
+  if(!P)return `<button class="btn g" data-a="tstart" style="width:100%;margin-bottom:8px">${t('Xếp mức bằng bài kiểm tra 2 phút','Find your level with a 2-minute test')}</button><button class="btn g" data-a="lvlchoose" style="width:100%;margin-bottom:8px">${t('Tự chọn mức học','Choose my study level')}</button>`;
   const source=P.self?t('Mức bạn tự chọn: ','Your chosen level: '):t('Kết quả đánh giá: ','Assessment result: ');
   return `<div class="card" style="margin-bottom:12px;padding:12px 16px"><div class="row"><div class="sp"><b>${source}${P.level}</b>${P.vocab?t(' · ước ≈ '+fmt(P.vocab)+' / 3.000 từ',' · est. ≈ '+fmt(P.vocab)+' / 3,000 words'):''}<div class="note">${t('Mức đang học: ','Current study level: ')}<b>${level}</b>. ${t('Bạn có thể đổi mức bất cứ lúc nào; tiến độ và lịch ôn vẫn được giữ nguyên.','You can change levels at any time; progress and review schedules stay intact.')}</div></div><div style="display:flex;flex-direction:column;gap:6px"><button class="btn g" data-a="lvlchoose">${t('Đổi mức học','Change study level')}</button><button class="btn g" data-a="tstart">${t('Kiểm tra lại','Retake test')}</button></div></div></div>`;
 }
@@ -908,15 +908,15 @@ function testEstimate(){
 function tdone(){
   const e=testEstimate();T.res=e;
   const rows=T.stat.map((s,i)=>({i,s})).filter(x=>x.s.a);
-  app.innerHTML=`<div style="padding-top:16px;text-align:center"><div class="lbl">Kết quả đánh giá</div>
-  <div class="ser" style="font-size:40px;font-weight:700;margin:8px 0">Mức ${e.level}</div>
-  <p style="font-size:16px;line-height:1.5;margin:0">Bạn quen khoảng <b>${e.vocab.toLocaleString('vi-VN')}</b> trong 3.000 từ.</p>
-  <p class="note" style="margin:6px 0 0">Đây chỉ là ước lượng sau 25 câu, sai số có thể vài trăm từ. Mức này chỉ gợi ý nơi bắt đầu, không giới hạn lựa chọn học của bạn.</p></div>
-  <div class="card" style="margin-top:16px"><div class="lbl">Bạn trả lời đúng theo từng bậc</div>
-  ${rows.map(x=>`<div class="row" style="margin-top:8px"><span style="width:92px;font-size:14px">${LV[x.i]} ${x.i%2?'(khó hơn)':'(dễ hơn)'}</span><div class="bar sp"><div style="width:${x.s.r/x.s.a*100}%"></div></div><b class="note" style="width:36px;text-align:right">${x.s.r}/${x.s.a}</b></div>`).join('')}</div>
-  <button class="btn p" data-a="tuse" style="width:100%;margin-top:14px">Bắt đầu học từ mức ${e.level}</button>
-  <button class="btn g" data-a="lvlchoose" style="width:100%;margin-top:6px">Chọn mức học khác</button>
-  <button class="btn g" data-a="tstart" style="width:100%;margin-top:6px">Làm lại bài kiểm tra</button>`;
+  app.innerHTML=`<div style="padding-top:16px;text-align:center"><div class="lbl">${t('Kết quả đánh giá','Assessment result')}</div>
+  <div class="ser" style="font-size:40px;font-weight:700;margin:8px 0">${t('Mức','Level')} ${e.level}</div>
+  <p style="font-size:16px;line-height:1.5;margin:0">${t('Bạn quen khoảng','You are familiar with about')} <b>${e.vocab.toLocaleString(EN()?'en-GB':'vi-VN')}</b> ${t('trong 3.000 từ.','of the 3,000 words.')}</p>
+  <p class="note" style="margin:6px 0 0">${t('Đây chỉ là ước lượng sau 25 câu, sai số có thể vài trăm từ. Mức này chỉ gợi ý nơi bắt đầu, không giới hạn lựa chọn học của bạn.','This is an estimate based on 25 questions and may be off by a few hundred words. It suggests a starting point; it does not restrict what you can study.')}</p></div>
+  <div class="card" style="margin-top:16px"><div class="lbl">${t('Bạn trả lời đúng theo từng bậc','Your correct answers at each level')}</div>
+  ${rows.map(x=>`<div class="row" style="margin-top:8px"><span style="width:92px;font-size:14px">${LV[x.i]} ${x.i%2?t('(khó hơn)','(harder)'):t('(dễ hơn)','(easier)')}</span><div class="bar sp"><div style="width:${x.s.r/x.s.a*100}%"></div></div><b class="note" style="width:36px;text-align:right">${x.s.r}/${x.s.a}</b></div>`).join('')}</div>
+  <button class="btn p" data-a="tuse" style="width:100%;margin-top:14px">${t('Bắt đầu học từ mức','Start learning at level')} ${e.level}</button>
+  <button class="btn g" data-a="lvlchoose" style="width:100%;margin-top:6px">${t('Chọn mức học khác','Choose a different study level')}</button>
+  <button class="btn g" data-a="tstart" style="width:100%;margin-top:6px">${t('Làm lại bài kiểm tra','Retake the test')}</button>`;
 }
 function applyLevel(level,vocab,self){
   S.placement={level,vocab:vocab||0,self:!!self};
