@@ -876,13 +876,14 @@ function pEnd(){
 /* ---------- placement test ---------- */
 let T=null;
 function tstart(){
-  T={n:0,total:25,theta:2,used:new Set(),stat:BIN.map(()=>({a:0,r:0,wrong:0,skip:0})),hist:[],cur:null};
+  T={n:0,total:25,theta:2,probeBin:null,used:new Set(),stat:BIN.map(()=>({a:0,r:0,wrong:0,skip:0})),hist:[],cur:null};
   tnext();
 }
 function tnext(){
   if(T.n>=T.total)return tdone();
   // Chọn câu gần với năng lực ước lượng hiện tại; không tăng/giảm cứng một bậc sau mỗi câu.
-  const target=Math.max(0,Math.min(7,Math.round(T.theta)));
+  const target=T.probeBin==null?Math.max(0,Math.min(7,Math.round(T.theta))):T.probeBin;
+  T.probeBin=null;
   let pool=BANK.filter(q=>q.bin===target&&!T.used.has(q.w));
   if(!pool.length)pool=BANK.filter(q=>!T.used.has(q.w)&&Math.abs(q.bin-target)<=1);
   if(!pool.length)pool=BANK.filter(q=>!T.used.has(q.w));
@@ -907,6 +908,8 @@ function tanswer(v){
   else stat.wrong++;
   T.hist.push({bin:c.bin,outcome});
   T.n++;
+  // Bỏ qua không đổi điểm năng lực, nhưng lần kế tiếp thăm dò thấp hơn một bậc.
+  if(outcome==='skip')T.probeBin=Math.max(0,c.bin-1);
   // Mô hình Rasch giản lược có hiệu chỉnh xác suất đoán đúng 1/4.
   // Bỏ qua là trung tính; đúng cập nhật tăng, sai cập nhật giảm mạnh hơn.
   const expected=0.25+0.75/(1+Math.exp(-1.15*(T.theta-c.bin)));
