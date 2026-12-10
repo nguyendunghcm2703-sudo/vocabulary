@@ -125,9 +125,10 @@ function nextPack(){const pf=S.pref&&S.pref!=='A1'?S.pref:null;const open=DATA.p
 const LV=['A1','A1','A2','A2','B1','B1','B2','B2'];
 const BIN=[451,451,401,400,350,350,301,300];
 function placementChip(){
-  const P=S.placement;
-  if(!P)return '<button class="btn g" data-a="tstart" style="width:100%;margin-bottom:8px">Xếp mức bằng bài kiểm tra 2 phút</button>';
-  return `<div class="card" style="margin-bottom:12px;padding:12px 16px"><div class="row"><div class="sp"><b>${t('Mức của bạn: ','Your level: ')}${P.level}</b>${P.vocab?t(' · ước ≈ '+fmt(P.vocab)+' / 3.000 từ',' · est. ≈ '+fmt(P.vocab)+' / 3,000 words'):''}<div class="note">${P.self?t('Bạn tự chọn mức.','You chose this level yourself.'):t('Từ bài kiểm tra, có sai số vài trăm từ.','From the test, give or take a few hundred words.')}</div></div><button class="btn g" data-a="tstart">Làm bài kiểm tra</button></div></div>`;
+  const P=S.placement,level=S.pref||(P&&P.level)||'A1';
+  if(!P)return '<button class="btn g" data-a="tstart" style="width:100%;margin-bottom:8px">Xếp mức bằng bài kiểm tra 2 phút</button><button class="btn g" data-a="lvlchoose" style="width:100%;margin-bottom:8px">Tự chọn mức học</button>';
+  const source=P.self?t('Mức bạn tự chọn: ','Your chosen level: '):t('Kết quả đánh giá: ','Assessment result: ');
+  return `<div class="card" style="margin-bottom:12px;padding:12px 16px"><div class="row"><div class="sp"><b>${source}${P.level}</b>${P.vocab?t(' · ước ≈ '+fmt(P.vocab)+' / 3.000 từ',' · est. ≈ '+fmt(P.vocab)+' / 3,000 words'):''}<div class="note">${t('Mức đang học: ','Current study level: ')}<b>${level}</b>. ${t('Bạn có thể đổi mức bất cứ lúc nào; tiến độ và lịch ôn vẫn được giữ nguyên.','You can change levels at any time; progress and review schedules stay intact.')}</div></div><div style="display:flex;flex-direction:column;gap:6px"><button class="btn g" data-a="lvlchoose">${t('Đổi mức học','Change study level')}</button><button class="btn g" data-a="tstart">${t('Kiểm tra lại','Retake test')}</button></div></div></div>`;
 }
 const ICON={snd:'<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1f6b4f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 010 7"/></svg>'};
 
@@ -907,13 +908,14 @@ function testEstimate(){
 function tdone(){
   const e=testEstimate();T.res=e;
   const rows=T.stat.map((s,i)=>({i,s})).filter(x=>x.s.a);
-  app.innerHTML=`<div style="padding-top:16px;text-align:center"><div class="lbl">Kết quả</div>
+  app.innerHTML=`<div style="padding-top:16px;text-align:center"><div class="lbl">Kết quả đánh giá</div>
   <div class="ser" style="font-size:40px;font-weight:700;margin:8px 0">Mức ${e.level}</div>
   <p style="font-size:16px;line-height:1.5;margin:0">Bạn quen khoảng <b>${e.vocab.toLocaleString('vi-VN')}</b> trong 3.000 từ.</p>
-  <p class="note" style="margin:6px 0 0">Đây chỉ là ước lượng sau 25 câu, sai số có thể vài trăm từ. App sẽ tự sửa dần khi bạn học.</p></div>
+  <p class="note" style="margin:6px 0 0">Đây chỉ là ước lượng sau 25 câu, sai số có thể vài trăm từ. Mức này chỉ gợi ý nơi bắt đầu, không giới hạn lựa chọn học của bạn.</p></div>
   <div class="card" style="margin-top:16px"><div class="lbl">Bạn trả lời đúng theo từng bậc</div>
   ${rows.map(x=>`<div class="row" style="margin-top:8px"><span style="width:92px;font-size:14px">${LV[x.i]} ${x.i%2?'(khó hơn)':'(dễ hơn)'}</span><div class="bar sp"><div style="width:${x.s.r/x.s.a*100}%"></div></div><b class="note" style="width:36px;text-align:right">${x.s.r}/${x.s.a}</b></div>`).join('')}</div>
-  <button class="btn p" data-a="tuse" style="width:100%;margin-top:14px">Bắt đầu học từ mức này</button>
+  <button class="btn p" data-a="tuse" style="width:100%;margin-top:14px">Bắt đầu học từ mức ${e.level}</button>
+  <button class="btn g" data-a="lvlchoose" style="width:100%;margin-top:6px">Chọn mức học khác</button>
   <button class="btn g" data-a="tstart" style="width:100%;margin-top:6px">Làm lại bài kiểm tra</button>`;
 }
 function applyLevel(level,vocab,self){
@@ -921,6 +923,15 @@ function applyLevel(level,vocab,self){
   S.pref=level; /* chỉ gợi ý nơi bắt đầu, không đánh dấu từ nào là đã biết */
   S.onb=true;save();
 }
+function chooseStudyLevel(){
+  const current=S.pref||(S.placement&&S.placement.level)||'A1';
+  app.innerHTML=`<div class="top"><button class="btn g" data-a="home">← ${t('Quay lại','Back')}</button><div class="ser sp" style="font-size:24px;font-weight:700">${t('Chọn mức muốn học','Choose your study level')}</div></div>
+  <p class="note" style="font-size:15px;line-height:1.5">${t('Bạn có thể chọn mức khác với kết quả kiểm tra, hoặc quay về A1 để học từ đầu. Việc đổi mức không xóa từ đã học, trạng thái thuần thục hay lịch ôn tập.','You can choose a different level from your test result, or return to A1 and start from the beginning. Changing levels does not erase learned words, fluent status or review schedules.')}</p>
+  <div class="card" style="margin-top:14px"><div class="lbl">${t('Mức học hiện tại: ','Current study level: ')}<b>${current}</b></div>
+  ${[['A1',t('Từ đầu · Mới bắt đầu','Start from the beginning · Beginner')],['A2',t('Cơ bản','Basic')],['B1',t('Trung cấp','Intermediate')],['B2',t('Khá','Upper-intermediate')]].map(x=>`<button class="lv" data-a="lvlselect" data-v="${x[0]}" aria-pressed="${current===x[0]}"><b>${x[0]}</b><span style="font-weight:700;font-size:16px">${x[1]}</span>${current===x[0]?'<span class="note">✓</span>':''}</button>`).join('')}</div>
+  <p class="note" style="margin-top:12px">${t('Đây là lựa chọn nơi bắt đầu và gợi ý gói học tiếp theo; bạn vẫn có thể tra cứu và học từ ở các mức khác.','This changes your suggested starting point and next lesson; you can still look up and study words from other levels.')}</p>`;
+}
+
 let nhipOnly=null;
 
 /* ---------- events ---------- */
@@ -995,6 +1006,13 @@ document.addEventListener('click',e=>{
     if(v==='skip'){S.onb=true;save();home();return}
     applyLevel(v,0,true);toast(v==='A1'?t('Bắt đầu từ A1','Starting from A1'):t('Đã gợi ý bắt đầu từ '+v+'. Mọi từ vẫn ở trạng thái Mới cho đến khi bạn học.','Suggested start: '+v+'. Every word stays New until you study it.'));home()}
   else if(a==='tstart')tstart();
+  else if(a==='lvlchoose')chooseStudyLevel();
+  else if(a==='lvlselect'){
+    if(T&&T.res)S.placement={level:T.res.level,vocab:T.res.vocab,self:false};
+    else if(!S.placement)S.placement={level:v,vocab:0,self:true};
+    S.pref=v;S.onb=true;save();T=null;
+    toast(t('Đã chọn mức học ','Study level selected: ')+v);home();
+  }
   else if(a==='tans')tanswer(v);
   else if(a==='tuse'){applyLevel(T.res.level,T.res.vocab,false);toast(t('Đã lưu mức ','Level saved: ')+T.res.level);T=null;home()}
   else if(a==='learn')learn(v);
