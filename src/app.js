@@ -875,35 +875,56 @@ function pEnd(){
 
 /* ---------- placement test ---------- */
 let T=null;
-function tstart(){T={n:0,total:25,r:2,used:new Set(),stat:BIN.map(()=>({a:0,r:0})),hist:[],cur:null};tnext()}
+function tstart(){
+  T={n:0,total:25,theta:2,used:new Set(),stat:BIN.map(()=>({a:0,r:0,wrong:0,skip:0})),hist:[],cur:null};
+  tnext();
+}
 function tnext(){
   if(T.n>=T.total)return tdone();
-  let pool=BANK.filter(q=>q.bin===T.r&&!T.used.has(q.w));
-  if(!pool.length)pool=BANK.filter(q=>!T.used.has(q.w)&&Math.abs(q.bin-T.r)<=1);
+  // Chọn câu gần với năng lực ước lượng hiện tại; không tăng/giảm cứng một bậc sau mỗi câu.
+  const target=Math.max(0,Math.min(7,Math.round(T.theta)));
+  let pool=BANK.filter(q=>q.bin===target&&!T.used.has(q.w));
+  if(!pool.length)pool=BANK.filter(q=>!T.used.has(q.w)&&Math.abs(q.bin-target)<=1);
+  if(!pool.length)pool=BANK.filter(q=>!T.used.has(q.w));
+  if(!pool.length)return tdone();
   const q=pool[Math.random()*pool.length|0];T.used.add(q.w);
-  const right=q.vi,opts=shuffle([right,...q.d]);T.cur={q,right,r:T.r};
+  const right=q.vi,opts=shuffle([right,...q.d]);T.cur={q,right,bin:q.bin};
   app.innerHTML=`
   <div class="top"><button class="x" data-a="home">×</button><div class="bar sp"><div style="width:${T.n/T.total*100}%"></div></div><b class="note">${T.n+1} / ${T.total}</b></div>
-  <p class="note" style="font-size:15px;margin:0">Chọn nghĩa đúng. Không chắc thì bấm "Tôi không biết", đừng đoán bừa.</p>
-  <div class="q"><div class="w">${esc(q.w)}</div><div style="margin-top:10px"><button class="snd" data-a="say" data-v="${esc(q.w)}" aria-label="Nghe">${ICON.snd}</button></div></div>
+  <p class="note" style="font-size:15px;margin:0">${t('Chọn nghĩa đúng. Nếu chưa chắc, hãy chọn “Tôi không biết” thay vì đoán.','Choose the correct meaning. If you are unsure, select “I don’t know” rather than guessing.')}</p>
+  <div class="q"><div class="w">${esc(q.w)}</div><div style="margin-top:10px"><button class="snd" data-a="say" data-v="${esc(q.w)}" aria-label="${t('Nghe','Listen')}">${ICON.snd}</button></div></div>
   <div class="opts">${opts.map(o=>`<button class="opt" data-a="tans" data-v="${esc(o)}">${esc(o)}</button>`).join('')}
-  <button class="opt dash" data-a="tans" data-v="">Tôi không biết</button></div>`;
+  <button class="opt dash" data-a="tans" data-v="">${t('Tôi không biết','I don’t know')}</button></div>`;
 }
 function tanswer(v){
-  const c=T.cur;if(!c)return;const ok=v!==''&&v===c.right;
-  T.stat[c.r].a++;if(ok)T.stat[c.r].r++;
-  T.hist.push(c.r);T.n++;T.cur=null;
-  T.r=Math.max(0,Math.min(7,T.r+(ok?1:-1)));
+  const c=T.cur;if(!c)return;
+  const ok=v!==''&&v===c.right;
+  const outcome=ok?'correct':v===''?'skip':'wrong';
+  const stat=T.stat[c.bin];
+  stat.a++;
+  if(ok)stat.r++;
+  else if(outcome==='skip')stat.skip++;
+  else stat.wrong++;
+  T.hist.push({bin:c.bin,outcome});
+  T.n++;
+  // Mô hình Rasch giản lược có hiệu chỉnh xác suất đoán đúng 1/4:
+  // đúng = 1; không biết = 0.25; sai = 0.
+  // Vì vậy câu sai luôn kéo ước lượng xuống nhiều hơn câu bỏ qua.
+  const observed=ok?1:outcome==='skip'?0.25:0;
+  const expected=0.25+0.75/(1+Math.exp(-1.15*(T.theta-c.bin)));
+  const gain=0.75/Math.sqrt(1+T.n/18);
+  T.theta=Math.max(0,Math.min(7.99,T.theta+gain*(observed-expected)));
+  T.cur=null;
   tnext();
 }
 function testEstimate(){
-  const last=T.hist.slice(-12);
-  // điểm cân bằng của thang bậc: trung bình các bậc đã hỏi, cộng nửa bậc nếu câu cuối đúng/sai
-  let est=last.reduce((a,b)=>a+b,0)/last.length;
-  est=Math.max(0,Math.min(7.99,est));
-  const idx=Math.floor(est),frac=est-idx;
-  let known=0;for(let i=0;i<idx;i++)known+=BIN[i];known+=BIN[idx]*frac;
-  return {est,idx,level:LV[idx],vocab:Math.round(known/50)*50};
+  const est=Math.max(0,Math.min(7.99,T.theta));
+  const idx=Math.min(7,Math.floor(est)),frac=est-idx;
+  let known=0;
+  for(let i=0;i<idx;i++)known+=BIN[i];
+  known+=BIN[idx]*frac;
+  const counts=T.hist.reduce((a,x)=>{a[x.outcome]++;return a},{correct:0,skip:0,wrong:0});
+  return {est,idx,level:LV[idx],vocab:Math.min(3000,Math.round(known/50)*50),counts};
 }
 function tdone(){
   const e=testEstimate();T.res=e;
@@ -911,7 +932,8 @@ function tdone(){
   app.innerHTML=`<div style="padding-top:16px;text-align:center"><div class="lbl">${t('Kết quả đánh giá','Assessment result')}</div>
   <div class="ser" style="font-size:40px;font-weight:700;margin:8px 0">${t('Mức','Level')} ${e.level}</div>
   <p style="font-size:16px;line-height:1.5;margin:0">${t('Bạn quen khoảng','You are familiar with about')} <b>${e.vocab.toLocaleString(EN()?'en-GB':'vi-VN')}</b> ${t('trong 3.000 từ.','of the 3,000 words.')}</p>
-  <p class="note" style="margin:6px 0 0">${t('Đây chỉ là ước lượng sau 25 câu, sai số có thể vài trăm từ. Mức này chỉ gợi ý nơi bắt đầu, không giới hạn lựa chọn học của bạn.','This is an estimate based on 25 questions and may be off by a few hundred words. It suggests a starting point; it does not restrict what you can study.')}</p></div>
+  <p class="note" style="margin:8px 0 0">${t('Đúng: ','Correct: ')}${e.counts.correct} · ${t('Không biết: ','Don’t know: ')}${e.counts.skip} · ${t('Sai: ','Wrong: ')}${e.counts.wrong}</p>
+  <p class="note" style="margin:6px 0 0">${t('Ước lượng dựa trên 25 câu, có tính đến độ khó và mức độ chắc chắn trong câu trả lời. Đây là gợi ý điểm bắt đầu, không phải chứng nhận trình độ tiếng Anh.','Estimate based on 25 questions, accounting for item difficulty and response certainty. It suggests a starting point; it is not a certification of overall English proficiency.')}</p></div>
   <div class="card" style="margin-top:16px"><div class="lbl">${t('Bạn trả lời đúng theo từng bậc','Your correct answers at each level')}</div>
   ${rows.map(x=>`<div class="row" style="margin-top:8px"><span style="width:92px;font-size:14px">${LV[x.i]} ${x.i%2?t('(khó hơn)','(harder)'):t('(dễ hơn)','(easier)')}</span><div class="bar sp"><div style="width:${x.s.r/x.s.a*100}%"></div></div><b class="note" style="width:36px;text-align:right">${x.s.r}/${x.s.a}</b></div>`).join('')}</div>
   <button class="btn p" data-a="tuse" style="width:100%;margin-top:14px">${t('Bắt đầu học từ mức','Start learning at level')} ${e.level}</button>
