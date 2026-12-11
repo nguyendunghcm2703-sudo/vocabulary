@@ -601,10 +601,6 @@ function buildQ(id){
   let t=types[Math.random()*types.length|0];
   const d=w.distractors.map(x=>byText[x]).filter(Boolean);
   const vi=short;
-  // Number + plural noun phrases (e.g. "_____ people") are not uniquely
-  // answerable from grammar alone, so keep cardinal numbers out of timed gaps.
-  const cardinalNumbers=new Set(['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen','twenty']);
-  if(t==='gap'&&cardinalNumbers.has(w.word.toLowerCase()))t='e2v';
   let q={id,t};
   if(t==='gap'){
     const re=new RegExp('\\b'+w.word.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(s|es)?\\b','i');
