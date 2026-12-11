@@ -592,7 +592,11 @@ function pickWord(){
 }
 function buildQ(id){
   const w=W[id],s=st(id);
-  let types=s==='learning'||s==='slow'?['e2v','v2e']:['gap','v2e','e2v'];
+  // Timed Reflex uses only prompts with a single, directly supported answer.
+  // Phrase-only gaps can accept several grammatically valid distractors
+  // (e.g. "this _____": week / year), so keep gap exercises out of this mode
+  // until each item has been individually authored and validated.
+  let types=['e2v','v2e'];
   if(S.audio===true&&synth)types=types.concat(s==='ok'||s==='instant'?['listen','listen']:['listen']);
   let t=types[Math.random()*types.length|0];
   const d=w.distractors.map(x=>byText[x]).filter(Boolean);
