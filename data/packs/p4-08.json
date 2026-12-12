@@ -338,9 +338,9 @@
         }
       ],
       "distractors": [
-        "weather",
-        "language",
-        "furniture"
+        "payment",
+        "budget",
+        "receipt"
       ],
       "status": "draft",
       "icon": "📘",
@@ -502,9 +502,9 @@
         }
       ],
       "distractors": [
-        "machine",
-        "accident",
-        "weather"
+        "tradition",
+        "rule",
+        "habit"
       ],
       "status": "draft",
       "icon": "📘",
