@@ -58,8 +58,8 @@
         }
       ],
       "distractors": [
-        "book",
-        "television",
+        "website",
+        "phone",
         "keyboard"
       ],
       "status": "draft",
