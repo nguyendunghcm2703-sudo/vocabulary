@@ -289,8 +289,8 @@
       },
       "examples": [
         {
-          "en": "My uncle lives near the beach.",
-          "vi": "Chú tôi sống gần bãi biển."
+          "en": "My uncle, my father's brother, lives near the beach.",
+          "vi": "Chú/bác của tôi, anh hoặc em trai của bố tôi, sống gần bãi biển."
         },
         {
           "en": "We're visiting our uncle this weekend.",
