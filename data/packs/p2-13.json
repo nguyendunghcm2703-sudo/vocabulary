@@ -449,8 +449,8 @@
       },
       "examples": [
         {
-          "en": "My dog has brown eyes.",
-          "vi": "Con chó của tôi có đôi mắt nâu."
+          "en": "My dog has brown eyes, not blue or green ones.",
+          "vi": "Con chó của tôi có đôi mắt màu nâu, không phải màu xanh dương hay xanh lá."
         },
         {
           "en": "She is wearing a brown coat.",
