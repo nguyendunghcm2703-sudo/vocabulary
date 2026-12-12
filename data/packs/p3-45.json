@@ -47,8 +47,8 @@
       },
       "examples": [
         {
-          "en": "The thief was caught by the police.",
-          "vi": "Kẻ trộm đã bị cảnh sát bắt."
+          "en": "The thief was caught by the police while stealing a wallet.",
+          "vi": "Kẻ trộm bị cảnh sát bắt quả tang khi đang lấy trộm một chiếc ví."
         },
         {
           "en": "A thief took my bag while I was shopping.",
@@ -207,8 +207,8 @@
       },
       "examples": [
         {
-          "en": "Can you throw the ball to me?",
-          "vi": "Bạn có thể ném quả bóng cho tôi không?"
+          "en": "Can you throw the ball to me through the air?",
+          "vi": "Bạn có thể ném quả bóng về phía tôi qua không trung không?"
         },
         {
           "en": "Please do not throw rubbish on the ground.",
@@ -551,8 +551,8 @@
       },
       "examples": [
         {
-          "en": "Tourism creates jobs in this region.",
-          "vi": "Du lịch tạo ra việc làm trong khu vực này."
+          "en": "Tourism creates jobs in this region; visitors spend money at hotels and attractions.",
+          "vi": "Du lịch tạo ra việc làm trong khu vực này; du khách chi tiền tại khách sạn và các điểm tham quan."
         },
         {
           "en": "The town depends on tourism during the summer.",
@@ -839,8 +839,8 @@
       },
       "examples": [
         {
-          "en": "We listened to traditional music at the festival.",
-          "vi": "Chúng tôi nghe nhạc truyền thống tại lễ hội."
+          "en": "We listened to traditional music at the festival, passed down through generations and played on folk instruments.",
+          "vi": "Chúng tôi nghe nhạc truyền thống tại lễ hội, được truyền qua nhiều thế hệ và chơi bằng nhạc cụ dân gian."
         },
         {
           "en": "The restaurant serves traditional Vietnamese food.",
