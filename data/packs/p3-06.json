@@ -49,9 +49,9 @@
         }
       ],
       "distractors": [
-        "hour",
-        "child",
-        "bottle"
+        "building",
+        "address",
+        "room"
       ],
       "status": "draft",
       "icon": "📍",
@@ -89,9 +89,9 @@
         }
       ],
       "distractors": [
-        "kitchen",
-        "friend",
-        "minute"
+        "population",
+        "traffic",
+        "transport"
       ],
       "status": "draft",
       "icon": "🏙️",
@@ -129,9 +129,9 @@
         }
       ],
       "distractors": [
-        "coffee",
-        "window",
-        "brother"
+        "district",
+        "region",
+        "neighbourhood"
       ],
       "status": "draft",
       "icon": "🏘️",
@@ -169,9 +169,9 @@
         }
       ],
       "distractors": [
-        "kitchen",
-        "week",
-        "doctor"
+        "continent",
+        "capital",
+        "border"
       ],
       "status": "draft",
       "icon": "🗺️",
@@ -209,9 +209,9 @@
         }
       ],
       "distractors": [
-        "family",
-        "chair",
-        "orange"
+        "society",
+        "population",
+        "nature"
       ],
       "status": "draft",
       "icon": "🌍",
@@ -249,9 +249,9 @@
         }
       ],
       "distractors": [
-        "water",
-        "child",
-        "room"
+        "pavement",
+        "traffic",
+        "crossing"
       ],
       "status": "draft",
       "icon": "🛣️",
@@ -293,9 +293,9 @@
         }
       ],
       "distractors": [
-        "bread",
-        "doctor",
-        "month"
+        "cashier",
+        "customer",
+        "price"
       ],
       "status": "draft",
       "icon": "🏪",
