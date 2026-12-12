@@ -132,9 +132,9 @@
         }
       ],
       "distractors": [
-        "backpack",
-        "suitcase",
-        "box"
+        "basket",
+        "bottle",
+        "pocket"
       ],
       "status": "draft",
       "icon": "👜",
