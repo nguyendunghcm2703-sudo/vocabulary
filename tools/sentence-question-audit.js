@@ -48,18 +48,21 @@ for (const word of words) {
   const match = String(example.en).match(targetRe);
   if (!match) continue;
   const suffix = match[1] || '';
-  const prompt = String(example.en).replace(targetRe, '_____' + suffix);
+  const inflectedForm = match[0];
+  // Current buildP() blanks the complete surface form and expects this exact answer.
+  const prompt = String(example.en).replace(targetRe, '_____');
 
   if (suffix) {
     findings.push({
-      severity: 'REVIEW',
-      code: 'MORPHOLOGY_LEFT_OUTSIDE_GAP',
+      severity: 'INFO',
+      code: 'INFLECTED_FORM_REQUIRED',
       wordId: word.id,
       word: spelling,
+      answerForm: inflectedForm,
       file: word._file,
       sentence: example.en,
       generatedPrompt: prompt,
-      detail: 'The generated blank leaves an inflection suffix outside the answer area.'
+      detail: 'The answer option must use the complete inflected form; buildP() now blanks the complete word.'
     });
   }
 
@@ -85,7 +88,7 @@ for (const word of words) {
     }
 
     if (word.pos && distractor.pos && word.pos === distractor.pos) {
-      const filled = prompt.replace('_____', distractor.word + suffix);
+      const filled = prompt.replace('_____', distractor.word);
       findings.push({
         severity: 'REVIEW',
         code: 'SAME_PART_OF_SPEECH_DISTRACTOR',
@@ -97,7 +100,7 @@ for (const word of words) {
         sentence: example.en,
         generatedPrompt: prompt,
         candidateSentence: filled,
-        detail: 'Same-part-of-speech distractor: check grammar and meaning; static POS matching cannot decide semantic validity.'
+        detail: 'Review this reconstructed sentence. Same part of speech alone does not prove ambiguity; check grammar and contextual meaning.'
       });
     }
   }
