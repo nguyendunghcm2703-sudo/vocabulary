@@ -688,6 +688,8 @@ function actFor(id,act){
 function buildP(id,act){
   const w=W[id],d=dws(w),re=wre(w);
   const ex=w.examples.find(e=>re.test(e.en));
+  // Sentence completion is opt-in per example after grammar and answer uniqueness review.
+  if(act==='gap'&&(!ex||ex.gapApproved!==true))act='ctx';
   if(act==='build'){
     const e=w.examples.filter(e=>{const n=e.en.split(' ').length;return n>=4&&n<=9}).sort((a,b)=>a.en.length-b.en.length)[0];
     if(!e)act='gap';else{
