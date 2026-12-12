@@ -178,9 +178,9 @@
         }
       ],
       "distractors": [
-        "connection",
-        "system",
-        "web"
+        "router",
+        "server",
+        "cable"
       ],
       "status": "draft",
       "icon": "📗",
@@ -778,9 +778,9 @@
         }
       ],
       "distractors": [
-        "chance",
-        "possibility",
-        "occasion"
+        "course",
+        "skill",
+        "practice"
       ],
       "status": "draft",
       "icon": "📗",
@@ -818,9 +818,9 @@
         }
       ],
       "distractors": [
-        "choice",
-        "alternative",
-        "possibility"
+        "ticket",
+        "station",
+        "journey"
       ],
       "status": "draft",
       "icon": "📗",
