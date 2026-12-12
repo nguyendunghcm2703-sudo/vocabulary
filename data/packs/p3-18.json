@@ -418,7 +418,7 @@
         }
       ],
       "distractors": [
-        "course",
+        "lecture",
         "subject",
         "exam"
       ],
@@ -499,7 +499,7 @@
       ],
       "distractors": [
         "company",
-        "team",
+        "employee",
         "position"
       ],
       "status": "draft",
