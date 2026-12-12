@@ -298,9 +298,9 @@
         }
       ],
       "distractors": [
-        "bath",
         "sink",
-        "toilet"
+        "toilet",
+        "towel"
       ],
       "status": "draft",
       "icon": "📘",
