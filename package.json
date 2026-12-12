@@ -9,7 +9,8 @@
     "serve": "python3 -m http.server 8080 --directory dist",
     "data": "node gen-data.js",
     "audit:oxford": "node tools/oxford-index-audit.js",
-    "audit:coverage": "node tools/oxford-coverage-audit.js"
+    "audit:coverage": "node tools/oxford-coverage-audit.js",
+    "audit:sentences": "node tools/sentence-question-audit.js"
   },
   "devDependencies": {
     "javascript-obfuscator": "^4.1.1",
