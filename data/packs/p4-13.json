@@ -58,7 +58,7 @@
         }
       ],
       "distractors": [
-        "expand",
+        "float",
         "disappear",
         "freeze"
       ],
