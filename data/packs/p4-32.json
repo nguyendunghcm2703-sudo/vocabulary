@@ -219,8 +219,8 @@
       ],
       "distractors": [
         "training",
-        "medicine",
-        "payment"
+        "payment",
+        "permission"
       ],
       "status": "draft",
       "icon": "📘",
@@ -693,8 +693,8 @@
       },
       "examples": [
         {
-          "en": "We will go for a walk unless it rains.",
-          "vi": "Chúng tôi sẽ đi dạo trừ khi trời mưa."
+          "en": "We will go for a walk unless it rains; if it does, we will stay inside.",
+          "vi": "Chúng tôi sẽ đi dạo trừ khi trời mưa; nếu trời mưa, chúng tôi sẽ ở trong nhà."
         },
         {
           "en": "You cannot enter unless you have a ticket.",
@@ -824,7 +824,7 @@
       "distractors": [
         "unusual",
         "uncomfortable",
-        "unimportant"
+        "unfinished"
       ],
       "status": "draft",
       "icon": "📘",
