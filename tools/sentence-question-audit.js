@@ -46,6 +46,8 @@ const normalize = value => String(value || '').toLowerCase().replace(/[^a-z0-9]+
 const findings = [];
 let exampleCount = 0;
 let examplesWithoutTarget = 0;
+let gapApprovedExamples = 0;
+let contextOnlyExamples = 0;
 const examplesWithoutTargetDetails = [];
 
 for (const word of words) {
@@ -65,6 +67,7 @@ for (const word of words) {
         wordId: word.id,
         word: spelling,
         pos: word.pos,
+        gapApproved: example.gapApproved === true,
         file: word._file,
         examples: word.examples.map(item => ({ en: item.en, vi: item.vi }))
       });
@@ -73,6 +76,8 @@ for (const word of words) {
   }
 
   exampleCount++;
+  if (example.gapApproved === true) gapApprovedExamples++;
+  else contextOnlyExamples++;
   const match = String(example.en).match(targetRe);
   if (!match) continue;
   const inflectedForm = match[0];
@@ -144,6 +149,8 @@ const report = {
     packsDeclared: (manifest.packs || []).length,
     wordsLoaded: words.length,
     examplesChecked: exampleCount,
+    gapApprovedExamples,
+    contextOnlyExamples,
     wordsWithExamplesButNoTargetMatch: examplesWithoutTarget
   },
   packErrors,
