@@ -169,8 +169,8 @@
       },
       "examples": [
         {
-          "en": "I go to the gym after work.",
-          "vi": "Tôi đến phòng tập sau giờ làm."
+          "en": "I go to the gym after work to lift weights and exercise.",
+          "vi": "Tôi đến phòng tập sau giờ làm để nâng tạ và tập thể dục."
         },
         {
           "en": "The hotel has a small gym.",
@@ -569,8 +569,8 @@
       },
       "examples": [
         {
-          "en": "He works at the local hospital.",
-          "vi": "Anh ấy làm việc tại bệnh viện địa phương."
+          "en": "He works at the local hospital, caring for patients as a nurse.",
+          "vi": "Anh ấy làm việc tại bệnh viện địa phương, chăm sóc bệnh nhân với vai trò y tá."
         },
         {
           "en": "She went to hospital for a check-up.",
@@ -809,8 +809,8 @@
       },
       "examples": [
         {
-          "en": "We had ice cream after lunch.",
-          "vi": "Chúng tôi ăn kem sau bữa trưa."
+          "en": "We had ice cream after lunch, a cold sweet dessert made from milk and sugar.",
+          "vi": "Chúng tôi ăn kem sau bữa trưa, một món tráng miệng lạnh và ngọt làm từ sữa và đường."
         },
         {
           "en": "Would you like chocolate ice cream?",
