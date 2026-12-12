@@ -738,8 +738,8 @@
         }
       ],
       "distractors": [
-        "instructor",
-        "leader",
+        "customer",
+        "passenger",
         "manual"
       ],
       "status": "draft",
