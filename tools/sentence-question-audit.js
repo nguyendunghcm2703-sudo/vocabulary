@@ -28,6 +28,7 @@ const normalize = value => String(value || '').toLowerCase().replace(/[^a-z0-9]+
 const findings = [];
 let exampleCount = 0;
 let examplesWithoutTarget = 0;
+const examplesWithoutTargetDetails = [];
 
 for (const word of words) {
   const spelling = String(word.word || '').trim();
@@ -40,7 +41,16 @@ for (const word of words) {
   // buildP('gap') uses the first example containing the target.
   const example = (word.examples || []).find(item => targetRe.test(item.en || ''));
   if (!example) {
-    if ((word.examples || []).length) examplesWithoutTarget++;
+    if ((word.examples || []).length) {
+      examplesWithoutTarget++;
+      examplesWithoutTargetDetails.push({
+        wordId: word.id,
+        word: spelling,
+        pos: word.pos,
+        file: word._file,
+        examples: word.examples.map(item => ({ en: item.en, vi: item.vi }))
+      });
+    }
     continue;
   }
 
@@ -119,6 +129,7 @@ const report = {
     wordsWithExamplesButNoTargetMatch: examplesWithoutTarget
   },
   packErrors,
+  examplesWithoutTargetDetails,
   summary: {
     findings: findings.length,
     byCode: counts
