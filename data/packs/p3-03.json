@@ -172,9 +172,9 @@
         }
       ],
       "distractors": [
-        "container",
-        "case",
-        "bag"
+        "table",
+        "chair",
+        "door"
       ],
       "status": "draft",
       "icon": "📦",
