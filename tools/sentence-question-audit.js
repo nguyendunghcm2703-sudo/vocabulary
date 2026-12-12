@@ -1,0 +1,146 @@
+'use strict';
+
+// Audit the exact sentence-gap construction currently used by buildP().
+// This is a conservative static checker: it detects morphology leakage and
+// surfaces same-POS distractors for review. It does NOT claim to prove
+// semantic uniqueness; those cases require human/semantic review.
+const fs = require('fs');
+const path = require('path');
+
+const root = path.resolve(__dirname, '..');
+const manifest = JSON.parse(fs.readFileSync(path.join(root, 'data/manifest.json'), 'utf8'));
+const words = [];
+const packErrors = [];
+
+for (const entry of manifest.packs || []) {
+  const file = path.join(root, 'data', entry.file);
+  try {
+    const pack = JSON.parse(fs.readFileSync(file, 'utf8'));
+    for (const word of pack.words || []) words.push({ ...word, _file: entry.file });
+  } catch (error) {
+    packErrors.push({ file: entry.file, error: error.message });
+  }
+}
+
+const byText = new Map(words.map(word => [String(word.word || '').toLowerCase(), word]));
+const escapeRegExp = value => String(value).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const normalize = value => String(value || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+const findings = [];
+let exampleCount = 0;
+let examplesWithoutTarget = 0;
+
+for (const word of words) {
+  const spelling = String(word.word || '').trim();
+  if (!spelling) continue;
+  const targetRe = new RegExp('\\b' + escapeRegExp(spelling) + '(s|es)?\\b', 'i');
+  const distractors = (word.distractors || [])
+    .map(value => byText.get(String(value).toLowerCase()))
+    .filter(Boolean);
+
+  // buildP('gap') uses the first example containing the target.
+  const example = (word.examples || []).find(item => targetRe.test(item.en || ''));
+  if (!example) {
+    if ((word.examples || []).length) examplesWithoutTarget++;
+    continue;
+  }
+
+  exampleCount++;
+  const match = String(example.en).match(targetRe);
+  if (!match) continue;
+  const suffix = match[1] || '';
+  const prompt = String(example.en).replace(targetRe, '_____' + suffix);
+
+  if (suffix) {
+    findings.push({
+      severity: 'REVIEW',
+      code: 'MORPHOLOGY_LEFT_OUTSIDE_GAP',
+      wordId: word.id,
+      word: spelling,
+      file: word._file,
+      sentence: example.en,
+      generatedPrompt: prompt,
+      detail: 'The generated blank leaves an inflection suffix outside the answer area.'
+    });
+  }
+
+  const seen = new Set();
+  for (const distractor of distractors) {
+    const key = normalize(distractor.word);
+    if (!key || seen.has(key)) continue;
+    seen.add(key);
+
+    if (normalize(distractor.word) === normalize(spelling)) {
+      findings.push({
+        severity: 'REVIEW',
+        code: 'DUPLICATE_TARGET_OPTION',
+        wordId: word.id,
+        word: spelling,
+        distractor: distractor.word,
+        file: word._file,
+        sentence: example.en,
+        generatedPrompt: prompt,
+        detail: 'A distractor duplicates the target after normalization.'
+      });
+      continue;
+    }
+
+    if (word.pos && distractor.pos && word.pos === distractor.pos) {
+      const filled = prompt.replace('_____', distractor.word + suffix);
+      findings.push({
+        severity: 'REVIEW',
+        code: 'SAME_PART_OF_SPEECH_DISTRACTOR',
+        wordId: word.id,
+        word: spelling,
+        distractor: distractor.word,
+        pos: word.pos,
+        file: word._file,
+        sentence: example.en,
+        generatedPrompt: prompt,
+        candidateSentence: filled,
+        detail: 'Same-part-of-speech distractor: check grammar and meaning; static POS matching cannot decide semantic validity.'
+      });
+    }
+  }
+}
+
+const counts = findings.reduce((result, item) => {
+  result[item.code] = (result[item.code] || 0) + 1;
+  return result;
+}, {});
+const report = {
+  generatedAt: new Date().toISOString(),
+  scope: {
+    packsDeclared: (manifest.packs || []).length,
+    wordsLoaded: words.length,
+    examplesChecked: exampleCount,
+    wordsWithExamplesButNoTargetMatch: examplesWithoutTarget
+  },
+  packErrors,
+  summary: {
+    findings: findings.length,
+    byCode: counts
+  },
+  findings
+};
+
+const jsonArg = process.argv.indexOf('--json');
+if (jsonArg >= 0 && process.argv[jsonArg + 1]) {
+  const output = path.resolve(process.argv[jsonArg + 1]);
+  fs.mkdirSync(path.dirname(output), { recursive: true });
+  fs.writeFileSync(output, JSON.stringify(report, null, 2) + '\\n');
+  console.log('Detailed report written to ' + output);
+}
+
+console.log('Sentence-question audit');
+console.log('Packs: ' + report.scope.packsDeclared +
+  ' | Words: ' + report.scope.wordsLoaded +
+  ' | Examples checked: ' + report.scope.examplesChecked);
+console.log('Findings: ' + report.summary.findings);
+for (const [code, count] of Object.entries(counts)) console.log('  ' + code + ': ' + count);
+if (packErrors.length) {
+  console.error('Unreadable packs: ' + packErrors.length);
+  for (const item of packErrors) console.error('  ' + item.file + ': ' + item.error);
+  process.exitCode = 1;
+}
+console.log('Note: REVIEW findings are candidates for manual/semantic review, not proven wrong answers.');
+console.log(JSON.stringify(findings.slice(0, 30), null, 2));
