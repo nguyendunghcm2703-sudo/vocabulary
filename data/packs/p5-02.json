@@ -289,8 +289,8 @@
       },
       "examples": [
         {
-          "en": "Apparently, the meeting has been moved to Friday.",
-          "vi": "Theo như được biết, cuộc họp đã được chuyển sang thứ Sáu."
+          "en": "Apparently, the meeting has been moved to Friday; Anna told me, but I have not checked.",
+          "vi": "Có vẻ như cuộc họp đã được chuyển sang thứ Sáu; Anna nói với tôi vậy, nhưng tôi chưa kiểm tra lại."
         },
         {
           "en": "The task was apparently simple, but it required careful planning.",
@@ -417,8 +417,8 @@
       },
       "examples": [
         {
-          "en": "Please wear clothes that are appropriate for the event.",
-          "vi": "Vui lòng mặc trang phục phù hợp với sự kiện."
+          "en": "The language in this children's book is appropriate for six-year-olds; it contains no difficult vocabulary.",
+          "vi": "Ngôn ngữ trong cuốn sách thiếu nhi này phù hợp với trẻ sáu tuổi; sách không có từ vựng khó."
         },
         {
           "en": "This example is appropriate for a beginner lesson.",
@@ -426,9 +426,9 @@
         }
       ],
       "distractors": [
-        "wooden",
-        "weekly",
-        "circular"
+        "complicated",
+        "offensive",
+        "technical"
       ],
       "status": "draft",
       "icon": "🧭",
