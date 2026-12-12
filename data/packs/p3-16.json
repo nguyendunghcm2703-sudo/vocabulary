@@ -58,9 +58,9 @@
         }
       ],
       "distractors": [
-        "password",
-        "address",
-        "label"
+        "calendar",
+        "bicycle",
+        "sandwich"
       ],
       "status": "draft",
       "icon": "📗",
