@@ -306,9 +306,9 @@
         }
       ],
       "distractors": [
-        "location",
-        "place",
-        "building"
+        "campus",
+        "architect",
+        "construction"
       ],
       "status": "draft",
       "icon": "📗",
