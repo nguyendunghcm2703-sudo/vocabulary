@@ -778,9 +778,9 @@
         }
       ],
       "distractors": [
-        "area",
-        "subject",
-        "sector"
+        "problem",
+        "journey",
+        "device"
       ],
       "status": "draft",
       "icon": "📗",
