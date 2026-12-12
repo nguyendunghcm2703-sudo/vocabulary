@@ -498,9 +498,9 @@
         }
       ],
       "distractors": [
-        "see",
-        "watch",
-        "find"
+        "find",
+        "avoid",
+        "touch"
       ],
       "status": "draft",
       "icon": "👀",
