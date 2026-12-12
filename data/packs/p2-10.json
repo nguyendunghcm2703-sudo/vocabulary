@@ -327,9 +327,9 @@
         }
       ],
       "distractors": [
-        "eat",
         "drink",
-        "wear"
+        "wear",
+        "drive"
       ],
       "status": "draft",
       "icon": "👨‍🍳",
