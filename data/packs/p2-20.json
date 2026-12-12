@@ -699,8 +699,8 @@
       ],
       "distractors": [
         "difficult",
-        "dangerous",
-        "expensive"
+        "complicated",
+        "confusing"
       ],
       "status": "draft",
       "icon": "📘",
