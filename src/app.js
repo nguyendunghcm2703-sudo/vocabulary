@@ -704,7 +704,12 @@ function buildP(id,act){
   else if(act==='lis'){ch(short(w),d.map(short));q.prompt=`<button class="snd" data-a="say" data-v="${esc(w.word)}" style="width:84px;height:84px" aria-label="${t('Nghe','Listen')}">${ICON.snd.replace(/26/g,'38')}</button><div class="s">${t('Nghe và chọn nghĩa','Listen and choose the meaning')}</div>`}
   else if(act==='rec'){ch(w.word,d.map(x=>x.word));q.prompt=`<div class="v d">${esc(short(w))}</div><div class="s">${t('Từ nào khớp nghĩa này?','Which word matches this meaning?')}</div>`}
   else if(act==='ctx'){ch(short(w),d.map(short));q.prompt=`<div class="sent">${esc(ex.en).replace(re,m=>'<b class="hl">'+m+'</b>')}</div><div class="s">${t('Từ in đậm có nghĩa là gì?','What does the bold word mean?')}</div>`}
-  else if(act==='gap'){ch(w.word,d.map(x=>x.word));q.prompt=`<div class="sent">${esc(ex.en).replace(re,(m,s)=>'_____'+(s||''))}</div><div class="s">${t('Điền từ còn thiếu','Fill in the missing word')}</div>`}
+  else if(act==='gap'){
+    const match=ex.en.match(re);
+    const answer=match?match[0]:w.word;
+    ch(answer,d.map(x=>x.word));
+    q.prompt=`<div class="sent">${esc(ex.en).replace(re,'_____')}</div><div class="s">${t('Điền từ còn thiếu','Fill in the missing word')}</div>`;
+  }
   else if(act==='recall'){q.kind='recall';q.prompt=`<div class="v d">${esc(short(w))}</div>`}
   return q;
 }
