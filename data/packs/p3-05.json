@@ -36,8 +36,8 @@
       },
       "examples": [
         {
-          "en": "She has a red hat.",
-          "vi": "Cô ấy có một cái mũ đỏ."
+          "en": "She put on a red hat to keep the sun off her head.",
+          "vi": "Cô ấy đội chiếc mũ đỏ để che nắng cho đầu."
         },
         {
           "en": "Put on your hat.",
@@ -76,8 +76,8 @@
       },
       "examples": [
         {
-          "en": "He has a black coat.",
-          "vi": "Anh ấy có một cái áo khoác đen."
+          "en": "He buttoned his black coat before stepping out into the snow.",
+          "vi": "Anh ấy cài cúc chiếc áo khoác đen trước khi bước ra ngoài tuyết."
         },
         {
           "en": "Where is my coat?",
@@ -292,8 +292,8 @@
       },
       "examples": [
         {
-          "en": "What colour is your bag?",
-          "vi": "Cái túi của bạn màu gì?"
+          "en": "What colour is your bag? Is it red, blue, or green?",
+          "vi": "Túi của bạn màu gì? Nó màu đỏ, xanh dương hay xanh lá?"
         },
         {
           "en": "Red is my favourite colour.",
@@ -301,7 +301,7 @@
         }
       ],
       "distractors": [
-        "shade",
+        "material",
         "pattern",
         "shape"
       ],
