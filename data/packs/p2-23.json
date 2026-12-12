@@ -49,8 +49,8 @@
       },
       "examples": [
         {
-          "en": "That's a good idea.",
-          "vi": "Đó là một ý tưởng hay."
+          "en": "That's a good idea; it will solve the problem without costing anything.",
+          "vi": "Đó là một ý tưởng hay; nó sẽ giải quyết vấn đề mà không tốn chi phí."
         },
         {
           "en": "We had a good time together.",
@@ -89,8 +89,8 @@
       },
       "examples": [
         {
-          "en": "I said goodbye to my colleagues.",
-          "vi": "Tôi đã nói lời tạm biệt với các đồng nghiệp."
+          "en": "I said goodbye to my colleagues before leaving the office for the last time.",
+          "vi": "Tôi nói lời tạm biệt với các đồng nghiệp trước khi rời văn phòng lần cuối."
         },
         {
           "en": "Goodbye, and have a safe journey.",
@@ -129,8 +129,8 @@
       },
       "examples": [
         {
-          "en": "You did a great job.",
-          "vi": "Bạn đã làm rất tốt."
+          "en": "You did a great job; everything is correct and the result is excellent.",
+          "vi": "Bạn đã làm rất tốt; mọi thứ đều chính xác và kết quả thật xuất sắc."
         },
         {
           "en": "We had a great weekend by the sea.",
@@ -249,8 +249,8 @@
       },
       "examples": [
         {
-          "en": "Can you guess my age?",
-          "vi": "Bạn có đoán được tuổi của tôi không?"
+          "en": "Can you guess my age without knowing the exact number?",
+          "vi": "Bạn có thể đoán tuổi của tôi mà không biết con số chính xác không?"
         },
         {
           "en": "I don't know, so I'll have to guess.",
@@ -289,8 +289,8 @@
       },
       "examples": [
         {
-          "en": "My brother plays the guitar in a band.",
-          "vi": "Anh trai tôi chơi ghi-ta trong một ban nhạc."
+          "en": "My brother plays the guitar in a band, strumming the strings with a pick.",
+          "vi": "Anh trai tôi chơi ghi-ta trong một ban nhạc, gảy các dây đàn bằng miếng gảy."
         },
         {
           "en": "She is learning to play the guitar.",
@@ -329,8 +329,8 @@
       },
       "examples": [
         {
-          "en": "The journey takes about half an hour.",
-          "vi": "Chuyến đi mất khoảng nửa tiếng."
+          "en": "The journey takes about half an hour, or thirty minutes.",
+          "vi": "Chuyến đi mất khoảng nửa giờ, tức là ba mươi phút."
         },
         {
           "en": "I ate half of the sandwich.",
@@ -409,8 +409,8 @@
       },
       "examples": [
         {
-          "en": "I'm happy to see you again.",
-          "vi": "Tôi rất vui khi gặp lại bạn."
+          "en": "I'm happy to see you again; your visit has made my day.",
+          "vi": "Tôi rất vui khi gặp lại bạn; chuyến thăm của bạn đã làm ngày hôm nay của tôi trở nên thật vui."
         },
         {
           "en": "She looks happy with her new job.",
@@ -649,8 +649,8 @@
       },
       "examples": [
         {
-          "en": "She smiled and said hello.",
-          "vi": "Cô ấy mỉm cười và nói xin chào."
+          "en": "She smiled and said hello when she met me for the first time.",
+          "vi": "Cô ấy mỉm cười và chào tôi khi lần đầu gặp tôi."
         },
         {
           "en": "Hello, can I speak to Mr Lee?",
@@ -729,8 +729,8 @@
       },
       "examples": [
         {
-          "en": "Please come here for a moment.",
-          "vi": "Vui lòng đến đây một lát."
+          "en": "Please come here, to the place where I am standing, for a moment.",
+          "vi": "Làm ơn đến đây, chỗ tôi đang đứng, một lát nhé."
         },
         {
           "en": "I live near here.",
