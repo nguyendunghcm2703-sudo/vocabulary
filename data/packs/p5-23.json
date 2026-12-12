@@ -347,8 +347,8 @@
       ],
       "distractors": [
         "glance",
-        "notice",
-        "watch"
+        "ignore",
+        "approach"
       ],
       "status": "draft",
       "icon": "📘",
