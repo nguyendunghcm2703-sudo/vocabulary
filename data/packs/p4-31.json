@@ -209,8 +209,8 @@
       },
       "examples": [
         {
-          "en": "That blue bicycle is theirs.",
-          "vi": "Chiếc xe đạp màu xanh đó là của họ."
+          "en": "That blue bicycle belongs to them, so it is theirs.",
+          "vi": "Chiếc xe đạp màu xanh đó thuộc về họ, vì vậy nó là của họ."
         },
         {
           "en": "Our seats are near the front, and theirs are at the back.",
@@ -338,9 +338,9 @@
         }
       ],
       "distractors": [
-        "however",
-        "instead",
-        "meanwhile"
+        "similarly",
+        "previously",
+        "occasionally"
       ],
       "status": "draft",
       "icon": "➡️",
