@@ -769,8 +769,8 @@
       },
       "examples": [
         {
-          "en": "She wants to work in the field of technology.",
-          "vi": "Cô ấy muốn làm việc trong lĩnh vực công nghệ."
+          "en": "She wants to work in the field of technology, developing software and computer systems.",
+          "vi": "Cô ấy muốn làm việc trong lĩnh vực công nghệ, phát triển phần mềm và các hệ thống máy tính."
         },
         {
           "en": "The children played in a field near the river.",
@@ -778,9 +778,9 @@
         }
       ],
       "distractors": [
-        "career",
-        "profession",
-        "industry"
+        "kitchen",
+        "journey",
+        "weather"
       ],
       "status": "draft",
       "icon": "📗",
