@@ -249,8 +249,8 @@
       },
       "examples": [
         {
-          "en": "The book costs five pounds.",
-          "vi": "Cuốn sách có giá năm bảng Anh."
+          "en": "The book costs five pounds in the UK; the price is shown with the £ symbol.",
+          "vi": "Cuốn sách có giá năm bảng Anh ở Vương quốc Anh; giá được ghi bằng ký hiệu £."
         },
         {
           "en": "I bought a pound of apples.",
