@@ -287,8 +287,8 @@
         }
       ],
       "distractors": [
-        "cook",
-        "drink",
+        "sleep",
+        "swim",
         "wear"
       ],
       "status": "draft",
