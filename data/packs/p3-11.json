@@ -49,8 +49,8 @@
       },
       "examples": [
         {
-          "en": "I use an app to practise English every day.",
-          "vi": "Tôi dùng một ứng dụng để luyện tiếng Anh mỗi ngày."
+          "en": "I use an app on my phone to practise English every day.",
+          "vi": "Tôi dùng một ứng dụng trên điện thoại để luyện tiếng Anh mỗi ngày."
         },
         {
           "en": "This app is easy to use.",
@@ -58,8 +58,8 @@
         }
       ],
       "distractors": [
-        "website",
-        "device",
+        "book",
+        "television",
         "keyboard"
       ],
       "status": "draft",
