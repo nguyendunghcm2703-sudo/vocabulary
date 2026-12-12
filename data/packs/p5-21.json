@@ -304,7 +304,7 @@
       "distractors": [
         "decision",
         "instruction",
-        "collection"
+        "price"
       ],
       "status": "draft",
       "icon": "📘",
@@ -697,8 +697,8 @@
       },
       "examples": [
         {
-          "en": "There has been a significant improvement in the service.",
-          "vi": "Dịch vụ đã có sự cải thiện đáng kể."
+          "en": "There has been a significant improvement in the service, with waiting times falling by half.",
+          "vi": "Dịch vụ đã được cải thiện đáng kể, với thời gian chờ giảm một nửa."
         },
         {
           "en": "The study made a significant contribution to the field.",
@@ -737,8 +737,8 @@
       },
       "examples": [
         {
-          "en": "The number of visitors increased significantly this year.",
-          "vi": "Số lượng khách tham quan tăng đáng kể trong năm nay."
+          "en": "The number of visitors increased significantly, from 1,000 to 10,000, this year.",
+          "vi": "Số lượng khách tham quan tăng đáng kể trong năm nay, từ 1.000 lên 10.000 người."
         },
         {
           "en": "The new method significantly reduces the time needed.",
