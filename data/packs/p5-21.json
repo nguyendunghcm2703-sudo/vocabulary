@@ -293,8 +293,8 @@
       },
       "examples": [
         {
-          "en": "The shop offers a wide selection of books.",
-          "vi": "Cửa hàng cung cấp nhiều loại sách để lựa chọn."
+          "en": "The shop offers a wide selection of books, from novels to travel guides.",
+          "vi": "Cửa hàng có nhiều loại sách để lựa chọn, từ tiểu thuyết đến sách hướng dẫn du lịch."
         },
         {
           "en": "Our final selection will be announced tomorrow.",
@@ -302,9 +302,9 @@
         }
       ],
       "distractors": [
-        "decision",
-        "instruction",
-        "price"
+        "display",
+        "delivery",
+        "payment"
       ],
       "status": "draft",
       "icon": "📘",
