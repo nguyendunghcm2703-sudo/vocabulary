@@ -409,8 +409,8 @@
       },
       "examples": [
         {
-          "en": "The weather is warm in May.",
-          "vi": "Thời tiết ấm áp vào tháng Năm."
+          "en": "May is the fifth month of the year, after April and before June.",
+          "vi": "Tháng Năm là tháng thứ năm trong năm, sau tháng Tư và trước tháng Sáu."
         },
         {
           "en": "Our holiday begins in May.",
@@ -449,8 +449,8 @@
       },
       "examples": [
         {
-          "en": "I need more time to finish this.",
-          "vi": "Tôi cần thêm thời gian để hoàn thành việc này."
+          "en": "I need more time than I was given to finish this.",
+          "vi": "Tôi cần nhiều thời gian hơn khoảng thời gian đã được cho để hoàn thành việc này."
         },
         {
           "en": "Would you like more coffee?",
@@ -489,8 +489,8 @@
       },
       "examples": [
         {
-          "en": "Most students enjoy the activity.",
-          "vi": "Hầu hết học sinh thích hoạt động này."
+          "en": "Most students enjoy the activity; nearly all of them chose it as their favourite.",
+          "vi": "Hầu hết học sinh thích hoạt động này; gần như tất cả đều chọn nó là hoạt động yêu thích."
         },
         {
           "en": "I spend most of my free time reading.",
@@ -569,8 +569,8 @@
       },
       "examples": [
         {
-          "en": "You must wear a seat belt.",
-          "vi": "Bạn phải thắt dây an toàn."
+          "en": "You must wear a seat belt; the law requires every passenger to do so.",
+          "vi": "Bạn phải thắt dây an toàn; luật pháp yêu cầu mọi hành khách đều phải làm vậy."
         },
         {
           "en": "I must remember to call her.",
@@ -689,8 +689,8 @@
       },
       "examples": [
         {
-          "en": "The test result was negative.",
-          "vi": "Kết quả xét nghiệm là âm tính."
+          "en": "The test result was negative, meaning the infection was not detected.",
+          "vi": "Kết quả xét nghiệm là âm tính, nghĩa là không phát hiện thấy nhiễm trùng."
         },
         {
           "en": "Try to avoid negative comments.",
@@ -729,8 +729,8 @@
       },
       "examples": [
         {
-          "en": "I never drink coffee at night.",
-          "vi": "Tôi không bao giờ uống cà phê vào buổi tối."
+          "en": "I never drink coffee at night; I avoid it completely after sunset.",
+          "vi": "Tôi không bao giờ uống cà phê vào ban đêm; tôi hoàn toàn tránh uống sau khi mặt trời lặn."
         },
         {
           "en": "He has never visited Japan.",
@@ -769,8 +769,8 @@
       },
       "examples": [
         {
-          "en": "She has a new phone.",
-          "vi": "Cô ấy có một chiếc điện thoại mới."
+          "en": "She has a new phone; she bought it yesterday and it has never been used before.",
+          "vi": "Cô ấy có một chiếc điện thoại mới; cô ấy mua nó hôm qua và nó chưa từng được sử dụng trước đó."
         },
         {
           "en": "We are learning a new skill.",
