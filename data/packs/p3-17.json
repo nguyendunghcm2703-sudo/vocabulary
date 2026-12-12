@@ -140,9 +140,9 @@
         }
       ],
       "distractors": [
-        "power",
-        "authority",
-        "influence"
+        "problem",
+        "method",
+        "journey"
       ],
       "status": "draft",
       "icon": "📗",
@@ -261,8 +261,8 @@
       ],
       "distractors": [
         "centre",
-        "middle",
-        "edge"
+        "edge",
+        "surface"
       ],
       "status": "draft",
       "icon": "📗",
