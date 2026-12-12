@@ -738,9 +738,9 @@
         }
       ],
       "distractors": [
-        "look",
-        "watch",
-        "hear"
+        "hear",
+        "smell",
+        "touch"
       ],
       "status": "draft",
       "icon": "👁️",
