@@ -133,8 +133,8 @@
       },
       "examples": [
         {
-          "en": "They spent their holiday on the southern coast.",
-          "vi": "Họ dành kỳ nghỉ ở bờ biển phía nam."
+          "en": "They spent their holiday on the southern coast, not the northern coast.",
+          "vi": "Họ dành kỳ nghỉ ở bờ biển phía nam, không phải bờ biển phía bắc."
         },
         {
           "en": "The southern part of the city is quieter.",
@@ -142,9 +142,9 @@
         }
       ],
       "distractors": [
-        "urban",
-        "historic",
-        "mountainous"
+        "northern",
+        "eastern",
+        "western"
       ],
       "status": "draft",
       "icon": "🧭",
