@@ -809,8 +809,8 @@
       },
       "examples": [
         {
-          "en": "This is a fast train.",
-          "vi": "Đây là một chuyến tàu nhanh."
+          "en": "This is a fast train; it reaches the next city in twenty minutes.",
+          "vi": "Đây là một chuyến tàu nhanh; nó đến thành phố kế tiếp chỉ trong hai mươi phút."
         },
         {
           "en": "We need a faster way to get there.",
