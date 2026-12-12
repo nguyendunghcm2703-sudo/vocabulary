@@ -542,9 +542,9 @@
         }
       ],
       "distractors": [
-        "unfair",
+        "expensive",
         "unusual",
-        "unpleasant"
+        "unfair"
       ],
       "status": "draft",
       "icon": "📘",
