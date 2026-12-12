@@ -116,8 +116,8 @@
       },
       "examples": [
         {
-          "en": "The river is long.",
-          "vi": "Con sông dài."
+          "en": "The river is long and flows all the way from the mountains to the sea.",
+          "vi": "Con sông dài và chảy suốt từ vùng núi ra biển."
         },
         {
           "en": "There is a town next to the river.",
@@ -126,8 +126,8 @@
       ],
       "distractors": [
         "lake",
-        "stream",
-        "waterfall"
+        "waterfall",
+        "mountain"
       ],
       "status": "draft",
       "icon": "🏞️",
