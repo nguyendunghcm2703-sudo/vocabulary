@@ -54,9 +54,9 @@
         }
       ],
       "distractors": [
-        "skill",
         "problem",
-        "chance"
+        "chance",
+        "ticket"
       ],
       "status": "draft",
       "icon": "📗",
