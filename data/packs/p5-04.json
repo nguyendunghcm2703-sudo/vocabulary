@@ -49,8 +49,8 @@
       },
       "examples": [
         {
-          "en": "We need to calculate the total cost before we order.",
-          "vi": "Chúng ta cần tính tổng chi phí trước khi đặt hàng."
+          "en": "We need to calculate the total cost exactly by adding each item's price before we order.",
+          "vi": "Chúng ta cần tính chính xác tổng chi phí bằng cách cộng giá từng món trước khi đặt hàng."
         },
         {
           "en": "I calculated that the journey would take two hours.",
@@ -58,9 +58,9 @@
         }
       ],
       "distractors": [
-        "estimate",
-        "compare",
-        "measure"
+        "cancel",
+        "decorate",
+        "deliver"
       ],
       "status": "draft",
       "icon": "🧭",
@@ -169,8 +169,8 @@
       },
       "examples": [
         {
-          "en": "The hall has a capacity of five hundred people.",
-          "vi": "Hội trường có sức chứa năm trăm người."
+          "en": "The hall has a seating capacity of five hundred people.",
+          "vi": "Hội trường có sức chứa chỗ ngồi là năm trăm người."
         },
         {
           "en": "The team is working at full capacity this week.",
@@ -178,8 +178,8 @@
         }
       ],
       "distractors": [
-        "limit",
         "weight",
+        "temperature",
         "distance"
       ],
       "status": "draft",
@@ -594,9 +594,9 @@
         }
       ],
       "distractors": [
-        "carelessly",
-        "briefly",
-        "rarely"
+        "upstairs",
+        "yesterday",
+        "politely"
       ],
       "status": "draft",
       "icon": "🧭",
