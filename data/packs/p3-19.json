@@ -449,8 +449,8 @@
       },
       "examples": [
         {
-          "en": "The discovery changed how people understood the past.",
-          "vi": "Phát hiện đó đã thay đổi cách mọi người hiểu về quá khứ."
+          "en": "The discovery of an ancient city changed how people understood the past.",
+          "vi": "Việc phát hiện ra một thành phố cổ đã thay đổi cách con người hiểu về quá khứ."
         },
         {
           "en": "The team celebrated its latest discovery.",
@@ -460,7 +460,7 @@
       "distractors": [
         "failure",
         "loss",
-        "invention"
+        "conversation"
       ],
       "status": "draft",
       "icon": "📗",
