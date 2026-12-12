@@ -809,8 +809,8 @@
       },
       "examples": [
         {
-          "en": "I lived there for a short period.",
-          "vi": "Tôi đã sống ở đó trong một khoảng thời gian ngắn."
+          "en": "I lived there for a short period, from June until August.",
+          "vi": "Tôi đã sống ở đó trong một khoảng thời gian ngắn, từ tháng Sáu đến tháng Tám."
         },
         {
           "en": "Our English period starts at ten.",
@@ -818,9 +818,9 @@
         }
       ],
       "distractors": [
-        "moment",
         "place",
-        "person"
+        "person",
+        "building"
       ],
       "status": "draft",
       "icon": "📘",
