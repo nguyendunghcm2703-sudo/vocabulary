@@ -163,8 +163,8 @@
       },
       "examples": [
         {
-          "en": "The box is on the floor.",
-          "vi": "Cái hộp ở trên sàn."
+          "en": "I packed the books into a cardboard box before moving house.",
+          "vi": "Tôi đóng sách vào một chiếc hộp các-tông trước khi chuyển nhà."
         },
         {
           "en": "There are five eggs in the box.",
@@ -172,9 +172,9 @@
         }
       ],
       "distractors": [
-        "table",
-        "chair",
-        "door"
+        "suitcase",
+        "drawer",
+        "cupboard"
       ],
       "status": "draft",
       "icon": "📦",
@@ -252,9 +252,9 @@
         }
       ],
       "distractors": [
-        "cup",
-        "plate",
-        "key"
+        "pencil",
+        "ruler",
+        "eraser"
       ],
       "status": "draft",
       "icon": "🖊️",
