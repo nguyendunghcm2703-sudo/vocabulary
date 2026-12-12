@@ -49,8 +49,8 @@
       },
       "examples": [
         {
-          "en": "I can speak a little English, so I am able to help you.",
-          "vi": "Tôi có thể nói một chút tiếng Anh, vì vậy tôi có khả năng giúp bạn."
+          "en": "I can speak a little English; I am able to have a short conversation.",
+          "vi": "Tôi có thể nói một chút tiếng Anh; tôi có thể trò chuyện ngắn bằng ngôn ngữ này."
         },
         {
           "en": "Can you help me with this bag?",
@@ -129,8 +129,8 @@
       },
       "examples": [
         {
-          "en": "We usually travel by car.",
-          "vi": "Chúng tôi thường đi du lịch bằng ô tô."
+          "en": "We usually travel by car, driving ourselves rather than taking the train or bus.",
+          "vi": "Chúng tôi thường đi bằng ô tô, tự lái thay vì đi tàu hoặc xe buýt."
         },
         {
           "en": "Her car is outside the house.",
@@ -249,8 +249,8 @@
       },
       "examples": [
         {
-          "en": "I added a carrot to the soup to give it a little sweetness.",
-          "vi": "Tôi thêm một củ cà rốt vào súp để tạo vị ngọt nhẹ."
+          "en": "I grated a carrot into the soup; this orange root vegetable gave it a little sweetness.",
+          "vi": "Tôi bào một củ cà rốt vào súp; loại củ màu cam này làm món súp có vị ngọt nhẹ."
         },
         {
           "en": "Rabbits like eating carrots.",
@@ -289,8 +289,8 @@
       },
       "examples": [
         {
-          "en": "This pen costs fifty cents.",
-          "vi": "Chiếc bút này giá năm mươi xu."
+          "en": "This pen costs fifty cents, which is less than one dollar.",
+          "vi": "Cây bút này có giá năm mươi xu, chưa đến một đô la."
         },
         {
           "en": "I only have a few cents.",
@@ -329,8 +329,8 @@
       },
       "examples": [
         {
-          "en": "The hotel is in the city centre.",
-          "vi": "Khách sạn nằm ở trung tâm thành phố."
+          "en": "The hotel is in the city centre, right in the middle of the city.",
+          "vi": "Khách sạn nằm ở trung tâm thành phố, ngay giữa thành phố."
         },
         {
           "en": "Please stand in the centre of the room.",
@@ -369,8 +369,8 @@
       },
       "examples": [
         {
-          "en": "The building was built in the last century.",
-          "vi": "Tòa nhà được xây dựng trong thế kỷ trước."
+          "en": "A century is one hundred years; three centuries are three hundred years.",
+          "vi": "Một thế kỷ là một trăm năm; ba thế kỷ là ba trăm năm."
         },
         {
           "en": "We live in the twenty-first century.",
@@ -409,8 +409,8 @@
       },
       "examples": [
         {
-          "en": "I need to change my plans.",
-          "vi": "Tôi cần thay đổi kế hoạch."
+          "en": "I need to change my plans because the train has been cancelled.",
+          "vi": "Tôi cần thay đổi kế hoạch vì chuyến tàu đã bị hủy."
         },
         {
           "en": "The weather can change quickly here.",
@@ -449,8 +449,8 @@
       },
       "examples": [
         {
-          "en": "The chart shows our sales this year.",
-          "vi": "Biểu đồ cho thấy doanh số năm nay của chúng tôi."
+          "en": "The chart shows our sales this year, using bars to compare each month.",
+          "vi": "Biểu đồ thể hiện doanh số năm nay của chúng tôi, dùng các cột để so sánh từng tháng."
         },
         {
           "en": "Please look at the chart on page two.",
@@ -489,8 +489,8 @@
       },
       "examples": [
         {
-          "en": "We found a cheap hotel near the station.",
-          "vi": "Chúng tôi tìm được một khách sạn giá rẻ gần nhà ga."
+          "en": "We found a cheap hotel near the station; it cost only twenty dollars a night.",
+          "vi": "Chúng tôi tìm được một khách sạn giá rẻ gần nhà ga; giá chỉ hai mươi đô la một đêm."
         },
         {
           "en": "These shoes are cheap but comfortable.",
