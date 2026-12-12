@@ -27,6 +27,17 @@ jobs:
       - name: Audit vocabulary data
         run: npm run audit
 
+      - name: Audit sentence question quality
+        run: npm run audit:sentences -- --json reports/sentence-question-audit.json
+
+      - name: Upload sentence-question audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sentence-question-audit
+          path: reports/sentence-question-audit.json
+          if-no-files-found: ignore
+
       - name: Audit Oxford source index
         run: npm run audit:oxford
 
