@@ -729,8 +729,8 @@
       },
       "examples": [
         {
-          "en": "This is an old photograph of my family.",
-          "vi": "Đây là bức ảnh cũ của gia đình tôi."
+          "en": "This is an old photograph of my family; it was taken over fifty years ago.",
+          "vi": "Đây là một bức ảnh cũ của gia đình tôi; nó được chụp cách đây hơn năm mươi năm."
         },
         {
           "en": "My grandfather is eighty years old.",
@@ -769,8 +769,8 @@
       },
       "examples": [
         {
-          "en": "I visit my parents once a month.",
-          "vi": "Tôi thăm bố mẹ mỗi tháng một lần."
+          "en": "I visit my parents once a month, not twice.",
+          "vi": "Tôi thăm bố mẹ mỗi tháng một lần, không phải hai lần."
         },
         {
           "en": "I once lived in a small village.",
