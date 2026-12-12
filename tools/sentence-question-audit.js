@@ -23,7 +23,24 @@ for (const entry of manifest.packs || []) {
 }
 
 const byText = new Map(words.map(word => [String(word.word || '').toLowerCase(), word]));
-const escapeRegExp = value => String(value).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const escapeRegExp = value => String(value).replace(/[.*+?^${}()|[\]\\]/g, '\\const escapeRegExp = value => String(value).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');');
+const targetRegex = value => {
+  const label = String(value || '').trim();
+  const base = label.replace(/\s*\([^)]*\)\s*$/, '').replace(/[™®©]/g, '').trim();
+  if (/^a,\s*an$/i.test(base)) return /\b(?:a|an)\b/i;
+  if (base.toLowerCase() === 'be') return /\b(?:be|am|is|are|was|were|been|being)\b/i;
+  const forms = new Set([base]);
+  if (/[bcdfghjklmnpqrstvwxyz]y$/i.test(base)) forms.add(base.slice(0, -1) + 'ies');
+  else if (/(?:s|x|z|ch|sh)$/i.test(base)) forms.add(base + 'es');
+  else forms.add(base + 's');
+  if (/e$/i.test(base)) forms.add(base + 'd');
+  else if (/[bcdfghjklmnpqrstvwxyz]y$/i.test(base)) forms.add(base.slice(0, -1) + 'ied');
+  else forms.add(base + 'ed');
+  if (/ie$/i.test(base)) forms.add(base.slice(0, -2) + 'ying');
+  else if (/e$/i.test(base) && !/(?:ee|ye|oe)$/i.test(base)) forms.add(base.slice(0, -1) + 'ing');
+  else forms.add(base + 'ing');
+  return new RegExp('\\b(?:' + [...forms].sort((a, b) => b.length - a.length).map(escapeRegExp).join('|') + ')\\b', 'i');
+};
 const normalize = value => String(value || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const findings = [];
 let exampleCount = 0;
@@ -33,7 +50,7 @@ const examplesWithoutTargetDetails = [];
 for (const word of words) {
   const spelling = String(word.word || '').trim();
   if (!spelling) continue;
-  const targetRe = new RegExp('\\b' + escapeRegExp(spelling) + '(s|es)?\\b', 'i');
+  const targetRe = targetRegex(spelling);
   const distractors = (word.distractors || [])
     .map(value => byText.get(String(value).toLowerCase()))
     .filter(Boolean);
@@ -57,12 +74,12 @@ for (const word of words) {
   exampleCount++;
   const match = String(example.en).match(targetRe);
   if (!match) continue;
-  const suffix = match[1] || '';
   const inflectedForm = match[0];
+  const baseForm = spelling.replace(/\s*\([^)]*\)\s*$/, '').replace(/[™®©]/g, '').trim();
   // Current buildP() blanks the complete surface form and expects this exact answer.
   const prompt = String(example.en).replace(targetRe, '_____');
 
-  if (suffix) {
+  if (inflectedForm.toLowerCase() !== baseForm.toLowerCase()) {
     findings.push({
       severity: 'INFO',
       code: 'INFLECTED_FORM_REQUIRED',
