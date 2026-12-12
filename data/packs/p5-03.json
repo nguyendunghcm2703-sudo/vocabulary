@@ -293,8 +293,8 @@
       },
       "examples": [
         {
-          "en": "The two plans are basically the same.",
-          "vi": "Hai kế hoạch về cơ bản giống nhau."
+          "en": "The two plans are basically the same; they differ only in the order of two steps.",
+          "vi": "Hai kế hoạch về cơ bản giống nhau; chúng chỉ khác thứ tự của hai bước."
         },
         {
           "en": "Basically, we need more time and a clearer schedule.",
@@ -302,9 +302,9 @@
         }
       ],
       "distractors": [
-        "occasionally",
-        "formally",
-        "upstairs"
+        "randomly",
+        "separately",
+        "temporarily"
       ],
       "status": "draft",
       "icon": "🧭",
