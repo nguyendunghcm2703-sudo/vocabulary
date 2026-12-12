@@ -67,7 +67,6 @@ for (const word of words) {
         wordId: word.id,
         word: spelling,
         pos: word.pos,
-        gapApproved: example.gapApproved === true,
         file: word._file,
         examples: word.examples.map(item => ({ en: item.en, vi: item.vi }))
       });
@@ -129,6 +128,7 @@ for (const word of words) {
         word: spelling,
         distractor: distractor.word,
         pos: word.pos,
+        gapApproved: example.gapApproved === true,
         file: word._file,
         sentence: example.en,
         generatedPrompt: prompt,
