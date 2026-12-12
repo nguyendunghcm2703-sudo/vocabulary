@@ -248,8 +248,8 @@
       },
       "examples": [
         {
-          "en": "The library is open until six.",
-          "vi": "Thư viện mở cửa đến sáu giờ."
+          "en": "The library is open until six, so you can go inside and borrow a book before then.",
+          "vi": "Thư viện mở cửa đến sáu giờ, vì vậy bạn có thể vào trong mượn sách trước thời điểm đó."
         },
         {
           "en": "Please leave the door open.",
@@ -368,8 +368,8 @@
       },
       "examples": [
         {
-          "en": "Would you like water or juice?",
-          "vi": "Bạn muốn nước lọc hay nước ép?"
+          "en": "Would you like water or juice? Please choose one drink.",
+          "vi": "Bạn muốn uống nước lọc hay nước ép? Vui lòng chọn một loại đồ uống."
         },
         {
           "en": "We can walk or take a bus.",
@@ -488,8 +488,8 @@
       },
       "examples": [
         {
-          "en": "Our house is near the park.",
-          "vi": "Nhà chúng tôi ở gần công viên."
+          "en": "Our house is near the park; my family and I live there.",
+          "vi": "Nhà của chúng tôi ở gần công viên; gia đình tôi và tôi sống ở đó."
         },
         {
           "en": "We invited our friends to dinner.",
@@ -568,8 +568,8 @@
       },
       "examples": [
         {
-          "en": "I'll wait for you outside.",
-          "vi": "Tôi sẽ đợi bạn ở bên ngoài."
+          "en": "I'll wait for you outside, in front of the building, not inside.",
+          "vi": "Tôi sẽ đợi bạn ở bên ngoài, phía trước tòa nhà, chứ không phải bên trong."
         },
         {
           "en": "It's cold outside today.",
@@ -608,8 +608,8 @@
       },
       "examples": [
         {
-          "en": "The plane flew over the city.",
-          "vi": "Máy bay bay qua thành phố."
+          "en": "The plane flew over the city, high above the rooftops.",
+          "vi": "Máy bay bay qua phía trên thành phố, cao hơn những mái nhà."
         },
         {
           "en": "Put a blanket over the chair.",
@@ -688,8 +688,8 @@
       },
       "examples": [
         {
-          "en": "Please read page ten.",
-          "vi": "Vui lòng đọc trang mười."
+          "en": "Please read page ten, the single page after page nine.",
+          "vi": "Vui lòng đọc trang mười, trang nằm ngay sau trang chín."
         },
         {
           "en": "I wrote the address on the last page.",
@@ -768,8 +768,8 @@
       },
       "examples": [
         {
-          "en": "The painting is above the sofa.",
-          "vi": "Bức tranh ở phía trên ghế sofa."
+          "en": "The painting, an artwork made with oil colours on canvas, is above the sofa.",
+          "vi": "Bức tranh, một tác phẩm nghệ thuật được vẽ bằng sơn dầu trên vải, nằm phía trên ghế sofa."
         },
         {
           "en": "We saw a beautiful painting at the museum.",
