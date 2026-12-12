@@ -49,8 +49,8 @@
       },
       "examples": [
         {
-          "en": "We spent the entire afternoon preparing for the presentation.",
-          "vi": "Chúng tôi dành cả buổi chiều để chuẩn bị cho bài thuyết trình."
+          "en": "We spent the entire afternoon preparing for the presentation, from lunchtime until sunset.",
+          "vi": "Chúng tôi dành trọn buổi chiều để chuẩn bị cho bài thuyết trình, từ giờ ăn trưa đến lúc mặt trời lặn."
         },
         {
           "en": "The entire team agreed with the final decision.",
@@ -58,9 +58,9 @@
         }
       ],
       "distractors": [
-        "whole",
         "partial",
-        "limited"
+        "limited",
+        "available"
       ],
       "status": "draft",
       "icon": "🧭",
