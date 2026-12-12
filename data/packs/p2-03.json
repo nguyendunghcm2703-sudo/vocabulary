@@ -77,7 +77,7 @@
       },
       "examples": [
         {
-          "en": "I drink coffee in the morning before I start my day.",
+          "en": "I drink coffee in the morning at 7 a.m. before leaving for work.",
           "vi": "Tôi uống cà phê vào buổi sáng trước khi bắt đầu ngày mới."
         },
         {
@@ -237,7 +237,7 @@
       },
       "examples": [
         {
-          "en": "What time is it?",
+          "en": "What time is it? Is it already 8:15?",
           "vi": "Bây giờ là mấy giờ?"
         },
         {
@@ -277,7 +277,7 @@
       },
       "examples": [
         {
-          "en": "The class is one hour long.",
+          "en": "The class lasts one hour, from 9:00 to 10:00.",
           "vi": "Buổi học kéo dài một tiếng."
         },
         {
@@ -317,7 +317,7 @@
       },
       "examples": [
         {
-          "en": "Wait a minute, please.",
+          "en": "A minute has sixty seconds.",
           "vi": "Làm ơn đợi một phút."
         },
         {
