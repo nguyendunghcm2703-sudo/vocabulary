@@ -609,8 +609,8 @@
       },
       "examples": [
         {
-          "en": "It's very hot outside today.",
-          "vi": "Hôm nay bên ngoài rất nóng."
+          "en": "It's very hot outside today; the temperature is over 35°C.",
+          "vi": "Hôm nay bên ngoài rất nóng; nhiệt độ trên 35°C."
         },
         {
           "en": "Would you like a hot drink?",
