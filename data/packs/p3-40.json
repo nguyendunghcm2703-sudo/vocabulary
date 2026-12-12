@@ -58,9 +58,9 @@
         }
       ],
       "distractors": [
-        "private",
-        "confidential",
-        "hidden"
+        "password",
+        "rumour",
+        "surprise"
       ],
       "status": "draft",
       "icon": "📗",
@@ -98,9 +98,9 @@
         }
       ],
       "distractors": [
-        "administrator",
-        "clerk",
-        "assistant"
+        "manager",
+        "receptionist",
+        "accountant"
       ],
       "status": "draft",
       "icon": "📗",
@@ -178,9 +178,9 @@
         }
       ],
       "distractors": [
-        "feeling",
-        "awareness",
-        "meaning"
+        "grammar",
+        "spelling",
+        "punctuation"
       ],
       "status": "draft",
       "icon": "📗",
@@ -258,9 +258,9 @@
         }
       ],
       "distractors": [
-        "sequence",
-        "collection",
-        "set"
+        "episode",
+        "season",
+        "channel"
       ],
       "status": "draft",
       "icon": "📗",
@@ -378,9 +378,9 @@
         }
       ],
       "distractors": [
-        "assistance",
-        "support",
-        "maintenance"
+        "reception",
+        "breakfast",
+        "room"
       ],
       "status": "draft",
       "icon": "📗",
@@ -582,9 +582,9 @@
         }
       ],
       "distractors": [
-        "page",
-        "layer",
-        "leaf"
+        "pen",
+        "form",
+        "envelope"
       ],
       "status": "draft",
       "icon": "📗",
@@ -622,9 +622,9 @@
         }
       ],
       "distractors": [
-        "vessel",
-        "boat",
-        "ferry"
+        "captain",
+        "crew",
+        "cargo"
       ],
       "status": "draft",
       "icon": "📗",
@@ -782,9 +782,9 @@
         }
       ],
       "distractors": [
-        "edge",
-        "part",
-        "end"
+        "corner",
+        "crossing",
+        "pavement"
       ],
       "status": "draft",
       "icon": "📗",
@@ -822,9 +822,9 @@
         }
       ],
       "distractors": [
-        "symbol",
-        "signal",
-        "notice"
+        "poster",
+        "map",
+        "clock"
       ],
       "status": "draft",
       "icon": "📗",
