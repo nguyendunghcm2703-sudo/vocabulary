@@ -243,8 +243,8 @@
       },
       "examples": [
         {
-          "en": "I have a blue pen.",
-          "vi": "Tôi có một cây bút xanh."
+          "en": "I have a blue pen that I use to sign my name in ink.",
+          "vi": "Tôi có một cây bút mực màu xanh để ký tên."
         },
         {
           "en": "Can I use your pen?",
@@ -252,9 +252,9 @@
         }
       ],
       "distractors": [
-        "pencil",
-        "marker",
-        "crayon"
+        "cup",
+        "plate",
+        "key"
       ],
       "status": "draft",
       "icon": "🖊️",
