@@ -418,9 +418,9 @@
         }
       ],
       "distractors": [
-        "qualification",
-        "certificate",
-        "diploma"
+        "problem",
+        "opinion",
+        "journey"
       ],
       "status": "draft",
       "icon": "📗",
@@ -498,9 +498,9 @@
         }
       ],
       "distractors": [
-        "section",
-        "division",
-        "branch"
+        "weather",
+        "pencil",
+        "weekend"
       ],
       "status": "draft",
       "icon": "📗",
