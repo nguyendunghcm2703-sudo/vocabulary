@@ -290,3 +290,19 @@ body:not(.hasnav) #app{padding-left:max(16px,env(safe-area-inset-left));padding-
   .vocab-stats b{font-size:22px}
   .vocab-stats span{font-size:12px}
 }
+
+/* Responsive, bilingual PWA update prompt. */
+.upd{left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));width:auto;max-width:560px;flex-wrap:wrap;box-shadow:0 8px 28px rgba(0,0,0,.22)}
+.upd-message{flex:1 1 220px;min-width:0;line-height:1.4}
+.upd-actions{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex:0 0 auto}
+.upd-actions button{min-height:42px;white-space:nowrap}
+.upd .upd-later{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45);padding:0 12px}
+.upd .upd-now{background:#fff;color:#1f6b4f;padding:0 14px}
+.upd-actions button:focus-visible{outline:3px solid #9ed8bd;outline-offset:2px}
+@media(max-width:420px){
+  .upd{align-items:stretch;padding:12px;gap:10px}
+  .upd-message{flex-basis:100%;font-size:14px}
+  .upd-actions{width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}
+  .upd-actions button{width:100%;padding-left:8px;padding-right:8px;font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){.upd{scroll-behavior:auto}}
