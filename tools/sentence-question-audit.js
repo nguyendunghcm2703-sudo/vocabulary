@@ -31,7 +31,7 @@ const targetRegex = value => {
   if (base.toLowerCase() === 'be') return /\b(?:be|am|is|are|was|were|been|being)\b/i;
   const forms = new Set([base]);
   if (/[bcdfghjklmnpqrstvwxyz]y$/i.test(base)) forms.add(base.slice(0, -1) + 'ies');
-  else if (/(?:s|x|z|ch|sh)$/i.test(base)) forms.add(base + 'es');
+  else if (/(?:s|x|z|ch|sh|o)$/i.test(base)) forms.add(base + 'es');
   else forms.add(base + 's');
   if (/e$/i.test(base)) forms.add(base + 'd');
   else if (/[bcdfghjklmnpqrstvwxyz]y$/i.test(base)) forms.add(base.slice(0, -1) + 'ied');
