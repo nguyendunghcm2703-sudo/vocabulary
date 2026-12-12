@@ -179,8 +179,8 @@
       ],
       "distractors": [
         "individual",
-        "single",
-        "pair"
+        "single person",
+        "object"
       ],
       "status": "draft",
       "icon": "📘",
