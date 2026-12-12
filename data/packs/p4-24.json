@@ -786,9 +786,9 @@
         }
       ],
       "distractors": [
-        "crowd",
-        "group",
-        "audience"
+        "ticket",
+        "window",
+        "platform"
       ],
       "status": "draft",
       "icon": "📘",
