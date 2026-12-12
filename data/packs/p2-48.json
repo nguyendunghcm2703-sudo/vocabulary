@@ -248,8 +248,8 @@
       },
       "examples": [
         {
-          "en": "Can you pass me that blue pen?",
-          "vi": "Bạn đưa giúp tôi cây bút xanh kia được không?"
+          "en": "Can you pass me that blue pen on the far table, not this one here?",
+          "vi": "Bạn đưa giúp tôi cây bút xanh ở chiếc bàn phía xa kia, không phải cây ở đây, được không?"
         },
         {
           "en": "That house belongs to my uncle.",
@@ -328,8 +328,8 @@
       },
       "examples": [
         {
-          "en": "The children are doing their homework.",
-          "vi": "Bọn trẻ đang làm bài tập về nhà."
+          "en": "The children are doing their homework; each child has their own worksheet.",
+          "vi": "Bọn trẻ đang làm bài tập của chúng; mỗi đứa có một phiếu bài tập riêng."
         },
         {
           "en": "They invited us to their wedding.",
@@ -448,8 +448,8 @@
       },
       "examples": [
         {
-          "en": "Your bag is over there.",
-          "vi": "Túi của bạn ở đằng kia."
+          "en": "Your bag is over there, across the room beside the door.",
+          "vi": "Túi của bạn ở đằng kia, phía bên kia căn phòng cạnh cửa."
         },
         {
           "en": "I went there by bus.",
@@ -528,8 +528,8 @@
       },
       "examples": [
         {
-          "en": "Her office is on the third floor.",
-          "vi": "Văn phòng của cô ấy ở tầng ba."
+          "en": "This is my third visit to London; I've already been here twice.",
+          "vi": "Đây là lần thứ ba tôi đến London; trước đó tôi đã đến đây hai lần."
         },
         {
           "en": "This is my third visit to London.",
@@ -568,8 +568,8 @@
       },
       "examples": [
         {
-          "en": "This book is very useful.",
-          "vi": "Quyển sách này rất hữu ích."
+          "en": "This book is in my hand, so I can read it now.",
+          "vi": "Quyển sách này đang ở trong tay tôi, nên tôi có thể đọc nó ngay bây giờ."
         },
         {
           "en": "I work from home this week.",
@@ -608,8 +608,8 @@
       },
       "examples": [
         {
-          "en": "We drove through the tunnel.",
-          "vi": "Chúng tôi lái xe qua đường hầm."
+          "en": "We drove through the tunnel, entering at one end and coming out the other.",
+          "vi": "Chúng tôi lái xe xuyên qua đường hầm, đi vào ở một đầu và ra ở đầu bên kia."
         },
         {
           "en": "Sunlight came through the window.",
