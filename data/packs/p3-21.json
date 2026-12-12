@@ -258,9 +258,9 @@
         }
       ],
       "distractors": [
-        "surroundings",
-        "habitat",
-        "ecosystem"
+        "problem",
+        "schedule",
+        "decision"
       ],
       "status": "draft",
       "icon": "📗",
