@@ -209,8 +209,8 @@
       },
       "examples": [
         {
-          "en": "The treatment helped her feel better.",
-          "vi": "Việc điều trị giúp cô ấy cảm thấy khá hơn."
+          "en": "The doctor recommended a new treatment to help her recover from the infection.",
+          "vi": "Bác sĩ đề xuất một phương pháp điều trị mới để giúp cô ấy hồi phục sau khi bị nhiễm trùng."
         },
         {
           "en": "Good treatment of customers matters to a business.",
@@ -218,9 +218,9 @@
         }
       ],
       "distractors": [
-        "training",
-        "payment",
-        "permission"
+        "diagnosis",
+        "examination",
+        "prevention"
       ],
       "status": "draft",
       "icon": "📘",
