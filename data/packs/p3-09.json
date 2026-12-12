@@ -499,8 +499,8 @@
       ],
       "distractors": [
         "routine",
-        "holiday",
-        "lesson"
+        "lesson",
+        "accident"
       ],
       "status": "draft",
       "icon": "📗",
