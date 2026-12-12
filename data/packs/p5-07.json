@@ -859,9 +859,9 @@
       "audio": null,
       "frequency": null,
       "distractors": [
-        "damage",
-        "borrow",
-        "divide"
+        "deny",
+        "remove",
+        "waste"
       ]
     }
   ]
