@@ -268,9 +268,9 @@
         }
       ],
       "distractors": [
-        "poll",
-        "questionnaire",
-        "study"
+        "respondent",
+        "result",
+        "sample"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -352,9 +352,9 @@
         }
       ],
       "distractors": [
-        "sign",
-        "logo",
-        "emblem"
+        "heart",
+        "letter",
+        "shape"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -392,9 +392,9 @@
         }
       ],
       "distractors": [
-        "network",
-        "process",
-        "structure"
+        "computer",
+        "software",
+        "keyboard"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -432,9 +432,9 @@
         }
       ],
       "distractors": [
-        "device",
-        "e-reader",
-        "laptop"
+        "screen",
+        "battery",
+        "charger"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -476,9 +476,9 @@
         }
       ],
       "distractors": [
-        "goal",
-        "aim",
-        "objective"
+        "Friday",
+        "deadline",
+        "team"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -516,9 +516,9 @@
         }
       ],
       "distractors": [
-        "job",
-        "duty",
-        "activity"
+        "email",
+        "inbox",
+        "reply"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -560,9 +560,9 @@
         }
       ],
       "distractors": [
-        "flavour",
-        "sensation",
-        "aftertaste"
+        "soup",
+        "ingredient",
+        "spoon"
       ],
       "dot": 3,
       "pack": "p3-44",
@@ -764,9 +764,9 @@
         }
       ],
       "distractors": [
-        "period",
-        "semester",
-        "expression"
+        "classroom",
+        "teacher",
+        "homework"
       ],
       "dot": 3,
       "pack": "p3-44",
