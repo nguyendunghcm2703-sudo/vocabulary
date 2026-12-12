@@ -713,12 +713,12 @@
       },
       "examples": [
         {
-          "en": "They travelled through western Europe by train.",
-          "vi": "Họ đi du lịch khắp Tây Âu bằng tàu hỏa."
+          "en": "They travelled through western Europe, including countries on the Atlantic side of the continent.",
+          "vi": "Họ đi du lịch khắp Tây Âu, bao gồm các quốc gia nằm ở phía Đại Tây Dương của châu lục."
         },
         {
-          "en": "The western side of the island is less crowded.",
-          "vi": "Phía tây của hòn đảo ít đông đúc hơn."
+          "en": "The western side of the island faces the Atlantic Ocean.",
+          "vi": "Phía tây của hòn đảo hướng ra Đại Tây Dương."
         }
       ],
       "distractors": [
@@ -766,9 +766,9 @@
         }
       ],
       "distractors": [
-        "whichever",
-        "someone",
-        "nowhere"
+        "whoever",
+        "wherever",
+        "whenever"
       ],
       "status": "draft",
       "icon": "🔤",
@@ -806,9 +806,9 @@
         }
       ],
       "distractors": [
-        "although",
-        "unless",
-        "because"
+        "whoever",
+        "wherever",
+        "whatever"
       ],
       "status": "draft",
       "icon": "⏰",
