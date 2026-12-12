@@ -127,7 +127,7 @@ const jsonArg = process.argv.indexOf('--json');
 if (jsonArg >= 0 && process.argv[jsonArg + 1]) {
   const output = path.resolve(process.argv[jsonArg + 1]);
   fs.mkdirSync(path.dirname(output), { recursive: true });
-  fs.writeFileSync(output, JSON.stringify(report, null, 2) + '\\n');
+  fs.writeFileSync(output, JSON.stringify(report, null, 2) + '\n');
   console.log('Detailed report written to ' + output);
 }
 
