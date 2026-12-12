@@ -409,8 +409,8 @@
       },
       "examples": [
         {
-          "en": "They live in a small flat near the park.",
-          "vi": "Họ sống trong một căn hộ nhỏ gần công viên."
+          "en": "They live in a small flat near the park, in a building with many separate homes.",
+          "vi": "Họ sống trong một căn hộ nhỏ gần công viên, trong một tòa nhà có nhiều căn hộ riêng biệt."
         },
         {
           "en": "I'm looking for a flat to rent.",
@@ -418,9 +418,9 @@
         }
       ],
       "distractors": [
-        "house",
         "hotel",
-        "office"
+        "office",
+        "restaurant"
       ],
       "status": "draft",
       "icon": "📘",
