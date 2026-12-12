@@ -298,9 +298,9 @@
         }
       ],
       "distractors": [
-        "certainly",
-        "secretly",
-        "rarely"
+        "quietly",
+        "upstairs",
+        "yesterday"
       ],
       "status": "draft",
       "icon": "🧭",
@@ -426,9 +426,9 @@
         }
       ],
       "distractors": [
-        "ordinary",
-        "distant",
-        "unnecessary"
+        "wooden",
+        "weekly",
+        "circular"
       ],
       "status": "draft",
       "icon": "🧭",
@@ -577,8 +577,8 @@
       },
       "examples": [
         {
-          "en": "The room uses artificial light during the evening.",
-          "vi": "Căn phòng sử dụng ánh sáng nhân tạo vào buổi tối."
+          "en": "The room has no windows, so it uses artificial light during the evening.",
+          "vi": "Căn phòng không có cửa sổ, vì vậy nó sử dụng ánh sáng nhân tạo vào buổi tối."
         },
         {
           "en": "Some artificial materials are designed to last for years.",
