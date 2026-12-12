@@ -75,8 +75,8 @@
       },
       "examples": [
         {
-          "en": "He wears a white shirt.",
-          "vi": "Anh ấy mặc áo sơ mi trắng."
+          "en": "He buttoned his white shirt and tucked it into his trousers before the meeting.",
+          "vi": "Anh ấy cài cúc chiếc áo sơ mi trắng rồi sơ vin trước cuộc họp."
         },
         {
           "en": "My shirt is blue.",
@@ -84,9 +84,9 @@
         }
       ],
       "distractors": [
-        "blouse",
         "jacket",
-        "sweater"
+        "sweater",
+        "trousers"
       ],
       "status": "draft",
       "icon": "👕",
@@ -195,8 +195,8 @@
       },
       "examples": [
         {
-          "en": "The apple is red.",
-          "vi": "Quả táo màu đỏ."
+          "en": "The stop sign is red, so drivers know they must stop.",
+          "vi": "Biển báo dừng có màu đỏ, vì vậy người lái xe biết mình phải dừng lại."
         },
         {
           "en": "She has a red bag.",
@@ -239,8 +239,8 @@
       },
       "examples": [
         {
-          "en": "The wall is white.",
-          "vi": "Bức tường màu trắng."
+          "en": "Fresh snow is white and covers the ground after a winter storm.",
+          "vi": "Tuyết mới rơi có màu trắng và phủ kín mặt đất sau một cơn bão mùa đông."
         },
         {
           "en": "My shoes are white.",
