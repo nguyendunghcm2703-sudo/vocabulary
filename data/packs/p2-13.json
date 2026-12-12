@@ -178,9 +178,9 @@
         }
       ],
       "distractors": [
-        "bike",
-        "bat",
-        "toy"
+        "book",
+        "food",
+        "shoe"
       ],
       "status": "draft",
       "icon": "⚽",
