@@ -140,9 +140,9 @@
         }
       ],
       "distractors": [
-        "problem",
-        "method",
-        "journey"
+        "budget",
+        "schedule",
+        "progress"
       ],
       "status": "draft",
       "icon": "📗",
