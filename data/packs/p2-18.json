@@ -49,8 +49,8 @@
       },
       "examples": [
         {
-          "en": "I can speak a little English.",
-          "vi": "Tôi có thể nói một chút tiếng Anh."
+          "en": "I can speak a little English, so I am able to help you.",
+          "vi": "Tôi có thể nói một chút tiếng Anh, vì vậy tôi có khả năng giúp bạn."
         },
         {
           "en": "Can you help me with this bag?",
@@ -249,8 +249,8 @@
       },
       "examples": [
         {
-          "en": "I put a carrot in the soup.",
-          "vi": "Tôi cho một củ cà rốt vào món súp."
+          "en": "I put a carrot in the soup because I wanted to add an orange vegetable.",
+          "vi": "Tôi cho một củ cà rốt vào súp vì muốn thêm một loại rau củ màu cam."
         },
         {
           "en": "Rabbits like eating carrots.",
@@ -689,8 +689,8 @@
       },
       "examples": [
         {
-          "en": "We are going to the cinema tonight.",
-          "vi": "Tối nay chúng tôi sẽ đi xem phim."
+          "en": "We are going to the cinema tonight to watch a film on the big screen.",
+          "vi": "Tối nay chúng tôi sẽ đến rạp chiếu phim để xem một bộ phim trên màn hình lớn."
         },
         {
           "en": "The cinema is next to the shopping centre.",
@@ -698,9 +698,9 @@
         }
       ],
       "distractors": [
-        "theatre",
         "museum",
-        "library"
+        "library",
+        "station"
       ],
       "status": "draft",
       "icon": "📘",
@@ -769,8 +769,8 @@
       },
       "examples": [
         {
-          "en": "I joined a football club at school.",
-          "vi": "Tôi tham gia câu lạc bộ bóng đá ở trường."
+          "en": "I joined a football club at school, where members meet to play every Friday.",
+          "vi": "Tôi tham gia một câu lạc bộ bóng đá ở trường, nơi các thành viên gặp nhau để chơi vào mỗi thứ Sáu."
         },
         {
           "en": "The club meets every Wednesday.",
@@ -778,7 +778,7 @@
         }
       ],
       "distractors": [
-        "team",
+        "course",
         "office",
         "shop"
       ],
