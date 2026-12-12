@@ -427,8 +427,8 @@
       ],
       "distractors": [
         "weight",
-        "price",
-        "colour"
+        "duration",
+        "price"
       ],
       "status": "draft",
       "icon": "📘",
