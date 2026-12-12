@@ -58,9 +58,9 @@
         }
       ],
       "distractors": [
-        "calendar",
-        "bicycle",
-        "sandwich"
+        "device",
+        "network",
+        "database"
       ],
       "status": "draft",
       "icon": "📗",
