@@ -178,9 +178,9 @@
         }
       ],
       "distractors": [
-        "book",
-        "food",
-        "shoe"
+        "kite",
+        "doll",
+        "puzzle"
       ],
       "status": "draft",
       "icon": "⚽",
@@ -219,8 +219,8 @@
       ],
       "distractors": [
         "ugly",
-        "unpleasant",
-        "awful"
+        "ordinary",
+        "crowded"
       ],
       "status": "draft",
       "icon": "🌸",
@@ -338,9 +338,9 @@
         }
       ],
       "distractors": [
+        "cat",
         "fish",
-        "flower",
-        "table"
+        "rabbit"
       ],
       "status": "draft",
       "icon": "🐦",
@@ -729,8 +729,8 @@
       },
       "examples": [
         {
-          "en": "Our English class starts at nine.",
-          "vi": "Lớp tiếng Anh của chúng tôi bắt đầu lúc chín giờ."
+          "en": "There are twenty-five students in my English class this year.",
+          "vi": "Năm nay có hai mươi lăm học sinh trong lớp tiếng Anh của tôi."
         },
         {
           "en": "There are twenty students in my class.",
@@ -738,9 +738,9 @@
         }
       ],
       "distractors": [
-        "school",
-        "teacher",
-        "book"
+        "team",
+        "family",
+        "audience"
       ],
       "status": "draft",
       "icon": "🏫",
