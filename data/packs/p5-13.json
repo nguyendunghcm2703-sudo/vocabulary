@@ -769,8 +769,8 @@
       },
       "examples": [
         {
-          "en": "The company uses an internal website to share news.",
-          "vi": "Công ty sử dụng một trang web nội bộ để chia sẻ tin tức."
+          "en": "The company uses an internal website to share news that only its employees can access.",
+          "vi": "Công ty sử dụng một trang web nội bộ để chia sẻ tin tức mà chỉ nhân viên mới có thể truy cập."
         },
         {
           "en": "We need to solve this internal problem before launch.",
