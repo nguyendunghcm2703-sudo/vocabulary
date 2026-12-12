@@ -203,8 +203,8 @@
       },
       "examples": [
         {
-          "en": "I write on paper.",
-          "vi": "Tôi viết lên giấy."
+          "en": "I write on paper with a pen, not on a computer screen.",
+          "vi": "Tôi viết trên giấy bằng bút, chứ không viết trên màn hình máy tính."
         },
         {
           "en": "Give me a piece of paper, please.",
@@ -212,9 +212,9 @@
         }
       ],
       "distractors": [
-        "card",
-        "document",
-        "notebook"
+        "wood",
+        "glass",
+        "metal"
       ],
       "status": "draft",
       "icon": "📄",
