@@ -309,8 +309,8 @@
       },
       "examples": [
         {
-          "en": "Please send me a detailed description of the project.",
-          "vi": "Vui lòng gửi cho tôi bản mô tả chi tiết về dự án."
+          "en": "Please send me a detailed description of the project, including each stage and its costs.",
+          "vi": "Vui lòng gửi cho tôi bản mô tả chi tiết về dự án, bao gồm từng giai đoạn và chi phí."
         },
         {
           "en": "The guide gives detailed information about each location.",
