@@ -289,8 +289,8 @@
       },
       "examples": [
         {
-          "en": "I fully understand why you made that decision; your explanation makes perfect sense.",
-          "vi": "Tôi hoàn toàn hiểu vì sao bạn đưa ra quyết định đó; lời giải thích của bạn rất hợp lý."
+          "en": "I fully understand why you made that decision; I agree with every reason you gave.",
+          "vi": "Tôi hoàn toàn hiểu vì sao bạn đưa ra quyết định đó; tôi đồng ý với mọi lý do bạn đã nêu."
         },
         {
           "en": "The new system is not fully ready yet.",
@@ -298,9 +298,9 @@
         }
       ],
       "distractors": [
-        "politely",
-        "upstairs",
-        "yesterday"
+        "partly",
+        "hardly",
+        "seldom"
       ],
       "status": "draft",
       "icon": "💡",
