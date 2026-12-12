@@ -729,8 +729,8 @@
       },
       "examples": [
         {
-          "en": "What's the date today? Is it the 12th of December?",
-          "vi": "Hôm nay là ngày mấy? Có phải ngày 12 tháng 12 không?"
+          "en": "What's the date today? I need to write the day, month and year on this form.",
+          "vi": "Hôm nay là ngày mấy? Tôi cần ghi ngày, tháng và năm vào biểu mẫu này."
         },
         {
           "en": "Please write your name and date on the form.",
