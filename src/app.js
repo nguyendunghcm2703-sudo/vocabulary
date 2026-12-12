@@ -1068,21 +1068,52 @@ document.addEventListener('click',e=>{
 });
 window.__dbg={P:()=>P,judge:(t,id)=>judgeAnswer(t,W[id]),S:()=>S,home,learn,renderTab,status};
 
-if('serviceWorker' in navigator&&/^https?:/.test(location.protocol)){
-  const had=!!navigator.serviceWorker.controller;
+if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol)){
+  const hadController=!!navigator.serviceWorker.controller;
+  let registration=null,reloaded=false,dismissedUntilResume=false;
+  const removePrompt=()=>{const el=document.getElementById('upd');if(el)el.remove()};
+  const showPrompt=()=>{
+    if(!registration||!registration.waiting||!navigator.serviceWorker.controller||dismissedUntilResume||document.getElementById('upd'))return;
+    const d=document.createElement('section');d.id='upd';d.className='upd';
+    d.setAttribute('role','status');d.setAttribute('aria-live','polite');
+    d.innerHTML='<span class="upd-message">'+t('Vocabulary Reflex đã có phiên bản mới.','A new version of Vocabulary Reflex is ready.')+'</span><div class="upd-actions"><button type="button" class="upd-later">'+t('Để sau','Later')+'</button><button type="button" class="upd-now">'+t('Cập nhật ngay','Update now')+'</button></div>';
+    d.querySelector('.upd-later').addEventListener('click',()=>{dismissedUntilResume=true;removePrompt()});
+    d.querySelector('.upd-now').addEventListener('click',()=>{
+      const waiting=registration&&registration.waiting;
+      if(waiting){d.querySelector('.upd-now').disabled=true;waiting.postMessage({type:'SKIP_WAITING'})}
+      else{removePrompt();checkForUpdate()}
+    });
+    document.body.appendChild(d);
+  };
+  const checkForUpdate=async()=>{
+    if(!registration||document.visibilityState==='hidden')return;
+    try{await registration.update()}catch(_){}
+    if(registration.waiting)showPrompt();
+  };
+  const resume=()=>{
+    dismissedUntilResume=false;
+    if(registration){if(registration.waiting)showPrompt();checkForUpdate()}
+  };
+  navigator.serviceWorker.addEventListener('controllerchange',()=>{
+    if(reloaded||!hadController)return;
+    reloaded=true;location.reload();
+  });
   navigator.serviceWorker.register('sw.js').then(reg=>{
-    const show=()=>{
-      if(document.getElementById('upd'))return;
-      const d=document.createElement('div');d.id='upd';d.className='upd';
-      d.innerHTML='<span>Có bản mới</span><button>Cập nhật</button>';
-      d.querySelector('button').onclick=()=>{if(reg.waiting)reg.waiting.postMessage({type:'SKIP_WAITING'})};
-      document.body.appendChild(d);
-    };
-    if(reg.waiting&&navigator.serviceWorker.controller)show();
-    reg.addEventListener('updatefound',()=>{const nw=reg.installing;if(nw)nw.addEventListener('statechange',()=>{if(nw.state==='installed'&&navigator.serviceWorker.controller)show()})});
+    registration=reg;
+    if(reg.waiting&&navigator.serviceWorker.controller)showPrompt();
+    reg.addEventListener('updatefound',()=>{
+      const installing=reg.installing;
+      if(!installing)return;
+      installing.addEventListener('statechange',()=>{
+        if(installing.state==='installed'&&navigator.serviceWorker.controller)showPrompt();
+      });
+    });
+    checkForUpdate();
+    window.addEventListener('focus',resume);
+    window.addEventListener('pageshow',resume);
+    document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')resume()});
+    window.setInterval(()=>{if(document.visibilityState==='visible'&&!dismissedUntilResume)checkForUpdate()},60*60*1000);
   }).catch(()=>{});
-  let reloaded=false;
-  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(reloaded||!had)return;reloaded=true;location.reload()});
 }
 function errScreen(){const e=Store.error;
   app.innerHTML=`<div style="padding-top:30px"><div class="ser" style="font-size:26px;font-weight:700">${t('Chưa thể mở tiến độ của bạn','Could not open your progress')}</div>
