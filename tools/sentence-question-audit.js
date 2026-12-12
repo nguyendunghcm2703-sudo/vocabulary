@@ -23,7 +23,7 @@ for (const entry of manifest.packs || []) {
 }
 
 const byText = new Map(words.map(word => [String(word.word || '').toLowerCase(), word]));
-const escapeRegExp = value => String(value).replace(/[.*+?^${}()|[\]\\]/g, '\\const escapeRegExp = value => String(value).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');');
+const escapeRegExp = value => String(value).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const targetRegex = value => {
   const label = String(value || '').trim();
   const base = label.replace(/\s*\([^)]*\)\s*$/, '').replace(/[™®©]/g, '').trim();
