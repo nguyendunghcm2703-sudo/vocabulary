@@ -49,8 +49,8 @@
       },
       "examples": [
         {
-          "en": "The outer door should remain closed during the meeting.",
-          "vi": "Cánh cửa bên ngoài nên được đóng trong suốt cuộc họp."
+          "en": "The outer door facing the street should remain closed during the meeting.",
+          "vi": "Cánh cửa bên ngoài hướng ra đường phải được đóng trong suốt cuộc họp."
         },
         {
           "en": "The jacket has two outer pockets.",
