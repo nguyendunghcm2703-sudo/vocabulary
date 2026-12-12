@@ -266,9 +266,9 @@
         }
       ],
       "distractors": [
-        "fixed",
-        "stationary",
-        "permanent"
+        "wooden",
+        "electric",
+        "circular"
       ],
       "status": "draft",
       "icon": "📘",
