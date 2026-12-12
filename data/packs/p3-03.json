@@ -35,8 +35,8 @@
       },
       "examples": [
         {
-          "en": "The children are in the garden, picking tomatoes from the vegetable beds beside the house.",
-          "vi": "Bọn trẻ đang ở trong vườn, hái cà chua từ những luống rau cạnh nhà."
+          "en": "The children are in the garden, picking tomatoes from the vegetable beds behind their house.",
+          "vi": "Bọn trẻ đang ở trong vườn, hái cà chua từ những luống rau phía sau nhà."
         },
         {
           "en": "We have a small garden.",
@@ -45,8 +45,8 @@
       ],
       "distractors": [
         "park",
-        "field",
-        "yard"
+        "garage",
+        "kitchen"
       ],
       "status": "draft",
       "icon": "🌷",
@@ -203,8 +203,8 @@
       },
       "examples": [
         {
-          "en": "I write on paper with a pen, not on a computer screen.",
-          "vi": "Tôi viết trên giấy bằng bút, chứ không viết trên màn hình máy tính."
+          "en": "Please give me a sheet of paper so I can write a letter and fold it into an envelope.",
+          "vi": "Làm ơn đưa tôi một tờ giấy để viết thư rồi gấp nó thành một chiếc phong bì."
         },
         {
           "en": "Give me a piece of paper, please.",
