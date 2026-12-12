@@ -618,9 +618,9 @@
         }
       ],
       "distractors": [
-        "borrow",
-        "break",
-        "lose"
+        "repair",
+        "drop",
+        "forget"
       ],
       "status": "draft",
       "icon": "📘",
