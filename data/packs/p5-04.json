@@ -49,8 +49,8 @@
       },
       "examples": [
         {
-          "en": "We need to calculate the total cost exactly by adding each item's price before we order.",
-          "vi": "Chúng ta cần tính chính xác tổng chi phí bằng cách cộng giá từng món trước khi đặt hàng."
+          "en": "We need to calculate the total cost by adding the price of every item before we order.",
+          "vi": "Chúng ta cần tính tổng chi phí bằng cách cộng giá của từng món trước khi đặt hàng."
         },
         {
           "en": "I calculated that the journey would take two hours.",
@@ -58,9 +58,9 @@
         }
       ],
       "distractors": [
-        "cancel",
-        "decorate",
-        "deliver"
+        "estimate",
+        "compare",
+        "measure"
       ],
       "status": "draft",
       "icon": "🧭",
@@ -178,9 +178,9 @@
         }
       ],
       "distractors": [
-        "weight",
-        "temperature",
-        "distance"
+        "size",
+        "area",
+        "height"
       ],
       "status": "draft",
       "icon": "🧭",
@@ -594,9 +594,9 @@
         }
       ],
       "distractors": [
-        "upstairs",
-        "yesterday",
-        "politely"
+        "separately",
+        "briefly",
+        "publicly"
       ],
       "status": "draft",
       "icon": "🧭",
