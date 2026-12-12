@@ -49,8 +49,8 @@
       },
       "examples": [
         {
-          "en": "The outer door should remain closed during the meeting.",
-          "vi": "Cánh cửa bên ngoài nên được đóng trong suốt cuộc họp."
+          "en": "The outer door facing the street should remain closed during the meeting.",
+          "vi": "Cánh cửa bên ngoài hướng ra đường phải được đóng trong suốt cuộc họp."
         },
         {
           "en": "The jacket has two outer pockets.",
@@ -341,8 +341,8 @@
       },
       "examples": [
         {
-          "en": "The delay was partly caused by heavy traffic.",
-          "vi": "Sự chậm trễ một phần là do giao thông đông đúc."
+          "en": "The delay was partly caused by heavy traffic, but roadworks were another factor.",
+          "vi": "Sự chậm trễ một phần là do giao thông đông đúc, nhưng công trình đường sá cũng là một nguyên nhân."
         },
         {
           "en": "I partly agree with your suggestion.",
@@ -665,8 +665,8 @@
       },
       "examples": [
         {
-          "en": "There was a pile of letters on the desk.",
-          "vi": "Có một chồng thư trên bàn."
+          "en": "There was a pile of letters stacked on the desk.",
+          "vi": "Có một chồng thư được xếp thành đống trên bàn."
         },
         {
           "en": "He put the documents in a neat pile.",

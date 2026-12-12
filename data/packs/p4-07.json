@@ -338,9 +338,9 @@
         }
       ],
       "distractors": [
-        "distance",
-        "difference",
-        "argument"
+        "network",
+        "device",
+        "signal"
       ],
       "status": "draft",
       "icon": "📘",
@@ -542,9 +542,9 @@
         }
       ],
       "distractors": [
-        "silence",
-        "distance",
-        "secret"
+        "message",
+        "address",
+        "meeting"
       ],
       "status": "draft",
       "icon": "📘",
@@ -826,9 +826,9 @@
         }
       ],
       "distractors": [
-        "uniform",
-        "uniformity",
-        "jewellery"
+        "audience",
+        "rehearsal",
+        "performance"
       ],
       "status": "draft",
       "icon": "📘",

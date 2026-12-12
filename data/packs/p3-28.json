@@ -658,9 +658,9 @@
         }
       ],
       "distractors": [
-        "rule",
-        "regulation",
-        "policy"
+        "court",
+        "judge",
+        "crime"
       ],
       "status": "draft",
       "icon": "📗",

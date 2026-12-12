@@ -45,9 +45,9 @@
         }
       ],
       "distractors": [
-        "shore",
-        "coast",
-        "seaside"
+        "sand",
+        "wave",
+        "holiday"
       ],
       "status": "draft",
       "icon": "🏖️",
@@ -85,9 +85,9 @@
         }
       ],
       "distractors": [
-        "ocean",
-        "lake",
-        "river"
+        "wave",
+        "salt",
+        "boat"
       ],
       "status": "draft",
       "icon": "🌊",
@@ -116,8 +116,8 @@
       },
       "examples": [
         {
-          "en": "The river is long.",
-          "vi": "Con sông dài."
+          "en": "The river is long and flows all the way from the mountains to the sea.",
+          "vi": "Con sông dài và chảy suốt từ vùng núi ra biển."
         },
         {
           "en": "There is a town next to the river.",
@@ -125,9 +125,9 @@
         }
       ],
       "distractors": [
-        "stream",
-        "canal",
-        "lake"
+        "lake",
+        "waterfall",
+        "mountain"
       ],
       "status": "draft",
       "icon": "🏞️",
@@ -166,8 +166,8 @@
       ],
       "distractors": [
         "hill",
-        "volcano",
-        "valley"
+        "valley",
+        "forest"
       ],
       "status": "draft",
       "icon": "⛰️",
@@ -205,9 +205,9 @@
         }
       ],
       "distractors": [
-        "town",
-        "hamlet",
-        "city"
+        "countryside",
+        "farmland",
+        "population"
       ],
       "status": "draft",
       "icon": "🛖",
@@ -236,8 +236,8 @@
       },
       "examples": [
         {
-          "en": "We go to an island by boat.",
-          "vi": "Chúng tôi ra đảo bằng thuyền."
+          "en": "We walked around the island; water surrounded us on every side.",
+          "vi": "Chúng tôi đi bộ quanh hòn đảo; nước bao quanh chúng tôi ở mọi phía."
         },
         {
           "en": "The island is very small.",
@@ -245,9 +245,9 @@
         }
       ],
       "distractors": [
-        "peninsula",
-        "continent",
-        "coast"
+        "shore",
+        "ocean",
+        "boat"
       ],
       "status": "draft",
       "icon": "🏝️",
@@ -289,9 +289,9 @@
         }
       ],
       "distractors": [
-        "field",
-        "ranch",
-        "plantation"
+        "crop",
+        "tractor",
+        "harvest"
       ],
       "status": "draft",
       "icon": "🚜",

@@ -209,8 +209,8 @@
       },
       "examples": [
         {
-          "en": "We have chemistry on Tuesday morning.",
-          "vi": "Chúng tôi có tiết hóa học vào sáng thứ Ba."
+          "en": "We have chemistry on Tuesday morning, learning how different substances react.",
+          "vi": "Chúng tôi học hóa học vào sáng thứ Ba, tìm hiểu cách các chất khác nhau phản ứng."
         },
         {
           "en": "She is interested in chemistry and biology.",
@@ -298,9 +298,9 @@
         }
       ],
       "distractors": [
-        "decision",
-        "chance",
-        "reason"
+        "reason",
+        "result",
+        "opinion"
       ],
       "status": "draft",
       "icon": "📗",

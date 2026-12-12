@@ -130,8 +130,8 @@
       },
       "examples": [
         {
-          "en": "The bus leaves in fifteen minutes.",
-          "vi": "Xe buýt sẽ khởi hành sau mười lăm phút."
+          "en": "The bus leaves in fifteen minutes; it is 8:00 now and departure is at 8:15.",
+          "vi": "Xe buýt sẽ khởi hành sau mười lăm phút; bây giờ là 8 giờ và xe chạy lúc 8 giờ 15."
         },
         {
           "en": "There are fifteen students in the class.",
@@ -170,8 +170,8 @@
       },
       "examples": [
         {
-          "en": "Her birthday is on the fifth of May.",
-          "vi": "Sinh nhật cô ấy vào ngày mùng năm tháng Năm."
+          "en": "Her birthday is on the fifth of May, one day after the fourth.",
+          "vi": "Sinh nhật cô ấy là ngày 5 tháng 5, một ngày sau ngày 4."
         },
         {
           "en": "Our office is on the fifth floor.",
@@ -210,8 +210,8 @@
       },
       "examples": [
         {
-          "en": "My parents have been married for fifty years.",
-          "vi": "Bố mẹ tôi đã kết hôn được năm mươi năm."
+          "en": "My parents have been married for fifty years—half a century.",
+          "vi": "Bố mẹ tôi đã kết hôn được năm mươi năm—nửa thế kỷ."
         },
         {
           "en": "The ticket costs fifty dollars.",
@@ -450,8 +450,8 @@
       },
       "examples": [
         {
-          "en": "I usually finish work at six.",
-          "vi": "Tôi thường tan làm lúc sáu giờ."
+          "en": "I usually finish work at six, after I have completed all my tasks for the day.",
+          "vi": "Tôi thường kết thúc công việc lúc sáu giờ, sau khi hoàn thành mọi nhiệm vụ trong ngày."
         },
         {
           "en": "Have you finished reading the book?",
@@ -770,8 +770,8 @@
       },
       "examples": [
         {
-          "en": "The museum is free on Sundays.",
-          "vi": "Bảo tàng miễn phí vào Chủ nhật."
+          "en": "The museum is free on Sundays; visitors do not have to pay an entrance fee.",
+          "vi": "Bảo tàng miễn phí vào Chủ nhật; khách tham quan không phải trả phí vào cửa."
         },
         {
           "en": "Are you free this afternoon?",

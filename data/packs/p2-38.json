@@ -249,8 +249,8 @@
       },
       "examples": [
         {
-          "en": "Our next lesson is on Friday.",
-          "vi": "Bài học tiếp theo của chúng tôi vào thứ Sáu."
+          "en": "Our next lesson is on Friday, the one that comes after today's lesson.",
+          "vi": "Buổi học tiếp theo của chúng tôi diễn ra vào thứ Sáu, tức buổi học sau buổi hôm nay."
         },
         {
           "en": "Who is next in the queue?",
@@ -289,8 +289,8 @@
       },
       "examples": [
         {
-          "en": "The pharmacy is next to the bank.",
-          "vi": "Hiệu thuốc nằm cạnh ngân hàng."
+          "en": "The pharmacy is next to the bank, directly beside it with no building in between.",
+          "vi": "Hiệu thuốc nằm cạnh ngân hàng, ngay sát bên và không có tòa nhà nào ở giữa."
         },
         {
           "en": "Please put your bag next to the chair.",
@@ -409,8 +409,8 @@
       },
       "examples": [
         {
-          "en": "Please read the first paragraph.",
-          "vi": "Vui lòng đọc đoạn văn đầu tiên."
+          "en": "Please read the first paragraph, the group of sentences before the second one.",
+          "vi": "Vui lòng đọc đoạn văn đầu tiên, nhóm câu nằm trước đoạn thứ hai."
         },
         {
           "en": "Each paragraph should have one main idea.",
@@ -489,8 +489,8 @@
       },
       "examples": [
         {
-          "en": "Please discuss the question with your partner.",
-          "vi": "Vui lòng thảo luận câu hỏi với bạn cùng cặp."
+          "en": "Please discuss the question with your partner, the person working with you on this task.",
+          "vi": "Vui lòng thảo luận câu hỏi với người cùng làm nhiệm vụ này với bạn."
         },
         {
           "en": "My business partner lives in Singapore.",
@@ -529,8 +529,8 @@
       },
       "examples": [
         {
-          "en": "We're having a party on Saturday.",
-          "vi": "Chúng tôi tổ chức tiệc vào thứ Bảy."
+          "en": "We're having a party on Saturday to celebrate her birthday, with music, food and dancing.",
+          "vi": "Chúng tôi tổ chức tiệc vào thứ Bảy để mừng sinh nhật cô ấy, có nhạc, đồ ăn và khiêu vũ."
         },
         {
           "en": "Everyone enjoyed the birthday party.",
@@ -569,8 +569,8 @@
       },
       "examples": [
         {
-          "en": "Please have your passport ready.",
-          "vi": "Vui lòng chuẩn bị sẵn hộ chiếu."
+          "en": "Please have your passport ready for immigration control when you enter another country.",
+          "vi": "Hãy chuẩn bị sẵn hộ chiếu để làm thủ tục nhập cảnh khi bạn đến một quốc gia khác."
         },
         {
           "en": "I need to renew my passport.",
@@ -580,7 +580,7 @@
       "distractors": [
         "ticket",
         "receipt",
-        "identity card"
+        "library card"
       ],
       "status": "draft",
       "icon": "📘",
@@ -609,8 +609,8 @@
       },
       "examples": [
         {
-          "en": "It's twenty past four.",
-          "vi": "Bây giờ là bốn giờ hai mươi."
+          "en": "It's twenty past four, which means 4:20.",
+          "vi": "Bây giờ là bốn giờ hai mươi, tức hai mươi phút sau bốn giờ."
         },
         {
           "en": "We walked past the old school.",
@@ -689,8 +689,8 @@
       },
       "examples": [
         {
-          "en": "Can I borrow your pencil?",
-          "vi": "Tôi có thể mượn bút chì của bạn không?"
+          "en": "Can I borrow your pencil to draw a line with graphite?",
+          "vi": "Tôi có thể mượn bút chì của bạn để kẻ một đường bằng than chì không?"
         },
         {
           "en": "Write your answer in pencil.",
@@ -729,8 +729,8 @@
       },
       "examples": [
         {
-          "en": "Could you pass the pepper, please?",
-          "vi": "Bạn vui lòng đưa lọ tiêu giúp tôi được không?"
+          "en": "Could you pass the pepper, please? I want to sprinkle some black pepper on my soup.",
+          "vi": "Bạn đưa giúp tôi lọ tiêu được không? Tôi muốn rắc một ít tiêu đen lên súp."
         },
         {
           "en": "I added some green pepper to the salad.",
@@ -769,8 +769,8 @@
       },
       "examples": [
         {
-          "en": "The weather is perfect for a walk.",
-          "vi": "Thời tiết rất lý tưởng để đi dạo."
+          "en": "The weather is perfect for a walk; the sky is clear and the temperature is just right.",
+          "vi": "Thời tiết rất lý tưởng để đi dạo; bầu trời quang đãng và nhiệt độ vừa phải."
         },
         {
           "en": "That sounds like a perfect plan.",
@@ -809,8 +809,8 @@
       },
       "examples": [
         {
-          "en": "I lived there for a short period.",
-          "vi": "Tôi đã sống ở đó trong một khoảng thời gian ngắn."
+          "en": "I lived there for a short period, from June until August.",
+          "vi": "Tôi đã sống ở đó trong một khoảng thời gian ngắn, từ tháng Sáu đến tháng Tám."
         },
         {
           "en": "Our English period starts at ten.",
@@ -818,9 +818,9 @@
         }
       ],
       "distractors": [
-        "moment",
         "place",
-        "person"
+        "person",
+        "building"
       ],
       "status": "draft",
       "icon": "📘",

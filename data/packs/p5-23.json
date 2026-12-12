@@ -209,8 +209,8 @@
       },
       "examples": [
         {
-          "en": "For him, walking in nature is a spiritual experience.",
-          "vi": "Đối với anh ấy, đi bộ giữa thiên nhiên là một trải nghiệm tinh thần."
+          "en": "For him, walking in nature is a spiritual experience that connects him with his beliefs.",
+          "vi": "Đối với anh ấy, đi bộ giữa thiên nhiên là một trải nghiệm tâm linh giúp anh kết nối với niềm tin của mình."
         },
         {
           "en": "The book explores spiritual questions.",
@@ -218,9 +218,9 @@
         }
       ],
       "distractors": [
-        "know",
-        "prove",
-        "forget"
+        "financial",
+        "technical",
+        "commercial"
       ],
       "status": "draft",
       "icon": "📘",
@@ -347,8 +347,8 @@
       ],
       "distractors": [
         "glance",
-        "notice",
-        "watch"
+        "ignore",
+        "approach"
       ],
       "status": "draft",
       "icon": "📘",

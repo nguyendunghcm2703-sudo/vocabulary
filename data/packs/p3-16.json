@@ -58,9 +58,9 @@
         }
       ],
       "distractors": [
-        "password",
-        "address",
-        "label"
+        "device",
+        "network",
+        "database"
       ],
       "status": "draft",
       "icon": "📗",

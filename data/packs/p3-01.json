@@ -125,8 +125,8 @@
       },
       "examples": [
         {
-          "en": "My room is small.",
-          "vi": "Phòng của tôi nhỏ."
+          "en": "My room is small, with a bed and a desk for studying.",
+          "vi": "Phòng của tôi nhỏ, có một chiếc giường và một chiếc bàn để học."
         },
         {
           "en": "There are four rooms in the house.",
@@ -134,8 +134,8 @@
         }
       ],
       "distractors": [
-        "home",
-        "door",
+        "garden",
+        "street",
         "clock"
       ],
       "status": "draft",

@@ -98,9 +98,9 @@
         }
       ],
       "distractors": [
-        "post",
-        "parcel",
-        "package"
+        "envelope",
+        "stamp",
+        "postbox"
       ],
       "status": "draft",
       "icon": "📗",
@@ -258,9 +258,9 @@
         }
       ],
       "distractors": [
-        "supervisor",
-        "director",
-        "employee"
+        "colleague",
+        "customer",
+        "assistant"
       ],
       "status": "draft",
       "icon": "📗",
@@ -298,9 +298,9 @@
         }
       ],
       "distractors": [
-        "way",
-        "style",
-        "method"
+        "gesture",
+        "voice",
+        "expression"
       ],
       "status": "draft",
       "icon": "📗",
@@ -418,9 +418,9 @@
         }
       ],
       "distractors": [
-        "substance",
-        "fabric",
-        "matter"
+        "pattern",
+        "colour",
+        "size"
       ],
       "status": "draft",
       "icon": "📗",
@@ -538,9 +538,9 @@
         }
       ],
       "distractors": [
-        "issue",
-        "subject",
-        "problem"
+        "meeting",
+        "decision",
+        "email"
       ],
       "status": "draft",
       "icon": "📗",
@@ -698,9 +698,9 @@
         }
       ],
       "distractors": [
-        "recall",
-        "remembrance",
-        "forgetfulness"
+        "brain",
+        "story",
+        "photograph"
       ],
       "status": "draft",
       "icon": "📗",
@@ -818,9 +818,9 @@
         }
       ],
       "distractors": [
-        "approach",
-        "technique",
-        "procedure"
+        "exercise",
+        "example",
+        "dictionary"
       ],
       "status": "draft",
       "icon": "📗",

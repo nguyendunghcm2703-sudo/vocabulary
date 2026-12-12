@@ -129,8 +129,8 @@
       },
       "examples": [
         {
-          "en": "The beach is about a mile away.",
-          "vi": "Bãi biển cách đây khoảng một dặm."
+          "en": "The beach is about a mile away, roughly 1.6 kilometres.",
+          "vi": "Bãi biển cách đây khoảng một dặm, tương đương khoảng 1,6 ki-lô-mét."
         },
         {
           "en": "We walked a mile along the river.",
@@ -169,8 +169,8 @@
       },
       "examples": [
         {
-          "en": "The city has over a million people.",
-          "vi": "Thành phố có hơn một triệu dân."
+          "en": "The city has over a million people—more than one million residents.",
+          "vi": "Thành phố có hơn một triệu người—tức là hơn một triệu cư dân."
         },
         {
           "en": "This video has a million views.",
@@ -409,8 +409,8 @@
       },
       "examples": [
         {
-          "en": "I'll be ready in a moment.",
-          "vi": "Tôi sẽ sẵn sàng ngay thôi."
+          "en": "I'll be ready in a moment, just a few seconds.",
+          "vi": "Tôi sẽ sẵn sàng ngay thôi, chỉ vài giây nữa."
         },
         {
           "en": "We enjoyed every moment of the trip.",
@@ -449,8 +449,8 @@
       },
       "examples": [
         {
-          "en": "I have an English class on Monday.",
-          "vi": "Tôi có lớp tiếng Anh vào thứ Hai."
+          "en": "I have an English class on Monday, the first day of the working week.",
+          "vi": "Tôi có lớp tiếng Anh vào thứ Hai, ngày đầu tiên của tuần làm việc."
         },
         {
           "en": "The office is closed on Monday.",
@@ -569,8 +569,8 @@
       },
       "examples": [
         {
-          "en": "We plan to move next month.",
-          "vi": "Chúng tôi dự định chuyển nhà vào tháng tới."
+          "en": "We plan to move next month; we are leaving this house and going to a new home.",
+          "vi": "Chúng tôi dự định chuyển nhà vào tháng tới; chúng tôi sẽ rời căn nhà này để đến một ngôi nhà mới."
         },
         {
           "en": "Please move your chair closer.",
@@ -649,8 +649,8 @@
       },
       "examples": [
         {
-          "en": "The museum opens at ten.",
-          "vi": "Bảo tàng mở cửa lúc mười giờ."
+          "en": "The museum opens at ten, and visitors can see paintings and historical objects inside.",
+          "vi": "Bảo tàng mở cửa lúc mười giờ, và khách tham quan có thể xem tranh cùng các hiện vật lịch sử bên trong."
         },
         {
           "en": "We saw old paintings at the museum.",
@@ -689,8 +689,8 @@
       },
       "examples": [
         {
-          "en": "I listen to music on the bus.",
-          "vi": "Tôi nghe nhạc trên xe buýt."
+          "en": "I listen to music on the bus, enjoying songs with melodies and instruments.",
+          "vi": "Tôi nghe nhạc trên xe buýt, thưởng thức những bài hát có giai điệu và nhạc cụ."
         },
         {
           "en": "This music makes me feel calm.",
@@ -809,8 +809,8 @@
       },
       "examples": [
         {
-          "en": "Our neighbour is very helpful.",
-          "vi": "Người hàng xóm của chúng tôi rất nhiệt tình."
+          "en": "Our neighbour is very helpful; she lives in the house next door.",
+          "vi": "Người hàng xóm của chúng tôi rất nhiệt tình; cô ấy sống ngay căn nhà bên cạnh."
         },
         {
           "en": "I met my new neighbour yesterday.",

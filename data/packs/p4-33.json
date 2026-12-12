@@ -89,8 +89,8 @@
       },
       "examples": [
         {
-          "en": "The strong smell made the walk unpleasant.",
-          "vi": "Mùi nồng khiến chuyến đi bộ trở nên khó chịu."
+          "en": "The strong smell made the walk unpleasant; everyone covered their noses and moved away.",
+          "vi": "Mùi nồng khiến chuyến đi bộ trở nên khó chịu; mọi người đều bịt mũi và đi chỗ khác."
         },
         {
           "en": "We had an unpleasant journey because of the heavy rain.",
@@ -217,8 +217,8 @@
       },
       "examples": [
         {
-          "en": "They bought a used bicycle in good condition.",
-          "vi": "Họ mua một chiếc xe đạp đã qua sử dụng còn tốt."
+          "en": "They bought a used bicycle in good condition; it had belonged to another owner before them.",
+          "vi": "Họ mua một chiếc xe đạp đã qua sử dụng còn tốt; trước đó nó từng thuộc về một người chủ khác."
         },
         {
           "en": "The shop sells both new and used books.",
@@ -257,8 +257,8 @@
       },
       "examples": [
         {
-          "en": "The guide gave us valuable advice about the area.",
-          "vi": "Người hướng dẫn cho chúng tôi lời khuyên hữu ích về khu vực này."
+          "en": "The guide gave us valuable advice about the area, helping us avoid dangerous roads.",
+          "vi": "Người hướng dẫn cho chúng tôi lời khuyên quý giá về khu vực này, giúp chúng tôi tránh những con đường nguy hiểm."
         },
         {
           "en": "Time is valuable, so plan your day carefully.",
@@ -713,12 +713,12 @@
       },
       "examples": [
         {
-          "en": "They travelled through western Europe by train.",
-          "vi": "Họ đi du lịch khắp Tây Âu bằng tàu hỏa."
+          "en": "They travelled through western Europe, including countries on the Atlantic side of the continent.",
+          "vi": "Họ đi du lịch khắp Tây Âu, bao gồm các quốc gia nằm ở phía Đại Tây Dương của châu lục."
         },
         {
-          "en": "The western side of the island is less crowded.",
-          "vi": "Phía tây của hòn đảo ít đông đúc hơn."
+          "en": "The western side of the island faces the Atlantic Ocean.",
+          "vi": "Phía tây của hòn đảo hướng ra Đại Tây Dương."
         }
       ],
       "distractors": [
@@ -766,9 +766,9 @@
         }
       ],
       "distractors": [
-        "whichever",
-        "someone",
-        "nowhere"
+        "whoever",
+        "wherever",
+        "whenever"
       ],
       "status": "draft",
       "icon": "🔤",
@@ -806,9 +806,9 @@
         }
       ],
       "distractors": [
-        "although",
-        "unless",
-        "because"
+        "whoever",
+        "wherever",
+        "whatever"
       ],
       "status": "draft",
       "icon": "⏰",

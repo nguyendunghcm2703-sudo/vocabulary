@@ -249,8 +249,8 @@
       },
       "examples": [
         {
-          "en": "The book costs five pounds.",
-          "vi": "Cuốn sách có giá năm bảng Anh."
+          "en": "The book costs five pounds in the UK; the price is shown with the £ symbol.",
+          "vi": "Cuốn sách có giá năm bảng Anh ở Vương quốc Anh; giá được ghi bằng ký hiệu £."
         },
         {
           "en": "I bought a pound of apples.",
@@ -569,8 +569,8 @@
       },
       "examples": [
         {
-          "en": "It will probably rain this afternoon.",
-          "vi": "Chiều nay có lẽ trời sẽ mưa."
+          "en": "It will probably rain this afternoon; the forecast gives a 90% chance.",
+          "vi": "Chiều nay có lẽ trời sẽ mưa; dự báo cho biết khả năng mưa là 90%."
         },
         {
           "en": "She's probably at home now.",
@@ -578,8 +578,8 @@
         }
       ],
       "distractors": [
-        "certainly",
         "never",
+        "yesterday",
         "impossibly"
       ],
       "status": "draft",

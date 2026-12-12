@@ -58,9 +58,9 @@
         }
       ],
       "distractors": [
-        "study",
-        "education",
-        "teaching"
+        "teacher",
+        "classroom",
+        "dictionary"
       ],
       "status": "draft",
       "icon": "📗",
@@ -458,9 +458,9 @@
         }
       ],
       "distractors": [
-        "connection",
-        "relationship",
-        "tie"
+        "website",
+        "address",
+        "message"
       ],
       "status": "draft",
       "icon": "📗",

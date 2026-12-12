@@ -169,8 +169,8 @@
       },
       "examples": [
         {
-          "en": "I'll call you tonight.",
-          "vi": "Tối nay tôi sẽ gọi cho bạn."
+          "en": "I'll call you on your mobile tonight, so you can hear my voice.",
+          "vi": "Tối nay tôi sẽ gọi vào điện thoại của bạn để bạn có thể nghe giọng tôi."
         },
         {
           "en": "Please call me after work.",
@@ -209,8 +209,8 @@
       },
       "examples": [
         {
-          "en": "What time do you come home?",
-          "vi": "Bạn về nhà lúc mấy giờ?"
+          "en": "Come here, please; I am waiting for you at the door.",
+          "vi": "Làm ơn đến đây; tôi đang đợi bạn ở cửa."
         },
         {
           "en": "Come and sit with us.",
@@ -449,8 +449,8 @@
       },
       "examples": [
         {
-          "en": "I want to learn English.",
-          "vi": "Tôi muốn học tiếng Anh."
+          "en": "I want to learn English because I don't know it yet.",
+          "vi": "Tôi muốn học tiếng Anh vì hiện tại tôi chưa biết ngôn ngữ này."
         },
         {
           "en": "Children learn new words at school.",
@@ -498,9 +498,9 @@
         }
       ],
       "distractors": [
-        "see",
-        "watch",
-        "find"
+        "find",
+        "avoid",
+        "touch"
       ],
       "status": "draft",
       "icon": "👀",
@@ -569,8 +569,8 @@
       },
       "examples": [
         {
-          "en": "I need a glass of water.",
-          "vi": "Tôi cần một cốc nước."
+          "en": "I need a glass of water to take this medicine; the instructions say I must drink one.",
+          "vi": "Tôi cần một cốc nước để uống thuốc này; hướng dẫn ghi rõ tôi phải uống một cốc."
         },
         {
           "en": "Do we need to leave now?",
@@ -578,9 +578,9 @@
         }
       ],
       "distractors": [
-        "want",
-        "like",
-        "have"
+        "borrow",
+        "forget",
+        "drive"
       ],
       "status": "draft",
       "icon": "🧩",
@@ -609,8 +609,8 @@
       },
       "examples": [
         {
-          "en": "The children play in the park.",
-          "vi": "Bọn trẻ chơi trong công viên."
+          "en": "The children play football in the park, kicking the ball to each other.",
+          "vi": "Bọn trẻ chơi bóng đá trong công viên, chuyền bóng cho nhau."
         },
         {
           "en": "Do you play the piano?",
@@ -649,8 +649,8 @@
       },
       "examples": [
         {
-          "en": "I read a book every night.",
-          "vi": "Tôi đọc sách mỗi tối."
+          "en": "I read a book every night before bed, turning each page to follow the story.",
+          "vi": "Tôi đọc sách mỗi tối trước khi đi ngủ, lật từng trang để theo dõi câu chuyện."
         },
         {
           "en": "Can you read this message?",
@@ -729,7 +729,7 @@
       },
       "examples": [
         {
-          "en": "I can see the sea from here.",
+          "en": "I can see the sea in this photograph.",
           "vi": "Tôi có thể nhìn thấy biển từ đây."
         },
         {
@@ -738,9 +738,9 @@
         }
       ],
       "distractors": [
-        "look",
-        "watch",
-        "hear"
+        "hear",
+        "smell",
+        "touch"
       ],
       "status": "draft",
       "icon": "👁️",

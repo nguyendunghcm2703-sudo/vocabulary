@@ -49,8 +49,8 @@
       },
       "examples": [
         {
-          "en": "The picture is above the sofa.",
-          "vi": "Bức tranh ở phía trên ghế sofa."
+          "en": "The picture is above the sofa, higher up on the wall.",
+          "vi": "Bức tranh ở phía trên ghế sofa, cao hơn trên bức tường."
         },
         {
           "en": "The temperature is above zero.",
@@ -89,8 +89,8 @@
       },
       "examples": [
         {
-          "en": "The bank is across the street.",
-          "vi": "Ngân hàng ở bên kia đường."
+          "en": "The bank is across the street, on the opposite side from the supermarket.",
+          "vi": "Ngân hàng nằm bên kia đường, ở phía đối diện siêu thị."
         },
         {
           "en": "We walked across the bridge.",
@@ -209,8 +209,8 @@
       },
       "examples": [
         {
-          "en": "He wants to become an actor.",
-          "vi": "Anh ấy muốn trở thành diễn viên."
+          "en": "He wants to become an actor and play different characters in films and on stage.",
+          "vi": "Anh ấy muốn trở thành diễn viên và đóng nhiều nhân vật khác nhau trong phim cũng như trên sân khấu."
         },
         {
           "en": "My favourite actor is in this film.",
@@ -249,8 +249,8 @@
       },
       "examples": [
         {
-          "en": "She is a well-known actress.",
-          "vi": "Cô ấy là một nữ diễn viên nổi tiếng."
+          "en": "She is a well-known actress who plays main characters in films and television dramas.",
+          "vi": "Cô ấy là một nữ diễn viên nổi tiếng, thường đóng vai chính trong phim điện ảnh và phim truyền hình."
         },
         {
           "en": "The actress spoke to the reporters.",
@@ -289,8 +289,8 @@
       },
       "examples": [
         {
-          "en": "Please write your address here.",
-          "vi": "Vui lòng viết địa chỉ của bạn ở đây."
+          "en": "Please write your home address here, including the street name and house number.",
+          "vi": "Vui lòng ghi địa chỉ nhà của bạn ở đây, bao gồm tên đường và số nhà."
         },
         {
           "en": "I don't know his new address.",
@@ -449,8 +449,8 @@
       },
       "examples": [
         {
-          "en": "I agree with your idea.",
-          "vi": "Tôi đồng ý với ý kiến của bạn."
+          "en": "I agree with your idea; I think it is exactly right.",
+          "vi": "Tôi đồng ý với ý tưởng của bạn; tôi nghĩ nó hoàn toàn đúng."
         },
         {
           "en": "They agreed to help us.",
@@ -609,8 +609,8 @@
       },
       "examples": [
         {
-          "en": "He always arrives on time.",
-          "vi": "Anh ấy luôn đến đúng giờ."
+          "en": "He always arrives on time; he has never been late for a meeting.",
+          "vi": "Anh ấy luôn đến đúng giờ; anh ấy chưa bao giờ trễ cuộc họp."
         },
         {
           "en": "I always drink water after running.",
@@ -649,8 +649,8 @@
       },
       "examples": [
         {
-          "en": "The view from the mountain is amazing.",
-          "vi": "Khung cảnh từ trên núi thật tuyệt đẹp."
+          "en": "The view from the mountain is amazing; I have never seen anything so beautiful.",
+          "vi": "Khung cảnh từ ngọn núi thật tuyệt vời; tôi chưa từng thấy nơi nào đẹp đến thế."
         },
         {
           "en": "She did an amazing job.",
@@ -729,8 +729,8 @@
       },
       "examples": [
         {
-          "en": "Does anyone know the answer?",
-          "vi": "Có ai biết câu trả lời không?"
+          "en": "I don't know anyone in this town; I have never met a single person here.",
+          "vi": "Tôi không quen ai ở thị trấn này; tôi chưa từng gặp một người nào ở đây."
         },
         {
           "en": "I don't know anyone here.",

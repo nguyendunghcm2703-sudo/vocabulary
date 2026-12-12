@@ -569,8 +569,8 @@
       },
       "examples": [
         {
-          "en": "My cousin is thirteen years old.",
-          "vi": "Em họ tôi mười ba tuổi."
+          "en": "My cousin is thirteen years old; she will be fourteen next year.",
+          "vi": "Em họ tôi mười ba tuổi; năm tới cô ấy sẽ tròn mười bốn."
         },
         {
           "en": "There are thirteen students in the room.",
@@ -609,8 +609,8 @@
       },
       "examples": [
         {
-          "en": "The journey takes thirty minutes.",
-          "vi": "Chuyến đi mất ba mươi phút."
+          "en": "The journey takes thirty minutes, or half an hour.",
+          "vi": "Chuyến đi mất ba mươi phút, tức là nửa giờ."
         },
         {
           "en": "There are thirty days in this month.",
@@ -689,8 +689,8 @@
       },
       "examples": [
         {
-          "en": "I have a meeting on Thursday morning.",
-          "vi": "Tôi có cuộc họp vào sáng thứ Năm."
+          "en": "Thursday is the day after Wednesday and before Friday.",
+          "vi": "Thứ Năm là ngày sau thứ Tư và trước thứ Sáu."
         },
         {
           "en": "Thursday is the day before Friday.",
@@ -769,8 +769,8 @@
       },
       "examples": [
         {
-          "en": "I'm too tired to go out tonight.",
-          "vi": "Tôi quá mệt để ra ngoài tối nay."
+          "en": "I'm too tired to go out tonight; I need to sleep early.",
+          "vi": "Tối nay tôi quá mệt để ra ngoài; tôi cần đi ngủ sớm."
         },
         {
           "en": "She looked tired after the long journey.",
@@ -809,8 +809,8 @@
       },
       "examples": [
         {
-          "en": "I can't remember the title of that film.",
-          "vi": "Tôi không thể nhớ tên bộ phim đó."
+          "en": "I can't remember the title of that film, the words shown at the beginning and on the poster.",
+          "vi": "Tôi không thể nhớ tiêu đề của bộ phim đó, những dòng chữ xuất hiện ở phần đầu và trên áp phích."
         },
         {
           "en": "Write your name and the title at the top.",

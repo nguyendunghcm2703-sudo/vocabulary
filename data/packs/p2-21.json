@@ -49,8 +49,8 @@
       },
       "examples": [
         {
-          "en": "I'll send you an email this afternoon.",
-          "vi": "Chiều nay tôi sẽ gửi email cho bạn."
+          "en": "I'll send you an email this afternoon, directly to your inbox.",
+          "vi": "Chiều nay tôi sẽ gửi email cho bạn, trực tiếp vào hộp thư đến của bạn."
         },
         {
           "en": "I received an email from my manager.",
@@ -89,8 +89,8 @@
       },
       "examples": [
         {
-          "en": "There is a small shop at the end of the street.",
-          "vi": "Có một cửa hàng nhỏ ở cuối con phố."
+          "en": "The street ends at the river, and the shop is at the very end of the street.",
+          "vi": "Con đường kết thúc ở bờ sông, và cửa hàng nằm ngay cuối con đường."
         },
         {
           "en": "We stayed until the end of the film.",
@@ -369,8 +369,8 @@
       },
       "examples": [
         {
-          "en": "Everybody is ready for the meeting.",
-          "vi": "Mọi người đã sẵn sàng cho cuộc họp."
+          "en": "Everybody is ready for the meeting; not one person is missing.",
+          "vi": "Mọi người đều sẵn sàng cho cuộc họp; không thiếu một ai."
         },
         {
           "en": "Everybody enjoyed the meal.",
@@ -409,8 +409,8 @@
       },
       "examples": [
         {
-          "en": "Everyone needs a little rest sometimes.",
-          "vi": "Đôi khi ai cũng cần nghỉ ngơi một chút."
+          "en": "Everyone needs a little rest sometimes; no person can work without a break.",
+          "vi": "Đôi khi ai cũng cần nghỉ ngơi một chút; không ai có thể làm việc mà không nghỉ."
         },
         {
           "en": "Is everyone here now?",
@@ -449,8 +449,8 @@
       },
       "examples": [
         {
-          "en": "Everything is ready for the trip.",
-          "vi": "Mọi thứ đã sẵn sàng cho chuyến đi."
+          "en": "Everything is ready for the trip; all the bags are packed and every ticket is in place.",
+          "vi": "Mọi thứ đã sẵn sàng cho chuyến đi; tất cả hành lý đã được đóng gói và vé đều đã chuẩn bị đầy đủ."
         },
         {
           "en": "I told her everything about the problem.",
@@ -529,8 +529,8 @@
       },
       "examples": [
         {
-          "en": "The children are excited about the school trip.",
-          "vi": "Bọn trẻ rất hào hứng về chuyến đi của trường."
+          "en": "The children are excited about the school trip; they are jumping up and down with joy.",
+          "vi": "Bọn trẻ rất háo hức về chuyến đi của trường; chúng nhảy lên nhảy xuống vì vui sướng."
         },
         {
           "en": "I'm excited to start my new job.",
@@ -569,8 +569,8 @@
       },
       "examples": [
         {
-          "en": "It was an exciting football match.",
-          "vi": "Đó là một trận bóng đá hấp dẫn."
+          "en": "It was an exciting football match; both teams scored in the final minutes, and the crowd cheered wildly.",
+          "vi": "Đó là một trận bóng đá đầy hào hứng; cả hai đội đều ghi bàn trong những phút cuối và khán giả reo hò cuồng nhiệt."
         },
         {
           "en": "We have some exciting news for you.",
@@ -649,8 +649,8 @@
       },
       "examples": [
         {
-          "en": "Could you explain this word to me?",
-          "vi": "Bạn có thể giải thích từ này cho tôi không?"
+          "en": "Could you explain this word to me by telling me what it means?",
+          "vi": "Bạn có thể giải thích từ này bằng cách cho tôi biết nó có nghĩa là gì không?"
         },
         {
           "en": "The teacher explained the answer clearly.",
@@ -778,9 +778,9 @@
         }
       ],
       "distractors": [
-        "near",
-        "close",
-        "next"
+        "wide",
+        "late",
+        "early"
       ],
       "status": "draft",
       "icon": "📘",
@@ -809,8 +809,8 @@
       },
       "examples": [
         {
-          "en": "This is a fast train.",
-          "vi": "Đây là một chuyến tàu nhanh."
+          "en": "This is a fast train; it reaches the next city in twenty minutes.",
+          "vi": "Đây là một chuyến tàu nhanh; nó đến thành phố kế tiếp chỉ trong hai mươi phút."
         },
         {
           "en": "We need a faster way to get there.",

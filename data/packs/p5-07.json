@@ -49,8 +49,8 @@
       },
       "examples": [
         {
-          "en": "The instructions look complicated, but the process is quite simple.",
-          "vi": "Hướng dẫn trông có vẻ phức tạp, nhưng quy trình khá đơn giản."
+          "en": "The instructions look complicated because they contain many steps and exceptions.",
+          "vi": "Các hướng dẫn trông phức tạp vì có nhiều bước và trường hợp ngoại lệ."
         },
         {
           "en": "This is a complicated issue with no easy answer.",
@@ -102,9 +102,9 @@
         }
       ],
       "distractors": [
-        "lesson",
-        "meeting",
-        "journey"
+        "exhibition",
+        "workshop",
+        "festival"
       ],
       "status": "draft",
       "icon": "🧭",
@@ -146,8 +146,8 @@
         }
       ],
       "distractors": [
-        "conversation",
-        "invitation",
+        "invoice",
+        "receipt",
         "schedule"
       ],
       "status": "draft",
@@ -524,7 +524,7 @@
       "distractors": [
         "accidentally",
         "rarely",
-        "quietly"
+        "upstairs"
       ],
       "status": "draft",
       "icon": "🧭",
@@ -761,8 +761,8 @@
       },
       "examples": [
         {
-          "en": "He denied that he had received the email.",
-          "vi": "Anh ấy phủ nhận việc đã nhận được email."
+          "en": "He denied that he had received the email, saying he had never seen it.",
+          "vi": "Anh ấy phủ nhận việc đã nhận được email, nói rằng anh ấy chưa từng nhìn thấy nó."
         },
         {
           "en": "The company denied the report's main claims.",
@@ -841,8 +841,8 @@
       },
       "examples": [
         {
-          "en": "Everyone deserves a chance to explain their ideas.",
-          "vi": "Mọi người đều xứng đáng có cơ hội giải thích ý tưởng của mình."
+          "en": "Everyone deserves a chance to explain their ideas, even if they have made a mistake.",
+          "vi": "Mọi người đều xứng đáng có cơ hội giải thích ý tưởng của mình, ngay cả khi họ đã mắc lỗi."
         },
         {
           "en": "You deserve a break after working so hard.",
@@ -859,9 +859,9 @@
       "audio": null,
       "frequency": null,
       "distractors": [
-        "receive",
-        "avoid",
-        "refuse"
+        "deny",
+        "remove",
+        "waste"
       ]
     }
   ]

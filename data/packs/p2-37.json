@@ -298,9 +298,9 @@
         }
       ],
       "distractors": [
-        "bath",
         "sink",
-        "toilet"
+        "toilet",
+        "towel"
       ],
       "status": "draft",
       "icon": "📘",
@@ -449,8 +449,8 @@
       },
       "examples": [
         {
-          "en": "The singer has a beautiful voice.",
-          "vi": "Ca sĩ đó có giọng hát hay."
+          "en": "The singer has a beautiful voice and performs songs on stage.",
+          "vi": "Ca sĩ có giọng hát tuyệt đẹp và biểu diễn các bài hát trên sân khấu."
         },
         {
           "en": "My favourite singer is from Australia.",
@@ -529,8 +529,8 @@
       },
       "examples": [
         {
-          "en": "We need to understand the situation.",
-          "vi": "Chúng ta cần hiểu tình hình."
+          "en": "We need to understand the situation: what happened, who was involved, and why.",
+          "vi": "Chúng ta cần hiểu tình hình: chuyện gì đã xảy ra, ai liên quan và vì sao."
         },
         {
           "en": "The situation has changed.",
@@ -569,8 +569,8 @@
       },
       "examples": [
         {
-          "en": "My cousin is sixteen years old.",
-          "vi": "Anh/chị/em họ của tôi mười sáu tuổi."
+          "en": "My cousin is sixteen years old; she will turn seventeen next year.",
+          "vi": "Em họ tôi mười sáu tuổi; năm tới cô ấy sẽ tròn mười bảy."
         },
         {
           "en": "There are sixteen chairs in the room.",
@@ -609,8 +609,8 @@
       },
       "examples": [
         {
-          "en": "The journey takes about sixty minutes.",
-          "vi": "Chuyến đi mất khoảng sáu mươi phút."
+          "en": "The journey takes about sixty minutes, exactly one hour.",
+          "vi": "Chuyến đi mất khoảng sáu mươi phút, đúng bằng một giờ."
         },
         {
           "en": "My grandfather is sixty.",
@@ -689,8 +689,8 @@
       },
       "examples": [
         {
-          "en": "She wore a blue skirt to work.",
-          "vi": "Cô ấy mặc một chiếc váy xanh đi làm."
+          "en": "She wore a blue skirt to work, with the fabric hanging from her waist.",
+          "vi": "Cô ấy mặc một chiếc váy xanh đi làm, với phần vải buông xuống từ eo."
         },
         {
           "en": "This skirt is too long for me.",
@@ -729,8 +729,8 @@
       },
       "examples": [
         {
-          "en": "I usually sleep for seven hours.",
-          "vi": "Tôi thường ngủ bảy tiếng."
+          "en": "I usually sleep for seven hours at night, with my eyes closed in bed.",
+          "vi": "Tôi thường ngủ bảy tiếng vào ban đêm, nhắm mắt nằm trên giường."
         },
         {
           "en": "The baby is sleeping now.",
@@ -769,8 +769,8 @@
       },
       "examples": [
         {
-          "en": "Traffic is slow this morning.",
-          "vi": "Giao thông sáng nay di chuyển chậm."
+          "en": "Traffic is slow this morning; cars are moving at walking speed because of a jam.",
+          "vi": "Giao thông sáng nay di chuyển chậm; xe cộ chỉ nhích từng chút vì tắc đường."
         },
         {
           "en": "The train is very slow today.",
@@ -809,8 +809,8 @@
       },
       "examples": [
         {
-          "en": "They live in a small apartment.",
-          "vi": "Họ sống trong một căn hộ nhỏ."
+          "en": "They live in a small apartment with only one bedroom and very little space.",
+          "vi": "Họ sống trong một căn hộ nhỏ chỉ có một phòng ngủ và rất ít không gian."
         },
         {
           "en": "Could I have a small coffee?",

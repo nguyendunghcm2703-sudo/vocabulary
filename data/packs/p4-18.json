@@ -62,7 +62,7 @@
         }
       ],
       "distractors": [
-        "shortage",
+        "surplus",
         "success",
         "variety"
       ],
@@ -427,8 +427,8 @@
       ],
       "distractors": [
         "weight",
-        "height",
-        "width"
+        "duration",
+        "price"
       ],
       "status": "draft",
       "icon": "📘",

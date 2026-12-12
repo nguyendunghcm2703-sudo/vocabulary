@@ -49,8 +49,8 @@
       },
       "examples": [
         {
-          "en": "This is a common mistake.",
-          "vi": "Đây là một lỗi thường gặp."
+          "en": "This is a common mistake; many students make it every day.",
+          "vi": "Đây là một lỗi thường gặp; nhiều học sinh mắc lỗi này mỗi ngày."
         },
         {
           "en": "English is a common language for travel.",
@@ -89,8 +89,8 @@
       },
       "examples": [
         {
-          "en": "She works for a small company.",
-          "vi": "Cô ấy làm việc cho một công ty nhỏ."
+          "en": "She works for a small company that designs and sells software to local businesses.",
+          "vi": "Cô ấy làm việc cho một công ty nhỏ chuyên thiết kế và bán phần mềm cho các doanh nghiệp địa phương."
         },
         {
           "en": "The company has an office in Hanoi.",
@@ -169,8 +169,8 @@
       },
       "examples": [
         {
-          "en": "We went to a concert last Saturday.",
-          "vi": "Chúng tôi đã đi xem hòa nhạc vào thứ Bảy tuần trước."
+          "en": "We went to a concert last Saturday to hear a live band play music.",
+          "vi": "Chúng tôi đã đến một buổi hòa nhạc vào thứ Bảy tuần trước để nghe một ban nhạc biểu diễn trực tiếp."
         },
         {
           "en": "The concert starts at eight.",
@@ -289,8 +289,8 @@
       },
       "examples": [
         {
-          "en": "Your answer is correct.",
-          "vi": "Câu trả lời của bạn đúng."
+          "en": "Your answer is correct; it matches the answer key exactly.",
+          "vi": "Câu trả lời của bạn chính xác; nó khớp hoàn toàn với đáp án."
         },
         {
           "en": "Please write the correct date here.",
@@ -689,8 +689,8 @@
       },
       "examples": [
         {
-          "en": "It gets dark early in winter.",
-          "vi": "Trời tối sớm vào mùa đông."
+          "en": "It gets dark early in winter, so the streets are already hard to see at five in the afternoon.",
+          "vi": "Vào mùa đông trời tối sớm, nên đường phố đã khó nhìn thấy từ lúc năm giờ chiều."
         },
         {
           "en": "The street was dark, so we walked carefully.",
@@ -729,8 +729,8 @@
       },
       "examples": [
         {
-          "en": "What's the date today?",
-          "vi": "Hôm nay là ngày mấy?"
+          "en": "What's the date today? I need to write the day, month and year on this form.",
+          "vi": "Hôm nay là ngày mấy? Tôi cần ghi ngày, tháng và năm vào biểu mẫu này."
         },
         {
           "en": "Please write your name and date on the form.",
@@ -809,8 +809,8 @@
       },
       "examples": [
         {
-          "en": "This soup is delicious.",
-          "vi": "Món súp này rất ngon."
+          "en": "This soup is delicious; it has a rich flavour, and I'd love another bowl.",
+          "vi": "Món súp này rất ngon; hương vị đậm đà và tôi muốn ăn thêm một bát nữa."
         },
         {
           "en": "We had a delicious meal at the new restaurant.",

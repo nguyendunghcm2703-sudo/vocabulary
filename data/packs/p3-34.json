@@ -98,9 +98,9 @@
         }
       ],
       "distractors": [
-        "percentage",
-        "proportion",
-        "ratio"
+        "increase",
+        "price",
+        "cost"
       ],
       "status": "draft",
       "icon": "📗",
@@ -258,9 +258,9 @@
         }
       ],
       "distractors": [
-        "character",
-        "temperament",
-        "nature"
+        "behaviour",
+        "appearance",
+        "voice"
       ],
       "status": "draft",
       "icon": "📗",
@@ -298,9 +298,9 @@
         }
       ],
       "distractors": [
-        "companion animal",
-        "farm animal",
-        "wild animal"
+        "leash",
+        "food",
+        "vet"
       ],
       "status": "draft",
       "icon": "📗",
@@ -458,9 +458,9 @@
         }
       ],
       "distractors": [
-        "choose",
-        "select",
-        "collect"
+        "hold",
+        "write",
+        "read"
       ],
       "status": "draft",
       "icon": "📗",
@@ -818,9 +818,9 @@
         }
       ],
       "distractors": [
-        "contamination",
-        "litter",
-        "waste"
+        "traffic",
+        "factory",
+        "smoke"
       ],
       "status": "draft",
       "icon": "📗",

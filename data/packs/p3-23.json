@@ -133,8 +133,8 @@
       },
       "examples": [
         {
-          "en": "He cut his finger while preparing dinner.",
-          "vi": "Anh ấy bị đứt ngón tay khi chuẩn bị bữa tối."
+          "en": "He cut his finger while chopping vegetables for dinner.",
+          "vi": "Anh ấy bị đứt ngón tay khi thái rau để chuẩn bị bữa tối."
         },
         {
           "en": "She wore a ring on her finger.",
@@ -253,8 +253,8 @@
       },
       "examples": [
         {
-          "en": "These shoes fit me well.",
-          "vi": "Đôi giày này vừa chân tôi."
+          "en": "These shoes fit me well; they are exactly the right size for my feet.",
+          "vi": "Đôi giày này vừa chân tôi; chúng có kích cỡ hoàn toàn phù hợp với bàn chân tôi."
         },
         {
           "en": "The table will not fit through the doorway.",
@@ -262,9 +262,9 @@
         }
       ],
       "distractors": [
-        "suit",
-        "match",
-        "belong"
+        "loosen",
+        "tighten",
+        "replace"
       ],
       "status": "draft",
       "icon": "📗",

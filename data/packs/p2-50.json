@@ -113,8 +113,8 @@
       },
       "examples": [
         {
-          "en": "Please write your name at the top.",
-          "vi": "Vui lòng viết tên bạn ở phía trên."
+          "en": "Please write your name at the top, the name of the person completing this form.",
+          "vi": "Vui lòng viết tên của bạn ở phía trên, tức tên của người đang điền biểu mẫu này."
         },
         {
           "en": "Is this your first visit here?",
@@ -153,8 +153,8 @@
       },
       "examples": [
         {
-          "en": "You should be proud of yourself.",
-          "vi": "Bạn nên tự hào về bản thân mình."
+          "en": "You should be proud of yourself; you did all the hard work on your own.",
+          "vi": "Bạn nên tự hào về chính mình; bạn đã tự làm tất cả những việc khó khăn."
         },
         {
           "en": "Did you make this cake yourself?",

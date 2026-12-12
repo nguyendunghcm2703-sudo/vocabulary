@@ -98,9 +98,9 @@
         }
       ],
       "distractors": [
-        "residents",
-        "inhabitants",
-        "citizens"
+        "city",
+        "growth",
+        "survey"
       ],
       "status": "draft",
       "icon": "📗",
@@ -138,9 +138,9 @@
         }
       ],
       "distractors": [
-        "location",
-        "place",
-        "role"
+        "chair",
+        "desk",
+        "table"
       ],
       "status": "draft",
       "icon": "📗",
@@ -178,9 +178,9 @@
         }
       ],
       "distractors": [
-        "belonging",
-        "ownership",
-        "property"
+        "wallet",
+        "suitcase",
+        "keys"
       ],
       "status": "draft",
       "icon": "📗",
@@ -218,9 +218,9 @@
         }
       ],
       "distractors": [
-        "chance",
-        "probability",
-        "opportunity"
+        "forecast",
+        "cloud",
+        "umbrella"
       ],
       "status": "draft",
       "icon": "📗",
@@ -298,9 +298,9 @@
         }
       ],
       "distractors": [
-        "strength",
-        "energy",
-        "authority"
+        "storm",
+        "cable",
+        "switch"
       ],
       "status": "draft",
       "icon": "📗",
@@ -578,9 +578,9 @@
         }
       ],
       "distractors": [
-        "award",
-        "trophy",
-        "medal"
+        "winner",
+        "contest",
+        "ceremony"
       ],
       "status": "draft",
       "icon": "📗",
@@ -618,9 +618,9 @@
         }
       ],
       "distractors": [
-        "procedure",
-        "method",
-        "sequence"
+        "deadline",
+        "form",
+        "signature"
       ],
       "status": "draft",
       "icon": "📗",
@@ -818,9 +818,9 @@
         }
       ],
       "distractors": [
-        "software",
-        "application",
-        "schedule"
+        "laptop",
+        "screen",
+        "keyboard"
       ],
       "status": "draft",
       "icon": "📗",

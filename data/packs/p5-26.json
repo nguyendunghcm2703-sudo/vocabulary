@@ -93,8 +93,8 @@
       },
       "examples": [
         {
-          "en": "Members will elect a new chairperson next month.",
-          "vi": "Các thành viên sẽ bầu chủ tịch mới vào tháng tới."
+          "en": "Members will elect a new chairperson by casting their votes next month.",
+          "vi": "Các thành viên sẽ bầu một chủ tọa mới bằng cách bỏ phiếu vào tháng tới."
         },
         {
           "en": "The committee was elected by local residents.",
@@ -102,9 +102,9 @@
         }
       ],
       "distractors": [
-        "appoint",
         "dismiss",
-        "employ"
+        "employ",
+        "replace"
       ],
       "status": "draft",
       "icon": "📘",
@@ -577,8 +577,8 @@
       },
       "examples": [
         {
-          "en": "He is studying psychology at university.",
-          "vi": "Anh ấy đang học tâm lý học ở đại học."
+          "en": "He is studying psychology at university, learning how people think, feel and behave.",
+          "vi": "Anh ấy đang học tâm lý học ở đại học, tìm hiểu cách con người suy nghĩ, cảm nhận và hành xử."
         },
         {
           "en": "Psychology helps explain why people make certain decisions.",

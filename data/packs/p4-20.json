@@ -186,9 +186,9 @@
         }
       ],
       "distractors": [
-        "foreign",
-        "modern",
-        "artificial"
+        "fluent",
+        "young",
+        "quiet"
       ],
       "status": "draft",
       "icon": "📘",

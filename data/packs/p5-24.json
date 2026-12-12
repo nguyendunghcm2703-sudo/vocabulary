@@ -129,8 +129,8 @@
       },
       "examples": [
         {
-          "en": "Visual information helps learners remember new ideas.",
-          "vi": "Thông tin trực quan giúp người học ghi nhớ ý tưởng mới."
+          "en": "Visual information, such as charts and diagrams, helps learners remember new ideas.",
+          "vi": "Thông tin trực quan, chẳng hạn như biểu đồ và sơ đồ, giúp người học ghi nhớ những ý tưởng mới."
         },
         {
           "en": "The report includes visual examples and diagrams.",
@@ -140,7 +140,7 @@
       "distractors": [
         "audible",
         "spoken",
-        "written"
+        "tactile"
       ],
       "status": "draft",
       "icon": "📘",
@@ -459,7 +459,7 @@
       ],
       "distractors": [
         "because",
-        "although",
+        "unless",
         "therefore"
       ],
       "status": "draft",

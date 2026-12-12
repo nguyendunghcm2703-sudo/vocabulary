@@ -58,9 +58,9 @@
         }
       ],
       "distractors": [
-        "development",
-        "improvement",
-        "advance"
+        "practice",
+        "lesson",
+        "mistake"
       ],
       "status": "draft",
       "icon": "📗",
@@ -418,9 +418,9 @@
         }
       ],
       "distractors": [
-        "aim",
-        "goal",
-        "intention"
+        "meeting",
+        "ideas",
+        "minutes"
       ],
       "status": "draft",
       "icon": "📗",
@@ -538,9 +538,9 @@
         }
       ],
       "distractors": [
-        "amount",
-        "number",
-        "volume"
+        "sugar",
+        "spoon",
+        "packet"
       ],
       "status": "draft",
       "icon": "📗",
@@ -778,9 +778,9 @@
         }
       ],
       "distractors": [
-        "speed",
-        "pace",
-        "frequency"
+        "visitors",
+        "month",
+        "tourism"
       ],
       "status": "draft",
       "icon": "📗",

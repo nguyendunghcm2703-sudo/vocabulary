@@ -89,8 +89,8 @@
       },
       "examples": [
         {
-          "en": "Geography was my favourite subject at school.",
-          "vi": "Địa lý là môn học yêu thích của tôi ở trường."
+          "en": "Geography was my favourite subject at school because I loved studying maps, countries and mountains.",
+          "vi": "Địa lý là môn học yêu thích của tôi ở trường vì tôi thích tìm hiểu bản đồ, các quốc gia và núi non."
         },
         {
           "en": "We learned about rivers in geography class.",
@@ -129,8 +129,8 @@
       },
       "examples": [
         {
-          "en": "His girlfriend works in a hospital.",
-          "vi": "Bạn gái anh ấy làm việc ở bệnh viện."
+          "en": "His girlfriend, the person he is dating, works in a hospital.",
+          "vi": "Bạn gái của anh ấy, người mà anh ấy đang hẹn hò, làm việc trong một bệnh viện."
         },
         {
           "en": "I'm meeting my girlfriend after work.",
@@ -169,8 +169,8 @@
       },
       "examples": [
         {
-          "en": "My grandfather tells wonderful stories.",
-          "vi": "Ông tôi kể những câu chuyện tuyệt vời."
+          "en": "My grandfather, my father's father, tells wonderful stories.",
+          "vi": "Ông nội của tôi, bố của bố tôi, thường kể những câu chuyện tuyệt vời."
         },
         {
           "en": "We visit our grandfather every month.",
@@ -179,7 +179,7 @@
       ],
       "distractors": [
         "grandmother",
-        "grandparent",
+        "uncle",
         "grandchild"
       ],
       "status": "draft",
@@ -249,8 +249,8 @@
       },
       "examples": [
         {
-          "en": "It's important to listen carefully.",
-          "vi": "Lắng nghe cẩn thận là điều quan trọng."
+          "en": "It's important to listen carefully because missing one instruction can change the whole task.",
+          "vi": "Lắng nghe cẩn thận rất quan trọng vì bỏ sót một hướng dẫn có thể làm thay đổi toàn bộ công việc."
         },
         {
           "en": "Family is very important to her.",
@@ -289,8 +289,8 @@
       },
       "examples": [
         {
-          "en": "I want to improve my listening skills.",
-          "vi": "Tôi muốn cải thiện kỹ năng nghe."
+          "en": "I want to improve my listening skills so I can understand more of what people say.",
+          "vi": "Tôi muốn cải thiện kỹ năng nghe để có thể hiểu được nhiều hơn những gì mọi người nói."
         },
         {
           "en": "Your English will improve with practice.",
@@ -449,8 +449,8 @@
       },
       "examples": [
         {
-          "en": "That sounds like an interesting idea.",
-          "vi": "Nghe có vẻ là một ý tưởng thú vị."
+          "en": "That sounds like an interesting idea; I want to hear all the details.",
+          "vi": "Ý tưởng đó nghe có vẻ thú vị; tôi muốn nghe tất cả các chi tiết."
         },
         {
           "en": "I read an interesting article this morning.",
@@ -489,8 +489,8 @@
       },
       "examples": [
         {
-          "en": "I use the internet to study English.",
-          "vi": "Tôi dùng Internet để học tiếng Anh."
+          "en": "I use the internet to study English online, visiting websites and learning apps.",
+          "vi": "Tôi sử dụng internet để học tiếng Anh trực tuyến, truy cập các trang web và ứng dụng học tập."
         },
         {
           "en": "The hotel offers free internet access.",
@@ -609,8 +609,8 @@
       },
       "examples": [
         {
-          "en": "Take your jacket; it's cold outside.",
-          "vi": "Mang áo khoác theo nhé; bên ngoài trời lạnh."
+          "en": "He put on a jacket, a short coat, before going outside.",
+          "vi": "Anh ấy mặc một chiếc áo khoác ngắn trước khi ra ngoài."
         },
         {
           "en": "He bought a new jacket yesterday.",
@@ -649,8 +649,8 @@
       },
       "examples": [
         {
-          "en": "I usually wear jeans at the weekend.",
-          "vi": "Tôi thường mặc quần jean vào cuối tuần."
+          "en": "I usually wear jeans at the weekend, the blue trousers made of denim.",
+          "vi": "Tôi thường mặc quần jeans vào cuối tuần, loại quần dài màu xanh làm từ vải denim."
         },
         {
           "en": "These jeans are too long for me.",
@@ -689,8 +689,8 @@
       },
       "examples": [
         {
-          "en": "She found a new job in the city.",
-          "vi": "Cô ấy tìm được công việc mới trong thành phố."
+          "en": "She found a new job in the city, and her employer will pay her a salary.",
+          "vi": "Cô ấy tìm được công việc mới trong thành phố, và chủ lao động sẽ trả lương cho cô ấy."
         },
         {
           "en": "What's your job?",
@@ -729,8 +729,8 @@
       },
       "examples": [
         {
-          "en": "Would you like to join our team?",
-          "vi": "Bạn có muốn tham gia đội của chúng tôi không?"
+          "en": "Would you like to join our team? We need one more player for Saturday's match.",
+          "vi": "Bạn có muốn tham gia đội của chúng tôi không? Chúng tôi cần thêm một cầu thủ cho trận đấu thứ Bảy."
         },
         {
           "en": "I joined a local running club.",
@@ -769,8 +769,8 @@
       },
       "examples": [
         {
-          "en": "The journey takes about two hours.",
-          "vi": "Chuyến đi mất khoảng hai tiếng."
+          "en": "The journey takes about two hours by train from Hanoi to Da Nang.",
+          "vi": "Chuyến đi bằng tàu từ Hà Nội đến Đà Nẵng mất khoảng hai tiếng."
         },
         {
           "en": "Have a safe journey home.",
@@ -809,8 +809,8 @@
       },
       "examples": [
         {
-          "en": "Would you like a glass of orange juice?",
-          "vi": "Bạn có muốn một ly nước cam không?"
+          "en": "Would you like a glass of orange juice, freshly squeezed from oranges?",
+          "vi": "Bạn có muốn một ly nước cam được vắt tươi từ những quả cam không?"
         },
         {
           "en": "This juice is made from fresh fruit.",

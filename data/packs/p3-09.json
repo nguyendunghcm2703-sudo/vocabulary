@@ -54,9 +54,9 @@
         }
       ],
       "distractors": [
-        "skill",
-        "problem",
-        "chance"
+        "knowledge",
+        "experience",
+        "confidence"
       ],
       "status": "draft",
       "icon": "📗",
@@ -499,8 +499,8 @@
       ],
       "distractors": [
         "routine",
-        "holiday",
-        "lesson"
+        "lesson",
+        "accident"
       ],
       "status": "draft",
       "icon": "📗",

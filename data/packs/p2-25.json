@@ -289,8 +289,8 @@
       },
       "examples": [
         {
-          "en": "The course starts in February.",
-          "vi": "Khóa học bắt đầu vào tháng Hai."
+          "en": "February is the second month of the year, after January and before March.",
+          "vi": "Tháng Hai là tháng thứ hai trong năm, sau tháng Một và trước tháng Ba."
         },
         {
           "en": "February is usually a short month.",
@@ -409,8 +409,8 @@
       },
       "examples": [
         {
-          "en": "They live in a small flat near the park.",
-          "vi": "Họ sống trong một căn hộ nhỏ gần công viên."
+          "en": "They live in a small flat near the park, in a building with many separate homes.",
+          "vi": "Họ sống trong một căn hộ nhỏ gần công viên, trong một tòa nhà có nhiều căn hộ riêng biệt."
         },
         {
           "en": "I'm looking for a flat to rent.",
@@ -418,9 +418,9 @@
         }
       ],
       "distractors": [
-        "house",
         "hotel",
-        "office"
+        "office",
+        "restaurant"
       ],
       "status": "draft",
       "icon": "📘",
@@ -489,8 +489,8 @@
       },
       "examples": [
         {
-          "en": "There is a yellow flower in the garden.",
-          "vi": "Có một bông hoa màu vàng trong vườn."
+          "en": "There is a yellow flower in the garden, with soft petals around its centre.",
+          "vi": "Có một bông hoa màu vàng trong vườn, với những cánh hoa mềm xếp quanh nhụy."
         },
         {
           "en": "She gave her teacher a flower.",
@@ -649,8 +649,8 @@
       },
       "examples": [
         {
-          "en": "We usually finish work early on Friday.",
-          "vi": "Chúng tôi thường kết thúc công việc sớm vào thứ Sáu."
+          "en": "We usually finish work early on Friday, before the weekend begins.",
+          "vi": "Chúng tôi thường kết thúc công việc sớm vào thứ Sáu, trước khi cuối tuần bắt đầu."
         },
         {
           "en": "Are you free this Friday evening?",

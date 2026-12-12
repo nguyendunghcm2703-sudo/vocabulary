@@ -769,8 +769,8 @@
       },
       "examples": [
         {
-          "en": "She wants to work in the field of technology.",
-          "vi": "Cô ấy muốn làm việc trong lĩnh vực công nghệ."
+          "en": "The sheep were grazing in a field enclosed by a wooden fence.",
+          "vi": "Đàn cừu đang gặm cỏ trên một cánh đồng được bao quanh bởi hàng rào gỗ."
         },
         {
           "en": "The children played in a field near the river.",
@@ -778,9 +778,9 @@
         }
       ],
       "distractors": [
-        "area",
-        "subject",
-        "sector"
+        "forest",
+        "river",
+        "mountain"
       ],
       "status": "draft",
       "icon": "📗",

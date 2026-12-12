@@ -129,8 +129,8 @@
       },
       "examples": [
         {
-          "en": "Every vehicle must stop at the red light.",
-          "vi": "Mọi phương tiện phải dừng khi đèn đỏ."
+          "en": "Every vehicle, including cars, trucks and buses, must stop at the red light.",
+          "vi": "Mọi phương tiện, bao gồm ô tô, xe tải và xe buýt, đều phải dừng khi đèn đỏ."
         },
         {
           "en": "This vehicle can carry six people.",
@@ -182,9 +182,9 @@
         }
       ],
       "distractors": [
-        "sight",
-        "scenery",
-        "outlook"
+        "balcony",
+        "window",
+        "beach"
       ],
       "status": "draft",
       "icon": "📗",
@@ -222,9 +222,9 @@
         }
       ],
       "distractors": [
-        "pathogen",
-        "germ",
-        "infection"
+        "doctor",
+        "medicine",
+        "vaccine"
       ],
       "status": "draft",
       "icon": "📗",
@@ -262,9 +262,9 @@
         }
       ],
       "distractors": [
-        "sound",
-        "tone",
-        "speech"
+        "phone",
+        "speaker",
+        "conversation"
       ],
       "status": "draft",
       "icon": "📗",
@@ -333,8 +333,8 @@
       },
       "examples": [
         {
-          "en": "I need to do the washing this evening.",
-          "vi": "Tối nay tôi cần giặt quần áo."
+          "en": "I need to do the washing this evening; the laundry basket is full of dirty clothes.",
+          "vi": "Tối nay tôi cần giặt quần áo; giỏ giặt đã đầy quần áo bẩn."
         },
         {
           "en": "She hung the washing outside to dry.",
@@ -386,9 +386,9 @@
         }
       ],
       "distractors": [
-        "swell",
-        "surge",
-        "tide"
+        "beach",
+        "shore",
+        "sand"
       ],
       "status": "draft",
       "icon": "📗",
@@ -417,8 +417,8 @@
       },
       "examples": [
         {
-          "en": "I felt weak after the long walk.",
-          "vi": "Tôi cảm thấy yếu sau chuyến đi bộ dài."
+          "en": "I felt weak after the long walk; my legs were shaking and I needed to sit down.",
+          "vi": "Tôi cảm thấy yếu sau chuyến đi bộ dài; chân tôi run lên và tôi cần ngồi xuống."
         },
         {
           "en": "The signal is too weak here.",
@@ -466,9 +466,9 @@
         }
       ],
       "distractors": [
-        "internet",
-        "website",
-        "network"
+        "branch",
+        "silk",
+        "window"
       ],
       "status": "draft",
       "icon": "📗",
@@ -506,9 +506,9 @@
         }
       ],
       "distractors": [
-        "marriage",
-        "ceremony",
-        "celebration"
+        "guest",
+        "invitation",
+        "ring"
       ],
       "status": "draft",
       "icon": "📗",
@@ -546,9 +546,9 @@
         }
       ],
       "distractors": [
-        "mass",
-        "load",
-        "heaviness"
+        "scale",
+        "suitcase",
+        "kilogram"
       ],
       "status": "draft",
       "icon": "📗",
@@ -586,9 +586,9 @@
         }
       ],
       "distractors": [
-        "damp",
-        "moist",
-        "soaked"
+        "rainy",
+        "muddy",
+        "slippery"
       ],
       "status": "draft",
       "icon": "📗",
@@ -714,9 +714,9 @@
         }
       ],
       "distractors": [
-        "entire",
-        "complete",
-        "total"
+        "day",
+        "morning",
+        "week"
       ],
       "status": "draft",
       "icon": "📗",
@@ -785,8 +785,8 @@
       },
       "examples": [
         {
-          "en": "The river is very wide here.",
-          "vi": "Con sông ở đây rất rộng."
+          "en": "The river is very wide here, stretching over one hundred metres from bank to bank.",
+          "vi": "Con sông ở đây rất rộng, kéo dài hơn một trăm mét từ bờ này sang bờ kia."
         },
         {
           "en": "They live on a wide, quiet street.",
@@ -834,9 +834,9 @@
         }
       ],
       "distractors": [
-        "untamed",
-        "feral",
-        "domestic"
+        "lake",
+        "feather",
+        "nest"
       ],
       "status": "draft",
       "icon": "📗",

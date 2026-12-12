@@ -618,9 +618,9 @@
         }
       ],
       "distractors": [
-        "object",
-        "thing",
-        "product"
+        "list",
+        "price",
+        "quantity"
       ],
       "status": "draft",
       "icon": "📗",

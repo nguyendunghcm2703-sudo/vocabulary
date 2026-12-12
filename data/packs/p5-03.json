@@ -293,8 +293,8 @@
       },
       "examples": [
         {
-          "en": "The two plans are basically the same.",
-          "vi": "Hai kế hoạch về cơ bản giống nhau."
+          "en": "The two plans are basically the same; they differ only in the order of two steps.",
+          "vi": "Hai kế hoạch về cơ bản giống nhau; chúng chỉ khác thứ tự của hai bước."
         },
         {
           "en": "Basically, we need more time and a clearer schedule.",
@@ -302,9 +302,9 @@
         }
       ],
       "distractors": [
-        "occasionally",
-        "exactly",
-        "formally"
+        "randomly",
+        "separately",
+        "temporarily"
       ],
       "status": "draft",
       "icon": "🧭",
@@ -373,8 +373,8 @@
       },
       "examples": [
         {
-          "en": "One corner of the metal frame was slightly bent.",
-          "vi": "Một góc của khung kim loại bị cong nhẹ."
+          "en": "One corner of the metal frame was slightly bent out of shape.",
+          "vi": "Một góc của khung kim loại hơi bị cong, không còn đúng hình dạng ban đầu."
         },
         {
           "en": "Keep your knees slightly bent when you lift the box.",
@@ -457,8 +457,8 @@
       },
       "examples": [
         {
-          "en": "The medicine has a bitter taste, so drink some water afterwards.",
-          "vi": "Thuốc có vị đắng, vì vậy hãy uống chút nước sau đó."
+          "en": "The medicine has a strong, bitter taste that stays in your mouth.",
+          "vi": "Thuốc có vị đắng đậm và lưu lại trong miệng."
         },
         {
           "en": "He felt bitter about the unfair decision for a long time.",
@@ -631,8 +631,8 @@
       ],
       "distractors": [
         "lengthy",
-        "detailed",
-        "permanent"
+        "permanent",
+        "wooden"
       ],
       "status": "draft",
       "icon": "🧭",

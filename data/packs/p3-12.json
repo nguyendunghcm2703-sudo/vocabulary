@@ -790,9 +790,9 @@
         }
       ],
       "distractors": [
-        "disadvantage",
-        "problem",
-        "risk"
+        "cost",
+        "risk",
+        "effort"
       ],
       "status": "draft",
       "icon": "📗",

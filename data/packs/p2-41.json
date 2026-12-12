@@ -89,8 +89,8 @@
       },
       "examples": [
         {
-          "en": "I think you are right.",
-          "vi": "Tôi nghĩ bạn đúng."
+          "en": "I think you are right; your answer matches the answer key.",
+          "vi": "Tôi nghĩ bạn đúng; câu trả lời của bạn khớp với đáp án."
         },
         {
           "en": "Take the first road on the right.",
@@ -249,8 +249,8 @@
       },
       "examples": [
         {
-          "en": "I run in the park before breakfast.",
-          "vi": "Tôi chạy bộ trong công viên trước bữa sáng."
+          "en": "I run in the park before breakfast to train for a race.",
+          "vi": "Tôi chạy trong công viên trước bữa sáng để luyện tập cho một cuộc đua."
         },
         {
           "en": "She runs a small shop near her home.",
@@ -289,8 +289,8 @@
       },
       "examples": [
         {
-          "en": "He felt sad when his friend moved away.",
-          "vi": "Anh ấy buồn khi bạn mình chuyển đi nơi khác."
+          "en": "He felt sad when his friend moved away; he missed him and cried.",
+          "vi": "Anh ấy cảm thấy buồn khi bạn mình chuyển đi; anh ấy nhớ bạn và đã khóc."
         },
         {
           "en": "It's a sad story, but it has a hopeful ending.",
@@ -369,8 +369,8 @@
       },
       "examples": [
         {
-          "en": "Somebody left a bag here.",
-          "vi": "Ai đó đã để quên một chiếc túi ở đây."
+          "en": "Somebody left a bag here; I don't know who it belongs to.",
+          "vi": "Có ai đó đã để quên một chiếc túi ở đây; tôi không biết nó thuộc về ai."
         },
         {
           "en": "I need somebody to help me.",
@@ -449,8 +449,8 @@
       },
       "examples": [
         {
-          "en": "I have something to tell you.",
-          "vi": "Tôi có điều muốn nói với bạn."
+          "en": "I have something to tell you, and it is important news.",
+          "vi": "Tôi có chuyện muốn nói với bạn, và đó là một tin quan trọng."
         },
         {
           "en": "Would you like something to drink?",
@@ -489,8 +489,8 @@
       },
       "examples": [
         {
-          "en": "I sometimes listen to English podcasts.",
-          "vi": "Đôi khi tôi nghe podcast tiếng Anh."
+          "en": "I sometimes listen to English podcasts, only once or twice a month.",
+          "vi": "Đôi khi tôi nghe podcast tiếng Anh, chỉ một hoặc hai lần mỗi tháng."
         },
         {
           "en": "Sometimes we eat dinner outside.",
@@ -529,8 +529,8 @@
       },
       "examples": [
         {
-          "en": "This is my favourite song.",
-          "vi": "Đây là bài hát yêu thích của tôi."
+          "en": "This is my favourite song; it has a melody and a chorus that I like to sing.",
+          "vi": "Đây là bài hát yêu thích của tôi; nó có giai điệu và điệp khúc mà tôi thích hát theo."
         },
         {
           "en": "They sang a song together.",
@@ -729,8 +729,8 @@
       },
       "examples": [
         {
-          "en": "They live in the south of the country.",
-          "vi": "Họ sống ở miền nam đất nước."
+          "en": "They live in the south of the country, near its southern coast.",
+          "vi": "Họ sống ở phía nam đất nước, gần bờ biển phía nam."
         },
         {
           "en": "The south of the country is usually warmer.",
@@ -809,8 +809,8 @@
       },
       "examples": [
         {
-          "en": "Today is a special day for our family.",
-          "vi": "Hôm nay là một ngày đặc biệt đối với gia đình tôi."
+          "en": "Today is a special day for our family; we're celebrating my parents' golden wedding anniversary.",
+          "vi": "Hôm nay là ngày đặc biệt với gia đình chúng tôi; chúng tôi đang kỷ niệm 50 năm ngày cưới của bố mẹ."
         },
         {
           "en": "She made a special meal for the guests.",

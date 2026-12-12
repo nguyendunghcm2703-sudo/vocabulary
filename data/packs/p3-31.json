@@ -138,9 +138,9 @@
         }
       ],
       "distractors": [
-        "thoughts",
-        "memory",
-        "opinion"
+        "brain",
+        "feeling",
+        "habit"
       ],
       "status": "draft",
       "icon": "📗",

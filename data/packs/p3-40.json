@@ -58,9 +58,9 @@
         }
       ],
       "distractors": [
-        "private",
-        "confidential",
-        "hidden"
+        "password",
+        "rumour",
+        "surprise"
       ],
       "status": "draft",
       "icon": "📗",
@@ -98,9 +98,9 @@
         }
       ],
       "distractors": [
-        "administrator",
-        "clerk",
-        "assistant"
+        "manager",
+        "receptionist",
+        "accountant"
       ],
       "status": "draft",
       "icon": "📗",
@@ -178,9 +178,9 @@
         }
       ],
       "distractors": [
-        "feeling",
-        "awareness",
-        "meaning"
+        "grammar",
+        "spelling",
+        "punctuation"
       ],
       "status": "draft",
       "icon": "📗",
@@ -249,8 +249,8 @@
       },
       "examples": [
         {
-          "en": "We watched a new series last weekend.",
-          "vi": "Cuối tuần trước chúng tôi xem một bộ phim mới."
+          "en": "We watched a new series last weekend, a television programme made up of several episodes.",
+          "vi": "Cuối tuần trước chúng tôi xem một bộ phim dài tập mới, một chương trình truyền hình gồm nhiều tập."
         },
         {
           "en": "The school is holding a series of talks.",
@@ -258,9 +258,9 @@
         }
       ],
       "distractors": [
-        "sequence",
-        "collection",
-        "set"
+        "episode",
+        "season",
+        "channel"
       ],
       "status": "draft",
       "icon": "📗",
@@ -289,8 +289,8 @@
       },
       "examples": [
         {
-          "en": "We need to talk about a serious problem.",
-          "vi": "Chúng ta cần nói về một vấn đề nghiêm trọng."
+          "en": "We need to talk about a serious problem; it could put people's safety at risk.",
+          "vi": "Chúng ta cần nói về một vấn đề nghiêm trọng; nó có thể gây nguy hiểm cho mọi người."
         },
         {
           "en": "He is serious about learning English.",
@@ -369,8 +369,8 @@
       },
       "examples": [
         {
-          "en": "The hotel offers excellent service.",
-          "vi": "Khách sạn cung cấp dịch vụ rất tốt."
+          "en": "The hotel offers excellent service; staff are helpful and quick to respond.",
+          "vi": "Khách sạn cung cấp dịch vụ tuyệt vời; nhân viên nhiệt tình và phản hồi nhanh chóng."
         },
         {
           "en": "You can contact customer service by email.",
@@ -378,9 +378,9 @@
         }
       ],
       "distractors": [
-        "assistance",
-        "support",
-        "maintenance"
+        "reception",
+        "breakfast",
+        "room"
       ],
       "status": "draft",
       "icon": "📗",
@@ -582,9 +582,9 @@
         }
       ],
       "distractors": [
-        "page",
-        "layer",
-        "leaf"
+        "pen",
+        "form",
+        "envelope"
       ],
       "status": "draft",
       "icon": "📗",
@@ -622,9 +622,9 @@
         }
       ],
       "distractors": [
-        "vessel",
-        "boat",
-        "ferry"
+        "captain",
+        "crew",
+        "cargo"
       ],
       "status": "draft",
       "icon": "📗",
@@ -782,9 +782,9 @@
         }
       ],
       "distractors": [
-        "edge",
-        "part",
-        "end"
+        "corner",
+        "crossing",
+        "pavement"
       ],
       "status": "draft",
       "icon": "📗",
@@ -822,9 +822,9 @@
         }
       ],
       "distractors": [
-        "symbol",
-        "signal",
-        "notice"
+        "poster",
+        "map",
+        "clock"
       ],
       "status": "draft",
       "icon": "📗",

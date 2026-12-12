@@ -36,8 +36,8 @@
       },
       "examples": [
         {
-          "en": "This is a nice place.",
-          "vi": "Đây là một nơi đẹp."
+          "en": "This is a nice place to visit, with a lake and walking trails.",
+          "vi": "Đây là một nơi đẹp để ghé thăm, có hồ nước và những con đường đi bộ."
         },
         {
           "en": "I know a good place to eat.",
@@ -49,9 +49,9 @@
         }
       ],
       "distractors": [
-        "location",
-        "area",
-        "spot"
+        "building",
+        "address",
+        "room"
       ],
       "status": "draft",
       "icon": "📍",
@@ -89,9 +89,9 @@
         }
       ],
       "distractors": [
-        "town",
-        "village",
-        "capital"
+        "population",
+        "traffic",
+        "transport"
       ],
       "status": "draft",
       "icon": "🏙️",
@@ -120,8 +120,8 @@
       },
       "examples": [
         {
-          "en": "My town is small.",
-          "vi": "Thị trấn của tôi nhỏ."
+          "en": "Our town is a small settlement with its own town hall and local council.",
+          "vi": "Thị trấn của chúng tôi là một khu dân cư nhỏ có tòa thị chính và hội đồng địa phương riêng."
         },
         {
           "en": "There is a park in the town.",
@@ -129,9 +129,9 @@
         }
       ],
       "distractors": [
-        "city",
-        "village",
-        "suburb"
+        "district",
+        "region",
+        "neighbourhood"
       ],
       "status": "draft",
       "icon": "🏘️",
@@ -169,9 +169,9 @@
         }
       ],
       "distractors": [
-        "nation",
-        "state",
-        "island"
+        "continent",
+        "capital",
+        "border"
       ],
       "status": "draft",
       "icon": "🗺️",
@@ -209,9 +209,9 @@
         }
       ],
       "distractors": [
-        "planet",
-        "earth",
-        "universe"
+        "society",
+        "population",
+        "nature"
       ],
       "status": "draft",
       "icon": "🌍",
@@ -249,9 +249,9 @@
         }
       ],
       "distractors": [
-        "road",
-        "avenue",
-        "lane"
+        "pavement",
+        "traffic",
+        "crossing"
       ],
       "status": "draft",
       "icon": "🛣️",
@@ -293,9 +293,9 @@
         }
       ],
       "distractors": [
-        "store",
-        "market",
-        "supermarket"
+        "cashier",
+        "customer",
+        "price"
       ],
       "status": "draft",
       "icon": "🏪",

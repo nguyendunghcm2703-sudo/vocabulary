@@ -37,8 +37,8 @@
       },
       "examples": [
         {
-          "en": "I walk every day.",
-          "vi": "Tôi đi bộ mỗi ngày."
+          "en": "A day has twenty-four hours.",
+          "vi": "Một ngày có hai mươi bốn giờ."
         },
         {
           "en": "Today is a good day.",
@@ -77,8 +77,8 @@
       },
       "examples": [
         {
-          "en": "I drink coffee in the morning.",
-          "vi": "Tôi uống cà phê vào buổi sáng."
+          "en": "I drink coffee in the morning at 7 a.m. before leaving for work.",
+          "vi": "Tôi uống cà phê vào buổi sáng trước khi bắt đầu ngày mới."
         },
         {
           "en": "Good morning!",
@@ -117,8 +117,8 @@
       },
       "examples": [
         {
-          "en": "I sleep in the afternoon.",
-          "vi": "Tôi ngủ vào buổi chiều."
+          "en": "I usually rest in the afternoon, after lunch and before dinner.",
+          "vi": "Tôi thường nghỉ ngơi vào buổi chiều, sau bữa trưa và trước bữa tối."
         },
         {
           "en": "See you this afternoon.",
@@ -157,8 +157,8 @@
       },
       "examples": [
         {
-          "en": "We eat dinner in the evening.",
-          "vi": "Chúng tôi ăn bữa tối vào buổi tối."
+          "en": "We eat dinner in the evening, after the sun goes down.",
+          "vi": "Chúng tôi ăn tối vào buổi tối, sau khi mặt trời lặn."
         },
         {
           "en": "Good evening, everyone.",
@@ -197,8 +197,8 @@
       },
       "examples": [
         {
-          "en": "I sleep at night.",
-          "vi": "Tôi ngủ vào ban đêm."
+          "en": "I usually sleep at night, when it is dark.",
+          "vi": "Tôi thường ngủ vào ban đêm, khi trời tối."
         },
         {
           "en": "It is dark at night.",
@@ -237,7 +237,7 @@
       },
       "examples": [
         {
-          "en": "What time is it?",
+          "en": "What time is it? Is it already 8:15?",
           "vi": "Bây giờ là mấy giờ?"
         },
         {
@@ -277,7 +277,7 @@
       },
       "examples": [
         {
-          "en": "The class is one hour long.",
+          "en": "The class lasts one hour, from 9:00 to 10:00.",
           "vi": "Buổi học kéo dài một tiếng."
         },
         {
@@ -317,7 +317,7 @@
       },
       "examples": [
         {
-          "en": "Wait a minute, please.",
+          "en": "A minute has sixty seconds.",
           "vi": "Làm ơn đợi một phút."
         },
         {

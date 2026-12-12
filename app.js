@@ -662,7 +662,25 @@ function nhipEnd(){
 
 /* ---------- Luyện tập / Ôn tập (không tính giờ) ---------- */
 let P=null;
-function wre(w){return new RegExp('\\b'+reLit(w.word)+'(s|es)?\\b','i')}
+function wre(w){
+  const label=String(w.word||'').trim();
+  const base=label.replace(/\s*\([^)]*\)\s*$/,'').replace(/[™®©]/g,'').trim();
+  if(/^a,\s*an$/i.test(base))return /\b(?:a|an)\b/i;
+  if(base.toLowerCase()==='be')return /\b(?:be|am|is|are|was|were|been|being)\b/i;
+  if(base.toLowerCase()==='self')return /\b(?:myself|yourself|himself|herself|itself|ourselves|yourselves|themselves)\b/i;
+  const forms=new Set([base]);
+  if(/[bcdfghjklmnpqrstvwxyz]y$/i.test(base))forms.add(base.slice(0,-1)+'ies');
+  else if(/(?:s|x|z|ch|sh)$/i.test(base))forms.add(base+'es');
+  else if(/o$/i.test(base)){forms.add(base+'s');forms.add(base+'es');}
+  else forms.add(base+'s');
+  if(/e$/i.test(base))forms.add(base+'d');
+  else if(/[bcdfghjklmnpqrstvwxyz]y$/i.test(base))forms.add(base.slice(0,-1)+'ied');
+  else forms.add(base+'ed');
+  if(/ie$/i.test(base))forms.add(base.slice(0,-2)+'ying');
+  else if(/e$/i.test(base)&&!/(?:ee|ye|oe)$/i.test(base))forms.add(base.slice(0,-1)+'ing');
+  else forms.add(base+'ing');
+  return new RegExp('\\b(?:'+[...forms].sort((x,y)=>y.length-x.length).map(reLit).join('|')+')\\b','i');
+}
 function dws(w){return w.distractors.map(x=>byText[x]).filter(Boolean)}
 function actFor(id,act){
   if(act!=='mix')return act;
@@ -681,6 +699,7 @@ function buildP(id,act){
         prompt:`<div class="s" style="font-size:16px">${t('Sắp xếp các từ thành câu có từ','Arrange the words into a sentence with')} <b>${esc(w.word)}</b></div>`};
     }
   }
+  if(act==='gap'&&ex&&!((ex.gapApproved)===true))act='ctx';
   if((act==='gap'||act==='ctx')&&!ex)act='mean';
   if(act==='lis'&&S.audio!==true)act='mean';
   const q={id,act,sk:ACTS[act].sk,kind:'choice'};
@@ -689,7 +708,7 @@ function buildP(id,act){
   else if(act==='lis'){ch(short(w),d.map(short));q.prompt=`<button class="snd" data-a="say" data-v="${esc(w.word)}" style="width:84px;height:84px" aria-label="${t('Nghe','Listen')}">${ICON.snd.replace(/26/g,'38')}</button><div class="s">${t('Nghe và chọn nghĩa','Listen and choose the meaning')}</div>`}
   else if(act==='rec'){ch(w.word,d.map(x=>x.word));q.prompt=`<div class="v d">${esc(short(w))}</div><div class="s">${t('Từ nào khớp nghĩa này?','Which word matches this meaning?')}</div>`}
   else if(act==='ctx'){ch(short(w),d.map(short));q.prompt=`<div class="sent">${esc(ex.en).replace(re,m=>'<b class="hl">'+m+'</b>')}</div><div class="s">${t('Từ in đậm có nghĩa là gì?','What does the bold word mean?')}</div>`}
-  else if(act==='gap'){ch(w.word,d.map(x=>x.word));q.prompt=`<div class="sent">${esc(ex.en).replace(re,(m,s)=>'_____'+(s||''))}</div><div class="s">${t('Điền từ còn thiếu','Fill in the missing word')}</div>`}
+  else if(act==='gap'){const surface=ex.en.match(re)?.[0]||w.word;ch(surface,d.map(x=>x.word));q.prompt=`<div class="sent">${esc(ex.en).replace(re,'_____')}</div><div class="s">${t('Điền từ còn thiếu','Fill in the missing word')}</div>`}
   else if(act==='recall'){q.kind='recall';q.prompt=`<div class="v d">${esc(short(w))}</div>`}
   return q;
 }

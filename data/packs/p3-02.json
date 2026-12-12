@@ -159,8 +159,8 @@
       },
       "examples": [
         {
-          "en": "The bag is on the floor.",
-          "vi": "Cái túi ở trên sàn."
+          "en": "The bag is on the floor, under the table.",
+          "vi": "Chiếc túi ở trên sàn nhà, bên dưới chiếc bàn."
         },
         {
           "en": "The cat is on the floor.",

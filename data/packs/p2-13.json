@@ -178,9 +178,9 @@
         }
       ],
       "distractors": [
-        "bike",
-        "bat",
-        "toy"
+        "kite",
+        "doll",
+        "puzzle"
       ],
       "status": "draft",
       "icon": "⚽",
@@ -219,8 +219,8 @@
       ],
       "distractors": [
         "ugly",
-        "big",
-        "clean"
+        "ordinary",
+        "crowded"
       ],
       "status": "draft",
       "icon": "🌸",
@@ -338,9 +338,9 @@
         }
       ],
       "distractors": [
+        "cat",
         "fish",
-        "animal",
-        "tree"
+        "rabbit"
       ],
       "status": "draft",
       "icon": "🐦",
@@ -369,8 +369,8 @@
       },
       "examples": [
         {
-          "en": "I'm bored. Let's play a game.",
-          "vi": "Tôi chán quá. Chúng ta chơi trò chơi nhé."
+          "en": "I'm bored because I have nothing to do and have been sitting here all afternoon. Let's play a game.",
+          "vi": "Tôi thấy chán vì chẳng có việc gì làm và đã ngồi đây suốt buổi chiều. Chúng ta chơi một trò nhé."
         },
         {
           "en": "The children were bored at home.",
@@ -409,8 +409,8 @@
       },
       "examples": [
         {
-          "en": "The film was really boring.",
-          "vi": "Bộ phim thực sự nhàm chán."
+          "en": "The film was really boring; nothing happened, and I nearly fell asleep.",
+          "vi": "Bộ phim thật sự nhàm chán; chẳng có chuyện gì xảy ra và tôi suýt ngủ gật."
         },
         {
           "en": "This book isn't boring.",
@@ -449,8 +449,8 @@
       },
       "examples": [
         {
-          "en": "My dog has brown eyes.",
-          "vi": "Con chó của tôi có đôi mắt nâu."
+          "en": "My dog has brown eyes, not blue or green ones.",
+          "vi": "Con chó của tôi có đôi mắt màu nâu, không phải màu xanh dương hay xanh lá."
         },
         {
           "en": "She is wearing a brown coat.",
@@ -569,8 +569,8 @@
       },
       "examples": [
         {
-          "en": "Let's meet at the cafe.",
-          "vi": "Chúng ta gặp nhau ở quán cà phê nhé."
+          "en": "Let's meet at the cafe for coffee and cake.",
+          "vi": "Chúng ta gặp nhau ở quán cà phê để uống cà phê và ăn bánh nhé."
         },
         {
           "en": "There is a cafe near my office.",
@@ -729,8 +729,8 @@
       },
       "examples": [
         {
-          "en": "Our English class starts at nine.",
-          "vi": "Lớp tiếng Anh của chúng tôi bắt đầu lúc chín giờ."
+          "en": "There are twenty-five students in my English class this year.",
+          "vi": "Năm nay có hai mươi lăm học sinh trong lớp tiếng Anh của tôi."
         },
         {
           "en": "There are twenty students in my class.",
@@ -738,9 +738,9 @@
         }
       ],
       "distractors": [
-        "school",
-        "teacher",
-        "lesson"
+        "team",
+        "family",
+        "audience"
       ],
       "status": "draft",
       "icon": "🏫",
@@ -809,8 +809,8 @@
       },
       "examples": [
         {
-          "en": "I use a computer at work.",
-          "vi": "Tôi sử dụng máy tính ở nơi làm việc."
+          "en": "I use a desktop computer at work, typing reports on a keyboard and managing spreadsheets on a large monitor.",
+          "vi": "Tôi dùng máy tính để bàn ở chỗ làm, gõ báo cáo bằng bàn phím và quản lý bảng tính trên màn hình lớn."
         },
         {
           "en": "Can I use your computer?",

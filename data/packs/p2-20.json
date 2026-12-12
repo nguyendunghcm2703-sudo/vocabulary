@@ -129,8 +129,8 @@
       },
       "examples": [
         {
-          "en": "My keys are on the desk.",
-          "vi": "Chìa khóa của tôi ở trên bàn."
+          "en": "I do my homework at my desk, using its flat writing surface.",
+          "vi": "Tôi làm bài tập ở bàn học của mình, sử dụng mặt bàn phẳng để viết."
         },
         {
           "en": "She sits at the desk near the window.",
@@ -609,8 +609,8 @@
       },
       "examples": [
         {
-          "en": "I got up early this morning.",
-          "vi": "Sáng nay tôi đã thức dậy sớm."
+          "en": "I got up early this morning, before the sun rose.",
+          "vi": "Sáng nay tôi thức dậy sớm, trước khi mặt trời mọc."
         },
         {
           "en": "We arrived early for the meeting.",
@@ -689,8 +689,8 @@
       },
       "examples": [
         {
-          "en": "This app is easy to use.",
-          "vi": "Ứng dụng này dễ sử dụng."
+          "en": "This app is easy to use; even a first-time user can learn it in a few minutes.",
+          "vi": "Ứng dụng này dễ sử dụng; ngay cả người dùng lần đầu cũng có thể học cách dùng chỉ trong vài phút."
         },
         {
           "en": "The first question was quite easy.",
@@ -699,8 +699,8 @@
       ],
       "distractors": [
         "difficult",
-        "dangerous",
-        "expensive"
+        "complicated",
+        "confusing"
       ],
       "status": "draft",
       "icon": "📘",

@@ -133,8 +133,8 @@
       },
       "examples": [
         {
-          "en": "They spent their holiday on the southern coast.",
-          "vi": "Họ dành kỳ nghỉ ở bờ biển phía nam."
+          "en": "They spent their holiday on the southern coast, not the northern coast.",
+          "vi": "Họ dành kỳ nghỉ ở bờ biển phía nam, không phải bờ biển phía bắc."
         },
         {
           "en": "The southern part of the city is quieter.",
@@ -143,8 +143,8 @@
       ],
       "distractors": [
         "northern",
-        "western",
-        "central"
+        "eastern",
+        "western"
       ],
       "status": "draft",
       "icon": "🧭",
@@ -461,8 +461,8 @@
       },
       "examples": [
         {
-          "en": "Thousands of fans arrived at the stadium early.",
-          "vi": "Hàng nghìn người hâm mộ đến sân vận động từ sớm."
+          "en": "Thousands of fans arrived at the stadium early to watch the football match.",
+          "vi": "Hàng nghìn người hâm mộ đến sân vận động từ sớm để xem trận bóng đá."
         },
         {
           "en": "The new stadium is close to the city centre.",
@@ -705,8 +705,8 @@
       },
       "examples": [
         {
-          "en": "A stranger asked me for directions to the station.",
-          "vi": "Một người lạ hỏi tôi đường đến nhà ga."
+          "en": "A stranger, someone I had never met before, asked me for directions to the station.",
+          "vi": "Một người lạ, người mà tôi chưa từng gặp trước đây, hỏi tôi đường đến nhà ga."
         },
         {
           "en": "Children should tell a trusted adult if a stranger makes them uncomfortable.",
@@ -834,9 +834,9 @@
         }
       ],
       "distractors": [
-        "slightly",
-        "quietly",
-        "possibly"
+        "politely",
+        "upstairs",
+        "tomorrow"
       ],
       "status": "draft",
       "icon": "📣",

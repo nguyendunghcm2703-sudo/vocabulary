@@ -98,9 +98,9 @@
         }
       ],
       "distractors": [
-        "company",
-        "association",
-        "institution"
+        "employee",
+        "headquarters",
+        "project"
       ],
       "status": "draft",
       "icon": "📗",
@@ -138,9 +138,9 @@
         }
       ],
       "distractors": [
-        "arrange",
-        "plan",
-        "coordinate"
+        "attend",
+        "cancel",
+        "discuss"
       ],
       "status": "draft",
       "icon": "📗",
@@ -538,9 +538,9 @@
         }
       ],
       "distractors": [
-        "car park",
-        "parking area",
-        "garage"
+        "entrance",
+        "ticket",
+        "traffic"
       ],
       "status": "draft",
       "icon": "📗",
@@ -738,9 +738,9 @@
         }
       ],
       "distractors": [
-        "design",
-        "arrangement",
-        "sequence"
+        "shirt",
+        "button",
+        "pocket"
       ],
       "status": "draft",
       "icon": "📗",
@@ -818,9 +818,9 @@
         }
       ],
       "distractors": [
-        "cent",
-        "coin",
-        "pence"
+        "ticket",
+        "price",
+        "change"
       ],
       "status": "draft",
       "icon": "📗",

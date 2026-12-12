@@ -140,9 +140,9 @@
         }
       ],
       "distractors": [
-        "power",
-        "authority",
-        "influence"
+        "budget",
+        "schedule",
+        "progress"
       ],
       "status": "draft",
       "icon": "📗",
@@ -261,8 +261,8 @@
       ],
       "distractors": [
         "centre",
-        "middle",
-        "edge"
+        "edge",
+        "surface"
       ],
       "status": "draft",
       "icon": "📗",
@@ -371,8 +371,8 @@
       },
       "examples": [
         {
-          "en": "The couple moved to a new apartment.",
-          "vi": "Cặp đôi chuyển đến một căn hộ mới."
+          "en": "The couple, two people in a relationship, moved to a new apartment.",
+          "vi": "Cặp đôi, gồm hai người đang trong một mối quan hệ, đã chuyển đến một căn hộ mới."
         },
         {
           "en": "I'll be ready in a couple of minutes.",

@@ -177,8 +177,8 @@
       },
       "examples": [
         {
-          "en": "There was a minor delay, but the event started on time.",
-          "vi": "Có một chút chậm trễ, nhưng sự kiện vẫn bắt đầu đúng giờ."
+          "en": "There was a minor delay of just five minutes, but the event started on time.",
+          "vi": "Chỉ có một sự chậm trễ nhỏ kéo dài năm phút, nhưng sự kiện vẫn bắt đầu đúng giờ."
         },
         {
           "en": "The changes are minor and should not affect the final result.",

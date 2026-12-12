@@ -38,8 +38,8 @@
       },
       "examples": [
         {
-          "en": "We have lunch at twelve.",
-          "vi": "Chúng tôi ăn trưa lúc mười hai giờ."
+          "en": "Lunch is the meal we usually eat around the middle of the day.",
+          "vi": "Bữa trưa là bữa ăn chúng ta thường dùng vào khoảng giữa ngày."
         },
         {
           "en": "I eat rice for lunch.",
@@ -78,8 +78,8 @@
       },
       "examples": [
         {
-          "en": "We have dinner together.",
-          "vi": "Chúng tôi ăn tối cùng nhau."
+          "en": "Dinner is the meal we usually eat in the evening.",
+          "vi": "Bữa tối là bữa ăn chúng ta thường dùng vào buổi tối."
         },
         {
           "en": "Dinner is at seven.",
@@ -158,8 +158,8 @@
       },
       "examples": [
         {
-          "en": "We eat rice every day.",
-          "vi": "Chúng tôi ăn cơm mỗi ngày."
+          "en": "Rice is a common grain that people cook and eat.",
+          "vi": "Gạo là một loại ngũ cốc phổ biến mà mọi người nấu và ăn."
         },
         {
           "en": "I like chicken with rice.",
@@ -198,8 +198,8 @@
       },
       "examples": [
         {
-          "en": "I do not eat meat.",
-          "vi": "Tôi không ăn thịt."
+          "en": "Meat comes from animals and is eaten as food.",
+          "vi": "Thịt có nguồn gốc từ động vật và được dùng làm thực phẩm."
         },
         {
           "en": "We have meat and rice for lunch.",
@@ -327,9 +327,9 @@
         }
       ],
       "distractors": [
-        "eat",
         "drink",
-        "wear"
+        "wear",
+        "drive"
       ],
       "status": "draft",
       "icon": "👨‍🍳",

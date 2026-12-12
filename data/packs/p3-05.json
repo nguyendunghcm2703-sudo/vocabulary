@@ -36,8 +36,8 @@
       },
       "examples": [
         {
-          "en": "She has a red hat.",
-          "vi": "Cô ấy có một cái mũ đỏ."
+          "en": "She put on a red hat to keep the sun off her head.",
+          "vi": "Cô ấy đội chiếc mũ đỏ để che nắng cho đầu."
         },
         {
           "en": "Put on your hat.",
@@ -45,9 +45,9 @@
         }
       ],
       "distractors": [
-        "cap",
-        "helmet",
-        "scarf"
+        "belt",
+        "glove",
+        "sock"
       ],
       "status": "draft",
       "icon": "🎩",
@@ -76,8 +76,8 @@
       },
       "examples": [
         {
-          "en": "He has a black coat.",
-          "vi": "Anh ấy có một cái áo khoác đen."
+          "en": "He buttoned his black coat before stepping out into the snow.",
+          "vi": "Anh ấy cài cúc chiếc áo khoác đen trước khi bước ra ngoài tuyết."
         },
         {
           "en": "Where is my coat?",
@@ -85,9 +85,9 @@
         }
       ],
       "distractors": [
-        "jacket",
-        "sweater",
-        "raincoat"
+        "hat",
+        "gloves",
+        "scarf"
       ],
       "status": "draft",
       "icon": "🧥",
@@ -116,8 +116,8 @@
       },
       "examples": [
         {
-          "en": "I have a blue bag.",
-          "vi": "Tôi có một cái túi màu xanh dương."
+          "en": "I have a blue bag, the same colour as a clear daytime sky.",
+          "vi": "Tôi có một chiếc túi màu xanh dương, cùng màu với bầu trời trong xanh ban ngày."
         },
         {
           "en": "She has blue eyes.",
@@ -160,8 +160,8 @@
       },
       "examples": [
         {
-          "en": "Her hair is black.",
-          "vi": "Tóc cô ấy màu đen."
+          "en": "Her hair is black, as dark as the night sky.",
+          "vi": "Tóc của cô ấy màu đen, tối như bầu trời đêm."
         },
         {
           "en": "He has a black bag.",
@@ -204,8 +204,8 @@
       },
       "examples": [
         {
-          "en": "The door is green.",
-          "vi": "Cánh cửa màu xanh lá."
+          "en": "The door is green, the colour of fresh grass.",
+          "vi": "Cánh cửa màu xanh lá, giống màu cỏ non."
         },
         {
           "en": "I like green apples.",
@@ -248,8 +248,8 @@
       },
       "examples": [
         {
-          "en": "The sun is yellow.",
-          "vi": "Mặt trời màu vàng."
+          "en": "The sun looks yellow, like a ripe lemon.",
+          "vi": "Mặt trời trông có màu vàng, giống một quả chanh chín."
         },
         {
           "en": "She has a yellow hat.",
@@ -292,8 +292,8 @@
       },
       "examples": [
         {
-          "en": "What colour is your bag?",
-          "vi": "Cái túi của bạn màu gì?"
+          "en": "What colour is your bag? Is it red, blue, or green?",
+          "vi": "Túi của bạn màu gì? Nó màu đỏ, xanh dương hay xanh lá?"
         },
         {
           "en": "Red is my favourite colour.",
@@ -301,7 +301,7 @@
         }
       ],
       "distractors": [
-        "shade",
+        "material",
         "pattern",
         "shape"
       ],

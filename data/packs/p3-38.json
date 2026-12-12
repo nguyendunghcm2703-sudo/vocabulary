@@ -262,9 +262,9 @@
         }
       ],
       "distractors": [
-        "study",
-        "investigation",
-        "inquiry"
+        "survey",
+        "data",
+        "laboratory"
       ],
       "status": "draft",
       "icon": "📗",
@@ -342,9 +342,9 @@
         }
       ],
       "distractors": [
-        "answer",
-        "reply",
-        "react"
+        "delay",
+        "refuse",
+        "apologize"
       ],
       "status": "draft",
       "icon": "📗",
@@ -382,9 +382,9 @@
         }
       ],
       "distractors": [
-        "answer",
-        "reply",
-        "reaction"
+        "silence",
+        "delay",
+        "apology"
       ],
       "status": "draft",
       "icon": "📗",
@@ -422,9 +422,9 @@
         }
       ],
       "distractors": [
-        "remainder",
-        "remaining part",
-        "others"
+        "deadline",
+        "task",
+        "beginning"
       ],
       "status": "draft",
       "icon": "📗",
@@ -622,9 +622,9 @@
         }
       ],
       "distractors": [
-        "function",
-        "position",
-        "part"
+        "responsibility",
+        "influence",
+        "example"
       ],
       "status": "draft",
       "icon": "📗",
@@ -742,9 +742,9 @@
         }
       ],
       "distractors": [
-        "path",
-        "way",
-        "course"
+        "station",
+        "ticket",
+        "driver"
       ],
       "status": "draft",
       "icon": "📗",

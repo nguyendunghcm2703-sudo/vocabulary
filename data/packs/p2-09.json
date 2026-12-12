@@ -38,8 +38,8 @@
       },
       "examples": [
         {
-          "en": "I have breakfast at seven.",
-          "vi": "Tôi ăn sáng lúc bảy giờ."
+          "en": "Breakfast is the first meal of the day.",
+          "vi": "Bữa sáng là bữa ăn đầu tiên trong ngày."
         },
         {
           "en": "What do you have for breakfast?",
@@ -78,8 +78,8 @@
       },
       "examples": [
         {
-          "en": "I eat bread for breakfast.",
-          "vi": "Tôi ăn bánh mì cho bữa sáng."
+          "en": "Bread is made from flour and water.",
+          "vi": "Bánh mì được làm từ bột mì và nước."
         },
         {
           "en": "This bread is fresh.",
@@ -287,8 +287,8 @@
         }
       ],
       "distractors": [
-        "cook",
-        "drink",
+        "sleep",
+        "swim",
         "wear"
       ],
       "status": "draft",

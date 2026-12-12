@@ -47,9 +47,9 @@
         }
       ],
       "distractors": [
-        "garden",
-        "playground",
-        "field"
+        "bench",
+        "path",
+        "playground"
       ],
       "status": "draft",
       "icon": "🌳",
@@ -87,9 +87,9 @@
         }
       ],
       "distractors": [
-        "hostel",
-        "guesthouse",
-        "resort"
+        "reception",
+        "room",
+        "restaurant"
       ],
       "status": "draft",
       "icon": "🏨",
@@ -127,9 +127,9 @@
         }
       ],
       "distractors": [
-        "office",
-        "building",
-        "shop"
+        "account",
+        "cash",
+        "loan"
       ],
       "status": "draft",
       "icon": "🏦",
@@ -167,9 +167,9 @@
         }
       ],
       "distractors": [
-        "station",
-        "terminal",
-        "port"
+        "runway",
+        "flight",
+        "passport"
       ],
       "status": "draft",
       "icon": "✈️",
@@ -207,9 +207,9 @@
         }
       ],
       "distractors": [
-        "workplace",
-        "factory",
-        "studio"
+        "desk",
+        "meeting",
+        "colleague"
       ],
       "status": "draft",
       "icon": "🏢",

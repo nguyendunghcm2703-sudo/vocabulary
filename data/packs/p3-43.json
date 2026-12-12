@@ -60,9 +60,9 @@
         }
       ],
       "distractors": [
-        "condition",
-        "situation",
-        "circumstance"
+        "age",
+        "value",
+        "appearance"
       ],
       "dot": 3,
       "pack": "p3-43",
@@ -91,8 +91,8 @@
       },
       "examples": [
         {
-          "en": "Someone tried to steal my bicycle.",
-          "vi": "Có người đã cố lấy trộm xe đạp của tôi."
+          "en": "Someone tried to steal my bicycle by taking it without my permission.",
+          "vi": "Có người đã cố lấy trộm xe đạp của tôi bằng cách lấy nó đi mà không được tôi cho phép."
         },
         {
           "en": "It is wrong to steal from other people.",
@@ -383,8 +383,8 @@
       },
       "examples": [
         {
-          "en": "I heard a strange noise outside.",
-          "vi": "Tôi nghe thấy một âm thanh lạ ở bên ngoài."
+          "en": "I heard a strange noise outside; it was unlike anything I had heard before.",
+          "vi": "Tôi nghe thấy một âm thanh lạ bên ngoài; nó không giống bất cứ âm thanh nào tôi từng nghe."
         },
         {
           "en": "It feels strange to be here again.",
@@ -423,8 +423,8 @@
       },
       "examples": [
         {
-          "en": "We need a better strategy for the project.",
-          "vi": "Chúng ta cần một chiến lược tốt hơn cho dự án."
+          "en": "We need a better strategy for the project; let's plan the steps before we begin.",
+          "vi": "Chúng ta cần một chiến lược tốt hơn cho dự án; hãy lên kế hoạch các bước trước khi bắt đầu."
         },
         {
           "en": "Her strategy is to practise a little every day.",
@@ -432,9 +432,9 @@
         }
       ],
       "distractors": [
-        "plan",
-        "approach",
-        "tactic"
+        "deadline",
+        "budget",
+        "team"
       ],
       "dot": 3,
       "pack": "p3-43",
@@ -476,9 +476,9 @@
         }
       ],
       "distractors": [
-        "pressure",
-        "tension",
-        "anxiety"
+        "workload",
+        "break",
+        "holiday"
       ],
       "dot": 3,
       "pack": "p3-43",
@@ -520,9 +520,9 @@
         }
       ],
       "distractors": [
-        "framework",
-        "organization",
-        "arrangement"
+        "brick",
+        "foundation",
+        "window"
       ],
       "dot": 3,
       "pack": "p3-43",
@@ -551,8 +551,8 @@
       },
       "examples": [
         {
-          "en": "I made a stupid mistake in the test.",
-          "vi": "Tôi đã mắc một lỗi ngớ ngẩn trong bài kiểm tra."
+          "en": "I made a stupid mistake in the test because I didn't read the question carefully.",
+          "vi": "Tôi đã mắc một lỗi ngớ ngẩn trong bài kiểm tra vì không đọc kỹ câu hỏi."
         },
         {
           "en": "It was stupid to leave the door open.",
@@ -591,8 +591,8 @@
       },
       "examples": [
         {
-          "en": "If you keep practising, you can succeed.",
-          "vi": "Nếu tiếp tục luyện tập, bạn có thể thành công."
+          "en": "If you keep practising, you can succeed and reach your goal.",
+          "vi": "Nếu tiếp tục luyện tập, bạn có thể thành công và đạt được mục tiêu."
         },
         {
           "en": "She succeeded in finding a new job.",
@@ -631,8 +631,8 @@
       },
       "examples": [
         {
-          "en": "The event was very successful.",
-          "vi": "Sự kiện đã diễn ra rất thành công."
+          "en": "The event was very successful; hundreds attended and the fundraising goal was reached.",
+          "vi": "Sự kiện đã rất thành công; hàng trăm người tham dự và mục tiêu gây quỹ đã đạt được."
         },
         {
           "en": "He became a successful writer.",
@@ -795,8 +795,8 @@
       },
       "examples": [
         {
-          "en": "Thank you for your helpful suggestion.",
-          "vi": "Cảm ơn bạn vì lời gợi ý hữu ích."
+          "en": "Thank you for your helpful suggestion; I'll consider your idea for the project.",
+          "vi": "Cảm ơn bạn vì lời gợi ý hữu ích; tôi sẽ cân nhắc ý tưởng của bạn cho dự án."
         },
         {
           "en": "Do you have any suggestions for our trip?",

@@ -418,9 +418,9 @@
         }
       ],
       "distractors": [
-        "qualification",
-        "certificate",
-        "diploma"
+        "lecture",
+        "subject",
+        "exam"
       ],
       "status": "draft",
       "icon": "📗",
@@ -498,9 +498,9 @@
         }
       ],
       "distractors": [
-        "section",
-        "division",
-        "branch"
+        "company",
+        "employee",
+        "position"
       ],
       "status": "draft",
       "icon": "📗",

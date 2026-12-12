@@ -169,8 +169,8 @@
       },
       "examples": [
         {
-          "en": "Our initial plan was to finish the work by Friday.",
-          "vi": "Kế hoạch ban đầu của chúng tôi là hoàn thành công việc trước thứ Sáu."
+          "en": "Our initial plan was to finish the work by Friday, but we later changed it.",
+          "vi": "Kế hoạch ban đầu của chúng tôi là hoàn thành công việc trước thứ Sáu, nhưng sau đó chúng tôi đã thay đổi."
         },
         {
           "en": "The initial cost was lower than we expected.",
@@ -769,8 +769,8 @@
       },
       "examples": [
         {
-          "en": "The company uses an internal website to share news.",
-          "vi": "Công ty sử dụng một trang web nội bộ để chia sẻ tin tức."
+          "en": "The company uses an internal website to share news that only its employees can access.",
+          "vi": "Công ty sử dụng một trang web nội bộ để chia sẻ tin tức mà chỉ nhân viên mới có thể truy cập."
         },
         {
           "en": "We need to solve this internal problem before launch.",
@@ -809,8 +809,8 @@
       },
       "examples": [
         {
-          "en": "Different people may interpret the same message differently.",
-          "vi": "Những người khác nhau có thể diễn giải cùng một thông điệp theo những cách khác nhau."
+          "en": "Different people may interpret the same message differently depending on their own experiences.",
+          "vi": "Những người khác nhau có thể diễn giải cùng một thông điệp theo những cách khác nhau tùy vào trải nghiệm của họ."
         },
         {
           "en": "The guide helped visitors interpret the historical information.",
@@ -820,7 +820,7 @@
       "distractors": [
         "repeat",
         "ignore",
-        "translate"
+        "announce"
       ],
       "status": "draft",
       "icon": "🧠",

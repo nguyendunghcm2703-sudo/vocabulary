@@ -169,8 +169,8 @@
       },
       "examples": [
         {
-          "en": "Add a tomato to the salad.",
-          "vi": "Thêm một quả cà chua vào món salad."
+          "en": "A tomato is usually red and contains many small seeds.",
+          "vi": "Cà chua thường có màu đỏ và chứa nhiều hạt nhỏ."
         },
         {
           "en": "These tomatoes are fresh.",
@@ -329,8 +329,8 @@
       },
       "examples": [
         {
-          "en": "I have a pain in my tooth.",
-          "vi": "Tôi bị đau răng."
+          "en": "The dentist found a cavity in my tooth.",
+          "vi": "Nha sĩ phát hiện một lỗ sâu trong răng của tôi."
         },
         {
           "en": "You should brush each tooth carefully.",
@@ -369,8 +369,8 @@
       },
       "examples": [
         {
-          "en": "Today's topic is healthy eating.",
-          "vi": "Chủ đề hôm nay là ăn uống lành mạnh."
+          "en": "Today's topic is healthy eating; we'll discuss food and nutrition in class.",
+          "vi": "Chủ đề hôm nay là ăn uống lành mạnh; chúng ta sẽ thảo luận về thực phẩm và dinh dưỡng trong lớp."
         },
         {
           "en": "Choose a topic for your presentation.",
@@ -409,8 +409,8 @@
       },
       "examples": [
         {
-          "en": "The city is full of tourists in summer.",
-          "vi": "Thành phố có rất nhiều khách du lịch vào mùa hè."
+          "en": "The city is full of tourists in summer, visiting its museums and famous sights.",
+          "vi": "Thành phố có rất nhiều khách du lịch vào mùa hè, đến thăm các bảo tàng và địa danh nổi tiếng."
         },
         {
           "en": "A tourist asked me for directions.",
@@ -489,8 +489,8 @@
       },
       "examples": [
         {
-          "en": "I take the train to work.",
-          "vi": "Tôi đi tàu hỏa đến chỗ làm."
+          "en": "I take the train to work, travelling on the railway tracks into the city.",
+          "vi": "Tôi đi tàu hỏa đến chỗ làm, di chuyển trên đường ray vào thành phố."
         },
         {
           "en": "The train arrives at six o'clock.",
@@ -609,8 +609,8 @@
       },
       "examples": [
         {
-          "en": "We're planning a trip to Da Nang.",
-          "vi": "Chúng tôi đang lên kế hoạch cho chuyến đi Đà Nẵng."
+          "en": "We're planning a trip to Da Nang and deciding where to stay and what to visit.",
+          "vi": "Chúng tôi đang lên kế hoạch cho chuyến đi Đà Nẵng và quyết định sẽ ở đâu, tham quan những nơi nào."
         },
         {
           "en": "The school trip was great fun.",
@@ -620,7 +620,7 @@
       "distractors": [
         "lesson",
         "meeting",
-        "holiday"
+        "problem"
       ],
       "status": "draft",
       "icon": "📘",
@@ -769,8 +769,8 @@
       },
       "examples": [
         {
-          "en": "The class meets every Tuesday.",
-          "vi": "Lớp học gặp nhau vào mỗi thứ Ba."
+          "en": "Tuesday is the day after Monday and before Wednesday.",
+          "vi": "Thứ Ba là ngày sau thứ Hai và trước thứ Tư."
         },
         {
           "en": "Tuesday is usually a busy day for me.",

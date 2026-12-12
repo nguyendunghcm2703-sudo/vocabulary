@@ -298,9 +298,9 @@
         }
       ],
       "distractors": [
-        "disease",
-        "condition",
-        "health"
+        "recovery",
+        "treatment",
+        "symptom"
       ],
       "status": "draft",
       "icon": "📗",
@@ -338,9 +338,9 @@
         }
       ],
       "distractors": [
-        "picture",
-        "photograph",
-        "photo"
+        "sound",
+        "message",
+        "signal"
       ],
       "status": "draft",
       "icon": "📗",

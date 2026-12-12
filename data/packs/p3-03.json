@@ -35,8 +35,8 @@
       },
       "examples": [
         {
-          "en": "The children are in the garden.",
-          "vi": "Bọn trẻ ở trong vườn."
+          "en": "The children are in the garden, picking tomatoes from the vegetable beds behind their house.",
+          "vi": "Bọn trẻ đang ở trong vườn, hái cà chua từ những luống rau phía sau nhà."
         },
         {
           "en": "We have a small garden.",
@@ -45,8 +45,8 @@
       ],
       "distractors": [
         "park",
-        "field",
-        "yard"
+        "garage",
+        "kitchen"
       ],
       "status": "draft",
       "icon": "🌷",
@@ -75,8 +75,8 @@
       },
       "examples": [
         {
-          "en": "I have the key.",
-          "vi": "Tôi có chìa khoá."
+          "en": "I have the metal key to the front door.",
+          "vi": "Tôi có chiếc chìa khóa kim loại của cửa trước."
         },
         {
           "en": "Where is my key?",
@@ -132,9 +132,9 @@
         }
       ],
       "distractors": [
-        "backpack",
-        "suitcase",
-        "box"
+        "basket",
+        "bottle",
+        "pocket"
       ],
       "status": "draft",
       "icon": "👜",
@@ -163,8 +163,8 @@
       },
       "examples": [
         {
-          "en": "The box is on the floor.",
-          "vi": "Cái hộp ở trên sàn."
+          "en": "I packed the books into a cardboard box before moving house.",
+          "vi": "Tôi đóng sách vào một chiếc hộp các-tông trước khi chuyển nhà."
         },
         {
           "en": "There are five eggs in the box.",
@@ -172,9 +172,9 @@
         }
       ],
       "distractors": [
-        "container",
-        "case",
-        "bag"
+        "suitcase",
+        "drawer",
+        "cupboard"
       ],
       "status": "draft",
       "icon": "📦",
@@ -203,8 +203,8 @@
       },
       "examples": [
         {
-          "en": "I write on paper.",
-          "vi": "Tôi viết lên giấy."
+          "en": "Please give me a sheet of paper so I can write a letter and put it in an envelope.",
+          "vi": "Làm ơn đưa tôi một tờ giấy để viết thư rồi gấp nó thành một chiếc phong bì."
         },
         {
           "en": "Give me a piece of paper, please.",
@@ -212,9 +212,9 @@
         }
       ],
       "distractors": [
-        "card",
-        "document",
-        "notebook"
+        "wood",
+        "glass",
+        "metal"
       ],
       "status": "draft",
       "icon": "📄",
@@ -243,8 +243,8 @@
       },
       "examples": [
         {
-          "en": "I have a blue pen.",
-          "vi": "Tôi có một cây bút xanh."
+          "en": "I have a blue pen that I use to sign my name in ink.",
+          "vi": "Tôi có một cây bút mực màu xanh để ký tên."
         },
         {
           "en": "Can I use your pen?",
@@ -253,8 +253,8 @@
       ],
       "distractors": [
         "pencil",
-        "marker",
-        "crayon"
+        "ruler",
+        "eraser"
       ],
       "status": "draft",
       "icon": "🖊️",

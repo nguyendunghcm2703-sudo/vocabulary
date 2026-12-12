@@ -136,9 +136,9 @@
         }
       ],
       "distractors": [
-        "hope",
-        "desire",
-        "dream"
+        "exam",
+        "result",
+        "success"
       ],
       "status": "draft",
       "icon": "📗",
@@ -167,8 +167,8 @@
       },
       "examples": [
         {
-          "en": "The table is made of wood.",
-          "vi": "Chiếc bàn được làm bằng gỗ."
+          "en": "The table is made of wood, with a natural grain visible on its surface.",
+          "vi": "Chiếc bàn được làm bằng gỗ, với những đường vân tự nhiên nhìn thấy trên bề mặt."
         },
         {
           "en": "We collected some wood for the fire.",
@@ -287,8 +287,8 @@
       },
       "examples": [
         {
-          "en": "My parents were worried about the weather.",
-          "vi": "Bố mẹ tôi lo lắng về thời tiết."
+          "en": "My parents were worried about the weather because a storm was approaching.",
+          "vi": "Bố mẹ tôi lo lắng về thời tiết vì một cơn bão đang đến gần."
         },
         {
           "en": "She looked worried before the interview.",
@@ -296,9 +296,9 @@
         }
       ],
       "distractors": [
-        "anxious",
-        "concerned",
-        "nervous"
+        "angry",
+        "tired",
+        "surprised"
       ],
       "status": "draft",
       "icon": "📗",
@@ -340,9 +340,9 @@
         }
       ],
       "distractors": [
-        "concern",
-        "anxiety",
-        "fear"
+        "forget",
+        "relax",
+        "smile"
       ],
       "status": "draft",
       "icon": "📗",
@@ -384,9 +384,9 @@
         }
       ],
       "distractors": [
-        "poorer",
-        "more serious",
-        "less good"
+        "colder",
+        "windier",
+        "cloudier"
       ],
       "status": "draft",
       "icon": "📗",
@@ -428,9 +428,9 @@
         }
       ],
       "distractors": [
-        "poorest",
-        "most serious",
-        "least good"
+        "coldest",
+        "wettest",
+        "windiest"
       ],
       "status": "draft",
       "icon": "📗",
@@ -512,9 +512,9 @@
         }
       ],
       "distractors": [
-        "still",
-        "so far",
-        "up to now"
+        "already",
+        "soon",
+        "often"
       ],
       "status": "draft",
       "icon": "📗",
@@ -583,8 +583,8 @@
       },
       "examples": [
         {
-          "en": "The temperature fell to zero last night.",
-          "vi": "Nhiệt độ giảm xuống không độ vào đêm qua."
+          "en": "The temperature fell to zero last night, exactly 0°C, below freezing.",
+          "vi": "Nhiệt độ đêm qua giảm xuống không độ, chính xác là 0°C, dưới mức đóng băng."
         },
         {
           "en": "Our team scored zero goals in the first half.",

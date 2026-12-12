@@ -58,9 +58,9 @@
         }
       ],
       "distractors": [
-        "athlete",
-        "jogger",
-        "competitor"
+        "coach",
+        "spectator",
+        "referee"
       ],
       "status": "draft",
       "icon": "📗",
@@ -298,9 +298,9 @@
         }
       ],
       "distractors": [
-        "wages",
-        "pay",
-        "income"
+        "bonus",
+        "contract",
+        "employer"
       ],
       "status": "draft",
       "icon": "📗",
@@ -338,9 +338,9 @@
         }
       ],
       "distractors": [
-        "discount",
-        "offer",
-        "clearance"
+        "receipt",
+        "refund",
+        "payment"
       ],
       "status": "draft",
       "icon": "📗",
@@ -538,9 +538,9 @@
         }
       ],
       "distractors": [
-        "view",
-        "sight",
-        "setting"
+        "dialogue",
+        "character",
+        "ending"
       ],
       "status": "draft",
       "icon": "📗",
@@ -578,9 +578,9 @@
         }
       ],
       "distractors": [
-        "timetable",
-        "agenda",
-        "plan"
+        "deadline",
+        "appointment",
+        "reminder"
       ],
       "status": "draft",
       "icon": "📗",
@@ -698,9 +698,9 @@
         }
       ],
       "distractors": [
-        "look for",
-        "investigate",
-        "examine"
+        "browse",
+        "type",
+        "download"
       ],
       "status": "draft",
       "icon": "📗",
