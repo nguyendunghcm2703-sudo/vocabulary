@@ -418,9 +418,9 @@
         }
       ],
       "distractors": [
-        "problem",
-        "opinion",
-        "journey"
+        "course",
+        "subject",
+        "exam"
       ],
       "status": "draft",
       "icon": "📗",
@@ -498,9 +498,9 @@
         }
       ],
       "distractors": [
-        "weather",
-        "pencil",
-        "weekend"
+        "company",
+        "team",
+        "position"
       ],
       "status": "draft",
       "icon": "📗",
