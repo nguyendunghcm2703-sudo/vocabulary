@@ -689,8 +689,8 @@
       },
       "examples": [
         {
-          "en": "I stayed home because I was tired.",
-          "vi": "Tôi ở nhà vì tôi mệt."
+          "en": "I stayed home because I was tired; that was the reason I didn't go out.",
+          "vi": "Tôi ở nhà vì mệt; đó là lý do tôi không ra ngoài."
         },
         {
           "en": "She is happy because she passed the test.",
@@ -769,8 +769,8 @@
       },
       "examples": [
         {
-          "en": "She wants to become a doctor.",
-          "vi": "Cô ấy muốn trở thành bác sĩ."
+          "en": "She wants to become a doctor; she is not one yet.",
+          "vi": "Cô ấy muốn trở thành bác sĩ; hiện tại cô ấy vẫn chưa phải bác sĩ."
         },
         {
           "en": "The days become shorter in winter.",
@@ -809,8 +809,8 @@
       },
       "examples": [
         {
-          "en": "Please call me before you leave.",
-          "vi": "Vui lòng gọi cho tôi trước khi bạn đi."
+          "en": "Please call me before you leave, not after you have gone.",
+          "vi": "Hãy gọi cho tôi trước khi bạn rời đi, đừng đợi đến khi bạn đã đi rồi."
         },
         {
           "en": "I always wash my hands before dinner.",
