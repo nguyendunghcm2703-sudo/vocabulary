@@ -258,9 +258,9 @@
         }
       ],
       "distractors": [
-        "entrance",
-        "door",
-        "barrier"
+        "fence",
+        "wall",
+        "path"
       ],
       "status": "draft",
       "icon": "📗",
