@@ -138,9 +138,9 @@
         }
       ],
       "distractors": [
-        "destroy",
-        "remove",
-        "borrow"
+        "manage",
+        "expand",
+        "relocate"
       ],
       "status": "draft",
       "icon": "🧭",
