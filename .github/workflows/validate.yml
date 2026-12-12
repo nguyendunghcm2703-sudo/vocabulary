@@ -27,6 +27,9 @@ jobs:
       - name: Audit vocabulary data
         run: npm run audit
 
+      - name: Audit sentence question quality
+        run: npm run audit:sentences -- --json reports/sentence-question-audit.json
+
       - name: Audit Oxford source index
         run: npm run audit:oxford
 
