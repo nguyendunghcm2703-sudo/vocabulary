@@ -29,6 +29,7 @@ const targetRegex = value => {
   const base = label.replace(/\s*\([^)]*\)\s*$/, '').replace(/[™®©]/g, '').trim();
   if (/^a,\s*an$/i.test(base)) return /\b(?:a|an)\b/i;
   if (base.toLowerCase() === 'be') return /\b(?:be|am|is|are|was|were|been|being)\b/i;
+  if (base.toLowerCase() === 'self') return /\\b(?:myself|yourself|himself|herself|itself|ourselves|yourselves|themselves)\\b/i;
   const forms = new Set([base]);
   if (/[bcdfghjklmnpqrstvwxyz]y$/i.test(base)) forms.add(base.slice(0, -1) + 'ies');
   else if (/(?:s|x|z|ch|sh)$/i.test(base)) forms.add(base + 'es');
