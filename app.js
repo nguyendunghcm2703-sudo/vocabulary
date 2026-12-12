@@ -662,7 +662,23 @@ function nhipEnd(){
 
 /* ---------- Luyện tập / Ôn tập (không tính giờ) ---------- */
 let P=null;
-function wre(w){return new RegExp('\\b'+reLit(w.word)+'(s|es)?\\b','i')}
+function wre(w){
+  const label=String(w.word||'').trim();
+  const base=label.replace(/\s*\([^)]*\)\s*$/,'').replace(/[™®©]/g,'').trim();
+  if(/^a,\s*an$/i.test(base))return /\b(?:a|an)\b/i;
+  if(base.toLowerCase()==='be')return /\b(?:be|am|is|are|was|were|been|being)\b/i;
+  const forms=new Set([base]);
+  if(/[bcdfghjklmnpqrstvwxyz]y$/i.test(base))forms.add(base.slice(0,-1)+'ies');
+  else if(/(?:s|x|z|ch|sh)$/i.test(base))forms.add(base+'es');
+  else forms.add(base+'s');
+  if(/e$/i.test(base))forms.add(base+'d');
+  else if(/[bcdfghjklmnpqrstvwxyz]y$/i.test(base))forms.add(base.slice(0,-1)+'ied');
+  else forms.add(base+'ed');
+  if(/ie$/i.test(base))forms.add(base.slice(0,-2)+'ying');
+  else if(/e$/i.test(base)&&!/(?:ee|ye|oe)$/i.test(base))forms.add(base.slice(0,-1)+'ing');
+  else forms.add(base+'ing');
+  return new RegExp('\\b(?:'+[...forms].sort((x,y)=>y.length-x.length).map(reLit).join('|')+')\\b','i');
+}
 function dws(w){return w.distractors.map(x=>byText[x]).filter(Boolean)}
 function actFor(id,act){
   if(act!=='mix')return act;
