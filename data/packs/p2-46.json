@@ -129,8 +129,8 @@
       },
       "examples": [
         {
-          "en": "The bus comes in twenty minutes.",
-          "vi": "Xe buýt sẽ đến sau hai mươi phút."
+          "en": "The bus comes in twenty minutes, at 8:20; it is 8:00 now.",
+          "vi": "Xe buýt sẽ đến sau hai mươi phút, lúc 8 giờ 20; bây giờ là 8 giờ."
         },
         {
           "en": "She is twenty years old.",
@@ -169,8 +169,8 @@
       },
       "examples": [
         {
-          "en": "I go running twice a week.",
-          "vi": "Tôi chạy bộ hai lần một tuần."
+          "en": "I go running twice a week, on Tuesdays and Saturdays.",
+          "vi": "Tôi chạy bộ hai lần mỗi tuần, vào thứ Ba và thứ Bảy."
         },
         {
           "en": "Read the instructions twice before you start.",
@@ -249,8 +249,8 @@
       },
       "examples": [
         {
-          "en": "Take an umbrella because it may rain.",
-          "vi": "Hãy mang theo ô vì trời có thể mưa."
+          "en": "Take an umbrella because it may rain; you can open it over your head to stay dry.",
+          "vi": "Hãy mang theo ô vì trời có thể mưa; bạn có thể mở ô trên đầu để giữ khô ráo."
         },
         {
           "en": "I left my umbrella on the bus.",
@@ -329,8 +329,8 @@
       },
       "examples": [
         {
-          "en": "The cat is sleeping under the chair.",
-          "vi": "Con mèo đang ngủ dưới ghế."
+          "en": "The cat is sleeping under the chair, with its body hidden below the seat.",
+          "vi": "Con mèo đang ngủ dưới ghế, thân mình khuất bên dưới mặt ghế."
         },
         {
           "en": "Put your bag under the desk.",
@@ -369,8 +369,8 @@
       },
       "examples": [
         {
-          "en": "I understand what you mean.",
-          "vi": "Tôi hiểu ý bạn."
+          "en": "I understand what you mean now; your explanation makes sense to me.",
+          "vi": "Bây giờ tôi hiểu ý bạn; lời giải thích của bạn rất hợp lý."
         },
         {
           "en": "Do you understand the instructions?",
@@ -529,8 +529,8 @@
       },
       "examples": [
         {
-          "en": "The bedrooms are upstairs.",
-          "vi": "Các phòng ngủ ở trên lầu."
+          "en": "The bedrooms are upstairs, on the floor above the living room.",
+          "vi": "Các phòng ngủ ở tầng trên, phía trên phòng khách."
         },
         {
           "en": "I'll leave your bag upstairs.",
@@ -569,8 +569,8 @@
       },
       "examples": [
         {
-          "en": "Can you help us with this box?",
-          "vi": "Bạn có thể giúp chúng tôi với chiếc hộp này không?"
+          "en": "Can you help us with this box? My brother and I can't lift it alone.",
+          "vi": "Bạn có thể giúp chúng tôi chiếc hộp này không? Anh/em trai tôi và tôi không thể tự nâng nó lên."
         },
         {
           "en": "They invited us to dinner.",
@@ -689,8 +689,8 @@
       },
       "examples": [
         {
-          "en": "I usually have breakfast at seven.",
-          "vi": "Tôi thường ăn sáng lúc bảy giờ."
+          "en": "I usually have breakfast at seven, almost every day.",
+          "vi": "Tôi thường ăn sáng lúc bảy giờ, gần như mỗi ngày."
         },
         {
           "en": "She usually walks to work.",
@@ -769,8 +769,8 @@
       },
       "examples": [
         {
-          "en": "You should eat more vegetables.",
-          "vi": "Bạn nên ăn nhiều rau hơn."
+          "en": "You should eat more vegetables, such as carrots, broccoli and spinach.",
+          "vi": "Bạn nên ăn nhiều rau hơn, chẳng hạn như cà rốt, bông cải xanh và rau bina."
         },
         {
           "en": "We grow vegetables in our garden.",
@@ -809,8 +809,8 @@
       },
       "examples": [
         {
-          "en": "I'm very happy to see you.",
-          "vi": "Tôi rất vui khi gặp bạn."
+          "en": "I'm very happy to see you; I'm so glad you're here.",
+          "vi": "Tôi rất vui khi gặp bạn; tôi thật sự mừng vì bạn có mặt ở đây."
         },
         {
           "en": "The test was very difficult.",
