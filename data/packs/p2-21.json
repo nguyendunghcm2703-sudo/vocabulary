@@ -778,9 +778,9 @@
         }
       ],
       "distractors": [
-        "near",
-        "close",
-        "next"
+        "wide",
+        "late",
+        "early"
       ],
       "status": "draft",
       "icon": "📘",
