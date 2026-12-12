@@ -809,8 +809,8 @@
       },
       "examples": [
         {
-          "en": "Would you like potatoes with your fish?",
-          "vi": "Bạn có muốn ăn khoai tây cùng cá không?"
+          "en": "Would you like potatoes with your fish, mashed or roasted?",
+          "vi": "Bạn có muốn ăn khoai tây với cá không, nghiền hay nướng?"
         },
         {
           "en": "I bought a bag of potatoes.",
