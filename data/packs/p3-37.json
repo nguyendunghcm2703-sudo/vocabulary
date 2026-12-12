@@ -698,9 +698,9 @@
         }
       ],
       "distractors": [
-        "area",
-        "district",
-        "zone"
+        "beach",
+        "climate",
+        "tourism"
       ],
       "status": "draft",
       "icon": "📗",
@@ -778,9 +778,9 @@
         }
       ],
       "distractors": [
-        "connection",
-        "bond",
-        "association"
+        "neighbours",
+        "conversation",
+        "trust"
       ],
       "status": "draft",
       "icon": "📗",
