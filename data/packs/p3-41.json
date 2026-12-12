@@ -49,8 +49,8 @@
       },
       "examples": [
         {
-          "en": "She was wearing a silver necklace.",
-          "vi": "Cô ấy đang đeo một chiếc vòng cổ bằng bạc."
+          "en": "She was wearing a silver necklace made from a grey-white metal.",
+          "vi": "Cô ấy đang đeo một chiếc vòng cổ bằng bạc, một kim loại có màu trắng xám."
         },
         {
           "en": "The medal is made of silver.",
@@ -89,8 +89,8 @@
       },
       "examples": [
         {
-          "en": "The instructions are simple and clear.",
-          "vi": "Hướng dẫn rất đơn giản và rõ ràng."
+          "en": "The instructions are simple and clear, with only three easy steps.",
+          "vi": "Hướng dẫn rất đơn giản và rõ ràng, chỉ gồm ba bước dễ thực hiện."
         },
         {
           "en": "Let's start with a simple example.",
@@ -173,8 +173,8 @@
       },
       "examples": [
         {
-          "en": "Singing makes her happy.",
-          "vi": "Ca hát khiến cô ấy vui."
+          "en": "Singing makes her happy; she loves using her voice to perform songs.",
+          "vi": "Ca hát khiến cô ấy vui; cô ấy thích dùng giọng mình để trình bày các bài hát."
         },
         {
           "en": "We could hear singing from the next room.",
@@ -297,8 +297,8 @@
       },
       "examples": [
         {
-          "en": "The new school site is near the park.",
-          "vi": "Địa điểm xây trường mới ở gần công viên."
+          "en": "The new school site is near the park, on the land where the building will be constructed.",
+          "vi": "Địa điểm xây trường mới ở gần công viên, trên khu đất nơi tòa nhà sẽ được xây dựng."
         },
         {
           "en": "I found the information on a travel site.",
@@ -665,8 +665,8 @@
       },
       "examples": [
         {
-          "en": "She smiled when she saw her friend.",
-          "vi": "Cô ấy mỉm cười khi nhìn thấy bạn."
+          "en": "She smiled when she saw her friend, showing how happy she was.",
+          "vi": "Cô ấy mỉm cười khi nhìn thấy bạn, thể hiện rằng cô ấy vui đến mức nào."
         },
         {
           "en": "He always smiles in photographs.",
@@ -753,8 +753,8 @@
       },
       "examples": [
         {
-          "en": "Smoking is not allowed inside this building.",
-          "vi": "Không được hút thuốc bên trong tòa nhà này."
+          "en": "Smoking is not allowed inside this building; you must not light a cigarette here.",
+          "vi": "Không được hút thuốc bên trong tòa nhà này; bạn không được châm thuốc ở đây."
         },
         {
           "en": "The sign says smoking is prohibited.",
