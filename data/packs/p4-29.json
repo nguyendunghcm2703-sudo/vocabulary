@@ -142,9 +142,9 @@
         }
       ],
       "distractors": [
-        "northern",
-        "western",
-        "central"
+        "urban",
+        "historic",
+        "mountainous"
       ],
       "status": "draft",
       "icon": "🧭",
@@ -834,9 +834,9 @@
         }
       ],
       "distractors": [
-        "slightly",
-        "quietly",
-        "possibly"
+        "politely",
+        "upstairs",
+        "tomorrow"
       ],
       "status": "draft",
       "icon": "📣",
