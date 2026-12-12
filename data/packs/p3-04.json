@@ -115,8 +115,8 @@
       },
       "examples": [
         {
-          "en": "I have new shoes.",
-          "vi": "Tôi có đôi giày mới."
+          "en": "I have new shoes for walking, one for each foot.",
+          "vi": "Tôi có đôi giày mới để đi bộ, mỗi chân một chiếc."
         },
         {
           "en": "My shoes are old.",
@@ -124,9 +124,9 @@
         }
       ],
       "distractors": [
-        "boot",
-        "sandal",
-        "sock"
+        "hat",
+        "shirt",
+        "glove"
       ],
       "status": "draft",
       "icon": "👟",
