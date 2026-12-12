@@ -182,9 +182,9 @@
         }
       ],
       "distractors": [
-        "sight",
-        "scenery",
-        "outlook"
+        "balcony",
+        "window",
+        "beach"
       ],
       "status": "draft",
       "icon": "📗",
@@ -222,9 +222,9 @@
         }
       ],
       "distractors": [
-        "pathogen",
-        "germ",
-        "infection"
+        "doctor",
+        "medicine",
+        "vaccine"
       ],
       "status": "draft",
       "icon": "📗",
@@ -262,9 +262,9 @@
         }
       ],
       "distractors": [
-        "sound",
-        "tone",
-        "speech"
+        "phone",
+        "speaker",
+        "conversation"
       ],
       "status": "draft",
       "icon": "📗",
@@ -386,9 +386,9 @@
         }
       ],
       "distractors": [
-        "swell",
-        "surge",
-        "tide"
+        "beach",
+        "shore",
+        "sand"
       ],
       "status": "draft",
       "icon": "📗",
@@ -466,9 +466,9 @@
         }
       ],
       "distractors": [
-        "internet",
-        "website",
-        "network"
+        "branch",
+        "silk",
+        "window"
       ],
       "status": "draft",
       "icon": "📗",
@@ -506,9 +506,9 @@
         }
       ],
       "distractors": [
-        "marriage",
-        "ceremony",
-        "celebration"
+        "guest",
+        "invitation",
+        "ring"
       ],
       "status": "draft",
       "icon": "📗",
@@ -546,9 +546,9 @@
         }
       ],
       "distractors": [
-        "mass",
-        "load",
-        "heaviness"
+        "scale",
+        "suitcase",
+        "kilogram"
       ],
       "status": "draft",
       "icon": "📗",
@@ -586,9 +586,9 @@
         }
       ],
       "distractors": [
-        "damp",
-        "moist",
-        "soaked"
+        "rainy",
+        "muddy",
+        "slippery"
       ],
       "status": "draft",
       "icon": "📗",
@@ -714,9 +714,9 @@
         }
       ],
       "distractors": [
-        "entire",
-        "complete",
-        "total"
+        "day",
+        "morning",
+        "week"
       ],
       "status": "draft",
       "icon": "📗",
@@ -834,9 +834,9 @@
         }
       ],
       "distractors": [
-        "untamed",
-        "feral",
-        "domestic"
+        "lake",
+        "feather",
+        "nest"
       ],
       "status": "draft",
       "icon": "📗",
