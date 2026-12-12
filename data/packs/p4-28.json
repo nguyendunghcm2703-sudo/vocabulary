@@ -657,8 +657,8 @@
       },
       "examples": [
         {
-          "en": "Would you like a slice of cheese?",
-          "vi": "Bạn có muốn một lát phô mai không?"
+          "en": "She cut the cucumber into thin slices for the salad.",
+          "vi": "Cô ấy cắt dưa chuột thành những lát mỏng để làm món salad."
         },
         {
           "en": "She cut the cake into eight slices.",
@@ -670,9 +670,9 @@
         }
       ],
       "distractors": [
-        "bowl",
-        "bottle",
-        "drop"
+        "cubes",
+        "wedges",
+        "chunks"
       ],
       "status": "draft",
       "icon": "📘",
