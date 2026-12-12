@@ -670,8 +670,8 @@
         }
       ],
       "distractors": [
-        "block",
         "bowl",
+        "bottle",
         "drop"
       ],
       "status": "draft",
