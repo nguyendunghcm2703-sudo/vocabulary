@@ -262,9 +262,9 @@
         }
       ],
       "distractors": [
-        "suit",
-        "match",
-        "belong"
+        "repair",
+        "borrow",
+        "forget"
       ],
       "status": "draft",
       "icon": "📗",
