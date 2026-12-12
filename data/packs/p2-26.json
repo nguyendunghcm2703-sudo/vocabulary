@@ -619,8 +619,8 @@
       ],
       "distractors": [
         "cold",
-        "cool",
-        "warm"
+        "dry",
+        "windy"
       ],
       "status": "draft",
       "icon": "📘",
