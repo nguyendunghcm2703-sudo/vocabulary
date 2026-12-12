@@ -89,8 +89,8 @@
       },
       "examples": [
         {
-          "en": "My cousin is nineteen years old.",
-          "vi": "Em họ tôi mười chín tuổi."
+          "en": "My cousin is nineteen years old; she will turn twenty next year.",
+          "vi": "Em họ tôi mười chín tuổi; năm tới cô ấy sẽ tròn hai mươi."
         },
         {
           "en": "There are nineteen students in my class.",
@@ -129,8 +129,8 @@
       },
       "examples": [
         {
-          "en": "The journey takes ninety minutes.",
-          "vi": "Chuyến đi mất chín mươi phút."
+          "en": "The journey takes ninety minutes, or an hour and a half.",
+          "vi": "Chuyến đi mất chín mươi phút, tức là một tiếng rưỡi."
         },
         {
           "en": "There are ninety pages in this book.",
@@ -209,8 +209,8 @@
       },
       "examples": [
         {
-          "en": "No one answered the phone.",
-          "vi": "Không ai trả lời điện thoại."
+          "en": "No one answered the phone; it rang for ten minutes, but nobody picked up.",
+          "vi": "Không ai trả lời điện thoại; chuông reo suốt mười phút nhưng chẳng có ai nhấc máy."
         },
         {
           "en": "No one was waiting outside.",
@@ -249,8 +249,8 @@
       },
       "examples": [
         {
-          "en": "Nobody knows the answer.",
-          "vi": "Không ai biết câu trả lời."
+          "en": "Nobody knows the answer; not a single person in the class can solve it.",
+          "vi": "Không ai biết câu trả lời; không một người nào trong lớp giải được."
         },
         {
           "en": "There was nobody at the bus stop.",
@@ -369,8 +369,8 @@
       },
       "examples": [
         {
-          "en": "There is nothing in the box.",
-          "vi": "Không có gì trong chiếc hộp."
+          "en": "There is nothing in the box; it is completely empty.",
+          "vi": "Không có gì trong chiếc hộp; nó hoàn toàn trống rỗng."
         },
         {
           "en": "I have nothing to add.",
@@ -409,8 +409,8 @@
       },
       "examples": [
         {
-          "en": "The weather is cooler in November.",
-          "vi": "Thời tiết mát hơn vào tháng Mười Một."
+          "en": "November is the eleventh month of the year, after October and before December.",
+          "vi": "Tháng Mười Một là tháng thứ mười một trong năm, sau tháng Mười và trước tháng Mười Hai."
         },
         {
           "en": "Her birthday is in November.",
@@ -489,8 +489,8 @@
       },
       "examples": [
         {
-          "en": "The nurse checked my temperature.",
-          "vi": "Y tá kiểm tra nhiệt độ của tôi."
+          "en": "The nurse checked my temperature and gave me medicine at the hospital.",
+          "vi": "Y tá đo nhiệt độ và cho tôi thuốc tại bệnh viện."
         },
         {
           "en": "My sister is a nurse at a local hospital.",
@@ -609,8 +609,8 @@
       },
       "examples": [
         {
-          "en": "We moved here in October.",
-          "vi": "Chúng tôi chuyển đến đây vào tháng Mười."
+          "en": "October is the tenth month of the year, after September and before November.",
+          "vi": "Tháng Mười là tháng thứ mười trong năm, sau tháng Chín và trước tháng Mười Một."
         },
         {
           "en": "The course ends in October.",
@@ -689,8 +689,8 @@
       },
       "examples": [
         {
-          "en": "How often do you practise English?",
-          "vi": "Bạn luyện tiếng Anh thường xuyên như thế nào?"
+          "en": "I often practise English, about five days a week.",
+          "vi": "Tôi thường luyện tiếng Anh, khoảng năm ngày mỗi tuần."
         },
         {
           "en": "I often walk to work.",
