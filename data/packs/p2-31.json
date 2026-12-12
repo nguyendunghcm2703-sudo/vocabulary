@@ -809,8 +809,8 @@
       },
       "examples": [
         {
-          "en": "Add one onion to the soup.",
-          "vi": "Cho một củ hành tây vào súp."
+          "en": "Add one onion to the soup to give it a strong savoury flavour.",
+          "vi": "Hãy thêm một củ hành tây vào súp để tạo vị thơm đậm đà."
         },
         {
           "en": "I bought some onions at the market.",
@@ -818,9 +818,9 @@
         }
       ],
       "distractors": [
-        "potato",
-        "carrot",
-        "apple"
+        "banana",
+        "orange",
+        "grape"
       ],
       "status": "draft",
       "icon": "📘",
