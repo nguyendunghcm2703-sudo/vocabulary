@@ -298,9 +298,9 @@
         }
       ],
       "distractors": [
-        "problem",
-        "chance",
-        "reason"
+        "reason",
+        "result",
+        "opinion"
       ],
       "status": "draft",
       "icon": "📗",
