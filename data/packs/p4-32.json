@@ -249,8 +249,8 @@
       },
       "examples": [
         {
-          "en": "Short videos are a popular trend among young people.",
-          "vi": "Video ngắn là một xu hướng phổ biến trong giới trẻ."
+          "en": "Short videos are a popular trend among young people; more and more people are making them.",
+          "vi": "Video ngắn là một xu hướng phổ biến trong giới trẻ; ngày càng có nhiều người tạo ra chúng."
         },
         {
           "en": "The report shows a trend towards online learning.",
@@ -413,8 +413,8 @@
       },
       "examples": [
         {
-          "en": "The shop typically closes at six.",
-          "vi": "Cửa hàng thường đóng cửa lúc sáu giờ."
+          "en": "The shop typically closes at six every weekday, as it does on most days.",
+          "vi": "Cửa hàng thường đóng cửa lúc sáu giờ vào mỗi ngày trong tuần, như hầu hết các ngày khác."
         },
         {
           "en": "This kind of plant typically grows in warm places.",
@@ -533,8 +533,8 @@
       },
       "examples": [
         {
-          "en": "These shoes are uncomfortable to walk in.",
-          "vi": "Đôi giày này đi bộ không thoải mái."
+          "en": "These shoes are uncomfortable to walk in; they hurt my feet.",
+          "vi": "Đôi giày này đi bộ không thoải mái; chúng làm chân tôi đau."
         },
         {
           "en": "He felt uncomfortable speaking in front of a large group.",
@@ -653,8 +653,8 @@
       },
       "examples": [
         {
-          "en": "It is unfair to blame one person for the whole problem.",
-          "vi": "Thật không công bằng khi đổ lỗi cho một người về toàn bộ vấn đề."
+          "en": "It is unfair to blame one person for the whole problem when the whole team made the decision.",
+          "vi": "Thật không công bằng khi đổ lỗi cho một người về toàn bộ vấn đề trong khi cả nhóm đã đưa ra quyết định."
         },
         {
           "en": "The students thought the rule was unfair.",
@@ -813,8 +813,8 @@
       },
       "examples": [
         {
-          "en": "Please avoid unnecessary changes to the document.",
-          "vi": "Vui lòng tránh những thay đổi không cần thiết đối với tài liệu."
+          "en": "Please avoid unnecessary changes to the document; keep only edits that are needed.",
+          "vi": "Vui lòng tránh những thay đổi không cần thiết đối với tài liệu; chỉ giữ lại những chỉnh sửa thực sự cần thiết."
         },
         {
           "en": "Buying another charger seems unnecessary.",
