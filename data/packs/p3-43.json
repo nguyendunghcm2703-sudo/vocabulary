@@ -60,9 +60,9 @@
         }
       ],
       "distractors": [
-        "condition",
-        "situation",
-        "circumstance"
+        "age",
+        "value",
+        "appearance"
       ],
       "dot": 3,
       "pack": "p3-43",
@@ -432,9 +432,9 @@
         }
       ],
       "distractors": [
-        "plan",
-        "approach",
-        "tactic"
+        "deadline",
+        "budget",
+        "team"
       ],
       "dot": 3,
       "pack": "p3-43",
@@ -476,9 +476,9 @@
         }
       ],
       "distractors": [
-        "pressure",
-        "tension",
-        "anxiety"
+        "workload",
+        "break",
+        "holiday"
       ],
       "dot": 3,
       "pack": "p3-43",
@@ -520,9 +520,9 @@
         }
       ],
       "distractors": [
-        "framework",
-        "organization",
-        "arrangement"
+        "brick",
+        "foundation",
+        "window"
       ],
       "dot": 3,
       "pack": "p3-43",
