@@ -689,8 +689,8 @@
       },
       "examples": [
         {
-          "en": "We buy vegetables at the local market.",
-          "vi": "Chúng tôi mua rau ở chợ địa phương."
+          "en": "We buy vegetables at the local market, where nearby farmers sell their produce.",
+          "vi": "Chúng tôi mua rau ở khu chợ địa phương, nơi nông dân gần đó bán nông sản của họ."
         },
         {
           "en": "Ask a local person for directions.",
@@ -729,8 +729,8 @@
       },
       "examples": [
         {
-          "en": "It's a long journey by bus.",
-          "vi": "Đó là một chuyến đi dài bằng xe buýt."
+          "en": "It's a long journey by bus; it takes twelve hours to reach the city.",
+          "vi": "Đó là một chuyến đi dài bằng xe buýt; phải mất mười hai giờ mới đến thành phố."
         },
         {
           "en": "We haven't seen each other for a long time.",
