@@ -578,9 +578,9 @@
         }
       ],
       "distractors": [
-        "want",
-        "like",
-        "have"
+        "borrow",
+        "forget",
+        "drive"
       ],
       "status": "draft",
       "icon": "🧩",
