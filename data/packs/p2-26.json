@@ -49,8 +49,8 @@
       },
       "examples": [
         {
-          "en": "My grandmother lives near the sea.",
-          "vi": "Bà tôi sống gần biển."
+          "en": "My grandmother, my mother's mother, lives near the sea.",
+          "vi": "Bà ngoại của tôi, mẹ của mẹ tôi, sống gần biển."
         },
         {
           "en": "I call my grandmother every Sunday.",
@@ -59,8 +59,8 @@
       ],
       "distractors": [
         "grandfather",
-        "grandparent",
-        "aunt"
+        "aunt",
+        "cousin"
       ],
       "status": "draft",
       "icon": "📘",
