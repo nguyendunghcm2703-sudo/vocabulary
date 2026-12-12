@@ -809,8 +809,8 @@
       },
       "examples": [
         {
-          "en": "I've just finished my homework.",
-          "vi": "Tôi vừa mới làm xong bài tập."
+          "en": "I've just finished my homework, only a few seconds ago.",
+          "vi": "Tôi vừa mới làm xong bài tập, chỉ cách đây vài giây."
         },
         {
           "en": "It's just a small problem.",
@@ -818,9 +818,9 @@
         }
       ],
       "distractors": [
-        "already",
         "never",
-        "quite"
+        "quite",
+        "yesterday"
       ],
       "status": "draft",
       "icon": "📘",
