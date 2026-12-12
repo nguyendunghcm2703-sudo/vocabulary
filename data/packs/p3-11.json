@@ -821,8 +821,8 @@
       },
       "examples": [
         {
-          "en": "The lesson includes audio and pictures.",
-          "vi": "Bài học có âm thanh và hình ảnh."
+          "en": "The lesson includes audio recordings and pictures, but no video.",
+          "vi": "Bài học có các bản ghi âm và hình ảnh, nhưng không có video."
         },
         {
           "en": "Please check the audio before you start.",
