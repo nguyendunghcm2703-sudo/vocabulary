@@ -222,9 +222,9 @@
         }
       ],
       "distractors": [
-        "become",
-        "disappear",
-        "arrive"
+        "shout",
+        "travel",
+        "borrow"
       ],
       "status": "draft",
       "icon": "📘",
@@ -751,8 +751,8 @@
       ],
       "distractors": [
         "graduate",
-        "resign",
-        "volunteer"
+        "volunteer",
+        "relocate"
       ],
       "status": "draft",
       "icon": "📘",
