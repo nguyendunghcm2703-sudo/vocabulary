@@ -609,8 +609,8 @@
       },
       "examples": [
         {
-          "en": "We're planning a trip to Da Nang.",
-          "vi": "Chúng tôi đang lên kế hoạch cho chuyến đi Đà Nẵng."
+          "en": "We're planning a trip to Da Nang, including the travel arrangements and places to visit.",
+          "vi": "Chúng tôi đang lên kế hoạch cho chuyến đi Đà Nẵng, bao gồm việc di chuyển và những nơi sẽ ghé thăm."
         },
         {
           "en": "The school trip was great fun.",
@@ -620,7 +620,7 @@
       "distractors": [
         "lesson",
         "meeting",
-        "holiday"
+        "problem"
       ],
       "status": "draft",
       "icon": "📘",
