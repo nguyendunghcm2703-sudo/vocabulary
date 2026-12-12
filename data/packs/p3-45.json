@@ -136,9 +136,9 @@
         }
       ],
       "distractors": [
-        "reasoning",
-        "reflection",
-        "thought"
+        "problem",
+        "solution",
+        "question"
       ],
       "dot": 3,
       "pack": "p3-45",
@@ -176,9 +176,9 @@
         }
       ],
       "distractors": [
-        "idea",
-        "opinion",
-        "belief"
+        "smile",
+        "memory",
+        "moment"
       ],
       "dot": 3,
       "pack": "p3-45",
@@ -348,9 +348,9 @@
         }
       ],
       "distractors": [
-        "advice",
-        "suggestion",
-        "hint"
+        "vocabulary",
+        "lesson",
+        "dictionary"
       ],
       "dot": 3,
       "pack": "p3-45",
@@ -388,9 +388,9 @@
         }
       ],
       "distractors": [
-        "instrument",
-        "device",
-        "equipment"
+        "chair",
+        "screw",
+        "workshop"
       ],
       "dot": 3,
       "pack": "p3-45",
@@ -520,9 +520,9 @@
         }
       ],
       "distractors": [
-        "trip",
-        "excursion",
-        "visit"
+        "guide",
+        "museum",
+        "visitor"
       ],
       "dot": 3,
       "pack": "p3-45",
@@ -680,9 +680,9 @@
         }
       ],
       "distractors": [
-        "skyscraper",
-        "structure",
-        "building"
+        "clock",
+        "bell",
+        "square"
       ],
       "dot": 3,
       "pack": "p3-45",
@@ -768,9 +768,9 @@
         }
       ],
       "distractors": [
-        "path",
-        "course",
-        "railway"
+        "mountain",
+        "walker",
+        "signpost"
       ],
       "dot": 3,
       "pack": "p3-45",
