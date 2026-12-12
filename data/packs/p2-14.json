@@ -209,8 +209,8 @@
       },
       "examples": [
         {
-          "en": "The lesson begins at nine.",
-          "vi": "Buổi học bắt đầu lúc chín giờ."
+          "en": "The lesson begins at nine and ends at ten.",
+          "vi": "Buổi học bắt đầu lúc chín giờ và kết thúc lúc mười giờ."
         },
         {
           "en": "Let's begin with an easy question.",
@@ -529,8 +529,8 @@
       },
       "examples": [
         {
-          "en": "That restaurant is too expensive for me.",
-          "vi": "Nhà hàng đó quá đắt đối với tôi."
+          "en": "That restaurant is too expensive for me; one meal costs more than I can afford.",
+          "vi": "Nhà hàng đó quá đắt đối với tôi; một bữa ăn có giá vượt quá khả năng chi trả của tôi."
         },
         {
           "en": "This phone is more expensive than that one.",
@@ -569,8 +569,8 @@
       },
       "examples": [
         {
-          "en": "She is a famous singer.",
-          "vi": "Cô ấy là một ca sĩ nổi tiếng."
+          "en": "She is a famous singer; millions of people know her songs.",
+          "vi": "Cô ấy là một ca sĩ nổi tiếng; hàng triệu người biết đến các bài hát của cô ấy."
         },
         {
           "en": "This city is famous for its beaches.",
@@ -609,8 +609,8 @@
       },
       "examples": [
         {
-          "en": "Football is my favourite sport.",
-          "vi": "Bóng đá là môn thể thao tôi yêu thích nhất."
+          "en": "Football is my favourite sport; I enjoy it more than any other sport.",
+          "vi": "Bóng đá là môn thể thao yêu thích nhất của tôi; tôi thích nó hơn bất kỳ môn nào khác."
         },
         {
           "en": "What's your favourite food?",
@@ -649,8 +649,8 @@
       },
       "examples": [
         {
-          "en": "I enjoy learning about history.",
-          "vi": "Tôi thích tìm hiểu về lịch sử."
+          "en": "I enjoy learning about history, especially events and people from the past.",
+          "vi": "Tôi thích tìm hiểu lịch sử, đặc biệt là những sự kiện và con người trong quá khứ."
         },
         {
           "en": "The museum tells the history of the city.",
@@ -809,8 +809,8 @@
       },
       "examples": [
         {
-          "en": "I often study at the library.",
-          "vi": "Tôi thường học ở thư viện."
+          "en": "I often study at the library, where I can borrow books to take home.",
+          "vi": "Tôi thường học ở thư viện, nơi tôi có thể mượn sách mang về nhà."
         },
         {
           "en": "You can borrow books from this library.",
