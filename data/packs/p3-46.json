@@ -56,9 +56,9 @@
         }
       ],
       "distractors": [
-        "coach",
-        "instructor",
-        "teacher"
+        "equipment",
+        "athlete",
+        "session"
       ],
       "dot": 3,
       "pack": "p3-46",
@@ -96,9 +96,9 @@
         }
       ],
       "distractors": [
-        "practice",
-        "instruction",
-        "education"
+        "staff",
+        "workplace",
+        "certificate"
       ],
       "dot": 3,
       "pack": "p3-46",
@@ -140,9 +140,9 @@
         }
       ],
       "distractors": [
-        "transportation",
-        "travel",
-        "transit"
+        "bus",
+        "station",
+        "traffic"
       ],
       "dot": 3,
       "pack": "p3-46",
@@ -180,9 +180,9 @@
         }
       ],
       "distractors": [
-        "tourist",
-        "passenger",
-        "visitor"
+        "passport",
+        "luggage",
+        "direction"
       ],
       "dot": 3,
       "pack": "p3-46",
@@ -432,9 +432,9 @@
         }
       ],
       "distractors": [
-        "comprehension",
-        "awareness",
-        "knowledge"
+        "topic",
+        "lesson",
+        "question"
       ],
       "dot": 3,
       "pack": "p3-46",
@@ -592,9 +592,9 @@
         }
       ],
       "distractors": [
-        "section",
-        "module",
-        "part"
+        "metre",
+        "length",
+        "measurement"
       ],
       "dot": 3,
       "pack": "p3-46",
@@ -756,9 +756,9 @@
         }
       ],
       "distractors": [
-        "customer",
-        "member",
-        "visitor"
+        "password",
+        "account",
+        "login"
       ],
       "dot": 3,
       "pack": "p3-46",
