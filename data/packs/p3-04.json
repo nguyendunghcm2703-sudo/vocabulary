@@ -35,8 +35,8 @@
       },
       "examples": [
         {
-          "en": "I wash my clothes on Sunday.",
-          "vi": "Tôi giặt quần áo vào Chủ nhật."
+          "en": "I wash my clothes on Sunday, putting my shirts, trousers and socks in the washing machine.",
+          "vi": "Tôi giặt quần áo vào Chủ nhật, cho áo sơ mi, quần dài và tất vào máy giặt."
         },
         {
           "en": "She has a lot of clothes.",
@@ -44,9 +44,9 @@
         }
       ],
       "distractors": [
-        "shirt",
-        "coat",
-        "trousers"
+        "furniture",
+        "food",
+        "equipment"
       ],
       "status": "draft",
       "icon": "👚",
