@@ -129,8 +129,8 @@
       },
       "examples": [
         {
-          "en": "The child began to beg for another story.",
-          "vi": "Đứa trẻ bắt đầu nài nỉ được nghe thêm một câu chuyện."
+          "en": "The child began to beg for another story, asking politely again and again.",
+          "vi": "Đứa trẻ bắt đầu nài nỉ xin nghe thêm một câu chuyện, nhẹ nhàng hỏi đi hỏi lại."
         },
         {
           "en": "I had to beg them to give me one more day.",
@@ -140,7 +140,7 @@
       "distractors": [
         "offer",
         "refuse",
-        "demand"
+        "complain"
       ],
       "status": "draft",
       "icon": "📘",
