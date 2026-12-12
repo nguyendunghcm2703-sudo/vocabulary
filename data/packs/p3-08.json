@@ -45,9 +45,9 @@
         }
       ],
       "distractors": [
-        "pencil",
-        "window",
-        "teacher"
+        "sand",
+        "wave",
+        "holiday"
       ],
       "status": "draft",
       "icon": "🏖️",
@@ -85,9 +85,9 @@
         }
       ],
       "distractors": [
-        "chair",
-        "notebook",
-        "orange"
+        "wave",
+        "salt",
+        "boat"
       ],
       "status": "draft",
       "icon": "🌊",
@@ -125,9 +125,9 @@
         }
       ],
       "distractors": [
-        "kitchen",
-        "brother",
-        "camera"
+        "lake",
+        "stream",
+        "waterfall"
       ],
       "status": "draft",
       "icon": "🏞️",
@@ -165,9 +165,9 @@
         }
       ],
       "distractors": [
-        "bottle",
-        "ticket",
-        "doctor"
+        "hill",
+        "valley",
+        "forest"
       ],
       "status": "draft",
       "icon": "⛰️",
@@ -205,9 +205,9 @@
         }
       ],
       "distractors": [
-        "spoon",
-        "animal",
-        "weekend"
+        "countryside",
+        "farmland",
+        "population"
       ],
       "status": "draft",
       "icon": "🛖",
@@ -245,9 +245,9 @@
         }
       ],
       "distractors": [
-        "shirt",
-        "sandwich",
-        "keyboard"
+        "shore",
+        "ocean",
+        "boat"
       ],
       "status": "draft",
       "icon": "🏝️",
@@ -289,9 +289,9 @@
         }
       ],
       "distractors": [
-        "pillow",
-        "phone",
-        "airport"
+        "crop",
+        "tractor",
+        "harvest"
       ],
       "status": "draft",
       "icon": "🚜",
