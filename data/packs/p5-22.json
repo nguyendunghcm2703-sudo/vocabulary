@@ -59,8 +59,8 @@
       ],
       "distractors": [
         "polite",
-        "honest",
-        "careful"
+        "careful",
+        "empty"
       ],
       "status": "draft",
       "icon": "📘",
@@ -470,9 +470,9 @@
         }
       ],
       "distractors": [
-        "position",
-        "progress",
-        "quality"
+        "schedule",
+        "budget",
+        "weather"
       ],
       "status": "draft",
       "icon": "📘",
