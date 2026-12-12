@@ -47,9 +47,9 @@
         }
       ],
       "distractors": [
-        "baby",
-        "clock",
-        "water"
+        "bench",
+        "path",
+        "playground"
       ],
       "status": "draft",
       "icon": "🌳",
@@ -87,9 +87,9 @@
         }
       ],
       "distractors": [
-        "chair",
-        "milk",
-        "weekend"
+        "reception",
+        "room",
+        "restaurant"
       ],
       "status": "draft",
       "icon": "🏨",
@@ -127,9 +127,9 @@
         }
       ],
       "distractors": [
-        "apple",
-        "hour",
-        "brother"
+        "account",
+        "cash",
+        "loan"
       ],
       "status": "draft",
       "icon": "🏦",
@@ -167,9 +167,9 @@
         }
       ],
       "distractors": [
-        "classroom",
-        "garden",
-        "bread"
+        "runway",
+        "flight",
+        "passport"
       ],
       "status": "draft",
       "icon": "✈️",
@@ -207,9 +207,9 @@
         }
       ],
       "distractors": [
-        "family",
-        "bottle",
-        "orange"
+        "desk",
+        "meeting",
+        "colleague"
       ],
       "status": "draft",
       "icon": "🏢",
