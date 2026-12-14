@@ -1072,18 +1072,21 @@ window.__dbg={P:()=>P,judge:(t,id)=>judgeAnswer(t,W[id]),S:()=>S,home,learn,rend
 
 if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol)){
   const hadController=!!navigator.serviceWorker.controller;
-  let registration=null,reloaded=false,dismissedUntilResume=false;
+  let registration=null,reloadAfterActivation=false,reloaded=false,dismissedUntilResume=false;
   const removePrompt=()=>{const el=document.getElementById('upd');if(el)el.remove()};
   const showPrompt=()=>{
     if(!registration||!registration.waiting||!navigator.serviceWorker.controller||dismissedUntilResume||document.getElementById('upd'))return;
     const d=document.createElement('section');d.id='upd';d.className='upd';
     d.setAttribute('role','status');d.setAttribute('aria-live','polite');
-    d.innerHTML='<span class="upd-message">'+t('Vocabulary Reflex đã có phiên bản mới.','A new version of Vocabulary Reflex is ready.')+'</span><div class="upd-actions"><button type="button" class="upd-later">'+t('Để sau','Later')+'</button><button type="button" class="upd-now">'+t('Cập nhật ngay','Update now')+'</button></div>';
+    d.innerHTML='<span class="upd-message">'+t('Đã có phiên bản mới','A new version is available.')+'</span><div class="upd-actions"><button type="button" class="upd-now">'+t('Cập nhật ngay','Update now')+'</button><button type="button" class="upd-later">'+t('Để sau','Later')+'</button></div>';
     d.querySelector('.upd-later').addEventListener('click',()=>{dismissedUntilResume=true;removePrompt()});
     d.querySelector('.upd-now').addEventListener('click',()=>{
       const waiting=registration&&registration.waiting;
-      if(waiting){d.querySelector('.upd-now').disabled=true;waiting.postMessage({type:'SKIP_WAITING'})}
-      else{removePrompt();checkForUpdate()}
+      if(waiting){
+        reloadAfterActivation=true;
+        d.querySelector('.upd-now').disabled=true;
+        waiting.postMessage({type:'SKIP_WAITING'});
+      }else{removePrompt();checkForUpdate()}
     });
     document.body.appendChild(d);
   };
@@ -1097,10 +1100,10 @@ if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol)){
     if(registration){if(registration.waiting)showPrompt();checkForUpdate()}
   };
   navigator.serviceWorker.addEventListener('controllerchange',()=>{
-    if(reloaded||!hadController)return;
+    if(!reloadAfterActivation||reloaded||!hadController)return;
     reloaded=true;location.reload();
   });
-  navigator.serviceWorker.register('sw.js').then(reg=>{
+  navigator.serviceWorker.register('/sw.js',{updateViaCache:'none'}).then(reg=>{
     registration=reg;
     if(reg.waiting&&navigator.serviceWorker.controller)showPrompt();
     reg.addEventListener('updatefound',()=>{
@@ -1114,7 +1117,7 @@ if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol)){
     window.addEventListener('focus',resume);
     window.addEventListener('pageshow',resume);
     document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')resume()});
-    window.setInterval(()=>{if(document.visibilityState==='visible'&&!dismissedUntilResume)checkForUpdate()},60*60*1000);
+    window.setInterval(()=>{if(document.visibilityState==='visible')checkForUpdate()},5*60*1000);
   }).catch(()=>{});
 }
 function errScreen(){const e=Store.error;
