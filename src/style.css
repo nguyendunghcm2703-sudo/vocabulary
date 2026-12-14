@@ -275,7 +275,7 @@ body:not(.hasnav) #app{padding-left:max(16px,env(safe-area-inset-left));padding-
 
 /* Compact vocabulary totals on the Today screen. */
 .vocab-stats{
-  display:grid;grid-template-columns:1fr 1fr;gap:0;
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;
   margin:0 0 12px;padding:12px 14px;
   border:1px solid var(--line);border-radius:14px;
   background:var(--card);
@@ -286,9 +286,9 @@ body:not(.hasnav) #app{padding-left:max(16px,env(safe-area-inset-left));padding-
 .vocab-stats span{font:500 13px/1.35 var(--font-sans);color:var(--mut)}
 @media(max-width:380px){
   .vocab-stats{padding:10px 12px;margin-bottom:10px}
-  .vocab-stats>div+div{padding-left:12px}
+  .vocab-stats>div+div{padding-left:8px}
   .vocab-stats b{font-size:22px}
-  .vocab-stats span{font-size:12px}
+  .vocab-stats span{font-size:11.5px}
 }
 
 /* Responsive, bilingual PWA update prompt. */
