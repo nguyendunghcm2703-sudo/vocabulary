@@ -1,7 +1,7 @@
 /* Vocabulary Reflex - nền dữ liệu (schema 2)
    - Lưu tiến độ cục bộ (localStorage), có số phiên bản, sao lưu và chuyển đổi dữ liệu cũ.
    - Mỗi từ có 5 năng lực riêng: rec (nhận diện), lis (nghe), rcl (nhớ lại), use (cách dùng), spd (tốc độ).
-   - Trạng thái từ: new / learning / developing / reflex, chỉ đổi khi có đủ bằng chứng.
+   - Trạng thái từ: new / learning / developing (Confident) / reflex (Fluent), chỉ đổi khi có đủ bằng chứng.
    - Learning events: mỗi lượt trả lời được ghi lại riêng (khoá vocab_events). */
 var Store=(function(){
   'use strict';
@@ -124,14 +124,18 @@ var Store=(function(){
   function hintRate(p){var r=p.rh||[];if(!r.length)return 0;var s=0;r.forEach(function(v){s+=v});return s/r.length}
   function speedOk(p){return samples(p,'spd')>=SPEED_MIN&&acc(p,'spd')>=SPEED_OK}
   function candidate(p){
-    var strong=['rec','lis','rcl','use'].filter(function(k){return samples(p,k)>=3&&acc(p,k)>=TH[k]});
     var ok=function(k){return samples(p,k)>=MIN_N&&acc(p,k)>=TH[k]};
     var reflex=ok('rec')&&ok('rcl')&&ok('use')
       &&(samples(p,'lis')<3||acc(p,'lis')>=TH.lis)   /* nghe chỉ bắt buộc khi người học đã luyện nghe */
       &&(p.days||[]).length>=3&&(p.delay||0)>=2&&(p.ctx||[]).length>=2
       &&hintRate(p)<=.1&&speedOk(p);
+    /* Confident / Nắm vững: a meaningful milestone before Fluent.
+       Recent accuracy is the measurable guard against frequent unknown/wrong answers. */
+    var recent=p.recent||[],recentAcc=recent.length?recent.filter(function(v){return !!v}).length/recent.length:0;
+    var confident=(p.cc||0)>=5&&(p.days||[]).length>=3&&(p.streak||0)>=2
+      &&(p.ctx||[]).length>=2&&recent.length>=5&&recentAcc>=.6;
     if(reflex)return 'reflex';
-    if(strong.length>=2)return 'developing';
+    if(confident)return 'developing';
     return 'learning';
   }
   function updStatus(p){
