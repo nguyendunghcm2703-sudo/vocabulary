@@ -44,7 +44,7 @@ function getCommit() {
 const commit = getCommit().slice(0, 7);
 const stamp = vn.toISOString().slice(0, 16).replace('T', ' ');
 const APP_VERSION = commit + ' · ' + stamp;
-const BUILD_ID = commit + '-' + now.getTime().toString(36);
+const BUILD_ID = commit + '-' + now.getTime().toString(36) + '-' + require('crypto').randomBytes(4).toString('hex');
 
 const OBF = {
   compact: true,
