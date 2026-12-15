@@ -670,5 +670,11 @@
   "euro": "💶",
   "scientist": "🧑‍🔬",
   "student": "🧑‍🎓",
-  "sweater": "🧶"
+  "sweater": "🧶",
+  "river": "svg:river",
+  "belt": "svg:belt",
+  "board": "svg:board",
+  "brush": "svg:brush",
+  "camp": "svg:camp",
+  "carpet": "svg:carpet"
 }
