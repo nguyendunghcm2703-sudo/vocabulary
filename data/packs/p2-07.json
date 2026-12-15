@@ -50,7 +50,7 @@
         "hand"
       ],
       "status": "draft",
-      "icon": "🗣️",
+      "icon": null,
       "normalized_word": "head",
       "topics": [
         "p2-07"
@@ -290,7 +290,7 @@
         "door"
       ],
       "status": "draft",
-      "icon": "💇",
+      "icon": null,
       "normalized_word": "hair",
       "topics": [
         "p2-07"
