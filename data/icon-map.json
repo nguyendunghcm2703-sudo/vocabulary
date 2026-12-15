@@ -534,5 +534,20 @@
   "writer": "✍️",
   "writing": "✍️",
   "thanks": "🙏",
-  "teacher": "🧑‍🏫"
+  "teacher": "🧑‍🏫",
+  "curtain": "svg:curtain",
+  "shelf": "svg:shelf",
+  "soil": "svg:soil",
+  "signal": "svg:signal",
+  "slice": "svg:slice",
+  "pipe": "svg:pipe",
+  "component": "svg:component",
+  "crop": "svg:crop",
+  "curve": "svg:curve",
+  "bush": "svg:bush",
+  "diagram": "svg:diagram",
+  "dirt": "svg:dirt",
+  "destination": "svg:destination",
+  "soil-layer": "svg:soil-layer",
+  "equipment": "svg:equipment"
 }
