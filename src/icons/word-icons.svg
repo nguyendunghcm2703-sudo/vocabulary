@@ -4,4 +4,12 @@
 <path fill="#75452D" d="M6 12h3v16H6zm17 0h3v16h-3z"/>
 <path fill="#C58A58" d="M4 6h24v3H4z"/>
 </symbol>
+<symbol id="head" viewBox="0 0 32 32"><circle cx="16" cy="10" r="6" fill="#E9B98F"/><path d="M5 29c1-7 4-11 11-11s10 4 11 11" fill="#6B8FB8"/></symbol>
+<symbol id="hair" viewBox="0 0 32 32"><path d="M7 16C5 6 10 2 16 2s11 4 9 14l-4-4-3 5-4-6-4 6-2-4z" fill="#59402F"/></symbol>
+<symbol id="room" viewBox="0 0 32 32"><path d="M3 28V7l13-5 13 5v21" fill="#E8EDF2" stroke="#66788A" stroke-width="2"/><path d="M12 28V16h8v12" fill="#B7C8D8" stroke="#66788A" stroke-width="2"/></symbol>
+<symbol id="floor" viewBox="0 0 32 32"><path d="M3 7h26v21H3z" fill="#C58A58"/><path d="M3 14h26M3 21h26M12 7v7m9 0v7m-9 0v7" stroke="#8A5737" stroke-width="1.5"/></symbol>
+<symbol id="bottle" viewBox="0 0 32 32"><path d="M12 3h8v5l3 3v17H9V11l3-3z" fill="#8BC7E8" stroke="#397A9E" stroke-width="2"/><path d="M12 14h8" stroke="#fff" stroke-width="2"/></symbol>
+<symbol id="hungry" viewBox="0 0 32 32"><path d="M16 3C9 3 6 9 6 16s4 13 10 13 10-6 10-13S23 3 16 3z" fill="#F2C078" stroke="#B67A38" stroke-width="2"/><path d="M11 14h10m-9 7q4 4 8 0" fill="none" stroke="#8D5634" stroke-width="2"/></symbol>
+<symbol id="restaurant" viewBox="0 0 32 32"><path d="M4 28V10h24v18" fill="#E7A36F" stroke="#9A5D37" stroke-width="2"/><path d="M2 10h28L16 3z" fill="#C96F50"/><path d="M12 28V17h8v11" fill="#fff" stroke="#9A5D37" stroke-width="1.5"/></symbol>
+<symbol id="year" viewBox="0 0 32 32"><rect x="4" y="5" width="24" height="23" rx="3" fill="#E7EEF8" stroke="#55749A" stroke-width="2"/><path d="M4 11h24M10 3v5m12-5v5" stroke="#55749A" stroke-width="2"/><path d="M9 17h3m4 0h3m-10 5h3m4 0h3" stroke="#55749A" stroke-width="2"/></symbol>
 </svg>
