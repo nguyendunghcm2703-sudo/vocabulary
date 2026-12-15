@@ -466,5 +466,18 @@
   "rock": "🪨",
   "second": "⏱️",
   "yard": "🏡",
-  "poison": "☠️"
+  "poison": "☠️",
+  "energy": "⚡",
+  "engine": "⚙️",
+  "factory": "🏭",
+  "farming": "🚜",
+  "field": "🌾",
+  "finger": "☝️",
+  "flying": "✈️",
+  "furniture": "🛋️",
+  "government": "🏛️",
+  "ground": "🌍",
+  "insect": "🐛",
+  "kid": "🧒",
+  "lab": "🧪"
 }
