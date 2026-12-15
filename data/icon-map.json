@@ -663,5 +663,9 @@
   "skin": "svg:skin",
   "stomach": "svg:stomach",
   "towel": "svg:towel",
-  "uniform": "svg:uniform"
+  "uniform": "svg:uniform",
+  "farmer": "🧑‍🌾",
+  "nurse": "🧑‍⚕️",
+  "post": "📮",
+  "euro": "💶"
 }
