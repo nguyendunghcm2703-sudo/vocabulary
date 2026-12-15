@@ -54,7 +54,7 @@
         "hour"
       ],
       "status": "draft",
-      "icon": "🤵",
+      "icon": null,
       "normalized_word": "husband",
       "topics": [
         "p2-06"
@@ -94,7 +94,7 @@
         "hair"
       ],
       "status": "draft",
-      "icon": "👰",
+      "icon": null,
       "normalized_word": "wife",
       "topics": [
         "p2-06"
