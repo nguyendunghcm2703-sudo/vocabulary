@@ -115,8 +115,10 @@ var Store=(function(){
   }
 
   /* ---------- tiến độ từng từ ---------- */
+  /* Lần ôn đầu: sáng hôm sau (6 giờ), để người học không bị thúc ngay sau khi vừa học */
+  function nextMorning(now){var d=new Date(now);d.setDate(d.getDate()+1);d.setHours(6,0,0,0);return d.getTime()}
   function newProgress(now){
-    return Sched.init({ms:[],streak:0,wrong:0,seen:1,sk:{},cc:0,ic:0,hc:0,created:now,u:now,status:'learning',days:[],ctx:[],delay:0,recent:[],rh:[]},now);
+    return Sched.init({ms:[],streak:0,wrong:0,seen:1,sk:{},cc:0,ic:0,hc:0,created:now,u:now,due:nextMorning(now),status:'learning',days:[],ctx:[],delay:0,recent:[],rh:[]},now);
   }
   function sk(p,k){p.sk=p.sk||{};return p.sk[k]||(p.sk[k]={a:0,c:0,h:0,r:[]})}
   function samples(p,k){var x=p.sk&&p.sk[k];return x&&x.r?x.r.length:0}

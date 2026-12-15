@@ -103,7 +103,7 @@ const nm=k=>NAMEV[k][EN()?1:0];
 function st(id){const p=S.learned[id];if(!p)return 'new';const n=p.ms.length;if(n<3)return 'learning';const m=med(p.ms.slice(-5));if(m<2000&&p.streak>=3)return 'instant';if(m<4000)return 'ok';return 'slow'}
 function learnedIds(){return DATA.words.filter(w=>S.learned[w.id]).map(w=>w.id)}
 function isDue(id){const p=S.learned[id];return !!p&&(p.due==null||p.due<=Date.now())}
-function dueIds(){return learnedIds().filter(i=>isDue(i)||status(i)==='review')}
+function dueIds(){return learnedIds().filter(isDue)}
 function dueCount(){return dueIds().length}
 function nextDueText(){
   const ids=learnedIds().filter(i=>!isDue(i));if(!ids.length)return '';
@@ -394,7 +394,15 @@ function renderTab(tab){
   app.innerHTML='<!--tab-->'+h;
 }
 function home(){renderTab(S.tab||'home')}
+const goalDone=()=>((S.log[dkey()]||{}).nw||0)>=S.newGoal;
+function goalCard(np){
+  const n=S.newGoal;
+  return `<div class="big learnc"><div class="ser" style="font-size:23px;font-weight:700;line-height:1.2">${t('Hôm nay bạn đã học đủ '+n+' từ mới','You reached today’s goal of '+n+' new words')}</div>
+  <div style="font-size:14.5px;margin:8px 0 2px">${t('Ôn tập hoặc học thêm tùy bạn.','Review, or keep learning if you like.')}</div>
+  <div class="row" style="gap:10px;margin-top:10px"><button class="btn w sp" data-a="tab" data-v="review">${t('Ôn tập','Review')}</button>${np?`<button class="btn w sp" data-a="learn" data-v="${np.id}">${t('Học thêm','Keep learning')}</button>`:''}</div></div>`;
+}
 function learnCard(np){
+  if(np&&goalDone())return goalCard(np);
   if(np)return `<div class="big learnc"><div class="row"><div class="emo sm">${!S.emo?'':np.theme.e}</div><div class="sp"><div class="lbl" style="color:#d9efe3">${t('Bài học đề xuất','Suggested lesson')}</div>
   <div class="ser" style="font-size:25px;font-weight:700;line-height:1.15;margin-top:3px">${esc(pt(np))}</div></div></div>
   <div style="font-size:14.5px;margin:8px 0 2px">${np.words.filter(i=>!S.learned[i]).length}${t(' từ mới: ',' new words: ')}${np.words.slice(0,6).map(i=>esc(W[i].word)).join(', ')}…</div>
@@ -424,7 +432,7 @@ function homeBody(){
   <!--cols-->${ring()}
   <div class="two" style="margin-top:12px">
     <div class="card"><div class="lbl">${t('Luyện kỹ năng','Practice skills')}</div><div class="ser big2">${li.length?t('Sẵn sàng','Ready'): '–'}</div><div class="note">${t('Biến từ đã học thành khả năng sử dụng','Turn learned words into usable skills')}</div><button class="btn g" data-a="tab" data-v="practice" style="padding-left:0">${t('Mở luyện','Open')} →</button></div>
-    <div class="card"><div class="lbl">${t('Ôn tập','Review')}</div><div class="ser big2">${due}</div><div class="note">${t('từ cần ôn','words to review')}</div><button class="btn g" data-a="tab" data-v="review" style="padding-left:0">${t('Mở ôn tập','Open')} →</button></div>
+    <div class="card"><div class="lbl">${t('Ôn tập','Review')}</div><div class="ser big2">${due}</div><div class="note">${t('từ sẵn sàng để ôn','words ready to review')}</div><button class="btn g" data-a="tab" data-v="review" style="padding-left:0">${t('Mở ôn tập','Open')} →</button></div>
   </div>
   ${placementChip()}
 `;
@@ -459,17 +467,18 @@ function packCard(p,sug){
   <span class="dots">${p.words.map(i=>`<i style="background:${COL[st(i)]}"></i>`).join('')}</span></button>`;
 }
 function learnBody(){
-  const modes=[['level',t('Theo cấp độ','By level')],['freq',t('Theo tần suất','By frequency')],['priority',t('Theo ưu tiên','By priority')],['progress',t('Theo tiến độ','By progress')]];
+  if(S.study==='freq'&&!HAS_FREQ){S.study='level';save()}
+  const modes=[['level',t('Theo cấp độ','By level')],...(HAS_FREQ?[['freq',t('Theo tần suất','By frequency')]]:[]),['priority',t('Theo ưu tiên','By priority')],['progress',t('Theo tiến độ','By progress')]];
   const desc={level:t('Đi lần lượt A1 → A2 → B1 → B2.','Go through A1 → A2 → B1 → B2 in order.'),freq:t('Các từ được sắp xếp theo thứ tự học đề xuất.','Words are arranged in a suggested learning order.'),priority:t('Gói có từ yếu trước, rồi gói có từ mới, theo thứ tự đợt.','Packs with weak words first, then packs with new words.'),progress:t('Gói có nhiều từ cần ôn hoặc đang học nhất lên đầu.','Packs with the most words to review or still learning come first.')};
   const np=nextPack(),li=learnedIds(),tot=DATA.words.length,due=dueCount(),ps=packList();
   const stc={};li.forEach(i=>{const q=stat(i);stc[q]=(stc[q]||0)+1});
   const dn=(S.log[dkey()]||{}).nw||0,G=S.newGoal;
-  const today=np?`<div class="big learnc"><div class="lbl" style="color:#d9efe3">${t('Hôm nay nên học','Suggested for today')}</div>
+  const today=np&&goalDone()?goalCard(np):np?`<div class="big learnc"><div class="lbl" style="color:#d9efe3">${t('Hôm nay nên học','Suggested for today')}</div>
   <div class="ser" style="font-size:25px;font-weight:700;line-height:1.15;margin-top:4px">${esc(pt(np))}</div>
   <div style="font-size:14.5px;margin:8px 0 2px">${np.words.filter(i=>!S.learned[i]).length}${t(' từ mới: ',' new words: ')}${np.words.slice(0,5).map(i=>esc(W[i].word)).join(', ')}…</div>
   <div class="row" style="margin-top:10px;font-size:13.5px"><span>${t('Từ mới hôm nay','New today')}: ${dn}/${G}</span></div><div class="bar" style="margin-top:6px;background:rgba(255,255,255,.28)"><div style="width:${Math.min(100,dn/G*100)}%;background:#fff"></div></div>
   <button class="btn w" data-a="learn" data-v="${np.id}" style="width:100%;margin-top:12px">${t('Học bài này','Start this lesson')}</button>
-  ${due?`<button class="btn g" data-a="tab" data-v="review" style="width:100%;margin-top:4px;color:#fff">${t('Có '+due+' thẻ cần ôn ›','You have '+due+' cards to review ›')}</button>`:''}</div>`
+  ${due?`<button class="btn g" data-a="tab" data-v="review" style="width:100%;margin-top:4px;color:#fff">${t('Có '+due+' thẻ sẵn sàng để ôn ›',due+(due===1?' card is':' cards are')+' ready to review ›')}</button>`:''}</div>`
   :`<div class="card"><b>${t('Bạn đã học hết các gói hiện có.','You have learned every available pack.')}</b><div class="note">${t('Hãy tiếp tục ôn tập để củng cố những từ đã học.','Keep reviewing to strengthen the words you have learned.')}</div></div>`;
   const prog=`<div class="card"><div class="ser" style="font-size:19px;font-weight:700">${t('Bạn đang học đến đâu','Where you are')}</div>
   <div class="row" style="margin-top:10px"><div class="bar sp"><div style="width:${li.length/tot*100}%"></div></div><b class="note">${li.length}/${tot}</b></div>
@@ -496,6 +505,8 @@ const AI={
   build:'<path d="M4 5h7v7H4zM13 12h7v7h-7zM13 5h7v4h-7z"/>'
 };
 const aico=k=>`<span class="aic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${AI[k]}</svg></span>`;
+const GAP_OK=DATA.words.some(w=>(w.examples||[]).some(e=>e.gapApproved===true));
+const HAS_FREQ=DATA.words.some(w=>w.frequency!=null||(w.freq&&w.freq!=='unknown'));
 const PGROUPS=[[['Nhận diện','Recognition'],['rec','lis']],[['Nhớ lại','Recall'],['mean','recall']],[['Sử dụng','Usage'],['ctx','gap','build']]];
 function actCard(a){
   return `<button class="acard" data-a="pstart" data-k="practice" data-v="${a}">${aico(a)}<span class="atx"><b>${actn(a)}</b><span class="note">${ACTS[a].d[EN()?1:0]}${a==='lis'&&S.audio===false?' · '+t('đang tắt âm thanh','audio is off'):''}</span></span></button>`;
@@ -511,18 +522,18 @@ function practiceBody(){
   <div class="note" style="font-size:14.5px">${t('Bài luyện cá nhân hoá theo kỹ năng còn yếu của bạn.','Personalized practice based on your weaker skills.')}</div>
   <div class="note" style="margin-top:4px"><span class="chp">${t('Nên cải thiện','Focus')}: ${skn(rec.k)}</span> ${rec.why}</div></div>
   <button class="btn p fstart" data-a="pstart" data-k="practice" data-v="mix">${t('Bắt đầu','Start')}</button></div>
-  ${PGROUPS.map(g=>`<section class="agroup" aria-label="${g[0][EN()?1:0]}"><h2 class="lbl">${g[0][EN()?1:0]}</h2><div class="agrid">${g[1].map(actCard).join('')}</div></section>`).join('')}
+  ${PGROUPS.map(g=>`<section class="agroup" aria-label="${g[0][EN()?1:0]}"><h2 class="lbl">${g[0][EN()?1:0]}</h2><div class="agrid">${g[1].filter(x=>x!=='gap'||GAP_OK).map(actCard).join('')}</div></section>`).join('')}
   <section class="agroup"><h2 class="lbl">${t('Nhịp: luyện phản xạ có giờ','Reflex: timed practice')}</h2>
   <div class="card"><p class="note" style="margin:0">${t('Đúng và nhanh. Thời gian chỉ là bằng chứng về độ quen, không bị phạt.','Right and fast. Time is only evidence of fluency, never a penalty.')}</p>
   <div class="times">${[1,3,5].map(m=>`<button class="btn" data-a="nhip" data-v="${m}" ${n>=4?'':'disabled'}>${m}<small>${t('phút','min')}</small></button>`).join('')}</div>
   ${n<4?`<p class="note">${t('Học ít nhất 4 từ để mở Nhịp.','Learn at least 4 words to unlock Reflex.')}</p>`:''}</div></section></div>`;
 }
 function reviewBody(){
-  const li=learnedIds(),due=li.filter(i=>isDue(i)||status(i)==='review');
+  const li=learnedIds(),due=li.filter(isDue);
   const weak=li.filter(i=>status(i)==='review').slice(0,6);
   return `
   <div class="top"><div class="ser sp" style="font-size:26px;font-weight:700">${pageTitle('Ôn tập','Review')}</div></div>
-  <!--cols--><div class="big"><div class="ser" style="font-size:32px;font-weight:700">${due.length}</div><div style="font-size:15px">${due.length?t('từ cần ôn','words to review'):t('Không có thẻ nào cần ôn.','Nothing to review right now.')} ${due.length?'':nextDueText()}</div>
+  <!--cols--><div class="big"><div class="ser" style="font-size:32px;font-weight:700">${due.length}</div><div style="font-size:15px">${due.length?t('từ sẵn sàng để ôn. Làm lúc nào cũng được.','words ready to review. Whenever suits you.'):t('Chưa có từ nào đến lúc ôn.','Nothing is ready to review yet.')} ${due.length?'':nextDueText()}</div>
   <button class="btn w" data-a="pstart" data-k="review" data-v="mix" ${due.length?'':'disabled'} style="width:100%;margin-top:12px">${t('Bắt đầu ôn','Start review')}</button></div>
   <p class="note" style="margin:8px 0 0">${t('Ôn tập dùng tiếng Anh trước. Gợi ý tiếng Việt hiện khi bạn bấm. Một lần đúng chưa đủ để coi là thành thạo.','Review is English-first. Vietnamese hints appear when you ask. One correct answer is never enough to count as fluent.')}</p>
   <div class="card" style="margin-top:12px"><div class="lbl">${t('Ưu tiên ôn','Review priority')}</div>
@@ -718,7 +729,7 @@ function actFor(id,act){
   if(act!=='mix')return act;
   const rec=recommend();
   let sk=Math.random()<.5?rec.k:SK.filter(k=>k!=='lis'||S.audio===true)[Math.random()*(S.audio===true?4:3)|0];
-  const list=ACT_OF[sk];return list[Math.random()*list.length|0];
+  const list=ACT_OF[sk].filter(x=>x!=='gap'||GAP_OK);return list[Math.random()*list.length|0];
 }
 function buildP(id,act){
   const w=W[id],d=dws(w),re=wre(w);
@@ -756,7 +767,7 @@ function pStart(kind,act){
     toast(t('Bài nghe cần bật âm thanh.','Listening needs audio turned on.'));return;
   }
   const ids=learnedIds();ids.forEach(i=>Sched.init(S.learned[i],Date.now()));
-  const pool=kind==='review'?ids.filter(i=>isDue(i)||status(i)==='review'):ids;
+  const pool=kind==='review'?ids.filter(isDue):ids;
   if(!pool.length){toast(t('Chưa có từ nào để luyện.','No words to practise yet.'));return}
   const skill=act==='mix'?null:ACTS[act].sk;
   const score=i=>{const p=S.learned[i];if(kind==='review')return (status(i)==='review'?-2:0)+(p.due||0)/1e13;const x=skill&&p.sk&&p.sk[skill];return (x&&x.a?x.c/x.a:0)+Math.random()*.4};
@@ -914,7 +925,7 @@ function pEnd(){
   ${Object.keys(P.bySk).length?`<div class="card"><div class="lbl">${t('Theo kỹ năng','By skill')}</div>${Object.keys(P.bySk).map(k=>`<div class="row" style="margin-top:8px"><span style="width:118px;font-size:14px">${skn(k)}</span><div class="bar sp"><div style="width:${P.bySk[k].c/P.bySk[k].a*100}%"></div></div><b class="note" style="width:46px;text-align:right">${P.bySk[k].c}/${P.bySk[k].a}</b></div>`).join('')}</div>`:''}
   ${worst.length?`<div class="card" style="margin-top:12px"><div class="lbl">${t('Từ cần xem lại','Words to revisit')}</div>${worst.map(i=>`<button class="wrow" data-a="word" data-v="${i}"><b class="ser">${esc(W[i].word)}</b><span class="note">${esc(short(W[i]))}</span></button>`).join('')}</div>`:''}
   <p class="note" style="margin:12px 0 0">${t('Gợi ý tiếp theo: ','Next suggestion: ')}${rec.why}</p>
-  <button class="btn p" data-a="pstart" data-k="${P.kind}" data-v="${P.act}" style="width:100%;margin-top:12px" ${P.kind==='review'&&!dueCount()&&!learnedIds().some(i=>status(i)==='review')?'disabled':''}>${t('Làm tiếp','Go again')}</button>
+  <button class="btn p" data-a="pstart" data-k="${P.kind}" data-v="${P.act}" style="width:100%;margin-top:12px" ${P.kind==='review'&&!dueCount()?'disabled':''}>${t('Làm tiếp','Go again')}</button>
   <button class="btn g" data-a="tab" data-v="${back}" style="width:100%;margin-top:6px">${t('Xong','Done')}</button>`;
   P=null;
 }
