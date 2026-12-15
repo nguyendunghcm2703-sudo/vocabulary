@@ -223,7 +223,7 @@
         "crowded"
       ],
       "status": "draft",
-      "icon": "🌸",
+      "icon": null,
       "normalized_word": "beautiful",
       "topics": [
         "p2-13"
@@ -303,7 +303,7 @@
         "high"
       ],
       "status": "draft",
-      "icon": "🏠",
+      "icon": null,
       "normalized_word": "big",
       "topics": [
         "p2-13"
@@ -543,7 +543,7 @@
         "empty"
       ],
       "status": "draft",
-      "icon": "⏰",
+      "icon": null,
       "normalized_word": "busy",
       "topics": [
         "p2-13"
@@ -783,7 +783,7 @@
         "office"
       ],
       "status": "draft",
-      "icon": "📚",
+      "icon": "🏫",
       "normalized_word": "classroom",
       "topics": [
         "p2-13"
