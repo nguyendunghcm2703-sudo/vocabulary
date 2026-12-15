@@ -5,7 +5,6 @@
 - `data/packs/*.json`: mỗi file là một gói chủ đề, gồm metadata của gói và các bản ghi từ vựng thuộc gói đó.
 - `data/bank.json`: ngân hàng câu hỏi kiểm tra đầu vào, tách riêng khỏi bản ghi từ vựng.
 - `gen-data.js`: ghép manifest và các gói thành `src/data.js`, giữ nguyên giao diện `window.DATA` / `window.BANK` để app không phải đổi cách đọc dữ liệu.
-- `data/a1_trial.json`: bản dữ liệu cũ được giữ tạm trong giai đoạn chuyển đổi; không còn là nguồn đầu vào của generator.
 
 ## Lô dữ liệu hiện tại
 - 137 từ A1, 19 gói chủ đề.
