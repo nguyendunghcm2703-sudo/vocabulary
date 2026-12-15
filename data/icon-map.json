@@ -250,7 +250,7 @@
   "knee": "🦵",
   "knife": "🔪",
   "lake": "🏞️",
-  "lamp": "💡",
+  "lamp": "svg:lamp",
   "laptop": "💻",
   "laughter": "😂",
   "law": "⚖️",
@@ -612,5 +612,14 @@
   "learn": "📚",
   "ball": "svg:ball",
   "animal": "svg:animal",
-  "cafe": "svg:cafe"
+  "cafe": "svg:cafe",
+  "fridge": "svg:fridge",
+  "net": "svg:net",
+  "oil": "svg:oil",
+  "oven": "svg:oven",
+  "instrument": "svg:instrument",
+  "fashion": "svg:fashion",
+  "pack": "svg:pack",
+  "hall": "svg:hall",
+  "gate": "svg:gate"
 }
