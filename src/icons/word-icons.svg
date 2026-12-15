@@ -28,4 +28,17 @@
 <symbol id="banana" viewBox="0 0 32 32"><path d="M5 7q3 18 21 14l2 4Q8 34 2 9z" fill="#F2D15B" stroke="#B99B3F" stroke-width="2"/></symbol>
 <symbol id="orange" viewBox="0 0 32 32"><circle cx="16" cy="17" r="11" fill="#F39A3C"/><path d="M16 6q0-5 5-4" fill="none" stroke="#5D8D4D" stroke-width="2"/></symbol>
 <symbol id="water" viewBox="0 0 32 32"><path d="M16 3C12 10 7 15 7 21a9 9 0 0 0 18 0c0-6-5-11-9-18z" fill="#77C7E8" stroke="#3987AA" stroke-width="2"/></symbol>
+
+<symbol id="bedroom" viewBox="0 0 32 32"><rect x="3" y="15" width="26" height="11" rx="2" fill="#A9C5DB" stroke="#58758C" stroke-width="2"/><path d="M6 15V9h8a4 4 0 0 1 4 4v2M3 26v3m26-3v3" fill="none" stroke="#58758C" stroke-width="2"/></symbol>
+<symbol id="bathroom" viewBox="0 0 32 32"><path d="M5 16h22v4a8 8 0 0 1-8 8h-6a8 8 0 0 1-8-8z" fill="#B9E0EA" stroke="#568A9A" stroke-width="2"/><path d="M10 16V7a4 4 0 0 1 8 0v2m-4-1v4" fill="none" stroke="#568A9A" stroke-width="2"/></symbol>
+<symbol id="kitchen" viewBox="0 0 32 32"><path d="M4 7h24v22H4z" fill="#E7EDF2" stroke="#6D8192" stroke-width="2"/><path d="M4 15h24M9 7v8m14-8v8M11 20h10v9H11z" fill="none" stroke="#6D8192" stroke-width="2"/></symbol>
+<symbol id="wall" viewBox="0 0 32 32"><path d="M3 5h26v24H3z" fill="#D9C9B5" stroke="#8A7660" stroke-width="2"/><path d="M3 13h26M3 21h26M11 5v8m10 0v8m-10 0v8" stroke="#A58E73" stroke-width="1.5"/></symbol>
+<symbol id="garden" viewBox="0 0 32 32"><path d="M4 28h24" stroke="#6A9658" stroke-width="3"/><path d="M16 27V13m0 6q-10 0-9-9 9 0 9 9zm0-5q0-9 9-9 1 9-9 9z" fill="#78B66B" stroke="#4D8747" stroke-width="1.5"/></symbol>
+<symbol id="shoe" viewBox="0 0 32 32"><path d="M4 20q7 0 10-9l5 5q3 4 9 4v7H4z" fill="#6F8DA8" stroke="#3D5C75" stroke-width="2"/><path d="M4 24h24" stroke="#fff" stroke-width="2"/></symbol>
+<symbol id="hat" viewBox="0 0 32 32"><path d="M7 20q0-13 9-13t9 13z" fill="#D6A65D" stroke="#946B34" stroke-width="2"/><path d="M3 20h26v4H3z" fill="#B98242" stroke="#946B34" stroke-width="2"/></symbol>
+<symbol id="park" viewBox="0 0 32 32"><path d="M3 28h26" stroke="#6A9658" stroke-width="2"/><path d="M10 27V15m12 12V15" stroke="#8B633D" stroke-width="3"/><circle cx="10" cy="12" r="7" fill="#78B66B"/><circle cx="22" cy="12" r="7" fill="#65A85C"/></symbol>
+<symbol id="airport" viewBox="0 0 32 32"><path d="M3 18l26-7-2 4-10 4-2 9-3 1-1-8-6 2z" fill="#8CB5D5" stroke="#4D7798" stroke-width="1.5"/></symbol>
+<symbol id="office" viewBox="0 0 32 32"><path d="M5 3h22v26H5z" fill="#B8C9D8" stroke="#607B91" stroke-width="2"/><path d="M10 8h4v4h-4zm8 0h4v4h-4zm-8 8h4v4h-4zm8 0h4v4h-4zm-2 13v-6h4v6" fill="#fff" stroke="#607B91" stroke-width="1"/></symbol>
+<symbol id="farm" viewBox="0 0 32 32"><path d="M3 28h26" stroke="#6D9857" stroke-width="2"/><path d="M6 14l10-8 10 8v14H6z" fill="#D9A36C" stroke="#91633E" stroke-width="2"/><path d="M13 28v-8h6v8" fill="#fff" stroke="#91633E" stroke-width="1.5"/></symbol>
+<symbol id="ankle" viewBox="0 0 32 32"><path d="M12 3v13q0 4-4 6l-4 3q-1 3 3 4h16q4-1 2-5l-7-4q-2-2-2-5V3z" fill="#E7B995" stroke="#A87558" stroke-width="2"/><circle cx="17" cy="18" r="3" fill="#D89C72"/></symbol>
 </svg>
