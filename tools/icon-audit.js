@@ -5,7 +5,7 @@ const manifest=JSON.parse(fs.readFileSync(path.join(dataDir,'manifest.json'),'ut
 const iconMap=JSON.parse(fs.readFileSync(path.join(dataDir,'icon-map.json'),'utf8'));
 const svg=fs.readFileSync(path.join(root,'src/icons/word-icons.svg'),'utf8');
 // Match actual SVG symbol tags (the previous expression accidentally searched for a literal "\\b").
-const symbols=new Set([...svg.matchAll(/<symbol\\b[^>]*\\bid=["']([^"']+)["']/g)].map(m=>m[1]));
+const symbols=new Set([...svg.matchAll(/<symbol[^>]*id=["']([^"']+)["']/g)].map(m=>m[1]));
 const seen=new Set();let total=0,unicode=0,vector=0,missing=0,placeholders=0,errors=[];
 const placeholderIcons=new Set(['📘','📗','🗣️']);
 for(const entry of manifest.packs){
