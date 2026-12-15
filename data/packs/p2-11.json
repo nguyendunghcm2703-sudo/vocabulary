@@ -172,7 +172,7 @@
         "ear"
       ],
       "status": "draft",
-      "icon": "🍼",
+      "icon": null,
       "normalized_word": "bottle",
       "topics": [
         "p2-11"
@@ -372,7 +372,7 @@
         "street"
       ],
       "status": "draft",
-      "icon": "🍔",
+      "icon": "🍽️",
       "normalized_word": "food",
       "topics": [
         "p2-11"
