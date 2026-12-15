@@ -121,7 +121,14 @@ function speak(t,done){
   u.onend=f;u.onerror=f;setTimeout(f,4000);synth.speak(u);
 }
 function toast(m){const e=document.createElement('div');e.className='toast';e.textContent=m;document.body.appendChild(e);setTimeout(()=>e.remove(),2600)}
-function nextPack(){const pf=S.pref&&S.pref!=='A1'?S.pref:null;const open=DATA.packs.filter(p=>p.words.some(i=>!S.learned[i]));return (pf&&open.find(p=>p.words.some(i=>W[i].level===pf&&!S.learned[i])))||open[0]}
+const CEFR=['A1','A2','B1','B2'];
+function packLevel(p){const c={};p.words.forEach(i=>c[W[i].level]=(c[W[i].level]||0)+1);return Object.keys(c).sort((a,b)=>c[b]-c[a])[0]}
+function nextPack(){
+  const open=DATA.packs.filter(p=>p.words.some(i=>!S.learned[i]));
+  const at=Math.max(0,CEFR.indexOf(S.pref||'A1'));
+  for(const lv of [...CEFR.slice(at),...CEFR.slice(0,at).reverse()]){const p=open.find(x=>packLevel(x)===lv);if(p)return p}
+  return open[0];
+}
 const LV=['A1','A1','A2','A2','B1','B1','B2','B2'];
 const BIN=[451,451,401,400,350,350,301,300];
 function placementChip(){
@@ -349,7 +356,7 @@ function togglePrio(id){
 function learnWords(ids){
   closeWord();
   const pk=DATA.packs.find(p=>p.words.includes(ids[0]))||DATA.packs[0];
-  L={p:{id:'_sel',dot:0,title_vi:ids.length>1?'Từ ưu tiên':'Từ bạn chọn',title_en:ids.length>1?'Priority words':'Your word',theme:pk.theme,words:ids.slice()},i:0,got:[]};
+  L={p:{id:'_sel',dot:0,title_vi:ids.length>1?'Từ ưu tiên':'Từ bạn chọn',title_en:ids.length>1?'Priority words':'Your word',theme:pk.theme,words:ids.slice()},i:0,got:[],fresh:true,n:0,k:0};
   learnStep();
 }
 function pStartIds(ids){
@@ -394,13 +401,22 @@ function learnCard(np){
   <button class="btn w" data-a="learn" data-v="${np.id}" style="width:100%;margin-top:10px">${t('Học gói này','Learn this pack')}</button></div>`;
   return `<div class="card"><b>${t('Bạn đã học hết các gói hiện có.','You have learned every available pack.')}</b><div class="note">${t('Hãy tiếp tục ôn tập để củng cố những từ đã học.','Keep reviewing to strengthen the words you have learned.')}</div></div>`;
 }
+const REVIEW_SIZE=15;
+function backlogCard(due){
+  if(due<=REVIEW_SIZE)return '';
+  const rest=due-REVIEW_SIZE;
+  return `<div class="big" style="margin-bottom:12px"><div class="ser" style="font-size:25px;font-weight:700">${t('Ôn '+REVIEW_SIZE+' từ trước','Review '+REVIEW_SIZE+' words first')}</div>
+  <div style="font-size:14.5px;margin-top:6px">${t('Còn '+rest+' từ khác đang chờ, để lượt sau cũng được.',rest+' more '+(rest===1?'word is':'words are')+' waiting; they can wait for a later round.')}</div>
+  <button class="btn w" data-a="pstart" data-k="review" data-v="mix" style="width:100%;margin-top:10px">${t('Bắt đầu ôn','Start review')}</button></div>`;
+}
 function homeBody(){
   const li=learnedIds(),due=dueCount(),np=nextPack();
   const confident=li.filter(i=>stat(i)==='developing').length;
   const fluent=li.filter(i=>stat(i)==='reflex').length;
   return `
   <div class="top"><div class="sp"><div class="ser" style="font-size:26px;font-weight:700">${pageTitle('Hôm nay','Today')}</div><div class="note" style="margin-top:3px">${t('Hành trình chinh phục 3.000 từ tiếng Anh','Your journey through 3,000 English words')}</div></div></div>
-  <div class="vocab-stats" aria-label="${t('Tiến độ từ vựng','Vocabulary progress')}">
+  ${backlogCard(due)}${learnCard(np)}
+  <div class="vocab-stats" style="margin-top:12px" aria-label="${t('Tiến độ từ vựng','Vocabulary progress')}">
     <div><b>${fmt(li.length)}</b><span>${t('Từ đã học','Words learned')}</span></div>
     <div><b>${fmt(confident)}</b><span>${t('Nắm vững','Confident')}</span></div>
     <div><b>${fmt(fluent)}</b><span>${t('Thành thạo','Fluent')}</span></div>
@@ -410,7 +426,6 @@ function homeBody(){
     <div class="card"><div class="lbl">${t('Luyện kỹ năng','Practice skills')}</div><div class="ser big2">${li.length?t('Sẵn sàng','Ready'): '–'}</div><div class="note">${t('Biến từ đã học thành khả năng sử dụng','Turn learned words into usable skills')}</div><button class="btn g" data-a="tab" data-v="practice" style="padding-left:0">${t('Mở luyện','Open')} →</button></div>
     <div class="card"><div class="lbl">${t('Ôn tập','Review')}</div><div class="ser big2">${due}</div><div class="note">${t('từ cần ôn','words to review')}</div><button class="btn g" data-a="tab" data-v="review" style="padding-left:0">${t('Mở ôn tập','Open')} →</button></div>
   </div>
-  ${learnCard(np)}
   ${placementChip()}
 `;
 }
@@ -518,9 +533,27 @@ function reviewBody(){
 
 /* ---------- learn a pack ---------- */
 let L=null;
+const KNOWN_DAYS=14;
 function learn(pid){
   const p=DATA.packs.find(x=>x.id===pid);
-  L={p,i:0,got:[]};learnStep();
+  const first=p.words.findIndex(id=>!S.learned[id]);
+  /* gói học dở: tiếp tục từ từ chưa học đầu tiên; gói đã xong: xem lại từ đầu */
+  L={p,i:Math.max(0,first),got:[],fresh:first>=0,n:0,k:0};learnStep();
+}
+/* Lưu ngay từng từ để thoát giữa bài không mất tiến độ.
+   "Đã biết": hẹn kiểm tra lại, không tính thành thạo và không tính vào từ mới hôm nay. */
+function commitWord(id,known){
+  if(S.learned[id])return;
+  const now=Date.now(),p=Store.newProgress(now);
+  if(known){p.known=true;p.s=KNOWN_DAYS;p.d=5;p.due=now+KNOWN_DAYS*86400000;L.k++}
+  else{bump(1);L.n++}
+  S.learned[id]=p;save();
+}
+function learnNext(known){
+  commitWord(L.p.words[L.i],known);
+  L.i++;
+  while(L.fresh&&L.i<L.p.words.length&&S.learned[L.p.words[L.i]])L.i++;
+  L.i<L.p.words.length?learnStep():learnDone();
 }
 function learnStep(){
   const id=L.p.words[L.i],w=W[id];theme(L.p);
@@ -549,11 +582,11 @@ function learnReveal(ok){
   <div class="row" style="margin-top:14px"><button class="btn g" data-a="known">Tôi đã biết từ này</button><span class="sp"></span><button class="btn p thb" data-a="lnext">${last?'Xong gói':'Tiếp tục'}</button></div>`;
 }
 function learnDone(){
-  const now=Date.now();theme(L.p);bump(L.p.words.filter(id=>!S.learned[id]).length);
-  L.p.words.forEach((id,k)=>{if(!S.learned[id])S.learned[id]=Store.newProgress(now)});
-  save();
+  theme(L.p);
+  const met=L.n?t('Bạn đã gặp '+L.n+' từ mới. Giờ luyện phản xạ ngay để từ nào cũng nhanh lên.','You met '+L.n+' new words. Practise reflexes now so every word gets faster.'):L.fresh?'':t('Bạn đã xem lại gói này.','You revisited this pack.');
+  const kn=L.k?' '+t(L.k+' từ bạn đã biết sẽ được kiểm tra lại sau '+KNOWN_DAYS+' ngày.',L.k+(L.k===1?' word':' words')+' you already know will be checked again in '+KNOWN_DAYS+' days.'):'';
   app.innerHTML=`<div style="padding-top:30px;text-align:center"><div class="ser" style="font-size:30px;font-weight:700">${t('Xong gói','Pack done:')} "${esc(pt(L.p))}"</div>
-  <p class="note" style="font-size:15px">${t('Bạn đã gặp '+L.p.words.length+' từ mới. Giờ luyện phản xạ ngay để từ nào cũng nhanh lên.','You met '+L.p.words.length+' new words. Practise reflexes now so every word gets faster.')}</p>
+  <p class="note" style="font-size:15px">${met}${kn}</p>
   <button class="btn p" data-a="nhip" data-v="1" style="width:100%;margin-top:14px" ${learnedIds().length>=4?'':'disabled'}>Luyện nhịp 1 phút</button>
   <button class="btn g" data-a="home" style="width:100%;margin-top:6px">Về trang chính</button></div>`;
 }
@@ -728,7 +761,7 @@ function pStart(kind,act){
   const skill=act==='mix'?null:ACTS[act].sk;
   const score=i=>{const p=S.learned[i];if(kind==='review')return (status(i)==='review'?-2:0)+(p.due||0)/1e13;const x=skill&&p.sk&&p.sk[skill];return (x&&x.a?x.c/x.a:0)+Math.random()*.4};
   const sorted=[...pool].sort((a,b)=>score(a)-score(b));
-  let take=sorted.slice(0,kind==='review'?15:10);
+  let take=sorted.slice(0,kind==='review'?REVIEW_SIZE:10);
   if(kind==='practice')while(take.length<8)take=take.concat(shuffle(pool)).slice(0,8);
   P={kind,act,ids:take,acts:take.map(i=>actFor(i,act)),i:0,n:0,ok:0,miss:[],bySk:{},cur:null};
   pRender();
@@ -889,14 +922,13 @@ function pEnd(){
 /* ---------- placement test ---------- */
 let T=null;
 function tstart(){
-  T={n:0,total:25,theta:2,probeBin:null,used:new Set(),stat:BIN.map(()=>({a:0,r:0,wrong:0,skip:0})),hist:[],cur:null};
+  T={n:0,total:25,theta:2,used:new Set(),stat:BIN.map(()=>({a:0,r:0,wrong:0,skip:0})),hist:[],cur:null};
   tnext();
 }
 function tnext(){
   if(T.n>=T.total)return tdone();
   // Chọn câu gần với năng lực ước lượng hiện tại; không tăng/giảm cứng một bậc sau mỗi câu.
-  const target=T.probeBin==null?Math.max(0,Math.min(7,Math.round(T.theta))):T.probeBin;
-  T.probeBin=null;
+  const target=Math.max(0,Math.min(7,Math.round(T.theta)));
   let pool=BANK.filter(q=>q.bin===target&&!T.used.has(q.w));
   if(!pool.length)pool=BANK.filter(q=>!T.used.has(q.w)&&Math.abs(q.bin-target)<=1);
   if(!pool.length)pool=BANK.filter(q=>!T.used.has(q.w));
@@ -921,13 +953,11 @@ function tanswer(v){
   else stat.wrong++;
   T.hist.push({bin:c.bin,outcome});
   T.n++;
-  // Bỏ qua không đổi điểm năng lực, nhưng lần kế tiếp thăm dò thấp hơn một bậc.
-  if(outcome==='skip')T.probeBin=Math.max(0,c.bin-1);
   // Mô hình Rasch giản lược có hiệu chỉnh xác suất đoán đúng 1/4.
-  // Bỏ qua là trung tính; đúng cập nhật tăng, sai cập nhật giảm mạnh hơn.
+  // "Tôi không biết" được tính như trả lời sai; nếu bỏ qua, người chưa biết gì vẫn bị xếp A2.
   const expected=0.25+0.75/(1+Math.exp(-1.15*(T.theta-c.bin)));
   const gain=0.75/Math.sqrt(1+T.n/18);
-  const delta=outcome==='skip'?0:gain*((ok?1:0)-expected);
+  const delta=gain*((ok?1:0)-expected);
   T.theta=Math.max(0,Math.min(7.99,T.theta+delta));
   T.cur=null;
   tnext();
@@ -1056,8 +1086,8 @@ document.addEventListener('click',e=>{
   else if(a==='learn')learn(v);
   else if(a==='say')speak(v);
   else if(a==='guess'){const ok=v!==''&&v===b.dataset.r;document.querySelectorAll('.opt').forEach(x=>{x.disabled=true;if(x.dataset.v===b.dataset.r)x.classList.add('ok');else if(x===b)x.classList.add('no')});setTimeout(()=>learnReveal(ok),ok?380:800)}
-  else if(a==='known'){L.got[L.got.length-1]=true;L.i++;L.i<L.p.words.length?learnStep():learnDone()}
-  else if(a==='lnext'){L.i++;L.i<L.p.words.length?learnStep():learnDone()}
+  else if(a==='known'){const had=!!S.learned[L.p.words[L.i]];learnNext(true);if(!had)toast(t('Sẽ kiểm tra lại sau '+KNOWN_DAYS+' ngày','Will check again in '+KNOWN_DAYS+' days'))}
+  else if(a==='lnext')learnNext(false);
   else if(a==='nhip')nhip(+v);
   else if(a==='ans')answer(v);
   else if(a==='nhipquit'){stopN();home()}
