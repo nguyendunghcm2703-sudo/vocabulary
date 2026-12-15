@@ -49,7 +49,7 @@
         "town"
       ],
       "status": "draft",
-      "icon": "🪵",
+      "icon": null,
       "normalized_word": "table",
       "topics": [
         "p3-02"
@@ -173,7 +173,7 @@
         "restaurant"
       ],
       "status": "draft",
-      "icon": "🟫",
+      "icon": null,
       "normalized_word": "floor",
       "topics": [
         "p3-02"
