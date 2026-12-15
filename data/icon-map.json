@@ -194,7 +194,7 @@
   "comedy": "🎭",
   "comment": "💬",
   "communicate": "🗣️",
-  "cooker": "🍳",
+  "cooker": "svg:cooker",
   "copy": "📄",
   "count": "🔢",
   "crowd": "👥",
@@ -452,7 +452,7 @@
   "engine": "⚙️",
   "factory": "🏭",
   "field": "🌾",
-  "finger": "☝️",
+  "finger": "svg:finger",
   "flying": "✈️",
   "furniture": "🛋️",
   "government": "🏛️",
@@ -676,5 +676,7 @@
   "board": "svg:board",
   "brush": "svg:brush",
   "camp": "svg:camp",
-  "carpet": "svg:carpet"
+  "carpet": "svg:carpet",
+  "experiment": "🧪",
+  "equipment": "svg:equipment"
 }
