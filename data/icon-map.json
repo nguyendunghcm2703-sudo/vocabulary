@@ -90,7 +90,7 @@
   "station": "🚉",
   "stop": "🛑",
   "story": "📖",
-  "student": "🧑‍🎓",
+  "student": "🎓",
   "study": "📚",
   "success": "🏆",
   "sugar": "🍬",
@@ -514,5 +514,12 @@
   "pencil": "✏️",
   "pepper": "🌶️",
   "photograph": "📷",
-  "pound": "💷"
+  "pound": "💷",
+  "reading": "📖",
+  "salad": "🥗",
+  "space": "🌌",
+  "spring": "🌸",
+  "summer": "🌞",
+  "turn": "🔄",
+  "number": "🔢"
 }
