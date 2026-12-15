@@ -2,7 +2,7 @@ name: Validate vocabulary data and build
 
 on:
   push:
-    branches: [main, data-modularization]
+    branches: [main, data-modularization, feat/oxford3000-semantic-icons]
   pull_request:
     branches: [main]
 
@@ -26,6 +26,9 @@ jobs:
 
       - name: Audit vocabulary data
         run: npm run audit
+
+      - name: Audit semantic icons
+        run: npm run audit:icons
 
       - name: Audit sentence question quality
         run: npm run audit:sentences -- --json reports/sentence-question-audit.json
