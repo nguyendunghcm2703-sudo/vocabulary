@@ -588,7 +588,6 @@
   "brown": "🟤",
   "bus": "🚌",
   "cake": "🎂",
-  "cold": "🥶",
   "class": "🏫",
   "classroom": "🏫",
   "computer": "💻",
@@ -622,13 +621,14 @@
   "cow": "🐄",
   "cut": "✂️",
   "dance": "💃",
-  "dark": "🌑",
   "date": "📅",
-  "desk": "🖥️",
   "dog": "🐕",
   "dollar": "💵",
-  "draw": "✍️",
   "dress": "👗",
-  "drive": "🚗",
-  "elephant": "🐘"
+  "elephant": "🐘",
+  "add": "➕",
+  "answer": "💬",
+  "ask": "❓",
+  "help": "🆘",
+  "learn": "📚"
 }
