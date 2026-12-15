@@ -1,3 +1,11 @@
 {
-  "table": "svg:table"
+  "table": "svg:table",
+  "head": "svg:head",
+  "hair": "svg:hair",
+  "room": "svg:room",
+  "floor": "svg:floor",
+  "bottle": "svg:bottle",
+  "hungry": "svg:hungry",
+  "restaurant": "svg:restaurant",
+  "year": "svg:year"
 }
