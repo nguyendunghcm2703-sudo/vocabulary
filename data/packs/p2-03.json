@@ -51,7 +51,7 @@
         "door"
       ],
       "status": "draft",
-      "icon": "☀️",
+      "icon": "📅",
       "normalized_word": "day",
       "topics": [
         "p2-03"
@@ -171,7 +171,7 @@
         "man"
       ],
       "status": "draft",
-      "icon": "🌇",
+      "icon": "🌆",
       "normalized_word": "evening",
       "topics": [
         "p2-03"
@@ -251,7 +251,7 @@
         "mother"
       ],
       "status": "draft",
-      "icon": "⏰",
+      "icon": null,
       "normalized_word": "time",
       "topics": [
         "p2-03"
