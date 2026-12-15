@@ -5,7 +5,9 @@ const manifest=JSON.parse(fs.readFileSync(path.join(dataDir,'manifest.json'),'ut
 const iconMap=JSON.parse(fs.readFileSync(path.join(dataDir,'icon-map.json'),'utf8'));
 const svg=fs.readFileSync(path.join(root,'src/icons/word-icons.svg'),'utf8');
 // Match actual SVG symbol tags (the previous expression accidentally searched for a literal "\\b").
-const symbolList=[...svg.matchAll(/<symbol[^>]*id=["']([^"']+)["']/g)].map(m=>m[1]);\nconst symbols=new Set(symbolList);\nconst duplicateSymbols=symbolList.filter((id,i)=>symbolList.indexOf(id)!==i);
+const symbolList=[...svg.matchAll(/<symbol[^>]*id=["']([^"']+)["']/g)].map(m=>m[1]);
+const symbols=new Set(symbolList);
+const duplicateSymbols=symbolList.filter((id,i)=>symbolList.indexOf(id)!==i);
 const seen=new Set();let total=0,unicode=0,vector=0,missing=0,placeholders=0,errors=[];
 const placeholderIcons=new Set(['📘','📗','🗣️']);
 for(const entry of manifest.packs){
@@ -23,7 +25,9 @@ for(const entry of manifest.packs){
   if(seen.has(w.id))errors.push('Trùng ID '+w.id);seen.add(w.id);
  }
 }
-if(duplicateSymbols.length)errors.push('SVG symbol bị trùng: '+[...new Set(duplicateSymbols)].join(', '));\nif(total!==3000)errors.push('Tổng số từ phải bằng 3000, hiện có '+total);
+if(duplicateSymbols.length)errors.push('SVG symbol bị trùng: '+[...new Set(duplicateSymbols)].join(', '));
+if(total!==3000)errors.push('Tổng số từ phải bằng 3000, hiện có '+total);
 if(seen.size!==total)errors.push('Số ID duy nhất không khớp tổng số từ');
 console.log(JSON.stringify({total,uniqueIds:seen.size,unicode,svg:vector,missing,placeholders,symbols:symbols.size,duplicateSymbols:[...new Set(duplicateSymbols)],iconMapKeys:Object.keys(iconMap).length,iconMapBytes:Buffer.byteLength(JSON.stringify(iconMap)),spriteBytes:Buffer.byteLength(svg),errors},null,2));
-if(errors.length){console.error(errors.join('\\n'));process.exit(1);}
+if(errors.length){console.error(errors.join('\
+'));process.exit(1);}
