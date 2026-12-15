@@ -12,13 +12,10 @@
 <symbol id="hungry" viewBox="0 0 32 32"><path d="M16 3C9 3 6 9 6 16s4 13 10 13 10-6 10-13S23 3 16 3z" fill="#F2C078" stroke="#B67A38" stroke-width="2"/><path d="M11 14h10m-9 7q4 4 8 0" fill="none" stroke="#8D5634" stroke-width="2"/></symbol>
 <symbol id="restaurant" viewBox="0 0 32 32"><path d="M4 28V10h24v18" fill="#E7A36F" stroke="#9A5D37" stroke-width="2"/><path d="M2 10h28L16 3z" fill="#C96F50"/><path d="M12 28V17h8v11" fill="#fff" stroke="#9A5D37" stroke-width="1.5"/></symbol>
 <symbol id="year" viewBox="0 0 32 32"><rect x="4" y="5" width="24" height="23" rx="3" fill="#E7EEF8" stroke="#55749A" stroke-width="2"/><path d="M4 11h24M10 3v5m12-5v5" stroke="#55749A" stroke-width="2"/><path d="M9 17h3m4 0h3m-10 5h3m4 0h3" stroke="#55749A" stroke-width="2"/></symbol>
-<symbol id="glass" viewBox="0 0 32 32"><path d="M7 5h18l-2 23H9z" fill="#A9D7E8" stroke="#4E8CA8" stroke-width="2"/><path d="M9 16h14" stroke="#fff" stroke-width="2"/></symbol>
 <symbol id="cup" viewBox="0 0 32 32"><path d="M5 8h19v15a5 5 0 0 1-5 5h-9a5 5 0 0 1-5-5z" fill="#E8EEF5" stroke="#66788A" stroke-width="2"/><path d="M24 12h3a3 3 0 0 1 0 6h-4" fill="none" stroke="#66788A" stroke-width="2"/></symbol>
 <symbol id="meal" viewBox="0 0 32 32"><circle cx="16" cy="17" r="12" fill="#F2D9A6" stroke="#A98245" stroke-width="2"/><circle cx="16" cy="17" r="7" fill="#fff" stroke="#A98245" stroke-width="1.5"/></symbol>
 <symbol id="eat" viewBox="0 0 32 32"><path d="M6 16h20a10 10 0 0 1-20 0z" fill="#F2D9A6" stroke="#A98245" stroke-width="2"/><path d="M9 5v8m-3-8v5m6-5v5M24 5v8" stroke="#66788A" stroke-width="2"/></symbol>
-<symbol id="food" viewBox="0 0 32 32"><path d="M6 11h20l-2 16H8z" fill="#E7B46C" stroke="#A16D36" stroke-width="2"/><path d="M10 11q6-12 12 0" fill="#79A86C"/></symbol>
 <symbol id="drink" viewBox="0 0 32 32"><path d="M8 5h16l-2 23H10z" fill="#8BC7E8" stroke="#397A9E" stroke-width="2"/><path d="M11 16h10" stroke="#fff" stroke-width="2"/></symbol>
-<symbol id="fruit" viewBox="0 0 32 32"><circle cx="12" cy="17" r="8" fill="#E96E57"/><circle cx="22" cy="18" r="7" fill="#E8B94E"/><path d="M16 8q2-6 7-4" fill="none" stroke="#5D8D4D" stroke-width="2"/></symbol>
 <symbol id="bread" viewBox="0 0 32 32"><path d="M4 14a8 8 0 0 1 8-8h8a8 8 0 0 1 8 8v13H4z" fill="#DDA65D" stroke="#A87535" stroke-width="2"/><path d="M9 13q2-3 4 0m4 0q2-3 4 0" fill="none" stroke="#F8E1B8" stroke-width="2"/></symbol>
 <symbol id="egg" viewBox="0 0 32 32"><path d="M16 3c-6 0-11 11-11 18a11 8 0 0 0 22 0C27 14 22 3 16 3z" fill="#F5EBD5" stroke="#C9B995" stroke-width="2"/></symbol>
 <symbol id="milk" viewBox="0 0 32 32"><path d="M10 4h12v5l3 4v15H7V13l3-4z" fill="#EAF5FA" stroke="#7FA8BC" stroke-width="2"/><path d="M10 15h12" stroke="#7FA8BC" stroke-width="2"/></symbol>
@@ -28,7 +25,6 @@
 <symbol id="banana" viewBox="0 0 32 32"><path d="M5 7q3 18 21 14l2 4Q8 34 2 9z" fill="#F2D15B" stroke="#B99B3F" stroke-width="2"/></symbol>
 <symbol id="orange" viewBox="0 0 32 32"><circle cx="16" cy="17" r="11" fill="#F39A3C"/><path d="M16 6q0-5 5-4" fill="none" stroke="#5D8D4D" stroke-width="2"/></symbol>
 <symbol id="water" viewBox="0 0 32 32"><path d="M16 3C12 10 7 15 7 21a9 9 0 0 0 18 0c0-6-5-11-9-18z" fill="#77C7E8" stroke="#3987AA" stroke-width="2"/></symbol>
-
 <symbol id="bedroom" viewBox="0 0 32 32"><rect x="3" y="15" width="26" height="11" rx="2" fill="#A9C5DB" stroke="#58758C" stroke-width="2"/><path d="M6 15V9h8a4 4 0 0 1 4 4v2M3 26v3m26-3v3" fill="none" stroke="#58758C" stroke-width="2"/></symbol>
 <symbol id="bathroom" viewBox="0 0 32 32"><path d="M5 16h22v4a8 8 0 0 1-8 8h-6a8 8 0 0 1-8-8z" fill="#B9E0EA" stroke="#568A9A" stroke-width="2"/><path d="M10 16V7a4 4 0 0 1 8 0v2m-4-1v4" fill="none" stroke="#568A9A" stroke-width="2"/></symbol>
 <symbol id="kitchen" viewBox="0 0 32 32"><path d="M4 7h24v22H4z" fill="#E7EDF2" stroke="#6D8192" stroke-width="2"/><path d="M4 15h24M9 7v8m14-8v8M11 20h10v9H11z" fill="none" stroke="#6D8192" stroke-width="2"/></symbol>
@@ -41,7 +37,6 @@
 <symbol id="office" viewBox="0 0 32 32"><path d="M5 3h22v26H5z" fill="#B8C9D8" stroke="#607B91" stroke-width="2"/><path d="M10 8h4v4h-4zm8 0h4v4h-4zm-8 8h4v4h-4zm8 0h4v4h-4zm-2 13v-6h4v6" fill="#fff" stroke="#607B91" stroke-width="1"/></symbol>
 <symbol id="farm" viewBox="0 0 32 32"><path d="M3 28h26" stroke="#6D9857" stroke-width="2"/><path d="M6 14l10-8 10 8v14H6z" fill="#D9A36C" stroke="#91633E" stroke-width="2"/><path d="M13 28v-8h6v8" fill="#fff" stroke="#91633E" stroke-width="1.5"/></symbol>
 <symbol id="ankle" viewBox="0 0 32 32"><path d="M12 3v13q0 4-4 6l-4 3q-1 3 3 4h16q4-1 2-5l-7-4q-2-2-2-5V3z" fill="#E7B995" stroke="#A87558" stroke-width="2"/><circle cx="17" cy="18" r="3" fill="#D89C72"/></symbol>
-
 <symbol id="curtain" viewBox="0 0 32 32"><path d="M5 4h22v24H5z" fill="#E8E0F2" stroke="#77638E" stroke-width="2"/><path d="M5 4q5 5 0 12 5 6 0 12m22-24q-5 5 0 12-5 6 0 12" fill="none" stroke="#A28AB9" stroke-width="2"/><path d="M4 4h24" stroke="#77638E" stroke-width="3"/></symbol>
 <symbol id="shelf" viewBox="0 0 32 32"><path d="M4 8h24v4H4zm0 12h24v4H4z" fill="#B98758" stroke="#805A37" stroke-width="2"/><path d="M7 12v8m18-8v8" stroke="#805A37" stroke-width="2"/></symbol>
 <symbol id="soil" viewBox="0 0 32 32"><path d="M3 17q5-5 10 0t16 0v12H3z" fill="#98704F" stroke="#674A35" stroke-width="2"/><path d="M8 21h3m5 3h4m2-5h3" stroke="#D5B18A" stroke-width="2" stroke-linecap="round"/></symbol>
@@ -57,7 +52,6 @@
 <symbol id="destination" viewBox="0 0 32 32"><path d="M6 28V4" stroke="#61798B" stroke-width="2"/><path d="M7 5h18l-5 6 5 6H7z" fill="#E7A95B" stroke="#946A38" stroke-width="2"/></symbol>
 <symbol id="soil-layer" viewBox="0 0 32 32"><path d="M3 7h26v7H3z" fill="#8EBB70"/><path d="M3 14h26v7H3z" fill="#B58A62"/><path d="M3 21h26v7H3z" fill="#80604A" stroke="#654A39" stroke-width="1"/></symbol>
 <symbol id="equipment" viewBox="0 0 32 32"><path d="M7 6h18v20H7z" fill="#C0D1DC" stroke="#617B8D" stroke-width="2"/><circle cx="16" cy="16" r="5" fill="#7FA5BB" stroke="#4F7287" stroke-width="2"/><path d="M16 11v10m-5-5h10" stroke="#fff" stroke-width="1.5"/></symbol>
-
 <symbol id="fruit" viewBox="0 0 32 32"><path d="M16 10c-7-8-14 1-9 10 4 8 10 7 9 2 0 5 6 6 9-2 5-9-2-18-9-10z" fill="#E56F55" stroke="#A94D3D" stroke-width="2"/><path d="M16 10q-1-6 4-8" fill="none" stroke="#5D8A4B" stroke-width="2"/><path d="M18 6q6-4 9 1-5 4-9-1z" fill="#7FB56A"/></symbol>
 <symbol id="food" viewBox="0 0 32 32"><path d="M4 16a12 12 0 0 0 24 0z" fill="#E8EEF2" stroke="#71889A" stroke-width="2"/><path d="M6 15h20" stroke="#71889A" stroke-width="2"/><path d="M11 12q5-7 10 0" fill="none" stroke="#D7A85C" stroke-width="3"/></symbol>
 <symbol id="glass" viewBox="0 0 32 32"><path d="M8 4h16l-2 24H10z" fill="#BCE2EA" fill-opacity=".8" stroke="#5E91A0" stroke-width="2"/><path d="M9 15h14" stroke="#5E91A0" stroke-width="2"/><path d="M11 8h10" stroke="#fff" stroke-width="2"/></symbol>
