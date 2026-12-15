@@ -1,0 +1,3 @@
+node_modules/
+# Sinh ra bởi "npm run data" (gen-data.js) từ data/manifest.json và data/packs/
+src/data.js
