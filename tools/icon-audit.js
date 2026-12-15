@@ -1,0 +1,25 @@
+'use strict';
+const fs=require('fs'),path=require('path');
+const root=path.join(__dirname,'..'), dataDir=path.join(root,'data');
+const manifest=JSON.parse(fs.readFileSync(path.join(dataDir,'manifest.json'),'utf8'));
+const iconMap=JSON.parse(fs.readFileSync(path.join(dataDir,'icon-map.json'),'utf8'));
+const svg=fs.readFileSync(path.join(root,'src/icons/word-icons.svg'),'utf8');
+const symbols=new Set([...svg.matchAll(/<symbol\\b[^>]*\\bid=["']([^"']+)["']/g)].map(m=>m[1]));
+const seen=new Set();let total=0,unicode=0,vector=0,missing=0,placeholders=0,errors=[];
+for(const entry of manifest.packs){
+ const pack=JSON.parse(fs.readFileSync(path.join(dataDir,entry.file),'utf8'));
+ for(const w of pack.words){
+  total++;const key=(w.normalized_word||w.word).trim().toLowerCase();
+  const icon=Object.prototype.hasOwnProperty.call(iconMap,key)?iconMap[key]:w.icon;
+  if(icon==='📘'||icon==='📗'||icon==='🗣️')placeholders++;
+  if(typeof icon==='string'&&icon.startsWith('svg:')){
+   vector++;const id=icon.slice(4);
+   if(!symbols.has(id))errors.push(w.word+': thiếu SVG symbol '+id);
+  }else if(typeof icon==='string'&&icon.trim())unicode++;
+  else missing++;
+  if(seen.has(w.id))errors.push('Trùng ID '+w.id);seen.add(w.id);
+ }
+}
+console.log(JSON.stringify({total,uniqueIds:seen.size,unicode,svg:vector,missing,placeholders,symbols:symbols.size,errors},null,2));
+if(total!==3000)errors.push('Tổng số từ phải bằng 3000, hiện có '+total);
+if(errors.length){console.error(errors.join('\\n'));process.exit(1);}
