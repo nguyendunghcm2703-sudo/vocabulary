@@ -169,7 +169,7 @@
         "drink"
       ],
       "status": "draft",
-      "icon": "🧥",
+      "icon": null,
       "normalized_word": "wear",
       "topics": [
         "p3-04"
