@@ -712,11 +712,5 @@
   "storm": "⛈️",
   "suit": "👔",
   "pilot": "🧑‍✈️",
-  "path": "🛤️",
-  "port": "⚓",
-  "sink": "🚰",
-  "stick": "🪵",
-  "switch": "🔀",
-  "tail": "🐈",
-  "throat": "svg:shoulder"
+  "stick": "🪵"
 }
