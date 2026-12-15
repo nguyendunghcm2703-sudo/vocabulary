@@ -223,7 +223,7 @@
         "stay"
       ],
       "status": "draft",
-      "icon": "👋",
+      "icon": null,
       "normalized_word": "come",
       "topics": [
         "p2-12"
@@ -263,7 +263,7 @@
         "make"
       ],
       "status": "draft",
-      "icon": "📥",
+      "icon": null,
       "normalized_word": "get",
       "topics": [
         "p2-12"
@@ -583,7 +583,7 @@
         "drive"
       ],
       "status": "draft",
-      "icon": "🧩",
+      "icon": null,
       "normalized_word": "need",
       "topics": [
         "p2-12"
@@ -623,7 +623,7 @@
         "watch"
       ],
       "status": "draft",
-      "icon": "⚽",
+      "icon": "🎮",
       "normalized_word": "play",
       "topics": [
         "p2-12"
