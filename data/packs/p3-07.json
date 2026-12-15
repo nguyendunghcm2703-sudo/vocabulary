@@ -52,7 +52,7 @@
         "playground"
       ],
       "status": "draft",
-      "icon": "🌳",
+      "icon": "🏞️",
       "normalized_word": "park",
       "topics": [
         "p3-07"
@@ -172,7 +172,7 @@
         "passport"
       ],
       "status": "draft",
-      "icon": "✈️",
+      "icon": null,
       "normalized_word": "airport",
       "topics": [
         "p3-07"
