@@ -630,5 +630,8 @@
   "answer": "💬",
   "ask": "❓",
   "help": "🆘",
-  "learn": "📚"
+  "learn": "📚",
+  "ball": "svg:ball",
+  "animal": "svg:animal",
+  "cafe": "svg:cafe"
 }
