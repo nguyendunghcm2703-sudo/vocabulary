@@ -89,7 +89,7 @@
         "people"
       ],
       "status": "draft",
-      "icon": "🎉",
+      "icon": null,
       "normalized_word": "weekend",
       "topics": [
         "p2-04"
@@ -169,7 +169,7 @@
         "room"
       ],
       "status": "draft",
-      "icon": "🎆",
+      "icon": null,
       "normalized_word": "year",
       "topics": [
         "p2-04"
@@ -249,7 +249,7 @@
         "minute"
       ],
       "status": "draft",
-      "icon": "🏖️",
+      "icon": null,
       "normalized_word": "holiday",
       "topics": [
         "p2-04"
