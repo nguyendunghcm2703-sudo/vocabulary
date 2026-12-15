@@ -139,7 +139,7 @@
         "clock"
       ],
       "status": "draft",
-      "icon": "🚪",
+      "icon": null,
       "normalized_word": "room",
       "topics": [
         "p3-01"
