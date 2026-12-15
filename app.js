@@ -93,7 +93,7 @@ function ring(){
 function theme(p){if(p&&p.theme)RT.style.setProperty('--h',p.theme.h);else RT.style.removeProperty('--h')}
 function fx(k){document.body.classList.remove('fx-ok','fx-no');if(k)document.body.classList.add(k)}
 const packOf=w=>DATA.packs.find(x=>x.id===w.pack);
-const ico=w=>!S.emo?'':(w.icon||(packOf(w)&&packOf(w).theme.e)||'');
+const ico=w=>{if(!S.emo)return '';const v=w.icon||'';return typeof v==='string'&&v.startsWith('svg:')?`<svg class="vicon" viewBox="0 0 64 64" aria-hidden="true"><use href="./icons.svg#${esc(v.slice(4))}"></use></svg>`:v};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const med=a=>{const b=[...a].sort((x,y)=>x-y);return b.length?b[Math.floor(b.length/2)]:0};
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
