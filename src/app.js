@@ -93,7 +93,7 @@ function ring(){
 function theme(p){if(p&&p.theme)RT.style.setProperty('--h',p.theme.h);else RT.style.removeProperty('--h')}
 function fx(k){document.body.classList.remove('fx-ok','fx-no');if(k)document.body.classList.add(k)}
 const packOf=w=>DATA.packs.find(x=>x.id===w.pack);
-const ico=w=>!S.emo?'':(w.icon||(packOf(w)&&packOf(w).theme.e)||'');
+const ico=w=>{if(!S.emo)return '';const v=w.icon||(packOf(w)&&packOf(w).theme.e)||'';if(typeof v==='string'&&v.startsWith('svg:')){const id=v.slice(4).replace(/[^a-z0-9_-]/gi,'');return id?'<svg class="word-svg-icon" aria-hidden="true" focusable="false"><use href="./icons/word-icons.svg#'+id+'"></use></svg>':'';}return v;};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const med=a=>{const b=[...a].sort((x,y)=>x-y);return b.length?b[Math.floor(b.length/2)]:0};
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
