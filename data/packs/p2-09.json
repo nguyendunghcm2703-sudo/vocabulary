@@ -332,7 +332,7 @@
         "yellow"
       ],
       "status": "draft",
-      "icon": "😋",
+      "icon": null,
       "normalized_word": "hungry",
       "topics": [
         "p2-09"
@@ -372,7 +372,7 @@
         "park"
       ],
       "status": "draft",
-      "icon": "🥤",
+      "icon": "☕",
       "normalized_word": "cup",
       "topics": [
         "p2-09"
