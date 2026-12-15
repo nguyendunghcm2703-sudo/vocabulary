@@ -16,7 +16,6 @@ const words = [];
 const PHONETIC = read('phonetic.json');
 const ICON_MAP = read('icon-map.json');
 if (!ICON_MAP || typeof ICON_MAP !== 'object' || Array.isArray(ICON_MAP)) throw new Error('data/icon-map.json phải là object');
-const GENERIC_ICONS = new Set(['📘','📗','🗣️']);
 const seenPackIds = new Set();
 const seenWordIds = new Set();
 
@@ -63,8 +62,7 @@ for (const entry of manifest.packs) {
   for (const word of part.words) {
     if (!word.id || !word.word) throw new Error(entry.file + ': từ thiếu id hoặc word');
     const iconKey = (word.normalized_word || word.word).trim().toLowerCase();
-    if (Object.prototype.hasOwnProperty.call(ICON_MAP, iconKey)) word.icon = ICON_MAP[iconKey];
-    else if (GENERIC_ICONS.has(word.icon)) word.icon = null;
+    word.icon = Object.prototype.hasOwnProperty.call(ICON_MAP, iconKey) ? ICON_MAP[iconKey] : null;
     const spellingVariants = manifest.meta && manifest.meta.spelling_variants;
     const alternatives = spellingVariants && spellingVariants[(word.normalized_word || word.word).trim().toLowerCase()];
     if (Array.isArray(alternatives) && alternatives.length) word.variants = alternatives;
