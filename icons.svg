@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="table" viewBox="0 0 64 64">
+    <g fill="#B8753D">
+      <path d="M8 18Q8 15 11 15H53Q56 15 56 18V25H8Z"/>
+      <path d="M12 25H18V52H13Q11 52 11 50V27Q11 25 12 25Z"/>
+      <path d="M46 25H52Q53 25 53 27V50Q53 52 51 52H46Z"/>
+      <path d="M19 25H23V43H19ZM41 25H45V43H41Z"/>
+      <path d="M14 27H50V30H14Z" fill="#96552F"/>
+    </g>
+    <path d="M11 18H53" fill="none" stroke="#E5A66E" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+</svg>
