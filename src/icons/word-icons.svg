@@ -69,4 +69,9 @@
 <symbol id="hall" viewBox="0 0 32 32"><path d="M4 28V10l12-7 12 7v18" fill="#E4E9ED" stroke="#718493" stroke-width="2"/><path d="M12 28V16h8v12M4 10h24" fill="none" stroke="#718493" stroke-width="2"/></symbol>
 <symbol id="gate" viewBox="0 0 32 32"><path d="M5 28V6h22v22M5 12h22M5 20h22M11 6v22m10-22v22" fill="#B7C7D1" stroke="#61798A" stroke-width="2"/></symbol>
 <symbol id="lamp" viewBox="0 0 32 32"><path d="M9 14a7 7 0 1 1 14 0l-3 5H12z" fill="#F0D17A" stroke="#9A7A37" stroke-width="2"/><path d="M12 22h8m-7 3h6m-5 3h4" stroke="#9A7A37" stroke-width="2" stroke-linecap="round"/></symbol>
+
+<symbol id="tablet" viewBox="0 0 32 32"><rect x="7" y="2" width="18" height="28" rx="3" fill="#C7D9E5" stroke="#5D7D91" stroke-width="2"/><rect x="10" y="6" width="12" height="18" fill="#EAF2F6" stroke="#8AA6B8" stroke-width="1"/><circle cx="16" cy="27" r="1" fill="#5D7D91"/></symbol>
+<symbol id="valley" viewBox="0 0 32 32"><path d="M2 27l9-17 5 8 5-8 9 17z" fill="#91B77D" stroke="#5F8B58" stroke-width="2"/><path d="M11 10l5 8 5-8" fill="none" stroke="#E9F1F4" stroke-width="2"/><path d="M2 27h28" stroke="#648A59" stroke-width="2"/></symbol>
+<symbol id="vehicle" viewBox="0 0 32 32"><path d="M4 19l3-8h16l5 8v7H4z" fill="#8EB4D0" stroke="#4E718C" stroke-width="2"/><path d="M9 12l-2 6h17l-3-6z" fill="#DCEAF2" stroke="#4E718C" stroke-width="1.5"/><circle cx="9" cy="26" r="3" fill="#465A69"/><circle cx="23" cy="26" r="3" fill="#465A69"/></symbol>
+<symbol id="web" viewBox="0 0 32 32"><path d="M16 3v26M3 16h26M6 6l20 20M26 6L6 26" stroke="#8BA4B5" stroke-width="1.5"/><path d="M16 3q-9 4-13 13 4 9 13 13 9-4 13-13Q25 7 16 3z" fill="none" stroke="#617F93" stroke-width="1.5"/><circle cx="16" cy="16" r="4" fill="#9BB9CC"/></symbol>
 </svg>
