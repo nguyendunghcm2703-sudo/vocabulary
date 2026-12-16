@@ -604,7 +604,7 @@ function learnStep(){
   <div class="top"><button class="x" data-a="home">×</button><div class="bar sp"><div style="width:${L.i/L.p.words.length*100}%"></div></div><b class="note">${L.i+1} / ${L.p.words.length}</b></div>
   <span class="badge th">${esc(pt(L.p))}</span>
   <p class="note" style="font-size:15px;margin:10px 0 0">Đoán nghĩa trước. Sai cũng không sao, đoán trước giúp nhớ lâu hơn.</p>
-  <div class="card q thc" style="margin-top:14px"><div class="emo hid" aria-hidden="true">${!S.emo?'':L.p.theme.e}</div><div class="w">${esc(w.word)}</div>
+  <div class="card q thc" style="margin-top:14px"><div class="w">${esc(w.word)}</div>
   <div style="margin-top:10px"><button class="snd" data-a="say" data-v="${esc(w.word)}" aria-label="Nghe">${ICON.snd}</button></div>
   <div class="ser" style="font-size:20px;margin-top:10px;color:var(--ink2)">${esc(w.phrase.en)}</div></div>
   <div class="opts">${opts.map(o=>`<button class="opt" data-a="guess" data-v="${esc(o)}" data-r="${esc(right)}">${esc(o)}</button>`).join('')}
