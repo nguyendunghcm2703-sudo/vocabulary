@@ -27,7 +27,7 @@ const D={
 'Bạn có thể bắt đầu từ mức phù hợp. Mức này chỉ gợi ý nơi bắt đầu, không đánh dấu từ nào là đã biết.':'Choose a suitable starting level. It only suggests where to begin; it does not mark any word as known.',
 'Bắt đầu':'Start',
 'Đề xuất':'Suggested',
-'Hôm nay':'Today',
+'Trang chủ':'Home',
 'Xếp mức bằng bài kiểm tra 2 phút':'Find your level with a 2-minute test (in Vietnamese)',
 'Học gói đầu tiên':'Learn your first pack',
 'Hôm nay xong rồi':'All done for today',
@@ -197,7 +197,7 @@ function picDistract(id,n){
 }
 const picLearned=()=>learnedIds().filter(picOk);
 const actn=a=>ACTS[a].n[EN()?1:0];
-const TABS=[['home','Hôm nay','Home'],['learn','Học','Learn'],['practice','Luyện','Practice'],['review','Ôn tập','Review']];
+const TABS=[['home','Trang chủ','Home'],['learn','Học','Learn'],['practice','Luyện','Practice'],['review','Ôn tập','Review']];
 function nav(cur){
   const d=dueCount();
   return `<div class="brand"><b class="logo" aria-hidden="true">V</b><span class="ser">Vocabulary Reflex</span></div>
@@ -448,7 +448,7 @@ function homeBody(){
   const confident=li.filter(i=>stat(i)==='developing').length;
   const fluent=li.filter(i=>stat(i)==='reflex').length;
   return `
-  <div class="top"><div class="sp"><div class="ser" style="font-size:26px;font-weight:700">${pageTitle('Hôm nay','Today')}</div><div class="note" style="margin-top:3px">${t('Hành trình chinh phục 3.000 từ tiếng Anh','Your journey through 3,000 English words')}</div></div></div>
+  <div class="top"><div class="sp"><div class="ser" style="font-size:26px;font-weight:700">${pageTitle('Trang chủ','Home')}</div><div class="note" style="margin-top:3px">${t('Hành trình chinh phục 3.000 từ tiếng Anh','Your journey through 3,000 English words')}</div></div></div>
   ${backlogCard(due)}${learnCard(np)}
   <div class="vocab-stats" style="margin-top:12px" aria-label="${t('Tiến độ từ vựng','Vocabulary progress')}">
     <div><b>${fmt(li.length)}</b><span>${t('Từ đã học','Words learned')}</span></div>
