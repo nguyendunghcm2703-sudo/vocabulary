@@ -601,10 +601,12 @@ function reviewBody(){
 let L=null;
 const KNOWN_DAYS=14;
 function learn(pid,review){
-  const p=DATA.packs.find(x=>x.id===pid);
-  if(!p)return;
+  const source=DATA.packs.find(x=>x.id===pid);
+  if(!source)return;
+  const p=review?{...source,words:source.words.filter(id=>S.learned[id])}:source;
+  if(!p.words.length)return;
   const first=p.words.findIndex(id=>!S.learned[id]);
-  /* Ôn lại: đi qua toàn bộ từ nhưng không ghi thêm tiến độ. */
+  /* Ôn lại chỉ đi qua các từ đã học, không thêm từ mới hoặc đổi tiến độ. */
   L={p,i:review?0:Math.max(0,first),got:[],fresh:review?false:first>=0,review:!!review,n:0,k:0};learnStep();
 }
 /* Lưu ngay từng từ để thoát giữa bài không mất tiến độ.
