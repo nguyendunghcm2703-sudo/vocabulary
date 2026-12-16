@@ -95,4 +95,16 @@
 <symbol id="clothes" viewBox="0 0 32 32"><path d="M3 8l6-4 5 2 5-2 6 4-3 7-3-2v7H9v-7l-3 2z" fill="#C7A5C9" stroke="#805F86" stroke-width="1.5"/><path d="M19 18h10l-1 11h-3l-1-7-1 7h-3z" fill="#6B9CC8" stroke="#456C91" stroke-width="1.5"/></symbol>
 
 <symbol id="jeans" viewBox="0 0 32 32"><path d="M7 4h18l-2 25h-6l-1-14-1 14H9z" fill="#4F82B8" stroke="#315C8B" stroke-width="1.8"/><path d="M7 8h18M16 5v10" stroke="#B8D0E8" stroke-width="1.2"/></symbol>
+<symbol id="meal" viewBox="0 0 32 32"><circle cx="16" cy="17" r="12" fill="#F2D9A6" stroke="#A98245" stroke-width="2"/><circle cx="16" cy="17" r="7" fill="#fff" stroke="#A98245" stroke-width="1.5"/></symbol>
+<symbol id="water" viewBox="0 0 32 32"><path d="M16 3C12 10 7 15 7 21a9 9 0 0 0 18 0c0-6-5-11-9-18z" fill="#77C7E8" stroke="#3987AA" stroke-width="2"/></symbol>
+<symbol id="office" viewBox="0 0 32 32"><path d="M5 3h22v26H5z" fill="#B8C9D8" stroke="#607B91" stroke-width="2"/><path d="M10 8h4v4h-4zm8 0h4v4h-4zm-8 8h4v4h-4zm8 0h4v4h-4zm-2 13v-6h4v6" fill="#fff" stroke="#607B91" stroke-width="1"/></symbol>
+<symbol id="camp" viewBox="0 0 32 32"><path d="m3 26 12-20 14 20H3z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m15 6 2 20m-8-8h13" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 26v-7h6v7" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+<symbol id="basket" viewBox="0 0 32 32"><path d="M4 14h24l-3 14H7zM10 14l6-10 6 10M4 14l12 14 12-14" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/></symbol>
+<symbol id="suitcase" viewBox="0 0 32 32"><rect x="4" y="9" width="24" height="19" rx="2" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M11 9V5h10v4M16 9v19M4 17h24" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+<symbol id="sponge" viewBox="0 0 32 32"><rect x="4" y="8" width="24" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="10" cy="14" r="1" fill="currentColor"/><circle cx="18" cy="19" r="1" fill="currentColor"/><circle cx="23" cy="13" r="1" fill="currentColor"/></symbol>
+<symbol id="screw" viewBox="0 0 32 32"><path d="m9 7 14 14m-16-9 5-5m9 21 5-5M13 11l-7 7m12-3-7 7m12-3-4 4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+<symbol id="shirt" viewBox="0 0 32 32"><path d="M10 4l6 3 6-3 8 6-4 7-4-2v14H10V15l-4 2-4-7z" fill="#8DB7D9" stroke="#456C91" stroke-width="1.8"/><path d="M16 7v22m0-17h2m-2 5h2m-2 5h2" stroke="#456C91" stroke-width="1.2"/><path d="M13 4l3 3 3-3" fill="none" stroke="#456C91" stroke-width="1.5"/></symbol>
+<symbol id="envelope" viewBox="0 0 32 32"><rect x="3" y="7" width="26" height="19" rx="2" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m4 9 12 10L28 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></symbol>
+<symbol id="plug" viewBox="0 0 32 32"><path d="M11 4v8m10-8v8M8 12h16v5q0 7-8 7t-8-7zM16 24v4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+<symbol id="broom" viewBox="0 0 32 32"><path d="m19 4-9 18m-5 3 9 4 5-8-9-4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></symbol>
 </svg>
