@@ -27,6 +27,9 @@ jobs:
       - name: Audit vocabulary data
         run: npm run audit
 
+      - name: Audit semantic icons
+        run: npm run audit:icons
+
       - name: Audit sentence question quality
         run: npm run audit:sentences -- --json reports/sentence-question-audit.json
 
