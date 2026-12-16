@@ -492,11 +492,36 @@ function packCard(p,sug){
   <span class="row"><span class="note sp">${lab}</span><b class="go">${x.state==='done'?t('Ôn lại','Revisit'):x.state==='part'?t('Tiếp tục','Continue'):t('Bắt đầu','Start')} ›</b></span>
   <span class="dots">${p.words.map(i=>`<i style="background:${COL[st(i)]}"></i>`).join('')}</span></button>`;
 }
+function recentPack(){
+  if(S.lastLesson&&S.lastLesson.id){
+    const saved=DATA.packs.find(p=>p.id===S.lastLesson.id);
+    if(saved)return saved;
+  }
+  let best=null,stamp=0;
+  DATA.packs.forEach(p=>p.words.forEach(id=>{
+    const q=S.learned[id],at=q&&(q.last||q.created||q.u||0);
+    if(at>stamp){stamp=at;best=p}
+  }));
+  return best;
+}
+function recentLessonCard(p){
+  if(!p)return '';
+  const count=p.words.filter(id=>S.learned[id]).length;
+  if(!count)return '';
+  return `<div class="card" style="margin-bottom:12px;border:1px solid var(--line);padding:14px 16px">
+    <div class="row" style="align-items:center;gap:8px">
+      <span class="chp st-learning">${t('Gần đây','Recent')}</span>
+      <span class="note">${count}/${p.words.length} ${t('từ đã học','words learned')}</span>
+    </div>
+    <div class="ser" style="font-size:20px;font-weight:700;line-height:1.25;margin:8px 0">${esc(pt(p))}</div>
+    <button class="btn g" data-a="reviewLesson" data-v="${p.id}" style="width:100%">${t('Ôn lại bài này','Review this lesson')}</button>
+  </div>`;
+}
 function learnBody(){
   if(S.study==='freq'&&!HAS_FREQ){S.study='level';save()}
   const modes=[['level',t('Theo cấp độ','By level')],...(HAS_FREQ?[['freq',t('Theo tần suất','By frequency')]]:[]),['priority',t('Theo ưu tiên','By priority')],['progress',t('Theo tiến độ','By progress')]];
   const desc={level:t('Đi lần lượt A1 → A2 → B1 → B2.','Go through A1 → A2 → B1 → B2 in order.'),freq:t('Các từ được sắp xếp theo thứ tự học đề xuất.','Words are arranged in a suggested learning order.'),priority:t('Gói có từ yếu trước, rồi gói có từ mới, theo thứ tự đợt.','Packs with weak words first, then packs with new words.'),progress:t('Gói có nhiều từ cần ôn hoặc đang học nhất lên đầu.','Packs with the most words to review or still learning come first.')};
-  const np=nextPack(),li=learnedIds(),tot=DATA.words.length,due=dueCount(),ps=packList();
+  const np=nextPack(),recent=recentPack(),li=learnedIds(),tot=DATA.words.length,due=dueCount(),ps=packList();
   const stc={};li.forEach(i=>{const q=stat(i);stc[q]=(stc[q]||0)+1});
   const dn=(S.log[dkey()]||{}).nw||0,G=S.newGoal;
   const today=np&&goalDone()?goalCard(np):np?`<div class="big learnc"><div class="lbl" style="color:#d9efe3">${t('Hôm nay nên học','Suggested for today')}</div>
@@ -513,6 +538,7 @@ function learnBody(){
   <p class="note" style="margin:10px 0 0">${t('Gợi ý chỉ để định hướng. Bạn có thể học bất kỳ gói nào, hoặc tra bất kỳ từ nào bằng nút kính lúp.','Suggestions are only guidance. You can study any pack, or look up any word with the magnifier.')}</p></div>`;
   return `
   <div class="top"><div class="ser sp" style="font-size:26px;font-weight:700">${pageTitle('Học','Learn')}</div></div>
+  ${recentLessonCard(recent)}
   <div class="cols">${today}${prog}</div>
   <div class="lbl" style="margin:22px 0 8px">${t('Chủ đề và bài học','Topics and lessons')} (${ps.length})</div>
   <div class="seg wrap" role="group">${modes.map(m=>`<button data-a="study" data-v="${m[0]}" aria-pressed="${S.study===m[0]}" class="${S.study===m[0]?'on':''}">${m[1]}</button>`).join('')}</div>
@@ -574,11 +600,12 @@ function reviewBody(){
 /* ---------- learn a pack ---------- */
 let L=null;
 const KNOWN_DAYS=14;
-function learn(pid){
+function learn(pid,review){
   const p=DATA.packs.find(x=>x.id===pid);
+  if(!p)return;
   const first=p.words.findIndex(id=>!S.learned[id]);
-  /* gói học dở: tiếp tục từ từ chưa học đầu tiên; gói đã xong: xem lại từ đầu */
-  L={p,i:Math.max(0,first),got:[],fresh:first>=0,n:0,k:0};learnStep();
+  /* Ôn lại: đi qua toàn bộ từ nhưng không ghi thêm tiến độ. */
+  L={p,i:review?0:Math.max(0,first),got:[],fresh:review?false:first>=0,review:!!review,n:0,k:0};learnStep();
 }
 /* Lưu ngay từng từ để thoát giữa bài không mất tiến độ.
    "Đã biết": hẹn kiểm tra lại, không tính thành thạo và không tính vào từ mới hôm nay. */
@@ -623,6 +650,8 @@ function learnReveal(ok){
 }
 function learnDone(){
   theme(L.p);
+  S.lastLesson={id:L.p.id,at:Date.now()};
+  save();
   const met=L.n?t('Bạn đã gặp '+L.n+' từ mới. Giờ luyện phản xạ ngay để từ nào cũng nhanh lên.','You met '+L.n+' new words. Practise reflexes now so every word gets faster.'):L.fresh?'':t('Bạn đã xem lại gói này.','You revisited this pack.');
   const kn=L.k?' '+t(L.k+' từ bạn đã biết sẽ được kiểm tra lại sau '+KNOWN_DAYS+' ngày.',L.k+(L.k===1?' word':' words')+' you already know will be checked again in '+KNOWN_DAYS+' days.'):'';
   app.innerHTML=`<div style="padding-top:30px;text-align:center"><div class="ser" style="font-size:30px;font-weight:700">${t('Xong gói','Pack done:')} "${esc(pt(L.p))}"</div>
@@ -1134,6 +1163,7 @@ document.addEventListener('click',e=>{
   else if(a==='tans')tanswer(v);
   else if(a==='tuse'){applyLevel(T.res.level,T.res.vocab,false);toast(t('Đã lưu mức ','Level saved: ')+T.res.level);T=null;home()}
   else if(a==='learn')learn(v);
+  else if(a==='reviewLesson')learn(v,true);
   else if(a==='say')speak(v);
   else if(a==='guess'){const ok=v!==''&&v===b.dataset.r;document.querySelectorAll('.opt').forEach(x=>{x.disabled=true;if(x.dataset.v===b.dataset.r)x.classList.add('ok');else if(x===b)x.classList.add('no')});setTimeout(()=>learnReveal(ok),ok?380:800)}
   else if(a==='known'){const had=!!S.learned[L.p.words[L.i]];learnNext(true);if(!had)toast(t('Sẽ kiểm tra lại sau '+KNOWN_DAYS+' ngày','Will check again in '+KNOWN_DAYS+' days'))}
