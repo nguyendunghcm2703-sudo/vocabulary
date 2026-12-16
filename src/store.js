@@ -25,7 +25,7 @@ var Store=(function(){
     S.f=S.f||{lv:'all',st:'all',fr:'all'};
     S.study=S.study||'level';S.tab=S.tab||'home';
     S.lm=S.lm||'bal';
-    if(S.emo==null)S.emo=false;
+    if(S.emo==null||!S.emoSet)S.emo=true;   /* mặc định bật; chỉ tôn trọng lựa chọn khi người dùng tự bấm (emoSet) */
     if(S.hints==null)S.hints=true;
     if(!S.newGoal)S.newGoal=10;
     if(S.pref===undefined)S.pref=null;
@@ -196,7 +196,7 @@ var Store=(function(){
   }
   function reset(keep){
     var S=blank();keep=keep||{};
-    ['lm','emo','hints','newGoal','audio','study'].forEach(function(k){if(keep[k]!==undefined)S[k]=keep[k]});
+    ['lm','emo','emoSet','hints','newGoal','audio','study'].forEach(function(k){if(keep[k]!==undefined)S[k]=keep[k]});
     S.onb=true;readonly=false;error=null;state=S;EV=[];
     try{localStorage.removeItem(EVK)}catch(e){}
     save();return S;

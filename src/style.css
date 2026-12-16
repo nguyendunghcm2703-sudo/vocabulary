@@ -310,3 +310,12 @@ body:not(.hasnav) #app{padding-left:max(16px,env(safe-area-inset-left));padding-
 /* Compact semantic SVG word icons. */
 .word-svg-icon{display:inline-block;width:1.25em;height:1.25em;vertical-align:-.22em;flex:none;overflow:visible}
 .word-svg-icon use{pointer-events:none}
+
+/* Đuổi hình bắt chữ */
+.pic-e{font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;font-style:normal}
+.pic-big{font-size:96px;line-height:1.15;text-align:center;margin:4px 0 8px}
+.pic-big .word-svg-icon,.opt.pic .word-svg-icon,.pic-fb .word-svg-icon{width:1em;height:1em;vertical-align:middle}
+.opts.pics{grid-template-columns:1fr 1fr}
+.opt.pic{display:flex;align-items:center;justify-content:center;text-align:center;min-height:112px;padding:8px;font-size:56px;line-height:1}
+.opt.pic.ok::after,.opt.pic.no::after{content:""}
+.acard:disabled{opacity:.55;cursor:default}.acard:disabled:hover{border-color:var(--line);background:inherit}

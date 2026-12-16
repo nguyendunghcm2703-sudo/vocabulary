@@ -89,8 +89,18 @@ for (const [index, item] of BANK.entries()) {
   }
 }
 
+const PIC = (() => {
+  const f = path.join(DATA_DIR, 'picture-match.json');
+  if (!fs.existsSync(f)) return {};
+  const j = JSON.parse(fs.readFileSync(f, 'utf8'));
+  const ids = new Set(words.map(w => w.id));
+  for (const id of Object.keys(j.items || {})) if (!ids.has(id)) throw new Error('picture-match.json: id không tồn tại ' + id);
+  return j.items || {};
+})();
+
 const DATA = {
   version: manifest.version,
+  pic: PIC,
   level: manifest.level,
   packs,
   words,
