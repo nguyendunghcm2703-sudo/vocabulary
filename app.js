@@ -430,10 +430,33 @@ function packCard(p,sug){
   <span class="row"><span class="note sp">${lab}</span><b class="go">${x.state==='done'?t('Ôn lại','Revisit'):x.state==='part'?t('Tiếp tục','Continue'):t('Bắt đầu','Start')} ›</b></span>
   <span class="dots">${p.words.map(i=>`<i style="background:${COL[st(i)]}"></i>`).join('')}</span></button>`;
 }
+function recentPack(){
+  const saved=S.lastLesson&&DATA.packs.find(p=>p.id===S.lastLesson.id);
+  if(saved)return saved;
+  let best=null,stamp=0;
+  DATA.packs.forEach(p=>p.words.forEach(id=>{
+    const q=S.learned[id],at=q&&(q.last||q.created||0);
+    if(at>stamp){stamp=at;best=p}
+  }));
+  return best;
+}
+function recentLessonCard(p){
+  if(!p)return '';
+  const count=p.words.filter(id=>S.learned[id]).length;
+  if(!count)return '';
+  return `<div class="card" style="margin-bottom:12px;border:1px solid var(--line);padding:14px 16px">
+    <div class="row" style="align-items:center;gap:8px">
+      <span class="chp st-learning">${t('Gần đây','Recent')}</span>
+      <span class="note">${count}/${p.words.length} ${t('từ đã học','words learned')}</span>
+    </div>
+    <div class="ser" style="font-size:20px;font-weight:700;line-height:1.25;margin:8px 0">${esc(pt(p))}</div>
+    <button class="btn g" data-a="reviewLesson" data-v="${p.id}" style="width:100%">${t('Ôn lại bài này','Review this lesson')}</button>
+  </div>`;
+}
 function learnBody(){
   const modes=[['level',t('Theo cấp độ','By level')],['freq',t('Theo tần suất','By frequency')],['priority',t('Theo ưu tiên','By priority')],['progress',t('Theo tiến độ','By progress')]];
   const desc={level:t('Đi lần lượt A1 → A2 → B1 → B2.','Go through A1 → A2 → B1 → B2 in order.'),freq:t('Chưa có dữ liệu tần suất thật nên tạm xếp theo đợt (ước lượng của tôi, không hiển thị như dữ liệu thật).','No real frequency data yet, so packs follow my estimated order (not shown as real data).'),priority:t('Gói có từ yếu trước, rồi gói có từ mới, theo thứ tự đợt.','Packs with weak words first, then packs with new words.'),progress:t('Gói có nhiều từ cần ôn hoặc đang học nhất lên đầu.','Packs with the most words to review or still learning come first.')};
-  const np=nextPack(),li=learnedIds(),tot=DATA.words.length,due=dueCount(),ps=packList();
+  const np=nextPack(),recent=recentPack(),li=learnedIds(),tot=DATA.words.length,due=dueCount(),ps=packList();
   const stc={};li.forEach(i=>{const q=stat(i);stc[q]=(stc[q]||0)+1});
   const dn=(S.log[dkey()]||{}).nw||0,G=S.newGoal;
   const today=np?`<div class="big learnc"><div class="lbl" style="color:#d9efe3">${t('Hôm nay nên học','Suggested for today')}</div>
@@ -450,6 +473,7 @@ function learnBody(){
   <p class="note" style="margin:10px 0 0">${t('Gợi ý chỉ để định hướng. Bạn có thể học bất kỳ gói nào, hoặc tra bất kỳ từ nào bằng nút kính lúp.','Suggestions are only guidance. You can study any pack, or look up any word with the magnifier.')}</p></div>`;
   return `
   <div class="top"><div class="ser sp" style="font-size:26px;font-weight:700">${t('Học','Learn')}</div></div>
+  ${recentLessonCard(recent)}
   <div class="cols">${today}${prog}</div>
   <div class="lbl" style="margin:22px 0 8px">${t('Chủ đề và bài học','Topics and lessons')} (${ps.length})</div>
   <div class="seg wrap" role="group">${modes.map(m=>`<button data-a="study" data-v="${m[0]}" aria-pressed="${S.study===m[0]}" class="${S.study===m[0]?'on':''}">${m[1]}</button>`).join('')}</div>
@@ -505,9 +529,10 @@ function reviewBody(){
 
 /* ---------- learn a pack ---------- */
 let L=null;
-function learn(pid){
+function learn(pid,review){
   const p=DATA.packs.find(x=>x.id===pid);
-  L={p,i:0,got:[]};learnStep();
+  if(!p)return;
+  L={p,i:0,got:[],review:!!review};learnStep();
 }
 function learnStep(){
   const id=L.p.words[L.i],w=W[id];theme(L.p);
@@ -536,11 +561,19 @@ function learnReveal(ok){
   <div class="row" style="margin-top:14px"><button class="btn g" data-a="known">Tôi đã biết từ này</button><span class="sp"></span><button class="btn p thb" data-a="lnext">${last?'Xong gói':'Tiếp tục'}</button></div>`;
 }
 function learnDone(){
-  const now=Date.now();theme(L.p);bump(L.p.words.filter(id=>!S.learned[id]).length);
-  L.p.words.forEach((id,k)=>{if(!S.learned[id])S.learned[id]=Store.newProgress(now)});
+  const now=Date.now();theme(L.p);
+  if(!L.review){
+    const fresh=L.p.words.filter(id=>!S.learned[id]).length;
+    bump(fresh);
+    L.p.words.forEach(id=>{if(!S.learned[id])S.learned[id]=Store.newProgress(now)});
+  }
+  S.lastLesson={id:L.p.id,at:now};
   save();
-  app.innerHTML=`<div style="padding-top:30px;text-align:center"><div class="ser" style="font-size:30px;font-weight:700">${t('Xong gói','Pack done:')} "${esc(pt(L.p))}"</div>
-  <p class="note" style="font-size:15px">${t('Bạn đã gặp '+L.p.words.length+' từ mới. Giờ luyện phản xạ ngay để từ nào cũng nhanh lên.','You met '+L.p.words.length+' new words. Practise reflexes now so every word gets faster.')}</p>
+  const summary=L.review
+    ?t('Bạn vừa ôn lại '+L.p.words.length+' từ trong bài này. Tiến độ và lịch ôn vẫn được giữ nguyên.','You reviewed '+L.p.words.length+' words. Your progress and review schedule remain unchanged.')
+    :t('Bạn đã gặp '+L.p.words.length+' từ trong bài này. Giờ luyện phản xạ để ghi nhớ tốt hơn.','You studied '+L.p.words.length+' words. Practise now to strengthen your recall.');
+  app.innerHTML=`<div style="padding-top:30px;text-align:center"><div class="ser" style="font-size:30px;font-weight:700">${L.review?t('Ôn tập xong','Review complete'):t('Xong bài học','Lesson complete')}: "${esc(pt(L.p))}"</div>
+  <p class="note" style="font-size:15px">${summary}</p>
   <button class="btn p" data-a="nhip" data-v="1" style="width:100%;margin-top:14px" ${learnedIds().length>=4?'':'disabled'}>Luyện nhịp 1 phút</button>
   <button class="btn g" data-a="home" style="width:100%;margin-top:6px">Về trang chính</button></div>`;
 }
@@ -1005,6 +1038,7 @@ document.addEventListener('click',e=>{
   else if(a==='tans')tanswer(v);
   else if(a==='tuse'){applyLevel(T.res.level,T.res.vocab,false);toast(t('Đã lưu mức ','Level saved: ')+T.res.level);T=null;home()}
   else if(a==='learn')learn(v);
+  else if(a==='reviewLesson')learn(v,true);
   else if(a==='say')speak(v);
   else if(a==='guess'){const ok=v!==''&&v===b.dataset.r;document.querySelectorAll('.opt').forEach(x=>{x.disabled=true;if(x.dataset.v===b.dataset.r)x.classList.add('ok');else if(x===b)x.classList.add('no')});setTimeout(()=>learnReveal(ok),ok?380:800)}
   else if(a==='known'){L.got[L.got.length-1]=true;L.i++;L.i<L.p.words.length?learnStep():learnDone()}
