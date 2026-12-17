@@ -765,7 +765,7 @@ function answer(choice){
   const sk=$('#stk');if(sk){sk.textContent=N.streak>=3?'🔥 '+N.streak:'';if(N.streak>=3){sk.classList.remove('bump');void sk.offsetWidth;sk.classList.add('bump')}}
   fx(ok?'fx-ok':'fx-no');
   try{navigator.vibrate&&navigator.vibrate(ok?12:[35,40,35])}catch(e){}
-  if(ok)fb.innerHTML=`<div class="ms" style="color:var(--grn)">${(t/1000).toFixed(1)}s</div><b style="color:var(--grn)">${t<2000?T9('Nhanh!','Fast!'):T9('Đúng','Correct')}</b>`;
+  if(ok)fb.innerHTML=`<div class="ms" style="color:var(--grn)">${(t/1000).toFixed(1)}s</div><b style="color:var(--grn)">${t<2000?T9('Nhanh!','Fast!'):T9('Đúng','Correct')}</b><br><span class="ser" style="font-size:18px;color:var(--ink)">${S.emo?ico(w)+' ':''}${esc(w.word)} = ${esc(gloss(w))}</span>`;
   else fb.innerHTML=`<b style="color:var(--red)">${choice===null?T9('Chậm quá giờ','Too slow'):T9('Chưa đúng','Not quite')}</b><br><span class="ser" style="font-size:18px;color:var(--ink)">${ico(w)} ${esc(w.word)} = ${esc(gloss(w))}</span>`;
   setTimeout(nhipNext,ok?550:1700);
 }
@@ -1147,7 +1147,7 @@ document.addEventListener('click',e=>{
   else if(a==='rtype')typeOpen();
   else if(a==='rretry'){const q=P&&P.cur;if(!q||q.done)return;$('#fb').innerHTML='';if(q.method==='type'){const i=$('#rin');if(i){i.focus();i.select()}}else speakStart()}
   else if(a==='rshow'&&P&&P.cur&&P.cur.tried&&!P.cur.done){const q=P.cur;stopRec();q.fbHtml=fbBox('incorrect',{heard:q.last,exp:true,method:q.method});pFinish(false)}
-  else if(a==='rshow'){const q=P&&P.cur;if(!q)return;const w=W[q.id];$('#rans').innerHTML=`<div class="card thc" style="margin-top:6px;text-align:center"><div class="ser" style="font-size:34px;font-weight:700">${esc(w.word)}</div><div class="note" style="font-size:15px">${esc(gloss(w))}</div></div><div class="row" style="gap:10px;margin-top:10px"><button class="btn sp" style="background:var(--chipbg)" data-a="rres" data-v="0">${t('Chưa nhớ','Not yet')}</button><button class="btn p sp" data-a="rres" data-v="1">${t('Đã nhớ','I remembered')}</button></div>`;if(S.audio===true)speak(w.word)}
+  else if(a==='rshow'){const q=P&&P.cur;if(!q)return;const w=W[q.id];$('#rans').innerHTML=`<div class="card thc" style="margin-top:6px;text-align:center"><div class="ser" style="font-size:34px;font-weight:700">${S.emo?ico(w)+' ':''}${esc(w.word)}</div><div class="note" style="font-size:15px">${esc(gloss(w))}</div></div><div class="row" style="gap:10px;margin-top:10px"><button class="btn sp" style="background:var(--chipbg)" data-a="rres" data-v="0">${t('Chưa nhớ','Not yet')}</button><button class="btn p sp" data-a="rres" data-v="1">${t('Đã nhớ','I remembered')}</button></div>`;if(S.audio===true)speak(w.word)}
   else if(a==='rres'){const q=P&&P.cur;if(!q||q.done)return;document.querySelectorAll('#rans button').forEach(x=>x.disabled=true);pFinish(v==='1')}
   else if(a==='lvl'){
     if(v==='test'){tstart();return}
