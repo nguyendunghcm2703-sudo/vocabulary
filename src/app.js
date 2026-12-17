@@ -860,14 +860,10 @@ function pRender(){
   const body=q.kind==='choice'?`<div class="opts${q.act==='picr'?' pics':''}">${q.opts.map((o,k)=>q.act==='picr'?`<button class="opt pic" data-a="pans" data-v="${o}" aria-label="${t('Hình','Picture')} ${k+1}">${picHtml(o)}</button>`:`<button class="opt" data-a="pans" data-v="${esc(o)}">${esc(o)}</button>`).join('')}</div>`
    :q.kind==='build'?`<div class="slots" id="slots" aria-live="polite"></div><div class="bank" id="bank"></div><button class="btn p" data-a="bcheck" id="bchk" disabled style="width:100%;margin-top:12px">${t('Kiểm tra','Check')}</button>`
    :recallHtml();
-  // Mixed Practice shows the mapped word emoji as a visual cue; dedicated picture tasks keep their own image prompt.
-  const mixEmoji=P.act==='mix'&&!q.pic&&S.emo&&w.icon
-    ? `<div class="mix-emoji" aria-hidden="true" style="font-size:48px;line-height:1.1;margin:0 auto 10px">${ico(w)}</div>`
-    : '';
   app.innerHTML=`
   <div class="top"><button class="x" data-a="pquit" aria-label="${t('Đóng','Close')}">×</button><div class="bar sp"><div style="width:${P.i/P.ids.length*100}%"></div></div><b class="note">${P.i+1} / ${P.ids.length}</b></div>
   <div class="note" style="text-align:center">${actn(q.act)} · ${skn(q.sk)}</div>
-  <div class="q" id="pq">${mixEmoji}${q.prompt}</div>
+   <div class="q" id="pq">${q.prompt}</div>
   ${body}
   ${PR()?`<button class="btn g" data-a="phint" id="hb" style="width:100%;margin-top:6px">${t('Gợi ý tiếng Việt','Vietnamese hint')}</button>`:''}
   <div class="hintbox" id="hw" hidden></div><div class="fb" id="fb"></div><div id="pnext"></div>`;
@@ -914,7 +910,7 @@ function setMic(state,msg){const m=$('#mic');if(m)m.dataset.state=state;const s=
 function fbBox(kind,o){
   o=o||{};const w=P&&P.cur?W[P.cur.id]:null;
   const M={correct:[t('Đúng rồi! Làm tốt lắm.','Correct! Well done.'),'ok'],close:[t('Gần đúng rồi! Xem lại một chút nhé.','Almost there! Take another look.'),'near'],incorrect:[t('Chưa đúng. Cùng học từ này nhé.','Not quite. Let’s learn this word.'),'no'],failed:[o.msg||t('Chưa nhận ra câu trả lời của bạn. Hãy thử lại.','We couldn’t recognize your answer. Please try again.'),'near']}[kind];
-  return `<div class="fbx ${M[1]}" role="status"><b>${M[0]}</b>${o.heard?`<div class="fbl">${o.method==='speak'?t('Bạn nói','You said'):t('Bạn gõ','You wrote')}: <b>${esc(o.heard)}</b></div>`:''}${o.exp&&w?`<div class="fbl">${t('Đáp án','Answer')}: <b class="ser" style="font-size:20px">${esc(w.word)}</b> <span class="note">${esc(gloss(w))}</span></div>`:''}${o.note?`<div class="note" style="margin-top:4px">${o.note}</div>`:''}${o.btns||''}</div>`;
+  return `<div class="fbx ${M[1]}" role="status"><b>${M[0]}</b>${o.heard?`<div class="fbl">${o.method==='speak'?t('Bạn nói','You said'):t('Bạn gõ','You wrote')}: <b>${esc(o.heard)}</b></div>`:''}${o.exp&&w?`<div class="fbl">${t('Đáp án','Answer')}: ${S.emo?ico(w)+' ':''}<b class="ser" style="font-size:20px">${esc(w.word)}</b> <span class="note">${esc(gloss(w))}</span></div>`:''}${o.note?`<div class="note" style="margin-top:4px">${o.note}</div>`:''}${o.btns||''}</div>`;
 }
 function recAnswer(texts,method){
   const q=P&&P.cur;if(!q||q.done||q.kind!=='recall')return;
@@ -984,8 +980,8 @@ function pFinish(ok){
   const w=W[q.id],fb=$('#fb');
   const hb=$('#hb');if(hb)hb.hidden=true;
   if(q.fbHtml)fb.innerHTML=q.fbHtml;
-  else if(ok)fb.innerHTML=`<b style="color:var(--grn)">✓ ${t('Đúng','Correct')}</b>${q.pic?`<br><span class="ser pic-fb" style="font-size:18px;color:var(--ink)">${picHtml(q.id)} ${esc(w.word)} = ${esc(gloss(w))}</span>`:''}`;
-  else fb.innerHTML=`<b style="color:var(--red)">✗ ${t('Chưa đúng','Not quite')}</b><br><span class="ser" style="font-size:18px;color:var(--ink)">${q.pic?picHtml(q.id):ico(w)} ${esc(w.word)} = ${esc(gloss(w))}</span>${q.kind==='build'?`<br><span class="ser" style="font-size:17px">${esc(q.sent)}</span>`:''}`;
+   else if(ok)fb.innerHTML=`<b style="color:var(--grn)">✓ ${t('Đúng','Correct')}</b><br><span class="ser" style="font-size:18px;color:var(--ink)">${q.pic?picHtml(q.id):(S.emo?ico(w):'')} ${esc(w.word)} = ${esc(gloss(w))}</span>`;
+   else fb.innerHTML=`<b style="color:var(--red)">✗ ${t('Chưa đúng','Not quite')}</b><br><span class="ser" style="font-size:18px;color:var(--ink)">${q.pic?picHtml(q.id):(S.emo?ico(w):'')} ${esc(w.word)} = ${esc(gloss(w))}</span>${q.kind==='build'?`<br><span class="ser" style="font-size:17px">${esc(q.sent)}</span>`:''}`;
   if(ok&&!q.hint&&q.kind!=='recall')setTimeout(()=>{if(P&&P.cur===q)pNext()},q.pic?1400:700);
   else $('#pnext').innerHTML=`<button class="btn p" data-a="pnext" style="width:100%;margin-top:12px">${t('Tiếp tục','Continue')}</button>`;
 }
