@@ -860,10 +860,14 @@ function pRender(){
   const body=q.kind==='choice'?`<div class="opts${q.act==='picr'?' pics':''}">${q.opts.map((o,k)=>q.act==='picr'?`<button class="opt pic" data-a="pans" data-v="${o}" aria-label="${t('Hình','Picture')} ${k+1}">${picHtml(o)}</button>`:`<button class="opt" data-a="pans" data-v="${esc(o)}">${esc(o)}</button>`).join('')}</div>`
    :q.kind==='build'?`<div class="slots" id="slots" aria-live="polite"></div><div class="bank" id="bank"></div><button class="btn p" data-a="bcheck" id="bchk" disabled style="width:100%;margin-top:12px">${t('Kiểm tra','Check')}</button>`
    :recallHtml();
+  // Mixed Practice shows the mapped word emoji as a visual cue; dedicated picture tasks keep their own image prompt.
+  const mixEmoji=P.act==='mix'&&!q.pic&&S.emo&&w.icon
+    ? `<div class="mix-emoji" aria-hidden="true" style="font-size:48px;line-height:1.1;margin:0 auto 10px">${ico(w)}</div>`
+    : '';
   app.innerHTML=`
   <div class="top"><button class="x" data-a="pquit" aria-label="${t('Đóng','Close')}">×</button><div class="bar sp"><div style="width:${P.i/P.ids.length*100}%"></div></div><b class="note">${P.i+1} / ${P.ids.length}</b></div>
   <div class="note" style="text-align:center">${actn(q.act)} · ${skn(q.sk)}</div>
-  <div class="q" id="pq">${q.prompt}</div>
+  <div class="q" id="pq">${mixEmoji}${q.prompt}</div>
   ${body}
   ${PR()?`<button class="btn g" data-a="phint" id="hb" style="width:100%;margin-top:6px">${t('Gợi ý tiếng Việt','Vietnamese hint')}</button>`:''}
   <div class="hintbox" id="hw" hidden></div><div class="fb" id="fb"></div><div id="pnext"></div>`;
